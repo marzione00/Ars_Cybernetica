@@ -10,7 +10,7 @@ Edelman riassume in tre condizioni i sistemi selettivi: una sorgente di varietà
 | 2 · Cercare senza conoscere | L’omeostato di Ashby | Il numero medio di tentativi per ritrovare la stabilità e la varietà minima di un regolatore | Ashby; Edelman, cap. 11 |
 | 3 · L’ordine senza selezione | Le reti di Kauffman del 1969, le celle di Bénard | Il passaggio dal regime ordinato a quello caotico al crescere delle connessioni | Kauffman, capp. 5 e 6; Nicolis e Prigogine |
 | **4 · Proprio ed estraneo** | L’esperimento di Cohen del 1983, la selezione clonale di Burnet | Candidati, copertura e lacune della selezione negativa | Forrest e altri; Edelman, cap. 3; Kephart |
-| 5 · La soglia del contagio | La diffusione dei primi virus fra i calcolatori | La soglia di un’epidemia su una rete e l’effetto di un segnale di arresto | Kephart e White; Kermack e McKendrick |
+| **5 · La soglia del contagio** | La diffusione dei primi virus fra i calcolatori | La soglia di un’epidemia su una rete e l’effetto di un segnale di arresto | Eichin e Rochlis; Kephart e White; Kermack e McKendrick |
 | 6 · Un’immunità costruita | ARTIS e LISYS | L’equilibrio fra memoria, ricambio dei rilevatori e falsi allarmi | Floreano e Mattiussi, § 5.8; Hofmeyr e Forrest |
 | 7 · La difesa che ferisce | La risposta immunitaria di Prigogine, equazione 6.5 | Le due soglie della bistabilità e l’isteresi | Nicolis e Prigogine, cap. 6 |
 | 8 · Correre per restare fermi | I paesaggi accoppiati di Kauffman | L’effetto della coevoluzione sull’adattamento medio | Kauffman, cap. 6 |
@@ -24,15 +24,15 @@ Edelman riassume in tre condizioni i sistemi selettivi: una sorgente di varietà
 
 La vicenda dell’*Anfitrite* accompagna i capitoli nell’ordine. Nei primi tre l’equipaggio scopre che la velocità, la temperatura delle serre e la distribuzione dei compiti si mantengono da sole, per ragioni diverse. Dal quarto all’ottavo l’ufficio di sanità affronta le schede che si copiano. Dal nono al dodicesimo le serre vengono sigillate per una tempesta, e il meccanico deve capire fino a che punto si governino senza di lui. Nell’ultimo si legge finalmente il ruolo di equipaggio, con la riga rimasta in bianco.
 
-Il capitolo 5 comincia dalla domanda con cui il 4 si chiude: quante schede derivano da una sola scheda sfuggita, prima che qualcuno se ne accorga.
+Il capitolo 5 comincia dalla domanda con cui il 4 si chiude: quante schede derivano da una sola scheda sfuggita, prima che qualcuno se ne accorga. Il 6 comincia da quella con cui si chiude il 5: chi ricordi una scheda già riconosciuta, in un ufficio dove ogni rilevatore può essere sostituito.
 
 ## Ordine di lavoro
 
-1. Capitolo 4, che fissa registro, ritmo, figure e strumenti.
-2. Capitoli 5–8, che completano la parte sull’immunità e sui virus informatici, la più estesa del libro.
+1. Capitolo 4, che fissa registro, ritmo, figure e strumenti. Completo.
+2. Capitoli 5–8 (il 5 è completo), che completano la parte sull’immunità e sui virus informatici, la più estesa del libro.
 3. Capitoli 1–3, che forniscono la teoria della regolazione.
 4. Capitoli 9–12, e infine il 13.
 
 Ogni capitolo comprende le due edizioni, una decina di figure, quattro esercizi e le prove sui numeri citati. Si pubblica un capitolo per volta, con un solo caricamento, per limitare i controlli automatici di GitHub.
 
-Per i capitoli 5 e 6 il linguaggio dell’officina dovrà descrivere una rete di macchine; per il capitolo 2, un’istruzione che cambi un parametro al verificarsi di una condizione.
+Il linguaggio dell’officina descrive reti di macchine dal capitolo 5. Per il capitolo 6 servirà una popolazione di rilevatori che cambi nel tempo; per il capitolo 2, un’istruzione che cambi un parametro al verificarsi di una condizione.

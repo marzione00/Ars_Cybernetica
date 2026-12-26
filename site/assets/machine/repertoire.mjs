@@ -3,7 +3,7 @@
 import { el, svg } from '../common/dom.mjs';
 import { it } from '../common/i18n.mjs';
 import { percent, whole } from '../common/numbers.mjs';
-import { Strings } from '../system/functions.mjs';
+import { Strings } from '../system/values.mjs';
 import { equal, full, runs, written } from '../system/strings.mjs';
 import { nothing } from './time.mjs';
 

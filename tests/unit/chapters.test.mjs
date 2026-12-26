@@ -1,5 +1,5 @@
-// The chapters: the programs run, the exercises accept their solutions and refuse the rest, the numbers of the text are
-// those that the programs give, and the two languages have the same structure.
+// The chapters: the programs run, the exercises accept their solutions and refuse the rest, and the two languages have
+// the same structure. The numbers quoted in the text are checked chapter by chapter, in chapter-04 and the others.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { ENGLISH_FILES, FILES, book, source } from '../support/books.mjs';
@@ -7,11 +7,9 @@ import { check } from '../../site/assets/book/check.mjs';
 import { CHAPTERS, PARTS } from '../../site/assets/book/chapters.mjs';
 import { blocksOf } from '../../site/assets/book/read.mjs';
 import { NAMES, drawn } from '../../site/assets/figures/index.mjs';
-import { candidates } from '../../site/assets/figures/immunity/cost.mjs';
-import { ALTERED, USUAL, strange } from '../../site/assets/figures/immunity/window.mjs';
 import { mathMarkup } from '../../site/assets/common/math.mjs';
 import { compile } from '../../site/assets/system/compile.mjs';
-import { run, samples, summary } from '../../site/assets/system/run.mjs';
+import { run } from '../../site/assets/system/run.mjs';
 
 const LANGUAGES = ['it', 'en'];
 const programs = chapter => [
@@ -121,41 +119,3 @@ test('ogni figura è disegnata in ciascuno dei suoi momenti', async () => {
 });
 
 // ---- The numbers written in the chapters
-const bench = name => blocksOf(book('it', '04-proprio.md'), 'bench').find(one => one.name === name).text;
-const shown = (name, params = {}) =>
-  run(compile(bench(name)), { params: new Map(Object.entries(params)) }).shown.map(({ value }) => value);
-const means = (name, params = {}) =>
-  summary(samples(compile(bench(name)), { params: new Map(Object.entries(params)), times: 30, work: 1e9 }));
-const says = (...numbers) => {
-  const text = source('it', '04-proprio.md');
-  for (const number of numbers) assert.ok(text.includes(number), number);
-};
-test('capitolo 4: il repertorio di Darwin I', () => {
-  assert.equal(shown('darwin')[0], 0.4175);
-  const [{ mean, least, most }] = means('darwin');
-  assert.deepEqual(
-    [mean, least, most].map(value => Math.round(value * 1000) / 1000),
-    [0.429, 0.368, 0.493],
-  );
-  assert.ok(means('darwin', { m: 26 })[0].mean > 0.92);
-  says('41,8%', '42,9%', '36,8 e il 49,3%', '93%');
-});
-test('capitolo 4: la selezione sull’Anfitrite', () => {
-  assert.deepEqual(shown('selezione'), [0.979, 0, 1218]);
-  const { mean, least, most } = means('selezione')[2];
-  assert.deepEqual([Math.round(mean), least, most], [1299, 1186, 1417]);
-  const coverage = [7, 8, 9, 10].map(r => shown('selezione', { r })[0]);
-  assert.ok(coverage[0] < coverage[1] && coverage[1] > coverage[2] && coverage[2] > coverage[3]);
-  assert.equal(Math.round(400 / (251 / 256) ** 60), 1306);
-  says('1.218 schede', 'ricevute 818', 'riconosciute 979', '1.306', '1.299', '1.186 e 1.417');
-});
-test('capitolo 4: lacune, aggiornamento, chiamate di sistema, costo', () => {
-  assert.equal(shown('lacune')[0], 258);
-  assert.equal(shown('lacune', { r: 6 })[0], 22729);
-  assert.equal(shown('aggiornamento')[0] * 60, 45);
-  const { all, unknown } = strange(ALTERED);
-  assert.deepEqual([all.length, unknown.length, strange(USUAL).unknown.length], [18, 4, 0]);
-  assert.equal(Math.round(candidates(128)), 33572);
-  assert.equal(Math.round(400 / (251 / 256) ** 200 / 100) * 100, 20700);
-  says('sono 258', '22.729', 'quarantacinque volte', '20.700');
-});

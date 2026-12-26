@@ -14,7 +14,10 @@ NAMES = '() => caches.keys()'
 # A new worker has been installed and waits for the old one to leave.
 WAITING = """async () => {
   for (let i = 0; i < 200; i++) {
-    if ((await navigator.serviceWorker.getRegistration()).waiting) return true;
+    const release = await navigator.serviceWorker.getRegistration();
+    if (release.waiting) return true;
+    // The browser may have looked for the release while its files were being written: such a one is refused.
+    if (i % 20 === 0 && !release.installing) await release.update().catch(() => {});
     await new Promise(yes => setTimeout(yes, 100));
   }
   throw Error('nessuna versione in attesa');
@@ -72,7 +75,6 @@ def main():
                 check=True,
                 capture_output=True,
             )
-            page.evaluate('navigator.serviceWorker.getRegistration().then(r => r.update())')
             page.evaluate(WAITING)
             page.reload()
             page.wait_for_selector('html[data-ready=true]')

@@ -1,7 +1,8 @@
 // A step in words: what the instruction does and what it gives with these numbers.
 import { it } from '../common/i18n.mjs';
 import { number, percent, whole } from '../common/numbers.mjs';
-import { Strings } from '../system/functions.mjs';
+import { degree } from '../system/network.mjs';
+import { Network, Outbreak, Strings } from '../system/values.mjs';
 import { figure } from './results.mjs';
 
 function setOf(name, { items, length, tries, asked }) {
@@ -19,6 +20,20 @@ function comparison({ detectors, found, threshold, rule }) {
       : it`almeno ${threshold} bit uguali in qualunque posizione`;
   return it`Il confronto di ${whole(detectors.items.length)} rilevatori con ${whole(found.length)} stringhe richiede ${how}: ne sono riconosciute ${whole(known)}, cioè ${percent(known / (found.length || 1))}.`;
 }
+function networkOf(name, network) {
+  const { size, links, shielded } = network;
+  const told = it`${name} è una rete di ${whole(size)} macchine con ${whole(links.length)} collegamenti, in media ${number(degree(network), 2)} per macchina.`;
+  return shielded.size ? told + it` Le macchine protette sono ${whole(shielded.size)}.` : told;
+}
+const courseOf = (name, course) =>
+  it`${name} è il corso della scheda: le macchine colpite sono state ${whole(course.amount)} su ${whole(course.network.size)}, e l’ultima è stata ripulita dopo ${number(course.end, 1)} giorni.`;
+/** What an instruction has put under a name. */
+function made(name, value) {
+  if (value instanceof Strings) return setOf(name, value);
+  if (value instanceof Network) return networkOf(name, value);
+  if (value instanceof Outbreak) return courseOf(name, value);
+  return it`${name} vale ${figure(value)}.`;
+}
 export function story(step, { result, program }) {
   const { item } = step;
   if (step.kind === 'start') return it`Il programma è letto e nessuna istruzione è ancora stata eseguita.`;
@@ -35,9 +50,7 @@ export function story(step, { result, program }) {
     return it`${item.name} ha inizio dal valore ${figure(result.frames[0].values.get(item.name))}.`;
   if (item.kind === 'let') {
     const value = result.values.get(item.name);
-    return value instanceof Strings
-      ? setOf(item.name, value)
-      : told + it`${item.name} vale ${figure(value)}.`;
+    return (typeof value === 'object' ? '' : told) + made(item.name, value);
   }
   const place = program.items.filter(one => one.kind === 'show').indexOf(item);
   const { label, value } = result.shown[place];

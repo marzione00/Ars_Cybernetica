@@ -4,6 +4,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { markdownMarkup } from '../../site/assets/common/markdown.mjs';
 import { axes, room } from '../../site/assets/machine/axes.mjs';
+import { map } from '../../site/assets/machine/map.mjs';
 import { phase } from '../../site/assets/machine/phase.mjs';
 import { ring } from '../../site/assets/machine/ring.mjs';
 import { stepsOf } from '../../site/assets/machine/steps.mjs';
@@ -96,6 +97,11 @@ test('ogni lavoro ha un costo, e oltre il limite il programma si ferma', () => {
       .join('')}run 1;`,
   ];
   for (const text of heavy) refused(text, /troppi calcoli/);
+  refused(
+    `${'let G = web(2000, 40);'.replace('G', 'G0')}${Array.from({ length: 150 }, (_, i) => `let E${i} = outbreak(G0, 1, 9, 1);`).join('')}`,
+    /troppi calcoli/,
+  );
+  refused('show size(strings(4, 8)) + degree(web(2000, 2000));', /compreso fra/);
   refused(`${'/*'.repeat(100000)}`, /troppo lungo/);
   refused('show 1;'.repeat(700000), /troppo lungo/);
   const once = compile('let S = strings(4000, 32); show seen(S, S, 20);');
@@ -110,7 +116,7 @@ test('la verifica di un esercizio respinge i testi senza misura', () => {
     assert.equal(outcome(() => check(text, exercise), text.slice(0, 30)).value.passed, false);
 });
 
-const NAMES = ['x', 'y', 'S', 'D', 'a', 't', 'pi', 'constructor'];
+const NAMES = ['x', 'y', 'S', 'D', 'G', 'E', 'a', 't', 'pi', 'constructor'];
 /** Programs made at random with the words of the language: some are right, most are wrong in unexpected places. */
 function invent(random) {
   const pick = list => list[random.below(list.length)];
@@ -138,6 +144,8 @@ function invent(random) {
   const right = [
     'let S = strings(20, 8);',
     'let D = strings(9, 8); let S = strings(20, 8);',
+    'let G = grid(30); let E = outbreak(G, 1, 1, 0.5);',
+    `let G = web(40, 4); let E = alarm(G, ${number()}, ${number()}, ${number()}, ${number()});`,
     `state x = ${number()}; x' = ${expression(3)}; run 2;`,
     `param a = 2; state x = 1; state y = 0.5; x' = y ${pick(['*', '/'])} (x - a); y' = ${expression(2)}; run 3;`,
     '',
@@ -148,7 +156,10 @@ function invent(random) {
 function look(program, result, about) {
   const work = { program, result };
   for (const step of stepsOf(program, result)) {
-    const views = result.names.length ? [time, phase, ring] : [];
+    const views = [
+      ...(result.names.length ? [time, phase, ring] : []),
+      ...(result.drawn.length ? [map] : []),
+    ];
     const drawings = views.map(view => {
       const { node, update } = view(step, work);
       update(0.5);

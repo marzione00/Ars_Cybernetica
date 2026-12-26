@@ -104,6 +104,125 @@ export default {
   // common/theme-button.mjs
   'Tema scuro': 'Dark theme',
   'Tema chiaro': 'Light theme',
+  // figures/contagion/balance.mjs
+  'Il ritmo del contagio e quello della scoperta al crescere della quota di macchine colpite; oltre la soglia le due linee si incontrano in un punto diverso da zero':
+    'The rate of contagion and that of discovery as the share of machines struck increases; above the threshold the two lines meet at a point other than zero',
+  'quota di macchine colpite': 'share of machines struck',
+  'macchine al giorno': 'machines per day',
+  ripulite: 'cleaned',
+  colpite: 'struck',
+  'Ogni macchina colpita viene scoperta dopo un tempo medio uguale per tutte. Le macchine ripulite in un giorno sono quindi proporzionali a quelle colpite.':
+    'Every machine that has been struck is found out after the same mean time. The machines cleaned in a day are therefore proportional to those struck.',
+  'Con R = {0} il contagio resta sempre al di sotto della scoperta. Qualunque sia l’inizio, il numero delle macchine colpite diminuisce fino a zero.':
+    'With R = {0} the contagion always stays below the discovery. Whatever the beginning, the number of machines struck decreases to zero.',
+  'Con R = 2 il contagio prevale finché le macchine colpite sono meno del {0}, e cede oltre quella quota. L’incontro delle due linee è un equilibrio stabile.':
+    'With R = 2 the contagion prevails as long as the machines struck are fewer than {0}, and gives way above that share. The point where the two lines meet is a stable equilibrium.',
+  'Con R = 5, il valore scelto dai ricercatori dell’IBM per la loro simulazione, l’equilibrio sale all’{0}.':
+    'With R = 5, the value chosen by the IBM researchers for their simulation, the equilibrium rises to {0}.',
+  // figures/contagion/depots.mjs
+  'Una rete con poche macchine assai collegate: proteggendo quaranta macchine a caso il contagio la percorre, proteggendo le quaranta più collegate si spegne subito':
+    'A network with a few machines that have a great many links: with forty machines protected at random the contagion runs through it, with the forty most linked protected it dies out at once',
+  'quaranta a caso': 'forty at random',
+  'le quaranta più collegate': 'the forty most linked',
+  'La rete ha quattrocento macchine e in media quattro collegamenti ciascuna, distribuiti in modo assai disuguale: la più collegata ne ha {0}. I cerchi tratteggiati indicano le macchine protette.':
+    'The network has four hundred machines with four links each on average, very unequally distributed: the most linked has {0}. The dashed circles are the machines that are protected.',
+  'Una macchina raggiunta lungo un collegamento ne ha in media altri {0} a sinistra e {1} a destra. Le più collegate vengono raggiunte più facilmente, e colpiscono più delle altre.':
+    'A machine reached along a link has on average {0} others on the left and {1} on the right. The most linked are reached more easily, and strike more than the others.',
+  'Alla fine le macchine colpite sono {0} a sinistra e {1} a destra. La scheda, i ritmi e la rete sono gli stessi.':
+    'At the end the machines struck are {0} on the left and {1} on the right. The card, the rates and the network are the same.',
+  'macchine colpite: {0}': 'machines struck: {0}',
+  // figures/contagion/descent.mjs
+  'La discendenza di una scheda: una macchina ne colpisce due, le due ne colpiscono quattro, le quattro otto':
+    'The descendants of a card: one machine strikes two, the two strike four, the four strike eight',
+  'macchine colpite in ogni generazione': 'machines struck in each generation',
+  'Una sola macchina porta la scheda. Ne scambia con altre quattro, e viene scoperta in media dopo quattro giorni.':
+    'Only one machine carries the card. It exchanges cards with four others, and is found out after four days on average.',
+  'Prima di essere scoperta ha passato una copia lungo due dei suoi quattro collegamenti. Gli altri due sono rimasti intatti.':
+    'Before being found out it has passed a copy along two of its four links. The other two have stayed untouched.',
+  'Ciascuna delle due macchine colpite si trova nella stessa condizione della prima, e ne colpisce altre due.':
+    'Each of the two machines struck is in the same condition as the first, and strikes two others.',
+  'Alla terza generazione le copie nuove sono otto. Finché le macchine da colpire abbondano, il numero raddoppia a ogni passaggio.':
+    'In the third generation there are eight new copies. As long as the machines left to strike are plentiful, the number doubles at each passage.',
+  // figures/contagion/estimate.mjs
+  'Il numero di seimila macchine colpite si ottiene moltiplicando i sessantamila nodi della rete per una quota del dieci per cento indovinata al MIT':
+    'The number of six thousand machines is obtained by multiplying the sixty thousand nodes of the network by a share of ten per cent guessed at MIT',
+  'calcolatori del MIT': 'computers at MIT',
+  'nodi della rete': 'nodes of the network',
+  'quota indovinata': 'guessed share',
+  'la cifra dei giornali': 'the newspapers’ figure',
+  'Nel novembre 1988 il MIT possedeva circa duemila calcolatori collegati alla rete. Quanti fossero stati colpiti, nelle prime ore, nessuno lo aveva contato.':
+    'In November 1988 MIT had about two thousand computers on the network. How many had been hit, in the first hours, nobody had counted.',
+  'Alla domanda dei cronisti fu risposto con una percentuale plausibile, il dieci per cento. Gli autori dell’analisi la definiscono una pura congettura.':
+    'The reporters’ question was answered with a plausible percentage, ten per cent. The authors of the analysis call it a pure guess.',
+  'La rete intera contava circa sessantamila nodi. Applicando ad essi la stessa quota si ottengono seimila macchine, la cifra che fu poi ripetuta come un dato.':
+    'The whole network had about sixty thousand nodes. The same share applied to them gives six thousand machines, the figure that was then repeated as a datum.',
+  // figures/contagion/exhaustion.mjs
+  'Tre curve nel tempo: le macchine vulnerabili diminuiscono, quelle colpite salgono e poi scendono, quelle ripulite aumentano fino a fermarsi':
+    'Three curves in time: the vulnerable machines decrease, those struck rise and then fall, those cleaned increase until they stop',
+  giorni: 'days',
+  'quota delle macchine': 'share of the machines',
+  vulnerabili: 'vulnerable',
+  'Una macchina su quattrocento porta la scheda. Le altre sono tutte vulnerabili, e ciascuna macchina colpita ne colpisce in media altre due.':
+    'One machine in four hundred carries the card. The others are all vulnerable, and each machine struck strikes two others on average.',
+  'Il numero delle macchine colpite sale fino al giorno {0}. In quel momento le vulnerabili si sono ridotte alla metà, cioè a una su R.':
+    'The number of machines struck rises until day {0}. At that moment the vulnerable ones have been reduced to a half, that is, to one in R.',
+  'Da allora ogni macchina colpita ne trova in media meno di una da colpire, e il contagio si ritira benché nulla sia cambiato nella scheda o nella sorveglianza.':
+    'From then on each machine struck finds on average fewer than one to strike, and the contagion withdraws although nothing has changed in the card or in the surveillance.',
+  'Alla fine il {0} delle macchine non è mai stato colpito. La scheda è scomparsa prima di averle raggiunte.':
+    'At the end {0} of the machines have never been struck. The card has disappeared before reaching them.',
+  // figures/contagion/incident.mjs
+  'Il numero medio di macchine colpite per ogni scheda sfuggita: senza segnale diverge quando R si avvicina a uno, con un segnale immediato cresce lentamente lungo una retta':
+    'The mean number of machines struck for each card that escapes: without a signal it diverges when R approaches one, with an immediate signal it grows slowly along a straight line',
+  'macchine colpite da ciascuna, R': 'machines struck by each one, R',
+  'macchine per ogni scheda sfuggita': 'machines for each card that escapes',
+  'senza segnale': 'without a signal',
+  'con un segnale immediato': 'with an immediate signal',
+  // figures/contagion/nearness.mjs
+  'Due reti con lo stesso numero di collegamenti: fra macchine vicine il contagio avanza come una macchia, fra macchine sparse raggiunge ogni parte in pochi giorni':
+    'Two networks with the same number of links: among neighbouring machines the contagion advances like a stain, among scattered ones it reaches every part in a few days',
+  'fra macchine vicine': 'among neighbouring machines',
+  'fra macchine sparse': 'among scattered machines',
+  'Quattrocento macchine e lo stesso numero di collegamenti. In entrambe le reti una sola macchina porta la scheda.':
+    'Four hundred machines and the same number of links. In both networks only one machine carries the card.',
+  'Al sesto giorno le macchine raggiunte sono {0} a sinistra e {1} a destra.':
+    'On the sixth day the machines reached are {0} on the left and {1} on the right.',
+  'Al dodicesimo sono {0} e {1}. A sinistra le copie nuove nascono soltanto sul bordo della macchia, a destra quasi ovunque.':
+    'On the twelfth they are {0} and {1}. On the left new copies are made only at the edge of the stain, on the right almost everywhere.',
+  'Al diciottesimo sono {0} e {1}. Il ritmo di ogni singolo passaggio è rimasto lo stesso nelle due reti.':
+    'On the eighteenth they are {0} and {1}. The rate of every single passage has stayed the same in the two networks.',
+  'giorno {0}, macchine colpite: {1}': 'day {0}, machines struck: {1}',
+  // figures/contagion/ship.mjs
+  'Il ponte dell’Anfitrite con quaranta macchine collegate fra loro: alcune portano una copia della scheda, altre sono state ripulite, le altre non sono mai state raggiunte':
+    'The deck of the Amphitrite with forty machines linked with one another: some carry a copy of the card, others have been cleaned, the rest have never been reached',
+  'mai raggiunta': 'never reached',
+  'scoperta e ripulita': 'found and cleaned',
+  'porta una copia': 'carries a copy',
+  // figures/contagion/signal.mjs
+  'Undici macchine, sei delle quali portano la scheda: scoperta la prima, l’allarme passa alle vicine e si ferma dove la scheda non c’è':
+    'Eleven machines, six of which carry the card: once the first is found out, the alarm passes to its neighbours and stops where the card is absent',
+  'porta la scheda': 'carries the card',
+  'ripulita: fa controllare le vicine': 'cleaned: has its neighbours checked',
+  'controllata: la scheda non c’è': 'checked: the card is absent',
+  'La scheda è entrata dalla macchina a sinistra ed è passata a cinque altre. Nessuno se n’è ancora accorto.':
+    'The card came in through the machine on the left and has passed to five others. Nobody has noticed yet.',
+  'Una delle sei viene scoperta e ripulita. Senza segnale tutto finirebbe qui, e le altre cinque continuerebbero a produrre copie.':
+    'One of the six is found out and cleaned. Without a signal everything would end here, and the other five would go on making copies.',
+  'La scoperta fa controllare le tre macchine con le quali c’è stato uno scambio. Tutte e tre portano la scheda, e vengono ripulite.':
+    'The discovery has the three machines with which there was an exchange checked. All three carry the card, and are cleaned.',
+  'Ciascuna fa controllare a sua volta le proprie vicine. In una la scheda viene trovata, nelle altre no, e da queste ultime l’allarme non prosegue.':
+    'Each of them has its own neighbours checked in turn. In one the card is found, in the others it is absent, and from these the alarm goes no further.',
+  'L’ultima macchina colpita viene raggiunta lungo la stessa strada percorsa dalla scheda.':
+    'The last machine struck is reached along the same road that the card took.',
+  'L’ultimo controllo incontra una macchina intatta, e l’allarme si spegne. Ha potuto propagarsi soltanto dove trovava la scheda.':
+    'The last check meets an untouched machine, and the alarm goes out. It could spread only where it found the card.',
+  // figures/contagion/size.mjs
+  'La quota di macchine colpite in tutto, nulla fino a R uguale a uno e poi rapidamente crescente; le simulazioni cadono vicino alla curva':
+    'The share of machines struck in all, zero up to R equal to one and then growing rapidly; the simulations fall close to the curve',
+  'quota colpita alla fine': 'share struck at the end',
+  soglia: 'threshold',
+  'equazione di Kermack e McKendrick': 'equation of Kermack and McKendrick',
+  'media delle simulazioni in cui il contagio ha attecchito':
+    'mean of the simulations in which the contagion took hold',
   // figures/engine/player.mjs
   Indietro: 'Back',
   Passo: 'Step',
@@ -286,6 +405,7 @@ export default {
   'Calcolo in corso.': 'Computing.',
   // machine/machine.mjs
   Stringhe: 'Strings',
+  Rete: 'Network',
   Tempo: 'Time',
   Fasi: 'Phases',
   Anello: 'Loop',
@@ -300,6 +420,13 @@ export default {
   'Al variare di': 'As this changes:',
   'Medie di {0} campioni': 'Means of {0} samples',
   'Valori mostrati': 'Values shown',
+  // machine/map.mjs
+  'Macchine colpite, giorno per giorno': 'Machines struck, day by day',
+  'mai colpita': 'never struck',
+  colpita: 'struck',
+  protetta: 'protected',
+  'Nessuna rete è ancora stata costruita.': 'No network has been built yet.',
+  giorno: 'day',
   // machine/phase.mjs
   'Velocità di {0} in funzione del suo valore': 'Rate of {0} as a function of its value',
   'Equilibri: {0}. Il cerchio pieno è stabile, quello vuoto instabile.':
@@ -339,12 +466,17 @@ export default {
   'almeno {0} bit uguali in qualunque posizione': 'at least {0} equal bits in any position',
   'Il confronto di {0} rilevatori con {1} stringhe richiede {2}: ne sono riconosciute {3}, cioè {4}.':
     'The comparison of {0} detectors with {1} strings requires {2}: {3} are recognised, that is {4}.',
+  '{0} è una rete di {1} macchine con {2} collegamenti, in media {3} per macchina.':
+    '{0} is a network of {1} machines with {2} links, {3} for each machine on average.',
+  ' Le macchine protette sono {0}.': ' The machines protected are {0}.',
+  '{0} è il corso della scheda: le macchine colpite sono state {1} su {2}, e l’ultima è stata ripulita dopo {3} giorni.':
+    '{0} is the course of the card: {1} machines out of {2} were struck, and the last one was cleaned after {3} days.',
+  '{0} vale {1}.': '{0} is {1}.',
   'Il programma è letto e nessuna istruzione è ancora stata eseguita.':
     'The program has been read and no instruction has been carried out yet.',
   '{0} passa da {1} a {2}': '{0} goes from {1} to {2}',
   'Fra t = {0} e t = {1} ': 'Between t = {0} and t = {1} ',
   '{0} ha inizio dal valore {1}.': '{0} begins from the value {1}.',
-  '{0} vale {1}.': '{0} is {1}.',
   'Valore mostrato, «{0}»: {1}.': 'Value shown, “{0}”: {1}.',
   // machine/strip.mjs
   tempo: 'time',
@@ -381,9 +513,12 @@ export default {
   'Manca la durata.': 'The duration is missing.',
   'Si scrive, per esempio, run 40;': 'Write, for example, run 40;',
   'Il programma è vuoto.': 'The program is empty.',
+  // system/demands.mjs
+  '{0} deve essere un numero intero fra {1} e {2}.': '{0} must be a whole number between {1} and {2}.',
+  '{0} deve essere compreso fra {1} e {2}.': '{0} must be between {1} and {2}.',
   // system/expressions.mjs
-  'L’operazione richiede numeri, e riceve un insieme di stringhe.':
-    'The operation requires numbers, and receives a set of strings.',
+  'L’operazione richiede numeri, e riceve un insieme, una rete o un contagio.':
+    'The operation needs numbers, and receives a set, a network or an outbreak.',
   'Il programma è troppo lungo.': 'The program is too long.',
   'Qui è atteso «{0}».': '“{0}” is expected here.',
   'Il numero è troppo grande.': 'The number is too large.',
@@ -395,7 +530,54 @@ export default {
   'Qui è attesa una stringa fra virgolette.': 'A string between quotation marks is expected here.',
   'La funzione {0} si usa così: {1}': 'The function {0} is used like this: {1}',
   // system/functions.mjs
-  '{0} deve essere un numero intero fra {1} e {2}.': '{0} must be a whole number between {1} and {2}.',
+  esponenziale: 'exponential',
+  'logaritmo naturale': 'natural logarithm',
+  'radice quadrata': 'square root',
+  'valore assoluto': 'absolute value',
+  seno: 'sine',
+  coseno: 'cosine',
+  'il minore di due numeri': 'the lesser of two numbers',
+  'il maggiore di due numeri': 'the greater of two numbers',
+  // system/network-functions.mjs
+  'Il numero di macchine': 'The number of machines',
+  'Il numero di macchine colpite all’inizio': 'The number of machines struck at the beginning',
+  'Il ritmo del contagio': 'The rate of contagion',
+  'Il ritmo dell’allarme': 'The rate of the alarm',
+  'Il ritmo della scoperta': 'The rate of discovery',
+  'La quota di macchine protette': 'The share of machines protected',
+  'una rete di n macchine disposte in righe, ciascuna collegata alle vicine':
+    'a network of n machines in rows, each linked with those beside it',
+  'una rete di n macchine con collegamenti casuali, k per macchina in media':
+    'a network of n machines with random links, k for each machine on average',
+  'Il numero di collegamenti': 'The number of links',
+  'una rete cresciuta una macchina alla volta: ogni nuova ne sceglie m, di preferenza fra le più collegate':
+    'a network that has grown one machine at a time: each new one chooses m others, by preference among the most linked',
+  'la rete G, dove ogni collegamento viene spostato a caso con probabilità p':
+    'the network G, where each link is moved at random with probability p',
+  'La probabilità': 'The probability',
+  'La rete ha troppi collegamenti per spostarne altri.':
+    'The network has too many links to move any more of them.',
+  'la rete G, dove una quota di macchine scelte a caso non può più essere colpita':
+    'the network G, where a share of the machines, chosen at random, can no longer be struck',
+  'come protect, cominciando dalle macchine con più collegamenti':
+    'like protect, beginning with the machines that have more links',
+  'il corso di una scheda che parte da m macchine di G, passa lungo ogni collegamento al ritmo b e viene scoperta al ritmo d':
+    'the course of a card that starts from m machines of G, passes along each link at the rate b and is found out at the rate d',
+  'come outbreak; in più, ogni macchina ripulita fa controllare quelle a cui è collegata, al ritmo s':
+    'like outbreak; in addition, each machine that is cleaned has those linked with it checked, at the rate s',
+  'quota delle macchine colpite nel corso del contagio E, comprese le prime':
+    'share of the machines struck in the course of the outbreak E, including the first ones',
+  'quota più alta di macchine colpite nello stesso momento':
+    'highest share of machines struck at the same moment',
+  'il giorno in cui l’ultima macchina viene ripulita': 'the day on which the last machine is cleaned',
+  'numero medio di collegamenti di una macchina': 'mean number of links of a machine',
+  'numero medio di altri collegamenti di una macchina raggiunta lungo un collegamento, contando zero quelle protette':
+    'mean number of other links of a machine reached along a link, counting zero for those that are protected',
+  // system/run.mjs
+  'Il calcolo di «{0}» non dà un numero finito.': 'The calculation of “{0}” does not give a finite number.',
+  'Uno stato è un numero.': 'A state is a number.',
+  'Lo stato «{0}» cresce oltre ogni limite.': 'The state “{0}” grows beyond every limit.',
+  // system/string-functions.mjs
   'Le due popolazioni hanno stringhe di lunghezza diversa: {0} e {1} bit.':
     'The two populations have strings of different length: {0} and {1} bits.',
   'n stringhe casuali diverse, di L bit ciascuna': 'n different random strings, of L bits each',
@@ -431,18 +613,6 @@ export default {
   'un insieme di stringhe scritte per esteso': 'a set of strings written in full',
   'Le stringhe devono avere la stessa lunghezza, da 2 a 32 cifre 0 o 1.':
     'The strings must have the same length, from 2 to 32 digits 0 or 1.',
-  esponenziale: 'exponential',
-  'logaritmo naturale': 'natural logarithm',
-  'radice quadrata': 'square root',
-  'valore assoluto': 'absolute value',
-  seno: 'sine',
-  coseno: 'cosine',
-  'il minore di due numeri': 'the lesser of two numbers',
-  'il maggiore di due numeri': 'the greater of two numbers',
-  // system/run.mjs
-  'Il calcolo di «{0}» non dà un numero finito.': 'The calculation of “{0}” does not give a finite number.',
-  'Uno stato è un numero.': 'A state is a number.',
-  'Lo stato «{0}» cresce oltre ogni limite.': 'The state “{0}” grows beyond every limit.',
   // system/words.mjs
   'Il carattere «{0}» non fa parte del linguaggio.': 'The character “{0}” is not part of the language.',
 };

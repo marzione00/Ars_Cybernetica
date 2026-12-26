@@ -58,8 +58,11 @@ def chapter(page, base):
             expect(bench.locator('.status')).to_contain_text('Passo 1 di')
             while bench.get_by_role('button', name='Passo', exact=True).count():
                 bench.get_by_role('button', name='Passo', exact=True).click()
-            bench.get_by_role('button', name='30 ripetizioni').click()
-            expect(bench.locator('.results caption')).to_have_text('Medie di 30 campioni')
+            # Only a program that draws random numbers can be repeated.
+            many = bench.get_by_role('button', name='30 ripetizioni')
+            if many.is_visible():
+                many.click()
+                expect(bench.locator('.results caption')).to_have_text('Medie di 30 campioni', timeout=20000)
             assert not BROKEN.search(bench.inner_text()), i
         report(f'{path}: {i + 1} banchi, con cursori, viste, curva, passi e ripetizioni')
 

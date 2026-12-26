@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-LhTjvNo4l7qoABNPAMLRi/Yz7RuYPRvGO9/MlAUab0k='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-uCbCJtXj0wWJLjgTTFUn2HwKBwwf6AAHjAI3xwKTvc0='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="author" content="Marzio De Corato">
@@ -22,11 +22,11 @@
   <link rel="stylesheet" href="../assets/common/theme.css" integrity="sha384-7RfAMK0QHiBDIIM1Oo1tQfHYhpPi654R1vUYWkT+d7bn5LbEXegkKTh37IU3u+cQ">
   <link rel="stylesheet" href="../assets/common/signature.css" integrity="sha384-eVQW0a0PpURYClAVqfo2vnTJ4Rohkxx1jbZPCjYKDqIjv5nzrV06/ueYa268gQHT">
   <link rel="stylesheet" href="../assets/book/prose.css" integrity="sha384-wdYDIbTFwif+zt4L/bjXtIC1skwlqiVMZAWzOKdlYFlZCrpsYCllC8qMX2IsJHvt">
-  <link rel="stylesheet" href="../assets/machine/machine.css" integrity="sha384-ZdX6pPwM3mAu+KpavJZ0KfLMqlwbKVsZU17YgP5Q8gZuWTv/JCm7r3c0IMaMiz1R">
+  <link rel="stylesheet" href="../assets/machine/machine.css" integrity="sha384-v32OGM1Az3JSfshbNwXaqb8RjD2xCOhE5d5DFyZ51v1l/8a/nMgbbi2SFP/ayATE">
   <link rel="stylesheet" href="../assets/lab/lab.css" integrity="sha384-dKlzK1RDHP9KbuGNvAigstEjUuSUTcfjrhJjJLWJTZhyC74qqHy5CZqoXOsFtX3C">
   <script type="importmap">{
  "integrity": {
-  "../assets/book/chapters.mjs": "sha384-pbk+d3BecVLHJC5wv9/DNQNVMVhAo69Ca9d85q19SupZEWcnV9g5jAWMO+HIrk9F",
+  "../assets/book/chapters.mjs": "sha384-eYQiAf7/izhcaVGH+PmyOaV2pW8qOEAHnCYbNm6jREGolOTXxCziWJGulybjUP7P",
   "../assets/book/check.mjs": "sha384-3Qtx6HjF8cmXlmcx2l46u5EcZAAY/BhTtfymW/Cv0LskBv7f6paTvR1Yq5WrQR7E",
   "../assets/book/colours.mjs": "sha384-0K7qt5+N4Bjx53FKyrDnQjGodOUeqvrDooivLq3g8Kx/C7pRlwcAlsF54J8Orcif",
   "../assets/book/notes.mjs": "sha384-oYww5grRhwp0ZOtIZrMle8tGVV6X4f0MKehkTE7e2LjVVvZrcOv0SNDkHOr7oFZU",
@@ -40,6 +40,7 @@
   "../assets/common/numbers.mjs": "sha384-/64gzXKNTfJGLgbZ6CEYHxAvMZjLgGuzu4Z11F2auITzcyFXi+Xd6HkpHlADGbyL",
   "../assets/common/offline.mjs": "sha384-2FSn7kQWOO2dgo/LyJ9A96BNdqjwO/uQ1C9Y5Gac1DOUHggVwalQHmQQZAzCya9M",
   "../assets/common/theme-button.mjs": "sha384-0OsJ5kkPmP+0LMUSM84gF9ajMRTSDzi0h4R6TgMiy/txtZwVPSDWzM1cAVS1PngX",
+  "../assets/figures/engine/net.mjs": "sha384-v8H1m+fR/lVTEZZmBpeZ+uuiS1DXSs/Km2F8ms29/rezUmEUDaY+FSnwt3fSQ4qc",
   "../assets/figures/engine/space.mjs": "sha384-sh21tSEw51FjCV6GjdRiXxin+Q4kY9gs+ieDHH2Rpp7oyXhw0cY517IBaORyXq7G",
   "../assets/lab/editor.mjs": "sha384-56t9Bp0aUqP/eMqIfauWegkq3tAXfp4Ou+ad4zjxHgbsXjb7MGSI7eQRD0gfUHXq",
   "../assets/lab/guide.mjs": "sha384-X4mcU2qHu5rFAtGwDBEvB3hvLkwKWOAv1ABjcIOrGg0go00cjfkusFuLZGkbpG04",
@@ -47,25 +48,32 @@
   "../assets/lab/sharing.mjs": "sha384-UCDLswm83303JoX1VmLjdfgnzUE/8yMkinTrh4yEAcNuFi8Rov9kMG2iox7p+FWP",
   "../assets/lab/shelf.mjs": "sha384-Xdkkm8BylKVstnm1ZIRN4631ewKRKqBjBL1hEHSz8moDbMw5k0MGYu5IOsaxi95q",
   "../assets/machine/axes.mjs": "sha384-YlntEtvYRTWC9vxrvFwX9InxnXfN2/vi8WlJde4PKIqCtvqh6gwamC8xD2SAFAxY",
-  "../assets/machine/controls.mjs": "sha384-m6cFQpn//dHMPk9fklRlXCNyCaUMkpxSMKnV5VuikqB/+ottuTRLk0Uh//4EYMIH",
+  "../assets/machine/controls.mjs": "sha384-UNGHh3ibAEuHbPyA7n8lu8DtfV9tKjHTndXCeAtKbrnS56p6dQl3iOnUh8VpFoqL",
   "../assets/machine/curve.mjs": "sha384-SpE09SlEonWAZPqOiIbs+r8Yl62x4TJrZaZr6GFyXTMHAMQXorHp6mMpvKnd/DNf",
-  "../assets/machine/machine.mjs": "sha384-zk0gstsOQL7Tl7m7mRWBhsbSUp404fCUt5gHjPC4iJpkj15xcxSCEcABE1m58k5x",
-  "../assets/machine/phase.mjs": "sha384-hz5sIb3XPx9Kf+j2RZibDCX/CNqHkpcg2vLRN7IxO/bEaAZB4YZk+FKjGt+MHap1",
-  "../assets/machine/repertoire.mjs": "sha384-NBkoE4h7ZN6nHvoqTt+REdnFg2T4rMDhlFvqrelm0DOghm9RbSNvc7Xi7xSaqWhA",
+  "../assets/machine/machine.mjs": "sha384-93AkQFZ3CaJiIBQa3v1cnVnid4Ou91wJtr2j1+TwL0xz4+aUkAO+99OUp7FDEWLG",
+  "../assets/machine/map.mjs": "sha384-d8SwRp1Eek9OKFyEjxjRUq0C4x6tmkXRyOFtVxi/j2hrwhxB/SRIzlMReCtrO6/z",
+  "../assets/machine/phase.mjs": "sha384-3AF51AxAqIzQnJ6bZa1bEnYesQkB6zTlafW6eX86f2JZafsC/ujVAq3z7Bbw/KMh",
+  "../assets/machine/repertoire.mjs": "sha384-A/jZLvM/jLlxYjAjxZZTYr3n+d/NgT/de2Vd+f6ptddppqrOfwB61LfWPUPTDHq8",
   "../assets/machine/results.mjs": "sha384-VN1hetHcbLjMUa1kzcbwlx7bTlvug2/a1ccZ0UDcX2tw3FJd9hQHBPxvKcgyP2UY",
   "../assets/machine/ring.mjs": "sha384-SgTo0JFQ1CjVPxFfguxm0J8h0qN8RNepmweyY/LUcP+HgfThk8ZKWzXNUxIi/a9E",
   "../assets/machine/steps.mjs": "sha384-a3T+tguHKY+H0q2aZoAcSahw1AqscBl/QEbOGqXmVrPBejkV9cC59CmVVMtkj+fP",
-  "../assets/machine/story.mjs": "sha384-DaeaEq0kUijXuM+JwLIHe+oRnjQblGsYX7zLpYe/G6VRpplLtZeT0HOaYB6H2jRe",
+  "../assets/machine/story.mjs": "sha384-hxyLH3bzk59B5PukzAjRggBkLxr0wSizsGk2esRNYHQU6/y01c0TrMwKNwRHCCyz",
   "../assets/machine/strip.mjs": "sha384-MxM+tgAe6lzWgZokirJSPNyoVU9a0skBC0PE7tZ/25I1JflA9nMEIlgbQiG2HP6e",
   "../assets/machine/time.mjs": "sha384-t+ZX+suCfpcN7QSGddoc0TZmj9Ziezf1G908QH/RGpAVIDWF25L0QJwY9cvVyJFO",
-  "../assets/system/budget.mjs": "sha384-AEkTrvqAr5mRFcx/TxvjOj/V1T4FkFBK6NBdgyycwtbew0uKUzMf7jm5xJWCV9vw",
+  "../assets/system/budget.mjs": "sha384-IzYdwGJIvLMGs+/awMn1Pj/+wVeFpO5Rhiay5E7VU8B3w9/gHh9ZLFuyOxt0SEWv",
   "../assets/system/compile.mjs": "sha384-uXWDB7sYMmq3dQMirvMEL3zcEy8MaVqfQ4dw3LkgQJcP+RdGFCxf2juEiThdch+n",
-  "../assets/system/expressions.mjs": "sha384-z4ZBwYWD70foNGpbvB8DHLADbxfe6NFP27hebTtNtQU0ZZm4gycGQnTX1EGrVnYq",
-  "../assets/system/functions.mjs": "sha384-Vii7wSslUqzccUzaDoWTgV1/b9Tv0iN1g+f6Ie9rZI6KbotrhbUotZ5TAzm0ziw6",
+  "../assets/system/demands.mjs": "sha384-ZuvZ9lEkAhmFZrbnrl/iuS+tzML1yP8SHtdTmjboac3vngCRBq0MigOx7N3NGia0",
+  "../assets/system/expressions.mjs": "sha384-xuYPzzhCNIghgOyHmKW1rKDFpSwpGIQtX/+/G7JdeV8kpwGu9uAC4V0i30ZTRZcs",
+  "../assets/system/functions.mjs": "sha384-VkvmnrzP/XS/BrKjqP+LjckWX189C0hGHZ77+Kygugktan/NmyiWN5oUdGrKPw9J",
   "../assets/system/loop.mjs": "sha384-6Kn5BEtNjn2PuZ3gsxo1L4DmGRBHu7GCAEjLCxwBktOi/5ncDnL3pK+U229wVOe2",
-  "../assets/system/random.mjs": "sha384-CiQQLA+y4XqUDd9abn5S46KIGnyQIRrrZUy8gLGPgryHh5bWbh3a0YfTMLaGU4pG",
-  "../assets/system/run.mjs": "sha384-q9d6jgziMLASbD/qeY0EeaY8kN8vKGENDgLFO+TlI7C+4HIgzkYODlhrdZ7cgASm",
+  "../assets/system/network-functions.mjs": "sha384-zRkEq7qxRczGU85XEAx/+PVGMjZjb6aN/WZ3E4mX7r0j57Io6hSSJt7CHambqPWV",
+  "../assets/system/network.mjs": "sha384-npRnSd8fxW1jFEymKgZ2ovSbS+uZmkmsF8ihzzEydNRgeXz/fFXmtWCxNvtFXUFE",
+  "../assets/system/outbreak.mjs": "sha384-sMCh74E1JMBqxzYc55nljWderdyVnEKryMpNT/zU1Qutb/lIf8UthZ3MkyevHjv5",
+  "../assets/system/random.mjs": "sha384-YUrNUgVTTv1ZvGsFFX5LwoV9oWAwPVb1t/iL2MiH5OE0fqM6VhqgK1FMD76nvKKm",
+  "../assets/system/run.mjs": "sha384-OG5Ey3+JT9lqPsooyA3s3scBDYt4Bxu2o58Ub32H3MfV2HeOZN78o9r7eT16K/vW",
+  "../assets/system/string-functions.mjs": "sha384-1vbde1CHMIwbV6CfHWKBYfCznl/HUwHsnvrYq54+kr+04f86IxwDWJmrN0oIcRnD",
   "../assets/system/strings.mjs": "sha384-aWtddLH4UfBvpIRlo9Dj435ZmJkTyUuDydSrf328Lm8eU7rf/VtMX30jWx3SNIJF",
+  "../assets/system/values.mjs": "sha384-PGF4cbU0x/fHuIVkN6yznYulzH26qDIiDlpawzJEN25ZkXHxppMFMuNM5j4l45y7",
   "../assets/system/words.mjs": "sha384-PWcmfZoB/CGww7KvOaH+38DPlnC/FQH3O8IcmNJAh+Ny+owjJ1aC70W8UcTLF3xl"
  }
 }</script>
@@ -91,7 +99,7 @@
           <p>Immunity</p>
           <ul>
             <li><a href="../en/proprio/"><span>4</span> Self and nonself</a></li>
-            <li><span>5</span> The threshold of contagion</li>
+            <li><a href="../en/contagio/"><span>5</span> The threshold of contagion</a></li>
             <li><span>6</span> An immunity that is built</li>
             <li><span>7</span> The defence that wounds</li>
             <li><span>8</span> Running to stay in place</li>
@@ -127,7 +135,7 @@
           </optgroup>
           <optgroup label="Immunity">
             <option value="4">4 · Self and nonself</option>
-            <option value="5" disabled>5 · The threshold of contagion</option>
+            <option value="5">5 · The threshold of contagion</option>
             <option value="6" disabled>6 · An immunity that is built</option>
             <option value="7" disabled>7 · The defence that wounds</option>
             <option value="8" disabled>8 · Running to stay in place</option>

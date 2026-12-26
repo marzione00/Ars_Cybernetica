@@ -58,6 +58,7 @@ export const CHAPTERS = [
   {
     number: 5,
     path: 'contagio',
+    ready: true,
     part: 1,
     symbol: 'contagio',
     title: [it`La soglia`, it`del contagio`],

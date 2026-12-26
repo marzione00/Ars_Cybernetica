@@ -12,6 +12,17 @@ const FIGURES = {
   finestra: () => import('./immunity/window.mjs'),
   pericolo: () => import('./immunity/danger.mjs'),
   contraddizione: () => import('./immunity/contradiction.mjs'),
+  // The threshold of contagion
+  ponti: () => import('./contagion/ship.mjs'),
+  stima: () => import('./contagion/estimate.mjs'),
+  discendenza: () => import('./contagion/descent.mjs'),
+  bilancio: () => import('./contagion/balance.mjs'),
+  esaurimento: () => import('./contagion/exhaustion.mjs'),
+  grandezza: () => import('./contagion/size.mjs'),
+  vicinanza: () => import('./contagion/nearness.mjs'),
+  depositi: () => import('./contagion/depots.mjs'),
+  segnale: () => import('./contagion/signal.mjs'),
+  incidente: () => import('./contagion/incident.mjs'),
 };
 export const NAMES = Object.keys(FIGURES);
 

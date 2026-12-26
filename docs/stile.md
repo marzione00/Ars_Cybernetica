@@ -53,7 +53,7 @@ Il testo sempre visibile si regge da solo e contiene le cautele che cambiano il 
 
 ## Numeri
 
-Un numero calcolato si scrive soltanto dopo averlo ottenuto dal programma, ed entra nelle prove di `tests/unit/chapters.test.mjs`. Quando proviene da un campione si riportano anche la media di trenta campioni e i valori estremi. Un numero preso da una fonte porta con sé la fonte, e viene ricalcolato quando è possibile.
+Un numero calcolato si scrive soltanto dopo averlo ottenuto dal programma, ed entra nella prova del capitolo, per esempio `tests/unit/chapter-05.test.mjs`. Quando proviene da un campione si riportano anche la media di trenta campioni e i valori estremi. Un numero preso da una fonte porta con sé la fonte, e viene ricalcolato quando è possibile.
 
 ## Notazione
 

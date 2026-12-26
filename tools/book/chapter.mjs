@@ -8,6 +8,7 @@ import { program } from '../../site/assets/book/program.mjs';
 import { blocksOf, readChapter } from '../../site/assets/book/read.mjs';
 import { drawn } from '../../site/assets/figures/index.mjs';
 import { grid, reasons } from '../../site/assets/machine/repertoire.mjs';
+import { chart, states } from '../../site/assets/machine/map.mjs';
 import { legend, curves } from '../../site/assets/machine/time.mjs';
 import { table } from '../../site/assets/machine/results.mjs';
 import { compile } from '../../site/assets/system/compile.mjs';
@@ -50,12 +51,25 @@ function stringsOf(test) {
   };
   return el('div', { class: 'repertoire' }, grid(strings, { most: 12, about }));
 }
+/** The last network of a program, at the end of what happened there. */
+function mapOf({ drawn: list }) {
+  const { value } = list.at(-1);
+  const [network, outbreak] = value.network ? [value.network, value] : [value, null];
+  const { node, at } = chart(network, outbreak);
+  if (outbreak) at(outbreak.end);
+  return el('figure', { class: 'chart' }, node, outbreak && states(network));
+}
+/** The drawing that says most about a result. */
+function pictureOf(result, duration) {
+  const [test] = result.tests;
+  if (result.names.length) return courseOf(result, duration);
+  if (result.drawn.length) return mapOf(result);
+  return test ? stringsOf(test) : '';
+}
 /** What a program gives, for who reads without running it. */
 function outcome(text) {
   const system = compile(text);
   const result = run(system);
-  const [test] = result.tests;
-  const picture = result.names.length ? courseOf(result, system.duration) : test ? stringsOf(test) : '';
   const rows = result.shown.map(({ label, value, item }) => ({
     label,
     share: item.share,
@@ -63,7 +77,7 @@ function outcome(text) {
     least: value,
     most: value,
   }));
-  return `${picture}${table(rows, both('Valori mostrati', 'Values shown'))}`;
+  return `${pictureOf(result, system.duration)}${table(rows, both('Valori mostrati', 'Values shown'))}`;
 }
 const PARTS_IN_ROMAN = ['I', 'II', 'III', 'IV'];
 

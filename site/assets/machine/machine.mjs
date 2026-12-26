@@ -3,9 +3,11 @@
 import { button, el, still, tabs } from '../common/dom.mjs';
 import { it } from '../common/i18n.mjs';
 import { compile } from '../system/compile.mjs';
-import { Strings } from '../system/functions.mjs';
+import { smooth } from '../figures/engine/space.mjs';
+import { Strings } from '../system/values.mjs';
 import { run, summary } from '../system/run.mjs';
 import { curve } from './curve.mjs';
+import { isNetwork, map } from './map.mjs';
 import { phase } from './phase.mjs';
 import { repertoire } from './repertoire.mjs';
 import { table } from './results.mjs';
@@ -17,12 +19,13 @@ import { time } from './time.mjs';
 
 const VIEWS = {
   strings: { name: it`Stringhe`, draw: repertoire },
+  map: { name: it`Rete`, draw: map },
   time: { name: it`Tempo`, draw: time },
   phase: { name: it`Fasi`, draw: phase },
   loop: { name: it`Anello`, draw: ring },
   curve: { name: it`Curva`, draw: null },
 };
-const MOVE = 700; // milliseconds of one movement
+const MOVE = 700; // milliseconds of one movement, when the view does not say otherwise
 const REST = 1700; // pause between two steps, to read the sentence
 const TIMES = 30; // samples of a repetition
 let made = 0;
@@ -86,6 +89,7 @@ export class Machine {
     const params = program.items.some(item => item.kind === 'param');
     const useful = {
       strings: sets,
+      map: result.drawn.length > 0 || [...result.values.values()].some(isNetwork),
       time: moving,
       phase: moving,
       loop: moving,
@@ -203,8 +207,7 @@ export class Machine {
         return;
       }
       this.at++;
-      this.show(true);
-      this.timer = setTimeout(next, MOVE + REST);
+      this.timer = setTimeout(next, this.show(true) + REST);
     };
     this.show(false);
     this.timer = setTimeout(next, 600);
@@ -226,7 +229,7 @@ export class Machine {
     this.next.textContent = this.at >= this.steps.length ? it`Dal primo passo` : it`Passo`;
     this.seeds.textContent = this.program ? it`Campione ${this.seed}` : '';
   }
-  /** Draws the current step; «moving» shows the passage from the state before it. */
+  /** Draws the current step; «moving» shows the passage from the state before it. Gives the time that it takes. */
   show(moving) {
     cancelAnimationFrame(this.frame);
     this.stop();
@@ -239,26 +242,30 @@ export class Machine {
     this.results();
     if (!this.view) {
       this.panel.replaceChildren();
-      return;
+      return 0;
     }
     if (this.view === 'curve') {
       this.drawCurve();
-      return;
+      return 0;
     }
-    const { node, update } = VIEWS[this.view].draw(step, this);
+    const { node, update, lasts } = VIEWS[this.view].draw(step, this);
     this.panel.replaceChildren(node);
     if (!moving || still()) {
       update(1);
-      return;
+      return 0;
     }
+    // A film goes on at the same pace; a movement starts and stops gently.
+    const pace = lasts ? share => share : smooth;
+    const time = lasts || MOVE;
     const from = performance.now();
     const go = now => {
-      const share = Math.min(1, Math.max(0, (now - from) / MOVE));
-      update(share * share * (3 - 2 * share));
+      const share = Math.min(1, Math.max(0, (now - from) / time));
+      update(pace(share));
       if (share < 1) this.frame = requestAnimationFrame(go);
     };
     update(0);
     this.frame = requestAnimationFrame(go);
+    return time;
   }
   drawCurve() {
     const names = this.program.items.filter(item => item.kind === 'param').map(({ name }) => name);

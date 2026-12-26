@@ -27,6 +27,18 @@ Nelle mappe la parola «modulo» indica un capitolo di questo libro, con la stes
 
 Per Pauling, Jerne, Burnet, Billingham, Perelson e Oster, Matzinger il capitolo riporta il dato bibliografico; il contenuto è esposto secondo Edelman, Kauffman e Floreano e Mattiussi. Un controllo sugli originali è ancora da fare.
 
+## Fonti consultate per il capitolo 5
+
+| Fonte | Che cosa se ne trae |
+|---|---|
+| [Eichin e Rochlis, 1989](https://www.dcs.ed.ac.uk/home/rah/Resources/Security/microscope.pdf) | 60.000 nodi, 2.000 macchine al MIT, il 10% indovinato, il controllo saltato una volta su sette, i ritardi della posta |
+| [Kermack e McKendrick, 1927](https://math.unm.edu/~sulsky/mathcamp/KermackMcKendrick1927.pdf) | domanda sulla fine di un’epidemia, densità critica, riduzione al di sotto della soglia (pp. 701, 713-714, 721) |
+| [White, Kephart e Chess, 1995](https://hed0x.github.io/vdat-2000.2-html/html/epvirpr2.htm) | misure sulla popolazione osservata, simulazioni sopra e sotto la soglia, crescita quasi lineare con scambi locali |
+| [Kephart e altri, 1997](https://hed0x.github.io/vdat-2000.2-html/html/1197kep.htm) | analisi centrale in meno di cinque minuti, cura spedita anche alle macchine vicine |
+| [Pastor-Satorras e Vespignani, 2000](https://arxiv.org/pdf/cond-mat/0010317) | 814 virus fra il 1996 e il 2000, assenza di soglia nelle reti con nodi collegatissimi |
+
+Di Kephart e White, 1991 e 1993, sono stati consultati i riassunti e, per il segnale di arresto del 1991, la citazione in una pagina didattica di Stanford; il testo completo non era accessibile. Di Isaacs e Lindenmann, 1957, e di Barabási e Albert, 1999, si usa ciò che è riportato nei riassunti. Spafford, 1988, è indicato come lettura.
+
 ## Risultati rifatti
 
 | Risultato pubblicato | Valore nella fonte | Valore ottenuto qui |
@@ -36,4 +48,5 @@ Per Pauling, Jerne, Burnet, Billingham, Perelson e Oster, Matzinger il capitolo 
 | 46 rilevatori, $\ell = 32$, $r = 8$: affidabilità | 90,6% | 90,6% |
 | Candidati con $N_S = 128$ | 34.915 in teoria, 33.561 osservati | 33.572 con la probabilità esatta |
 | Coppie ignote nella traccia alterata | 4 su 18 | 4 su 18 |
+| Kermack e McKendrick, $R = 2$: quota colpita | 79,7% dalla formula | 79,8% su reti casuali di 400 macchine |
 | Equazione 6.5, soglia superiore con $\theta = 0{,}1$ | 3,025 | 3,026 |

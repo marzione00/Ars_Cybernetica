@@ -35,13 +35,13 @@ Le ultime due righe servono per le prove nel browser e per controllare il codice
 
 **Una pagina.** I modelli sono in `tools/book/`. Le pagine non contengono script né stili nel testo: la politica di sicurezza li rifiuta.
 
-**Una funzione del linguaggio.** Una voce di `FUNCTIONS` in `system/functions.mjs`, con ciò che riceve, un esempio e una frase. La guida e le prove la trovano da sole.
+**Una funzione del linguaggio.** Una voce in `system/string-functions.mjs` o in `system/network-functions.mjs`, con ciò che riceve, un esempio e una frase. La guida e le prove la trovano da sole.
 
 **Una vista.** Un file in `machine/` con una funzione che riceve il passo e la macchina e restituisce `{ node, update }`: `update(quota)` disegna il movimento, da 0 a 1. Va collegata in `VIEWS` di `machine/machine.mjs`.
 
 **Una figura.** Un file nella cartella della sua parte, in `figures/`, che esporta `figure()` e restituisce `{ scene, steps, show }`. `Scene` disegna in isometria, `Sheet` in piano. `show(k, t)` dispone la scena nel momento `k` mentre `t` va da 0 a 1 e dipende soltanto dai suoi argomenti. Una riga in `figures/index.mjs` le dà il nome. Una figura senza momenti restituisce soltanto `scene`.
 
-**Un capitolo.** La voce è già in `book/chapters.mjs`: si aggiungono i due manoscritti e `ready: true`. Pagine, menu, officina, impronte e prove lo trovano da soli; i numeri citati nella prosa vanno aggiunti a `tests/unit/chapters.test.mjs`.
+**Un capitolo.** La voce è già in `book/chapters.mjs`: si aggiungono i due manoscritti e `ready: true`. Pagine, menu, officina, impronte e prove lo trovano da soli; i numeri citati nella prosa vanno raccolti in una prova del capitolo, come `tests/unit/chapter-05.test.mjs`.
 
 ## Convenzioni
 
@@ -58,7 +58,9 @@ Le ultime due righe servono per le prove nel browser e per controllare il codice
 |---|---|
 | `unit/system` | il linguaggio e i calcoli, confrontati con i risultati pubblicati, con la teoria e con procedimenti più lenti |
 | `unit/robustness` | programmi ostili o composti a caso, numeri estremi, limiti di calcolo, testi casuali di Markdown |
-| `unit/chapters` | programmi, esercizi, numeri citati nella prosa, corrispondenza fra le due lingue, figure in ogni momento |
+| `unit/network` | reti e contagi, confrontati con la teoria |
+| `unit/chapter-04`, `unit/chapter-05` | i numeri citati nella prosa di ciascun capitolo |
+| `unit/chapters` | programmi, esercizi, corrispondenza fra le due lingue, figure in ogni momento |
 | `unit/notes` | un commento per ogni istruzione |
 | `unit/i18n`, `unit/pages`, `unit/modules` | traduzioni, politica delle pagine, collegamenti, dipendenze |
 | `browser/book` | un capitolo e l’officina usati come fa chi legge, anche sul telefono e senza JavaScript |

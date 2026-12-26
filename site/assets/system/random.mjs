@@ -14,5 +14,7 @@ export function generator(seed) {
     bits: next,
     /** A whole number from 0 up to n, excluded. */
     below: n => Math.floor((next() / 2 ** 32) * n),
+    /** A number from 0 up to 1, excluded. */
+    share: () => next() / 2 ** 32,
   };
 }

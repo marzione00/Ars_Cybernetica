@@ -94,7 +94,7 @@ function plane2(step, { program, result }) {
         (-v / (wide[1][1] - wide[1][0])) * (plane.bottom - plane.top),
       ];
       const size = Math.hypot(du, dv);
-      if (size > 1e-9)
+      if (size > 1e-9 && size < Infinity)
         arrows.push(
           `M${plane.x(x)} ${plane.y(y)}l${((du / size) * 13).toFixed(1)} ${((dv / size) * 13).toFixed(1)}`,
         );

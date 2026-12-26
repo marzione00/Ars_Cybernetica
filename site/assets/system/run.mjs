@@ -2,7 +2,6 @@
 import { it } from '../common/i18n.mjs';
 import { Budget, COST, WORK } from './budget.mjs';
 import { HIGHEST } from './expressions.mjs';
-import { Strings } from './functions.mjs';
 import { generator } from './random.mjs';
 import { ProgramError } from './words.mjs';
 
@@ -11,7 +10,7 @@ const FINE = 20; // steps of calculation between two of them
 const SLOPES = 4; // rates worked out in a step
 
 /** Where an expression is worked out when nothing is drawn or recorded: a point that a drawing looks at. */
-export const ASIDE = { random: null, tests: [], item: null, spend: () => {} };
+export const ASIDE = { random: null, tests: [], drawn: [], item: null, spend: () => {} };
 
 /** The rates of the states in a point: values holds the parameters, the constants and the states. */
 export function rates(program, values, place) {
@@ -20,7 +19,7 @@ export function rates(program, values, place) {
   return program.items.filter(item => item.kind === 'rate').map(item => item.expression.work(values, place));
 }
 const finite = (value, line, name) => {
-  if (value instanceof Strings || Number.isFinite(value)) return value;
+  if (typeof value === 'object' || Number.isFinite(value)) return value;
   throw new ProgramError(it`Il calcolo di «${name}» non dà un numero finito.`, line);
 };
 
@@ -31,21 +30,22 @@ const FIXED = {
     values.set(name, finite(expression.work(values, place), line, name)),
   state({ name, expression, line }, { values, place }) {
     const value = expression.work(values, place);
-    if (value instanceof Strings) throw new ProgramError(it`Uno stato è un numero.`, line);
+    if (typeof value === 'object') throw new ProgramError(it`Uno stato è un numero.`, line);
     values.set(name, finite(value, line, name));
   },
   show: (item, { values, place, shown }) => shown.set(item, amount(item, values, place)),
 };
 /**
  * Runs a program. «params» is a Map with other values for the parameters, «seed» gives other random numbers, «budget»
- * is the work allowed. The result is { values, names, tests, shown, frames }: values holds what does not change with
- * time, names the states, tests the comparisons between strings; a frame is { t, values } with the states and what
+ * is the work allowed. The result is { values, names, tests, drawn, shown, frames }: values holds what does not change
+ * with time, names the states, tests the comparisons between strings, drawn the networks and the outbreaks; a frame is { t, values } with the states and what
  * depends on them.
  */
 export function run(program, { params = new Map(), seed = program.seed, budget = new Budget() } = {}) {
   const place = {
     random: generator(seed),
     tests: [],
+    drawn: [],
     item: null,
     spend: (work, line) => budget.spend(work, line),
   };
@@ -65,14 +65,15 @@ export function run(program, { params = new Map(), seed = program.seed, budget =
     values,
     names,
     tests: place.tests,
+    drawn: place.drawn,
     shown: list.map(item => ({ label: item.label, value: shown.get(item), item })),
     frames,
   };
 }
-/** What is shown is a number: of a set, how many strings it has. */
+/** What is shown is a number: of a set, a network or an outbreak, its amount. */
 function amount(item, values, place) {
   const value = item.expression.work(values, place);
-  return value instanceof Strings ? value.items.length : finite(value, item.line, item.label);
+  return typeof value === 'object' ? value.amount : finite(value, item.line, item.label);
 }
 /** The fourth-order Runge–Kutta method, with a fixed step. */
 function course(program, start, names, place) {

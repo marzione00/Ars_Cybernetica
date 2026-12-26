@@ -1,9 +1,10 @@
 // The expressions of a program, from the words to functions that work them out. An expression is
 //   { names, random, sets, share, work(values, place) }
-// names: the values that it uses; random: whether it draws random numbers; sets: whether it works on sets of strings;
-// share: whether it is a part of a whole. work receives the values by name and the place of the execution: run.mjs.
+// names: the values that it uses; random: whether it draws random numbers; sets: whether it works on something else than
+// numbers; share: whether it is a part of a whole. work receives the values by name and the place of the execution: run.mjs.
 import { it } from '../common/i18n.mjs';
-import { FUNCTIONS, Strings } from './functions.mjs';
+import { FUNCTIONS } from './functions.mjs';
+import { letterOf } from './values.mjs';
 import { ProgramError, words } from './words.mjs';
 
 const MOST_WORDS = 4000;
@@ -12,8 +13,11 @@ export const HIGHEST = 1e12; // the greatest number that a program writes, and t
 
 /** The values, if all of them are numbers. */
 export const numbers = (values, line) => {
-  if (values.some(value => value instanceof Strings))
-    throw new ProgramError(it`L’operazione richiede numeri, e riceve un insieme di stringhe.`, line);
+  if (values.some(value => typeof value !== 'number'))
+    throw new ProgramError(
+      it`L’operazione richiede numeri, e riceve un insieme, una rete o un contagio.`,
+      line,
+    );
   return values;
 };
 // The operations with two terms, from the weakest to the strongest; the power is read by itself.
@@ -183,11 +187,11 @@ export class Expressions {
       names: new Set(given.flatMap(one => [...one.names])),
       random: chance || given.some(one => one.random),
       share,
-      sets: takes.includes('s') || given.some(one => one.sets),
+      sets: /[^n]/.test(takes) || given.some(one => one.sets),
       work: (values, place) => {
         const args = given.map(one => one.work(values, place));
         args.forEach((value, i) => {
-          if ((takes[i] === 's') !== value instanceof Strings)
+          if (takes[i] !== letterOf(value))
             throw new ProgramError(it`La funzione ${name} si usa così: ${example}`, line);
         });
         return work(args, { ...place, line });

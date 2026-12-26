@@ -18,6 +18,8 @@ Un nome si dichiara prima di usarlo e una volta sola. Un parametro con estremi e
 
 **Stringhe.** Un insieme di stringhe ha una lunghezza comune, da 2 a 32 bit. L’elenco delle funzioni, con un esempio per ciascuna, è nella guida dell’officina e in `site/assets/system/functions.mjs`. Il lavoro sulle stringhe non può comparire in una velocità né in un valore che cambia nel tempo: si calcola prima, con `let`.
 
+**Reti.** `grid`, `web` e `hubs` costruiscono una rete di macchine, `rewire`, `protect` e `protecthubs` la modificano. `outbreak` e `alarm` vi fanno correre una scheda e ne danno il corso, che `struck`, `peak` e `lasts` misurano. Una rete ha da 4 a 2.000 macchine.
+
 **Limiti.** 40.000 caratteri, 200 istruzioni, numeri fino a $10^{12}$, 10.000 stringhe per insieme, 400.000 candidati per una selezione. Il lavoro di un’esecuzione si misura in confronti fra stringhe e ne ammette 100 milioni; le altre operazioni hanno un costo proporzionato, scritto in `site/assets/system/budget.mjs`. Oltre, il programma si ferma con un messaggio.
 
 **Errori.** Ogni errore porta il numero della riga e, quando è possibile, un suggerimento.

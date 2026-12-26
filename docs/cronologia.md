@@ -1,5 +1,13 @@
 # Cronologia
 
+## 0.2.0
+
+26 dicembre 2026. Capitolo 5, «La soglia del contagio», in italiano e in inglese.
+
+- Dieci figure, cinque banchi di prova, quattro esercizi.
+- Reti di macchine nel linguaggio dell’officina, con la vista «Rete» e il corso di un contagio giorno per giorno.
+- Corretta la vista delle fasi, che poteva contenere frecce di lunghezza infinita.
+
 ## 0.1.0
 
 26 dicembre 2026. Prima versione, con il capitolo 4 come campione.

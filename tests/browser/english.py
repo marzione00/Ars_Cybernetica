@@ -45,8 +45,10 @@ def main():
                     page.wait_for_timeout(300)
                     read(page, path)
                 for name in ('From the first step', '30 repetitions'):
-                    bench.get_by_role('button', name=name).click()
-                    read(page, path)
+                    command = bench.get_by_role('button', name=name)
+                    if command.is_visible():
+                        command.click()
+                        read(page, path)
         report('capitoli: testo, figure e banchi in inglese')
         ready(page, base + 'en/lab.html?chapter=4&exercise=stagione')
         page.click('#check')
