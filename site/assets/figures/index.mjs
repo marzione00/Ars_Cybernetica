@@ -35,6 +35,18 @@ const FIGURES = {
   ricordo: () => import('./memory/recall.mjs'),
   equilibrio: () => import('./memory/frontier.mjs'),
   incursioni: () => import('./memory/incidents.mjs'),
+  // The defence that wounds
+  cucine: () => import('./excess/kitchens.mjs'),
+  freddo: () => import('./excess/cold.mjs'),
+  rarita: () => import('./excess/rarity.mjs'),
+  squadra: () => import('./excess/hands.mjs'),
+  valli: () => import('./excess/valleys.mjs'),
+  ritorno: () => import('./excess/loop.mjs'),
+  innesco: () => import('./excess/kindling.mjs'),
+  scintilla: () => import('./excess/spark.mjs'),
+  freno: () => import('./excess/brake.mjs'),
+  scaglioni: () => import('./excess/waves.mjs'),
+  minuti: () => import('./excess/minutes.mjs'),
 };
 export const NAMES = Object.keys(FIGURES);
 

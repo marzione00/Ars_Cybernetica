@@ -229,6 +229,116 @@ export default {
   Pausa: 'Pause',
   Ricomincia: 'Start again',
   Avvia: 'Play',
+  // figures/excess/brake.mjs
+  'Tre andamenti dopo lo stesso errore: senza freno le macchine ferme salgono a cinquantadue e vi restano, con un freno debole si fermano a ventiquattro, con uno sufficiente tornano a zero in due settimane':
+    'Three courses after the same mistake: without a brake the stopped machines rise to fifty-two and stay there, with a weak brake they settle at twenty-four, with a sufficient one they go back to zero in two weeks',
+  'macchine ferme': 'stopped machines',
+  'nessun freno': 'no brake',
+  'freno debole': 'weak brake',
+  'freno sufficiente': 'sufficient brake',
+  // figures/excess/cold.mjs
+  'Tre provette con il siero e i globuli rossi dello stesso malato: una resta al freddo, una al caldo, la terza passa dal freddo al caldo, e soltanto in questa i globuli si dissolvono':
+    'Three tubes with the serum and the red cells of the same patient: one stays in the cold, one in the warm, the third goes from the cold to the warm, and only in this one do the cells dissolve',
+  'Tre provette contengono il siero e i globuli rossi della stessa persona. A temperatura ambiente non si osserva nulla.':
+    'Three tubes contain the serum and the red cells of the same person. At room temperature nothing is observed.',
+  'La prima e la terza vengono immerse nel ghiaccio, la seconda è scaldata a trentasette gradi. Al freddo una sostanza del siero si lega ai globuli, che restano interi.':
+    'The first and the third are placed in ice, the second is warmed to thirty-seven degrees. In the cold a substance of the serum binds to the cells, which remain whole.',
+  'La terza provetta viene riportata a trentasette gradi, e i suoi globuli si dissolvono. Occorrono il freddo e poi il caldo, come nel sangue che dalle mani gelate ritorna verso il centro del corpo.':
+    'The third tube is brought back to thirty-seven degrees, and its cells dissolve. Cold and then warmth are needed, as in the blood that returns from frozen hands towards the centre of the body.',
+  // figures/excess/hands.mjs
+  'Il ritmo di diffusione della scheda e quello della squadra che ripulisce le macchine: con venti macchine al giorno le due linee si incontrano due volte oltre lo zero':
+    'The rate at which the card spreads and that of the crew that cleans the machines: with twenty machines per day the two lines meet twice beyond zero',
+  'macchine colpite': 'machines struck',
+  'La scheda si diffonde più in fretta quando le macchine colpite sono circa la metà. La squadra ne ripulisce di più quando ve ne sono di più, fino a un massimo che non può superare.':
+    'The card spreads fastest when about half of the machines are struck. The crew cleans more of them when there are more, up to a maximum that it cannot exceed.',
+  'Una squadra capace di ripulire cinque macchine al giorno resta quasi ovunque al di sotto della scheda, che si diffonde anche partendo da una macchina sola.':
+    'A crew able to clean five machines per day stays almost everywhere below the card, which spreads even when it starts from a single machine.',
+  'Con venti macchine al giorno la squadra prevale finché le colpite sono meno di {0}, perde terreno fra {1} e {2}, e trova in {3} un equilibrio stabile.':
+    'With twenty machines per day the crew prevails as long as fewer than {0} are struck, loses ground between {1} and {2}, and finds a stable equilibrium at {3}.',
+  'Con trentacinque la squadra prevale ovunque, e la scheda scompare qualunque sia il numero di macchine già colpite.':
+    'With thirty-five the crew prevails everywhere, and the card disappears whatever the number of machines already struck.',
+  // figures/excess/kindling.mjs
+  'Le macchine fermate dagli allarmi e quelle rimesse in moto dalle verifiche: con un giorno per verifica le due linee si incontrano a otto e a cinquantadue macchine ferme, con mezza giornata non si incontrano':
+    'The machines stopped by the alarms and those started again by the checks: with one day for a check the two lines meet at eight and at fifty-two stopped machines, with half a day they do not meet',
+  fermate: 'stopped',
+  'rimesse in moto': 'started again',
+  'Poche macchine ferme provocano pochi allarmi, perché occorrono due anomalie nello stesso giorno. Quando sono molte gli allarmi non superano i sessanta al giorno.':
+    'Few stopped machines provoke few alarms, because two anomalies on the same day are needed. When they are many the alarms do not exceed sixty per day.',
+  'Se una verifica dura un giorno, fino a {0} macchine ferme prevale la ripresa. Oltre prevalgono gli allarmi, e il numero si stabilizza a {1}.':
+    'If a check lasts one day, up to {0} stopped machines the restarts prevail. Beyond that the alarms prevail, and the number settles at {1}.',
+  'Con sedici ore per verifica le due linee si toccano in un punto. È la durata massima con la quale gli allarmi si spengono sempre.':
+    'With sixteen hours for a check the two lines touch at one point. This is the greatest length with which the alarms always die out.',
+  'Con mezza giornata la ripresa prevale dovunque. Qualunque numero di macchine ferme si riduce a zero.':
+    'With half a day the restarts prevail everywhere. Any number of stopped machines is reduced to zero.',
+  // figures/excess/kitchens.mjs
+  'Il ponte dell’Anfitrite: le macchine delle cucine sono ferme, e altre intorno a loro sono state fermate in seguito dagli allarmi':
+    'The deck of the Amphitrite: the machines of the kitchens are stopped, and others around them have been stopped later by the alarms',
+  'cucine ferme': 'silent kitchens',
+  'fermate in seguito': 'stopped later',
+  'in funzione': 'working',
+  // figures/excess/loop.mjs
+  'Le macchine colpite in funzione della squadra: rinforzandola diminuiscono lentamente e crollano a trenta al giorno; riducendola restano a zero fino a dieci, poi risalgono di colpo':
+    'The machines struck against the size of the crew: as it is reinforced they decrease slowly and collapse at thirty per day; as it is reduced they stay at zero down to ten, then rise all at once',
+  'macchine che la squadra può ripulire in un giorno': 'machines that the crew can clean in a day',
+  'stati nei quali il numero si mantiene': 'states in which the number is maintained',
+  'soglia fra i due': 'threshold between the two',
+  'La squadra può ripulire cinque macchine al giorno. Quasi tutta la nave è colpita.':
+    'The crew can clean five machines per day. Almost the whole ship is struck.',
+  'La squadra viene rinforzata fino a trenta. Le macchine colpite diminuiscono di poco per volta, da {0} a {1}.':
+    'The crew is reinforced up to thirty. The machines struck decrease a little at a time, from {0} to {1}.',
+  'A {0} lo stato con molte macchine colpite cessa di esistere, e il numero crolla a zero.':
+    'At {0} the state with many machines struck ceases to exist, and the number collapses to zero.',
+  'La squadra viene ridotta di nuovo. A venti, dove durante l’andata le macchine colpite erano {0}, adesso sono zero.':
+    'The crew is reduced again. At twenty, where on the way there the machines struck were {0}, they are now zero.',
+  'Soltanto sotto {0} una scheda sfuggita torna a diffondersi, e il numero risale fino a {1}.':
+    'Only below {0} does a card that has escaped spread again, and the number rises back to {1}.',
+  // figures/excess/minutes.mjs
+  'La quota di macchine raggiunte in settantotto minuti: tutte se la distribuzione dura un’ora, il ventidue per cento se ne dura sei, il cinque per cento in un giorno, meno dell’uno per cento in una settimana':
+    'The share of machines reached in seventy-eight minutes: all of them if the distribution lasts one hour, twenty-two per cent if it lasts six, five per cent in one day, less than one per cent in a week',
+  'un’ora': 'one hour',
+  'sei ore': 'six hours',
+  'un giorno': 'one day',
+  'una settimana': 'one week',
+  'distribuzione in': 'given out over',
+  'macchine raggiunte prima della correzione': 'machines reached before the correction',
+  // figures/excess/rarity.mjs
+  'La quota di allarmi fondati scende dal novantacinque per cento quasi a zero quando gli errori passano da uno su un milione a uno su cento':
+    'The share of well-founded alarms falls from ninety-five per cent almost to zero when the mistakes go from one in a million to one in a hundred',
+  'eventi innocui segnalati, uno su': 'harmless events flagged, one in',
+  'allarmi fondati': 'well-founded alarms',
+  // figures/excess/spark.mjs
+  'Una curva che scende: poche macchine fermate ogni giorno devono esserlo a lungo per innescare gli allarmi, molte bastano per poche ore':
+    'A curve that goes down: few machines stopped every day must be so for a long time to kindle the alarms, many are enough in a few hours',
+  'macchine fermate ogni giorno dal primo errore': 'machines stopped every day by the first mistake',
+  'giorni di durata dell’errore': 'days that the mistake lasts',
+  'gli allarmi proseguono da soli': 'the alarms go on by themselves',
+  'si spengono': 'they die out',
+  // figures/excess/valleys.mjs
+  'Un profilo con due valli separate da un dosso: una pallina che parte prima del dosso rotola verso zero, una che parte oltre si ferma a duecentosettantadue macchine, finché la seconda valle scompare':
+    'A profile with two valleys separated by a hump: a ball that starts before the hump rolls towards zero, one that starts beyond it stops at two hundred and seventy-two machines, until the second valley disappears',
+  'Il pendio indica in quale direzione cambia il numero delle macchine colpite, e quanto rapidamente. Con una squadra da {0} macchine al giorno vi sono due valli, separate da un dosso a quota {1}.':
+    'The slope shows in which direction the number of machines struck changes, and how quickly. With a crew of {0} machines per day there are two valleys, separated by a hump at {1}.',
+  'Sessanta macchine colpite si trovano prima del dosso. Il loro numero scende a zero senza che la squadra debba essere rinforzata.':
+    'Sixty machines struck are before the hump. Their number falls to zero without any need to reinforce the crew.',
+  'Centoventi si trovano oltre il dosso. La squadra è la stessa, la scheda è la stessa.':
+    'A hundred and twenty are beyond the hump. The crew is the same, the card is the same.',
+  'Il numero cresce fino a {0} e vi resta. La squadra lavora ogni giorno quasi a pieno ritmo, e ogni giorno altrettante macchine vengono colpite.':
+    'The number grows to {0} and stays there. The crew works almost at its full rate every day, and every day as many machines are struck.',
+  'Portando la squadra a trenta la valle si fa meno profonda, e la pallina vi rimane ancora. Il rinforzo ha ridotto le macchine colpite a {0}.':
+    'When the crew is brought to thirty the valley becomes shallower, and the ball still stays in it. The reinforcement has reduced the machines struck to {0}.',
+  'Poco oltre, la seconda valle scompare. Non essendovi più nulla che la trattenga, la pallina percorre l’intero pendio fino a zero.':
+    'A little further on, the second valley disappears. Since nothing holds it any longer, the ball goes down the whole slope to zero.',
+  'squadra: {0} macchine al giorno, colpite: {1}': 'crew: {0} machines per day, struck: {1}',
+  // figures/excess/waves.mjs
+  'La perdita per un aggiornamento difettoso diminuisce con la durata della distribuzione, quella per l’attesa aumenta; la somma è minima a cinque giorni, dove le due sono uguali':
+    'The loss through a faulty update decreases with the length of the distribution, that through the waiting increases; the sum is least at five days, where the two are equal',
+  'giorni di distribuzione': 'days of distribution',
+  'macchine perdute, in media': 'machines lost, on average',
+  '{0} giorni, {1} macchine': '{0} days, {1} machines',
+  'per un difetto dell’aggiornamento': 'through a defect of the update',
+  'per l’attesa di chi non l’ha ancora ricevuto':
+    'through the waiting of those that have not received it yet',
+  'in tutto': 'in all',
   // figures/immunity/contradiction.mjs
   'Il programma P interroga il verificatore su sé stesso: se la risposta è «virus» non fa nulla, se è «innocuo» si propaga':
     'Program P asks the verifier about itself: if the answer is “virus” it does nothing, if it is “harmless” it spreads',

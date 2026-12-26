@@ -78,6 +78,7 @@ export const CHAPTERS = [
   {
     number: 7,
     path: 'autoimmunita',
+    ready: true,
     part: 1,
     symbol: 'errore',
     title: [it`La difesa`, it`che ferisce`],

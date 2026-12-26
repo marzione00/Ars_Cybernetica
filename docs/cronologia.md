@@ -1,5 +1,12 @@
 # Cronologia
 
+## 0.4.0
+
+26 dicembre 2026. Capitolo 7, «La difesa che ferisce», in italiano e in inglese.
+
+- Dieci figure, cinque banchi di prova, quattro esercizi. Il linguaggio dell’officina è rimasto quello della versione precedente.
+- Un solo modulo, `figures/excess/model.mjs`, contiene i due modelli del capitolo, confrontati con i banchi in una prova automatica.
+
 ## 0.3.0
 
 26 dicembre 2026. Capitolo 6, «Un’immunità costruita», in italiano e in inglese.

@@ -71,6 +71,8 @@ def main():
                         if chapter:
                             page.select_option('#depth', '3')
                             walk(page)
+                            # At the end of a chapter the side panel leaves with it, under the header.
+                            page.evaluate('scrollTo(0, 0)')
                         page.wait_for_timeout(150)
                         found += judge(page, (theme, size, address, control))
                     assert not found, '\n'.join(map(str, found))

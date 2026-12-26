@@ -7,7 +7,7 @@ from served import CHAPTERS, ROOT, chromium, ready, report, serve, walk, watched
 
 SOURCE = (ROOT / 'tests/support/italian.mjs').read_text()
 WORDS = re.search(r'\(\?:il\|gli.*?\)(?=\(\?!)', SOURCE)[0]
-ITALIAN = re.compile(r'(?<![\w.{-])' + WORDS + r'(?!\w)', re.I)
+ITALIAN = re.compile(r'(?<![\w.{-])' + WORDS + r'(?!\w|-\d)', re.I)  # IL-2 is a molecule
 
 
 def read(page, where):

@@ -55,6 +55,24 @@ I testi in rete sono stati letti attraverso estratti. In quello di Hofmeyr e For
 
 L’ufficio dell’*Anfitrite* semplifica ARTIS in quattro punti: il conto dei riconoscimenti ricomincia ogni giorno, la soglia non varia con lo stato di allerta, la memoria non viene copiata negli altri uffici, e una memoria che dà un falso allarme viene sostituita. Sul destino di quest’ultima le fonti tacciono.
 
+## Fonti consultate per il capitolo 7
+
+| Fonte | Che cosa se ne trae |
+|---|---|
+| Nicolis e Prigogine, pp. 258-261 | equazioni 6.3-6.6, soglia superiore, dipendenza dalla storia |
+| [Rassegna sull’emoglobinuria di Donath e Landsteiner](https://core.ac.uk/download/388350673.pdf) | la prova in due tempi, il legame con la sifilide, la forma dei bambini che si risolve in poche settimane |
+| [Rose, 2015](https://ima.org.il/FilesUploadPublic/IMAJ/0/107/53795.pdf) e [ricordo di Noel Rose](https://pmc.ncbi.nlm.nih.gov/articles/PMC7983605) | l’esperimento sulla tiroide e le resistenze di Witebsky |
+| [Pioneer Works su Ehrlich](https://pioneerworks.org/broadcast/kavin-senapathy-paul-ehrlichs-horror-autotoxicus) | gli esperimenti con il sangue e il principio dell’*horror autotoxicus* |
+| [SANS, 21 aprile 2010](https://isc.sans.edu/diary/8656), [Computerworld](https://www.computerworld.com/article/2757313/flawed-mcafee-update-paralyzes-corporate-pcs.html), [NPR](https://www.npr.org/2010/04/21/126168997/anti-virus-program-update-wreaks-havoc-with-pcs) | l’ora, il file scambiato per Wecorl, la correzione da applicare sul posto, gli ospedali del Rhode Island |
+| [CrowdStrike, agosto 2024](https://crowdstrike.com/wp-content/uploads/2024/08/Channel-File-291-Incident-Root-Cause-Analysis-08.06.2024.pdf), [TechTarget](https://techtarget.com/whatis/feature/Explaining-the-largest-IT-outage-in-history-and-whats-next), [The Register](https://theregister.com/2024/07/23/crowdstrike_failure_shows_need_for) | i venti valori e la regola sul ventunesimo, le 4:09 e le 5:27, gli 8,5 milioni di macchine, il 97% dei sensori il 24 luglio |
+| [Network World, 25 agosto 2003](https://www.networkworld.com/article/2336222/worm-outbreaks-saturate-networks.html) | Welchia nella rete della Marina |
+| [Axelsson, 2000](https://www.profsandhu.com/cs6393_s20/p186-axelsson.pdf) | 100.000 eventi, due intrusioni, 66% e 2% di allarmi fondati |
+| [Comitato Nobel, 2025](https://www.nobelprize.org/prizes/medicine/2025/popular-information/) | Sakaguchi 1995, Brunkow e Ramsdell 2001, linfociti regolatori nei tumori |
+
+Di Donath e Landsteiner, 1904, Witebsky e Rose, 1956, Garay e Lefever, 1978, e Sakaguchi e altri, 1995, si dà il riferimento bibliografico, verificato nei cataloghi; gli articoli originali non sono stati letti per intero.
+
+Il modello di Nicolis e Prigogine riguarda cellule tumorali. L’applicazione a una squadra che ripulisce macchine è di questo libro, come il modello degli allarmi che si alimentano da soli, il freno e il calcolo della distribuzione a gruppi, i cui valori numerici sono scelti e non misurati.
+
 ## Risultati rifatti
 
 | Risultato pubblicato | Valore nella fonte | Valore ottenuto qui |
@@ -67,3 +85,4 @@ L’ufficio dell’*Anfitrite* semplifica ARTIS in quattro punti: il conto dei r
 | Kermack e McKendrick, $R = 2$: quota colpita | 79,7% dalla formula | 79,8% su reti casuali di 400 macchine |
 | LISYS, 4 giorni di prova e 14 di vita: quota di immaturi | 23% ± 1 | 22,2% in teoria; 22,3% con rilevatori che non riconoscono nulla |
 | Equazione 6.5, soglia superiore con $\theta = 0{,}1$ | 3,025 | 3,026 |
+| Axelsson, allarmi fondati con un errore su centomila | 66% | 67% |

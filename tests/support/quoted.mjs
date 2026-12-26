@@ -16,6 +16,8 @@ export function quoted(file) {
     /** The values shown by the first sample. */
     shown: (name, params = {}) =>
       run(program(name), { params: given(params) }).shown.map(({ value }) => value),
+    /** The states of the first sample, one frame after the other. */
+    frames: (name, params = {}) => run(program(name), { params: given(params) }).frames,
     /** For each value its mean, its least and its greatest. */
     means: (name, params = {}, times = 30) => summary(many(name, params, times)),
     /** The values of every sample. */

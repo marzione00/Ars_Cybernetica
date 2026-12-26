@@ -12,7 +12,7 @@ Edelman riassume in tre condizioni i sistemi selettivi: una sorgente di varietà
 | **4 · Proprio ed estraneo** | L’esperimento di Cohen del 1983, la selezione clonale di Burnet | Candidati, copertura e lacune della selezione negativa | Forrest e altri; Edelman, cap. 3; Kephart |
 | **5 · La soglia del contagio** | La diffusione dei primi virus fra i calcolatori | La soglia di un’epidemia su una rete e l’effetto di un segnale di arresto | Eichin e Rochlis; Kephart e White; Kermack e McKendrick |
 | **6 · Un’immunità costruita** | Panum alle Fær Øer; ARTIS e LISYS | L’equilibrio fra memoria, ricambio dei rilevatori e falsi allarmi | Hofmeyr e Forrest; Glickman, Balthrop e Forrest; Floreano e Mattiussi, § 5.8 |
-| 7 · La difesa che ferisce | La risposta immunitaria di Prigogine, equazione 6.5 | Le due soglie della bistabilità e l’isteresi | Nicolis e Prigogine, cap. 6 |
+| **7 · La difesa che ferisce** | Donath e Landsteiner, 1904; gli aggiornamenti difettosi del 2010 e del 2024 | Le due soglie della bistabilità e l’isteresi | Nicolis e Prigogine, cap. 6; Garay e Lefever; Axelsson |
 | 8 · Correre per restare fermi | I paesaggi accoppiati di Kauffman | L’effetto della coevoluzione sull’adattamento medio | Kauffman, cap. 6 |
 | 9 · Le definizioni di Gaia | L’ipotesi di Lovelock e Margulis | La distinzione fra le versioni debole, coevolutiva e omeostatica, con una prova per ciascuna | Tyrrell; Jabr |
 | 10 · Il mondo delle margherite | Watson e Lovelock, 1983 | La temperatura di equilibrio e l’intervallo di regolazione | Watson e Lovelock; Tyrrell |
@@ -24,12 +24,12 @@ Edelman riassume in tre condizioni i sistemi selettivi: una sorgente di varietà
 
 La vicenda dell’*Anfitrite* accompagna i capitoli nell’ordine. Nei primi tre l’equipaggio scopre che la velocità, la temperatura delle serre e la distribuzione dei compiti si mantengono da sole, per ragioni diverse. Dal quarto all’ottavo l’ufficio di sanità affronta le schede che si copiano. Dal nono al dodicesimo le serre vengono sigillate per una tempesta, e il meccanico deve capire fino a che punto si governino senza di lui. Nell’ultimo si legge finalmente il ruolo di equipaggio, con la riga rimasta in bianco.
 
-Il capitolo 5 comincia dalla domanda con cui il 4 si chiude: quante schede derivano da una sola scheda sfuggita, prima che qualcuno se ne accorga. Il 6 comincia da quella con cui si chiude il 5: chi ricordi una scheda già riconosciuta, in un ufficio dove ogni rilevatore può essere sostituito. Il 7 comincia da quella con cui si chiude il 6: quanto sia costato un allarme dato dalla memoria per una scheda della nave.
+Il capitolo 5 comincia dalla domanda con cui il 4 si chiude: quante schede derivano da una sola scheda sfuggita, prima che qualcuno se ne accorga. Il 6 comincia da quella con cui si chiude il 5: chi ricordi una scheda già riconosciuta, in un ufficio dove ogni rilevatore può essere sostituito. Il 7 comincia da quella con cui si chiude il 6: quanto sia costato un allarme dato dalla memoria per una scheda della nave. L’8 comincia da quella con cui si chiude il 7: quante volte una scheda possa essere riscritta per sfuggire ai rilevatori.
 
 ## Ordine di lavoro
 
 1. Capitolo 4, che fissa registro, ritmo, figure e strumenti. Completo.
-2. Capitoli 5–8 (il 5 e il 6 sono completi), che completano la parte sull’immunità e sui virus informatici, la più estesa del libro.
+2. Capitoli 5–8 (completi fino al 7), che completano la parte sull’immunità e sui virus informatici, la più estesa del libro.
 3. Capitoli 1–3, che forniscono la teoria della regolazione.
 4. Capitoli 9–12, e infine il 13.
 
