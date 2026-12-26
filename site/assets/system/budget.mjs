@@ -13,6 +13,7 @@ export const COST = {
   record: 60, // the outcome of a comparison, which is kept for the drawings
   word: 4, // a word of an equation, worked out once
   link: 60, // a link that is made, or along which a card may pass
+  trait: 1.5, // what a trait contributes to the fitness, for each species on which it depends
   search: 6e5, // the search of the holes among 65,536 strings
 };
 

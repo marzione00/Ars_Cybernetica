@@ -9,7 +9,8 @@ import { blocksOf, readChapter } from '../../site/assets/book/read.mjs';
 import { drawn } from '../../site/assets/figures/index.mjs';
 import { grid, reasons } from '../../site/assets/machine/repertoire.mjs';
 import { chart, states } from '../../site/assets/machine/map.mjs';
-import { atEnd, isService } from '../../site/assets/machine/office.mjs';
+import { atEnd as serviceOf, isService } from '../../site/assets/machine/office.mjs';
+import { atEnd as raceOf, isRace } from '../../site/assets/machine/race.mjs';
 import { legend, curves } from '../../site/assets/machine/time.mjs';
 import { table } from '../../site/assets/machine/results.mjs';
 import { compile } from '../../site/assets/system/compile.mjs';
@@ -65,7 +66,8 @@ function pictureOf(result, duration) {
   if (result.names.length) return courseOf(result, duration);
   if (result.drawn.length) {
     const { value } = result.drawn.at(-1);
-    return isService(value) ? atEnd(value) : mapOf(value);
+    if (isService(value)) return serviceOf(value);
+    return isRace(value) ? raceOf(value) : mapOf(value);
   }
   return test ? stringsOf(test) : '';
 }

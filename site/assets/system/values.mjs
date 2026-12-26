@@ -75,6 +75,33 @@ export class Watch {
     return this.visits.filter(({ found }) => found).length;
   }
 }
-const KINDS = [Strings, Network, Outbreak, Office, Traffic, Watch];
+/** Some species of the same kind: how many, how many traits each one has, and on how many others a trait depends. */
+export class Species {
+  static letter = 'l';
+  constructor(count, traits, links) {
+    Object.assign(this, { count, traits, links });
+  }
+  get amount() {
+    return this.count;
+  }
+}
+/**
+ * The course of two groups of species that adapt to one another: see race() in race.mjs. fitness holds, from the
+ * beginning and for each generation, the fitness of every species; moves who has changed, and when; stopped is the
+ * generation of the last change if none is possible any more, or null; first is how many species the first group has.
+ */
+export class Race {
+  static letter = 'r';
+  constructor({ fitness, moves, stopped, first }) {
+    Object.assign(this, { fitness, moves, stopped, first });
+  }
+  get generations() {
+    return this.fitness.length - 1;
+  }
+  get amount() {
+    return this.fitness[0].length;
+  }
+}
+const KINDS = [Strings, Network, Outbreak, Office, Traffic, Watch, Species, Race];
 /** The letter of a value; that of a number is n. */
 export const letterOf = value => KINDS.find(kind => value instanceof kind)?.letter ?? 'n';

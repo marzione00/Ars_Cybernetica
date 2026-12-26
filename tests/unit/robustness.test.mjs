@@ -6,6 +6,7 @@ import { markdownMarkup } from '../../site/assets/common/markdown.mjs';
 import { axes, room } from '../../site/assets/machine/axes.mjs';
 import { isNetwork, map } from '../../site/assets/machine/map.mjs';
 import { isService, office } from '../../site/assets/machine/office.mjs';
+import { isRace, race } from '../../site/assets/machine/race.mjs';
 import { phase } from '../../site/assets/machine/phase.mjs';
 import { ring } from '../../site/assets/machine/ring.mjs';
 import { stepsOf } from '../../site/assets/machine/steps.mjs';
@@ -110,6 +111,16 @@ test('ogni lavoro ha un costo, e oltre il limite il programma si ferma', () => {
     'let S = strings(2, 16); let P = visits(traffic(S, 1), S, 20, 1000); let W = serve(office(1, 8, 4, 14), P, 2000);',
     /troppi calcoli/,
   );
+  refused(
+    'let A = species(8, 24, 10); show fitness(race(A, A, 4, 5000), 1);'.replace(
+      ';',
+      `;${'show settled(race(A, A, 4, 5000));'.repeat(3)}`,
+    ),
+    /troppi calcoli/,
+  );
+  refused(`${'show size(versions(set("1111111111111111"), 8));'.repeat(20)}`, /troppi calcoli/);
+  refused('show size(versions(set("11111111111111111"), 8));', /numero intero fra 0 e 16/);
+  refused('show size(versions(set("1111111111111111"), 9));', /sarebbero troppe/);
   refused('show size(strings(4, 8)) + degree(web(2000, 2000));', /compreso fra/);
   refused(`${'/*'.repeat(100000)}`, /troppo lungo/);
   refused('show 1;'.repeat(700000), /troppo lungo/);
@@ -125,7 +136,7 @@ test('la verifica di un esercizio respinge i testi senza misura', () => {
     assert.equal(outcome(() => check(text, exercise), text.slice(0, 30)).value.passed, false);
 });
 
-const NAMES = ['x', 'y', 'S', 'D', 'G', 'E', 'U', 'P', 'W', 'a', 't', 'pi', 'constructor'];
+const NAMES = ['x', 'y', 'S', 'D', 'G', 'E', 'U', 'P', 'W', 'A', 'R', 'a', 't', 'pi', 'constructor'];
 /** Programs made at random with the words of the language: some are right, most are wrong in unexpected places. */
 function invent(random) {
   const pick = list => list[random.below(list.length)];
@@ -156,6 +167,8 @@ function invent(random) {
     'let G = grid(30); let E = outbreak(G, 1, 1, 0.5);',
     `let G = web(40, 4); let E = alarm(G, ${number()}, ${number()}, ${number()}, ${number()});`,
     `let S = strings(20, 8); let U = memory(patience(office(${number()}, 6, 2, 5), ${number()}), 2); let P = visits(renew(traffic(S, ${number()}), 0.1), S, ${number()}, 3); let W = serve(U, P, 30);`,
+    `let A = species(${number()}, 8, 2); let R = race(A, species(2, 8, ${number()}), ${number()}, 40);`,
+    `let M = set("1100001111"); let S = versions(M, ${number()});`,
     `state x = ${number()}; x' = ${expression(3)}; run 2;`,
     `param a = 2; state x = 1; state y = 0.5; x' = y ${pick(['*', '/'])} (x - a); y' = ${expression(2)}; run 3;`,
     '',
@@ -170,6 +183,7 @@ function look(program, result, about) {
       ...(result.names.length ? [time, phase, ring] : []),
       ...(result.drawn.some(({ value }) => isNetwork(value)) ? [map] : []),
       ...(result.drawn.some(({ value }) => isService(value)) ? [office] : []),
+      ...(result.drawn.some(({ value }) => isRace(value)) ? [race] : []),
     ];
     const drawings = views.map(view => {
       const { node, update } = view(step, work);

@@ -104,6 +104,167 @@ export default {
   // common/theme-button.mjs
   'Tema scuro': 'Dark theme',
   'Tema chiaro': 'Light theme',
+  // figures/chase/ground.mjs
+  'Un paesaggio di colonne sul quale una specie sale fino a una cima; quando l’altra specie cambia le colonne si alzano e si abbassano, la cima diventa una valle, e la salita ricomincia':
+    'A landscape of columns on which a species climbs to a peak; when the other species changes the columns rise and fall, the peak becomes a valley, and the climb begins again',
+  'adattamento {0}': 'fitness {0}',
+  'Ogni colonna è una combinazione di due caratteri, e la sua altezza è l’adattamento della specie che la possiede. La specie parte dal centro, a {0}.':
+    'Every column is a combination of two traits, and its height is the fitness of the species that possesses it. The species starts from the centre, at {0}.',
+  'A ogni passo prova una combinazione vicina e vi rimane se è più alta. Raggiunge una cima, a {0}, dove nessun passo la farebbe più salire.':
+    'At every step it tries a neighbouring combination and stays there if it is higher. It reaches a peak, at {0}, where no step would take it higher.',
+  'L’altra specie cambia un carattere. La prima non si è mossa, e tuttavia il suo adattamento scende a {0}, perché il terreno sotto di lei è diverso.':
+    'The other species changes a trait. The first has not moved, and yet its fitness goes down to {0}, because the ground under it is different.',
+  'La salita ricomincia da una posizione che prima era la migliore, e termina su un’altra cima, a {0}.':
+    'The climb begins again from a position that was the best before, and ends on another peak, at {0}.',
+  'L’altra specie cambia di nuovo. L’adattamento torna a {0}.':
+    'The other species changes again. The fitness goes back to {0}.',
+  'Dopo tre salite la specie si trova a {0}, quanto alla fine della prima. Il lavoro compiuto è servito a compensare i movimenti dell’altra.':
+    'After three climbs the species stands at {0}, about where it was at the end of the first. The work done has served to make up for the movements of the other.',
+  // figures/chase/halt.mjs
+  'La quota delle coppie di specie ancora in corsa: con C uguale a uno quasi tutte si fermano entro cinquecento generazioni, con C uguale a otto quelle con K uguale a due non si fermano mai':
+    'The share of pairs of species still running: with C equal to one almost all stop within five hundred generations, with C equal to eight those with K equal to two never stop',
+  generazioni: 'generations',
+  'coppie ancora in corsa': 'pairs still running',
+  'K = {0}': 'K = {0}',
+  'Ogni carattere risente di un solo carattere dell’altra specie. Quasi tutte le coppie si fermano entro mille generazioni, e tanto prima quanto maggiore è K. Dopo duecento generazioni è ancora in corsa il {0} di quelle con K = 16 e il {1} di quelle con K = 2.':
+    'Every trait is affected by a single trait of the other species. Almost all the pairs stop within a thousand generations, and the sooner the greater K is. After two hundred generations {0} of those with K = 16 and {1} of those with K = 2 are still running.',
+  'Ogni carattere risente di otto caratteri dell’altra. Con K = 2 nessuna delle mille coppie si è fermata, con K = 16 lo ha fatto la maggior parte.':
+    'Every trait is affected by eight traits of the other. With K = 2 none of the thousand pairs has stopped, with K = 16 most of them have.',
+  'C = {0}': 'C = {0}',
+  // figures/chase/heights.mjs
+  'L’adattamento medio di due specie in corsa diminuisce al crescere di C, da circa sei decimi verso un mezzo, ed è più alto quando K è maggiore; i punti delle simulazioni cadono sulle curve calcolate':
+    'The mean fitness of two running species decreases as C grows, from about six tenths towards one half, and is higher when K is greater; the points of the simulations fall on the calculated curves',
+  'C, caratteri dell’altra specie': 'C, traits of the other species',
+  'adattamento medio': 'mean fitness',
+  'Con K = 2 l’adattamento medio scende da {0} a {1} quando C passa da quattro a venti. La curva è la formula del riquadro, ogni punto la media di circa mille corse.':
+    'With K = 2 the mean fitness goes down from {0} to {1} when C passes from four to twenty. The curve is the formula of the box, each point the mean of about a thousand races.',
+  'Con K = 8 la curva è più alta, e con C = 20 vale {0}.':
+    'With K = 8 the curve is higher, and with C = 20 it is {0}.',
+  'Con K = 16 vale {0}. Chi ha più legami al proprio interno corre a una quota maggiore quando l’avversario pesa molto. Con C piccolo la formula sovrastima, perché una corsa così lenta non ha raggiunto il proprio regime in 250 generazioni.':
+    'With K = 16 it is {0}. Those with more internal links run at a greater height when the adversary weighs a great deal. With a small C the formula overestimates, because so slow a race has not reached its steady state in 250 generations.',
+  'I quadrati sono i valori letti da Kauffman nelle proprie simulazioni. Superano i nostri di circa due centesimi, e dipendono da K e da C allo stesso modo.':
+    'The squares are the values that Kauffman read in his own simulations. They exceed ours by about two hundredths, and depend on K and on C in the same way.',
+  // figures/chase/links.mjs
+  'Due file di sei caratteri, una per specie: il contributo di ciascun carattere della prima dipende da due altri della stessa fila e da uno della seconda':
+    'Two rows of six traits, one for each species: the contribution of every trait of the first depends on two others of the same row and on one of the second',
+  scheda: 'card',
+  ufficio: 'office',
+  'La prima specie è la scheda, la seconda l’ufficio che la esamina. Ciascuna ha sei caratteri, che possono assumere due valori.':
+    'The first species is the card, the second the office that examines it. Each has six traits, which can take two values.',
+  'Il contributo del carattere {0} all’adattamento della scheda dipende anche da altri due caratteri della scheda stessa. Si dice che K è uguale a 2.':
+    'The contribution of trait {0} to the fitness of the card also depends on two other traits of the card itself. K is then said to be equal to 2.',
+  'Dipende inoltre da un carattere dell’ufficio, e C è uguale a 1. Ognuna delle sedici combinazioni dei quattro valori dà un contributo diverso, scelto a caso una volta per tutte.':
+    'It depends moreover on one trait of the office, and C is equal to 1. Each of the sixteen combinations of the four values gives a different contribution, chosen at random once and for all.',
+  'Lo stesso vale per gli altri caratteri. Quando la scheda cambia un proprio carattere, cambiano il suo contributo e quelli di chi ne dipende, in media K più uno.':
+    'The same holds for the other traits. When the card changes a trait of its own, its contribution changes with those of the traits that depend on it, K plus one on average.',
+  'Quando l’ufficio cambia il proprio carattere {0}, i contributi dei caratteri {1} della scheda vengono estratti di nuovo, senza che la scheda abbia fatto nulla.':
+    'When the office changes its own trait {0}, the contributions of the traits {1} of the card are drawn again, without the card having done anything.',
+  ' e ': ' and ',
+  // figures/chase/moves.mjs
+  'Due colonne di mosse alternate: da un lato copie identiche, copie cifrate, copie che cambiano aspetto ogni volta; dall’altro la ricerca di una sequenza, la ricerca della parte che non cambia, l’osservazione di ciò che il programma fa':
+    'Two columns of alternating moves: on one side identical copies, encrypted copies, copies that change their appearance every time; on the other the search for a sequence, the search for the part that does not change, the observation of what the program does',
+  'copie identiche': 'identical copies',
+  'tutte uguali fra loro': 'all equal to one another',
+  'una sequenza nota': 'a known sequence',
+  'cercata in ogni programma': 'looked for in every program',
+  'un corpo cifrato': 'an encrypted body',
+  'diverso in ogni copia': 'different in every copy',
+  'la parte in chiaro': 'the part in clear',
+  'breve e sempre uguale': 'short and always the same',
+  'anche quella diversa': 'that part too varies',
+  'riscritta a ogni copia': 'rewritten at every copy',
+  'si esegue e si osserva': 'run it and observe',
+  'in un calcolatore simulato': 'in a simulated computer',
+  'chi scrive': 'those who write',
+  'chi cerca': 'those who search',
+  'I primi virus si copiavano senza variazioni. Bastava conoscerne una sequenza e cercarla in ogni programma.':
+    'The first viruses copied themselves without variations. It was enough to know a sequence of theirs and to look for it in every program.',
+  'Gli autori cifrarono il corpo del virus con una chiave diversa per ogni copia. Rimaneva in chiaro la breve parte che lo decifrava, e gli antivirus cercarono quella.':
+    'The authors encrypted the body of the virus with a different key for every copy. The short part that decrypted it stayed in clear, and the antivirus programs looked for that.',
+  'Anche la parte in chiaro cominciò a cambiare. Le sue forme erano tanto numerose che nessun elenco poteva contenerle.':
+    'The part in clear began to change as well. Its forms were so numerous that no list could contain them.',
+  'La risposta fu di eseguire il programma sospetto in un calcolatore simulato, attendere che si decifrasse da solo e cercare la sequenza a quel punto. Il corpo del virus, che doveva funzionare, era rimasto uguale.':
+    'The answer was to run the suspect program in a simulated computer, to wait until it decrypted itself and to look for the sequence at that point. The body of the virus, which had to work, had stayed the same.',
+  // figures/chase/orbit.mjs
+  'La quota degli uffici che guardano a sinistra e quella delle schede scritte contro di loro percorrono un’orbita chiusa intorno al punto in cui valgono entrambe la metà':
+    'The share of the offices that look to the left and that of the cards written against them follow a closed orbit around the point at which both are equal to one half',
+  'uffici che guardano a sinistra': 'offices that look to the left',
+  'schede scritte contro di loro': 'cards written against them',
+  'All’inizio l’ottanta per cento delle navi della flotta guarda la metà sinistra di una scheda. Chi scrive se ne accorge, e le schede scritte contro quegli uffici aumentano.':
+    'At the beginning eighty per cent of the ships of the fleet look at the left half of a card. The writer notices it, and the cards written against those offices increase.',
+  'Quando sono la maggioranza gli uffici che guardano a sinistra subiscono i danni maggiori, e le navi passano all’altro metodo.':
+    'When these are the majority the offices that look to the left suffer the greater damage, and the ships go over to the other method.',
+  'Adesso prevale l’altro ufficio, e le schede scritte contro il primo hanno perso il loro vantaggio. Chi scrive si adegua con ritardo.':
+    'Now the other office prevails, and the cards written against the first have lost their advantage. The writer adapts with a delay.',
+  'Dopo {0} giorni si ritorna al punto di partenza. La quota di schede che passano ha oscillato fino al {1}, e in media è stata la metà.':
+    'After {0} days one is back at the starting point. The share of the cards that pass has oscillated up to {1}, and on average it has been one half.',
+  'schede che passano: {0}': 'cards that pass: {0}',
+  // figures/chase/pair.mjs
+  'Due paesaggi affiancati, fatti di colonne di altezza diversa; su ciascuno una specie sta su una cima, e due frecce indicano che ogni passo dell’una sposta il terreno dell’altra':
+    'Two landscapes side by side, made of columns of different heights; on each a species stands on a peak, and two arcs show that every step of the one moves the ground of the other',
+  'chi scrive le schede': 'the writer of the cards',
+  'chi le esamina': 'those who examine them',
+  // figures/chase/pond.mjs
+  'La quota media di infezioni: il cinquantacinque per cento con parassiti vissuti prima degli ospiti, il sessantacinque con quelli dello stesso strato di fango, il cinquantasette con quelli vissuti dopo':
+    'The mean share of infections: fifty-five per cent with parasites that lived before the hosts, sixty-five with those of the same layer of mud, fifty-seven with those that lived after',
+  'vissuti prima': 'lived before',
+  'dello stesso strato': 'of the same layer',
+  'vissuti dopo': 'lived after',
+  parassiti: 'parasites',
+  'ospiti infettati': 'hosts infected',
+  // figures/chase/rewritten.mjs
+  'Cinque righe di sedici posizioni: le prime quattro versioni della scheda differiscono in ogni finestra di otto posizioni e conservano la parte dannosa, la quinta coincide in una finestra con una precedente':
+    'Five rows of sixteen positions: the first four versions of the card differ in every window of eight positions and keep the harmful part, the fifth coincides in one window with an earlier one',
+  'versione {0}': 'version {0}',
+  'un’altra': 'another',
+  'La scheda della terza serra. Le sei posizioni centrali producono gli orari sbagliati, e se venissero cambiate la scheda sarebbe innocua.':
+    'The card of the third greenhouse. The six positions in the middle produce the wrong hours, and if they were changed the card would be harmless.',
+  'L’ufficio la ricorda. La seconda versione deve differire dalla prima in ogni gruppo di otto posizioni contigue, e può cambiare soltanto le dieci esterne.':
+    'The office remembers it. The second version must differ from the first in every group of eight positions in a row, and can change only the ten outer ones.',
+  'La terza deve differire dalle prime due allo stesso modo.':
+    'The third must differ from the first two in the same way.',
+  'La quarta esaurisce le possibilità. Un gruppo di otto posizioni che contenga tutta la parte dannosa ne ha due libere, nelle quali si possono scrivere soltanto quattro combinazioni.':
+    'The fourth exhausts the possibilities. A group of eight positions that contains the whole of the harmful part can have only two free ones, in which only four combinations can be written.',
+  'Ogni ulteriore versione ripete una delle quattro. Quella qui riportata coincide con la versione {0} nelle otto posizioni indicate, e la memoria la riconosce.':
+    'Every further version repeats one of the four. The one shown here coincides with version {0} in the eight positions marked, and the memory recognises it.',
+  // figures/chase/runs.mjs
+  'L’adattamento medio di due specie nel corso di cinquecento generazioni: con C uguale a uno sale e si ferma, con otto oscilla a una quota minore, con venti resta poco sopra la metà':
+    'The mean fitness of two species in the course of five hundred generations: with C equal to one it rises and stops, with eight it oscillates at a lower height, with twenty it stays a little above one half',
+  'adattamento medio delle due specie': 'mean fitness of the two species',
+  'Ogni carattere dipende da {0} altri della stessa specie e da uno dell’altra. L’adattamento cresce, e alla generazione {1} le due specie si trovano entrambe su una cima. Nessun carattere cambierà più.':
+    'Every trait depends on {0} others of the same species and on one of the other. The fitness grows, and at generation {1} both species stand on a peak. No trait will change any more.',
+  'Con otto caratteri altrui su ciascun carattere la corsa non si ferma. In cinquecento generazioni vi sono stati {0} cambiamenti, ognuno vantaggioso per chi lo ha compiuto, e l’adattamento medio è {1}.':
+    'With eight traits of the other on each trait the race does not stop. In five hundred generations there have been {0} changes, each of advantage to whoever made it, and the mean fitness is {1}.',
+  'Con venti la media scende a {0}. I cambiamenti sono stati {1}, e quasi nulla di ciò che una specie guadagna le resta.':
+    'With twenty the mean goes down to {0}. The changes have been {1}, and a species keeps almost nothing of what it gains.',
+  // figures/chase/survival.mjs
+  'Il numero dei generi di mammiferi superstiti su una scala logaritmica: diminuisce lungo una retta, mentre si incurverebbe verso l’alto se l’età giovasse e verso il basso se nuocesse':
+    'The number of surviving genera of mammals on a logarithmic scale: it decreases along a straight line, while it would bend upwards if age were of help and downwards if it were of harm',
+  'milioni di anni dalla comparsa': 'millions of years from their appearance',
+  'generi superstiti': 'surviving genera',
+  'la curva che approssima il conto': 'the curve that approximates the count',
+  'se l’età giovasse': 'if age were of help',
+  'se l’età nuocesse': 'if age were of harm',
+  'Van Valen contò {0} generi di mammiferi e chiese quanti fossero ancora presenti dopo un certo tempo dalla comparsa. Dopo {1} milioni di anni ne restava la metà.':
+    'Van Valen counted {0} genera of mammals and asked how many were still present a certain time after their appearance. After {1} million years half of them were left.',
+  'Trascorso lo stesso intervallo la metà si era dimezzata di nuovo. Su una scala logaritmica il numero segue una retta, e dalla pendenza si ricava la probabilità di estinguersi in un milione di anni, circa {0} su cento.':
+    'When the same interval had passed again, half of that half was left. On a logarithmic scale the number follows a straight line, and from its slope one obtains the probability of extinction in a million years, about {0} in a hundred.',
+  'Se i generi più antichi fossero stati i meglio adattati la curva si sarebbe appiattita con il tempo.':
+    'If the oldest genera had been the best adapted the curve would have flattened with time.',
+  'Se fossero invecchiati come gli individui sarebbe scesa sempre più rapidamente. La retta indica che l’età non recava vantaggio né danno.':
+    'If they had aged like individuals it would have gone down more and more rapidly. The straight line shows that age brought neither advantage nor harm.',
+  // figures/chase/windows.mjs
+  'Tre schede e il numero di posizioni libere sotto ciascuna finestra del rilevatore: otto se tutto può cambiare, cinque se la parte dannosa è sparsa, due se le sue sei posizioni sono contigue':
+    'Three cards and the number of free positions under each window of the detector: eight if everything can change, five if the harmful part is scattered, two if its six positions are in a row',
+  'posizioni libere': 'free positions',
+  'posizione da cui comincia la finestra': 'position at which the window begins',
+  'versioni possibili: {0}': 'possible versions: {0}',
+  'Una scheda che possa cambiare per intero. Sotto ogni finestra vi sono otto posizioni libere, e la scheda può essere scritta in {0} modi, cioè 2⁸.':
+    'A card that can change entirely. Under every window there are eight free positions, and the card can be written in {0} ways, that is 2⁸.',
+  'Sei posizioni sono necessarie al danno, e sono sparse. La finestra più povera ne ha libere {0}, e le versioni si riducono a {1}.':
+    'Six positions are necessary to the damage, and they are scattered. The poorest window has {0} free ones, and the versions are reduced to {1}.',
+  'Le sei posizioni sono contigue, come nella scheda della terza serra. Tre finestre le contengono tutte e ne hanno libere {0}. Le versioni sono {1}.':
+    'The six positions are in a row, as in the card of the third greenhouse. Three windows contain them all and have {0} free ones. The versions are {1}.',
   // figures/contagion/balance.mjs
   'Il ritmo del contagio e quello della scoperta al crescere della quota di macchine colpite; oltre la soglia le due linee si incontrano in un punto diverso da zero':
     'The rate of contagion and that of discovery as the share of machines struck increases; above the threshold the two lines meet at a point other than zero',
@@ -623,6 +784,7 @@ export default {
   Stringhe: 'Strings',
   Rete: 'Network',
   Ufficio: 'Office',
+  Corsa: 'Race',
   Tempo: 'Time',
   Fasi: 'Phases',
   Anello: 'Loop',
@@ -662,9 +824,18 @@ export default {
   'I tratti indicano la direzione in cui il sistema si muove da ciascun punto.':
     'The strokes show the direction in which the system moves from each point.',
   'Il programma non contiene stati da rappresentare.': 'The program contains no states to show.',
+  // machine/race.mjs
+  'Adattamento di ciascuna specie, generazione per generazione':
+    'Fitness of every species, generation by generation',
+  'primo gruppo': 'first group',
+  'secondo gruppo': 'second group',
+  'la corsa si ferma': 'the race stops',
+  'Nessuna corsa è ancora cominciata.': 'No race has begun yet.',
+  generazione: 'generation',
   // machine/repertoire.mjs
-  'Riconosciute {0} su {1}, cioè {2}': 'Recognised {0} of {1}, that is {2}',
+  'una stringa di {0} bit': 'one string of {0} bits',
   '{0} stringhe di {1} bit': '{0} strings of {1} bits',
+  'Riconosciute {0} su {1}, cioè {2}': 'Recognised {0} of {1}, that is {2}',
   'Sono mostrate le prime {0}.': 'The first {0} are shown.',
   'Il programma non contiene insiemi di stringhe.': 'The program contains no sets of strings.',
   'Nessun insieme è ancora stato definito.': 'No set has been defined yet.',
@@ -681,6 +852,7 @@ export default {
   'Gli anelli sono troppi per contarli tutti.': 'There are too many loops to count them all.',
   'Altri anelli: {0}.': 'Other loops: {0}.',
   // machine/story.mjs
+  '{0} contiene una stringa di {1} bit.': '{0} contains one string of {1} bits.',
   '{0} contiene {1} stringhe di {2} bit.': '{0} contains {1} strings of {2} bits.',
   'Sono stati generati {0} candidati: {1} sono stati eliminati perché riconoscevano una stringa del proprio, e {2} formano {3}.':
     '{0} candidates were generated: {1} were eliminated because they recognised a string of self, and {2} make up {3}.',
@@ -705,6 +877,12 @@ export default {
   'Le schede estranee sono {0} al giorno.': 'The foreign cards are {0} a day.',
   '{0} è il servizio dell’ufficio per {1} giorni: delle {2} schede estranee arrivate ne sono state scoperte {3}, e i falsi allarmi sono stati {4}.':
     '{0} is the service of the office for {1} days: of the {2} foreign cards that arrived {3} were discovered, and the false alarms were {4}.',
+  '{0} è un gruppo di specie: {1}, con {2} caratteri ciascuna e {3} legami per carattere.':
+    '{0} is a group of species: {1}, with {2} traits each and {3} links for each trait.',
+  '{0} è la corsa di {1} specie per {2} generazioni, con {3} cambiamenti.':
+    '{0} is the race of {1} species for {2} generations, with {3} changes.',
+  ' Alla fine è ancora in corso.': ' At the end it is still going on.',
+  ' Si è fermata alla generazione {0}.': ' It stopped at generation {0}.',
   '{0} vale {1}.': '{0} is {1}.',
   'Il programma è letto e nessuna istruzione è ancora stata eseguita.':
     'The program has been read and no instruction has been carried out yet.',
@@ -844,6 +1022,24 @@ export default {
     'share of the arrivals of cards of X that were discovered, in the second half of the service',
   'quota delle schede di X arrivate che sono state scoperte almeno una volta, in tutto il servizio':
     'share of the cards of X that arrived and were discovered at least once, in the whole service',
+  // system/race-functions.mjs
+  's specie con N caratteri ciascuna, dove l’effetto di un carattere dipende da altri K della stessa specie':
+    's species with N traits each, where the effect of a trait depends on K others of the same species',
+  'Il numero di specie': 'The number of species',
+  'Il numero di caratteri': 'The number of traits',
+  'Il numero di legami': 'The number of links',
+  'il corso di due gruppi di specie per d generazioni, dove ogni carattere risente di C caratteri di ciascuna delle altre specie':
+    'the course of two groups of species for d generations, where every trait is affected by C traits of each of the other species',
+  'Una corsa contiene al massimo {0} specie.': 'A race contains {0} species at most.',
+  'Le specie di una corsa hanno lo stesso numero di caratteri.':
+    'The species of a race have the same number of traits.',
+  'Il numero di caratteri altrui': 'The number of traits of the others',
+  'Il numero di generazioni': 'The number of generations',
+  'l’adattamento medio del primo o del secondo gruppo di specie, nell’ultimo terzo della corsa':
+    'the mean fitness of the first or of the second group of species, in the last third of the race',
+  'Il gruppo': 'The group',
+  '1 se la corsa si è fermata perché nessuna specie può più migliorare cambiando un carattere, 0 altrimenti':
+    '1 if the race has stopped because no species can improve any more by changing a trait, 0 otherwise',
   // system/run.mjs
   'Il calcolo di «{0}» non dà un numero finito.': 'The calculation of “{0}” does not give a finite number.',
   'Uno stato è un numero.': 'A state is a number.',
@@ -874,6 +1070,12 @@ export default {
     'the strings foreign to S that no admissible detector can recognise with r bits in a row, up to 16 bits',
   'La ricerca delle lacune richiede stringhe di 16 bit al massimo.':
     'The search for holes requires strings of 16 bits at most.',
+  'le versioni successive di una scheda, scritte finché ogni altra verrebbe riconosciuta con r bit contigui da una delle precedenti; M segna con 1 le posizioni che possono cambiare':
+    'the successive versions of a card, written until any other would be recognised with r contiguous bits by one of the previous ones; M marks with 1 the positions that can change',
+  'Le posizioni che possono cambiare si indicano con una sola stringa.':
+    'The positions that can change are given by a single string.',
+  'Il numero di posizioni che possono cambiare': 'The number of positions that can change',
+  'Con questa soglia le versioni sarebbero troppe.': 'With this threshold the versions would be too many.',
   'il numero delle stringhe di un insieme': 'the number of strings in a set',
   'quanti candidati sono stati generati per ottenere i rilevatori D':
     'how many candidates were generated to obtain the detectors D',

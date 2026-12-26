@@ -73,6 +73,25 @@ Di Donath e Landsteiner, 1904, Witebsky e Rose, 1956, Garay e Lefever, 1978, e S
 
 Il modello di Nicolis e Prigogine riguarda cellule tumorali. L’applicazione a una squadra che ripulisce macchine è di questo libro, come il modello degli allarmi che si alimentano da soli, il freno e il calcolo della distribuzione a gruppi, i cui valori numerici sono scelti e non misurati.
 
+## Fonti consultate per il capitolo 8
+
+| Fonte | Che cosa se ne trae |
+|---|---|
+| Kauffman, pp. 242-255, figure 6.2-6.6 lette sulla scansione | il modello, le corse di duecento coppie, il confine $K = C$, l’effetto di $K$ sull’altra specie, le corse con quattro, otto e sedici specie |
+| [Newman e Palmer, 1999](https://arxiv.org/pdf/adap-org/9908002) | i 1585 generi di mammiferi e la costante di tempo di 4,41 ± 0,08 milioni di anni |
+| [Solé, 2022](https://link.springer.com/article/10.1007/s13752-021-00391-w) | la legge di Van Valen, l’ipotesi della Regina Rossa, la rivista fondata dall’autore |
+| [Van Valen, «Nature» 260 (1976)](https://www.nature.com/articles/260575a0.pdf) | l’obiezione di Sepkoski del 1975 |
+| [*The Evolution and Development of the Universe*, 2009](https://arxiv.org/pdf/0912.5508) | gli oltre 25.000 gruppi esaminati |
+| [Decaestecker e altri, 2007](https://lirias.kuleuven.be/retrieve/98614) | infezioni al 55, 65 e 57%, strati di due centimetri, capacità di infettare quasi costante |
+| [Gandon e altri, 2008](https://mast.queensu.ca/~tday/pdf/GandonEtAl2008.pdf) | le cautele nella lettura degli esperimenti fra tempi diversi |
+| [Kerr e altri, 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3464225) | la mixomatosi liberata in Australia nel 1950 e la mortalità del 99,8% del primo ceppo |
+| [Nachenberg, 1997](https://css.csail.mit.edu/6.566/2015/readings/virus_antivirus_coevolution.pdf) | la successione delle mosse, i diecimila virus del novembre 1996 |
+| [AV-TEST](https://www.av-test.org/en/statistics/malware/) | oltre 450.000 programmi nuovi al giorno, pagina senza data letta nel dicembre 2026 |
+
+Gli articoli in rete sono stati letti attraverso estratti; di Bak, Flyvbjerg e Lautrup, 1992, si è consultato il riassunto. L’articolo di Van Valen del 1973 è citato attraverso Solé e Newman. Il ruolo attribuito a Hamilton e la revisione semestrale del vaccino antinfluenzale appartengono alla letteratura corrente e non sono stati ricontrollati su una fonte primaria.
+
+Il calcolo delle versioni di una scheda, il modello della flotta e la formula dell’adattamento medio sono di questo libro. Il secondo è una forma nota dei modelli con due strategie che si inseguono.
+
 ## Risultati rifatti
 
 | Risultato pubblicato | Valore nella fonte | Valore ottenuto qui |
@@ -86,3 +105,9 @@ Il modello di Nicolis e Prigogine riguarda cellule tumorali. L’applicazione a 
 | LISYS, 4 giorni di prova e 14 di vita: quota di immaturi | 23% ± 1 | 22,2% in teoria; 22,3% con rilevatori che non riconoscono nulla |
 | Equazione 6.5, soglia superiore con $\theta = 0{,}1$ | 3,025 | 3,026 |
 | Axelsson, allarmi fondati con un errore su centomila | 66% | 67% |
+| Kauffman, figura 6.4: coppie ferme su 200, $C = 1$, $K = 2$, 8, 16 | 67, 129, 172 | 53, 116, 166, da 1.000 coppie |
+| La stessa, $C = 8$, $K = 8$ e 16; $C = 20$, $K = 16$ | 6, 85, 12 | 6, 74, 13 |
+| La stessa, adattamento di chi corre, $C = 8$, $K = 2$, 8, 16 | 0,582; 0,613; 0,620 | 0,561; 0,594; 0,603 |
+| La stessa, $C = 20$, $K = 2$, 8, 16 | 0,542; 0,560; 0,574 | 0,522; 0,539; 0,555 |
+
+Le corse di Kauffman si fermano un poco più spesso delle nostre e raggiungono valori più alti di due centesimi. Nella figura 6.3 lo scarto è maggiore: con $C = 8$ e $K = 16$ quasi tutte le coppie si sono fermate dopo mille generazioni, mentre qui ne resta in corsa il 14%. Il testo non precisa come siano scelti i legami né in quale momento del turno si legga l’adattamento.

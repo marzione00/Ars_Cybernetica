@@ -13,7 +13,7 @@ Edelman riassume in tre condizioni i sistemi selettivi: una sorgente di varietà
 | **5 · La soglia del contagio** | La diffusione dei primi virus fra i calcolatori | La soglia di un’epidemia su una rete e l’effetto di un segnale di arresto | Eichin e Rochlis; Kephart e White; Kermack e McKendrick |
 | **6 · Un’immunità costruita** | Panum alle Fær Øer; ARTIS e LISYS | L’equilibrio fra memoria, ricambio dei rilevatori e falsi allarmi | Hofmeyr e Forrest; Glickman, Balthrop e Forrest; Floreano e Mattiussi, § 5.8 |
 | **7 · La difesa che ferisce** | Donath e Landsteiner, 1904; gli aggiornamenti difettosi del 2010 e del 2024 | Le due soglie della bistabilità e l’isteresi | Nicolis e Prigogine, cap. 6; Garay e Lefever; Axelsson |
-| 8 · Correre per restare fermi | I paesaggi accoppiati di Kauffman | L’effetto della coevoluzione sull’adattamento medio | Kauffman, cap. 6 |
+| **8 · Correre per restare fermi** | La legge di Van Valen, 1973; il fango di Heverlee | Il numero delle versioni di una scheda e l’effetto della coevoluzione sull’adattamento medio | Kauffman, cap. 6; Decaestecker e altri; Nachenberg |
 | 9 · Le definizioni di Gaia | L’ipotesi di Lovelock e Margulis | La distinzione fra le versioni debole, coevolutiva e omeostatica, con una prova per ciascuna | Tyrrell; Jabr |
 | 10 · Il mondo delle margherite | Watson e Lovelock, 1983 | La temperatura di equilibrio e l’intervallo di regolazione | Watson e Lovelock; Tyrrell |
 | 11 · I cicli della Terra | La ricerca di un termostato geologico | Segno e tempo caratteristico degli anelli del carbonio | Tyrrell; Jabr |
@@ -24,15 +24,15 @@ Edelman riassume in tre condizioni i sistemi selettivi: una sorgente di varietà
 
 La vicenda dell’*Anfitrite* accompagna i capitoli nell’ordine. Nei primi tre l’equipaggio scopre che la velocità, la temperatura delle serre e la distribuzione dei compiti si mantengono da sole, per ragioni diverse. Dal quarto all’ottavo l’ufficio di sanità affronta le schede che si copiano. Dal nono al dodicesimo le serre vengono sigillate per una tempesta, e il meccanico deve capire fino a che punto si governino senza di lui. Nell’ultimo si legge finalmente il ruolo di equipaggio, con la riga rimasta in bianco.
 
-Il capitolo 5 comincia dalla domanda con cui il 4 si chiude: quante schede derivano da una sola scheda sfuggita, prima che qualcuno se ne accorga. Il 6 comincia da quella con cui si chiude il 5: chi ricordi una scheda già riconosciuta, in un ufficio dove ogni rilevatore può essere sostituito. Il 7 comincia da quella con cui si chiude il 6: quanto sia costato un allarme dato dalla memoria per una scheda della nave. L’8 comincia da quella con cui si chiude il 7: quante volte una scheda possa essere riscritta per sfuggire ai rilevatori.
+Il capitolo 5 comincia dalla domanda con cui il 4 si chiude: quante schede derivano da una sola scheda sfuggita, prima che qualcuno se ne accorga. Il 6 comincia da quella con cui si chiude il 5: chi ricordi una scheda già riconosciuta, in un ufficio dove ogni rilevatore può essere sostituito. Il 7 comincia da quella con cui si chiude il 6: quanto sia costato un allarme dato dalla memoria per una scheda della nave. L’8 comincia da quella con cui si chiude il 7: quante volte una scheda possa essere riscritta per sfuggire ai rilevatori. Il 9 comincia da quella con cui si chiude l’8: se una serra sigillata si governi da sé.
 
 ## Ordine di lavoro
 
 1. Capitolo 4, che fissa registro, ritmo, figure e strumenti. Completo.
-2. Capitoli 5–8 (completi fino al 7), che completano la parte sull’immunità e sui virus informatici, la più estesa del libro.
+2. Capitoli 5–8, sull’immunità e sui virus informatici, la parte più estesa del libro. Completi.
 3. Capitoli 1–3, che forniscono la teoria della regolazione.
 4. Capitoli 9–12, e infine il 13.
 
 Ogni capitolo comprende le due edizioni, una decina di figure, quattro esercizi e le prove sui numeri citati. Si pubblica un capitolo per volta, con un solo caricamento, per limitare i controlli automatici di GitHub.
 
-Il linguaggio dell’officina descrive reti di macchine dal capitolo 5 e uffici di rilevatori dal 6. Per il capitolo 2 servirà un’istruzione che cambi un parametro al verificarsi di una condizione.
+Il linguaggio dell’officina descrive reti di macchine dal capitolo 5 uffici di rilevatori dal 6 e specie in corsa dall’8. Per il capitolo 2 servirà un’istruzione che cambi un parametro al verificarsi di una condizione.

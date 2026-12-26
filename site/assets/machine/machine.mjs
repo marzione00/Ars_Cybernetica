@@ -10,6 +10,7 @@ import { curve } from './curve.mjs';
 import { isNetwork, map } from './map.mjs';
 import { isService, office } from './office.mjs';
 import { phase } from './phase.mjs';
+import { isRace, race } from './race.mjs';
 import { repertoire } from './repertoire.mjs';
 import { table } from './results.mjs';
 import { ring } from './ring.mjs';
@@ -22,6 +23,7 @@ const VIEWS = {
   strings: { name: it`Stringhe`, draw: repertoire },
   map: { name: it`Rete`, draw: map },
   office: { name: it`Ufficio`, draw: office },
+  race: { name: it`Corsa`, draw: race },
   time: { name: it`Tempo`, draw: time },
   phase: { name: it`Fasi`, draw: phase },
   loop: { name: it`Anello`, draw: ring },
@@ -93,6 +95,7 @@ export class Machine {
       strings: some(value => value instanceof Strings),
       map: some(isNetwork),
       office: some(isService),
+      race: some(isRace),
       time: moving,
       phase: moving,
       loop: moving,

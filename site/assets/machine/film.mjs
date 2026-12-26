@@ -14,16 +14,16 @@ export function lastOf({ program, result }, item, wanted) {
 }
 /**
  * drawing and curve are { node, at(day) }; legend is a node. «whole» is for a course that goes on by whole days, «made»
- * says that the present instruction has made it.
+ * says that the present instruction has made it; «unit» is the name of what passes, when it is not a day.
  */
-export function film({ drawing, legend, curve, end, whole = false, made }, work) {
+export function film({ drawing, legend, curve, end, whole = false, unit = it`giorno`, made }, work) {
   const show = day => {
     const at = whole ? Math.round(day) : day;
     drawing.at(at);
     curve.at(at);
   };
   const day = slider({
-    label: it`giorno`,
+    label: unit,
     min: 0,
     max: end,
     step: whole ? 1 : end / 400 || 1,

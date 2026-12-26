@@ -62,9 +62,13 @@ function card(name, set, test) {
       return { places: first < 0 ? [] : reasons(test, test.detectors.items[first], items[y], length) };
     });
   const known = test?.found.filter(({ hits }) => hits).length;
+  const count =
+    items.length === 1
+      ? it`una stringa di ${length} bit`
+      : it`${whole(items.length)} stringhe di ${length} bit`;
   const told = test
     ? it`Riconosciute ${whole(known)} su ${whole(items.length)}, cioè ${percent(known / items.length)}`
-    : it`${whole(items.length)} stringhe di ${length} bit`;
+    : count;
   return el(
     'li',
     { class: test ? 'tested' : '' },

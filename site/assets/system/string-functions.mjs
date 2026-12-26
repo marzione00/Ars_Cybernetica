@@ -4,9 +4,11 @@ import { COST, WORK } from './budget.mjs';
 import { stop, whole } from './demands.mjs';
 import { changed, contiguous, equal, full, holes, mature, randomStrings } from './strings.mjs';
 import { Strings } from './values.mjs';
+import { mostVersions, versions } from './versions.mjs';
 
 const MOST = 10000; // strings in a set
 const MOST_TRIES = 400000; // candidates of a selection
+const MOST_FREE = 16; // positions of a card that may change
 
 function sameLength(a, b, line) {
   if (a.length !== b.length)
@@ -137,6 +139,24 @@ export const ON_STRINGS = {
       whole(r, 1, self.length, it`La soglia`, line);
       spend(COST.search, line);
       return new Strings(holes(self.items, self.length, r), self.length);
+    },
+  },
+  versions: {
+    takes: 'sn',
+    chance: true,
+    example: 'versions(M, 8)',
+    does: it`le versioni successive di una scheda, scritte finché ogni altra verrebbe riconosciuta con r bit contigui da una delle precedenti; M segna con 1 le posizioni che possono cambiare`,
+    work([marks, r], { line, random, spend }) {
+      if (marks.items.length !== 1)
+        stop(it`Le posizioni che possono cambiare si indicano con una sola stringa.`, line);
+      whole(r, 1, marks.length, it`La soglia`, line);
+      const [free] = marks.items;
+      const count = [...free.toString(2)].filter(bit => bit === '1').length;
+      whole(count, 0, MOST_FREE, it`Il numero di posizioni che possono cambiare`, line);
+      const most = mostVersions(free, marks.length, r);
+      if (most > MOST_FREE ** 2) stop(it`Con questa soglia le versioni sarebbero troppe.`, line);
+      spend(2 ** count * most + most * COST.string, line);
+      return new Strings(versions(free, marks.length, r, random), marks.length);
     },
   },
   size: {

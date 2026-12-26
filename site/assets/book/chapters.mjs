@@ -88,6 +88,7 @@ export const CHAPTERS = [
   {
     number: 8,
     path: 'coevoluzione',
+    ready: true,
     part: 1,
     symbol: 'corsa',
     title: [it`Correre`, it`per restare fermi`],

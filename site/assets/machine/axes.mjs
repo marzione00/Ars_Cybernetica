@@ -28,7 +28,7 @@ export function room(values, margin = 0.06) {
 }
 /** { x, y, node }: the two scales and the drawing of the frame. */
 export function axes([x0, x1], [y0, y1], { width = 640, height = 300, across = '', up = '' } = {}) {
-  const [left, right, top, bottom] = [58, width - 16, 16, height - 38];
+  const [left, right, top, bottom] = [58, width - 24, 16, height - 38];
   const x = value => round(left + ((value - x0) / (x1 - x0)) * (right - left));
   const y = value => round(bottom - ((value - y0) / (y1 - y0)) * (bottom - top));
   const digits = span => Math.max(0, Math.min(4, 2 - Math.floor(Math.log10(span))));

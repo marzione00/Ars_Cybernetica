@@ -31,7 +31,7 @@ Ogni cartella di `site/assets/` conosce soltanto quelle che la precedono in ques
 | Cartella | Contenuto |
 |---|---|
 | `common/` | lingue, elementi della pagina, numeri, Markdown e formule, uso senza rete, tema, intestazione con il menu dei capitoli |
-| `system/` | il linguaggio e i calcoli: `words`, `expressions`, `compile`, `functions` (con `string-functions`, `network-functions` e `office-functions`), `strings`, `network`, `outbreak`, `office`, `values`, `demands`, `random`, `budget`, `run`, `loop` |
+| `system/` | il linguaggio e i calcoli: `words`, `expressions`, `compile`, `functions` (con `string-functions`, `network-functions`, `office-functions` e `race-functions`), `strings`, `network`, `outbreak`, `office`, `race`, `versions`, `values`, `demands`, `random`, `budget`, `run`, `loop` |
 | `figures/` | le figure; `engine/` contiene la scena isometrica, il foglio piano e la cornice con i comandi |
 | `machine/` | un programma al lavoro: cursori, passi, viste, valori. È lo stesso componente nei capitoli e nell’officina |
 | `book/` | elenco dei capitoli, lettura dei manoscritti, pagina di un capitolo, commenti, verifica degli esercizi |

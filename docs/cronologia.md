@@ -1,5 +1,14 @@
 # Cronologia
 
+## 0.5.0
+
+26 dicembre 2026. Capitolo 8, «Correre per restare fermi», in italiano e in inglese. Con esso la parte sull’immunità è completa.
+
+- Undici figure e la copertina, cinque banchi di prova, quattro esercizi.
+- Specie che si adattano l’una all’altra nel linguaggio dell’officina (`species`, `race`, `fitness`, `settled`), con la vista «Corsa»: è il modello a paesaggi accoppiati di Kauffman.
+- Versioni successive di una scheda (`versions`), con il limite imposto dalla finestra che ha meno posizioni libere.
+- Calcolo dell’adattamento medio di specie in corsa, confrontato con le simulazioni e con i valori della figura 6.4 di Kauffman in una prova automatica.
+
 ## 0.4.0
 
 26 dicembre 2026. Capitolo 7, «La difesa che ferisce», in italiano e in inglese.

@@ -2,10 +2,11 @@
 import { it } from '../common/i18n.mjs';
 import { number, percent, whole } from '../common/numbers.mjs';
 import { degree } from '../system/network.mjs';
-import { Network, Office, Outbreak, Strings, Traffic, Watch } from '../system/values.mjs';
+import { Network, Office, Outbreak, Race, Species, Strings, Traffic, Watch } from '../system/values.mjs';
 import { figure } from './results.mjs';
 
 function setOf(name, { items, length, tries, asked }) {
+  if (tries === undefined && items.length === 1) return it`${name} contiene una stringa di ${length} bit.`;
   if (tries === undefined) return it`${name} contiene ${whole(items.length)} stringhe di ${length} bit.`;
   const told = it`Sono stati generati ${whole(tries)} candidati: ${whole(tries - items.length)} sono stati eliminati perché riconoscevano una stringa del proprio, e ${whole(items.length)} formano ${name}.`;
   return items.length < asked
@@ -47,6 +48,14 @@ function trafficOf(name, { passing: { own, copies, renewal, visits } }) {
 }
 const watchOf = (name, watch) =>
   it`${name} è il servizio dell’ufficio per ${whole(watch.days)} giorni: delle ${whole(watch.visits.length)} schede estranee arrivate ne sono state scoperte ${whole(watch.amount)}, e i falsi allarmi sono stati ${whole(watch.alarms.filter(({ own }) => own).length)}.`;
+const speciesOf = (name, { count, traits, links }) =>
+  it`${name} è un gruppo di specie: ${whole(count)}, con ${whole(traits)} caratteri ciascuna e ${whole(links)} legami per carattere.`;
+function raceOf(name, { amount, generations, moves, stopped }) {
+  const told = it`${name} è la corsa di ${whole(amount)} specie per ${whole(generations)} generazioni, con ${whole(moves.length)} cambiamenti.`;
+  return stopped === null
+    ? told + it` Alla fine è ancora in corso.`
+    : told + it` Si è fermata alla generazione ${whole(stopped)}.`;
+}
 const TOLD = [
   [Strings, setOf],
   [Network, networkOf],
@@ -54,6 +63,8 @@ const TOLD = [
   [Office, officeOf],
   [Traffic, trafficOf],
   [Watch, watchOf],
+  [Species, speciesOf],
+  [Race, raceOf],
 ];
 /** What an instruction has put under a name. */
 function made(name, value) {

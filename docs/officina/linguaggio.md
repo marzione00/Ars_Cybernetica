@@ -22,6 +22,10 @@ Un nome si dichiara prima di usarlo e una volta sola. Un parametro con estremi e
 
 **Uffici.** `office` descrive un ufficio di rilevatori, `patience` ne alza la soglia di allarme, `memory` vi riserva dei posti. `traffic` descrive le schede della nave che gli passano davanti, `renew` ne sostituisce una parte ogni giorno, `visits` vi aggiunge schede estranee, e si può ripetere. `serve` li mette insieme e dà il servizio, che `trial`, `kept`, `mistakes`, `found` ed `ever` misurano. Un ufficio ha fino a 1.000 rilevatori, un servizio fino a 2.000 giorni.
 
+**Versioni di una scheda.** `versions(M, r)` scrive una scheda finché ogni altra versione sarebbe riconosciuta da una delle precedenti; `M` è una sola stringa, che segna con 1 le posizioni che possono cambiare, sedici al massimo.
+
+**Specie.** `species(s, N, K)` descrive un gruppo di `s` specie con `N` caratteri e `K` legami interni. `race(A, B, C, d)` fa correre due gruppi per `d` generazioni, dove `C` caratteri di ciascuna altra specie pesano su ogni carattere. `fitness(R, 1)` e `fitness(R, 2)` danno l’adattamento medio dei due gruppi, `settled(R)` dice se la corsa si è fermata. Una corsa ha fino a 16 specie, 24 caratteri e 5.000 generazioni.
+
 **Limiti.** 40.000 caratteri, 200 istruzioni, numeri fino a $10^{12}$, 10.000 stringhe per insieme, 400.000 candidati per una selezione. Il lavoro di un’esecuzione si misura in confronti fra stringhe e ne ammette 100 milioni; le altre operazioni hanno un costo proporzionato, scritto in `site/assets/system/budget.mjs`. Oltre, il programma si ferma con un messaggio.
 
 **Errori.** Ogni errore porta il numero della riga e, quando è possibile, un suggerimento.

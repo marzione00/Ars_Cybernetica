@@ -95,7 +95,7 @@ La misura riguarda l'estensione del danno e differisce dalla stabilità omeostat
 
 ### Coevoluzione NKC
 
-Condizione da verificare (p. 279): la coevoluzione riesce quando l'accoppiamento interno K è all'incirca pari al prodotto fra l'accoppiamento esterno C e il numero S delle specie con cui ciascuna interagisce. Modello ancora da realizzare.
+Condizione da verificare (p. 279): la coevoluzione riesce quando l'accoppiamento interno K è all'incirca pari al prodotto fra l'accoppiamento esterno C e il numero S delle specie con cui ciascuna interagisce. Realizzata nel capitolo 8 dalla funzione `race`: per una coppia il confine $K = C$ è approssimativo, e per $S$ specie tutte legate fra loro l’adattamento medio dipende dal prodotto $(S - 1) \, C$.
 
 ## 7. Figure animate proposte
 

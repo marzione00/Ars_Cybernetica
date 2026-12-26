@@ -558,3 +558,57 @@ svg.office {
 .legend.staff .wrong::before {
   border: 3px solid var(--red);
 }
+
+/* A race of species. The two groups differ in shape too: full and hatched columns, full and dashed curves. */
+svg.race {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--field);
+  border: 1px solid var(--line);
+}
+.race rect {
+  stroke-width: 1.4;
+  fill-opacity: 0.35;
+}
+.race .one {
+  fill: var(--accent);
+  stroke: var(--accent);
+}
+.race .two {
+  fill: var(--second);
+  stroke: var(--second);
+  stroke-dasharray: 5 3;
+}
+.race .moved {
+  fill-opacity: 0.8;
+}
+.race .half {
+  stroke: var(--muted);
+  stroke-dasharray: 3 4;
+}
+.race .note {
+  font: 12px var(--mono);
+  fill: var(--muted);
+}
+.plot.racing .curve {
+  fill: none;
+  stroke-width: 1.6;
+}
+.plot.racing .one {
+  stroke: var(--accent);
+}
+.plot.racing .two {
+  stroke: var(--second);
+  stroke-dasharray: 7 3;
+}
+.plot.racing .halt {
+  stroke: var(--bright);
+  stroke-width: 1.6;
+}
+.legend .halt::before {
+  width: 0;
+  height: 14px;
+  border-top: 0;
+  border-left: 3px solid var(--bright);
+}

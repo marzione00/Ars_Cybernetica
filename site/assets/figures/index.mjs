@@ -47,6 +47,19 @@ const FIGURES = {
   freno: () => import('./excess/brake.mjs'),
   scaglioni: () => import('./excess/waves.mjs'),
   minuti: () => import('./excess/minutes.mjs'),
+  // Running to stay in the same place
+  corsa: () => import('./chase/pair.mjs'),
+  sopravvivenza: () => import('./chase/survival.mjs'),
+  riscritta: () => import('./chase/rewritten.mjs'),
+  finestre: () => import('./chase/windows.mjs'),
+  inseguimento: () => import('./chase/orbit.mjs'),
+  stagno: () => import('./chase/pond.mjs'),
+  legami: () => import('./chase/links.mjs'),
+  terreno: () => import('./chase/ground.mjs'),
+  corse: () => import('./chase/runs.mjs'),
+  arresto: () => import('./chase/halt.mjs'),
+  altezza: () => import('./chase/heights.mjs'),
+  mosse: () => import('./chase/moves.mjs'),
 };
 export const NAMES = Object.keys(FIGURES);
 
