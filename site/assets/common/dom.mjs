@@ -16,8 +16,14 @@ function fill(node, options, children) {
 }
 export const el = (tag, options = {}, ...children) => fill(document.createElement(tag), options, children);
 const SVG = 'http://www.w3.org/2000/svg';
+/** Numbers keep three decimals: the last digits of a calculation change from one engine to another, and nobody sees them. */
+const short = value => (typeof value === 'number' ? Math.round(value * 1000) / 1000 : value);
 export const svg = (tag, options = {}, ...children) =>
-  fill(document.createElementNS(SVG, tag), options, children);
+  fill(
+    document.createElementNS(SVG, tag),
+    Object.fromEntries(Object.entries(options).map(([name, value]) => [name, short(value)])),
+    children,
+  );
 export const button = (label, onclick, options = {}) =>
   el('button', { type: 'button', onclick, ...options }, label);
 

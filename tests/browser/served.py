@@ -101,11 +101,12 @@ def ready(page, address):
 
 
 def walk(page):
-    """Scrolls to the end, so that every figure and every bench is prepared."""
+    """Scrolls to the end, so that every figure and every bench is prepared: each place is seen for two frames."""
     page.evaluate("""async () => {
       for (let y = 0; y < document.documentElement.scrollHeight; y += 500) {
         scrollTo(0, y);
-        await new Promise(yes => setTimeout(yes, 25));
+        for (let k = 0; k < 2; k++) await new Promise(requestAnimationFrame);
+        await new Promise(yes => setTimeout(yes, 10));
       }
     }""")
     page.wait_for_function("!document.querySelector('.bench .still')", timeout=40000)
