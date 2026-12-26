@@ -5,13 +5,13 @@ Versione 0.13.0, 26 dicembre 2026, Chromium su Linux, comando `python3 tools/che
 | Prova | Esito |
 |---|---|
 | Forma e regole del codice (Prettier, ESLint, Ruff) | superata |
-| Prove unitarie | 188 superate, fra le quali 10.000 programmi e 20.000 testi composti a caso |
-| Impronte SHA-256 di 314 file, SRI di 2.422 risorse e moduli | coerenti |
+| Prove unitarie | 191 superate, fra le quali 10.000 programmi e 20.000 testi composti a caso |
+| Impronte SHA-256 di 315 file, SRI di 2.424 risorse e moduli | coerenti |
 | `book` | ingresso, menu dei capitoli, 57 banchi, livelli di lettura, officina, esercizi, telefono a 360 e 390 pixel, stampa in PDF, lettura senza JavaScript |
 | `figures` | 115 figure e 350 momenti in ciascuna lingua, dentro la propria cornice, più le tredici copertine |
 | `english` | nessuna parola italiana in pagine, figure, banchi, errori |
 | `accessibility` | axe-core, 35 situazioni per due larghezze e due temi, nessuna violazione; uso con la tastiera |
-| `attacks` | testi, collegamenti, programmi e cornici ostili; 68 moduli dell’officina alterati uno alla volta e mai eseguiti |
+| `attacks` | testi, collegamenti, programmi e cornici ostili, avvio nella finestra del sito dell’autore; 69 moduli dell’officina alterati uno alla volta e mai eseguiti |
 | `offline` | uso senza rete, copie alterate, passaggio di versione |
 
 ## Che cosa non è stato verificato

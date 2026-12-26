@@ -30,7 +30,7 @@ Ogni cartella di `site/assets/` conosce soltanto quelle che la precedono in ques
 
 | Cartella | Contenuto |
 |---|---|
-| `common/` | lingue, elementi della pagina, numeri, Markdown e formule, uso senza rete, tema, intestazione con il menu dei capitoli |
+| `common/` | lingue, elementi della pagina, numeri, Markdown e formule, uso senza rete, regola sulle pagine che possono mostrare l’officina, tema, intestazione con il menu dei capitoli |
 | `system/` | il linguaggio e i calcoli: `words`, `expressions`, `compile`, `functions` (con `string-functions`, `network-functions`, `office-functions`, `race-functions`, `search-functions`, `lamp-functions` e `world-functions`), `strings`, `network`, `outbreak`, `office`, `race`, `versions`, `homeostat`, `lamps`, `worlds`, `values`, `demands`, `random`, `budget`, `run`, `loop` |
 | `figures/` | le figure; `engine/` contiene la scena isometrica, il foglio piano e la cornice con i comandi |
 | `machine/` | un programma al lavoro: cursori, passi, viste, valori. È lo stesso componente nei capitoli e nell’officina |
