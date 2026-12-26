@@ -8,7 +8,7 @@ import re
 import shutil
 import tempfile
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, urlsplit
 
 from playwright.sync_api import expect
 from served import PAGES, SITE, chromium, ready, report, serve, watched
@@ -133,6 +133,31 @@ def programs(context, base):
     report('programmi: testo ostile inerte, calcoli senza misura fermati con un messaggio')
 
 
+PORTAL = 'https://www.mdctopologicalmanifolds.it/'
+# The site again, at a public address: from the page of another site the browser does not let a frame reach this computer.
+PUBLISHED = 'https://laboratorio.invalid/'
+WINDOW = """<!doctype html><iframe src="{}" width="1200" height="760"></iframe><script>
+addEventListener('message', e => {{
+  const frame = document.querySelector('iframe');
+  if (e.source === frame.contentWindow && e.data === 'mdc:module') e.source.postMessage('mdc:portal', e.origin);
+}});
+</script>"""
+
+
+def in_window(context, name):
+    """A page of the site inside the window that the author's site opens for it."""
+    page = context.new_page()
+    page.route(
+        PORTAL, lambda route: route.fulfill(content_type='text/html', body=WINDOW.format(PUBLISHED + name))
+    )
+    page.route(
+        PUBLISHED + '**',
+        lambda route: route.fulfill(path=SITE / urlsplit(route.request.url).path.lstrip('/')),
+    )
+    page.goto(PORTAL)
+    return page
+
+
 def frames(context, base):
     """The workshop refuses to work inside another page."""
     with tempfile.TemporaryDirectory() as temp:
@@ -145,7 +170,14 @@ def frames(context, base):
             frame = page.frame_locator('iframe')
             expect(frame.locator('body')).to_have_text('Apri l’officina in una scheda propria.')
             page.close()
-    report('cornici: dentro un’altra pagina l’officina non si avvia')
+    page = in_window(context, 'lab.html')
+    expect(page.frame_locator('iframe').locator('html')).to_have_attribute(
+        'data-ready', 'true', timeout=20000
+    )
+    page.close()
+    report(
+        'cornici: dentro un’altra pagina l’officina non si avvia, tranne che nella finestra del sito dell’autore'
+    )
 
 
 def changed(context):

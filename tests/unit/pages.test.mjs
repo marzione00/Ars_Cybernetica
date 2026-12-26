@@ -140,7 +140,8 @@ test('nessun dato riservato e nessun indirizzo inatteso nel codice', () => {
     for (const [address] of read(name).matchAll(/https?:\/\/[\w.-]+[^\s'"`)]*/g))
       assert.match(
         address,
-        /^https?:\/\/(?:www\.w3\.org|marzione00\.github\.io|github\.com\/marzione00)\//,
+        // The two origins at the end are the author's site: assets/common/portal.mjs.
+        /^https?:\/\/(?:www\.w3\.org|marzione00\.github\.io|github\.com\/marzione00)\/|^https:\/\/(?:marzione00\.github\.io|www\.mdctopologicalmanifolds\.it)$/,
         name,
       );
 });

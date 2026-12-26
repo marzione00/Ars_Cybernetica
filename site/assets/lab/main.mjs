@@ -4,6 +4,7 @@ import { $, tabs } from '../common/dom.mjs';
 import { it } from '../common/i18n.mjs';
 import { header } from '../common/header.mjs';
 import { offline } from '../common/offline.mjs';
+import { admitted } from '../common/portal.mjs';
 import { CHAPTERS } from '../book/chapters.mjs';
 import { Machine } from '../machine/machine.mjs';
 import { Editor } from './editor.mjs';
@@ -136,7 +137,7 @@ async function start() {
   await offline();
 }
 
-if (window.top !== window.self) {
+if (!(await admitted())) {
   document.body.replaceChildren(it`Apri l’officina in una scheda propria.`);
   throw Error(it`L’officina non si apre dentro un’altra pagina.`);
 }
