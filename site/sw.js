@@ -3,7 +3,7 @@
 //
 // A new release arrives with a new number: the browser downloads it beside the old one, which goes on serving the open
 // pages, and uses it when they have all been closed.
-const VERSION = '0.5.0';
+const VERSION = '0.5.1';
 const PREFIX = `cybernetica ${new URL(self.registration.scope).pathname} `;
 const NAME = PREFIX + VERSION;
 const SCOPE = self.registration.scope;
@@ -82,6 +82,7 @@ const SUMS = {
   'assets/common/math.mjs': 'ZxWIaTUhvyztVYSWOgER32N/lvZFTJiZJYXr/9Wu3r0=',
   'assets/common/numbers.mjs': 'wgKP8ajtV5VAiGiDjQ5YQaS6q2/6/p4NmJ/Z7U2YaNo=',
   'assets/common/offline.mjs': 'HizXqCrLSobr7eWkJAS6lfRM1QoQGckIkEanoEvmN54=',
+  'assets/common/portal.mjs': 'IauB0DP8ViWzvf18y2DxCv7F4OrI9MQf/Bm+ntcNt18=',
   'assets/common/signature.css': 'AEwQjfhFJ/tBF+a8NRW7t/Uq9myzUy4HYalInXIOW2k=',
   'assets/common/texts-en.mjs': 'g7p4Ones/cS0RYPwVzUWz24fm+qbZan0YvoV3n/1qDw=',
   'assets/common/theme-button.mjs': 'h/0+v+xLKrMiSu+puNlCN5MP8o4pWf4qrUieYpc4tB0=',
@@ -178,7 +179,7 @@ const SUMS = {
   'assets/lab/editor.mjs': 'veBMcDDxP3j8sTy6Ck96FZ+DNRNPcjwplIqrWH6UC7E=',
   'assets/lab/guide.mjs': '3WHN+3ZDZLKYLPkKAhGbIq3B3bADECea5ED1GNG9Ls8=',
   'assets/lab/lab.css': 'vekoyDI/hyIZr7HPKL69H5P3btNHf30p0cGNZeddZfM=',
-  'assets/lab/main.mjs': 'K7G6xfn3Ncfvy91uF4es1Tbds3wqLwxnMFitD2YTxGs=',
+  'assets/lab/main.mjs': 'fvZFljqYpnKi3vqRTsou+mJUlZexm6on/IO6WyHaJOk=',
   'assets/lab/sharing.mjs': '63p+9YzrJ52/vfyl0M4ijwTnpCYO0yDqoFOIlm49Ryc=',
   'assets/lab/shelf.mjs': 'OfXaIuhBchybSOo+lNhTWl+g/0ZVCYJ+0pZ57MNUPCc=',
   'assets/machine/axes.mjs': 'MDBoAZ/wXs291fYkYk7YzD0YHAJAcI7CCNdNmN/wZow=',
@@ -233,18 +234,18 @@ const SUMS = {
   'content/it/chapters/07-autoimmunita.md': 'lerZOLnyDcLwoOSd12jD5OBfrY33eBtftAS50Nwbzqw=',
   'content/it/chapters/08-coevoluzione.md': 'PLNDWplgiuwYDM5kscvoQU4dZ1SrnGGIH5hfotzM9zE=',
   'content/it/guida.md': 'X18PW22PTqu0TIE0IcSNghJxww6uVXh1exTGBgRtZ7o=',
-  'crediti.html': 'XxohDFYYMeLK85D+QJ2DXK/rt3FG79CIilhgDyuk1y0=',
+  'crediti.html': '1SE/hdUD3zIwep3grL4+fQZKB1izAwNFWfIGGvsIRTw=',
   'en/artificiale/index.html': 'LBEYrWxi1Lt0ci+Kgwxa4NSycHX1mEWHrWm20XkZ0B4=',
   'en/autoimmunita/index.html': 'Ci94VhXWU+9ODV1Wii+/pKHPICsmBYRzhdtLx9SnsdU=',
   'en/coevoluzione/index.html': 'nnjWqwvf1M/KitOXfUYJXCf3L7A8HxsTlIdEN9jdIEg=',
   'en/contagio/index.html': 'lF/YpgN5hqlqJjc06SzPW9n/KF/PXDlK9oxhbcynWao=',
-  'en/credits.html': 'yb6T20W1rWoyO+Nvg2kjhgAYQI+qzeErirVXKzXA73o=',
+  'en/credits.html': 'tLsao9qUOgu656dhlyvXntDFtUoTCE+gUAjzfVT6IEQ=',
   'en/index.html': 'gRqjjrR6QUG5XOiFc3+hlAlKIkDGNQknFwy8EpaABlw=',
-  'en/lab.html': 'C+aLeJV+8v+inxYBhCV+Di1HR6PlvNZFi21u+9q5r9o=',
+  'en/lab.html': 'nh5m1h0CQHRqkOiu1IOxoW0IZl9csAYmILE3fopVqJA=',
   'en/manifest.webmanifest': '1slbvzgTc8frdPli2yNf0AdeNC6ZoezLt6E33tXGj6Q=',
   'en/proprio/index.html': 'az7QL2mF8Dfr5YH70gfJS8TJYoKEj4lBl/mL3xmbOu0=',
   'index.html': 'Ly95nMWoCIq0xGdjC/m/krcP1fX7CkaIXZ5LoXk523Q=',
-  'lab.html': 'UcJ1yYhObxHzIDmUqBQ7x0qhb0xmuBEdo+E1eoXUuPY=',
+  'lab.html': 'qVNnmxvhVTCz2+68SAuD2q3Q8gc4WwDo+5pBDtGF6hY=',
   'manifest.webmanifest': 'g94ESvPiyCBBzlpBjMbBNVmNCWOOZ+aCgyC2OgfBFWc=',
   'proprio/index.html': 'PGZEmm6BgHEBfnc6/mOBnt8a93bEU7gTIuRg+ejA84I=',
 };

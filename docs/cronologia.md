@@ -1,5 +1,11 @@
 # Cronologia
 
+## 0.5.1
+
+26 dicembre 2026. L’officina si apre anche nella finestra del sito dell’autore, Topological Manifolds.
+
+- Dentro ogni altra pagina continua a non avviarsi: `site/assets/common/portal.mjs` interroga i due soli indirizzi di quel sito e controlla l’origine della risposta.
+
 ## 0.5.0
 
 26 dicembre 2026. Capitolo 8, «Correre per restare fermi», in italiano e in inglese. Con esso la parte sull’immunità è completa.
