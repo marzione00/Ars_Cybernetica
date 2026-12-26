@@ -1,0 +1,69 @@
+# Sviluppo
+
+Guida per chi modifica il codice. Dove si trova ogni cosa è in [Struttura del progetto](struttura.md).
+
+## Preparazione
+
+Servono Node.js 22.22.2 o successivo e Python 3.12 o successivo.
+
+```sh
+npm ci
+python3 -m pip install -r tests/requirements.txt
+python3 -m playwright install chromium
+```
+
+Le ultime due righe servono per le prove nel browser e per controllare il codice Python.
+
+## Comandi
+
+| Comando | Effetto |
+|---|---|
+| `npm run format` | mette in ordine JavaScript, CSS e Python |
+| `npm run refresh` | riscrive ciò che si ricava da altro: traduzioni in ordine, pagine, impronte |
+| `npm run check` | controlla forma, regole, prove unitarie e impronte: è ciò che fa GitHub a ogni proposta |
+| `npm test` | soltanto prove unitarie e impronte |
+| `python3 tools/check.py --browser` | anche le prove in Chromium |
+| `python3 tools/check.py --browser book offline` | soltanto le prove indicate |
+
+`npm run refresh` chiama tre strumenti, che si possono usare anche da soli: `tools/translations.mjs` ordina `texts-en.mjs` ed elenca le traduzioni mancanti; `tools/pages.mjs` scrive le pagine delle due lingue; `tools/verify_release.py --refresh` riscrive impronte e attributi `integrity`. Serve dopo **ogni** modifica a `site/`: senza, il browser rifiuta i file cambiati. `python3 tools/symbols.py` ridisegna i simboli dei capitoli.
+
+## Modifiche frequenti
+
+**Una frase di un capitolo.** Si corregge nei due manoscritti, poi `npm run refresh`: [Scrivere un capitolo](scrivere-un-capitolo.md).
+
+**Una frase del codice.** Si scrive in italiano, segnata con `` it`…` ``; `${…}` indica un valore. In `texts-en.mjs` la chiave è il testo italiano, con `{0}`, `{1}` al posto dei valori.
+
+**Una pagina.** I modelli sono in `tools/book/`. Le pagine non contengono script né stili nel testo: la politica di sicurezza li rifiuta.
+
+**Una funzione del linguaggio.** Una voce di `FUNCTIONS` in `system/functions.mjs`, con ciò che riceve, un esempio e una frase. La guida e le prove la trovano da sole.
+
+**Una vista.** Un file in `machine/` con una funzione che riceve il passo e la macchina e restituisce `{ node, update }`: `update(quota)` disegna il movimento, da 0 a 1. Va collegata in `VIEWS` di `machine/machine.mjs`.
+
+**Una figura.** Un file nella cartella della sua parte, in `figures/`, che esporta `figure()` e restituisce `{ scene, steps, show }`. `Scene` disegna in isometria, `Sheet` in piano. `show(k, t)` dispone la scena nel momento `k` mentre `t` va da 0 a 1 e dipende soltanto dai suoi argomenti. Una riga in `figures/index.mjs` le dà il nome. Una figura senza momenti restituisce soltanto `scene`.
+
+**Un capitolo.** La voce è già in `book/chapters.mjs`: si aggiungono i due manoscritti e `ready: true`.
+
+## Convenzioni
+
+- Nomi e commenti sono in inglese; le frasi per chi usa il sito, i documenti e i messaggi degli strumenti in italiano.
+- Ogni file comincia con un commento che dice a che cosa serve. Gli altri commenti spiegano un motivo.
+- Un testo entra nella pagina come testo, con `el()` di `common/dom.mjs`. `innerHTML` ed `eval` non si usano, e il browser li rifiuta.
+- I calcoli non conoscono la pagina. Una figura che mostra un numero lo calcola con le funzioni di `system/`.
+- La forma del codice la decidono Prettier, ESLint e Ruff.
+
+## Prove
+
+| Prova | Che cosa controlla |
+|---|---|
+| `unit/system` | il linguaggio e i calcoli, confrontati con i risultati pubblicati, con la teoria e con procedimenti più lenti |
+| `unit/chapters` | programmi, esercizi, numeri citati nella prosa, corrispondenza fra le due lingue, figure in ogni momento |
+| `unit/notes` | un commento per ogni istruzione |
+| `unit/i18n`, `unit/pages`, `unit/modules` | traduzioni, politica delle pagine, collegamenti, dipendenze |
+| `browser/book` | un capitolo e l’officina usati come fa chi legge, anche sul telefono e senza JavaScript |
+| `browser/figures` | ogni figura percorsa per intero nelle due lingue, dentro la propria cornice |
+| `browser/english` | nessuna parola italiana nelle pagine inglesi |
+| `browser/accessibility` | regole di axe-core nei due temi e a due larghezze, uso con la tastiera |
+| `browser/attacks` | testi ostili, cornici, file modificati |
+| `browser/offline` | uso senza rete, copie alterate, passaggio a una versione nuova |
+
+Prima di proporre una versione si eseguono tutte e si aggiorna il [rapporto di collaudo](collaudo/rapporto.md).

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="author" content="Marzio De Corato">
+  <meta name="theme-color" content="#090b0a">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="Un editor per descrivere sistemi regolati e sistemi immunitari artificiali, ed eseguirli un’istruzione alla volta.">
+  <title>Officina · Ars Cybernetica</title>
+  <link rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+  <link rel="alternate" hreflang="it" href="lab.html">
+  <link rel="alternate" hreflang="en" href="en/lab.html">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="assets/images/mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/images/icon-192.png">
+  <script src="assets/common/guard.js" integrity="sha384-6QuerTVsMJKXvNb6e+3UdRvF0+sxmsR5MUZ0dir5NWIRSVXd/u8xlvcEl/WrARDh"></script>
+  <script src="assets/common/theme.js" integrity="sha384-1nfH/WyuoRvaSjlDT1fGQgypmnRkNr7MwjqCb/nhmkMZWTzXLtPQAvfLN6Jr3dBW"></script>
+  <link rel="stylesheet" href="assets/common/fonts.css" integrity="sha384-lpte+PTY+Nt5Yv5vy5i+mTWIO5snPvXskX5ytbNUFxwbEVGTUvB8DbX6SncJs/L4">
+  <link rel="stylesheet" href="assets/common/theme.css" integrity="sha384-WM7LlhZCV1LbhU3+UwxV0j/fhVCZXLKsj6fiTtMITyN2EQV2QyONoHdSeBSQViuc">
+  <link rel="stylesheet" href="assets/common/signature.css" integrity="sha384-guZVAOyggjtl2LFOGXcDCh9Mp18et0HDa8tk9fG6ED1epLk64dI9HRleKAD5qxK8">
+  <link rel="stylesheet" href="assets/book/prose.css" integrity="sha384-wdYDIbTFwif+zt4L/bjXtIC1skwlqiVMZAWzOKdlYFlZCrpsYCllC8qMX2IsJHvt">
+  <link rel="stylesheet" href="assets/machine/machine.css" integrity="sha384-ZdX6pPwM3mAu+KpavJZ0KfLMqlwbKVsZU17YgP5Q8gZuWTv/JCm7r3c0IMaMiz1R">
+  <link rel="stylesheet" href="assets/lab/lab.css" integrity="sha384-eQWW95XOClToYkb5A+StkqnQ3qVaGLcnSG+R9EQBQ2DZrMOmDN5xPQRNX6CJi14h">
+  <script type="module" src="assets/lab/main.mjs" integrity="sha384-gzUHyX7rxh0hYyag/ILc2ZUmIkjK9OipIepshCGRGrt7mJGgHbmlGCsXbXLmgzZY"></script>
+</head>
+<body>
+  <a class="skip" href="#editor">Vai all’editor</a>
+  <header class="top">
+    <a class="brand" href="./">
+      <img src="assets/images/mark.svg" width="32" height="32" alt="">
+      <span>Ars <strong>Cybernetica</strong></span>
+    </a>
+    <nav class="modules" aria-label="Pagine">
+      <a href="./proprio/">Proprio ed estraneo</a>
+      <a href="./lab.html" aria-current="page">Officina</a>
+      <a href="./crediti.html">Crediti</a>
+    </nav>
+    <a class="tongue" id="tongue" href="en/lab.html" hreflang="en" lang="en" title="English">EN</a>
+    <button type="button" id="theme" class="quiet">Tema chiaro</button>
+  </header>
+  <main id="lab" data-area="study">
+    <h1 class="sr-only">Officina</h1>
+    <section id="study" class="area" aria-label="Studio">
+      <div class="tabs">
+        <div role="tablist" id="study-tabs" aria-label="Studio">
+          <button type="button" role="tab" id="tab-examples" aria-controls="panel-examples" aria-selected="true">Esempi</button>
+          <button type="button" role="tab" id="tab-exercises" aria-controls="panel-exercises" aria-selected="false" tabindex="-1">Esercizi</button>
+          <button type="button" role="tab" id="tab-guide" aria-controls="panel-guide" aria-selected="false" tabindex="-1">Guida</button>
+        </div>
+      </div>
+      <div id="panel-examples" class="panel" role="tabpanel" aria-labelledby="tab-examples" tabindex="0"></div>
+      <div id="panel-exercises" class="panel" role="tabpanel" aria-labelledby="tab-exercises" tabindex="0" hidden></div>
+      <div id="panel-guide" class="panel" role="tabpanel" aria-labelledby="tab-guide" tabindex="0" hidden></div>
+    </section>
+    <section id="code" class="area" aria-label="Programma">
+      <div class="tools run-tools">
+        <button type="button" id="run" class="primary">Esegui</button>
+        <button type="button" id="check" hidden>Verifica esercizio</button>
+        <button type="button" id="share" class="quiet">Copia collegamento</button>
+        <button type="button" id="download" class="quiet">Scarica testo</button>
+      </div>
+      <div id="editor-host" class="editor"></div>
+      <div class="status-line">
+        <span id="editor-keys">Ctrl/⌘ Invio: esegui</span>
+        <span id="told" role="status"></span>
+      </div>
+    </section>
+    <section id="result" class="area" aria-label="Sistema">
+      <div id="panel-machine" class="panel"></div>
+    </section>
+  </main>
+  <footer class="signature slim">
+    <div>
+      <p><strong>Marzio De Corato</strong> · Licenza <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.it">CC BY-NC-SA 4.0</a></p>
+      <nav aria-label="Informazioni sul sito">
+        <a href="./crediti.html">Licenza e crediti</a>
+        <a href="https://github.com/marzione00/Ars_Cybernetica">Codice del sito</a>
+      </nav>
+    </div>
+  </footer>
+  <nav class="areas-bar" aria-label="Parti dell’officina">
+    <button type="button" data-area="study" aria-pressed="true">Studio</button>
+    <button type="button" data-area="code" aria-pressed="false">Programma</button>
+    <button type="button" data-area="result" aria-pressed="false">Sistema</button>
+  </nav>
+  <noscript>
+    <p class="notice">Il testo si legge anche senza JavaScript, che serve per le figure animate, i banchi di prova e l’officina.</p>
+  </noscript>
+</body>
+</html>

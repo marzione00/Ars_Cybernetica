@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: Per citare Ars Cybernetica si possono usare questi dati.
+title: Ars Cybernetica
+abstract: Libro online con officina su cibernetica, sistemi immunitari, virus informatici e teoria di Gaia.
+type: software
+authors:
+  - family-names: De Corato
+    given-names: Marzio
+version: 0.1.0
+date-released: 2026-12-26
+license: CC-BY-NC-SA-4.0
+url: https://marzione00.github.io/Ars_Cybernetica/
+repository-code: https://github.com/marzione00/Ars_Cybernetica

@@ -1,0 +1,69 @@
+"""The English pages: the same book and the same workshop, with no Italian left on the screen."""
+
+import re
+
+from playwright.sync_api import expect
+from served import CHAPTERS, ROOT, chromium, ready, report, serve, walk, watched
+
+SOURCE = (ROOT / 'tests/support/italian.mjs').read_text()
+WORDS = re.search(r'\(\?:il\|gli.*?\)(?=\(\?!)', SOURCE)[0]
+ITALIAN = re.compile(r'(?<![\w.{-])' + WORDS + r'(?!\w)', re.I)
+
+
+def read(page, where):
+    text = page.evaluate("document.body.innerText + ' ' + document.title")
+    names = page.evaluate(
+        "[...document.querySelectorAll('[aria-label],[title]')].map(n => n.ariaLabel ?? n.title).join(' · ')"
+    ).replace('Italiano', '')
+    found = ITALIAN.search(text) or ITALIAN.search(names) or re.search('[«»—]', text)
+    assert not found, (where, found[0], text[max(0, found.start() - 60) : found.end() + 60])
+
+
+def main():
+    with serve() as base, chromium(locale='en-GB', reduced_motion='reduce') as context:
+        page = watched(context, base)
+        for name in ('en/', 'en/credits.html'):
+            page.goto(base + name)
+            read(page, name)
+        page.goto(base)
+        expect(page.locator('#english')).to_be_visible()
+        report('pagine: testo in inglese, e quella italiana indica la versione inglese')
+        for path in CHAPTERS:
+            ready(page, f'{base}en/{path}/')
+            page.select_option('#depth', '3')
+            walk(page)
+            for figure in page.locator('article .figure').all():
+                while (
+                    figure.locator('.tools button').count()
+                    and figure.locator('.tools button').nth(2).is_enabled()
+                ):
+                    figure.locator('.tools button').nth(2).click()
+                    read(page, path)
+            for bench in page.locator('.bench').all():
+                for tab in bench.locator('[role=tab]:visible').all():
+                    tab.click()
+                    page.wait_for_timeout(300)
+                    read(page, path)
+                for name in ('From the first step', '30 repetitions'):
+                    bench.get_by_role('button', name=name).click()
+                    read(page, path)
+        report('capitoli: testo, figure e banchi in inglese')
+        ready(page, base + 'en/lab.html?chapter=4&exercise=stagione')
+        page.click('#check')
+        read(page, 'exercise')
+        for name in ('Hint', 'Show the solution'):
+            page.locator('#stagione').get_by_role('button', name=name).click()
+        for section in ('exercises', 'examples', 'guide'):
+            page.click('#tab-' + section)
+            read(page, section)
+        for wrong in ('let a = 1', 'show foo(1);', "state x = 1;\nx' = 1 / 0;\nrun 1;"):
+            page.locator('textarea').fill(wrong)
+            page.click('#run')
+            read(page, wrong)
+        report('officina: esempi, esercizi, guida ed errori in inglese')
+        assert not page.wrong, page.wrong
+    print('SUPERATA: english')
+
+
+if __name__ == '__main__':
+    main()

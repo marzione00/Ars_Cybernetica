@@ -1,0 +1,238 @@
+/* The prose of the book, the programs and their colours. From Ars Programmandi and Ars Computandi Quantica. */
+.prose {
+  max-width: 70ch;
+  font-size: 1.06rem;
+  line-height: 1.7;
+}
+.prose > * + * {
+  margin-top: 16px;
+}
+.prose ul,
+.prose ol {
+  padding-left: 1.4em;
+}
+.prose li + li {
+  margin-top: 4px;
+}
+.prose li::marker {
+  color: var(--accent);
+}
+.prose h3,
+.prose h4 {
+  margin-top: 28px;
+  font: 600 1.3rem/1.25 var(--title);
+  color: var(--bright);
+}
+.prose strong {
+  color: var(--bright);
+}
+.prose :not(pre) > code {
+  background: var(--raised);
+  color: var(--bright);
+  padding: 1px 5px;
+  border: 1px solid var(--line);
+  font-size: 0.92em;
+  overflow-wrap: anywhere;
+}
+.prose blockquote {
+  margin: 16px 0;
+  padding: 8px 16px;
+  border-left: 3px solid var(--second);
+  background: var(--second-bg);
+  color: var(--soft);
+}
+/* A table wider than the column scrolls by itself. */
+.prose .wide {
+  overflow-x: auto;
+}
+.prose table {
+  border-collapse: collapse;
+  font-size: 0.96rem;
+}
+.prose th,
+.prose td {
+  border: 1px solid var(--line);
+  padding: 6px 12px;
+  text-align: left;
+}
+.prose th {
+  background: var(--deep);
+  font: 500 0.8rem var(--mono);
+  letter-spacing: 0.06em;
+  color: var(--accent);
+}
+.prose math {
+  font-size: 1.06em;
+}
+.prose .formula math {
+  font-size: 1.2em;
+}
+.prose {
+  counter-reset: formula;
+}
+/* Every formula on a line of its own has a number, which the text quotes as «la (3)». */
+.prose .formula {
+  display: grid;
+  grid-template-columns: minmax(2.6em, 1fr) minmax(0, auto) minmax(2.6em, 1fr);
+  align-items: center;
+  padding: 4px 0;
+  overflow-x: auto;
+  counter-increment: formula;
+}
+.prose .formula::before {
+  content: '';
+}
+.prose .formula::after {
+  content: '(' counter(formula) ')';
+  justify-self: end;
+  color: var(--soft);
+}
+@media (max-width: 600px) {
+  .prose .formula {
+    grid-template-columns: auto max-content;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .prose .formula::before {
+    display: none;
+  }
+}
+/* A program with its comments: on a phone what a line does stands above it, on a wide panel beside it. */
+.explained {
+  background: var(--deep);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  container-type: inline-size;
+  padding: 6px 0;
+}
+.explained .note {
+  padding: 9px 14px 2px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--soft);
+}
+.explained .note p + p {
+  margin-top: 6px;
+}
+.explained .whole .note {
+  padding: 8px 14px 12px;
+  margin-bottom: 4px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+}
+.explained pre {
+  margin: 0;
+  padding: 2px 14px 7px;
+  overflow-x: auto;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  tab-size: 4;
+  white-space: pre;
+}
+@container (min-width: 540px) {
+  .explained .line:not(.whole) {
+    display: grid;
+    grid-template-columns: minmax(0, 11fr) minmax(0, 12fr);
+    align-items: start;
+  }
+  .explained .line:not(.whole):hover {
+    background: var(--raised);
+  }
+  .explained .line:not(.whole) .note {
+    order: 2;
+    padding: 4px 14px 4px 12px;
+    border-left: 1px solid var(--line);
+    font-size: 0.9rem;
+  }
+  .explained .line:not(.whole) pre {
+    grid-column: 1;
+    padding: 4px 14px;
+  }
+}
+.aside {
+  max-width: 78ch;
+  margin-top: 12px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.k-keyword {
+  color: var(--k-keyword);
+  font-weight: 600;
+}
+.k-string {
+  color: var(--k-string);
+}
+.k-comment {
+  color: var(--k-comment);
+  font-style: italic;
+}
+.k-number {
+  color: var(--k-number);
+}
+.k-function {
+  color: var(--k-function);
+}
+.k-error {
+  color: var(--red);
+}
+/* Exercises, in the chapters and in the workshop */
+.exercise {
+  margin-top: 28px;
+  padding: 20px 22px;
+  border: 1px solid var(--accent);
+  background:
+    linear-gradient(135deg, var(--accent) 8px, transparent 8px) 0 0 / 16px 16px no-repeat,
+    var(--raised);
+}
+.exercise h3 {
+  margin: 2px 0 10px;
+  font-size: 1.35rem;
+}
+.exercise .tools {
+  margin: 18px 0 0;
+}
+.hints {
+  padding-left: 1.4em;
+  margin-top: 14px;
+}
+.hints:empty {
+  display: none;
+}
+.hints li + li {
+  margin-top: 6px;
+}
+.exercise > div > .sample {
+  margin-top: 14px;
+}
+.check-result:not(:empty) {
+  margin-top: 16px;
+  padding: 14px 16px;
+  background: var(--surface);
+  border: 1px solid var(--line-2);
+}
+.check-result > * + * {
+  margin-top: 10px;
+}
+.check-result:has(.failed) {
+  border-color: var(--red);
+  background: var(--red-bg);
+}
+.check-result:has(.passed) {
+  border-color: var(--good);
+  background: var(--good-bg);
+}
+.passed {
+  color: var(--good);
+  font-weight: 600;
+}
+.passed::before {
+  content: '✓ ';
+}
+.failed {
+  color: var(--red-ink);
+  font-weight: 600;
+}
+.failed::before {
+  content: '✗ ';
+}

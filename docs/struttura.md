@@ -1,0 +1,62 @@
+# Struttura del progetto
+
+```
+README.md               presentazione
+LICENSE, LICENSES/      testi delle licenze; REUSE.toml dice quale vale per ogni file
+CITATION.cff            dati per la citazione
+.github/                controlli automatici, pubblicazione, segnalazioni di sicurezza
+site/                   il sito: tutto ciò che viene pubblicato, e soltanto questo
+docs/                   documentazione
+tests/                  prove automatiche
+tools/                  comandi per costruire, controllare e aggiornare
+package.json, *.toml    strumenti di chi modifica il codice: il sito non ne dipende
+```
+
+`site/` è una cartella di file statici che si può copiare su qualunque server. Le pagine HTML sono scritte da `tools/pages.mjs` a partire dai manoscritti e sono conservate nella repository, così la pubblicazione non richiede costruzione.
+
+## Il sito
+
+```
+site/index.html, lab.html, crediti.html    ingresso, officina, crediti
+site/proprio/index.html                    un capitolo, con il suo percorso
+site/en/                                   le stesse pagine in inglese
+site/content/it/, en/                      chapters/, i manoscritti; la guida dell’officina
+site/assets/                               il codice delle pagine
+site/sw.js                                 uso senza rete e impronte dei file conservati
+site/SHA256SUMS                            impronte di tutti i file pubblicati
+```
+
+Ogni cartella di `site/assets/` conosce soltanto quelle che la precedono in questa tabella; una prova lo controlla (`tests/unit/modules.test.mjs`).
+
+| Cartella | Contenuto |
+|---|---|
+| `common/` | lingue, elementi della pagina, numeri, Markdown e formule, uso senza rete, tema |
+| `system/` | il linguaggio e i calcoli: `words`, `compile`, `functions`, `strings`, `random`, `run`, `loop` |
+| `figures/` | le figure; `engine/` contiene la scena isometrica, il foglio piano e la cornice con i comandi |
+| `machine/` | un programma al lavoro: cursori, passi, viste, valori. È lo stesso componente nei capitoli e nell’officina |
+| `book/` | elenco dei capitoli, lettura dei manoscritti, pagina di un capitolo, commenti, verifica degli esercizi |
+| `lab/` | l’officina: editor, esempi, esercizi, guida, condivisione |
+| `home/` | pagina di ingresso |
+
+## Come nasce la pagina di un capitolo
+
+1. `tools/pages.mjs` avvia un processo per lingua e prepara con `tools/dom.mjs` il poco di documento che serve ai disegni.
+2. `tools/book/chapter.mjs` legge il manoscritto, disegna le figure nel loro ultimo momento, esegue i programmi e scrive risultati e testo nella pagina. A questo punto il capitolo si legge per intero, anche senza JavaScript.
+3. Nel browser `book/chapter.mjs` sostituisce una figura con la sua versione animata, e un banco con la sua macchina, quando si avvicinano alla parte visibile.
+
+## Che cosa succede quando si esegue un programma
+
+1. `Machine.load()` passa il testo a `compile()`, che restituisce le istruzioni oppure un errore con la riga.
+2. `run()` calcola ciò che non dipende dal tempo, poi l’evoluzione, e conserva i confronti fra stringhe con il loro esito.
+3. `stepsOf()` divide il programma in passi. Le viste ricevono un passo e il risultato e restituiscono `{ node, update }`: nessuna rifà i calcoli.
+4. `story()` scrive la frase del passo.
+
+## Le due lingue
+
+| Che cosa | Italiano | Inglese |
+|---|---|---|
+| Pagine | `tools/book/`, con le due versioni accanto: `both('testo', 'text')` | |
+| Testi del codice | nel codice, segnati con `` it`…` `` | `site/assets/common/texts-en.mjs` |
+| Capitoli e guida | `site/content/it/` | `site/content/en/`, con gli stessi nomi di file |
+
+I parametri dell’officina si leggono in entrambe le lingue: `capitolo` o `chapter`, `banco` o `bench`, `esercizio` o `exercise`.

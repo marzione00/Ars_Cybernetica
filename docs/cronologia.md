@@ -1,0 +1,10 @@
+# Cronologia
+
+## 0.1.0
+
+26 dicembre 2026. Prima versione, con il capitolo 4 come campione.
+
+- Capitolo «Proprio ed estraneo» in italiano e in inglese: dieci figure, quattro banchi di prova, quattro esercizi.
+- Linguaggio dell’officina per insiemi di stringhe ed equazioni differenziali, con viste per stringhe, andamenti, fasi, anelli causali e curve.
+- Pagine statiche scritte dai manoscritti, con tre livelli di lettura e versione per la stampa.
+- Struttura e motore delle figure da Ars Computandi Quantica 1.5.0, impostazione dei capitoli da Ars Inferendi.

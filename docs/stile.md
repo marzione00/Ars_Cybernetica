@@ -1,0 +1,75 @@
+# Guida di stile
+
+Il libro segue l’impostazione di [Ars Inferendi](https://github.com/marzione00/Ars_Inferendi): capitoli lunghi, un problema storico come punto di partenza, una vicenda che attraversa i capitoli, esperimenti collocati nel punto in cui il ragionamento li richiede. Il [capitolo 4](../site/content/it/chapters/04-proprio.md) è il campione. Il formato dei file è descritto in [Scrivere un capitolo](scrivere-un-capitolo.md).
+
+## Il lavoro del testo
+
+Il lettore deve comprendere una difficoltà prima che compaia il nome della teoria che la risolve. L’apertura storica espone la difficoltà così come si presentò a chi la incontrò per primo, con date, nomi e misure presi dalla fonte. La vicenda della nave la ripropone in un caso abbastanza piccolo da poterlo calcolare. Prima di scrivere si fissa il risultato che il lettore dovrà saper ricavare da solo, e si dedica lo spazio maggiore al passaggio meno evidente.
+
+## Prosa
+
+- Registro accademico, con periodi articolati che rendono esplicito il rapporto di causa, condizione o conseguenza. Un paragrafo segue un ragionamento.
+- Ogni affermazione è dimostrata, calcolata in un caso esplicito oppure attribuita a una fonte.
+- Un termine tecnico è definito prima di essere usato e conserva lo stesso nome in tutto il libro.
+- Sono escluse le antitesi ornamentali del tipo «non A, ma B», le domande retoriche, le frasi nominali, le chiuse sentenziose, le serie ternarie a effetto, i trattini lunghi, gli annunci di ciò che il testo sta per fare.
+- Le domande trovano posto negli esercizi, nella pagina di ingresso e in bocca ai personaggi.
+- La media attesa è di circa venti parole per periodo, con forti oscillazioni. Le frasi brevi servono a fissare un fatto.
+
+## La nave
+
+L’*Anfitrite* è una nave di linea con tre serre, novecento passeggeri e nessun timone. Le sue macchine obbediscono a schede di cartone con sedici posizioni. L’ambientazione serve al calcolo: ogni oggetto della vicenda corrisponde a una grandezza del modello, e la corrispondenza non viene mai lasciata implicita quando può ingannare.
+
+| Personaggio | Compito |
+|---|---|
+| la dottoressa | dirige l’ufficio di sanità e pone i problemi dell’immunità |
+| lo scrivano | tiene i registri ed esegue le prove |
+| il meccanico | cura le macchine e le serre, e cambia le schede senza avvisare |
+| il comandante | legge i rapporti e formula la domanda da cui comincia il capitolo seguente |
+
+I personaggi non hanno nome. I fatti storici e quelli della nave stanno in paragrafi distinti, e la pagina dei crediti dichiara che la nave è un’invenzione.
+
+## Impianto di un capitolo
+
+1. Il problema storico, con la sua fonte primaria.
+2. Lo stesso problema a bordo, con numeri scelti da noi.
+3. La teoria, sviluppata nell’ordine in cui le difficoltà si presentano. Ogni risultato è seguito da un banco di prova.
+4. I limiti del risultato e gli scarti fra previsione ed esperimento, spiegati.
+5. Un confronto esplicito fra organismo, macchina e biosfera, con ciò che non si trasferisce dall’uno all’altra.
+6. La domanda che apre il capitolo successivo.
+7. Quattro esercizi, due da svolgere a mano e due nell’officina, e le letture.
+
+Un capitolo comprende da 5.000 a 6.500 parole e una decina di figure.
+
+## Tre livelli di lettura
+
+Il testo sempre visibile si regge da solo e contiene le cautele che cambiano il significato di un risultato. I blocchi `calcolo` si aprono al livello matematico e svolgono un conto che si può rifare a mano. I blocchi `avanzato` contengono dimostrazioni, controesempi e condizioni di validità.
+
+## Figure
+
+- Isometria per i luoghi, gli apparecchi e le trasformazioni. Disegno piano per contare, misurare e confrontare.
+- Ogni momento ha una frase compiuta, comprensibile anche senza guardare il disegno. La didascalia dice che cosa la figura rappresenta e quali convenzioni usa.
+- I valori mostrati sono calcolati dalle stesse funzioni dell’officina.
+- Menta per il sistema in esame, ambra per ciò che è stato riconosciuto o scelto, azzurro per il proprio e per i riferimenti, rosso per l’errore e lo scarto. Nessuna informazione è affidata al solo colore.
+
+## Numeri
+
+Un numero calcolato si scrive soltanto dopo averlo ottenuto dal programma, ed entra nelle prove di `tests/unit/chapters.test.mjs`. Quando proviene da un campione si riportano anche la media di trenta campioni e i valori estremi. Un numero preso da una fonte porta con sé la fonte, e viene ricalcolato quando è possibile.
+
+## Notazione
+
+| Oggetto | Scrittura |
+|---|---|
+| Lunghezza delle stringhe, soglia | $\ell$, $r$ |
+| Stringhe del proprio, rilevatori, candidati | $N_S$, $N_R$, $N_{R_0}$ |
+| Probabilità di riconoscimento e di mancato allarme | $P_M$, $P_f$ |
+| Insiemi nei programmi | `S` il proprio, `D` i rilevatori, `X` le stringhe da esaminare, `H` le lacune |
+
+Dove una fonte usa simboli diversi si adottano quelli di questa tabella e lo si dichiara.
+
+## Il nome
+
+*Ars cybernetica* è l’arte del timoniere: *kybernan* e *gubernare* sono lo stesso verbo, passato dal greco al latino. Il motto, *sine gubernatore*, dichiara che il timoniere manca. Il titolo resta in latino nelle due edizioni. Il libro tratta della regolazione in generale; la sicurezza informatica ne occupa la seconda parte, e il sottotitolo lo precisa.
+
+## Le due lingue
+
+La versione inglese espone lo stesso argomento e gli stessi calcoli, e rispetta la sintassi della lingua d’arrivo. I programmi coincidono salvo i commenti e le etichette. La nave si chiama *Amphitrite*; il proprio è *self*, l’estraneo *nonself* o *foreign*, le lacune sono *holes*, il banco è *bench*, l’officina *workshop*.

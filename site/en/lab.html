@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="author" content="Marzio De Corato">
+  <meta name="theme-color" content="#090b0a">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="An editor to describe regulated systems and artificial immune systems, and to run them one instruction at a time.">
+  <title>Workshop · Ars Cybernetica</title>
+  <link rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+  <link rel="alternate" hreflang="it" href="../lab.html">
+  <link rel="alternate" hreflang="en" href="lab.html">
+  <link rel="manifest" href="../en/manifest.webmanifest">
+  <link rel="icon" href="../assets/images/mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/images/icon-192.png">
+  <script src="../assets/common/guard.js" integrity="sha384-6QuerTVsMJKXvNb6e+3UdRvF0+sxmsR5MUZ0dir5NWIRSVXd/u8xlvcEl/WrARDh"></script>
+  <script src="../assets/common/theme.js" integrity="sha384-1nfH/WyuoRvaSjlDT1fGQgypmnRkNr7MwjqCb/nhmkMZWTzXLtPQAvfLN6Jr3dBW"></script>
+  <link rel="stylesheet" href="../assets/common/fonts.css" integrity="sha384-lpte+PTY+Nt5Yv5vy5i+mTWIO5snPvXskX5ytbNUFxwbEVGTUvB8DbX6SncJs/L4">
+  <link rel="stylesheet" href="../assets/common/theme.css" integrity="sha384-WM7LlhZCV1LbhU3+UwxV0j/fhVCZXLKsj6fiTtMITyN2EQV2QyONoHdSeBSQViuc">
+  <link rel="stylesheet" href="../assets/common/signature.css" integrity="sha384-guZVAOyggjtl2LFOGXcDCh9Mp18et0HDa8tk9fG6ED1epLk64dI9HRleKAD5qxK8">
+  <link rel="stylesheet" href="../assets/book/prose.css" integrity="sha384-wdYDIbTFwif+zt4L/bjXtIC1skwlqiVMZAWzOKdlYFlZCrpsYCllC8qMX2IsJHvt">
+  <link rel="stylesheet" href="../assets/machine/machine.css" integrity="sha384-ZdX6pPwM3mAu+KpavJZ0KfLMqlwbKVsZU17YgP5Q8gZuWTv/JCm7r3c0IMaMiz1R">
+  <link rel="stylesheet" href="../assets/lab/lab.css" integrity="sha384-eQWW95XOClToYkb5A+StkqnQ3qVaGLcnSG+R9EQBQ2DZrMOmDN5xPQRNX6CJi14h">
+  <script type="module" src="../assets/lab/main.mjs" integrity="sha384-gzUHyX7rxh0hYyag/ILc2ZUmIkjK9OipIepshCGRGrt7mJGgHbmlGCsXbXLmgzZY"></script>
+</head>
+<body>
+  <a class="skip" href="#editor">Skip to the editor</a>
+  <header class="top">
+    <a class="brand" href="../en/">
+      <img src="../assets/images/mark.svg" width="32" height="32" alt="">
+      <span>Ars <strong>Cybernetica</strong></span>
+    </a>
+    <nav class="modules" aria-label="Pages">
+      <a href="../en/proprio/">Self and nonself</a>
+      <a href="../en/lab.html" aria-current="page">Workshop</a>
+      <a href="../en/credits.html">Credits</a>
+    </nav>
+    <a class="tongue" id="tongue" href="../lab.html" hreflang="it" lang="it" title="Italiano">IT</a>
+    <button type="button" id="theme" class="quiet">Light theme</button>
+  </header>
+  <main id="lab" data-area="study">
+    <h1 class="sr-only">Workshop</h1>
+    <section id="study" class="area" aria-label="Study">
+      <div class="tabs">
+        <div role="tablist" id="study-tabs" aria-label="Study">
+          <button type="button" role="tab" id="tab-examples" aria-controls="panel-examples" aria-selected="true">Examples</button>
+          <button type="button" role="tab" id="tab-exercises" aria-controls="panel-exercises" aria-selected="false" tabindex="-1">Exercises</button>
+          <button type="button" role="tab" id="tab-guide" aria-controls="panel-guide" aria-selected="false" tabindex="-1">Guide</button>
+        </div>
+      </div>
+      <div id="panel-examples" class="panel" role="tabpanel" aria-labelledby="tab-examples" tabindex="0"></div>
+      <div id="panel-exercises" class="panel" role="tabpanel" aria-labelledby="tab-exercises" tabindex="0" hidden></div>
+      <div id="panel-guide" class="panel" role="tabpanel" aria-labelledby="tab-guide" tabindex="0" hidden></div>
+    </section>
+    <section id="code" class="area" aria-label="Program">
+      <div class="tools run-tools">
+        <button type="button" id="run" class="primary">Run</button>
+        <button type="button" id="check" hidden>Check the exercise</button>
+        <button type="button" id="share" class="quiet">Copy link</button>
+        <button type="button" id="download" class="quiet">Download text</button>
+      </div>
+      <div id="editor-host" class="editor"></div>
+      <div class="status-line">
+        <span id="editor-keys">Ctrl/⌘ Enter: run</span>
+        <span id="told" role="status"></span>
+      </div>
+    </section>
+    <section id="result" class="area" aria-label="System">
+      <div id="panel-machine" class="panel"></div>
+    </section>
+  </main>
+  <footer class="signature slim">
+    <div>
+      <p><strong>Marzio De Corato</strong> · Licence <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en">CC BY-NC-SA 4.0</a></p>
+      <nav aria-label="About the site">
+        <a href="../en/credits.html">Licence and credits</a>
+        <a href="https://github.com/marzione00/Ars_Cybernetica">Source code</a>
+      </nav>
+    </div>
+  </footer>
+  <nav class="areas-bar" aria-label="Parts of the workshop">
+    <button type="button" data-area="study" aria-pressed="true">Study</button>
+    <button type="button" data-area="code" aria-pressed="false">Program</button>
+    <button type="button" data-area="result" aria-pressed="false">System</button>
+  </nav>
+  <noscript>
+    <p class="notice">The text can be read without JavaScript, which is needed for the animated figures, the benches and the workshop.</p>
+  </noscript>
+</body>
+</html>

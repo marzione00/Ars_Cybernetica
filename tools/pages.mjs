@@ -1,0 +1,62 @@
+// Writes the pages of the site from the manuscripts and the templates of tools/book: node tools/pages.mjs
+// Each language is written by a process of its own, because the texts of the code are read once. With --check it only
+// says which pages are out of date. After it: tools/verify_release.py --refresh.
+import { spawnSync } from 'node:child_process';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { prepare } from './dom.mjs';
+
+const SITE = new URL('../site/', import.meta.url);
+const LANGUAGES = ['it', 'en'];
+const [asked, language] = process.argv.slice(2);
+const checking = asked === '--check';
+
+/** Every file of a language: [path, text]. */
+async function pages(lang) {
+  prepare(lang);
+  const { CHAPTERS } = await import('../site/assets/book/chapters.mjs');
+  const { homePage } = await import('./book/home.mjs');
+  const { chapterPage } = await import('./book/chapter.mjs');
+  const { workshopPage } = await import('./book/workshop.mjs');
+  const { creditsPage } = await import('./book/credits.mjs');
+  const out = [await homePage(), workshopPage(), creditsPage()];
+  for (const chapter of CHAPTERS.filter(one => one.ready)) out.push(await chapterPage(chapter));
+  if (lang === 'en') out.push(['en/manifest.webmanifest', manifest()]);
+  return out;
+}
+function manifest() {
+  const { icons, ...rest } = JSON.parse(readFileSync(new URL('manifest.webmanifest', SITE), 'utf8'));
+  const moved = icons.map(icon => ({ ...icon, src: '../' + icon.src }));
+  return JSON.stringify({ ...rest, lang: 'en', icons: moved }, null, 2) + '\n';
+}
+const bare = text => text.replace(/ integrity="[^"]*"/g, '');
+
+if (language) {
+  for (const [name, text] of await pages(language)) {
+    if (/\b(?:NaN|undefined|Infinity)\b/.test(text)) throw Error(name + ': valore mancante');
+    const address = new URL(name, SITE);
+    if (checking) {
+      let old = '';
+      try {
+        old = readFileSync(address, 'utf8');
+      } catch {
+        /* a page that is missing is out of date */
+      }
+      if (bare(old) === text) continue;
+      console.error('Pagina da riscrivere: ' + name);
+      process.exitCode = 1;
+    } else {
+      mkdirSync(dirname(fileURLToPath(address)), { recursive: true });
+      writeFileSync(address, text);
+    }
+  }
+} else {
+  const mode = checking ? '--check' : '--write';
+  for (const lang of LANGUAGES) {
+    const { status } = spawnSync(process.execPath, [fileURLToPath(import.meta.url), mode, lang], {
+      stdio: 'inherit',
+    });
+    if (status) process.exitCode = 1;
+  }
+}

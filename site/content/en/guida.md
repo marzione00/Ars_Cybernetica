@@ -1,0 +1,31 @@
+## The workshop
+
+On the left are the examples, the exercises and this guide, in the middle the program, on the right the system that it describes. The **Run** button takes the program to its end and shows its values. **Slow motion** and **Step** follow it one instruction at a time, and each time a sentence says what has been computed.
+
+- **Strings**: the sets of strings, one row for each. After a comparison the strings that are recognised are marked, with the bits that decided the recognition.
+- **Time**: the course of the states.
+- **Phases**: the rate as a function of the value, when there is a single state, with the stable and unstable equilibria. With two states, the trajectory and the field of directions.
+- **Loop**: the causal diagram worked out from the equations, with the sign of each link and of the loops that close.
+- **Curve**: the values that are shown as a parameter changes.
+
+A tab appears when the program has something to show in it. The parameters are set with the sliders above the drawing, without changing the text. When the program draws random numbers one can ask for another sample, or for the mean of thirty. The same seed always gives the same numbers.
+
+The programs stay in the page and are not sent to any server. To keep one, download the text or copy a link that contains it.
+
+## The language
+
+Every instruction ends with a semicolon. The two signs `//` begin a comment.
+
+| Form | Meaning |
+|---|---|
+| `param "threshold" r = 8 in 4..12;` | a parameter, with the name and the range of its slider |
+| `let D = mature(400, S, 8);` | a value, a number or a set of strings |
+| `state x = 0.1;` | a quantity that changes in time, with its beginning |
+| `x' = x * (1 - x);` | the rate at which it changes |
+| `run 40;` | the duration |
+| `seed 3;` | the beginning of the sequence of random numbers |
+| `show "recognised" seen(D, X, 8);` | a value to be shown, with its description |
+
+The operations are `+ - * / ^` and the comparisons `< <= > >= == !=`, which are 1 when true and 0 when false. Time is written `t`. The equations are integrated with the fourth-order Runge–Kutta method, at constant step.
+
+The strings are abstract sequences of bits, from 2 to 32 long. The workshop does not read files and does not execute the content of the strings.
