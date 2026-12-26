@@ -15,8 +15,9 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[2]
 SITE = ROOT / 'site'
-# The chapters that are published, by the folder of their page.
+# The chapters that are published, by the folder of their page, and every page of the site.
 CHAPTERS = sorted(page.parent.name for page in SITE.glob('*/index.html') if page.parent.name != 'en')
+PAGES = sorted(page.relative_to(SITE).as_posix().removesuffix('index.html') for page in SITE.rglob('*.html'))
 
 
 class Quiet(SimpleHTTPRequestHandler):

@@ -2,8 +2,8 @@
 // (capitolo or chapter), for one of its exercises (esercizio or exercise), or carry a program after the #.
 import { $, tabs } from '../common/dom.mjs';
 import { it } from '../common/i18n.mjs';
+import { header } from '../common/header.mjs';
 import { offline } from '../common/offline.mjs';
-import { themeButton } from '../common/theme-button.mjs';
 import { CHAPTERS } from '../book/chapters.mjs';
 import { Machine } from '../machine/machine.mjs';
 import { Editor } from './editor.mjs';
@@ -15,7 +15,8 @@ const PANELS = ['examples', 'exercises', 'guide'];
 const query = new URLSearchParams(location.search);
 const asked = (italian, english) => query.get(italian) ?? query.get(english);
 const ready = CHAPTERS.filter(one => one.ready);
-const chapter = ready.find(one => one.number === Number(asked('capitolo', 'chapter'))) ?? ready[0];
+const numbered = number => ready.find(one => one.number === Number(number));
+let chapter = numbered(asked('capitolo', 'chapter')) ?? ready[0];
 
 const machine = new Machine({ line: line => editor.show(line) });
 const editor = new Editor($('editor-host'), { change: edited, run });
@@ -63,29 +64,57 @@ function edited() {
   clearTimeout(waiting);
   waiting = setTimeout(() => read({ mark: false }), 350);
 }
+let verify = null; // checks the exercise that has been begun
+/** Fills the panels of the examples and of the exercises with those of a chapter. */
+const study = chapter =>
+  shelf(chapter, {
+    examples: $('panel-examples'),
+    exercises: $('panel-exercises'),
+    open,
+    text: () => editor.text,
+    exercise: check => {
+      verify = check;
+      $('check').hidden = false;
+    },
+  });
+/** The other language opens at the same chapter. */
+function sameChapter(query) {
+  $('tongue').href = $('tongue').href.split('?')[0] + query;
+}
+/** Another chapter: its examples and its exercises arrive, and the program in the editor stays. */
+async function change(next) {
+  const choice = $('chapter');
+  choice.disabled = true; // one change at a time
+  try {
+    await study(next);
+    chapter = next;
+    verify = null;
+    $('check').hidden = true;
+    const query = `?${it`capitolo`}=${chapter.number}`;
+    history.replaceState(null, '', location.pathname + query);
+    sameChapter(query);
+  } catch {
+    say(it`Il testo non è disponibile.`);
+    choice.value = String(chapter.number);
+  }
+  choice.disabled = false;
+  choice.focus();
+}
 async function start() {
-  themeButton($('theme'));
-  $('tongue').href = $('tongue').href.split('?')[0] + location.search;
+  header();
   for (const one of document.querySelectorAll('.areas-bar button'))
     one.onclick = () => area(one.dataset.area);
   $('run').onclick = run;
   connectSharing(() => editor.text, say);
-  let verify = null;
   $('check').onclick = () => {
     verify();
     area('study');
   };
+  $('chapter').value = String(chapter.number);
+  $('chapter').onchange = ({ target }) => change(numbered(target.value));
+  sameChapter(location.search);
   const [{ begin, first }] = await Promise.all([
-    shelf(chapter, {
-      examples: $('panel-examples'),
-      exercises: $('panel-exercises'),
-      open,
-      text: () => editor.text,
-      exercise: check => {
-        verify = check;
-        $('check').hidden = false;
-      },
-    }),
+    study(chapter),
     showGuide($('panel-guide'), text => {
       editor.insert(text);
       area('code');

@@ -2,8 +2,8 @@
 // benches work, and the reader chooses how much of the calculations to open.
 import { $ } from '../common/dom.mjs';
 import { it } from '../common/i18n.mjs';
+import { header } from '../common/header.mjs';
 import { offline } from '../common/offline.mjs';
-import { themeButton } from '../common/theme-button.mjs';
 import { drawn } from '../figures/index.mjs';
 import { Player } from '../figures/engine/player.mjs';
 import { Machine } from '../machine/machine.mjs';
@@ -108,7 +108,7 @@ function exercises() {
 let closed = [];
 let dark = false;
 function connect() {
-  themeButton($('theme'));
+  header();
   const choice = $('depth');
   choice.value = remembered.get() ?? '2';
   if (!choice.value) choice.value = '2';

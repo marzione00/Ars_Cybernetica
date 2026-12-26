@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-9bNf35945e6KHlozYd73Lyha25i+TwYY8DDx5ZVujYA='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-zQk7+di92YXEsunFoJVm0bwx7HW6cp67iOXfLGzLJCs='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="author" content="Marzio De Corato">
@@ -19,11 +19,11 @@
   <script src="assets/common/guard.js" integrity="sha384-6QuerTVsMJKXvNb6e+3UdRvF0+sxmsR5MUZ0dir5NWIRSVXd/u8xlvcEl/WrARDh"></script>
   <script src="assets/common/theme.js" integrity="sha384-1nfH/WyuoRvaSjlDT1fGQgypmnRkNr7MwjqCb/nhmkMZWTzXLtPQAvfLN6Jr3dBW"></script>
   <link rel="stylesheet" href="assets/common/fonts.css" integrity="sha384-lpte+PTY+Nt5Yv5vy5i+mTWIO5snPvXskX5ytbNUFxwbEVGTUvB8DbX6SncJs/L4">
-  <link rel="stylesheet" href="assets/common/theme.css" integrity="sha384-nB8eYBB9HzWgWeuOkuGUtQ6XJNxUV+5q06nEMCYVFwrVOyb8Fky2LqT7z2O/Rypq">
+  <link rel="stylesheet" href="assets/common/theme.css" integrity="sha384-7RfAMK0QHiBDIIM1Oo1tQfHYhpPi654R1vUYWkT+d7bn5LbEXegkKTh37IU3u+cQ">
   <link rel="stylesheet" href="assets/common/signature.css" integrity="sha384-eVQW0a0PpURYClAVqfo2vnTJ4Rohkxx1jbZPCjYKDqIjv5nzrV06/ueYa268gQHT">
   <link rel="stylesheet" href="assets/book/prose.css" integrity="sha384-wdYDIbTFwif+zt4L/bjXtIC1skwlqiVMZAWzOKdlYFlZCrpsYCllC8qMX2IsJHvt">
   <link rel="stylesheet" href="assets/machine/machine.css" integrity="sha384-ZdX6pPwM3mAu+KpavJZ0KfLMqlwbKVsZU17YgP5Q8gZuWTv/JCm7r3c0IMaMiz1R">
-  <link rel="stylesheet" href="assets/lab/lab.css" integrity="sha384-mfe1iUsUJawUyNzMpPj3q1dmYxeIC/87pB91QzSbju7iZ76f8TmgPlEaHcFxjgrb">
+  <link rel="stylesheet" href="assets/lab/lab.css" integrity="sha384-dKlzK1RDHP9KbuGNvAigstEjUuSUTcfjrhJjJLWJTZhyC74qqHy5CZqoXOsFtX3C">
   <script type="importmap">{
  "integrity": {
   "./assets/book/chapters.mjs": "sha384-pbk+d3BecVLHJC5wv9/DNQNVMVhAo69Ca9d85q19SupZEWcnV9g5jAWMO+HIrk9F",
@@ -33,6 +33,7 @@
   "./assets/book/program.mjs": "sha384-yl5GMMwpr/DsiiV5lm1TcMJmNAP24LylJ+O0pzvjr2psHfo9TWsHrc/Xt/Pc092r",
   "./assets/book/read.mjs": "sha384-hZR1ENjrApzFl32wRt7PsEnsp3NnFD9HDFJqQEIHKOwjaKyFV+3N7tei9hJ8OUkd",
   "./assets/common/dom.mjs": "sha384-mfZ2qFVpe2/qtJ8n9k/sEJaeQzyTscSUT03BoWrmguYyvRiUj0z8PCDbpj9QArPI",
+  "./assets/common/header.mjs": "sha384-FYZQbqbfqv8eANYPrjJflf4oRUuJwavOhyRgUXmxOhCCxGXQyI5NjRH7Rj3YSk1N",
   "./assets/common/i18n.mjs": "sha384-1CnS5tm+8pnYnvJ1KKwysJeLKtbgHYMwupdlcUrN8LmSsivDR8A/nOGIDPTSSJDa",
   "./assets/common/markdown.mjs": "sha384-r9SKDH3PH7HgZTS6B1Io3v+wQ8o5BcFkuK4TKFCv1a7pGIBrbHvIokzI97ox2y2d",
   "./assets/common/math.mjs": "sha384-eGkZvrVlpVBo6PExTJjyX95ZPzBGubAgD0jlWkcBrHSIUMaU1RmiDGVizaI0A8Wh",
@@ -42,9 +43,9 @@
   "./assets/figures/engine/space.mjs": "sha384-sh21tSEw51FjCV6GjdRiXxin+Q4kY9gs+ieDHH2Rpp7oyXhw0cY517IBaORyXq7G",
   "./assets/lab/editor.mjs": "sha384-56t9Bp0aUqP/eMqIfauWegkq3tAXfp4Ou+ad4zjxHgbsXjb7MGSI7eQRD0gfUHXq",
   "./assets/lab/guide.mjs": "sha384-X4mcU2qHu5rFAtGwDBEvB3hvLkwKWOAv1ABjcIOrGg0go00cjfkusFuLZGkbpG04",
-  "./assets/lab/main.mjs": "sha384-+H9rDHOgWdOnlKrHmAhH13b0Mw3yUANeTCporB8lpRmzIhwF1iZZbOYEYxbXjHhA",
+  "./assets/lab/main.mjs": "sha384-n0tP5BjZk9+4tdbpkiyABdpnswHQvAHx0VdGisIf8VzkWcWJh33CnCjEGKYmTG2C",
   "./assets/lab/sharing.mjs": "sha384-UCDLswm83303JoX1VmLjdfgnzUE/8yMkinTrh4yEAcNuFi8Rov9kMG2iox7p+FWP",
-  "./assets/lab/shelf.mjs": "sha384-X1/vQ7MO5aFh1rGvYw4uBwMcehKeVjQMtur+oWXtlBjjFsNJJnQH5bMt5WYdK3nQ",
+  "./assets/lab/shelf.mjs": "sha384-Xdkkm8BylKVstnm1ZIRN4631ewKRKqBjBL1hEHSz8moDbMw5k0MGYu5IOsaxi95q",
   "./assets/machine/axes.mjs": "sha384-YlntEtvYRTWC9vxrvFwX9InxnXfN2/vi8WlJde4PKIqCtvqh6gwamC8xD2SAFAxY",
   "./assets/machine/controls.mjs": "sha384-m6cFQpn//dHMPk9fklRlXCNyCaUMkpxSMKnV5VuikqB/+ottuTRLk0Uh//4EYMIH",
   "./assets/machine/curve.mjs": "sha384-SpE09SlEonWAZPqOiIbs+r8Yl62x4TJrZaZr6GFyXTMHAMQXorHp6mMpvKnd/DNf",
@@ -68,7 +69,7 @@
   "./assets/system/words.mjs": "sha384-PWcmfZoB/CGww7KvOaH+38DPlnC/FQH3O8IcmNJAh+Ny+owjJ1aC70W8UcTLF3xl"
  }
 }</script>
-  <script type="module" src="assets/lab/main.mjs" integrity="sha384-+H9rDHOgWdOnlKrHmAhH13b0Mw3yUANeTCporB8lpRmzIhwF1iZZbOYEYxbXjHhA"></script>
+  <script type="module" src="assets/lab/main.mjs" integrity="sha384-n0tP5BjZk9+4tdbpkiyABdpnswHQvAHx0VdGisIf8VzkWcWJh33CnCjEGKYmTG2C"></script>
 </head>
 <body>
   <a class="skip" href="#editor">Vai all’editor</a>
@@ -78,7 +79,36 @@
       <span>Ars <strong>Cybernetica</strong></span>
     </a>
     <nav class="modules" aria-label="Pagine">
-      <a href="./proprio/">Proprio ed estraneo</a>
+      <details class="chapters" id="chapters">
+        <summary>Capitoli</summary>
+        <div>
+          <p>Regolazione</p>
+          <ul>
+            <li><span>1</span> Correggere dopo l’errore</li>
+            <li><span>2</span> Cercare senza conoscere</li>
+            <li><span>3</span> L’ordine senza selezione</li>
+          </ul>
+          <p>Immunità</p>
+          <ul>
+            <li><a href="./proprio/"><span>4</span> Proprio ed estraneo</a></li>
+            <li><span>5</span> La soglia del contagio</li>
+            <li><span>6</span> Un’immunità costruita</li>
+            <li><span>7</span> La difesa che ferisce</li>
+            <li><span>8</span> Correre per restare fermi</li>
+          </ul>
+          <p>Gaia</p>
+          <ul>
+            <li><span>9</span> Le definizioni di Gaia</li>
+            <li><span>10</span> Il mondo delle margherite</li>
+            <li><span>11</span> I cicli della Terra</li>
+            <li><span>12</span> Le soglie del clima</li>
+          </ul>
+          <p>Confronto</p>
+          <ul>
+            <li><span>13</span> Regolatori a confronto</li>
+          </ul>
+        </div>
+      </details>
       <a href="./lab.html" aria-current="page">Officina</a>
       <a href="./crediti.html">Crediti</a>
     </nav>
@@ -88,6 +118,30 @@
   <main id="lab" data-area="study">
     <h1 class="sr-only">Officina</h1>
     <section id="study" class="area" aria-label="Studio">
+      <p class="which"><label for="chapter">Capitolo</label>
+        <select id="chapter">
+          <optgroup label="Regolazione">
+            <option value="1" disabled>1 · Correggere dopo l’errore</option>
+            <option value="2" disabled>2 · Cercare senza conoscere</option>
+            <option value="3" disabled>3 · L’ordine senza selezione</option>
+          </optgroup>
+          <optgroup label="Immunità">
+            <option value="4">4 · Proprio ed estraneo</option>
+            <option value="5" disabled>5 · La soglia del contagio</option>
+            <option value="6" disabled>6 · Un’immunità costruita</option>
+            <option value="7" disabled>7 · La difesa che ferisce</option>
+            <option value="8" disabled>8 · Correre per restare fermi</option>
+          </optgroup>
+          <optgroup label="Gaia">
+            <option value="9" disabled>9 · Le definizioni di Gaia</option>
+            <option value="10" disabled>10 · Il mondo delle margherite</option>
+            <option value="11" disabled>11 · I cicli della Terra</option>
+            <option value="12" disabled>12 · Le soglie del clima</option>
+          </optgroup>
+          <optgroup label="Confronto">
+            <option value="13" disabled>13 · Regolatori a confronto</option>
+          </optgroup>
+        </select></p>
       <div class="tabs">
         <div role="tablist" id="study-tabs" aria-label="Studio">
           <button type="button" role="tab" id="tab-examples" aria-controls="panel-examples" aria-selected="true">Esempi</button>

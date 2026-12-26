@@ -6,15 +6,35 @@ from playwright.sync_api import expect
 from served import CHAPTERS, chromium, ready, report, serve, walk, watched
 
 BROKEN = re.compile(r'NaN|undefined|Infinity')
+MODEL = 'proprio/'  # the chapter whose sections and exercises are named here
 
 
 def entry(page, base):
     page.goto(base)
     expect(page.locator('.choices > li')).to_have_count(13)
     expect(page.locator('.choices > .ready')).to_have_count(len(CHAPTERS))
-    page.click('.choices .ready h3 a')
-    expect(page.locator('h1')).to_contain_text('Proprio ed estraneo')
+    names = page.locator('.choices .ready h3 a').all_inner_texts()
+    for name in names:
+        page.goto(base)
+        page.locator('.choices').get_by_role('link', name=name).click()
+        expect(page.locator('h1')).to_have_text(name)
     report('pagina di ingresso: tredici capitoli, quelli pronti si aprono')
+    menu = page.locator('#chapters')
+    title = menu.locator('summary')
+    for name in names:
+        page.goto(base + 'crediti.html')
+        expect(menu.locator('li')).to_have_count(13)
+        expect(menu.locator('a')).to_have_count(len(CHAPTERS))
+        title.click()
+        menu.get_by_role('link', name=name).click()
+        expect(page.locator('h1')).to_have_text(name)
+        expect(menu.locator('[aria-current=page]')).to_contain_text(name)
+    for leave in (lambda: page.keyboard.press('Escape'), lambda: page.click('h1')):
+        title.click()
+        expect(menu.locator('ul').first).to_be_visible()
+        leave()
+        expect(menu.locator('ul').first).to_be_hidden()
+    report('menu dei capitoli: in ogni pagina, si chiude con Esc o toccando altrove')
 
 
 def chapter(page, base):
@@ -45,7 +65,7 @@ def chapter(page, base):
 
 
 def reading(page, base):
-    ready(page, base + CHAPTERS[0] + '/')
+    ready(page, base + MODEL)
     opened = page.locator('details[data-depth][open]')
     counts = []
     for level in ('1', '2', '3'):
@@ -63,7 +83,7 @@ def reading(page, base):
     expect(page.locator('h1')).to_contain_text('Self and nonself')
     assert page.url.endswith('#lacune'), page.url
     report('lettura: tre livelli ricordati, indice che segue il testo, cambio di lingua nello stesso punto')
-    ready(page, base + CHAPTERS[0] + '/')
+    ready(page, base + MODEL)
     hint = page.locator('#duecento .hint')
     hint.click()
     expect(page.locator('#duecento .hints li:visible')).to_have_count(1)
@@ -111,6 +131,23 @@ def workshop(page, base):
     page.click('#tab-guide')
     page.locator('#panel-guide .functions button').first.click()
     assert typed.input_value().strip()
+    typed.fill('show 7;')
+    choice = page.locator('#chapter')
+    expect(choice.locator('option')).to_have_count(13)
+    ready_ones = choice.locator('option:not([disabled])')
+    expect(ready_ones).to_have_count(len(CHAPTERS))
+    page.click('#tab-examples')
+    for option in ready_ones.all():
+        number, name = option.inner_text().split(' · ')
+        choice.select_option(number)
+        expect(page.locator('#panel-examples h2')).to_have_text(name)
+        expect(page).to_have_url(f'{base}lab.html?capitolo={number}')
+        expect(page.locator('#tongue')).to_have_attribute('href', re.compile(rf'[?]capitolo={number}$'))
+        assert typed.input_value() == 'show 7;'
+    page.reload()
+    page.wait_for_selector('html[data-ready=true]')
+    expect(choice).to_have_value(number)
+    report('officina: un capitolo dopo l’altro, senza perdere il programma dell’editor')
     report('officina: esempi, errori sulla riga, viste, file, collegamento, guida')
 
 
@@ -143,6 +180,12 @@ def phone(base):
                     walk(page)
                 wide = page.evaluate('document.documentElement.scrollWidth - innerWidth')
                 assert wide <= 0, (address, wide)
+                page.click('#chapters summary')
+                panel = page.locator('#chapters > div')
+                expect(panel).to_be_in_viewport(ratio=0.9)
+                box = panel.bounding_box()
+                assert box['x'] >= 0 and box['x'] + box['width'] <= width, (address, box)
+                page.keyboard.press('Escape')
             ready(page, base + 'lab.html')
             for area in ('code', 'result', 'study'):
                 page.click(f'.areas-bar [data-area={area}]')
@@ -170,7 +213,7 @@ def plain(base):
 
 
 def paper(page, base):
-    ready(page, base + CHAPTERS[0] + '/')
+    ready(page, base + MODEL)
     walk(page)
     page.emulate_media(media='print')
     assert page.locator('.scene .top').first.evaluate("node => getComputedStyle(node).display !== 'none'")

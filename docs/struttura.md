@@ -30,12 +30,12 @@ Ogni cartella di `site/assets/` conosce soltanto quelle che la precedono in ques
 
 | Cartella | Contenuto |
 |---|---|
-| `common/` | lingue, elementi della pagina, numeri, Markdown e formule, uso senza rete, tema |
+| `common/` | lingue, elementi della pagina, numeri, Markdown e formule, uso senza rete, tema, intestazione con il menu dei capitoli |
 | `system/` | il linguaggio e i calcoli: `words`, `expressions`, `compile`, `functions`, `strings`, `random`, `budget`, `run`, `loop` |
 | `figures/` | le figure; `engine/` contiene la scena isometrica, il foglio piano e la cornice con i comandi |
 | `machine/` | un programma al lavoro: cursori, passi, viste, valori. È lo stesso componente nei capitoli e nell’officina |
 | `book/` | elenco dei capitoli, lettura dei manoscritti, pagina di un capitolo, commenti, verifica degli esercizi |
-| `lab/` | l’officina: editor, esempi, esercizi, guida, condivisione |
+| `lab/` | l’officina: scelta del capitolo, editor, esempi, esercizi, guida, condivisione |
 | `home/` | pagina di ingresso |
 
 ## Come nasce la pagina di un capitolo

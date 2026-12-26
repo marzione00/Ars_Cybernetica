@@ -41,7 +41,7 @@ Le ultime due righe servono per le prove nel browser e per controllare il codice
 
 **Una figura.** Un file nella cartella della sua parte, in `figures/`, che esporta `figure()` e restituisce `{ scene, steps, show }`. `Scene` disegna in isometria, `Sheet` in piano. `show(k, t)` dispone la scena nel momento `k` mentre `t` va da 0 a 1 e dipende soltanto dai suoi argomenti. Una riga in `figures/index.mjs` le dà il nome. Una figura senza momenti restituisce soltanto `scene`.
 
-**Un capitolo.** La voce è già in `book/chapters.mjs`: si aggiungono i due manoscritti e `ready: true`.
+**Un capitolo.** La voce è già in `book/chapters.mjs`: si aggiungono i due manoscritti e `ready: true`. Pagine, menu, officina, impronte e prove lo trovano da soli; i numeri citati nella prosa vanno aggiunti a `tests/unit/chapters.test.mjs`.
 
 ## Convenzioni
 

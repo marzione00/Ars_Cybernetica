@@ -11,9 +11,8 @@ from pathlib import Path
 from urllib.parse import quote
 
 from playwright.sync_api import expect
-from served import SITE, chromium, ready, report, serve, watched
+from served import PAGES, SITE, chromium, ready, report, serve, watched
 
-PAGES = ('', 'crediti.html', 'lab.html', 'proprio/', 'en/', 'en/credits.html', 'en/lab.html', 'en/proprio/')
 TAKEN = 'window.__preso'
 HOSTILE = [
     '__proto__',

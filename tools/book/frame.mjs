@@ -1,7 +1,7 @@
 // What every page has: the policy, the style sheets, the header, the signature. The two languages stand side by side,
 // as both('testo', 'text'); a page is written in the language that tools/dom.mjs has prepared.
 import { EN, LANG, both } from '../../site/assets/common/i18n.mjs';
-import { CHAPTERS } from '../../site/assets/book/chapters.mjs';
+import { CHAPTERS, PARTS, titleOf } from '../../site/assets/book/chapters.mjs';
 import { importMap } from './modules.mjs';
 
 export const NAME = 'Ars Cybernetica';
@@ -18,6 +18,35 @@ const POLICY =
 export const escape = text =>
   String(text).replace(/[&<>"]/g, one => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[one]);
 
+/** What «write» makes of each part of the book with its chapters, one after the other. */
+export const byPart = write =>
+  PARTS.map((part, i) =>
+    write(
+      part,
+      CHAPTERS.filter(one => one.part === i),
+    ),
+  ).join('\n');
+
+/** The list of the chapters in the header; those that are not ready are announced without a link. */
+function chapterList(where, current) {
+  const row = one => {
+    const title = `<span>${one.number}</span> ${escape(titleOf(one))}`;
+    if (!one.ready) return `            <li>${title}</li>`;
+    const here = one.path === current ? ' aria-current="page"' : '';
+    return `            <li><a href="${where.home}${one.path}/"${here}>${title}</a></li>`;
+  };
+  const part = ({ name }, chapters) => `          <p>${escape(name)}</p>
+          <ul>
+${chapters.map(row).join('\n')}
+          </ul>`;
+  const inside = CHAPTERS.some(one => one.path === current);
+  return `      <details class="chapters" id="chapters">
+        <summary${inside ? ' class="inside"' : ''}>${both('Capitoli', 'Chapters')}</summary>
+        <div>
+${byPart(part)}
+        </div>
+      </details>`;
+}
 /** Where a page stands: its path in Italian and in English, and the way back to the root of the site. */
 export function place(italian, english) {
   const path = EN ? 'en/' + english : italian;
@@ -52,11 +81,6 @@ export function page({
 }) {
   const assets = where.root + 'assets/';
   const nav = [
-    ...CHAPTERS.filter(one => one.ready).map(one => [
-      `${where.home}${one.path}/`,
-      one.title.join(' '),
-      one.path,
-    ]),
     [labLink(where), both('Officina', 'Workshop'), 'lab'],
     [creditsLink(where), both('Crediti', 'Credits'), 'credits'],
   ];
@@ -94,6 +118,7 @@ ${['common/fonts', 'common/theme', 'common/signature', ...styles].map(one => `  
       <span>Ars <strong>Cybernetica</strong></span>
     </a>
     <nav class="modules" aria-label="${both('Pagine', 'Pages')}">
+${chapterList(where, current)}
 ${nav
   .map(
     ([href, text, name]) =>

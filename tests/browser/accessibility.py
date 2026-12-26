@@ -5,14 +5,14 @@ from served import CHAPTERS, ROOT, chromium, ready, report, serve, walk, watched
 
 AXE = (ROOT / 'node_modules/axe-core/axe.min.js').read_text()
 RULES = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice']
-CHAPTER = CHAPTERS[0] + '/'
 PLACES = [
     ('', None),
     ('crediti.html', None),
     ('en/', None),
     ('en/credits.html', None),
-    (CHAPTER, None),
-    ('en/' + CHAPTER, None),
+    *((path + '/', None) for path in CHAPTERS),
+    *((f'en/{path}/', None) for path in CHAPTERS),
+    ('', '#chapters summary'),
     ('lab.html', None),
     ('lab.html', '#tab-guide'),
     ('lab.html?capitolo=4&esercizio=stagione', '#check'),
@@ -63,11 +63,12 @@ def main():
                     found = []
                     for address, control in PLACES:
                         page.goto(base + address)
-                        if 'lab.html' in address or CHAPTER in address:
+                        chapter = address.removeprefix('en/').rstrip('/') in CHAPTERS
+                        if 'lab.html' in address or chapter:
                             page.wait_for_selector('html[data-ready=true]')
                         if control:
                             page.evaluate('s => document.querySelector(s).click()', control)
-                        if CHAPTER in address:
+                        if chapter:
                             page.select_option('#depth', '3')
                             walk(page)
                         page.wait_for_timeout(150)

@@ -1,7 +1,6 @@
-// The page of the credits needs only the button of the theme.
-import { $ } from './dom.mjs';
+// The page of the credits needs only its header.
+import { header } from './header.mjs';
 import { offline } from './offline.mjs';
-import { themeButton } from './theme-button.mjs';
 
-themeButton($('theme'));
+header();
 offline();

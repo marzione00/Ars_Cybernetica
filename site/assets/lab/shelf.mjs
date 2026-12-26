@@ -15,7 +15,6 @@ export async function shelf(chapter, { examples, exercises, open, text, exercise
   if (!answer.ok) throw Error(it`Il testo non è disponibile.`);
   const book = readChapter(await answer.text());
   const head = [
-    el('p', { class: 'eyebrow' }, it`Capitolo ${chapter.number}`),
     el('h2', {}, titleOf(chapter)),
     el('p', {}, el('a', { class: 'button', href: `${chapter.path}/` }, it`Leggi il capitolo`)),
   ];
@@ -39,7 +38,6 @@ export async function shelf(chapter, { examples, exercises, open, text, exercise
   const tasks = blocksOf(book, 'exercise').filter(one => one.start);
   const begin = new Map();
   exercises.replaceChildren(
-    el('p', { class: 'eyebrow' }, it`Capitolo ${chapter.number}`),
     el('h2', {}, it`Esercizi`),
     ...tasks.map(task => {
       const { node, start } = card(task, { open, text, exercise });

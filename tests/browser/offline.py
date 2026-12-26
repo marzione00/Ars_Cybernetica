@@ -8,7 +8,7 @@ import tempfile
 from pathlib import Path
 
 from playwright.sync_api import expect
-from served import ROOT, chromium, report, serve, watched
+from served import CHAPTERS, ROOT, chromium, report, serve, watched
 
 NAMES = '() => caches.keys()'
 # A new worker has been installed and waits for the old one to leave.
@@ -41,9 +41,9 @@ def main():
             context.set_offline(True)
             for address, selector in (
                 ('', '.choices .cover svg'),
-                ('proprio/', '.figure .count'),
+                *((path + '/', '.figure .count') for path in CHAPTERS),
                 ('lab.html', '.machine .results'),
-                ('en/proprio/', '.figure .count'),
+                *((f'en/{path}/', '.figure .count') for path in CHAPTERS),
                 ('crediti.html', '.licence'),
             ):
                 page.goto(base + address)

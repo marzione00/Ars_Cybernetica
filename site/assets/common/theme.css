@@ -233,6 +233,7 @@ textarea {
 
 /* Header */
 .top {
+  position: relative;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -264,24 +265,101 @@ textarea {
   gap: 2px;
   flex: 1 1 auto;
 }
-.modules a {
+.modules > a,
+.chapters summary {
   display: flex;
   align-items: center;
   min-height: 46px;
-  padding: 0 9px;
+  padding: 0 11px;
   font-size: 0.95rem;
   white-space: nowrap;
   text-decoration: none;
   color: var(--soft);
   border-bottom: 2px solid transparent;
 }
-.modules a:hover {
+.modules a:hover,
+.chapters summary:hover {
   color: var(--bright);
 }
-.modules a[aria-current] {
+.modules > a[aria-current],
+.chapters .inside {
   color: var(--accent);
   border-color: var(--accent);
   font-weight: 600;
+}
+/* The list of the chapters opens under the header, over the page. */
+.chapters summary {
+  gap: 7px;
+  cursor: pointer;
+  list-style: none;
+}
+.chapters summary::-webkit-details-marker {
+  display: none;
+}
+.chapters summary::after {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border: solid currentcolor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: translateY(-2px) rotate(45deg);
+}
+.chapters[open] summary::after {
+  transform: translateY(2px) rotate(225deg);
+}
+.chapters > div {
+  position: absolute;
+  z-index: 30;
+  top: 100%;
+  left: 12px;
+  width: min(420px, calc(100% - 24px));
+  max-height: min(640px, 75vh);
+  overflow: auto;
+  padding: 14px 18px 18px;
+  background: var(--deep);
+  border: 1px solid var(--line-3);
+  scrollbar-color: var(--line-2) transparent;
+}
+.chapters p {
+  margin: 12px 0 2px;
+  font: 500 0.75rem/1.6 var(--mono);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.chapters p:first-child {
+  margin-top: 0;
+}
+.chapters ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.chapters li,
+.chapters li a {
+  display: flex;
+  gap: 10px;
+  color: var(--muted);
+}
+.chapters li {
+  padding: 5px 0;
+}
+.chapters li:has(a) {
+  padding: 0;
+}
+.chapters li a {
+  flex: 1;
+  min-height: 44px;
+  align-items: center;
+  color: var(--ink);
+}
+.chapters li a[aria-current] {
+  color: var(--accent);
+}
+.chapters li span {
+  min-width: 1.6em;
+  text-align: right;
+  font-family: var(--mono);
 }
 .top .quiet {
   margin-bottom: 6px;
@@ -327,34 +405,6 @@ textarea {
     margin: 0 0 0 auto;
   }
 }
-/* The names of the modules on a line of their own, when they do not fit next to the title. */
-@media (max-width: 1290px) {
-  .modules {
-    order: 3;
-    flex: 1 0 100%;
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    scrollbar-width: none;
-  }
-  .modules a {
-    min-height: 42px;
-    padding: 0 11px;
-    white-space: nowrap;
-  }
-}
-@media (min-width: 1291px) and (max-width: 1430px) {
-  .top {
-    gap: 4px 8px;
-    padding: 6px 12px 0;
-  }
-  .brand {
-    font-size: 1.05rem;
-  }
-  .modules a {
-    padding: 0 7px;
-    font-size: 0.89rem;
-  }
-}
 /* The same page in the other language. */
 .tongue {
   display: inline-flex;
@@ -372,7 +422,7 @@ textarea {
   color: var(--bright);
   border-bottom-color: var(--accent);
 }
-/* On a phone the title and the language stay on the first line, the modules and the theme on the second. */
+/* On a phone the title and the language stay on the first line, the pages and the theme on the second. */
 @media (max-width: 480px) {
   .top {
     gap: 0 4px;
@@ -381,8 +431,13 @@ textarea {
     flex: 1 1 calc(100% - 50px);
   }
   .modules {
+    order: 3;
     flex: 1 1 calc(100% - 120px);
-    min-width: 0;
+  }
+  .modules > a,
+  .chapters summary {
+    min-height: 42px;
+    padding: 0 8px;
   }
   .top .tongue {
     min-width: 40px;

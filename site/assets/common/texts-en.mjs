@@ -252,6 +252,8 @@ export default {
   Guida: 'Guide',
   'Le funzioni': 'The functions',
   // lab/main.mjs
+  capitolo: 'chapter',
+  'Il testo non è disponibile.': 'The text is not available.',
   'Il programma non è ancora stato eseguito.': 'The program has not been run yet.',
   'Questo programma proviene da un collegamento. Leggilo, poi premi Esegui.':
     'This program comes from a link. Read it, then press Run.',
@@ -264,8 +266,6 @@ export default {
   'Collegamento copiato: apre questo programma.': 'Link copied: it opens this program.',
   'Il collegamento è nella barra degli indirizzi.': 'The link is in the address bar.',
   // lab/shelf.mjs
-  'Il testo non è disponibile.': 'The text is not available.',
-  'Capitolo {0}': 'Chapter {0}',
   'Leggi il capitolo': 'Read the chapter',
   Esegui: 'Run',
   'Al rallentatore': 'Slow motion',

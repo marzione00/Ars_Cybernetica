@@ -63,6 +63,23 @@ main {
   border-left: 0;
   border-top: 0;
 }
+.which {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  padding: 8px 12px;
+  background: var(--deep);
+  border-bottom: 1px solid var(--line);
+}
+.which label {
+  font: 600 1rem var(--title);
+  color: var(--accent);
+}
+.which select {
+  flex: 1;
+  min-width: 0;
+}
 .tabs {
   display: flex;
   flex-wrap: wrap;
@@ -371,6 +388,7 @@ main {
   .hints:empty,
   .check-result,
   .areas-bar,
+  .which,
   #code,
   #result,
   .tabs,

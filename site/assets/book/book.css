@@ -214,7 +214,7 @@ header.top {
     scroll-padding-top: 20px;
   }
   header.top {
-    position: static;
+    position: relative;
   }
   .columns {
     grid-template-columns: minmax(0, 1fr);

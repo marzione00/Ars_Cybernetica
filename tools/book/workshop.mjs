@@ -1,6 +1,7 @@
 // The page of the workshop: the parts are empty, lab/main.mjs fills them.
 import { both } from '../../site/assets/common/i18n.mjs';
-import { NAME, page, place } from './frame.mjs';
+import { titleOf } from '../../site/assets/book/chapters.mjs';
+import { NAME, byPart, escape, page, place } from './frame.mjs';
 
 export function workshopPage() {
   const where = place('lab.html', 'lab.html');
@@ -9,9 +10,23 @@ export function workshopPage() {
     `          <button type="button" role="tab" id="tab-${name}" aria-controls="panel-${name}" aria-selected="${first}"${first ? '' : ' tabindex="-1"'}>${text}</button>`;
   const panel = (name, first) =>
     `      <div id="panel-${name}" class="panel" role="tabpanel" aria-labelledby="tab-${name}" tabindex="0"${first ? '' : ' hidden'}></div>`;
+  // The chapters that are not ready are announced, and cannot be chosen.
+  const option = one =>
+    `            <option value="${one.number}"${one.ready ? '' : ' disabled'}>${one.number} · ${escape(titleOf(one))}</option>`;
+  const choices = byPart((part, chapters) =>
+    [
+      `          <optgroup label="${escape(part.name)}">`,
+      ...chapters.map(option),
+      '          </optgroup>',
+    ].join('\n'),
+  );
   const main = `  <main id="lab" data-area="study">
     <h1 class="sr-only">${both('Officina', 'Workshop')}</h1>
     <section id="study" class="area" aria-label="${study}">
+      <p class="which"><label for="chapter">${both('Capitolo', 'Chapter')}</label>
+        <select id="chapter">
+${choices}
+        </select></p>
       <div class="tabs">
         <div role="tablist" id="study-tabs" aria-label="${study}">
 ${tab('examples', both('Esempi', 'Examples'), true)}
