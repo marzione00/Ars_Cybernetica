@@ -8,6 +8,7 @@ import { Strings } from '../system/values.mjs';
 import { run, summary } from '../system/run.mjs';
 import { curve } from './curve.mjs';
 import { isNetwork, map } from './map.mjs';
+import { isService, office } from './office.mjs';
 import { phase } from './phase.mjs';
 import { repertoire } from './repertoire.mjs';
 import { table } from './results.mjs';
@@ -20,6 +21,7 @@ import { time } from './time.mjs';
 const VIEWS = {
   strings: { name: it`Stringhe`, draw: repertoire },
   map: { name: it`Rete`, draw: map },
+  office: { name: it`Ufficio`, draw: office },
   time: { name: it`Tempo`, draw: time },
   phase: { name: it`Fasi`, draw: phase },
   loop: { name: it`Anello`, draw: ring },
@@ -85,11 +87,12 @@ export class Machine {
     this.chain.replaceChildren(node);
     this.chance.hidden = !program.chance;
     const moving = result.names.length > 0;
-    const sets = [...result.values.values()].some(value => value instanceof Strings);
+    const some = kind => [...result.values.values(), ...result.drawn.map(({ value }) => value)].some(kind);
     const params = program.items.some(item => item.kind === 'param');
     const useful = {
-      strings: sets,
-      map: result.drawn.length > 0 || [...result.values.values()].some(isNetwork),
+      strings: some(value => value instanceof Strings),
+      map: some(isNetwork),
+      office: some(isService),
       time: moving,
       phase: moving,
       loop: moving,

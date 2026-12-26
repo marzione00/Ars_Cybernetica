@@ -474,3 +474,87 @@ svg.net {
 .chart .sliders {
   margin: 10px 0;
 }
+
+/* An office of detectors. The states differ in shape too: dashed and hollow, full, thick; an alarm is a ring. */
+svg.office {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--field);
+  border: 1px solid var(--line);
+}
+.office rect {
+  stroke-width: 1.6;
+}
+.office .trial {
+  fill: none;
+  stroke: var(--line-3);
+  stroke-dasharray: 3 2.4;
+}
+.office .duty {
+  fill: var(--accent);
+  opacity: 0.7;
+}
+.office .memory {
+  fill: var(--second);
+  stroke: var(--second);
+  stroke-width: 4;
+}
+.office .right,
+.office .wrong {
+  opacity: 1;
+  stroke-width: 5;
+  stroke-dasharray: none;
+}
+.office .right {
+  stroke: var(--bright);
+}
+.office .wrong {
+  stroke: var(--red);
+}
+.plot.staff .curve {
+  fill: none;
+  stroke-width: 2;
+}
+.plot.staff .trial {
+  stroke: var(--soft);
+  stroke-dasharray: 5 4;
+}
+.plot.staff .duty {
+  stroke: var(--accent);
+}
+.plot.staff .memory {
+  stroke: var(--second);
+  stroke-width: 3;
+}
+.plot.staff .found {
+  fill: var(--bright);
+  stroke: var(--bright);
+}
+.plot.staff .missed {
+  fill: none;
+  stroke: var(--red);
+  stroke-width: 1.6;
+}
+.legend.staff li::before {
+  box-sizing: border-box;
+  width: 13px;
+  height: 13px;
+  border: 0;
+  background: var(--accent);
+}
+.legend.staff .trial::before {
+  border: 1.6px dashed var(--soft);
+  background: none;
+}
+.legend.staff .memory::before {
+  width: 16px;
+  height: 16px;
+  background: var(--second);
+}
+.legend.staff .right::before {
+  border: 3px solid var(--bright);
+}
+.legend.staff .wrong::before {
+  border: 3px solid var(--red);
+}

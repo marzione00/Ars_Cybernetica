@@ -4,6 +4,7 @@ On the left are the examples, the exercises and this guide, in the middle the pr
 
 - **Strings**: the sets of strings, one row for each. After a comparison the strings that are recognised are marked, with the bits that decided the recognition.
 - **Network**: the machines with their links, and the course of a card that passes from one to another. The slider of the day goes through it again.
+- **Office**: the detectors place by place, on trial, on duty or kept as memory, with the alarms of the day and the count of each state.
 - **Time**: the course of the states.
 - **Phases**: the rate as a function of the value, when there is a single state, with the stable and unstable equilibria. With two states, the trajectory and the field of directions.
 - **Loop**: the causal diagram worked out from the equations, with the sign of each link and of the loops that close.
@@ -20,7 +21,7 @@ Every instruction ends with a semicolon. The two signs `//` begin a comment.
 | Form | Meaning |
 |---|---|
 | `param "threshold" r = 8 in 4..12;` | a parameter, with the name and the range of its slider |
-| `let D = mature(400, S, 8);` | a value, a number, a set of strings, a network of machines or the course of an outbreak |
+| `let D = mature(400, S, 8);` | a value, a number, a set of strings, a network of machines, an office of detectors or what happens there |
 | `state x = 0.1;` | a quantity that changes in time, with its beginning |
 | `x' = x * (1 - x);` | the rate at which it changes |
 | `run 40;` | the duration |

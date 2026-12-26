@@ -1,5 +1,13 @@
 # Cronologia
 
+## 0.3.0
+
+26 dicembre 2026. Capitolo 6, «Un’immunità costruita», in italiano e in inglese.
+
+- Dieci figure, quattro banchi di prova, quattro esercizi.
+- Uffici di rilevatori nel linguaggio dell’officina, con la vista «Ufficio»: prova, servizio, allarmi, memoria e sostituzione, giorno per giorno.
+- Teoria dell’ufficio in regime, confrontata con le simulazioni in una prova automatica.
+
 ## 0.2.0
 
 26 dicembre 2026. Capitolo 5, «La soglia del contagio», in italiano e in inglese.

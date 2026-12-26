@@ -23,6 +23,18 @@ const FIGURES = {
   depositi: () => import('./contagion/depots.mjs'),
   segnale: () => import('./contagion/signal.mjs'),
   incidente: () => import('./contagion/incident.mjs'),
+  // An immunity that has been built
+  uffici: () => import('./memory/offices.mjs'),
+  isole: () => import('./memory/islands.mjs'),
+  ciclo: () => import('./memory/cycle.mjs'),
+  prova: () => import('./memory/trial.mjs'),
+  arrivi: () => import('./memory/gaps.mjs'),
+  abitudine: () => import('./memory/habit.mjs'),
+  pazienza: () => import('./memory/patience.mjs'),
+  vite: () => import('./memory/lives.mjs'),
+  ricordo: () => import('./memory/recall.mjs'),
+  equilibrio: () => import('./memory/frontier.mjs'),
+  incursioni: () => import('./memory/incidents.mjs'),
 };
 export const NAMES = Object.keys(FIGURES);
 

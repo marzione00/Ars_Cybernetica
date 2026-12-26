@@ -39,6 +39,22 @@ Per Pauling, Jerne, Burnet, Billingham, Perelson e Oster, Matzinger il capitolo 
 
 Di Kephart e White, 1991 e 1993, sono stati consultati i riassunti e, per il segnale di arresto del 1991, la citazione in una pagina didattica di Stanford; il testo completo non era accessibile. Di Isaacs e Lindenmann, 1957, e di Barabási e Albert, 1999, si usa ciò che è riportato nei riassunti. Spafford, 1988, è indicato come lettura.
 
+## Fonti consultate per il capitolo 6
+
+| Fonte | Che cosa se ne trae |
+|---|---|
+| [Panum, 1847, traduzione del 1940](https://jhanley.biostat.mcgill.ca/vaccinations/PanumMeasles.pdf) | 7.782 abitanti, circa 6.000 malati, i 98 vecchi risparmiati, i coetanei non immuni |
+| [Hammarlund e altri, 2003](https://www.nature.com/articles/nm917) | anticorpi stabili da uno a 75 anni, risposta dei linfociti T dimezzata ogni 8-15 anni |
+| [Hofmeyr e Forrest, 2000](https://www.researchgate.net/publication/12197865_Architecture_for_an_Artificial_Immune_System) | ciclo di vita, parametri della tabella 3, sette incidenti su sette, 1,76 falsi allarmi al giorno, 23% di immaturi, dal 25 al 75% con la memoria, tre volte meno falsi allarmi con la conferma |
+| [Glickman, Balthrop e Forrest, 2005](https://www.cs.unm.edu/~forrest/publications/lisys-ecj-05.pdf) | i cinque attacchi (tabella 2), 61,4% dei pacchetti con 4,1 falsi allarmi al giorno contro 97,7% e 101,7 del metodo elementare, effetto nullo della memoria e delle letture diverse |
+| [Forrest e Beauchemin, *Computer Immunology*](https://www.cs.unm.edu/~forrest/publications/computer-immunology) | la soglia come meccanismo più efficace contro i falsi allarmi |
+| [Kim e Bentley, 2001](https://homeostasis.scs.carleton.ca/~soma/biosec/readings/kim-bentley.pdf) | 643.775.165 rilevatori per l’80% delle intrusioni, 1.429 anni |
+| Floreano e Mattiussi, §§ 5.7 e 5.8 | descrizione di ARTIS e LISYS, meccanismi non realizzati |
+
+I testi in rete sono stati letti attraverso estratti. In quello di Hofmeyr e Forrest alcuni valori erano illeggibili, e il capitolo non li riporta. Di Stibor, Timmis ed Eckert, 2005, si è consultato il riassunto; di Bretscher e Cohn, 1970, il resoconto che lo stesso Bretscher ne ha dato nel 2019.
+
+L’ufficio dell’*Anfitrite* semplifica ARTIS in quattro punti: il conto dei riconoscimenti ricomincia ogni giorno, la soglia non varia con lo stato di allerta, la memoria non viene copiata negli altri uffici, e una memoria che dà un falso allarme viene sostituita. Sul destino di quest’ultima le fonti tacciono.
+
 ## Risultati rifatti
 
 | Risultato pubblicato | Valore nella fonte | Valore ottenuto qui |
@@ -49,4 +65,5 @@ Di Kephart e White, 1991 e 1993, sono stati consultati i riassunti e, per il seg
 | Candidati con $N_S = 128$ | 34.915 in teoria, 33.561 osservati | 33.572 con la probabilità esatta |
 | Coppie ignote nella traccia alterata | 4 su 18 | 4 su 18 |
 | Kermack e McKendrick, $R = 2$: quota colpita | 79,7% dalla formula | 79,8% su reti casuali di 400 macchine |
+| LISYS, 4 giorni di prova e 14 di vita: quota di immaturi | 23% ± 1 | 22,2% in teoria; 22,3% con rilevatori che non riconoscono nulla |
 | Equazione 6.5, soglia superiore con $\theta = 0{,}1$ | 3,025 | 3,026 |

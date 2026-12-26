@@ -68,6 +68,7 @@ export const CHAPTERS = [
   {
     number: 6,
     path: 'artificiale',
+    ready: true,
     part: 1,
     symbol: 'rilevatore',
     title: [it`Un’immunità`, it`costruita`],

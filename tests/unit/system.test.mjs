@@ -84,7 +84,7 @@ test('un testo senza misura si ferma con un messaggio', () => {
 });
 test('ogni funzione ha un esempio che si può eseguire', () => {
   const needed =
-    'let S = strings(60, 16); let T = strings(9, 16); let X = strings(9, 16); let D = mature(50, S, 8); let x = 2; let y = 3; let G = grid(40); let E = outbreak(G, 1, 1, 1);';
+    'let S = strings(60, 16); let T = strings(9, 16); let X = strings(9, 16); let D = mature(50, S, 8); let x = 2; let y = 3; let G = grid(40); let E = outbreak(G, 1, 1, 1); let U = office(20, 8, 2, 5); let P = visits(traffic(S, 0.5), X, 1, 5); let W = serve(U, P, 20);';
   for (const [name, { example, does }] of Object.entries(FUNCTIONS)) {
     assert.ok(does.length > 3 && example.startsWith(name + '('), name);
     const text = example.replace(', 27)', ', 9)');

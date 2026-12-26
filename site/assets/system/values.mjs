@@ -42,6 +42,39 @@ export class Outbreak {
     return this.struck.filter(Number.isFinite).length;
   }
 }
-const KINDS = [Strings, Network, Outbreak];
+/** The rules of an office of detectors: how many places, r, the days of trial, the mean life, the threshold, the memory. */
+export class Office {
+  static letter = 'o';
+  constructor(rules) {
+    this.rules = rules;
+  }
+  get amount() {
+    return this.rules.n;
+  }
+}
+/** The cards that pass in front of an office: those of the ship, how often, how they change, and the strangers. */
+export class Traffic {
+  static letter = 'p';
+  constructor(passing) {
+    this.passing = passing;
+  }
+  get amount() {
+    return this.passing.own.length;
+  }
+}
+/** What an office did, day after day: see service() in office.mjs. */
+export class Watch {
+  static letter = 'w';
+  constructor({ states, alarms, visits }) {
+    Object.assign(this, { states, alarms, visits });
+  }
+  get days() {
+    return this.states.length;
+  }
+  get amount() {
+    return this.visits.filter(({ found }) => found).length;
+  }
+}
+const KINDS = [Strings, Network, Outbreak, Office, Traffic, Watch];
 /** The letter of a value; that of a number is n. */
 export const letterOf = value => KINDS.find(kind => value instanceof kind)?.letter ?? 'n';

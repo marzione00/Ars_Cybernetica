@@ -4,6 +4,7 @@ A sinistra si trovano gli esempi, gli esercizi e questa guida, al centro il prog
 
 - **Stringhe**: gli insiemi di stringhe, una riga per ciascuna. Dopo un confronto sono segnate quelle riconosciute e i bit che hanno deciso il riconoscimento.
 - **Rete**: le macchine con i loro collegamenti e il corso di una scheda che passa dall’una all’altra. Il cursore del giorno lo ripercorre.
+- **Ufficio**: i rilevatori posto per posto, in prova, in servizio o conservati come memoria, con gli allarmi del giorno e il conto di ciascuno stato.
 - **Tempo**: l’andamento degli stati.
 - **Fasi**: la velocità in funzione del valore, quando lo stato è uno solo, con gli equilibri stabili e instabili. Con due stati la traiettoria e il campo delle direzioni.
 - **Anello**: il diagramma causale ricavato dalle equazioni, con il segno di ogni legame e degli anelli che si chiudono.
@@ -20,7 +21,7 @@ Ogni istruzione termina con un punto e virgola. I due segni `//` introducono un 
 | Scrittura | Significato |
 |---|---|
 | `param "soglia" r = 8 in 4..12;` | un parametro, con il nome e l’intervallo del suo cursore |
-| `let D = mature(400, S, 8);` | un valore, un numero, un insieme di stringhe, una rete di macchine o il corso di un contagio |
+| `let D = mature(400, S, 8);` | un valore, un numero, un insieme di stringhe, una rete di macchine, un ufficio di rilevatori o ciò che vi accade |
 | `state x = 0.1;` | una grandezza che cambia nel tempo, con il suo inizio |
 | `x' = x * (1 - x);` | la velocità con cui cambia |
 | `run 40;` | la durata |

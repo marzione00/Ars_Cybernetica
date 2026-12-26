@@ -363,6 +363,110 @@ export default {
     'In the trace to be examined the fourth call is open, where normal use has mmap.',
   'Le coppie mai osservate sono {0} su {1}, il {2}. È bastato cambiare una sola chiamata.':
     'The pairs never observed are {0} out of {1}, that is {2}. Changing a single call was enough.',
+  // figures/memory/cycle.mjs
+  'Il ciclo di un rilevatore: fabbricato a caso, messo in prova, in servizio, in allarme, conservato come memoria oppure sostituito':
+    'The cycle of a detector: made at random, put on trial, on duty, raising the alarm, kept as memory or replaced',
+  perforato: 'punched',
+  'in prova': 'on trial',
+  'in servizio': 'on duty',
+  memoria: 'memory',
+  sostituito: 'replaced',
+  'Un rilevatore viene perforato a caso, senza alcuna informazione su ciò che dovrà cercare.':
+    'A detector is punched at random, without any information on what it will have to look for.',
+  'Per alcuni giorni resta in prova. Osserva le schede che passano, e le sue segnalazioni non vengono ascoltate.':
+    'For some days it stays on trial. It observes the cards that pass, and what it flags is not listened to.',
+  'Se in quei giorni riconosce una scheda, si suppone che questa appartenga alla nave, e il rilevatore viene sostituito.':
+    'If in those days it recognises a card, this is taken to belong to the ship, and the detector is replaced.',
+  'Se non ha riconosciuto nulla, entra in servizio.': 'If it has recognised nothing, it goes on duty.',
+  'Dopo un tempo che dipende dal caso viene sostituito comunque, anche quando non ha commesso errori.':
+    'After a time that depends on chance it is replaced in any case, even when it has made no mistakes.',
+  'Durante il servizio può riconoscere una scheda più volte in breve tempo. Dà allora l’allarme, e qualcuno va a verificare.':
+    'While on duty it may recognise a card several times in a short while. It then raises the alarm, and somebody goes to check.',
+  'Se la verifica non conferma, l’allarme era falso, e il rilevatore viene sostituito.':
+    'If the check does not confirm it, the alarm was false, and the detector is replaced.',
+  'Se la scheda era davvero estranea, il rilevatore che l’ha riconosciuta meglio diventa memoria. Non viene più sostituito, e d’ora in poi gli basterà una sola copia.':
+    'If the card was really foreign, the detector that has recognised it best becomes memory. It is no longer replaced, and from now on a single copy will be enough for it.',
+  // figures/memory/frontier.mjs
+  'Due curve nel piano dei falsi allarmi e delle scoperte: chiedendo meno copie si scopre di più e si sbaglia di più; con la memoria la curva si trova più in alto':
+    'Two curves in the plane of false alarms and discoveries: when fewer copies are required more is discovered and more mistakes are made; with memory the curve lies higher',
+  'falsi allarmi al giorno': 'false alarms per day',
+  'schede estranee scoperte': 'foreign cards discovered',
+  'venti posti riservati alla memoria': 'twenty places reserved for memory',
+  'nessuna memoria': 'no memory',
+  'I numeri accanto ai cerchi sono le copie richieste per un allarme.':
+    'The numbers beside the circles are the copies required for an alarm.',
+  // figures/memory/gaps.mjs
+  'La quota di schede estranee mai scoperte: con rilevatori fissi resta al ventotto per cento, con rilevatori sostituiti scende sotto il tre dopo dieci arrivi':
+    'The share of foreign cards never discovered: with fixed detectors it stays at twenty-eight per cent, with detectors that are replaced it falls below three after ten arrivals',
+  'arrivi della stessa scheda': 'arrivals of the same card',
+  'quota di schede non ancora scoperte': 'share of cards not yet discovered',
+  'rilevatori sempre uguali': 'detectors always the same',
+  'rilevatori sostituiti dopo quattordici giorni in media':
+    'detectors replaced after fourteen days on average',
+  // figures/memory/habit.mjs
+  'La quota di arrivi scoperti in funzione dell’intervallo fra un arrivo e il successivo: per una scheda che torna ogni giorno è quasi nulla senza memoria, e cresce fino a due terzi per una che torna di rado':
+    'The share of arrivals discovered against the interval between one arrival and the next: for a card that comes back every day it is almost nil without memory, and it grows to two thirds for one that comes back seldom',
+  'giorni fra un arrivo e il successivo': 'days between one arrival and the next',
+  'arrivi scoperti': 'arrivals discovered',
+  // figures/memory/incidents.mjs
+  'Cinque attacchi ordinati per numero di pacchetti: quello di dodici è segnalato in una prova su centoventi, gli altri in almeno ottantatré':
+    'Five attacks in order of the number of packets: the one of twelve is flagged in one trial out of a hundred and twenty, the others in at least eighty-three',
+  'pacchetti inviati': 'packets sent',
+  'prove in cui l’attacco è stato segnalato, su {0}': 'trials in which the attack was flagged, out of {0}',
+  // figures/memory/islands.mjs
+  'Otto vite fra il 1770 e il 1850: le tre che attraversarono l’epidemia del 1781 non si ammalano in quella del 1846, le altre cinque sì':
+    'Eight lives between 1770 and 1850: the three that went through the epidemic of 1781 do not fall ill in that of 1846, the other five do',
+  'malati da bambini': 'ill as children',
+  'mai raggiunto': 'never reached',
+  'nati dopo': 'born later',
+  'Nel 1781 il morbillo raggiunge le isole Fær Øer. Alcuni bambini si ammalano e guariscono. In qualche villaggio la malattia non arriva.':
+    'In 1781 measles reaches the Faroe Islands. Some children fall ill and recover. In a few villages the disease does not arrive.',
+  'Per sessantacinque anni nessun caso viene segnalato. Nascono due generazioni che non hanno mai incontrato il morbillo.':
+    'For sixty-five years no case is reported. Two generations are born that have never met measles.',
+  'Nel 1846 la malattia ritorna, e su 7.782 abitanti ne colpisce circa seimila. I vecchi che l’avevano avuta da bambini vengono risparmiati, gli altri vecchi no.':
+    'In 1846 the disease comes back, and strikes about six thousand of the 7,782 inhabitants. The old people who had had it as children are spared, the other old people are not.',
+  // figures/memory/lives.mjs
+  'Sedici posti di un ufficio per ottanta giorni: nella maggior parte i rilevatori si succedono, in uno il rilevatore che ha scoperto una scheda resta fino al ritorno di questa':
+    'Sixteen places of an office for eighty days: in most of them the detectors follow one another, in one the detector that has discovered a card stays until the card comes back',
+  ritorno: 'return',
+  'primo arrivo': 'first arrival',
+  'Ogni riga è un posto dell’ufficio. I tratti sottili sono rilevatori in prova, quelli spessi rilevatori in servizio, che a un certo momento vengono sostituiti.':
+    'Each row is a place of the office. The thin strokes are detectors on trial, the thick ones detectors on duty, which at a certain moment are replaced.',
+  'Il giorno {0} arriva una scheda estranea. Uno dei rilevatori la riconosce, la verifica conferma, e il suo posto diventa memoria.':
+    'On day {0} a foreign card arrives. One of the detectors recognises it, the check confirms it, and its place becomes memory.',
+  'Nelle settimane successive i rilevatori che erano in servizio quel giorno vengono sostituiti, {0} su {1}. La memoria resta.':
+    'In the following weeks the detectors that were on duty on that day are replaced, {0} out of {1}. The memory stays.',
+  'Il giorno {0} la stessa scheda ritorna, e la memoria la riconosce alla prima copia.':
+    'On day {0} the same card comes back, and the memory recognises it at the first copy.',
+  // figures/memory/offices.mjs
+  'Il ponte dell’Anfitrite con quattro uffici di sanità: in ciascuno alcuni rilevatori sono in prova, altri in servizio, pochi sono conservati come memoria':
+    'The deck of the Amphitrite with four health offices: in each of them some detectors are on trial, others on duty, a few are kept as memory',
+  // figures/memory/patience.mjs
+  'Due distribuzioni del numero di copie in un giorno: le schede della nave ne hanno quasi sempre meno di tre, le estranee cinque in media; una soglia mobile le separa':
+    'Two distributions of the number of copies in one day: the cards of the ship almost always have fewer than three, the foreign ones five on average; a threshold that moves separates them',
+  'copie in un giorno': 'copies in one day',
+  frequenza: 'frequency',
+  'una scheda della nave': 'a card of the ship',
+  'una scheda estranea': 'a foreign card',
+  'Se basta una copia, ogni estranea che un rilevatore riconosce viene segnalata. Una scheda della nave sfuggita alla prova viene segnalata nel {0} dei giorni.':
+    'If one copy is enough, every foreign card that a detector recognises is flagged. A card of the ship that has escaped the trial is flagged on {0} of the days.',
+  'Con tre copie nello stesso giorno le schede della nave vengono segnalate nell’{0} dei giorni, le estranee ancora nel {1} dei casi.':
+    'With three copies on the same day the cards of the ship are flagged on {0} of the days, the foreign ones still in {1} of cases.',
+  'Con sei copie i falsi allarmi scompaiono, e con essi più di metà delle scoperte: ne resta il {0}.':
+    'With six copies the false alarms disappear, and with them more than half of the discoveries: {0} of them remain.',
+  // figures/memory/recall.mjs
+  'La quota di ritorni scoperti con la memoria scende dal novantaquattro al sessantadue per cento quando la nave cambia più in fretta, fino a raggiungere quella di un ufficio senza memoria':
+    'The share of returns discovered with memory falls from ninety-four to sixty-two per cent when the ship changes more quickly, until it reaches that of an office without memory',
+  'schede della nave sostituite ogni giorno': 'cards of the ship replaced every day',
+  'ritorni scoperti': 'returns discovered',
+  // figures/memory/trial.mjs
+  'I falsi allarmi diminuiscono, da cinque al giorno a quasi nessuno, mentre la quota dei rilevatori in prova sale da un sesto alla metà':
+    'The false alarms decrease, from five per day to almost none, while the share of detectors on trial rises from a sixth to a half',
+  'quota dei rilevatori in prova': 'share of detectors on trial',
+  '1 giorno': '1 day',
+  '{0} giorni': '{0} days',
+  'previsione, da uno a quattordici giorni di prova': 'prediction, from one to fourteen days of trial',
+  'media delle simulazioni': 'mean of the simulations',
   // lab/editor.mjs
   Programma: 'Program',
   // lab/guide.mjs
@@ -403,9 +507,12 @@ export default {
   'Il programma non dà alcun risultato in questo intervallo.':
     'The program gives no result in this interval.',
   'Calcolo in corso.': 'Computing.',
+  // machine/film.mjs
+  giorno: 'day',
   // machine/machine.mjs
   Stringhe: 'Strings',
   Rete: 'Network',
+  Ufficio: 'Office',
   Tempo: 'Time',
   Fasi: 'Phases',
   Anello: 'Loop',
@@ -426,7 +533,14 @@ export default {
   colpita: 'struck',
   protetta: 'protected',
   'Nessuna rete è ancora stata costruita.': 'No network has been built yet.',
-  giorno: 'day',
+  // machine/office.mjs
+  'allarme per una scheda estranea': 'alarm for a foreign card',
+  'falso allarme': 'false alarm',
+  'Rilevatori in prova, in servizio e conservati come memoria, giorno per giorno':
+    'Detectors on trial, on duty and kept as memory, day by day',
+  'Sotto, le linee contano i rilevatori in ciascuno stato; in alto, un cerchio pieno è una scheda estranea scoperta, uno vuoto una sfuggita.':
+    'Below, the lines count the detectors in each state; at the top, a full circle is a foreign card that was discovered, an empty one a card that escaped.',
+  'Nessun ufficio è ancora entrato in servizio.': 'No office has gone into service yet.',
   // machine/phase.mjs
   'Velocità di {0} in funzione del suo valore': 'Rate of {0} as a function of its value',
   'Equilibri: {0}. Il cerchio pieno è stabile, quello vuoto instabile.':
@@ -471,6 +585,16 @@ export default {
   ' Le macchine protette sono {0}.': ' The machines protected are {0}.',
   '{0} è il corso della scheda: le macchine colpite sono state {1} su {2}, e l’ultima è stata ripulita dopo {3} giorni.':
     '{0} is the course of the card: {1} machines out of {2} were struck, and the last one was cleaned after {3} days.',
+  '{0} è un ufficio di {1} rilevatori: riconoscono {2} posizioni contigue uguali, restano in prova {3} giorni e in servizio {4} in media.':
+    '{0} is an office of {1} detectors: they recognise {2} equal contiguous positions, stay on trial for {3} days and on duty for {4} on average.',
+  'Per dare l’allarme occorrono {0} copie nello stesso giorno.': 'An alarm takes {0} copies on the same day.',
+  'I posti per la memoria sono {0}.': 'The places for memory are {0}.',
+  '{0} è il passaggio di {1} schede della nave, ciascuna in {2} copie al giorno in media.':
+    '{0} is the passage of {1} cards of the ship, each in {2} copies a day on average.',
+  'Ogni giorno ne viene sostituito il {0}.': 'Every day {0} of them are replaced.',
+  'Le schede estranee sono {0} al giorno.': 'The foreign cards are {0} a day.',
+  '{0} è il servizio dell’ufficio per {1} giorni: delle {2} schede estranee arrivate ne sono state scoperte {3}, e i falsi allarmi sono stati {4}.':
+    '{0} is the service of the office for {1} days: of the {2} foreign cards that arrived {3} were discovered, and the false alarms were {4}.',
   '{0} vale {1}.': '{0} is {1}.',
   'Il programma è letto e nessuna istruzione è ancora stata eseguita.':
     'The program has been read and no instruction has been carried out yet.',
@@ -517,8 +641,8 @@ export default {
   '{0} deve essere un numero intero fra {1} e {2}.': '{0} must be a whole number between {1} and {2}.',
   '{0} deve essere compreso fra {1} e {2}.': '{0} must be between {1} and {2}.',
   // system/expressions.mjs
-  'L’operazione richiede numeri, e riceve un insieme, una rete o un contagio.':
-    'The operation needs numbers, and receives a set, a network or an outbreak.',
+  'L’operazione richiede numeri, e riceve un altro genere di valore.':
+    'The operation needs numbers, and receives another kind of value.',
   'Il programma è troppo lungo.': 'The program is too long.',
   'Qui è atteso «{0}».': '“{0}” is expected here.',
   'Il numero è troppo grande.': 'The number is too large.',
@@ -573,19 +697,53 @@ export default {
   'numero medio di collegamenti di una macchina': 'mean number of links of a machine',
   'numero medio di altri collegamenti di una macchina raggiunta lungo un collegamento, contando zero quelle protette':
     'mean number of other links of a machine reached along a link, counting zero for those that are protected',
+  // system/office-functions.mjs
+  'un ufficio di n rilevatori con soglia r: ciascuno resta in prova T giorni e in servizio V in media':
+    'an office of n detectors with threshold r: each stays on trial for T days and on duty for V on average',
+  'Il numero di rilevatori': 'The number of detectors',
+  'Il numero di giorni di prova': 'The number of days of trial',
+  'Il numero di giorni di servizio': 'The number of days on duty',
+  'l’ufficio U, dove un rilevatore dà l’allarme se riconosce almeno k copie in un giorno':
+    'the office U, where a detector raises the alarm if it recognises at least k copies in one day',
+  'Il numero di copie': 'The number of copies',
+  'l’ufficio U, dove al massimo m rilevatori che hanno trovato un’estranea vengono conservati':
+    'the office U, where at most m detectors that have found a foreign card are kept',
+  'Il numero di posti per la memoria': 'The number of places for memory',
+  'il passaggio delle schede di S, ciascuna in a copie al giorno in media':
+    'the passage of the cards of S, each in a copies a day on average',
+  'Il numero di copie al giorno': 'The number of copies per day',
+  'il passaggio P, dove ogni giorno una quota c delle schede proprie viene sostituita da schede nuove':
+    'the passage P, where every day a share c of its own cards is replaced by new cards',
+  'La quota di schede sostituite': 'The share of cards replaced',
+  'il passaggio P, dove in più u volte al giorno arriva una scheda scelta a caso in X, in m copie, in media':
+    'the passage P, where in addition a card chosen at random in X arrives u times a day, in m copies, on average',
+  'Le due popolazioni hanno stringhe di lunghezza diversa: {0} e {1} bit.':
+    'The two populations have strings of different length: {0} and {1} bits.',
+  'L’insieme è vuoto.': 'The set is empty.',
+  'Il numero di arrivi al giorno': 'The number of arrivals per day',
+  'il servizio dell’ufficio U davanti al passaggio P, per d giorni':
+    'the service of the office U in front of the passage P, for d days',
+  'Il numero di giorni': 'The number of days',
+  'quota dei rilevatori in prova, nella seconda metà del servizio':
+    'share of detectors on trial, in the second half of the service',
+  'quota dei rilevatori conservati come memoria, nella seconda metà del servizio':
+    'share of detectors kept as memory, in the second half of the service',
+  'falsi allarmi al giorno, nella seconda metà del servizio':
+    'false alarms per day, in the second half of the service',
+  'quota degli arrivi di schede di X che sono stati scoperti, nella seconda metà del servizio':
+    'share of the arrivals of cards of X that were discovered, in the second half of the service',
+  'quota delle schede di X arrivate che sono state scoperte almeno una volta, in tutto il servizio':
+    'share of the cards of X that arrived and were discovered at least once, in the whole service',
   // system/run.mjs
   'Il calcolo di «{0}» non dà un numero finito.': 'The calculation of “{0}” does not give a finite number.',
   'Uno stato è un numero.': 'A state is a number.',
   'Lo stato «{0}» cresce oltre ogni limite.': 'The state “{0}” grows beyond every limit.',
   // system/string-functions.mjs
-  'Le due popolazioni hanno stringhe di lunghezza diversa: {0} e {1} bit.':
-    'The two populations have strings of different length: {0} and {1} bits.',
   'n stringhe casuali diverse, di L bit ciascuna': 'n different random strings, of L bits each',
   'La lunghezza': 'The length',
   'Il numero di stringhe': 'The number of strings',
   'n rilevatori casuali che non riconoscono alcuna stringa di S con r bit contigui':
     'n random detectors that recognise no string of S with r bits in a row',
-  'Il numero di rilevatori': 'The number of detectors',
   'In {0} tentativi nessun candidato è sopravvissuto alla selezione.':
     'In {0} attempts no candidate survived the selection.',
   'Conviene aumentare la soglia r oppure ridurre il proprio.':

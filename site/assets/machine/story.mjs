@@ -2,7 +2,7 @@
 import { it } from '../common/i18n.mjs';
 import { number, percent, whole } from '../common/numbers.mjs';
 import { degree } from '../system/network.mjs';
-import { Network, Outbreak, Strings } from '../system/values.mjs';
+import { Network, Office, Outbreak, Strings, Traffic, Watch } from '../system/values.mjs';
 import { figure } from './results.mjs';
 
 function setOf(name, { items, length, tries, asked }) {
@@ -27,12 +27,38 @@ function networkOf(name, network) {
 }
 const courseOf = (name, course) =>
   it`${name} è il corso della scheda: le macchine colpite sono state ${whole(course.amount)} su ${whole(course.network.size)}, e l’ultima è stata ripulita dopo ${number(course.end, 1)} giorni.`;
+function officeOf(name, { rules: { n, r, trial, life, threshold, places } }) {
+  const told = [
+    it`${name} è un ufficio di ${whole(n)} rilevatori: riconoscono ${r} posizioni contigue uguali, restano in prova ${whole(trial)} giorni e in servizio ${number(life, 1)} in media.`,
+  ];
+  if (threshold > 1)
+    told.push(it`Per dare l’allarme occorrono ${whole(threshold)} copie nello stesso giorno.`);
+  if (places) told.push(it`I posti per la memoria sono ${whole(places)}.`);
+  return told.join(' ');
+}
+function trafficOf(name, { passing: { own, copies, renewal, visits } }) {
+  const told = [
+    it`${name} è il passaggio di ${whole(own.length)} schede della nave, ciascuna in ${number(copies, 2)} copie al giorno in media.`,
+  ];
+  if (renewal) told.push(it`Ogni giorno ne viene sostituito il ${percent(renewal, 2)}.`);
+  const rate = visits.reduce((sum, one) => sum + one.rate, 0);
+  if (rate) told.push(it`Le schede estranee sono ${number(rate, 2)} al giorno.`);
+  return told.join(' ');
+}
+const watchOf = (name, watch) =>
+  it`${name} è il servizio dell’ufficio per ${whole(watch.days)} giorni: delle ${whole(watch.visits.length)} schede estranee arrivate ne sono state scoperte ${whole(watch.amount)}, e i falsi allarmi sono stati ${whole(watch.alarms.filter(({ own }) => own).length)}.`;
+const TOLD = [
+  [Strings, setOf],
+  [Network, networkOf],
+  [Outbreak, courseOf],
+  [Office, officeOf],
+  [Traffic, trafficOf],
+  [Watch, watchOf],
+];
 /** What an instruction has put under a name. */
 function made(name, value) {
-  if (value instanceof Strings) return setOf(name, value);
-  if (value instanceof Network) return networkOf(name, value);
-  if (value instanceof Outbreak) return courseOf(name, value);
-  return it`${name} vale ${figure(value)}.`;
+  const tell = TOLD.find(([kind]) => value instanceof kind)?.[1];
+  return tell ? tell(name, value) : it`${name} vale ${figure(value)}.`;
 }
 export function story(step, { result, program }) {
   const { item } = step;

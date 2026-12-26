@@ -20,6 +20,8 @@ Un nome si dichiara prima di usarlo e una volta sola. Un parametro con estremi e
 
 **Reti.** `grid`, `web` e `hubs` costruiscono una rete di macchine, `rewire`, `protect` e `protecthubs` la modificano. `outbreak` e `alarm` vi fanno correre una scheda e ne danno il corso, che `struck`, `peak` e `lasts` misurano. Una rete ha da 4 a 2.000 macchine.
 
+**Uffici.** `office` descrive un ufficio di rilevatori, `patience` ne alza la soglia di allarme, `memory` vi riserva dei posti. `traffic` descrive le schede della nave che gli passano davanti, `renew` ne sostituisce una parte ogni giorno, `visits` vi aggiunge schede estranee, e si può ripetere. `serve` li mette insieme e dà il servizio, che `trial`, `kept`, `mistakes`, `found` ed `ever` misurano. Un ufficio ha fino a 1.000 rilevatori, un servizio fino a 2.000 giorni.
+
 **Limiti.** 40.000 caratteri, 200 istruzioni, numeri fino a $10^{12}$, 10.000 stringhe per insieme, 400.000 candidati per una selezione. Il lavoro di un’esecuzione si misura in confronti fra stringhe e ne ammette 100 milioni; le altre operazioni hanno un costo proporzionato, scritto in `site/assets/system/budget.mjs`. Oltre, il programma si ferma con un messaggio.
 
 **Errori.** Ogni errore porta il numero della riga e, quando è possibile, un suggerimento.

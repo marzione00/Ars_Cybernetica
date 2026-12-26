@@ -14,10 +14,7 @@ export const HIGHEST = 1e12; // the greatest number that a program writes, and t
 /** The values, if all of them are numbers. */
 export const numbers = (values, line) => {
   if (values.some(value => typeof value !== 'number'))
-    throw new ProgramError(
-      it`L’operazione richiede numeri, e riceve un insieme, una rete o un contagio.`,
-      line,
-    );
+    throw new ProgramError(it`L’operazione richiede numeri, e riceve un altro genere di valore.`, line);
   return values;
 };
 // The operations with two terms, from the weakest to the strongest; the power is read by itself.

@@ -9,6 +9,7 @@ import { blocksOf, readChapter } from '../../site/assets/book/read.mjs';
 import { drawn } from '../../site/assets/figures/index.mjs';
 import { grid, reasons } from '../../site/assets/machine/repertoire.mjs';
 import { chart, states } from '../../site/assets/machine/map.mjs';
+import { atEnd, isService } from '../../site/assets/machine/office.mjs';
 import { legend, curves } from '../../site/assets/machine/time.mjs';
 import { table } from '../../site/assets/machine/results.mjs';
 import { compile } from '../../site/assets/system/compile.mjs';
@@ -52,8 +53,7 @@ function stringsOf(test) {
   return el('div', { class: 'repertoire' }, grid(strings, { most: 12, about }));
 }
 /** The last network of a program, at the end of what happened there. */
-function mapOf({ drawn: list }) {
-  const { value } = list.at(-1);
+function mapOf(value) {
   const [network, outbreak] = value.network ? [value.network, value] : [value, null];
   const { node, at } = chart(network, outbreak);
   if (outbreak) at(outbreak.end);
@@ -63,7 +63,10 @@ function mapOf({ drawn: list }) {
 function pictureOf(result, duration) {
   const [test] = result.tests;
   if (result.names.length) return courseOf(result, duration);
-  if (result.drawn.length) return mapOf(result);
+  if (result.drawn.length) {
+    const { value } = result.drawn.at(-1);
+    return isService(value) ? atEnd(value) : mapOf(value);
+  }
   return test ? stringsOf(test) : '';
 }
 /** What a program gives, for who reads without running it. */
