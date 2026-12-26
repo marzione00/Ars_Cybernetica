@@ -252,6 +252,9 @@ export default {
   Guida: 'Guide',
   'Le funzioni': 'The functions',
   // lab/main.mjs
+  'Il programma non è ancora stato eseguito.': 'The program has not been run yet.',
+  'Questo programma proviene da un collegamento. Leggilo, poi premi Esegui.':
+    'This program comes from a link. Read it, then press Run.',
   'Apri l’officina in una scheda propria.': 'Open the workshop in a tab of its own.',
   'L’officina non si apre dentro un’altra pagina.': 'The workshop does not open inside another page.',
   // lab/sharing.mjs
@@ -278,6 +281,8 @@ export default {
     'Each point is the mean of {0} samples. The vertical line marks the value chosen with the slider.',
   'La linea verticale indica il valore scelto con il cursore.':
     'The vertical line marks the value chosen with the slider.',
+  'Il programma non dà alcun risultato in questo intervallo.':
+    'The program gives no result in this interval.',
   'Calcolo in corso.': 'Computing.',
   // machine/machine.mjs
   Stringhe: 'Strings',
@@ -322,6 +327,7 @@ export default {
   'Retroazione positiva: {0}': 'Positive feedback: {0}',
   'Retroazione negativa: {0}': 'Negative feedback: {0}',
   'In questo punto nessun anello è chiuso.': 'At this point no loop is closed.',
+  'Gli anelli sono troppi per contarli tutti.': 'There are too many loops to count them all.',
   'Altri anelli: {0}.': 'Other loops: {0}.',
   // machine/story.mjs
   '{0} contiene {1} stringhe di {2} bit.': '{0} contains {1} strings of {2} bits.',
@@ -347,11 +353,9 @@ export default {
   'Il programma non contiene stati: i suoi valori non cambiano nel tempo.':
     'The program contains no states: its values do not change in time.',
   'Andamento di {0} nel tempo': 'Course of {0} in time',
+  // system/budget.mjs
+  'Il programma richiede troppi calcoli.': 'The program asks for too much work.',
   // system/compile.mjs
-  'L’operazione richiede numeri, e riceve un insieme di stringhe.':
-    'The operation requires numbers, and receives a set of strings.',
-  'Il programma è troppo lungo.': 'The program is too long.',
-  'Qui è atteso «{0}».': '“{0}” is expected here.',
   'Qui è atteso un nome.': 'A name is expected here.',
   '«{0}» è una parola del linguaggio e non può essere un nome.':
     '“{0}” is a word of the language and cannot be a name.',
@@ -361,7 +365,7 @@ export default {
   'Una riga comincia con param, let, state, run, seed, show, oppure con il nome di uno stato seguito da un apice.':
     'A line begins with param, let, state, run, seed, show, or with the name of a state followed by an apostrophe.',
   'Il valore di «{0}» deve trovarsi nel suo intervallo.': 'The value of “{0}” must lie within its range.',
-  'Qui è atteso un numero.': 'A number is expected here.',
+  'L’intervallo di «{0}» è troppo stretto.': 'The interval of “{0}” is too narrow.',
   'L’inizio di uno stato non può dipendere dal tempo.': 'The beginning of a state cannot depend on time.',
   '«{0}» non è uno stato.': '“{0}” is not a state.',
   'Prima si scrive il suo inizio: state {0} = 0.1;': 'First write its beginning: state {0} = 0.1;',
@@ -377,6 +381,13 @@ export default {
   'Manca la durata.': 'The duration is missing.',
   'Si scrive, per esempio, run 40;': 'Write, for example, run 40;',
   'Il programma è vuoto.': 'The program is empty.',
+  // system/expressions.mjs
+  'L’operazione richiede numeri, e riceve un insieme di stringhe.':
+    'The operation requires numbers, and receives a set of strings.',
+  'Il programma è troppo lungo.': 'The program is too long.',
+  'Qui è atteso «{0}».': '“{0}” is expected here.',
+  'Il numero è troppo grande.': 'The number is too large.',
+  'Qui è atteso un numero.': 'A number is expected here.',
   'L’espressione ha troppi livelli.': 'The expression has too many levels.',
   'Qui è atteso un valore.': 'A value is expected here.',
   'Il nome «{0}» non è stato dichiarato.': 'The name “{0}” has not been declared.',
@@ -407,6 +418,7 @@ export default {
     'the strings of S, each with k bits changed at random',
   'Il numero di bit': 'The number of bits',
   'le stringhe che appartengono a S oppure a T': 'the strings that belong to S or to T',
+  'Un insieme contiene al massimo {0} stringhe.': 'A set holds at most {0} strings.',
   'le stringhe di X che non appartengono a S': 'the strings of X that do not belong to S',
   'le stringhe estranee a S che nessun rilevatore ammesso può riconoscere con r bit contigui, fino a 16 bit':
     'the strings foreign to S that no admissible detector can recognise with r bits in a row, up to 16 bits',
@@ -428,8 +440,6 @@ export default {
   'il minore di due numeri': 'the lesser of two numbers',
   'il maggiore di due numeri': 'the greater of two numbers',
   // system/run.mjs
-  'Il programma richiede troppi confronti fra stringhe.':
-    'The program requires too many comparisons between strings.',
   'Il calcolo di «{0}» non dà un numero finito.': 'The calculation of “{0}” does not give a finite number.',
   'Uno stato è un numero.': 'A state is a number.',
   'Lo stato «{0}» cresce oltre ogni limite.': 'The state “{0}” grows beyond every limit.',

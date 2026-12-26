@@ -9,9 +9,10 @@ function marks(least, most, wanted = 5) {
   const rough = (most - least) / wanted || 1;
   const power = 10 ** Math.floor(Math.log10(rough));
   const step = [1, 2, 2.5, 5, 10].map(k => k * power).find(one => one >= rough * 0.999);
-  const out = [];
-  for (let k = Math.ceil(least / step - 1e-9); k * step <= most + step * 1e-9; k++) out.push(k * step);
-  return out;
+  // Their number is known before they are made: with great values and a small step a sum may not advance.
+  const first = Math.ceil(least / step - 1e-9);
+  const count = Math.min(3 * wanted, Math.floor(most / step + 1e-9) - first + 1);
+  return Array.from({ length: Math.max(0, count) }, (_, i) => (first + i) * step);
 }
 /** The room for some values, with a margin; a constant has room around it. */
 export function room(values, margin = 0.06) {
@@ -20,7 +21,7 @@ export function room(values, margin = 0.06) {
     if (value < least) least = value;
     if (value > most) most = value;
   }
-  if (most - least < 1e-9)
+  if (most - least < 1e-9 * Math.max(1, Math.abs(least), Math.abs(most)))
     return [least - Math.max(0.5, Math.abs(least) / 2), most + Math.max(0.5, Math.abs(most) / 2)];
   const more = (most - least) * margin;
   return [least >= 0 && least < more * 4 ? 0 : least - more, most + more];

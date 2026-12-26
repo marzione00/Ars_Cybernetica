@@ -8,67 +8,22 @@
 //   seed 3;                       the beginning of the random numbers
 //   show "recognised" seen(D, X, 8);
 //
-// A program is { items, duration, seed, chance }. An expression is { names, work(values, place) }.
+// A program is { items, duration, seed, chance }. The expressions are read by expressions.mjs.
 import { it } from '../common/i18n.mjs';
-import { FUNCTIONS, Strings } from './functions.mjs';
-import { ProgramError, words } from './words.mjs';
+import { Expressions, numbers } from './expressions.mjs';
+import { FUNCTIONS } from './functions.mjs';
 
 const RESERVED = new Set(['param', 'let', 'state', 'run', 'seed', 'show', 'in', 't', 'pi']);
 export const KEYWORDS = new Set(['param', 'let', 'state', 'run', 'seed', 'show', 'in']);
 const MOST_ITEMS = 200;
-const MOST_WORDS = 4000;
-const DEEP = 60; // expressions one inside the other
+const NARROW = 1e-9; // the least interval of a parameter, as a part of its greatest end
 
-const numbers = (values, line) => {
-  if (values.some(value => value instanceof Strings))
-    throw new ProgramError(it`L’operazione richiede numeri, e riceve un insieme di stringhe.`, line);
-  return values;
-};
-const LEVELS = [
-  {
-    '<': (a, b) => Number(a < b),
-    '>': (a, b) => Number(a > b),
-    '<=': (a, b) => Number(a <= b),
-    '>=': (a, b) => Number(a >= b),
-    '==': (a, b) => Number(a === b),
-    '!=': (a, b) => Number(a !== b),
-  },
-  { '+': (a, b) => a + b, '-': (a, b) => a - b },
-  { '*': (a, b) => a * b, '/': (a, b) => a / b },
-];
-
-class Reader {
+class Reader extends Expressions {
   constructor(text) {
-    this.words = words(text);
-    if (this.words.length > MOST_WORDS)
-      this.stop(it`Il programma è troppo lungo.`, '', this.words[MOST_WORDS].line);
-    this.at = 0;
-    this.known = new Map(); // name → { kind, moving }
+    super(text);
     this.items = [];
     this.duration = 0;
     this.seed = 1;
-    this.chance = false;
-    this.depth = 0;
-  }
-  get next() {
-    return this.words[this.at];
-  }
-  take() {
-    return this.words[this.at++];
-  }
-  stop(message, hint, line = this.next.line) {
-    throw new ProgramError(message, line, hint);
-  }
-  is(text) {
-    return this.next.text === text && this.next.kind !== 'string';
-  }
-  expect(text) {
-    if (!this.is(text)) {
-      // A forgotten semicolon belongs to the line before.
-      const line = text === ';' && this.at ? this.words[this.at - 1].line : this.next.line;
-      this.stop(it`Qui è atteso «${text}».`, '', line);
-    }
-    return this.take();
   }
   /** A new name, for a declaration. */
   fresh() {
@@ -115,19 +70,16 @@ class Reader {
       most = this.number();
       if (!(least < most && value >= least && value <= most))
         this.stop(it`Il valore di «${name}» deve trovarsi nel suo intervallo.`, '', line);
+      if (most - least < NARROW * Math.max(Math.abs(least), Math.abs(most)))
+        this.stop(it`L’intervallo di «${name}» è troppo stretto.`, '', line);
     }
     this.known.set(name, { kind: 'param', moving: false });
     this.items.push({ kind: 'param', name, meaning, value, least, most, line });
   }
-  number() {
-    const sign = this.is('-') ? (this.take(), -1) : 1;
-    if (this.next.kind !== 'number') this.stop(it`Qui è atteso un numero.`);
-    return sign * Number(this.take().text);
-  }
   value(line) {
     const name = this.fresh();
     this.expect('=');
-    const expression = this.expression();
+    const expression = this.measured();
     const moving = this.moves(expression, line);
     this.known.set(name, { kind: 'let', moving });
     this.items.push({ kind: 'let', name, expression, moving, line });
@@ -153,9 +105,10 @@ class Reader {
     this.expect('=');
     if (this.items.some(item => item.kind === 'rate' && item.name === name))
       this.stop(it`La velocità di «${name}» è già stata scritta.`, '', line);
-    const expression = this.expression();
+    const expression = this.measured();
     this.moves(expression, line, true);
-    this.items.push({ kind: 'rate', name, expression, line });
+    const work = (values, place) => numbers([expression.work(values, place)], line)[0];
+    this.items.push({ kind: 'rate', name, expression: { ...expression, work }, line });
   }
   time(line) {
     const value = this.number();
@@ -205,111 +158,6 @@ class Reader {
     if (states.length && !this.duration)
       this.stop(it`Manca la durata.`, it`Si scrive, per esempio, run 40;`, states[0].line);
     if (!this.items.length) this.stop(it`Il programma è vuoto.`);
-  }
-
-  // ---- Expressions
-  /** One expression inside another, down to a limit: a text without end must not exhaust the memory of the browser. */
-  deeper(read) {
-    if (++this.depth > DEEP) this.stop(it`L’espressione ha troppi livelli.`);
-    const inside = read();
-    this.depth--;
-    return inside;
-  }
-  expression(level = 0) {
-    if (level === LEVELS.length) return this.sign();
-    let left = this.expression(level + 1);
-    while (this.next.kind === 'sign' && Object.hasOwn(LEVELS[level], this.next.text)) {
-      const { text, line } = this.take();
-      left = this.pair(LEVELS[level][text], left, this.expression(level + 1), line);
-      if (!level) break;
-    }
-    return left;
-  }
-  pair(work, a, b, line) {
-    return {
-      names: new Set([...a.names, ...b.names]),
-      random: a.random || b.random,
-      sets: a.sets || b.sets,
-      work: (values, place) => work(...numbers([a.work(values, place), b.work(values, place)], line)),
-    };
-  }
-  sign() {
-    if (!this.is('-')) return this.power();
-    const { line } = this.take();
-    const inside = this.deeper(() => this.sign());
-    return {
-      ...inside,
-      share: false,
-      work: (values, place) => -numbers([inside.work(values, place)], line)[0],
-    };
-  }
-  power() {
-    const base = this.atom();
-    if (!this.is('^')) return base;
-    const { line } = this.take();
-    return this.pair(
-      (a, b) => a ** b,
-      base,
-      this.deeper(() => this.sign()),
-      line,
-    );
-  }
-  atom() {
-    const { kind, text, line } = this.next;
-    if (kind === 'number') {
-      this.take();
-      return { names: new Set(), random: false, work: () => Number(text) };
-    }
-    if (this.is('(')) {
-      this.take();
-      const inside = this.deeper(() => this.expression());
-      this.expect(')');
-      return inside;
-    }
-    if (kind !== 'name') this.stop(it`Qui è atteso un valore.`);
-    this.take();
-    if (text === 'pi') return { names: new Set(), random: false, work: () => Math.PI };
-    if (Object.hasOwn(FUNCTIONS, text)) return this.call(text, line);
-    if (text !== 't' && !this.known.has(text))
-      this.stop(
-        it`Il nome «${text}» non è stato dichiarato.`,
-        this.is('(') ? it`L’elenco delle funzioni è nella guida.` : '',
-        line,
-      );
-    return { names: new Set([text]), random: false, work: values => values.get(text) };
-  }
-  call(name, line) {
-    const { takes, work, chance = false, share = false, example } = FUNCTIONS[name];
-    const texts = takes === 't+';
-    this.expect('(');
-    const given = [];
-    while (!this.is(')')) {
-      if (texts) {
-        if (this.next.kind !== 'string') this.stop(it`Qui è attesa una stringa fra virgolette.`);
-        given.push(this.take().text.slice(1, -1));
-      } else given.push(this.deeper(() => this.expression()));
-      if (!this.is(')')) this.expect(',');
-    }
-    this.take();
-    if (texts ? !given.length : given.length !== takes.length)
-      this.stop(it`La funzione ${name} si usa così: ${example}`, '', line);
-    if (chance) this.chance = true;
-    if (texts)
-      return { names: new Set(), random: false, work: (_, place) => work(given, { ...place, line }) };
-    return {
-      names: new Set(given.flatMap(one => [...one.names])),
-      random: chance || given.some(one => one.random),
-      share,
-      sets: takes.includes('s') || given.some(one => one.sets),
-      work: (values, place) => {
-        const args = given.map(one => one.work(values, place));
-        args.forEach((value, i) => {
-          if ((takes[i] === 's') !== value instanceof Strings)
-            throw new ProgramError(it`La funzione ${name} si usa così: ${example}`, line);
-        });
-        return work(args, { ...place, line });
-      },
-    };
   }
 }
 const STATEMENTS = {

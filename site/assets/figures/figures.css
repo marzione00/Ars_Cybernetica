@@ -1,4 +1,4 @@
-/* The figures of the lessons. The colours of a solid are three, one for each side that is seen; the names of the
+/* The figures of the book. The colours of a solid are three, one for each side that is seen; the names of the
    colours are those that the scenes give to their parts. */
 :root {
   --f-line: #366046;
@@ -101,9 +101,6 @@
 .solid:is(.blue, .amber, .teal, .green, .red) .right {
   fill: color-mix(in srgb, var(--hue) 28%, var(--f-right));
 }
-.solid.glass :is(.top, .left, .right) {
-  fill: color-mix(in srgb, var(--accent) 12%, transparent);
-}
 .solid.tile .top {
   fill-opacity: 0.8;
 }
@@ -131,7 +128,6 @@
 .track path,
 .axis path,
 .arrow path,
-.beam path,
 .curve path {
   fill: none;
   stroke: var(--hue, var(--f-line));
@@ -146,12 +142,8 @@
 .arrow path {
   stroke-width: 2.2;
 }
-.beam path,
 .curve path {
   stroke-width: 2.6;
-}
-.beam path {
-  filter: drop-shadow(0 0 5px var(--hue, var(--accent)));
 }
 .dashed path {
   stroke-dasharray: 5 5;
@@ -159,9 +151,6 @@
 
 .arrow.bold path {
   stroke-width: 4;
-}
-.arrow.bright path {
-  stroke: var(--bright);
 }
 .dots path {
   fill: none;
@@ -175,9 +164,6 @@
   font-family: var(--title);
   font-weight: 600;
   fill: var(--hue, var(--accent));
-}
-.scene .engraved.bright text {
-  fill: var(--bright);
 }
 .scene .text.quiet text,
 .scene .engraved.quiet text {

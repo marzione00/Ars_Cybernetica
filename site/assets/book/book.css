@@ -209,10 +209,6 @@ header.top {
   text-transform: uppercase;
   color: var(--accent);
 }
-#letture li {
-  font-size: 0.96rem;
-  line-height: 1.6;
-}
 @media (max-width: 900px) {
   html {
     scroll-padding-top: 20px;

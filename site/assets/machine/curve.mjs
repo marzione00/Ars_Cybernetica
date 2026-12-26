@@ -2,7 +2,8 @@
 // each value of the parameter, a little at a time, so that the page never stops.
 import { el, svg } from '../common/dom.mjs';
 import { it } from '../common/i18n.mjs';
-import { repeat, run } from '../system/run.mjs';
+import { WORK } from '../system/budget.mjs';
+import { samples, summary } from '../system/run.mjs';
 import { axes, key, room } from './axes.mjs';
 import { legend } from './time.mjs';
 
@@ -25,7 +26,7 @@ export function curve(host, { program, params, name, seed }) {
   const list = values(item);
   const found = [];
   let timer = 0;
-  const here = params[name] ?? item.value;
+  const here = params.get(name) ?? item.value;
   /** One drawing for the values that have the same scale: the shares together, every other value by itself. */
   const plot = places => {
     const pick = ({ at, rows }) => ({ at, list: places.map(k => rows[k].mean) });
@@ -77,22 +78,20 @@ export function curve(host, { program, params, name, seed }) {
   };
   const next = () => {
     const at = list[found.length];
-    const given = { params: { ...params, [name]: at }, seed };
+    const times = program.chance ? TIMES : 1;
     try {
-      const rows = program.chance
-        ? repeat(program, { ...given, times: TIMES })
-        : run(program, given).shown.map(({ label, value, item: { share } }) => ({
-            label,
-            share,
-            mean: value,
-          }));
-      found.push({ at, rows });
+      const all = samples(program, { params: new Map(params).set(name, at), seed, times, work: WORK });
+      found.push({ at, rows: summary(all) });
       draw();
     } catch (error) {
       if (error.name !== 'ProgramError') throw error;
       list.splice(found.length, 1); // with this value the program gives no result: the curve passes over it
     }
     if (found.length < list.length) timer = setTimeout(next, 0);
+    else if (!found.length)
+      host.replaceChildren(
+        el('p', { class: 'empty' }, it`Il programma non dà alcun risultato in questo intervallo.`),
+      );
   };
   host.replaceChildren(el('p', { class: 'empty' }, it`Calcolo in corso.`));
   timer = setTimeout(next, 0);

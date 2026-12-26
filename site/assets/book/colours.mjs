@@ -2,7 +2,7 @@
 import { el } from '../common/dom.mjs';
 import { KEYWORDS } from '../system/compile.mjs';
 import { FUNCTIONS } from '../system/functions.mjs';
-import { pieces } from '../system/words.mjs';
+import { pieces, readable } from '../system/words.mjs';
 
 const NAMES = { comment: 'comment', number: 'number', string: 'string', unknown: 'error' };
 function kindOf({ kind, text }) {
@@ -11,9 +11,10 @@ function kindOf({ kind, text }) {
   if (Object.hasOwn(FUNCTIONS, text)) return 'function';
   return text === 'pi' ? 'number' : null;
 }
-const MOST = 9000; // pieces: a longer text is no program, and colouring it would hold the page
+const MOST = 9000; // pieces: colouring more of them would hold the page
 /** The pieces of the text, those with a colour in an element of their own. */
 export function colours(text) {
+  if (!readable(text)) return [text];
   const all = pieces(text);
   if (all.length > MOST) return [text];
   return all.map(piece => {

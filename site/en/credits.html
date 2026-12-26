@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-xl6c56sdkF7Hy22pZE0IxcQijqchlAakctWRvmn3HBs='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="author" content="Marzio De Corato">
@@ -19,9 +19,20 @@
   <script src="../assets/common/guard.js" integrity="sha384-6QuerTVsMJKXvNb6e+3UdRvF0+sxmsR5MUZ0dir5NWIRSVXd/u8xlvcEl/WrARDh"></script>
   <script src="../assets/common/theme.js" integrity="sha384-1nfH/WyuoRvaSjlDT1fGQgypmnRkNr7MwjqCb/nhmkMZWTzXLtPQAvfLN6Jr3dBW"></script>
   <link rel="stylesheet" href="../assets/common/fonts.css" integrity="sha384-lpte+PTY+Nt5Yv5vy5i+mTWIO5snPvXskX5ytbNUFxwbEVGTUvB8DbX6SncJs/L4">
-  <link rel="stylesheet" href="../assets/common/theme.css" integrity="sha384-WM7LlhZCV1LbhU3+UwxV0j/fhVCZXLKsj6fiTtMITyN2EQV2QyONoHdSeBSQViuc">
-  <link rel="stylesheet" href="../assets/common/signature.css" integrity="sha384-guZVAOyggjtl2LFOGXcDCh9Mp18et0HDa8tk9fG6ED1epLk64dI9HRleKAD5qxK8">
+  <link rel="stylesheet" href="../assets/common/theme.css" integrity="sha384-nB8eYBB9HzWgWeuOkuGUtQ6XJNxUV+5q06nEMCYVFwrVOyb8Fky2LqT7z2O/Rypq">
+  <link rel="stylesheet" href="../assets/common/signature.css" integrity="sha384-eVQW0a0PpURYClAVqfo2vnTJ4Rohkxx1jbZPCjYKDqIjv5nzrV06/ueYa268gQHT">
   <link rel="stylesheet" href="../assets/home/home.css" integrity="sha384-9f18rRTvQ80aMQp+EZUJ3nynymHneDvEebkQosYx1daw+XqOVgv5s00wIt9/3Swq">
+  <script type="importmap">{
+ "integrity": {
+  "../assets/common/dom.mjs": "sha384-mfZ2qFVpe2/qtJ8n9k/sEJaeQzyTscSUT03BoWrmguYyvRiUj0z8PCDbpj9QArPI",
+  "../assets/common/i18n.mjs": "sha384-1CnS5tm+8pnYnvJ1KKwysJeLKtbgHYMwupdlcUrN8LmSsivDR8A/nOGIDPTSSJDa",
+  "../assets/common/markdown.mjs": "sha384-r9SKDH3PH7HgZTS6B1Io3v+wQ8o5BcFkuK4TKFCv1a7pGIBrbHvIokzI97ox2y2d",
+  "../assets/common/math.mjs": "sha384-eGkZvrVlpVBo6PExTJjyX95ZPzBGubAgD0jlWkcBrHSIUMaU1RmiDGVizaI0A8Wh",
+  "../assets/common/offline.mjs": "sha384-2FSn7kQWOO2dgo/LyJ9A96BNdqjwO/uQ1C9Y5Gac1DOUHggVwalQHmQQZAzCya9M",
+  "../assets/common/theme-button.mjs": "sha384-0OsJ5kkPmP+0LMUSM84gF9ajMRTSDzi0h4R6TgMiy/txtZwVPSDWzM1cAVS1PngX",
+  "../assets/common/theme-page.mjs": "sha384-2GyiOfPtm/f9jEKTBOFEGmySBpX6JfdD2lk06wdigs6fmBRIu1YmTIHDmoAAuEq0"
+ }
+}</script>
   <script type="module" src="../assets/common/theme-page.mjs" integrity="sha384-2GyiOfPtm/f9jEKTBOFEGmySBpX6JfdD2lk06wdigs6fmBRIu1YmTIHDmoAAuEq0"></script>
   <script defer src="../assets/common/background.js" integrity="sha384-abpKCMxoj4kKE9m3PJxLNUCB1D5WwNZZLPFu/wpAj68Xwu7weiXwbiu8wWxt5zX0"></script>
 </head>

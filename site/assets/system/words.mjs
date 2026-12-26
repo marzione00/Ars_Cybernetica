@@ -9,6 +9,9 @@ export class ProgramError extends Error {
     this.hint = hint;
   }
 }
+const LONGEST = 40000; // characters: far more than a program needs
+/** Whether a text is short enough to be a program: a longer one is neither read nor coloured. */
+export const readable = text => text.length <= LONGEST;
 const WORD =
   /(\s+)|(\/\/[^\n]*|\/\*[\s\S]*?\*\/)|("[^"\n]*")|(\d+\.\d*(?:[eE][+-]?\d+)?|\.\d+|\d+(?:[eE][+-]?\d+)?)|([\p{L}_][\p{L}\p{N}_]*)|(<=|>=|==|!=|\.\.|[-+*/^()=;,'<>])/uy;
 const KINDS = ['space', 'comment', 'string', 'number', 'name', 'sign'];
@@ -33,7 +36,9 @@ export function pieces(text) {
   }
   return out;
 }
+/** The words in order, each with its line, without spaces and comments. */
 export function words(text) {
+  if (!readable(text)) throw new ProgramError(it`Il programma è troppo lungo.`, 1);
   const out = [];
   let line = 1;
   for (const piece of pieces(text)) {

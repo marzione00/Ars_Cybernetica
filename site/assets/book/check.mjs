@@ -4,7 +4,7 @@
 import { it } from '../common/i18n.mjs';
 import { number } from '../common/numbers.mjs';
 import { compile } from '../system/compile.mjs';
-import { run } from '../system/run.mjs';
+import { run, samples } from '../system/run.mjs';
 
 const TIMES = 24; // seeds
 const APART = 4; // standard errors within which two means are the same
@@ -14,7 +14,7 @@ const no = message => ({ passed: false, message });
 /** For each value that is shown: its label, its mean and the square of the error of the mean. */
 function values(program) {
   const times = program.chance ? TIMES : 1;
-  const all = Array.from({ length: times }, (_, i) => run(program, { seed: program.seed + i }).shown);
+  const all = samples(program, { times });
   return all[0].map(({ label }, k) => {
     const list = all.map(shown => shown[k].value);
     const mean = list.reduce((sum, value) => sum + value, 0) / times;
@@ -22,15 +22,20 @@ function values(program) {
     return { label, mean, error: spread / times };
   });
 }
-export function check(text, exercise) {
+/** The message of the first rule of the exercise that the text does not respect. */
+function broken(text, rules) {
   const code = text.replace(/\/\/[^\n]*|\/\*[\s\S]*?\*\//g, '');
-  for (const { refuse, demand, message } of exercise.rules)
-    if ((refuse && new RegExp(refuse).test(code)) || (demand && !new RegExp(demand).test(code)))
-      return no(message);
-  const right = compile(exercise.solution);
+  const wrong = ({ refuse, demand }) =>
+    (refuse && new RegExp(refuse).test(code)) || (demand && !new RegExp(demand).test(code));
+  return rules.find(wrong)?.message;
+}
+export function check(text, { solution, compare: how, rules }) {
+  const right = compile(solution);
   try {
-    const mine = compile(text);
-    return exercise.compare === 'andamento' ? course(mine, right) : compare(values(mine), values(right));
+    const mine = compile(text); // first of all: it refuses a text without measure
+    const message = broken(text, rules);
+    if (message) return no(message);
+    return how === 'andamento' ? course(mine, right) : compare(values(mine), values(right));
   } catch (error) {
     if (error.name !== 'ProgramError') throw error;
     return no(it`Riga ${error.line}. ` + error.message);

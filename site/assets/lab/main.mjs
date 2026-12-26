@@ -48,6 +48,7 @@ function read({ mark = true, view = machine.view } = {}) {
   }
 }
 function run() {
+  say('');
   area(read() ? 'result' : 'code');
 }
 function open(text, { view = null, watch = false, focus = false } = {}) {
@@ -91,8 +92,14 @@ async function start() {
     }),
   ]);
   const wanted = first.find(one => one.name === asked('banco', 'bench')) ?? first[0];
-  editor.text = sharedProgram() || wanted.text;
-  read({ view: wanted.view });
+  const shared = sharedProgram();
+  editor.text = shared || wanted.text;
+  if (shared) {
+    // What comes from outside is read by the person before it is run.
+    machine.wait(it`Il programma non è ancora stato eseguito.`);
+    say(it`Questo programma proviene da un collegamento. Leggilo, poi premi Esegui.`);
+    area('code');
+  } else read({ view: wanted.view });
   const exercise = asked('esercizio', 'exercise');
   choosePanel(exercise ? 'tab-exercises' : 'tab-examples');
   if (exercise) begin(exercise);

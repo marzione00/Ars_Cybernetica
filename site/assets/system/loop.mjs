@@ -25,19 +25,28 @@ export function links(program, point) {
   }
   return out;
 }
-/** The loops of the diagram: the names in order, and the sign, the product of those of the links. */
+const LONGEST_SEARCH = 20000; // links followed: the loops of a dense diagram are more than can be counted
+/**
+ * The loops of the diagram: { found, all }. Each one that is found has its names in order and its sign, the product of
+ * those of the links; all is false when the search stopped before the end.
+ */
 export function loops(list) {
   const names = [...new Set(list.flatMap(({ from, to }) => [from, to]))];
+  const order = new Map(names.map((name, i) => [name, i]));
+  const leaving = new Map(names.map(name => [name, list.filter(({ from }) => from === name)]));
   const found = [];
-  const follow = (start, name, path, sign) => {
-    for (const { from, to, slope } of list) {
-      if (from !== name || names.indexOf(to) < names.indexOf(start)) continue;
-      if (to === start) found.push({ path, sign: sign * Math.sign(slope) });
-      else if (!path.includes(to)) follow(start, to, [...path, to], sign * Math.sign(slope));
+  let left = LONGEST_SEARCH;
+  // A loop is found once, from the first of its names.
+  const follow = (start, path, sign) => {
+    for (const { to, slope } of leaving.get(path.at(-1))) {
+      if (left-- <= 0) return;
+      const now = sign * Math.sign(slope);
+      if (to === start) found.push({ path, sign: now });
+      else if (order.get(to) > order.get(start) && !path.includes(to)) follow(start, [...path, to], now);
     }
   };
-  for (const name of names) follow(name, name, [name], 1);
-  return found;
+  for (const name of names) follow(name, [name], 1);
+  return { found, all: left > 0 };
 }
 /** The equilibria of a system with one state, between two values: where the rate changes sign, and if it is stable. */
 export function equilibria(program, point, name, least, most, parts = 400) {

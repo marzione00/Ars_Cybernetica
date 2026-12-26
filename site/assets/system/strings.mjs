@@ -6,13 +6,13 @@
 //   alike       at least m bits are equal, in any place (Darwin I, by Edelman and Reeke)
 
 /** The bits of a string that are used, all set. */
-export const full = length => (length === 32 ? 0xffffffff : 2 ** length - 1);
+export const full = length => 0xffffffff >>> (32 - length);
 export const written = (value, length) => (value >>> 0).toString(2).padStart(length, '0');
 
 /** Marks where a run of r equal bits begins, from its lowest bit; 0 when there is none. */
 export function runs(a, b, length, r) {
   let same = ~(a ^ b) & full(length);
-  for (let known = 1; known < r;) {
+  for (let known = 1; same && known < r;) {
     const step = Math.min(known, r - known);
     same &= same >>> step;
     known += step;

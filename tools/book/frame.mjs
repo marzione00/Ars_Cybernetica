@@ -2,6 +2,7 @@
 // as both('testo', 'text'); a page is written in the language that tools/dom.mjs has prepared.
 import { EN, LANG, both } from '../../site/assets/common/i18n.mjs';
 import { CHAPTERS } from '../../site/assets/book/chapters.mjs';
+import { importMap } from './modules.mjs';
 
 export const NAME = 'Ars Cybernetica';
 export const SUBTITLE = both(
@@ -10,8 +11,10 @@ export const SUBTITLE = both(
 );
 export const SITE = 'https://marzione00.github.io/Ars_Cybernetica/';
 export const LICENCE = 'https://creativecommons.org/licenses/by-nc-sa/4.0/';
+// The import map is the only text of the page that is a script: the policy admits it by its fingerprint, which is written
+// by tools/verify_release.py together with the others.
 const POLICY =
-  "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default";
+  "default-src 'none'; script-src 'self' 'sha256-'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default";
 export const escape = text =>
   String(text).replace(/[&<>"]/g, one => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[one]);
 
@@ -34,13 +37,14 @@ export function place(italian, english) {
 export const labLink = (where, query = '') => `${where.home}lab.html${query}`;
 export const creditsLink = where => where.home + both('crediti.html', 'credits.html');
 
-/** A page. styles and script are paths under assets/, without their extension. */
+/** A page. styles and script are paths under assets/, without their extension; figures are the names of those it shows. */
 export function page({
   where,
   title,
   description,
   styles,
   script,
+  figures = [],
   background = true,
   current,
   main,
@@ -77,6 +81,7 @@ export function page({
   <script src="${assets}common/guard.js"></script>
   <script src="${assets}common/theme.js"></script>
 ${['common/fonts', 'common/theme', 'common/signature', ...styles].map(one => `  <link rel="stylesheet" href="${assets}${one}.css">`).join('\n')}
+  ${importMap(where.root, script, figures)}
   <script type="module" src="${assets}${script}.mjs"></script>${
     background ? `\n  <script defer src="${assets}common/background.js"></script>` : ''
   }

@@ -6,7 +6,7 @@ import { compile } from '../../site/assets/system/compile.mjs';
 import { FUNCTIONS } from '../../site/assets/system/functions.mjs';
 import { equilibria, links, loops, parts } from '../../site/assets/system/loop.mjs';
 import { generator } from '../../site/assets/system/random.mjs';
-import { FRAMES, repeat, run } from '../../site/assets/system/run.mjs';
+import { FRAMES, run, samples, summary } from '../../site/assets/system/run.mjs';
 import {
   contiguous,
   equal,
@@ -18,6 +18,7 @@ import {
 import { pieces } from '../../site/assets/system/words.mjs';
 
 const values = (text, options) => run(compile(text), options).shown.map(({ value }) => value);
+const repeat = (program, options) => summary(samples(program, options));
 const near = (a, b, error, text = '') =>
   assert.ok(Math.abs(a - b) <= error, `${text} ${a} ≠ ${b} ± ${error}`);
 
@@ -194,7 +195,7 @@ test('il diagramma causale ha i segni delle derivate', () => {
     [sign('x', 'x'), sign('z', 'x'), sign('y', 'z'), sign('x', 'y'), sign('y', 'x')],
     [1, -1, 1, 1, 0],
   );
-  const closed = loops(list).map(({ path, sign: one }) => [path.toSorted().join(' '), one]);
+  const closed = loops(list).found.map(({ path, sign: one }) => [path.toSorted().join(' '), one]);
   assert.deepEqual(closed.sort(), [
     ['x y z', -1],
     ['x', 1],

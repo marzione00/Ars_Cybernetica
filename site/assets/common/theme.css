@@ -35,7 +35,6 @@
   --k-comment: #9aa59d;
   --k-number: #ffb3a8;
   --k-function: #f1d3a3;
-  --k-type: #f2b648;
   --k-constant: #ace3bf;
   --title: 'Chakra Petch', 'Space Grotesk', system-ui, sans-serif;
   --sans: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -75,7 +74,6 @@
   --k-comment: #4c5e51;
   --k-number: #8f2115;
   --k-function: #8a5200;
-  --k-type: #8a5200;
   --k-constant: #174c2f;
 }
 * {

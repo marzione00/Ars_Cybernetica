@@ -118,8 +118,7 @@ main {
   width: 100%;
   font-size: 0.92rem;
 }
-.data caption,
-.hud-title {
+.data caption {
   text-align: left;
   font: 500 0.75rem var(--mono);
   letter-spacing: 0.14em;
@@ -346,14 +345,6 @@ main {
   .exercise {
     padding: 16px 14px;
   }
-  .lesson-head {
-    padding: 12px;
-    gap: 12px;
-  }
-  .lesson-head .stand {
-    width: 56px;
-    height: 56px;
-  }
 }
 @media (forced-colors: active) {
   .paint {
@@ -383,8 +374,7 @@ main {
   #code,
   #result,
   .tabs,
-  .tools,
-  .lesson-nav {
+  .tools {
     display: none !important;
   }
   html,
@@ -441,13 +431,6 @@ select {
 .status {
   min-height: 3.6rem;
   line-height: 1.5;
-}
-.step-tools {
-  padding: 8px 12px;
-  border-bottom: 1px solid var(--line);
-}
-.step-tools .quiet {
-  margin-left: auto;
 }
 #steps {
   flex: none;

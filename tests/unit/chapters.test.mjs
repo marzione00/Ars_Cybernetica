@@ -11,7 +11,7 @@ import { candidates } from '../../site/assets/figures/immunity/cost.mjs';
 import { ALTERED, USUAL, strange } from '../../site/assets/figures/immunity/window.mjs';
 import { mathMarkup } from '../../site/assets/common/math.mjs';
 import { compile } from '../../site/assets/system/compile.mjs';
-import { repeat, run } from '../../site/assets/system/run.mjs';
+import { run, samples, summary } from '../../site/assets/system/run.mjs';
 
 const LANGUAGES = ['it', 'en'];
 const programs = chapter => [
@@ -122,8 +122,10 @@ test('ogni figura è disegnata in ciascuno dei suoi momenti', async () => {
 
 // ---- The numbers written in the chapters
 const bench = name => blocksOf(book('it', '04-proprio.md'), 'bench').find(one => one.name === name).text;
-const shown = (name, params = {}) => run(compile(bench(name)), { params }).shown.map(({ value }) => value);
-const means = (name, params = {}) => repeat(compile(bench(name)), { params, times: 30 });
+const shown = (name, params = {}) =>
+  run(compile(bench(name)), { params: new Map(Object.entries(params)) }).shown.map(({ value }) => value);
+const means = (name, params = {}) =>
+  summary(samples(compile(bench(name)), { params: new Map(Object.entries(params)), times: 30, work: 1e9 }));
 const says = (...numbers) => {
   const text = source('it', '04-proprio.md');
   for (const number of numbers) assert.ok(text.includes(number), number);

@@ -30,7 +30,12 @@ function manifest() {
   const moved = icons.map(icon => ({ ...icon, src: '../' + icon.src }));
   return JSON.stringify({ ...rest, lang: 'en', icons: moved }, null, 2) + '\n';
 }
-const bare = text => text.replace(/ integrity="[^"]*"/g, '');
+/** A page as it is before tools/verify_release.py writes the fingerprints. */
+const bare = text =>
+  text
+    .replace(/ integrity="[^"]*"/g, '')
+    .replace(/": "sha384-[^"]*"/g, '": ""')
+    .replace(/'sha256-[^']*'/, "'sha256-'");
 
 if (language) {
   for (const [name, text] of await pages(language)) {

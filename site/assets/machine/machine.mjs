@@ -4,7 +4,7 @@ import { button, el, still, tabs } from '../common/dom.mjs';
 import { it } from '../common/i18n.mjs';
 import { compile } from '../system/compile.mjs';
 import { Strings } from '../system/functions.mjs';
-import { repeat, run } from '../system/run.mjs';
+import { run, summary } from '../system/run.mjs';
 import { curve } from './curve.mjs';
 import { phase } from './phase.mjs';
 import { repertoire } from './repertoire.mjs';
@@ -73,7 +73,7 @@ export class Machine {
     this.program = this.result = null;
     const program = compile(text);
     const result = run(program);
-    Object.assign(this, { program, result, params: {}, seed: program.seed, repeated: null });
+    Object.assign(this, { program, result, params: new Map(), seed: program.seed, repeated: null });
     this.steps = stepsOf(program, result);
     this.at = this.steps.length;
     this.sliders.replaceChildren(...sliders(program, (name, value) => this.change(name, value)));
@@ -118,15 +118,24 @@ export class Machine {
       return false;
     }
   }
-  fail({ message, hint, line }) {
-    this.refresh();
+  /** An error in words, in the place of the sentence of the step. */
+  tell({ message, hint, line }) {
     this.say.textContent = [it`Riga ${line}.`, message, hint].filter(Boolean).join(' ');
     this.say.dataset.error = 'true';
+  }
+  fail(error) {
+    this.refresh();
+    this.tell(error);
     this.panel.replaceChildren();
     this.outcome.replaceChildren();
   }
+  /** Says something while there is no program. */
+  wait(text) {
+    this.refresh();
+    this.say.textContent = text;
+  }
   change(name, value) {
-    this.params[name] = value;
+    this.params.set(name, value);
     cancelAnimationFrame(this.turn);
     this.turn = requestAnimationFrame(() => {
       this.pause();
@@ -138,12 +147,30 @@ export class Machine {
     this.seed++;
     if (this.execute()) this.show(false);
   }
+  /** Many samples, one at a time, so that the page never stops. */
   repeat() {
     this.pause();
     if (!this.ready()) return;
-    this.repeated = repeat(this.program, { params: this.params, seed: this.seed, times: TIMES });
-    this.at = this.steps.length;
-    this.show(false);
+    const { program, params, seed } = this;
+    const all = [];
+    const next = () => {
+      try {
+        all.push(run(program, { params, seed: seed + all.length }).shown);
+      } catch (error) {
+        if (error.name !== 'ProgramError') throw error;
+        this.tell(error); // the result of the first sample stays where it is
+        return;
+      }
+      if (all.length < TIMES) {
+        this.timer = setTimeout(next, 0);
+        return;
+      }
+      this.repeated = summary(all);
+      this.at = this.steps.length;
+      this.show(false);
+    };
+    this.say.textContent = it`Calcolo in corso.`;
+    this.timer = setTimeout(next, 0);
   }
   open(view) {
     this.view = view;
@@ -197,7 +224,7 @@ export class Machine {
     this.back.disabled = !this.at;
     for (const control of [this.watch, this.next, this.again, this.many]) control.disabled = !this.program;
     this.next.textContent = this.at >= this.steps.length ? it`Dal primo passo` : it`Passo`;
-    this.seeds.textContent = it`Campione ${this.seed}`;
+    this.seeds.textContent = this.program ? it`Campione ${this.seed}` : '';
   }
   /** Draws the current step; «moving» shows the passage from the state before it. */
   show(moving) {

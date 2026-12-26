@@ -4,7 +4,7 @@ import js from '@eslint/js';
 import globals from 'globals';
 
 export default [
-  { ignores: ['site/vendor/**', 'node_modules/**', 'tests/fixtures/**', 'site/en/**'] },
+  { ignores: ['node_modules/**'] },
   js.configs.recommended,
   {
     languageOptions: { ecmaVersion: 2025, sourceType: 'module', globals: { ...globals.browser } },
@@ -26,13 +26,17 @@ export default [
       'no-eval': 'error',
       'no-implied-eval': 'error',
       'no-new-func': 'error',
+      // A function that can be read at a glance: beyond these measures it is divided.
+      complexity: ['error', 15],
+      'max-depth': ['error', 4],
+      'max-params': ['error', 6],
     },
+  },
+  {
+    files: ['site/**/*.mjs'],
+    rules: { 'max-lines-per-function': ['error', { max: 90, skipBlankLines: true, skipComments: true }] },
   },
   { files: ['site/**/*.js'], languageOptions: { sourceType: 'script' } },
   { files: ['site/sw.js'], languageOptions: { globals: { ...globals.serviceworker } } },
-  {
-    files: ['site/assets/**/worker*.mjs', 'site/assets/common/r-worker.js'],
-    languageOptions: { globals: { ...globals.worker } },
-  },
   { files: ['tests/**/*.mjs', 'tools/**/*.mjs', '*.mjs'], languageOptions: { globals: { ...globals.node } } },
 ];

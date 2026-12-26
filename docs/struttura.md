@@ -31,7 +31,7 @@ Ogni cartella di `site/assets/` conosce soltanto quelle che la precedono in ques
 | Cartella | Contenuto |
 |---|---|
 | `common/` | lingue, elementi della pagina, numeri, Markdown e formule, uso senza rete, tema |
-| `system/` | il linguaggio e i calcoli: `words`, `compile`, `functions`, `strings`, `random`, `run`, `loop` |
+| `system/` | il linguaggio e i calcoli: `words`, `expressions`, `compile`, `functions`, `strings`, `random`, `budget`, `run`, `loop` |
 | `figures/` | le figure; `engine/` contiene la scena isometrica, il foglio piano e la cornice con i comandi |
 | `machine/` | un programma al lavoro: cursori, passi, viste, valori. È lo stesso componente nei capitoli e nell’officina |
 | `book/` | elenco dei capitoli, lettura dei manoscritti, pagina di un capitolo, commenti, verifica degli esercizi |
@@ -46,8 +46,8 @@ Ogni cartella di `site/assets/` conosce soltanto quelle che la precedono in ques
 
 ## Che cosa succede quando si esegue un programma
 
-1. `Machine.load()` passa il testo a `compile()`, che restituisce le istruzioni oppure un errore con la riga.
-2. `run()` calcola ciò che non dipende dal tempo, poi l’evoluzione, e conserva i confronti fra stringhe con il loro esito.
+1. `Machine.load()` passa il testo a `compile()`, che restituisce le istruzioni oppure un errore con la riga. `words` divide il testo, `expressions` legge le espressioni, `compile` le dichiarazioni.
+2. `run()` calcola ciò che non dipende dal tempo, poi l’evoluzione, e conserva i confronti fra stringhe con il loro esito. Un `Budget` conta il lavoro e lo ferma al limite.
 3. `stepsOf()` divide il programma in passi. Le viste ricevono un passo e il risultato e restituiscono `{ node, update }`: nessuna rifà i calcoli.
 4. `story()` scrive la frase del passo.
 

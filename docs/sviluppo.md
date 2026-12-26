@@ -25,7 +25,7 @@ Le ultime due righe servono per le prove nel browser e per controllare il codice
 | `python3 tools/check.py --browser` | anche le prove in Chromium |
 | `python3 tools/check.py --browser book offline` | soltanto le prove indicate |
 
-`npm run refresh` chiama tre strumenti, che si possono usare anche da soli: `tools/translations.mjs` ordina `texts-en.mjs` ed elenca le traduzioni mancanti; `tools/pages.mjs` scrive le pagine delle due lingue; `tools/verify_release.py --refresh` riscrive impronte e attributi `integrity`. Serve dopo **ogni** modifica a `site/`: senza, il browser rifiuta i file cambiati. `python3 tools/symbols.py` ridisegna i simboli dei capitoli.
+`npm run refresh` chiama tre strumenti, che si possono usare anche da soli: `tools/translations.mjs` ordina `texts-en.mjs` ed elenca le traduzioni mancanti; `tools/pages.mjs` scrive le pagine delle due lingue; `tools/verify_release.py --refresh` riscrive impronte, attributi `integrity`, mappa delle importazioni e politica che la ammette. Serve dopo **ogni** modifica a `site/`: senza, il browser rifiuta i file cambiati. `python3 tools/symbols.py` ridisegna i simboli dei capitoli.
 
 ## Modifiche frequenti
 
@@ -49,13 +49,15 @@ Le ultime due righe servono per le prove nel browser e per controllare il codice
 - Ogni file comincia con un commento che dice a che cosa serve. Gli altri commenti spiegano un motivo.
 - Un testo entra nella pagina come testo, con `el()` di `common/dom.mjs`. `innerHTML` ed `eval` non si usano, e il browser li rifiuta.
 - I calcoli non conoscono la pagina. Una figura che mostra un numero lo calcola con le funzioni di `system/`.
-- La forma del codice la decidono Prettier, ESLint e Ruff.
+- La forma del codice la decidono Prettier, ESLint e Ruff. ESLint limita anche la complessità di una funzione, l’annidamento, il numero dei parametri e, nel sito, la lunghezza: una funzione che supera le misure si divide.
+- Un’operazione nuova del linguaggio dichiara il proprio costo con `spend()` prima di cominciare.
 
 ## Prove
 
 | Prova | Che cosa controlla |
 |---|---|
 | `unit/system` | il linguaggio e i calcoli, confrontati con i risultati pubblicati, con la teoria e con procedimenti più lenti |
+| `unit/robustness` | programmi ostili o composti a caso, numeri estremi, limiti di calcolo, testi casuali di Markdown |
 | `unit/chapters` | programmi, esercizi, numeri citati nella prosa, corrispondenza fra le due lingue, figure in ogni momento |
 | `unit/notes` | un commento per ogni istruzione |
 | `unit/i18n`, `unit/pages`, `unit/modules` | traduzioni, politica delle pagine, collegamenti, dipendenze |
@@ -63,7 +65,7 @@ Le ultime due righe servono per le prove nel browser e per controllare il codice
 | `browser/figures` | ogni figura percorsa per intero nelle due lingue, dentro la propria cornice |
 | `browser/english` | nessuna parola italiana nelle pagine inglesi |
 | `browser/accessibility` | regole di axe-core nei due temi e a due larghezze, uso con la tastiera |
-| `browser/attacks` | testi ostili, cornici, file modificati |
+| `browser/attacks` | testi e programmi ostili, cornici, ogni modulo dell’officina modificato |
 | `browser/offline` | uso senza rete, copie alterate, passaggio a una versione nuova |
 
 Prima di proporre una versione si eseguono tutte e si aggiorna il [rapporto di collaudo](collaudo/rapporto.md).

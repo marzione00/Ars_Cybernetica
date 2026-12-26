@@ -5,25 +5,33 @@ import { escapeHTML, mathMarkup } from './math.mjs';
 // Inline markup: escapes, formulas, strong, code and emphasis. Links and images stay inert text.
 const INLINE =
   /\\([\\`*_{}[\]()#+.!$|~-])|\$([^$\n]{1,1000})\$|\*\*([^*\n]{1,1000})\*\*|`([^`\n]{1,1000})`|(!?)\[([^\]\n]{0,500})\]\(([^()\s]{1,2000})(?:[ \t]+"[^"\n]{0,200}")?\)|<(https?:\/\/[^\s<>]{1,2000})>|\*([^\s*](?:[^*\n]{0,998}[^\s*])?)\*|(^|[^A-Za-z0-9_])_([^\s_](?:[^_\n]{0,998}[^\s_])?)_(?![A-Za-z0-9_])/g;
-function inlineMarkup(line) {
-  return inlineFragment(line, 0);
+/** What each mark becomes; the names are those of the groups of INLINE, in their order. */
+function markOf(
+  [, escaped, tex, strong, code, image, label, address, bare, emphasis, before, underlined],
+  depth,
+) {
+  const inside = text => inlineMarkup(text, depth + 1);
+  if (escaped !== undefined) return escapeHTML(escaped);
+  if (tex !== undefined) return mathMarkup(tex);
+  if (strong !== undefined) return '<strong>' + inside(strong) + '</strong>';
+  if (code !== undefined) return '<code>' + escapeHTML(code) + '</code>';
+  if (address !== undefined) return escapeHTML(linkText(image, label, address));
+  if (bare !== undefined) return escapeHTML(bare);
+  if (emphasis !== undefined) return '<em>' + inside(emphasis) + '</em>';
+  return escapeHTML(before) + '<em>' + inside(underlined) + '</em>';
 }
-function inlineFragment(line, depth) {
+/** A link is not opened: its text and its address are shown. */
+function linkText(image, label, address) {
+  if (image) return '[' + label + ']';
+  return label && label !== address ? label + ' (' + address + ')' : address;
+}
+function inlineMarkup(line, depth = 0) {
   if (depth > 4) return escapeHTML(line);
   let out = '';
   let last = 0;
-  for (const m of line.matchAll(INLINE)) {
-    out += escapeHTML(line.slice(last, m.index));
-    if (m[1] !== undefined) out += escapeHTML(m[1]);
-    else if (m[2] !== undefined) out += mathMarkup(m[2]);
-    else if (m[3] !== undefined) out += '<strong>' + inlineFragment(m[3], depth + 1) + '</strong>';
-    else if (m[4] !== undefined) out += '<code>' + escapeHTML(m[4]) + '</code>';
-    else if (m[7] !== undefined)
-      out += escapeHTML(m[5] ? '[' + m[6] + ']' : m[6] && m[6] !== m[7] ? m[6] + ' (' + m[7] + ')' : m[7]);
-    else if (m[8] !== undefined) out += escapeHTML(m[8]);
-    else if (m[9] !== undefined) out += '<em>' + inlineFragment(m[9], depth + 1) + '</em>';
-    else out += escapeHTML(m[10]) + '<em>' + inlineFragment(m[11], depth + 1) + '</em>';
-    last = m.index + m[0].length;
+  for (const found of line.matchAll(INLINE)) {
+    out += escapeHTML(line.slice(last, found.index)) + markOf(found, depth);
+    last = found.index + found[0].length;
   }
   return out + escapeHTML(line.slice(last));
 }
@@ -33,6 +41,8 @@ const MD_QUOTE = /^ {0,3}>/;
 const MD_HEAD = /^ {0,3}(#{1,6})[ \t]+(.*?)(?:[ \t]+#+)?[ \t]*$/;
 const MD_RULE = /^ {0,3}([-*_])(?:[ \t]*\1){2,}[ \t]*$/;
 const MD_DIVIDER = /^ {0,3}\|?[ \t]*:?-+:?[ \t]*(?:\|[ \t]*:?-+:?[ \t]*)*\|?[ \t]*$/;
+const MD_UNDERLINE = /^ {0,3}(?:=+|-+)[ \t]*$/;
+const MD_HIDDEN = /^ {0,3}:{3,}|^\s*<!--.*-->\s*$/;
 const MD_BREAK = /(?: {2,}|\\)$/;
 // TeX delimiters can share a line with their formula or stand on their own.
 // Bound the search and leave malformed source visible, including later headings.
@@ -86,7 +96,7 @@ function listMarkup(items) {
       while (j < items.length && items[j].indent > base + 1) j++;
       out +=
         '<li>' +
-        item.text.map(inlineMarkup).join('\n') +
+        item.text.map(line => inlineMarkup(line)).join('\n') +
         (j > i ? listMarkup(items.slice(i, j)) : '') +
         '</li>';
       i = j;
@@ -105,148 +115,127 @@ function blockStart(row) {
     /^ {0,3}(?::{3,}|\$\$)/.test(row)
   );
 }
+// Each kind of block has a reader. It receives the rows, the place of the first and how many quotes enclose them, and
+// returns { markup, end }, where end is the first row that follows, or null when the block is of another kind.
+function fenced(rows, i) {
+  const found = MD_FENCE.exec(rows[i]);
+  if (!found || (found[1][0] === '`' && found[2].includes('`'))) return null;
+  const close = new RegExp(`^[ \\t>]*${found[1][0]}{${found[1].length},}[ \\t]*$`);
+  const [indent] = /^[ \t]*/.exec(rows[i]);
+  let end = i + 1;
+  while (end < rows.length && !close.test(rows[end])) end++;
+  const inside = rows
+    .slice(i + 1, end)
+    .map(line => (line.startsWith(indent) ? line.slice(indent.length) : line));
+  return { markup: '<pre><code>' + escapeHTML(inside.join('\n')) + '</code></pre>', end: end + 1 };
+}
+function formula(rows, i) {
+  const found = displayMath(rows, i);
+  return found && { markup: '<p class="formula">' + mathMarkup(found.tex) + '</p>', end: found.end };
+}
+function heading(rows, i) {
+  const found = MD_HEAD.exec(rows[i]);
+  if (!found) return null;
+  const level = Math.min(found[1].length + 1, 6);
+  return { markup: `<h${level}>${inlineMarkup(found[2])}</h${level}>`, end: i + 1 };
+}
+const rule = (rows, i) => (MD_RULE.test(rows[i]) ? { markup: '<hr/>', end: i + 1 } : null);
+/** The marks of Quarto and the comments are not shown. */
+const hidden = (rows, i) => (MD_HIDDEN.test(rows[i]) ? { markup: '', end: i + 1 } : null);
+function quote(rows, i, depth) {
+  if (!MD_QUOTE.test(rows[i]) || depth >= 6) return null;
+  let end = i;
+  while (end < rows.length && MD_QUOTE.test(rows[end])) end++;
+  const inside = rows.slice(i, end).map(line => line.replace(/^ {0,3}> ?/, ''));
+  return { markup: '<blockquote>' + blocksMarkup(inside, depth + 1) + '</blockquote>', end };
+}
+/** After an empty row a list goes on with another item, or with a row that stands under its text. */
+function listGoesOn(rows, empty) {
+  let next = empty + 1;
+  while (next < rows.length && rows[next].trim() === '') next++;
+  const row = rows[next];
+  const more = row !== undefined && !MD_FENCE.test(row) && (MD_ITEM.test(row) || /^ {2,}\S/.test(row));
+  return more ? next : null;
+}
+function list(rows, i) {
+  if (!MD_ITEM.test(rows[i])) return null;
+  const items = [];
+  let end = i;
+  while (end < rows.length) {
+    const item = MD_ITEM.exec(rows[end]);
+    if (item) items.push({ indent: item[1].length, ordered: /\d/.test(item[2]), text: [item[3]] });
+    else if (rows[end].trim() === '') {
+      const next = listGoesOn(rows, end);
+      if (next === null) break;
+      end = next;
+      continue;
+    } else if (blockStart(rows[end])) break;
+    else items.at(-1).text.push(rows[end].trim());
+    end++;
+  }
+  return { markup: listMarkup(items), end };
+}
+function table(rows, i) {
+  const divider = rows[i + 1];
+  if (!rows[i].includes('|') || !divider?.includes('-') || !MD_DIVIDER.test(divider)) return null;
+  const head = tableCells(rows[i]);
+  if (head.length !== tableCells(divider).length) return null;
+  const body = [];
+  let end = i + 2;
+  while (end < rows.length && rows[end].trim() !== '' && rows[end].includes('|'))
+    body.push(tableCells(rows[end++]));
+  const row = (tag, cells) =>
+    '<tr>' + head.map((_, k) => `<${tag}>${inlineMarkup(cells[k] ?? '')}</${tag}>`).join('') + '</tr>';
+  const inside = body.map(cells => row('td', cells)).join('');
+  return { markup: `<table><thead>${row('th', head)}</thead><tbody>${inside}</tbody></table>`, end };
+}
+const BLOCKS = [fenced, formula, heading, rule, hidden, quote, list, table]; // the first that answers is the right one
+function readBlock(rows, i, depth) {
+  for (const read of BLOCKS) {
+    const block = read(rows, i, depth);
+    if (block) return block;
+  }
+  return null;
+}
+function paragraph(lines) {
+  const last = lines.length - 1;
+  const text = lines.map(
+    (line, k) => inlineMarkup(line.replace(MD_BREAK, '')) + (k < last && MD_BREAK.test(line) ? '<br/>' : ''),
+  );
+  return '<p>' + text.join('\n') + '</p>';
+}
 function blocksMarkup(rows, depth) {
   const out = [];
-  let para = [];
-  let i = 0;
+  let lines = []; // the paragraph that is being read
   const flush = () => {
-    if (para.length)
-      out.push(
-        '<p>' +
-          para
-            .map(
-              (line, k) =>
-                inlineMarkup(line.replace(MD_BREAK, '')) +
-                (k < para.length - 1 && MD_BREAK.test(line) ? '<br/>' : ''),
-            )
-            .join('\n') +
-          '</p>',
-      );
-    para = [];
+    if (lines.length) out.push(paragraph(lines));
+    lines = [];
   };
+  let i = 0;
   while (i < rows.length) {
     const row = rows[i];
-    let m;
     if (row.trim() === '') {
       flush();
       i++;
-    } else if ((m = MD_FENCE.exec(row)) && !(m[1][0] === '`' && m[2].includes('`'))) {
-      flush();
-      const close = new RegExp('^[ \\t>]*' + m[1][0] + '{' + m[1].length + ',}[ \\t]*$');
-      const indent = /^[ \t]*/.exec(row)[0];
-      let j = i + 1;
-      while (j < rows.length && !close.test(rows[j])) j++;
-      out.push(
-        '<pre><code>' +
-          escapeHTML(
-            rows
-              .slice(i + 1, j)
-              .map(line => (line.startsWith(indent) ? line.slice(indent.length) : line))
-              .join('\n'),
-          ) +
-          '</code></pre>',
-      );
-      i = j + 1;
-    } else if ((m = displayMath(rows, i))) {
-      flush();
-      out.push('<p class="formula">' + mathMarkup(m.tex) + '</p>');
-      i = m.end;
-    } else if ((m = MD_HEAD.exec(row))) {
-      flush();
-      const level = Math.min(m[1].length + 1, 6);
-      out.push('<h' + level + '>' + inlineMarkup(m[2]) + '</h' + level + '>');
-      i++;
-    } else if (para.length && /^ {0,3}(?:=+|-+)[ \t]*$/.test(row)) {
+    } else if (lines.length && MD_UNDERLINE.test(row)) {
+      // A row of = or - under a paragraph makes a title of it.
       const level = row.includes('=') ? 2 : 3;
-      out.push('<h' + level + '>' + para.map(inlineMarkup).join(' ') + '</h' + level + '>');
-      para = [];
+      out.push(`<h${level}>${lines.map(line => inlineMarkup(line)).join(' ')}</h${level}>`);
+      lines = [];
       i++;
-    } else if (MD_RULE.test(row)) {
-      flush();
-      out.push('<hr/>');
-      i++;
-    } else if (/^ {0,3}:{3,}/.test(row) || /^\s*<!--.*-->\s*$/.test(row)) {
-      flush();
-      i++;
-    } // Quarto div markers and comments are not shown.
-    else if (MD_QUOTE.test(row) && depth < 6) {
-      flush();
-      let j = i;
-      while (j < rows.length && MD_QUOTE.test(rows[j])) j++;
-      out.push(
-        '<blockquote>' +
-          blocksMarkup(
-            rows.slice(i, j).map(line => line.replace(/^ {0,3}> ?/, '')),
-            depth + 1,
-          ) +
-          '</blockquote>',
-      );
-      i = j;
-    } else if (MD_ITEM.test(row)) {
-      flush();
-      const items = [];
-      while (i < rows.length) {
-        const item = MD_ITEM.exec(rows[i]);
-        if (item) {
-          items.push({ indent: item[1].length, ordered: /\d/.test(item[2]), text: [item[3]] });
-          i++;
-        } else if (rows[i].trim() === '') {
-          let k = i + 1;
-          while (k < rows.length && rows[k].trim() === '') k++;
-          if (
-            k < rows.length &&
-            !MD_FENCE.test(rows[k]) &&
-            (MD_ITEM.test(rows[k]) || /^ {2,}\S/.test(rows[k]))
-          )
-            i = k;
-          else break;
-        } else if (!blockStart(rows[i])) {
-          items.at(-1).text.push(rows[i].trim());
-          i++;
-        } else {
-          break;
-        }
-      }
-      out.push(listMarkup(items));
-    } else if (
-      row.includes('|') &&
-      i + 1 < rows.length &&
-      rows[i + 1].includes('-') &&
-      MD_DIVIDER.test(rows[i + 1]) &&
-      tableCells(row).length === tableCells(rows[i + 1]).length
-    ) {
-      flush();
-      const head = tableCells(row);
-      let j = i + 2;
-      const body = [];
-      while (j < rows.length && rows[j].trim() !== '' && rows[j].includes('|')) {
-        body.push(tableCells(rows[j]));
-        j++;
-      }
-      out.push(
-        '<table><thead><tr>' +
-          head.map(cell => '<th>' + inlineMarkup(cell) + '</th>').join('') +
-          '</tr></thead><tbody>' +
-          body
-            .map(
-              cells =>
-                '<tr>' +
-                head.map((_, k) => '<td>' + inlineMarkup(cells[k] ?? '') + '</td>').join('') +
-                '</tr>',
-            )
-            .join('') +
-          '</tbody></table>',
-      );
-      i = j;
     } else {
-      para.push(row);
-      i++;
+      const block = readBlock(rows, i, depth);
+      if (block) {
+        flush();
+        out.push(block.markup);
+        i = block.end;
+      } else lines.push(rows[i++]);
     }
   }
   flush();
   return out.join('');
 }
-// Markdown subset for notebooks: headings, paragraphs, lists, quotes, code blocks, tables, rules and formulas.
+/** The part of Markdown that the site uses: headings, paragraphs, lists, quotes, code, tables, rules and formulas. */
 export function markdownMarkup(text) {
   return blocksMarkup(String(text).split('\n'), 0);
 }

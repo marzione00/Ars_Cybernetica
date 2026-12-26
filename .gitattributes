@@ -1,0 +1,4 @@
+# The fingerprints of the site hold for these very bytes: no system may change the ends of the lines.
+* text=auto eol=lf
+*.png binary
+*.woff2 binary

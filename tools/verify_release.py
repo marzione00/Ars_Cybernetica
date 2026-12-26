@@ -3,7 +3,8 @@
 
 Three things carry a fingerprint, and all of them must agree with the files in site/:
 - site/SHA256SUMS, every published file;
-- the integrity attributes of the local scripts and style sheets of each page;
+- in each page the integrity attributes of the scripts and of the style sheets, the import map with the modules that they
+  import, and the policy, which admits that map and no other text;
 - the table at the end of site/sw.js, for the files that the service worker keeps.
 
 This is not a signature: it finds a file that has changed, not who changed it.
@@ -21,6 +22,9 @@ MANIFEST = SITE / 'SHA256SUMS'
 WORKER = SITE / 'sw.js'
 PAGES = sorted(SITE.rglob('*.html'))
 RESOURCE = re.compile(r'<(?:script\b[^>]*?\bsrc|link rel="stylesheet" href)="([^"]+)"[^>]*>')
+IMPORT_MAP = re.compile(r'<script type="importmap">(.*?)</script>', re.S)
+MODULE = re.compile(r'"([^"]+\.mjs)": "[^"]*"')
+ADMITTED = re.compile(r"'sha256-[^']*'")
 TABLE = re.compile(r'const SUMS = \{.*?\};', re.S)
 
 
@@ -48,13 +52,19 @@ def in_base64(value):
 
 # ---- Pages
 def with_integrity(page):
-    """The text of a page, each local script and style sheet with the fingerprint of its file."""
+    """The text of a page, each script, module and style sheet with the fingerprint of its file."""
 
     def mark(found):
         tag = re.sub(r'\s+integrity="[^"]*"', '', found[0])
-        return f'{tag[:-1]} integrity="sha384-{in_base64(digest(page.parent / found[1], "sha384"))}">'
+        return f'{tag[:-1]} integrity="{seal(found[1])}">'
 
-    return RESOURCE.sub(mark, page.read_text(encoding='utf-8'))
+    def seal(address):
+        return 'sha384-' + in_base64(digest(page.parent / address, 'sha384'))
+
+    text = RESOURCE.sub(mark, page.read_text(encoding='utf-8'))
+    text = MODULE.sub(lambda found: f'"{found[1]}": "{seal(found[1])}"', text)
+    (only,) = IMPORT_MAP.findall(text)
+    return ADMITTED.sub(f"'sha256-{in_base64(hashlib.sha256(only.encode()))}'", text, count=1)
 
 
 # ---- Service worker
@@ -102,7 +112,8 @@ def main():
     if found:
         print('\n'.join(dict.fromkeys(found)), file=sys.stderr)
         return 1
-    resources = sum(len(RESOURCE.findall(page.read_text(encoding='utf-8'))) for page in PAGES)
+    texts = [page.read_text(encoding='utf-8') for page in PAGES]
+    resources = sum(len(RESOURCE.findall(text)) + len(MODULE.findall(text)) for text in texts)
     print(f'PASS: SHA-256 di {len(published())} file e SRI di {resources} risorse locali coerenti')
     return 0
 

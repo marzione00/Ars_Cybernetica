@@ -3,7 +3,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
-import { existsSync, readdirSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { ROOT, SITE, read } from '../support/files.mjs';
 import { written } from '../../tools/version.mjs';
@@ -19,6 +20,17 @@ const PAIRS = [
 const PAGES = PAIRS.flat().sort();
 const inEnglish = page => page.startsWith('en/');
 const SKIPPED = new Set(['.git', '__pycache__', '.ruff_cache', 'node_modules']);
+/** What a module imports: { from, names, dynamic }; a figure is imported when a page shows it, and has its name. */
+const importsOf = url => {
+  const text = readFileSync(new URL(url), 'utf8');
+  const fixed = [...text.matchAll(/ from '(\.[^']+)';/g)].map(([, from]) => ({
+    from,
+    names: [],
+    dynamic: false,
+  }));
+  const later = [...text.matchAll(/(\w+): \(\) => import\('([^']+)'\)/g)];
+  return [...fixed, ...later.map(([, name, from]) => ({ from, names: [name], dynamic: true }))];
+};
 const files = (root, folder = '') =>
   readdirSync(new URL(folder || '.', root), { withFileTypes: true })
     .filter(item => !SKIPPED.has(item.name))
@@ -27,7 +39,7 @@ const files = (root, folder = '') =>
 const all = files(SITE);
 const project = files(ROOT);
 const POLICY =
-  "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default";
+  "default-src 'none'; script-src 'self' 'sha256-…'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default";
 
 test('nessun documento oltre alle pagine previste nelle due lingue', () => {
   assert.deepEqual(
@@ -44,7 +56,8 @@ test('nessun documento oltre alle pagine previste nelle due lingue', () => {
 test('ogni pagina ha la stessa politica, la più stretta che le basta', () => {
   for (const page of PAGES) {
     const html = read(page);
-    assert.equal(/<meta http-equiv="Content-Security-Policy" content="([^"]+)">/.exec(html)[1], POLICY, page);
+    const [, policy] = /<meta http-equiv="Content-Security-Policy" content="([^"]+)">/.exec(html);
+    assert.equal(policy.replace(/'sha256-[^']+'/, "'sha256-…'"), POLICY, page);
     assert.ok(
       html.indexOf('Content-Security-Policy') < html.search(/<(?:script|link|style)\b/),
       page + ': la politica precede ogni risorsa',
@@ -60,8 +73,11 @@ test('ogni pagina ha la stessa politica, la più stretta che le basta', () => {
       /<(?:script|link rel="(?:stylesheet|icon|manifest|apple-touch-icon)"|img)\b[^>]*?\b(?:src|href)="([^"]+)"/g,
     ))
       assert.doesNotMatch(address, /^(?:[a-z]+:|\/\/)/i, page + ': ' + address);
-    for (const [tag] of html.matchAll(/<script\b[^>]*>[^<]/g))
-      assert.fail(page + ': script nel testo ' + tag);
+    // The only script in the text is the map of the modules, which the policy admits by its fingerprint.
+    const [inside, ...others] = [...html.matchAll(/<script\b([^>]*)>([^<]+)</g)];
+    assert.deepEqual([inside[1], others], [' type="importmap"', []], page);
+    const print = createHash('sha256').update(inside[2]).digest('base64');
+    assert.ok(policy.includes(`'sha256-${print}'`), page + ': impronta della mappa');
     for (const [tag] of html.matchAll(/<a\b[^>]*target="_blank"[^>]*>/g))
       assert.match(tag, /rel="[^"]*noopener/, page);
     for (const [, address] of html.matchAll(/\b(?:src|href)="(?![a-z]+:|#)([^"#?]+)/g))
@@ -70,6 +86,48 @@ test('ogni pagina ha la stessa politica, la più stretta che le basta', () => {
         page + ': ' + address,
       );
   }
+});
+test('ogni modulo che una pagina carica ha la propria impronta', () => {
+  for (const page of PAGES) {
+    const html = read(page);
+    const folder = new URL(page, SITE);
+    const { integrity } = JSON.parse(/<script type="importmap">([^<]+)</.exec(html)[1]);
+    const sealed = new Map(
+      Object.entries(integrity).map(([name, print]) => [new URL(name, folder).href, print]),
+    );
+    const figures = new Set([...html.matchAll(/data-figure="(\w+)"/g)].map(([, name]) => name));
+    const needed = new Set();
+    const follow = url => {
+      if (needed.has(url)) return;
+      needed.add(url);
+      for (const { from, names, dynamic } of importsOf(url))
+        if (!dynamic || names.some(name => figures.has(name))) follow(new URL(from, url).href);
+    };
+    follow(new URL(/<script type="module" src="([^"]+)"/.exec(html)[1], folder).href);
+    assert.deepEqual([...sealed.keys()].sort(), [...needed].sort(), page);
+    for (const [url, print] of sealed)
+      assert.equal(
+        print,
+        'sha384-' +
+          createHash('sha384')
+            .update(readFileSync(new URL(url)))
+            .digest('base64'),
+        url,
+      );
+  }
+});
+test('ogni classe dei fogli di stile serve a qualcosa', () => {
+  const code = [
+    ...all.filter(name => /\.m?js$/.test(name)).map(read),
+    ...['frame', 'home', 'chapter', 'workshop', 'credits'].map(name => read(`tools/book/${name}.mjs`)),
+  ].join('\n');
+  const words = new Set(code.match(/[A-Za-z][\w-]*/g));
+  for (const name of all.filter(name => name.endsWith('.css')))
+    for (const [, selector] of read(name)
+      .replace(/\/\*[\s\S]*?\*\//g, '')
+      .matchAll(/([^{}]+)\{/g))
+      for (const [, one] of selector.matchAll(/[.#]([a-zA-Z][\w-]*)/g))
+        assert.ok(words.has(one) || /^k-/.test(one), `${name}: ${one}`); // k-…: the colours of the words, made in book/colours.mjs
 });
 test('nessun dato riservato e nessun indirizzo inatteso nel codice', () => {
   const secret =
@@ -171,7 +229,9 @@ test('ogni collegamento fra i documenti porta a un file che esiste', () => {
   for (const name of project.filter(
     name => (name.endsWith('.md') && !name.startsWith('docs/fonti/')) || /^site\/assets\/.*\.mjs$/.test(name),
   ))
-    for (const [address] of read(name).matchAll(/\b(?:docs|tools|tests)\/[\w/-]+\.(?:md|mjs|py|txt|json)\b/g))
+    for (const [address] of read(name).matchAll(
+      /\b(?:docs|tools|tests)\/[\w./-]+\.(?:md|mjs|py|txt|json)\b/g,
+    ))
       assert.ok(existsSync(new URL(address, ROOT)), name + ': ' + address);
   assert.match(read('.github/workflows/pubblica.yml'), /path: site\n/);
   assert.deepEqual(
@@ -180,6 +240,7 @@ test('ogni collegamento fra i documenti porta a un file che esiste', () => {
       .sort(),
     [
       '.editorconfig',
+      '.gitattributes',
       '.github',
       '.gitignore',
       '.prettierignore',

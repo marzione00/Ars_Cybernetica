@@ -5,7 +5,7 @@ import { el, svg } from '../../site/assets/common/dom.mjs';
 import { markdownMarkup } from '../../site/assets/common/markdown.mjs';
 import { CHAPTERS, PARTS, titleOf } from '../../site/assets/book/chapters.mjs';
 import { program } from '../../site/assets/book/program.mjs';
-import { readChapter } from '../../site/assets/book/read.mjs';
+import { blocksOf, readChapter } from '../../site/assets/book/read.mjs';
 import { drawn } from '../../site/assets/figures/index.mjs';
 import { grid, reasons } from '../../site/assets/machine/repertoire.mjs';
 import { legend, curves } from '../../site/assets/machine/time.mjs';
@@ -18,7 +18,7 @@ const CONTENT = new URL(`../../site/content/${LANG}/chapters/`, import.meta.url)
 export const manuscript = ({ number, path }) =>
   readChapter(readFileSync(new URL(`${String(number).padStart(2, '0')}-${path}.md`, CONTENT), 'utf8'));
 
-/** The Markdown of the lessons, with what a page needs: formulas that scroll, tables in a frame. */
+/** The Markdown of the chapters, with what a page needs: formulas that scroll, tables in a frame. */
 export const prose = text =>
   markdownMarkup(text)
     .replaceAll('<p class="formula">', '<p class="formula" tabindex="0">')
@@ -32,43 +32,30 @@ async function drawing(name) {
   if (steps) show(steps.length - 1, 1); // without JavaScript, and on paper, the figure stands at its last moment
   return scene.frame().toString();
 }
+/** The course of the states of a system, without its controls. */
+function courseOf(result, duration) {
+  const { plane, lines, path } = curves(result, duration);
+  const frame = { class: 'plot', viewBox: `0 0 ${plane.width} ${plane.height}`, 'aria-hidden': 'true' };
+  const drawnLines = lines.map(({ hue, points }) => svg('path', { class: `curve ${hue}`, d: path(points) }));
+  return el('figure', { class: 'chart' }, svg('svg', frame, plane.node, drawnLines), legend(result.names));
+}
+/** Some of the strings of a comparison, with the bits for which they were recognised. */
+function stringsOf(test) {
+  const { strings, detectors, found } = test;
+  const about = y => {
+    const { first } = found[y];
+    return {
+      places: first < 0 ? [] : reasons(test, detectors.items[first], strings.items[y], strings.length),
+    };
+  };
+  return el('div', { class: 'repertoire' }, grid(strings, { most: 12, about }));
+}
 /** What a program gives, for who reads without running it. */
 function outcome(text) {
   const system = compile(text);
   const result = run(system);
-  const test = result.tests[0];
-  const picture = result.names.length
-    ? (() => {
-        const { plane, lines, path } = curves(result, system.duration);
-        return el(
-          'figure',
-          { class: 'chart' },
-          svg(
-            'svg',
-            { class: 'plot', viewBox: `0 0 ${plane.width} ${plane.height}`, 'aria-hidden': 'true' },
-            plane.node,
-            lines.map(({ hue, points }) => svg('path', { class: `curve ${hue}`, d: path(points) })),
-          ),
-          legend(result.names),
-        );
-      })()
-    : test
-      ? el(
-          'div',
-          { class: 'repertoire' },
-          grid(test.strings, {
-            most: 12,
-            about: y => {
-              const { first } = test.found[y];
-              const { strings, detectors } = test;
-              return {
-                places:
-                  first < 0 ? [] : reasons(test, detectors.items[first], strings.items[y], strings.length),
-              };
-            },
-          }),
-        )
-      : '';
+  const [test] = result.tests;
+  const picture = result.names.length ? courseOf(result, system.duration) : test ? stringsOf(test) : '';
   const rows = result.shown.map(({ label, value, item }) => ({
     label,
     share: item.share,
@@ -78,65 +65,69 @@ function outcome(text) {
   }));
   return `${picture}${table(rows, both('Valori mostrati', 'Values shown'))}`;
 }
-export async function chapterPage(chapter) {
-  const { number, path, part, title } = chapter;
-  const where = place(`${path}/index.html`, `${path}/index.html`);
-  const book = manuscript(chapter);
+const PARTS_IN_ROMAN = ['I', 'II', 'III', 'IV'];
+
+/** The blocks of a section as markup, each kind with its own writer; the figures are numbered as they come. */
+function writers(number, lab) {
   let figures = 0;
-  const lab = query => labLink(where, `?${both('capitolo', 'chapter')}=${number}&amp;${query}`);
-  const block = async one => {
-    if (one.kind === 'text') return prose(one.text);
-    if (one.kind === 'figure')
-      return `<figure class="figure" id="fig-${number}-${++figures}" data-figure="${one.name}">
-<div class="stage" tabindex="0">${await drawing(one.name)}</div>
-<figcaption><b>Fig. ${number}.${figures}</b> ${inline(one.text)}</figcaption>
+  return {
+    text: ({ text }) => prose(text),
+    async figure({ name, text }) {
+      const place = `${number}.${++figures}`;
+      return `<figure class="figure" id="fig-${place.replace('.', '-')}" data-figure="${name}">
+<div class="stage" tabindex="0">${await drawing(name)}</div>
+<figcaption><b>Fig. ${place}</b> ${inline(text)}</figcaption>
 </figure>`;
-    if (one.kind === 'detail')
-      return `<details class="detail" data-depth="${one.depth}"${one.depth === 2 ? ' open' : ''}>
-<summary><span>${one.depth === 2 ? both('Calcolo', 'Calculation') : both('Dimostrazione', 'Proof')}</span> ${escape(one.title)}</summary>
-<div>${prose(one.text)}</div>
-</details>`;
-    if (one.kind === 'bench')
-      return `<section class="bench" id="banco-${one.name}" data-view="${one.view ?? ''}" aria-label="${escape(one.title)}">
-<header><p class="eyebrow c">${both('Banco di prova', 'Bench')}</p><h3>${escape(one.title)}</h3></header>
-<div class="still">${outcome(one.text)}</div>
+    },
+    detail: ({
+      depth,
+      title,
+      text,
+    }) => `<details class="detail" data-depth="${depth}"${depth === 2 ? ' open' : ''}>
+<summary><span>${depth === 2 ? both('Calcolo', 'Calculation') : both('Dimostrazione', 'Proof')}</span> ${escape(title)}</summary>
+<div>${prose(text)}</div>
+</details>`,
+    bench: ({
+      name,
+      title,
+      view,
+      text,
+    }) => `<section class="bench" id="banco-${name}" data-view="${view ?? ''}" aria-label="${escape(title)}">
+<header><p class="eyebrow c">${both('Banco di prova', 'Bench')}</p><h3>${escape(title)}</h3></header>
+<div class="still">${outcome(text)}</div>
 <details class="source"><summary>${both('Il programma', 'The program')}</summary>
-${program(one.text)
+${program(text)
   .toString()
-  .replace('class="explained"', `class="explained" data-program="${escape(one.text)}"`)}
-<p class="tools"><a class="button" href="${lab(`${both('banco', 'bench')}=${one.name}`)}">${both('Modificalo nell’officina', 'Change it in the workshop')}</a></p>
+  .replace('class="explained"', `class="explained" data-program="${escape(text)}"`)}
+<p class="tools"><a class="button" href="${lab(`${both('banco', 'bench')}=${name}`)}">${both('Modificalo nell’officina', 'Change it in the workshop')}</a></p>
 </details>
-</section>`;
-    return exercise(one, lab);
+</section>`,
+    exercise: one => exercise(one, lab),
   };
-  const sections = [];
-  for (const { id, title: name, blocks } of book.sections) {
-    const inside = [];
-    for (const one of blocks) inside.push(await block(one));
-    sections.push(`<section id="${id}">
-<h2>${inline(name)}</h2>
+}
+async function sectionMarkup({ id, title, blocks }, write) {
+  const inside = [];
+  for (const block of blocks) inside.push(await write[block.kind](block));
+  return `<section id="${id}">
+<h2>${inline(title)}</h2>
 ${inside.join('\n')}
-</section>`);
-  }
-  const later = CHAPTERS[CHAPTERS.indexOf(chapter) + 1];
-  const main = `  <div id="progress" aria-hidden="true"></div>
-  <main class="page book">
-    <header class="opening">
+</section>`;
+}
+const opening = ({ number, part, title }, book, cover, labAddress) => `    <header class="opening">
       <div>
-        <p class="eyebrow">${both('Parte', 'Part')} ${['I', 'II', 'III', 'IV'][part]} · ${escape(PARTS[part].name)} / ${both('Capitolo', 'Chapter')} ${number}</p>
+        <p class="eyebrow">${both('Parte', 'Part')} ${PARTS_IN_ROMAN[part]} · ${escape(PARTS[part].name)} / ${both('Capitolo', 'Chapter')} ${number}</p>
         <h1>${escape(title[0])} <em>${escape(title[1])}</em></h1>
         <p class="ask">${inline(book.sottotitolo)}</p>
         <p class="lead">${inline(book.apertura)}</p>
-        <p class="tools"><a class="button primary" href="#testo">${both('Inizia a leggere', 'Start reading')}</a> <a class="button" href="${labLink(where, `?${both('capitolo', 'chapter')}=${number}`)}">${both('Vai all’officina', 'Go to the workshop')}</a></p>
+        <p class="tools"><a class="button primary" href="#testo">${both('Inizia a leggere', 'Start reading')}</a> <a class="button" href="${labAddress}">${both('Vai all’officina', 'Go to the workshop')}</a></p>
       </div>
-      <div class="cover">${await drawing(book.copertina)}</div>
-    </header>
-    <div class="columns">
-      <aside>
+      <div class="cover">${cover}</div>
+    </header>`;
+const aside = ({ sections }) => `      <aside>
         <details class="index" id="index" open>
           <summary>${both('In questo capitolo', 'In this chapter')}</summary>
           <nav aria-label="${both('In questo capitolo', 'In this chapter')}">
-${book.sections.map(({ id, title: name }) => `            <a href="#${id}">${inline(name)}</a>`).join('\n')}
+${sections.map(({ id, title }) => `            <a href="#${id}">${inline(title)}</a>`).join('\n')}
           </nav>
         </details>
         <div class="preferences">
@@ -149,14 +140,32 @@ ${book.sections.map(({ id, title: name }) => `            <a href="#${id}">${inl
           <p id="depth-note"></p>
           <button type="button" id="print">${both('Stampa il capitolo', 'Print the chapter')}</button>
         </div>
-      </aside>
+      </aside>`;
+/** The way to the chapter that follows; the last one has none. */
+function onward(chapter, home) {
+  const later = CHAPTERS[CHAPTERS.indexOf(chapter) + 1];
+  if (!later) return '';
+  const name = escape(titleOf(later));
+  return `<p class="onward"><span>${later.ready ? '' : both('In preparazione', 'In preparation')}</span> ${both('Capitolo', 'Chapter')} ${later.number} · ${
+    later.ready ? `<a href="${home}${later.path}/">${name}</a>` : name
+  }</p>`;
+}
+export async function chapterPage(chapter) {
+  const { number, path } = chapter;
+  const where = place(`${path}/index.html`, `${path}/index.html`);
+  const book = manuscript(chapter);
+  const labAddress = labLink(where, `?${both('capitolo', 'chapter')}=${number}`);
+  const write = writers(number, query => `${labAddress}&amp;${query}`);
+  const sections = [];
+  for (const section of book.sections) sections.push(await sectionMarkup(section, write));
+  const main = `  <div id="progress" aria-hidden="true"></div>
+  <main class="page book">
+${opening(chapter, book, await drawing(book.copertina), labAddress)}
+    <div class="columns">
+${aside(book)}
       <article class="prose" id="testo">
 ${sections.join('\n')}
-<p class="onward"><span>${later.ready ? '' : both('In preparazione', 'In preparation')}</span> ${both('Capitolo', 'Chapter')} ${later.number} · ${
-    later.ready
-      ? `<a href="${where.home}${later.path}/">${escape(titleOf(later))}</a>`
-      : escape(titleOf(later))
-  }</p>
+${onward(chapter, where.home)}
       </article>
     </div>
   </main>`;
@@ -168,6 +177,7 @@ ${sections.join('\n')}
       description: chapter.about,
       styles: ['home/home', 'book/prose', 'figures/figures', 'machine/machine', 'book/book'],
       script: 'book/chapter',
+      figures: blocksOf(book, 'figure').map(({ name }) => name),
       current: path,
       main,
     }),

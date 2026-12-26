@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-NKSrGvpBhdMhCSW3Eoj7rgM41phlp7MsfUFQHvaRH54='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="author" content="Marzio De Corato">
@@ -19,12 +19,56 @@
   <script src="../assets/common/guard.js" integrity="sha384-6QuerTVsMJKXvNb6e+3UdRvF0+sxmsR5MUZ0dir5NWIRSVXd/u8xlvcEl/WrARDh"></script>
   <script src="../assets/common/theme.js" integrity="sha384-1nfH/WyuoRvaSjlDT1fGQgypmnRkNr7MwjqCb/nhmkMZWTzXLtPQAvfLN6Jr3dBW"></script>
   <link rel="stylesheet" href="../assets/common/fonts.css" integrity="sha384-lpte+PTY+Nt5Yv5vy5i+mTWIO5snPvXskX5ytbNUFxwbEVGTUvB8DbX6SncJs/L4">
-  <link rel="stylesheet" href="../assets/common/theme.css" integrity="sha384-WM7LlhZCV1LbhU3+UwxV0j/fhVCZXLKsj6fiTtMITyN2EQV2QyONoHdSeBSQViuc">
-  <link rel="stylesheet" href="../assets/common/signature.css" integrity="sha384-guZVAOyggjtl2LFOGXcDCh9Mp18et0HDa8tk9fG6ED1epLk64dI9HRleKAD5qxK8">
+  <link rel="stylesheet" href="../assets/common/theme.css" integrity="sha384-nB8eYBB9HzWgWeuOkuGUtQ6XJNxUV+5q06nEMCYVFwrVOyb8Fky2LqT7z2O/Rypq">
+  <link rel="stylesheet" href="../assets/common/signature.css" integrity="sha384-eVQW0a0PpURYClAVqfo2vnTJ4Rohkxx1jbZPCjYKDqIjv5nzrV06/ueYa268gQHT">
   <link rel="stylesheet" href="../assets/book/prose.css" integrity="sha384-wdYDIbTFwif+zt4L/bjXtIC1skwlqiVMZAWzOKdlYFlZCrpsYCllC8qMX2IsJHvt">
   <link rel="stylesheet" href="../assets/machine/machine.css" integrity="sha384-ZdX6pPwM3mAu+KpavJZ0KfLMqlwbKVsZU17YgP5Q8gZuWTv/JCm7r3c0IMaMiz1R">
-  <link rel="stylesheet" href="../assets/lab/lab.css" integrity="sha384-eQWW95XOClToYkb5A+StkqnQ3qVaGLcnSG+R9EQBQ2DZrMOmDN5xPQRNX6CJi14h">
-  <script type="module" src="../assets/lab/main.mjs" integrity="sha384-gzUHyX7rxh0hYyag/ILc2ZUmIkjK9OipIepshCGRGrt7mJGgHbmlGCsXbXLmgzZY"></script>
+  <link rel="stylesheet" href="../assets/lab/lab.css" integrity="sha384-mfe1iUsUJawUyNzMpPj3q1dmYxeIC/87pB91QzSbju7iZ76f8TmgPlEaHcFxjgrb">
+  <script type="importmap">{
+ "integrity": {
+  "../assets/book/chapters.mjs": "sha384-pbk+d3BecVLHJC5wv9/DNQNVMVhAo69Ca9d85q19SupZEWcnV9g5jAWMO+HIrk9F",
+  "../assets/book/check.mjs": "sha384-3Qtx6HjF8cmXlmcx2l46u5EcZAAY/BhTtfymW/Cv0LskBv7f6paTvR1Yq5WrQR7E",
+  "../assets/book/colours.mjs": "sha384-0K7qt5+N4Bjx53FKyrDnQjGodOUeqvrDooivLq3g8Kx/C7pRlwcAlsF54J8Orcif",
+  "../assets/book/notes.mjs": "sha384-oYww5grRhwp0ZOtIZrMle8tGVV6X4f0MKehkTE7e2LjVVvZrcOv0SNDkHOr7oFZU",
+  "../assets/book/program.mjs": "sha384-yl5GMMwpr/DsiiV5lm1TcMJmNAP24LylJ+O0pzvjr2psHfo9TWsHrc/Xt/Pc092r",
+  "../assets/book/read.mjs": "sha384-hZR1ENjrApzFl32wRt7PsEnsp3NnFD9HDFJqQEIHKOwjaKyFV+3N7tei9hJ8OUkd",
+  "../assets/common/dom.mjs": "sha384-mfZ2qFVpe2/qtJ8n9k/sEJaeQzyTscSUT03BoWrmguYyvRiUj0z8PCDbpj9QArPI",
+  "../assets/common/i18n.mjs": "sha384-1CnS5tm+8pnYnvJ1KKwysJeLKtbgHYMwupdlcUrN8LmSsivDR8A/nOGIDPTSSJDa",
+  "../assets/common/markdown.mjs": "sha384-r9SKDH3PH7HgZTS6B1Io3v+wQ8o5BcFkuK4TKFCv1a7pGIBrbHvIokzI97ox2y2d",
+  "../assets/common/math.mjs": "sha384-eGkZvrVlpVBo6PExTJjyX95ZPzBGubAgD0jlWkcBrHSIUMaU1RmiDGVizaI0A8Wh",
+  "../assets/common/numbers.mjs": "sha384-/64gzXKNTfJGLgbZ6CEYHxAvMZjLgGuzu4Z11F2auITzcyFXi+Xd6HkpHlADGbyL",
+  "../assets/common/offline.mjs": "sha384-2FSn7kQWOO2dgo/LyJ9A96BNdqjwO/uQ1C9Y5Gac1DOUHggVwalQHmQQZAzCya9M",
+  "../assets/common/theme-button.mjs": "sha384-0OsJ5kkPmP+0LMUSM84gF9ajMRTSDzi0h4R6TgMiy/txtZwVPSDWzM1cAVS1PngX",
+  "../assets/figures/engine/space.mjs": "sha384-sh21tSEw51FjCV6GjdRiXxin+Q4kY9gs+ieDHH2Rpp7oyXhw0cY517IBaORyXq7G",
+  "../assets/lab/editor.mjs": "sha384-56t9Bp0aUqP/eMqIfauWegkq3tAXfp4Ou+ad4zjxHgbsXjb7MGSI7eQRD0gfUHXq",
+  "../assets/lab/guide.mjs": "sha384-X4mcU2qHu5rFAtGwDBEvB3hvLkwKWOAv1ABjcIOrGg0go00cjfkusFuLZGkbpG04",
+  "../assets/lab/main.mjs": "sha384-+H9rDHOgWdOnlKrHmAhH13b0Mw3yUANeTCporB8lpRmzIhwF1iZZbOYEYxbXjHhA",
+  "../assets/lab/sharing.mjs": "sha384-UCDLswm83303JoX1VmLjdfgnzUE/8yMkinTrh4yEAcNuFi8Rov9kMG2iox7p+FWP",
+  "../assets/lab/shelf.mjs": "sha384-X1/vQ7MO5aFh1rGvYw4uBwMcehKeVjQMtur+oWXtlBjjFsNJJnQH5bMt5WYdK3nQ",
+  "../assets/machine/axes.mjs": "sha384-YlntEtvYRTWC9vxrvFwX9InxnXfN2/vi8WlJde4PKIqCtvqh6gwamC8xD2SAFAxY",
+  "../assets/machine/controls.mjs": "sha384-m6cFQpn//dHMPk9fklRlXCNyCaUMkpxSMKnV5VuikqB/+ottuTRLk0Uh//4EYMIH",
+  "../assets/machine/curve.mjs": "sha384-SpE09SlEonWAZPqOiIbs+r8Yl62x4TJrZaZr6GFyXTMHAMQXorHp6mMpvKnd/DNf",
+  "../assets/machine/machine.mjs": "sha384-zk0gstsOQL7Tl7m7mRWBhsbSUp404fCUt5gHjPC4iJpkj15xcxSCEcABE1m58k5x",
+  "../assets/machine/phase.mjs": "sha384-hz5sIb3XPx9Kf+j2RZibDCX/CNqHkpcg2vLRN7IxO/bEaAZB4YZk+FKjGt+MHap1",
+  "../assets/machine/repertoire.mjs": "sha384-NBkoE4h7ZN6nHvoqTt+REdnFg2T4rMDhlFvqrelm0DOghm9RbSNvc7Xi7xSaqWhA",
+  "../assets/machine/results.mjs": "sha384-VN1hetHcbLjMUa1kzcbwlx7bTlvug2/a1ccZ0UDcX2tw3FJd9hQHBPxvKcgyP2UY",
+  "../assets/machine/ring.mjs": "sha384-SgTo0JFQ1CjVPxFfguxm0J8h0qN8RNepmweyY/LUcP+HgfThk8ZKWzXNUxIi/a9E",
+  "../assets/machine/steps.mjs": "sha384-a3T+tguHKY+H0q2aZoAcSahw1AqscBl/QEbOGqXmVrPBejkV9cC59CmVVMtkj+fP",
+  "../assets/machine/story.mjs": "sha384-DaeaEq0kUijXuM+JwLIHe+oRnjQblGsYX7zLpYe/G6VRpplLtZeT0HOaYB6H2jRe",
+  "../assets/machine/strip.mjs": "sha384-MxM+tgAe6lzWgZokirJSPNyoVU9a0skBC0PE7tZ/25I1JflA9nMEIlgbQiG2HP6e",
+  "../assets/machine/time.mjs": "sha384-t+ZX+suCfpcN7QSGddoc0TZmj9Ziezf1G908QH/RGpAVIDWF25L0QJwY9cvVyJFO",
+  "../assets/system/budget.mjs": "sha384-AEkTrvqAr5mRFcx/TxvjOj/V1T4FkFBK6NBdgyycwtbew0uKUzMf7jm5xJWCV9vw",
+  "../assets/system/compile.mjs": "sha384-uXWDB7sYMmq3dQMirvMEL3zcEy8MaVqfQ4dw3LkgQJcP+RdGFCxf2juEiThdch+n",
+  "../assets/system/expressions.mjs": "sha384-z4ZBwYWD70foNGpbvB8DHLADbxfe6NFP27hebTtNtQU0ZZm4gycGQnTX1EGrVnYq",
+  "../assets/system/functions.mjs": "sha384-Vii7wSslUqzccUzaDoWTgV1/b9Tv0iN1g+f6Ie9rZI6KbotrhbUotZ5TAzm0ziw6",
+  "../assets/system/loop.mjs": "sha384-6Kn5BEtNjn2PuZ3gsxo1L4DmGRBHu7GCAEjLCxwBktOi/5ncDnL3pK+U229wVOe2",
+  "../assets/system/random.mjs": "sha384-CiQQLA+y4XqUDd9abn5S46KIGnyQIRrrZUy8gLGPgryHh5bWbh3a0YfTMLaGU4pG",
+  "../assets/system/run.mjs": "sha384-q9d6jgziMLASbD/qeY0EeaY8kN8vKGENDgLFO+TlI7C+4HIgzkYODlhrdZ7cgASm",
+  "../assets/system/strings.mjs": "sha384-aWtddLH4UfBvpIRlo9Dj435ZmJkTyUuDydSrf328Lm8eU7rf/VtMX30jWx3SNIJF",
+  "../assets/system/words.mjs": "sha384-PWcmfZoB/CGww7KvOaH+38DPlnC/FQH3O8IcmNJAh+Ny+owjJ1aC70W8UcTLF3xl"
+ }
+}</script>
+  <script type="module" src="../assets/lab/main.mjs" integrity="sha384-+H9rDHOgWdOnlKrHmAhH13b0Mw3yUANeTCporB8lpRmzIhwF1iZZbOYEYxbXjHhA"></script>
 </head>
 <body>
   <a class="skip" href="#editor">Skip to the editor</a>

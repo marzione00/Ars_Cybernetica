@@ -101,7 +101,7 @@ export function ring(step, { program, result }) {
   );
   return { node, update: () => {} };
 }
-function sentences(found) {
+function sentences({ found, all }) {
   const say = ({ path, sign }) => {
     const chain = [...path, path[0]].join(' → ');
     return el(
@@ -112,6 +112,7 @@ function sentences(found) {
   };
   const list = found.slice(0, LISTED).map(say);
   if (!found.length) list.push(el('li', {}, it`In questo punto nessun anello è chiuso.`));
-  if (found.length > LISTED) list.push(el('li', {}, it`Altri anelli: ${found.length - LISTED}.`));
+  if (!all) list.push(el('li', {}, it`Gli anelli sono troppi per contarli tutti.`));
+  else if (found.length > LISTED) list.push(el('li', {}, it`Altri anelli: ${found.length - LISTED}.`));
   return list;
 }
