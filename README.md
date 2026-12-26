@@ -1,4 +1,4 @@
-# Ars Cybernetica 0.5.0
+# Ars Cybernetica 0.13.0
 
 *Regolazione, immunità e teoria di Gaia* · *sine gubernatore*
 
@@ -8,14 +8,14 @@ Libro online sui sistemi che si regolano, con un’officina per costruirli. La p
 
 *Ars Cybernetica is an online book on systems that regulate themselves: control machines, immune systems and computer viruses, the biosphere and Gaia theory. It comes with a workshop in which every experiment is a program of a few lines. Text, programs and pages are available in Italian and in English. The documents of the project are in Italian.*
 
-**Stato.** Sono completi i capitoli 4, *Proprio ed estraneo*, 5, *La soglia del contagio*, 6, *Un’immunità costruita*, 7, *La difesa che ferisce*, e 8, *Correre per restare fermi*, che insieme formano la seconda parte. Gli otto rimanenti sono annunciati nella pagina di ingresso e descritti nel [piano](docs/piano.md).
+**Stato.** Tutti i tredici capitoli sono completi, in italiano e in inglese. Ciò che resta da fare è descritto nel [piano](docs/piano.md).
 
 | Parte | Capitoli |
 |---|---|
-| I. Regolazione | 1 Correggere dopo l’errore · 2 Cercare senza conoscere · 3 L’ordine senza selezione |
+| I. Regolazione | **1 Correggere dopo l’errore** · **2 Cercare senza conoscere** · **3 L’ordine senza selezione** |
 | II. Immunità | **4 Proprio ed estraneo** · **5 La soglia del contagio** · **6 Un’immunità costruita** · **7 La difesa che ferisce** · **8 Correre per restare fermi** |
-| III. Gaia | 9 Le definizioni di Gaia · 10 Il mondo delle margherite · 11 I cicli della Terra · 12 Le soglie del clima |
-| IV. Confronto | 13 Regolatori a confronto |
+| III. Gaia | **9 Le definizioni di Gaia** · **10 Il mondo delle margherite** · **11 I cicli della Terra** · **12 Le soglie del clima** |
+| IV. Confronto | **13 Regolatori a confronto** |
 
 - **Capitoli.** Pagine statiche, leggibili anche senza JavaScript e su carta. Tre livelli di lettura regolano l’apertura dei calcoli e delle dimostrazioni.
 - **Figure.** Isometriche dove occorre vedere un meccanismo, piane dove occorre contare. Si seguono un momento alla volta.

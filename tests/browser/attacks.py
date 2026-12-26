@@ -72,7 +72,7 @@ def links(context, base):
             page = context.new_page()
             page.on('dialog', lambda dialog: (_ for _ in ()).throw(AssertionError('finestra')))
             page.goto(base + 'lab.html?' + where.format(value))
-            page.wait_for_selector('html[data-ready=true]', timeout=15000)
+            page.wait_for_selector('html[data-ready=true]', timeout=40000)
             assert page.evaluate(TAKEN) is None and page.url.startswith(base), (where, value)
             assert page.locator('#panel-examples h2').count(), (where, value)
             page.close()

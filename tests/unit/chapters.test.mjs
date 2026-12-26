@@ -110,6 +110,16 @@ test('ogni figura è disegnata in ciascuno dei suoi momenti', async () => {
   for (const name of NAMES) {
     const { scene, steps, show } = await drawn(name);
     scene.frame();
+    // At the beginning a word is either hidden or strong enough to be read.
+    if (steps) show(0, 1);
+    const faint = [
+      ...scene.node.toString().matchAll(/<g[^>]*opacity:\s*(0?\.\d+)[^>]*>(?:(?!<\/g>).)*<text[^>]*>[^<]+/g),
+    ];
+    assert.deepEqual(
+      faint.map(([, opacity]) => opacity).filter(opacity => opacity > 0.01 && opacity < 0.7),
+      [],
+      name,
+    );
     for (const k of steps?.keys() ?? [])
       for (const t of [0, 0.5, 1]) {
         show(k, t);

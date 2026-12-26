@@ -21,6 +21,7 @@ export const CHAPTERS = [
   {
     number: 1,
     path: 'retroazione',
+    ready: true,
     part: 0,
     symbol: 'regolatore',
     title: [it`Correggere`, it`dopo l’errore`],
@@ -30,6 +31,7 @@ export const CHAPTERS = [
   {
     number: 2,
     path: 'omeostato',
+    ready: true,
     part: 0,
     symbol: 'omeostato',
     title: [it`Cercare`, it`senza conoscere`],
@@ -44,6 +46,7 @@ export const CHAPTERS = [
     title: [it`L’ordine`, it`senza selezione`],
     use: it`Quanta regolarità si ottiene in cambio di nulla?`,
     about: it`Le reti booleane casuali e i paesaggi NK di Kauffman, le strutture dissipative di Prigogine.`,
+    ready: true,
   },
   {
     number: 4,
@@ -103,6 +106,7 @@ export const CHAPTERS = [
     title: [it`Le definizioni`, it`di Gaia`],
     use: it`Che cosa afferma, esattamente, l’ipotesi di Lovelock?`,
     about: it`Le formulazioni dell’ipotesi, dalla più debole alla più forte, e le conseguenze che permettono di metterle alla prova.`,
+    ready: true,
   },
   {
     number: 10,
@@ -112,6 +116,7 @@ export const CHAPTERS = [
     title: [it`Il mondo`, it`delle margherite`],
     use: it`Può un pianeta regolare la temperatura senza volerlo?`,
     about: it`Il modello di Watson e Lovelock, con due specie di fiori e una stella che si scalda, e le ipotesi dalle quali dipende il suo successo.`,
+    ready: true,
   },
   {
     number: 11,
@@ -121,6 +126,7 @@ export const CHAPTERS = [
     title: [it`I cicli`, it`della Terra`],
     use: it`Dove passa la retroazione in un pianeta vero?`,
     about: it`Il carbonio, le rocce, le nubi e il fitoplancton, con i segni e i tempi dei rispettivi anelli.`,
+    ready: true,
   },
   {
     number: 12,
@@ -130,6 +136,7 @@ export const CHAPTERS = [
     title: [it`Le soglie`, it`del clima`],
     use: it`Quando una regolazione smette di regolare?`,
     about: it`Gli stati multipli del clima, la Terra ghiacciata, l’isteresi e le transizioni che non si percorrono a ritroso.`,
+    ready: true,
   },
   {
     number: 13,
@@ -139,6 +146,7 @@ export const CHAPTERS = [
     title: [it`Regolatori`, it`a confronto`],
     use: it`Chi governa quando manca il timoniere?`,
     about: it`Le tre origini della regolazione, che sono la selezione, il progetto e l’ordine spontaneo, applicate alla macchina, all’organismo e alla biosfera.`,
+    ready: true,
   },
 ];
 export const titleOf = ({ title }) => title.join(' ');

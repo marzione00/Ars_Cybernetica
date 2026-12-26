@@ -102,6 +102,46 @@ export class Race {
     return this.fitness[0].length;
   }
 }
-const KINDS = [Strings, Network, Outbreak, Office, Traffic, Watch, Species, Race];
+/**
+ * The course of an apparatus that looks for its stability: see homeostat.mjs. levels holds, from the beginning and at
+ * equal intervals, the deviation of every unit; jumps who has changed its connections, and at what hour.
+ */
+export class Search {
+  static letter = 'h';
+  constructor({ levels, jumps, hours }) {
+    Object.assign(this, { levels, jumps, hours });
+  }
+  get amount() {
+    return this.levels[0].length;
+  }
+}
+/**
+ * The course of a network of lamps: see lamps.mjs. rows holds the state of every lamp at each stroke; twin the same
+ * from the stroke «half» on, when one lamp has been touched; cycle after how many strokes the figure repeats, from the
+ * stroke «entered» on, or null.
+ */
+export class Lamps {
+  static letter = 'v';
+  constructor({ rows, twin, half, cycle, entered }) {
+    Object.assign(this, { rows, twin, half, cycle, entered });
+  }
+  get amount() {
+    return this.rows[0].length;
+  }
+}
+/**
+ * Planets with random feedbacks: see worlds.mjs. courses holds the temperatures of each one, as long as it is habitable;
+ * lived says which have lasted to the end, again which have done so when their history was repeated with other accidents.
+ */
+export class Worlds {
+  static letter = 'm';
+  constructor({ courses, lived, again, end }) {
+    Object.assign(this, { courses, lived, again, end });
+  }
+  get amount() {
+    return this.courses.length;
+  }
+}
+const KINDS = [Strings, Network, Outbreak, Office, Traffic, Watch, Species, Race, Search, Lamps, Worlds];
 /** The letter of a value; that of a number is n. */
 export const letterOf = value => KINDS.find(kind => value instanceof kind)?.letter ?? 'n';

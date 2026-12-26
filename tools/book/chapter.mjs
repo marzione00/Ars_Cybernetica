@@ -9,6 +9,9 @@ import { blocksOf, readChapter } from '../../site/assets/book/read.mjs';
 import { drawn } from '../../site/assets/figures/index.mjs';
 import { grid, reasons } from '../../site/assets/machine/repertoire.mjs';
 import { chart, states } from '../../site/assets/machine/map.mjs';
+import { atEnd as lampsOf, isLamps } from '../../site/assets/machine/lamps.mjs';
+import { atEnd as worldsOf, isWorlds } from '../../site/assets/machine/worlds.mjs';
+import { atEnd as searchOf, isSearch } from '../../site/assets/machine/needles.mjs';
 import { atEnd as serviceOf, isService } from '../../site/assets/machine/office.mjs';
 import { atEnd as raceOf, isRace } from '../../site/assets/machine/race.mjs';
 import { legend, curves } from '../../site/assets/machine/time.mjs';
@@ -67,6 +70,9 @@ function pictureOf(result, duration) {
   if (result.drawn.length) {
     const { value } = result.drawn.at(-1);
     if (isService(value)) return serviceOf(value);
+    if (isSearch(value)) return searchOf(value);
+    if (isLamps(value)) return lampsOf(value);
+    if (isWorlds(value)) return worldsOf(value);
     return isRace(value) ? raceOf(value) : mapOf(value);
   }
   return test ? stringsOf(test) : '';

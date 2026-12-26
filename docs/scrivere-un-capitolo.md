@@ -27,7 +27,7 @@ Una sezione comincia con `## Titolo {#nome}`; i nomi sono uguali nelle due lingu
 | ` ```calcolo titolo="…" ` | testo aperto dal livello matematico |
 | ` ```avanzato titolo="…" ` | testo aperto dal livello avanzato |
 
-Le viste sono `strings`, `map`, `office`, `race`, `time`, `phase`, `loop` e `curve`. Un programma comincia con un commento che dice a che cosa serve, seguito da una riga vuota, e ha un commento sopra ogni istruzione. Un commento è una frase compiuta. I parametri portano fra virgolette il nome che si legge accanto al cursore.
+Le viste sono `strings`, `map`, `office`, `race`, `needles`, `lamps`, `worlds`, `time`, `phase`, `loop` e `curve`. Un programma comincia con un commento che dice a che cosa serve, seguito da una riga vuota, e ha un commento sopra ogni istruzione. Un commento è una frase compiuta. I parametri portano fra virgolette il nome che si legge accanto al cursore.
 
 ## Esercizi
 

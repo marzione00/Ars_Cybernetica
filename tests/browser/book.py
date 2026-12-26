@@ -1,11 +1,13 @@
 """The book and its workshop as a reader uses them: first page, chapter, benches, editor, exercises, phone, paper."""
 
 import re
+from pathlib import Path
 
 from playwright.sync_api import expect
 from served import CHAPTERS, chromium, ready, report, serve, walk, watched
 
 BROKEN = re.compile(r'NaN|undefined|Infinity')
+CONTENT = Path(__file__).resolve().parents[2] / 'site/content/it/chapters'
 MODEL = 'proprio/'  # the chapter whose sections and exercises are named here
 
 
@@ -29,6 +31,7 @@ def entry(page, base):
         menu.get_by_role('link', name=name).click()
         expect(page.locator('h1')).to_have_text(name)
         expect(menu.locator('[aria-current=page]')).to_contain_text(name)
+    page.wait_for_selector('html[data-ready=true]')
     for leave in (lambda: page.keyboard.press('Escape'), lambda: page.click('h1')):
         title.click()
         expect(menu.locator('ul').first).to_be_visible()
@@ -37,21 +40,31 @@ def entry(page, base):
     report('menu dei capitoli: in ogni pagina, si chiude con Esc o toccando altrove')
 
 
+# A curve is a line: a rule of the page that reaches the inside of a bench would fill the area under it.
+FILLED = """bench => [...bench.querySelectorAll('.plot .curve')]
+    .filter(line => getComputedStyle(line).fill !== 'none').map(line => line.getAttribute('class'))"""
+
+
 def chapter(page, base):
     for path in CHAPTERS:
         ready(page, base + path + '/')
         walk(page)
         for i, bench in enumerate(page.locator('.bench').all()):
             before = bench.locator('.results').inner_text()
-            for slider in bench.locator('input[type=range]').all():
-                slider.focus()
-                slider.press('ArrowRight')
-            page.wait_for_timeout(120)
+            # Some benches count events, and one notch may leave the count as it was: a few notches must change it.
+            for _ in range(8):
+                for slider in bench.locator('input[type=range]').all():
+                    slider.focus()
+                    slider.press('ArrowRight')
+                page.wait_for_timeout(120)
+                if bench.locator('.results').inner_text() != before:
+                    break
             assert bench.locator('.results').inner_text() != before, i
             for tab in bench.locator('[role=tab]:visible').all():
                 tab.click()
                 page.wait_for_timeout(60)
                 assert bench.locator('.view').inner_text().strip(), i
+                assert not (found := bench.evaluate(FILLED)), (path, i, found)
             curve = bench.locator('.view .plot')
             expect(curve.first).to_be_visible(timeout=20000)
             bench.get_by_role('button', name='Dal primo passo').click()
@@ -208,7 +221,8 @@ def plain(base):
         for path in CHAPTERS:
             page.goto(base + path + '/')
             expect(page.locator('article .figure svg').first).to_be_visible()
-            assert page.locator('article .figure').count() >= 8
+            text = next(CONTENT.glob(f'*-{path}.md')).read_text(encoding='utf-8')
+            expect(page.locator('article .figure')).to_have_count(text.count('```figura '))
             for bench in page.locator('.bench').all():
                 expect(bench.locator('.results')).to_be_visible()
             expect(page.locator('.notice')).to_be_visible()

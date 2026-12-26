@@ -26,6 +26,12 @@ Un nome si dichiara prima di usarlo e una volta sola. Un parametro con estremi e
 
 **Specie.** `species(s, N, K)` descrive un gruppo di `s` specie con `N` caratteri e `K` legami interni. `race(A, B, C, d)` fa correre due gruppi per `d` generazioni, dove `C` caratteri di ciascuna altra specie pesano su ogni carattere. `fitness(R, 1)` e `fitness(R, 2)` danno l’adattamento medio dei due gruppi, `settled(R)` dice se la corsa si è fermata. Una corsa ha fino a 16 specie, 24 caratteri e 5.000 generazioni.
 
+**Omeostato.** `homeostat(n, c, g, h)` osserva per `h` ore `n` unità che si spingono a vicenda, ciascuna attraverso una quota `g` dei collegamenti possibili, con una forza estratta fra `-c` e `c`. `jumps(H)` conta i cambiamenti dei collegamenti, `calm(H)` dice se nell’ultimo terzo del tempo non ve ne sono stati. Le unità sono dodici al massimo, le ore 5.000.
+
+**Lampade.** `lamps(n, K, p, t)` segue per `t` rintocchi `n` lampade, ciascuna delle quali ne osserva `K` altre secondo una regola casuale che risponde «accesa» con probabilità `p`. `still(L)` è la quota di lampade che non cambiano nella seconda metà del tempo, `cycle(L)` la lunghezza del ciclo, o zero se non è stato ancora percorso, `touched(L)` la quota di lampade diverse alla fine se a metà del tempo se ne inverte una. Le lampade sono 400 al massimo, i rintocchi 1.000, le lampade osservate otto.
+
+**Pianeti.** `worlds(n, q, d, r)` segue per tre miliardi di anni `n` pianeti. Le retroazioni di ciascuno sono estratte a sorte con forza `q`, gli accidenti hanno grandezza `d`, e `r` è una regolazione comune che richiama la temperatura verso i venticinque gradi. Un pianeta che esce dall’intervallo fra −10 e 60 gradi è perduto. `lived(Z)` è la quota dei pianeti rimasti abitabili, `again(Z)` la quota di questi che riesce ancora quando la storia viene ripetuta con le stesse retroazioni e altri accidenti. I pianeti sono 300 al massimo.
+
 **Limiti.** 40.000 caratteri, 200 istruzioni, numeri fino a $10^{12}$, 10.000 stringhe per insieme, 400.000 candidati per una selezione. Il lavoro di un’esecuzione si misura in confronti fra stringhe e ne ammette 100 milioni; le altre operazioni hanno un costo proporzionato, scritto in `site/assets/system/budget.mjs`. Oltre, il programma si ferma con un messaggio.
 
 **Errori.** Ogni errore porta il numero della riga e, quando è possibile, un suggerimento.

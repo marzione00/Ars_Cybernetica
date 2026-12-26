@@ -92,6 +92,105 @@ Gli articoli in rete sono stati letti attraverso estratti; di Bak, Flyvbjerg e L
 
 Il calcolo delle versioni di una scheda, il modello della flotta e la formula dell’adattamento medio sono di questo libro. Il secondo è una forma nota dei modelli con due strategie che si inseguono.
 
+## Fonti consultate per il capitolo 1
+
+| Fonte | Che cosa se ne trae |
+|---|---|
+| [Maxwell, 1868](https://en.wikisource.org/wiki/On_Governors) | moderatori e regolatori, i quattro moti dopo un disturbo, l’equazione di terzo grado |
+| [Bennett, 1996](https://www.scribd.com/document/401665600/02-HistoryofAutoCtrl-pdf) | la lettera di Boulton del 28 maggio 1788, il disegno di novembre, il primo uso all’inizio del 1789 |
+| [Bissell](https://www.control.lth.se/fileadmin/control/Education/DoctorateProgram/HistoryOfControl/2016/Bissell_history_of_automatic_control.pdf) | le copie del 1793, Airy 1840, Siemens, Routh 1877, Hurwitz 1895, Minorsky 1922 |
+| [IEEE Control Systems Magazine, ottobre 2016](https://edisciplinas.usp.br/mod/resource/view.php?id=1214139) | la stima di circa 75.000 regolatori intorno al 1868 |
+| [Yi e altri, 2000](https://pmc.ncbi.nlm.nih.gov/articles/PMC18287) | il ritorno esatto dell’attività e la metilazione dei recettori come somma dello scarto |
+| [Documentazione di Kubernetes](https://www.kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale) | formula, intervallo di quindici secondi, tolleranza del 10%, attesa di cinque minuti |
+
+I testi in rete sono stati letti attraverso estratti. La stima dei 75.000 regolatori è ripetuta in molti lavori, dei quali non si è trovata la fonte primaria. La macchina dell’*Anfitrite* e i suoi numeri sono di questo libro, come il modello del batterio, che conserva soltanto l’anello descritto da Yi e colleghi. Che il gestore di Kubernetes somma gli scarti è una lettura nostra della sua formula.
+
+## Fonti consultate per il capitolo 2
+
+| Fonte | Che cosa se ne trae |
+|---|---|
+| [Homeostat, Wikipedia](https://en.wikipedia.org/wiki/Homeostat), con i riferimenti all’archivio di Ashby | la data del 16 marzo 1948, Barnwood House, i comandi della Royal Air Force, il suggerimento di Turing, il giudizio riferito da *Time* |
+| [British Library, 2016](https://britishlibrary.typepad.co.uk/science/2016/04/the-thinking-machine.html) | la biografia e i due libri |
+| [Ashby, *Design for a Brain*, capitolo 8, in un’esposizione in rete](https://strix.timkellogg.me/cybernetics/ashby-homeostat/) | quattro unità, venticinque posizioni, 390.625 combinazioni, numeri a caso di Fisher e Yates, le prove con i fili invertiti e con gli aghi legati |
+| [Voce sulla varietà](https://en.wikipedia.org/wiki/Variety_(cybernetics)) | il gioco fra disturbo e regolatore, la legge della varietà necessaria |
+| [May, 1972](https://www.mit.edu/~kardar/research/seminars/Populations/papers/May1972.pdf) e [Somorjai e Goswami, 1972](https://www.nature.com/articles/236466a0.pdf) | il risultato di Gardner e Ashby sulla quota critica dei collegamenti, con 4, 7 e 10 variabili |
+| [Metcalfe e Boggs, 1976](https://www.cs.cornell.edu/courses/cs414/2004fa/ethernet.pdf); [lezione sullo standard 802.3](https://sites.ecse.rpi.edu/~koushik/shivkuma-teaching/fall99/ccn_4mac/tsld015.htm) | l’attesa casuale dopo una collisione, il raddoppio fino a 1.024, i sedici tentativi |
+| Kauffman, pp. 209-211; Floreano e Mattiussi, § 3.13 | l’adattamento come cammino fra i valori dei parametri |
+
+I libri di Ashby non sono stati letti per intero. L’argomento delle mille parti è suo nella sostanza, mentre la formulazione con due alla millesima è nostra. L’omeostato dell’officina semplifica l’originale: gli scostamenti ritornano a zero in un’ora, ogni unità cambia l’intero gruppo dei propri collegamenti e l’orologio scatta ogni ora.
+
+## Fonti consultate per il capitolo 3
+
+| Fonte | Che cosa se ne trae |
+|---|---|
+| Kauffman, pp. 192-203 | le reti casuali, la lunghezza dei cicli con $K = N$ e con $K = 2$, il calcolo di Derrida e Pomeau, la parte immobile |
+| Kauffman, capitolo 2 e tabella 2.1 | l’altezza delle cime secondo $K$, i due limiti della selezione, i tipi di cellula e la radice quadrata del numero dei geni |
+| Nicolis e Prigogine, pp. 7-18 | le celle di Bénard: dimensione, numero di molecole, soglia ripetibile e verso imprevedibile |
+| [Kauffman, Peterson, Samuelsson e Troein, 2003](https://pmc.ncbi.nlm.nih.gov/articles/PMC299805) e [2004](https://pmc.ncbi.nlm.nih.gov/articles/PMC534611) | le regole canalizzanti nella raccolta di Harris e colleghi, la stabilità delle reti con regole annidate |
+| [Block, 1956](https://www.nature.com/articles/178650a0); [storia degli esperimenti di Bénard](https://arxiv.org/pdf/1712.07039) | la tensione superficiale come causa delle celle in uno strato sottile e scoperto |
+
+L’articolo di Kauffman del 1969 e quello di Samuelsson e Troein sono citati senza averne letto il testo completo; il contenuto del secondo è quello del titolo e del riassunto. Gli anni di studio di Kauffman e le schede perforate provengono dai suoi racconti autobiografici. Il calcolo della parte immobile, quello dei trentadue miliardi di anni e il banco della padella sono di questo libro.
+
+## Fonti consultate per il capitolo 9
+
+| Fonte | Che cosa se ne trae |
+|---|---|
+| Tyrrell, *On Gaia*, capitoli 1, 3, 9 e 10 | le definizioni di Lovelock, i cinque gradini di Kirchner, i tre indizi e il giudizio, i tempi di permanenza, l’argomento di Berner e Caldeira, l’effetto dell’osservatore |
+| [Tyrrell, 2020](https://eprints.soton.ac.uk/445510/3/Chance_played_a_role_in_determining_.pdf) | centomila pianeti, 100 ripetizioni, intervallo fra −10 e 60 °C, 8.710 riusciti almeno una volta, uno solo sempre, la prova su mille pianeti ripetuti |
+| [Lenton e altri, 2018](https://eprints.soton.ac.uk/422309); [Doolittle, 2014](https://doi.org/10.1007/s10539-013-9384-0) | la selezione sequenziale e quella per sola durata, dai riassunti |
+| [Lovelock, racconto registrato](https://www.webofstories.com/play/53330); [articolo del 1965](https://www.jameslovelock.org/?p=187) | il laboratorio, le misure del Pic du Midi, il nome proposto da Golding |
+| Jabr, introduzione e nota dell’autore | la fortuna dell’ipotesi e il senso largo di «vivente» |
+
+La composizione delle arie, la quantità attuale di metano e la sua permanenza appartengono alla letteratura corrente. La battuta di Douglas Adams è riferita da Kirchner a memoria, secondo una nota di Tyrrell. Il modello dell’officina è di questo libro. Ne sono nostre anche la relazione fra il ripetersi del successo e la varianza delle probabilità, che è elementare, e la misura del termostato apparente.
+
+## Fonti consultate per il capitolo 10
+
+| Fonte | Che cosa se ne trae |
+|---|---|
+| [Watson e Lovelock, 1983](https://www.jameslovelock.org/?p=122) | equazioni e costanti: 917 W/m², colori 0,75, 0,5 e 0,25, crescita nulla a 5 e a 40 °C, perdita 0,3, venti gradi fra i due estremi del colore |
+| Tyrrell, *On Gaia*, capitolo 2 | che cosa il modello dimostra, la condizione sull’effetto locale, la differenza fra il colore e i gas |
+| [Robertson e Robinson, 1998](https://researchportal.murdoch.edu.au/esploro/outputs/journalArticle/Darwinian-Daisyworld/991005540519607891); [Lenton e Lovelock, 2000](https://scilit.com/publications/4e9ccd2040bf1e838a2df7442368aa0c) | l’adattamento che toglie la regolazione, i vincoli che la restituiscono, dai riassunti |
+
+I pochi semi che giungono sempre sono una nostra aggiunta, che evita la scomparsa definitiva di una varietà e fa le veci dell’area minima di Watson e Lovelock. I valori con il ventilatore, con l’effetto rovesciato e con i fiori grigi sono calcolati qui.
+
+## Fonti consultate per il capitolo 11
+
+| Fonte | Che cosa se ne trae |
+|---|---|
+| [Berner, 2012](https://comptes-rendus.academie-sciences.fr/geoscience/articles/10.1016/j.crte.2012.08.001/); [Galvez e Gaillardet, 2012](https://comptes-rendus.academie-sciences.fr/geoscience/articles/10.1016/j.crte.2012.10.006/) | il lavoro di Ebelmen del 1845 e il suo oblio |
+| [Walker, Hays e Kasting, 1981](https://sseh.uchicago.edu/doc/Walker_et_al-1981-Journal_of_Geophysical_Research-_Solid_Earth_(1978-2012).pdf), con la formula riportata in [un lavoro recente](https://arxiv.org/pdf/2604.16846) | l’anello fra temperatura e rocce, l’esponente 0,3 e i 13,7 gradi, il giudizio degli autori su una stabilizzazione parziale |
+| [Schwartzman e Volk, 1989](https://www.nature.com/articles/340457a0.pdf), con i valori riferiti dal [Christian Science Monitor](https://www.csmonitor.com:443/1989/1003/dcow3.html) | 15, 30 e 45 gradi per fattori di 10, 100 e 1.000 |
+| [Quinn e Bates, 2011](https://ui.adsabs.harvard.edu/abs/2011Natur.480...51Q) | gli esiti delle misure sull’ipotesi CLAW |
+| Tyrrell, *On Gaia*, capitoli 6, 7 e 9 | la proporzione di Redfield, i microbi che fissano l’azoto, le foreste, i limiti del termostato delle rocce |
+| Jabr, capitoli 4 e 8 | il plancton, il dimetilsolfuro, le radici e le rocce |
+
+La luce del Sole nel passato segue la formula di Gough del 1981. Tre gradi per raddoppio è il valore centrale della letteratura corrente. Il calcolo dello scarto residuo, il confronto con un regolatore integrale, il termostato con due posizioni e il modello del plancton sono di questo libro. I tempi della figura sugli anelli sono ordini di grandezza.
+
+## Fonti consultate per il capitolo 12
+
+| Fonte | Che cosa se ne trae |
+|---|---|
+| Nicolis e Prigogine, pp. 261-267 | l’equazione 6.7, i tre stati, il potenziale, l’effetto delle fluttuazioni e del ritmo dell’orbita |
+| Tyrrell, *On Gaia*, capitolo 8 | i massi caduti dai ghiacci, il magnetismo, la sopravvivenza delle alghe, il balzo da circa −15 a +40 gradi |
+| [Rassegna di Hoffman](https://www.eoas.ubc.ca/~mjelline/212_website/resources/Required-Reading/Hoffman_panglacialstatereview.pdf); [Hoffman e altri, 1998](https://dschrag.scholars.harvard.edu/file_url/279) | Budyko e la «Terra bianca», Walker, Hays e Kasting nel 1981, un bar in venti milioni di anni, 350 volte la quantità attuale |
+| [Yang e altri, 2012](https://www.atmosp.physics.utoronto.ca/%7epeltier/pubs_recent/Yang,%20J.,%20et%20al.,%20The%20initiation%20of%20soft%20snowball%20and%20hard%20snowball%20climates%20in%20CCSM3_part1,%20J.%20Climate%2025,%202711-2736,%202012.pdf); [Pierrehumbert, 2005](https://courses.seas.harvard.edu/climate/seminars/pdfs/pierrehumbert_05.pdf) | la soglia del 10-10,5% in un modello completo; la difficoltà di uscire dal ghiaccio |
+| [Benzi, 2010](https://npg.copernicus.org/articles/17/431/2010/npg-17-431-2010.pdf); [Hänggi e altri](https://www.physik.uni-augsburg.de/theo1/hanggi/Papers/551.pdf) | la notte del febbraio 1980, il lavoro parallelo di Catherine Nicolis, il giudizio successivo sui dati |
+| [Dakos e altri, 2008](https://pmc.ncbi.nlm.nih.gov/articles/PMC2567225) | il rallentamento prima di otto mutamenti bruschi |
+
+Il passaggio del ghiaccio è descritto con una curva logistica, scelta qui. L’incontro fra il ghiaccio e le rocce riduce a due grandezze un meccanismo noto in letteratura; i suoi tempi sono indicativi. Nel banco sul ritmo il disordine è una somma di tre onde, perché nel linguaggio una quantità casuale non può dipendere dal tempo; la figura sull’accordo usa invece un disordine casuale.
+
+## Fonti consultate per il capitolo 13
+
+| Fonte | Che cosa se ne trae |
+|---|---|
+| Edelman, *Darwinismo neurale*, prefazione e capitolo 1 | le tre condizioni di un sistema selettivo |
+| Nicolis e Prigogine, p. 196 | la complessità fra due modi di perderla, lo stato «omeostatico» paragonato a un fossile |
+| [Saggio di Wallace, trascritto da Smith](https://people.wku.edu/charles.smith/wallace/S043.htm); [nota sullo stesso passo](https://people.wku.edu/charles.smith/essays/ARWNotes18%20Balance.pdf) | il paragone fra la selezione naturale e il regolatore centrifugo, pp. 61-62 |
+| [Conant e Ashby, 1970](https://doi.org/10.1080/00207727008920220); [Virgo e altri, 2025](https://arxiv.org/pdf/2508.06326) | il teorema del buon regolatore e i limiti delle sue ipotesi |
+| [Ray, Tierra](https://faculty.cc.gatech.edu/~turk/bio_sim/articles/tierra_thomas_ray.pdf); [Levy, 1992](https://wiki.eecs.yorku.ca/course_archive/2009-10/W/4461/_media/levy92.pdf); [Kelly, *Out of Control*, cap. 15](https://kk.org/outofcontrol/ch15-a.html) | il programma di ottanta istruzioni, i parassiti di quarantacinque, il calcolatore immaginario |
+
+I tentativi della figura sui costi, il confronto fra le condizioni e il rischio dei pianeti secondo l’età sono calcoli originali del sito, ripetuti in piccolo dalle prove. I tre regolatori sottoposti allo stesso disturbo sono modelli scelti qui per mostrare tre specie di limite. La griglia dei dieci regolatori estende i criteri di Edelman a casi che egli non tratta.
+
 ## Risultati rifatti
 
 | Risultato pubblicato | Valore nella fonte | Valore ottenuto qui |
@@ -105,6 +204,14 @@ Il calcolo delle versioni di una scheda, il modello della flotta e la formula de
 | LISYS, 4 giorni di prova e 14 di vita: quota di immaturi | 23% ± 1 | 22,2% in teoria; 22,3% con rilevatori che non riconoscono nulla |
 | Equazione 6.5, soglia superiore con $\theta = 0{,}1$ | 3,025 | 3,026 |
 | Axelsson, allarmi fondati con un errore su centomila | 66% | 67% |
+| Derrida e Pomeau, differenza finale con $K = 3$, 4, 5 | 0,382, 0,456, 0,481 | 0,379, 0,458, 0,481, da 400 reti di 400 lampade |
+| Kauffman, tabella 2.1: altezza delle cime, $N = 96$, $K = 0$, 2, 4, 8, 16 | 0,66, 0,71, 0,70, 0,68, 0,66 | 0,67, 0,71, 0,71, 0,69, 0,66 con $N = 24$ |
+| Tyrrell, 2020: pianeti riusciti una volta che riescono anche la seconda | 39% | 40%, con un modello più semplice |
+| Watson e Lovelock, temperature delle due varietà e intervallo di luce | 17,5 e 27,5 °C; da circa 0,7 a circa 1,6 | 17,5 e 27,5 °C; da 0,71 a 1,55 |
+| Schwartzman e Volk, raffreddamento dovuto alla vita per fattori di 10, 100, 1.000 | 15, 30, 45 gradi | 16, 32, 49 gradi, dalla formula del capitolo 11 |
+| Nicolis e Prigogine, equazione 6.7: stati stazionari | tre, dei quali due stabili | tre, a −40, −8 e 15 °C |
+| Yang e altri, riduzione della luce che conduce al gelo | 10-10,5% | 10,9% |
+| Hoffman e altri, anidride carbonica necessaria per uscirne | circa 350 volte | circa 190 volte |
 | Kauffman, figura 6.4: coppie ferme su 200, $C = 1$, $K = 2$, 8, 16 | 67, 129, 172 | 53, 116, 166, da 1.000 coppie |
 | La stessa, $C = 8$, $K = 8$ e 16; $C = 20$, $K = 16$ | 6, 85, 12 | 6, 74, 13 |
 | La stessa, adattamento di chi corre, $C = 8$, $K = 2$, 8, 16 | 0,582; 0,613; 0,620 | 0,561; 0,594; 0,603 |

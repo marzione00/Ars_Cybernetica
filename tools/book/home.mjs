@@ -2,6 +2,7 @@
 import { EN, both } from '../../site/assets/common/i18n.mjs';
 import { CHAPTERS, PARTS } from '../../site/assets/book/chapters.mjs';
 import { drawn } from '../../site/assets/figures/index.mjs';
+import { manuscript } from './chapter.mjs';
 import { NAME, SUBTITLE, escape, labLink, page, place } from './frame.mjs';
 
 const ROMAN = ['I', 'II', 'III', 'IV'];
@@ -9,7 +10,11 @@ export async function homePage() {
   const where = place('index.html', 'index.html');
   const stand = (symbol, size) =>
     `<span class="stand"><svg class="symbol" width="${size}" height="${size}" aria-hidden="true"><use href="${where.root}assets/images/symbols.svg#${symbol}"/></svg></span>`;
-  const cover = (await drawn('anfitrite')).scene.frame().toString();
+  const covers = new Map();
+  for (const chapter of CHAPTERS.filter(({ ready }) => ready)) {
+    const { scene } = await drawn(manuscript(chapter).copertina);
+    covers.set(chapter.number, scene.frame().toString());
+  }
   const card = ({ number, path, symbol, title, use, about, ready }) => {
     const name = escape(title.join(' '));
     return `        <li class="${ready ? 'ready' : 'later'}">
@@ -19,7 +24,7 @@ export async function homePage() {
             <h3>${ready ? `<a href="${where.home}${path}/">${name}</a>` : name}</h3>
             <p class="use">${escape(use)}</p>
             <p>${escape(about)}</p>
-          </div>${ready ? `\n          <div class="cover">${cover}</div>` : ''}
+          </div>${ready ? `\n          <div class="cover">${covers.get(number)}</div>` : ''}
         </li>`;
   };
   const main = `  <main class="page" id="testo">
@@ -28,12 +33,7 @@ export async function homePage() {
         <h1>Ars <em>Cybernetica</em></h1>
         <p class="ask">${SUBTITLE}</p>
         <p class="motto" lang="la">sine gubernatore</p>
-        <p class="tools">${CHAPTERS.filter(one => one.ready)
-          .map(
-            ({ number, path, title }) =>
-              `<a class="button primary" href="${where.home}${path}/">${both('Leggi il capitolo', 'Read chapter')} ${number} · ${escape(title.join(' '))}</a>`,
-          )
-          .join(' ')}</p>
+        <p class="tools"><a class="button primary" href="${where.home}${CHAPTERS[0].path}/">${both('Comincia dal capitolo 1', 'Begin with chapter 1')}</a> <a class="button" href="${labLink(where)}">${both('Apri l’officina', 'Open the workshop')}</a></p>
       </div>
       <p class="lead">${both(
         'Un libro online sui sistemi che si regolano, con un’officina per costruirli. La prima parte tratta delle macchine che correggono un errore, la seconda dei sistemi immunitari e dei virus informatici, la terza della biosfera e della teoria di Gaia. Il filo che le unisce è una domanda antica, chi governi quando il posto del timoniere è vuoto. I calcoli si svolgono nel browser, senza registrazione né installazioni.',

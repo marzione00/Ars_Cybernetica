@@ -2,7 +2,19 @@
 import { it } from '../common/i18n.mjs';
 import { number, percent, whole } from '../common/numbers.mjs';
 import { degree } from '../system/network.mjs';
-import { Network, Office, Outbreak, Race, Species, Strings, Traffic, Watch } from '../system/values.mjs';
+import {
+  Lamps,
+  Network,
+  Office,
+  Outbreak,
+  Race,
+  Search,
+  Species,
+  Strings,
+  Traffic,
+  Watch,
+  Worlds,
+} from '../system/values.mjs';
 import { figure } from './results.mjs';
 
 function setOf(name, { items, length, tries, asked }) {
@@ -56,6 +68,16 @@ function raceOf(name, { amount, generations, moves, stopped }) {
     ? told + it` Alla fine è ancora in corso.`
     : told + it` Si è fermata alla generazione ${whole(stopped)}.`;
 }
+const searchOf = (name, { amount, hours, jumps }) =>
+  it`${name} è il corso di un omeostato di ${whole(amount)} unità per ${whole(hours)} ore: i collegamenti sono stati cambiati ${whole(jumps.length)} volte.`;
+function lampsOf(name, { amount, rows, cycle, entered }) {
+  const told = it`${name} è il corso di ${whole(amount)} lampade per ${whole(rows.length - 1)} rintocchi.`;
+  return cycle === null
+    ? told + it` La figura non si è ancora ripetuta.`
+    : told + it` Dal rintocco ${whole(entered)} la figura si ripete ogni ${whole(cycle)}.`;
+}
+const worldsOf = (name, { amount, lived }) =>
+  it`${name} è la storia di ${whole(amount)} pianeti per tre miliardi di anni: ne sono rimasti abitabili ${whole(lived.filter(Boolean).length)}.`;
 const TOLD = [
   [Strings, setOf],
   [Network, networkOf],
@@ -65,6 +87,9 @@ const TOLD = [
   [Watch, watchOf],
   [Species, speciesOf],
   [Race, raceOf],
+  [Search, searchOf],
+  [Lamps, lampsOf],
+  [Worlds, worldsOf],
 ];
 /** What an instruction has put under a name. */
 function made(name, value) {

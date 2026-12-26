@@ -6,6 +6,9 @@ A sinistra si trovano gli esempi, gli esercizi e questa guida, al centro il prog
 - **Rete**: le macchine con i loro collegamenti e il corso di una scheda che passa dall’una all’altra. Il cursore del giorno lo ripercorre.
 - **Ufficio**: i rilevatori posto per posto, in prova, in servizio o conservati come memoria, con gli allarmi del giorno e il conto di ciascuno stato.
 - **Corsa**: l’adattamento di ciascuna specie, generazione per generazione. Una colonna più accesa indica una specie che è cambiata da poco, la linea tratteggiata il valore di una combinazione a caso.
+- **Unità**: gli scostamenti delle unità di un omeostato, con i limiti e i momenti in cui una di esse ha cambiato i propri collegamenti.
+- **Lampade**: una riga per ogni rintocco e una colonna per ogni lampada di una rete casuale, con le lampade che risultano diverse se una viene invertita.
+- **Pianeti**: la temperatura di ciascun pianeta con retroazioni casuali, finché è perduto oppure fino alla fine.
 - **Tempo**: l’andamento degli stati.
 - **Fasi**: la velocità in funzione del valore, quando lo stato è uno solo, con gli equilibri stabili e instabili. Con due stati la traiettoria e il campo delle direzioni.
 - **Anello**: il diagramma causale ricavato dalle equazioni, con il segno di ogni legame e degli anelli che si chiudono.

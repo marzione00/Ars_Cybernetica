@@ -16,7 +16,7 @@ WAITING = """async () => {
   for (let i = 0; i < 200; i++) {
     const release = await navigator.serviceWorker.getRegistration();
     if (release.waiting) return true;
-    // The browser may have looked for the release while its files were being written: such a one is refused.
+    // The browser may have looked for the release before it was there.
     if (i % 20 === 0 && !release.installing) await release.update().catch(() => {});
     await new Promise(yes => setTimeout(yes, 100));
   }
@@ -50,7 +50,16 @@ def main():
                 ('crediti.html', '.licence'),
             ):
                 page.goto(base + address)
-                expect(page.locator(selector).first).to_be_visible()
+                # A figure is prepared when it comes near the part of the page that is seen, and the benches above move it.
+                page.wait_for_function(
+                    """selector => {
+                      document.querySelector('[data-figure]')?.scrollIntoView();
+                      return document.querySelector(selector);
+                    }""",
+                    arg=selector,
+                    polling=200,
+                    timeout=20000,
+                )
             report(f'senza rete: {count} file conservati alla prima visita, ogni pagina si apre')
 
             context.set_offline(False)
@@ -67,14 +76,17 @@ def main():
             before = page.evaluate(NAMES)
             other = watched(context, base)
             other.goto(base)
-            subprocess.run(['node', 'tools/version.mjs', '99.0.0'], cwd=copy, check=True, capture_output=True)
-            subprocess.run(['node', 'tools/pages.mjs'], cwd=copy, check=True, capture_output=True)
-            subprocess.run(
+            # The new release is prepared elsewhere and takes its place all at once, as on GitHub Pages.
+            following = Path(temp) / 'seguente'
+            shutil.copytree(copy, following)
+            for command in (
+                ['node', 'tools/version.mjs', '99.0.0'],
+                ['node', 'tools/pages.mjs'],
                 [sys.executable, 'tools/verify_release.py', '--refresh'],
-                cwd=copy,
-                check=True,
-                capture_output=True,
-            )
+            ):
+                subprocess.run(command, cwd=following, check=True, capture_output=True)
+            (copy / 'site').rename(Path(temp) / 'precedente')
+            (following / 'site').rename(copy / 'site')
             page.evaluate(WAITING)
             page.reload()
             page.wait_for_selector('html[data-ready=true]')

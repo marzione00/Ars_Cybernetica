@@ -1,0 +1,403 @@
+---
+sottotitolo: Chronicles of the Amphitrite · The line left blank
+apertura: The captain opened the crew roll at the line of the helmsman, dipped his pen and realised that he did not know what to write. During the crossing he had found many things that governed themselves, and none of them was the one he was looking for.
+copertina: ruolo
+---
+
+## A letter from Ternate {#ternate}
+
+In February 1858 Alfred Russel Wallace was at Ternate, a small volcanic island of the Moluccas, writing an essay that he would send to Charles Darwin. He wished to explain why animals with a conspicuous defect and nothing to make up for it are never met with in nature. To be understood by his English readers he chose an object that all of them had seen. The action of the principle that he was proposing, he wrote, was exactly like that of the centrifugal governor of the steam engine, which corrects irregularities almost before they appear. No imbalance, in the animal kingdom, can reach a considerable size, because it would make itself felt at the very first step by rendering existence difficult.
+
+The essay was read in London on the first of July, together with some pages by Darwin. It is the first text in which natural selection is presented to the public, and it contains a comparison between a machine built by an engineer and a process that has had no builder. The comparison is a happy one. It also has a defect, which is the concern of this chapter. Two things that behave in the same way may exist for different reasons, and the reasons decide what will happen when conditions change.
+
+The twelve preceding chapters have examined regulators of every kind, one at a time. They can now be set out on the same table.
+
+## Three names for one line {#riga}
+
+The captain sent for the mechanic, the doctor and the clerk, and showed them the line. Within two days the coast would appear. At every arrival the crew roll was handed to the harbour pilot, and an empty line would have called for an explanation.
+
+The mechanic proposed to write there the name of the shipyard. The speed had stayed at sixteen knots because someone had calculated the weight of two balls, and whoever designs a machine governs it even from afar. The doctor objected that no shipyard had foreseen the card of the third greenhouse. The office had discovered it because it possessed a hundred detectors taken at random, and because the useful ones had been kept. She proposed to write that the ship was governed by her own trials. The clerk recalled the lamps. Nobody had designed them and nobody had tried them, and they had stopped on the fourth night.
+
+The captain observed that each of them was right about a part of the ship. He asked how one could know, in front of something that governs itself, to which of the three cases it belonged.
+
+## Three identical lines {#tracciati}
+
+The first answer is discouraging. As long as things go well one cannot know.
+
+```figura nome=tracciati
+The deviation of three regulators under the same disturbance: a valve with a stop, a body that tires, a chemical reaction.
+```
+
+```banco nome=tre_regolatori titolo="The same disturbance for three regulators" vista=time
+// A machine, an organism and a chemical reaction under the same steady disturbance.
+
+// The disturbance. The ordinary one is 0.3.
+param "disturbance" d = 0.3 in -2..3;
+// The deviation of the machine.
+state x = 0;
+// The deviation of the organism.
+state y = 0;
+// The strength of the organism: one when it is rested.
+state w = 1;
+// The deviation of the chemical reaction.
+state z = 0;
+// The valve answers in proportion, as far as its stop.
+x' = d - max(-1.5, min(1.5, x));
+// The body answers according to its strength.
+y' = d - w * y;
+// Strength is restored slowly, and a large deviation consumes it quickly.
+w' = 0.05 * (1 - w) - 0.004 * min(abs(y), 5) ^ 4 * w;
+// The reaction grows faster and faster with the deviation, and cannot fall below zero.
+z' = d - (exp(z) - 1);
+// The time of the observation.
+run 24;
+// The deviations at the end.
+show "deviation of the machine" x;
+show "deviation of the organism" y;
+show "deviation of the rocks" z;
+```
+
+With the ordinary disturbance the three deviations at the end are 0.30, 0.30 and 0.26. An observer with a thousand days of quiet measurements would have a thousand confirmations of the same thing. When the disturbance is raised to 2 the machine reaches its stop and from that moment offers no further resistance. The organism holds for a time that depends on its reserves, and then yields faster than the machine. The chemical reaction has no stop and contains the deviation. With a disturbance of −1.2 the parts are reversed, because a rock can consume less gas than usual, and cannot consume less than nothing.
+
+The limits tell the origin. The stop of the valve is where a builder judged that no storm would arrive. The reserves of a body are enough for the difficulties that its ancestors overcame most often. The limits of the reaction are where the laws of chemistry place them, and those laws were not written to protect anyone. To know a regulator one must therefore question its failures, or its history.
+
+## What a regulator costs {#fatica}
+
+History can be measured in attempts. Chapter 2 considered apparatuses like Ashby’s, formed of units connected to one another with strengths taken at random, and found that most of them are unstable. Let us suppose that a stable one is needed. A designer who knows the theory builds it at the first attempt. Whoever does not know it has three other possibilities.
+
+```figura nome=fatica
+The attempts needed to obtain a stable apparatus, according to the number of units. The vertical axis proceeds by powers of ten.
+```
+
+The first is to try at random, and its cost grows faster and faster. The second is to try at random *starting from what has worked best*. Up to eight units the advantage does not exist, and copies even cost more. With eleven units the ratio is nineteen to one in favour of the copies, and with twelve it exceeds eighty. It is the difference between selection and luck, and to see it the problem must be difficult enough. The third possibility requires no search. If each unit is connected to few others stability is the ordinary case, and it is enough not to go out of one’s way to avoid it.
+
+These are the three origins that were being discussed on board. Design spends knowledge. Selection spends attempts, and spends few of them because it keeps the result of the earlier ones. Spontaneous order spends nothing, and nothing precise can be asked of it either.
+
+## The three conditions {#condizioni}
+
+The word selection is used broadly, and for the case of the biosphere precision is necessary. Gerald Edelman had received the Nobel Prize in 1972 for the structure of antibodies, and devoted the following years to asking what the immune response, the evolution of species and, according to his hypothesis, the brain had in common. He drew three conditions from it. There must be a source of variety that does not depend on what will be encountered. There must be a repeated encounter with an independent environment. There must finally be a way of multiplying, by preference, the variants that have done best in the encounter.
+
+One can take away one condition at a time and observe what remains.
+
+```figura nome=condizioni
+Four hundred detectors of sixteen positions in front of a card, which is replaced halfway through the experiment. Average of a hundred trials.
+```
+
+```banco nome=condizioni titolo="Taking away one condition at a time" vista=time
+// How many detectors are suited to a card, when variety, encounter and copies are at work.
+
+// The errors of copying: nearly all of them spoil, one in a hundred makes suitable a detector that was not.
+param "variety" v = 0.01 in 0..0.1;
+// How much the encounter with the card lengthens the life of the suitable detectors; zero means not at all.
+param "effect of the encounter" c = 0.8 in 0..0.95;
+// The part of the vacant places that goes to copies; the rest goes to new detectors, taken at random.
+param "part of the copies" m = 1 in 0..1;
+// The share of the suitable detectors, which are absent at the beginning.
+state x = 0;
+// The places that fall vacant at every round.
+let F = 0.1 * (1 - c) * x + 0.1 * (1 - x);
+// The part of these places that falls to suitable detectors.
+let A = m * (x * (1 - v) + 0.01 * v * (1 - x)) + (1 - m) * 0.01;
+// Those who arrive less those who leave.
+x' = F * A - 0.1 * (1 - c) * x;
+// Three hundred rounds.
+run 300;
+// The share at the end.
+show "suitable detectors, in per cent" 100 * x;
+```
+
+In the program each of the three sliders can be brought to zero. Without variety a suitable detector would never appear. Without any effect of the encounter the share remains tiny. Without copies the share rises to about five per cent and stops, although the suitable detectors live five times longer than the others.
+
+The last case deserves attention, because it is that of chapter 9. What lasts longer becomes more frequent, and when it disappears it takes with it what made it lasting. The next one begins again from the start. Duration selects, and does not accumulate.
+
+```calcolo titolo="The ceiling of those who leave no copies"
+In the figure a detector with $k$ correct positions lives on average for a time proportional to $2^{k/2}$. When the vacant places go to detectors taken at random, the share of those with $k$ correct positions is proportional to the frequency with which they arrive multiplied by the length of their life,
+
+$$p_k \propto \binom{16}{k} \left( \sqrt{2} \right)^k$$
+
+It is the distribution of sixteen loaded coins, each of which gives heads with probability $\frac{\sqrt{2}}{1 + \sqrt{2}} \approx 0.586$. The average is $16 \cdot 0.586 \approx 9.4$, the value at which the line stops. Prolonging the experiment is of no use. With copies the ceiling does not exist, and the climb continues as long as the errors of copying allow it.
+```
+
+## The defences and the intruders {#difese}
+
+With the three conditions one can read again the story that occupies the second part of the book, that of the cards and of the health office. Each row of the table that follows is the summary of a chapter.
+
+```figura nome=griglia
+Ten regulators and the three conditions. A yellow box indicates that the condition is satisfied because someone takes charge of it.
+```
+
+The list of signatures is a design. An analyst studies the captured virus, writes the stretch that recognises it and distributes it. The only part that takes place by itself is the comparison with the files. The detectors taken at random possess variety and encounter, and when a useful one dies no trace of it remains. The office with memory adds the copies, and asks a person to confirm that the card discovered was really harmful. The lymphocytes ask nothing of anyone. When programmers gave their own systems the name of immune systems, the name described an intention, and as the yellow boxes turn blue the intention is realised. Each step has a price. Chapter 7 showed what a defence can do when it multiplies its own responses by itself and mistakes its target.
+
+The computer virus occupies a symmetrical row. It multiplies without help and meets an environment that eliminates it or spares it. It lacks variety. An ordinary program in which one instruction is changed at random almost always ceases to work, and as far as is known no virus has become something new thanks to its own errors of copying. The variants that pursue one another in chapter 8 were written by someone. The race between attack and defence is a coevolution in which, on both sides, one box is occupied by a person.
+
+What would happen if all three conditions were satisfied has been known since 1990. Tom Ray, a biologist who had studied the forests of Costa Rica, wrote a program of eighty instructions able only to copy itself, and placed it in an imaginary computer, simulated inside a real one, whose language tolerated errors. He had chosen that enclosure on the advice of other scholars, who feared an escape. He let some copies turn out wrong. Within a few hours programs of forty-five instructions appeared, which did not know how to copy themselves and used for this purpose the instructions of their neighbours. They were parasites, and nobody had written them. Later there appeared programs that resisted the parasites. Ray called that world Tierra, which in Spanish means Earth, and the real Earth is the subject that remains.
+
+## What nobody has sought {#ordine}
+
+The third origin is the hardest to see, because it leaves neither a drawing nor a genealogy. The lamps of chapter 3 stopped because of a property of networks with few connections. The cells of the pan were born of a flow of heat, and disappeared when the cook put out the fire. No interest contributes to the thermostat of the rocks in chapter 11. Calcium dissolves faster when it is warm, and the climate is held back as a result.
+
+Stuart Kauffman has long maintained that order of this type is the raw material of selection, which works better on systems that are already ordered to begin with. Nicolis and Prigogine add an observation that closely concerns our subject. They describe complexity as a balance between what innovates and what holds back, and place on its two sides two ways of losing it. On one side there is a system in which each element acts on its own account. On the other there is a uniform state, which crushes every fluctuation, and which they compare to a fossil. They call it, in quotation marks, homeostatic.
+
+The word is the same with which Lovelock described the health of the Earth. In the first case it indicates what is left when the life of a system is over, in the second what preserves it. The disagreement dissolves if one asks *what* is kept constant. An animal holds the temperature of its blood still in order to be able to move in every season. If it held every quantity still it would be a statue. Of a regulator it is therefore worth knowing three things: which quantity it holds, which ones it lets vary in order to succeed, and to whose advantage.
+
+## The biosphere before the three origins {#biosfera}
+
+| Question | The machine | The organism | The biosphere |
+| --- | --- | --- | --- |
+| Where the rule comes from | From a design | From a long selection | From many origins, one loop at a time |
+| Where it is kept | In a drawing | In the genes | Nowhere |
+| What it maintains | A value chosen by others | What made it possible to leave descendants | Some quantities, none of which is a purpose |
+| Which disturbances it knows | Those foreseen | Those met by the ancestors | Those slow enough |
+| What follows a failure | A repair | A death, and others continue | Another arrangement, with other inhabitants |
+| How it improves | When someone corrects the drawing | From generation to generation | It does not improve, and it may last |
+
+The last column sums up the third part of the book. The biosphere contains regulators produced by selection, such as the microbes that bring the nitrogen of the sea back into proportion with phosphorus, and each of them acts for itself. It contains regulators that nobody has selected, such as the rocks. It may have been favoured by duration, because the unstable arrangements have disappeared and no observer could have witnessed them. As a whole it has no descendants, and none of its properties can have been refined for the good of the whole.
+
+One can thus answer the question of the title of this part. The Earth is governed in many places and in many ways, and it is not governed as a single thing. The statement is weaker than Lovelock’s and stronger than the one according to which life is a passenger. It also has the advantage that it can be refuted. It would be refuted by the discovery of a loop that runs through many species, that costs each of them something, that benefits the whole alone, and that has been maintained without any way of excluding those who do not contribute.
+
+## What we ought to see {#eta}
+
+A single planet does not allow luck to be told from stability. Chapter 9 showed it by beginning again a hundred times the history of each planet, and no astronomer can do that. If many planets of different ages could be observed, however, a measurement would be possible.
+
+```figura nome=eta
+The part of the planets still habitable that is lost in three hundred million years, according to age. A hundred thousand planets calculated for each hypothesis.
+```
+
+The two populations are chosen so that after three thousand million years the same part of them is left, seven in a hundred. If only luck counts, the risk of an elderly planet is equal to that of a young one. If some planets possess better loops than others the risk diminishes with age, because the worst have already disappeared. It is selection by duration alone made visible. Demographers know this effect, and know that it can deceive. The risk of each planet has remained what it was. The list of those present has changed.
+
+```banco nome=censimento titolo="How many planets are needed" vista=curve
+// Two censuses of habitable planets, and how far their difference exceeds the error of sampling.
+
+// The habitable planets observed at each age.
+param "planets observed at each age" n = 100 in 20..1000;
+// The part that remains habitable between the first and the second thousand million years.
+param "survivors of the second thousand million years" p = 0.48 in 0.1..0.9;
+// The part that remains habitable between the second and the third.
+param "survivors of the third thousand million years" q = 0.61 in 0.1..0.9;
+// The error of the difference between two shares.
+let e = sqrt((p * (1 - p) + q * (1 - q)) / n);
+// Above two errors chance becomes an unlikely explanation, above three a very unlikely one.
+show "difference, measured in errors" (q - p) / e;
+```
+
+The values of the program are those of the second population. A hundred planets for each age are not sufficient, three hundred are. Today not even one is known for certain besides our own. Telescopes are only beginning to analyse the air of some planets of other stars, and the search for an improbable atmosphere, which Lovelock proposed in 1965, is part of their programmes. A measurement of the ages will require much more. If it succeeded, it would say that some planets are more stable than others. Whether the merit belongs to the rocks or to life would remain to be established, by comparing those that are inhabited with those that are not.
+
+## The pilot {#pilota}
+
+The coast appeared on the forty-second day. The harbour pilot came on board from a boat, asked for the crew roll and enquired who was at the helm. The captain told him the truth. The pilot reflected and answered that the thing was unusual, and that up to that point it did not seem to him worrying. The open sea forgives. The entrance of the harbour was forty metres wide, between two reefs, and no device on board had ever met it. He had two tugs made fast.
+
+```figura nome=pilota
+The angle of the ship from the route, for three ways of giving orders to the tugs.
+```
+
+```banco nome=pilota titolo="Two tugs and a heavy ship" vista=time
+// A pilot who makes the tugs pull according to the angle that he foresees.
+
+// How many minutes ahead the pilot looks.
+param "minutes ahead" a = 2 in 0..12;
+// In how many minutes the ship obeys: a laden ship takes longer.
+param "inertia of the ship, in minutes" M = 8 in 2..12;
+// The angle from the route, in degrees.
+state p = 20;
+// How much the angle changes in a minute.
+state r = 0;
+// The pull of the tugs.
+state f = 0;
+// The angle follows the turning.
+p' = r;
+// The turning follows the pull with the delay of the ship.
+r' = (f - r) / M;
+// The pull follows the orders with a delay of three minutes.
+f' = (-0.8 * (p + a * r) - f) / 3;
+// Half an hour.
+run 30;
+// The angle and the turning at the entrance of the harbour.
+show "angle at the entrance, in degrees" p;
+show "turning, in degrees a minute" r;
+```
+
+A pilot who looks only at the angle makes the ship oscillate more and more. He is the regulator of chapter 1 with an excessive delay. The harbour pilot asked two questions, how much the ship weighed and how much coal was left to her, and then gave orders that seemed wrong, making the tugs pull the opposite way while the bow was still far from the route.
+
+```calcolo titolo="Why eight minutes"
+Let $p$ be the angle, $r$ the turning and $f$ the pull. The ship obeys according to $r' = (f - r)/M$. The pilot considers the foreseen angle $q = p + a r$, which changes with speed
+
+$$q' = r + \frac{a}{M} (f - r)$$
+
+When $a = M$ the two terms in $r$ cancel out, and $q' = f$ remains. The quantity that the pilot has in mind obeys the pull without any inertia. The weight of the ship has not disappeared. It has been placed in the head of the pilot, with the right value, and from that moment it no longer disturbs the regulation. If the ship is more laden than he believes the terms do not cancel out, and the oscillation reappears.
+```
+
+In 1970 Roger Conant and W. Ross Ashby, the inventor of the homeostat, proved a theorem whose title is its own conclusion. Every good regulator of a system must be a model of that system. The hypotheses are more restrictive than the title suggests, since the proof concerns regulators that are at once the most effective and the simplest. The case of the pilot shows its meaning. The balls of the machine contain the model of their builder, the lymphocytes the one that their ancestors paid for with their lives. The biosphere contains no model of itself. It contains, for a short time now, beings able to make one.
+
+This circumstance has a consequence that the reader will already have drawn. Human beings are today modifying the climate much faster than the rocks can correct it, and none of the fast loops that we know was selected to do so in their place. The Earth has overcome worse. It did so with other inhabitants, and over times in which a civilisation finds no shelter. Whoever trusts that the planet will govern itself mistakes the duration of life for his own. The entrance of the harbour is narrow, and for that stretch someone is needed who knows the ship.
+
+## The line {#fine}
+
+The ship was moored at four in the afternoon. The nine hundred passengers went ashore knowing nothing of the cards, of the frost and of the helm, and some complained of the vegetables. The pilot returned the crew roll, and asked whether the line was to stay as it was.
+
+The captain had prepared his answer during the night. He wrote two words, which the pilot read aloud with some hesitation, *sine gubernatore*. In the column for remarks he added a reference to the registers, one for the machine, one for the tanks, one for the lamps, three for the office and three for the greenhouses. Below it he noted that the last two kilometres had been covered with a pilot.
+
+The clerk blotted the ink and pointed something out. Forty-two days of registers proved that the ship had arrived. None of the ships that had not arrived had ever handed in theirs.
+
+The captain asked him to write that down as well.
+
+## Exercises {#esercizi}
+
+### Exercise: A patient planet {#paziente}
+
+A planet passes from one arrangement to another. One in fifty is lasting and remains for a thousand million years, all the others last a million years each. Calculate how many arrangements follow one another on average before a lasting one is found, what part of the time the planet spends in lasting arrangements, and what changes in the second cycle compared with the first. Say in what respect the process differs from the selection of the lymphocytes.
+
+```suggerimento
+If each arrangement is lasting with probability $p$, the first lasting one comes on average after $1/p$ attempts, including the last.
+```
+
+```suggerimento
+In an average cycle there are forty-nine short arrangements and one lasting one.
+```
+
+```risposta
+Fifty arrangements are needed on average, that is, forty-nine failures that occupy forty-nine million years. The time spent in lasting arrangements is $1000/1049 \approx 95\%$. In the second cycle nothing changes, and the probability of success is still one in fifty, since no copy of the lasting arrangement has remained. A lymphocyte that recognises an invader leaves instead many descendants, which start from what it had reached. The planet is almost always in good condition, and has never become better at finding it.
+```
+
+### Exercise: Three censuses {#censimenti}
+
+In two regions of the galaxy many planets have formed, a thousand for each age considered. In the first there are still habitable 475 of those one thousand million years old, 187 of those of two, 73 of those of three. In the second the numbers are 248, 120 and 73. Calculate for each region the part of the planets that outlives the second thousand million years and the part that outlives the third. Say in which region the planets differ in stability, and whether one can conclude from it that life regulates them.
+
+```suggerimento
+Divide each number by the preceding one.
+```
+
+```suggerimento
+If all ran the same risk, the two ratios would be equal.
+```
+
+```risposta
+In the first region the ratios are $187/475 \approx 0.39$ and $73/187 \approx 0.39$. The risk is constant, and luck is enough to explain it. In the second they are $120/248 \approx 0.48$ and $73/120 \approx 0.61$. Those that have grown old run a smaller risk, a sign that the planets were different from the outset and that the less stable ones have disappeared. One cannot conclude from it that life regulates them. The difference might depend on the rocks, on the size or on the star. One would have to compare, in the same region, inhabited planets and planets without life.
+```
+
+### Exercise: Vacant places {#posti}
+
+In the program the places that fall vacant all go to new detectors, taken at random. Modify it so that they all go to copies of those present. The rest must remain unchanged.
+
+```inizio
+// An office in which the suitable detectors live long and leave no copies.
+
+// The share of the suitable detectors.
+state x = 0;
+// The places that fall vacant at every round: those that are suitable live five times longer.
+let F = 0.02 * x + 0.1 * (1 - x);
+// This line is to be corrected: the number is the part of the places that goes to copies.
+let m = 0;
+// The part of the places that falls to suitable detectors.
+let A = m * (0.99 * x + 0.0001 * (1 - x)) + (1 - m) * 0.01;
+// Those who arrive less those who leave.
+x' = F * A - 0.02 * x;
+// Three hundred rounds.
+run 300;
+// The share at the end.
+show "suitable detectors, in per cent" 100 * x;
+```
+
+```soluzione confronta=andamento
+// An office in which the suitable detectors live long and leave copies.
+
+// The share of the suitable detectors.
+state x = 0;
+// The places that fall vacant at every round: those that are suitable live five times longer.
+let F = 0.02 * x + 0.1 * (1 - x);
+// All the places go to copies.
+let m = 1;
+// The part of the places that falls to suitable detectors.
+let A = m * (0.99 * x + 0.0001 * (1 - x)) + (1 - m) * 0.01;
+// Those who arrive less those who leave.
+x' = F * A - 0.02 * x;
+// Three hundred rounds.
+run 300;
+// The share at the end.
+show "suitable detectors, in per cent" 100 * x;
+```
+
+```suggerimento
+The share must remain almost nil for about a hundred rounds, and then exceed ninety per cent.
+```
+
+```sbagliata
+state x = 0;
+let F = 0.02 * x + 0.1 * (1 - x);
+let m = 0.5;
+let A = m * (0.99 * x + 0.0001 * (1 - x)) + (1 - m) * 0.01;
+x' = F * A - 0.02 * x;
+run 300;
+show "suitable detectors, in per cent" 100 * x;
+```
+
+### Exercise: A ship heavier than expected {#carica}
+
+The pilot has prepared his orders for a light ship, which obeys in two minutes. This one takes eight. Correct how far ahead he looks at the angle, so that the ship does not oscillate. The rest must remain unchanged.
+
+```inizio
+// A pilot who believes the ship lighter than she is.
+
+// The angle from the route, in degrees.
+state p = 20;
+// How much the angle changes in a minute.
+state r = 0;
+// The pull of the tugs.
+state f = 0;
+// The angle follows the turning.
+p' = r;
+// The ship obeys in eight minutes.
+r' = (f - r) / 8;
+// This line is to be corrected: the number in front of r is how far ahead he looks, in minutes.
+f' = (-0.8 * (p + 2 * r) - f) / 3;
+// Half an hour.
+run 30;
+// The angle at the entrance of the harbour.
+show "angle at the entrance, in degrees" p;
+```
+
+```soluzione confronta=andamento
+// A pilot who knows the inertia of the ship.
+
+// The angle from the route, in degrees.
+state p = 20;
+// How much the angle changes in a minute.
+state r = 0;
+// The pull of the tugs.
+state f = 0;
+// The angle follows the turning.
+p' = r;
+// The ship obeys in eight minutes.
+r' = (f - r) / 8;
+// He looks ahead by as much as the inertia of the ship.
+f' = (-0.8 * (p + 8 * r) - f) / 3;
+// Half an hour.
+run 30;
+// The angle at the entrance of the harbour.
+show "angle at the entrance, in degrees" p;
+```
+
+```suggerimento
+The calculation in the chapter gives the value for which the inertia disappears from the forecast.
+```
+
+```sbagliata
+state p = 20;
+state r = 0;
+state f = 0;
+p' = r;
+r' = (f - r) / 8;
+f' = (-0.8 * (p + 4 * r) - f) / 3;
+run 30;
+show "angle at the entrance, in degrees" p;
+```
+
+## Further reading {#letture}
+
+- A. R. Wallace, *On the Tendency of Varieties to Depart Indefinitely from the Original Type*, “Journal of the Proceedings of the Linnean Society. Zoology” 3 (1858), pp. 53-62.
+- G. M. Edelman, *Neural Darwinism. The Theory of Neuronal Group Selection*, Basic Books, New York 1987, chapter 1. The three conditions of selective systems.
+- R. C. Conant, W. R. Ashby, *Every Good Regulator of a System Must Be a Model of that System*, “International Journal of Systems Science” 1 (1970), pp. 89-97.
+- T. S. Ray, *An Approach to the Synthesis of Life*, in *Artificial Life II*, edited by C. G. Langton and others, Addison-Wesley, Redwood City 1991, pp. 371-408.
+- S. A. Kauffman, *The Origins of Order. Self-Organization and Selection in Evolution*, Oxford University Press, New York 1993.
+- G. Nicolis, I. Prigogine, *Exploring Complexity. An Introduction*, W. H. Freeman, New York 1989, chapter 4.
+- T. M. Lenton and others, *Selection for Gaia across Multiple Scales*, “Trends in Ecology & Evolution” 33 (2018), pp. 633-645.
+- T. Tyrrell, *Chance Played a Role in Determining Whether Earth Stayed Habitable*, “Communications Earth & Environment” 1 (2020), 61.

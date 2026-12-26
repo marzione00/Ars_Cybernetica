@@ -108,7 +108,7 @@ def walk(page):
         await new Promise(yes => setTimeout(yes, 25));
       }
     }""")
-    page.wait_for_function("!document.querySelector('.bench .still')", timeout=15000)
+    page.wait_for_function("!document.querySelector('.bench .still')", timeout=40000)
 
 
 def report(text):

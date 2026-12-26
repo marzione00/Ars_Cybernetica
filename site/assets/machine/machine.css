@@ -559,56 +559,94 @@ svg.office {
   border: 3px solid var(--red);
 }
 
-/* A race of species. The two groups differ in shape too: full and hatched columns, full and dashed curves. */
-svg.race {
+/* Many quantities side by side. The two kinds differ in shape too: full and hatched columns, full and dashed curves. */
+svg.bars {
   display: block;
   width: 100%;
   height: auto;
   background: var(--field);
   border: 1px solid var(--line);
 }
-.race rect {
+.bars rect {
   stroke-width: 1.4;
   fill-opacity: 0.35;
 }
-.race .one {
+.bars .one {
   fill: var(--accent);
   stroke: var(--accent);
 }
-.race .two {
+.bars .two {
   fill: var(--second);
   stroke: var(--second);
   stroke-dasharray: 5 3;
 }
-.race .moved {
+.bars .moved {
   fill-opacity: 0.8;
 }
-.race .half {
+.bars .mark {
   stroke: var(--muted);
   stroke-dasharray: 3 4;
 }
-.race .note {
+.bars .note {
   font: 12px var(--mono);
   fill: var(--muted);
 }
-.plot.racing .curve {
-  fill: none;
+.plot.many .curve {
   stroke-width: 1.6;
 }
-.plot.racing .one {
-  stroke: var(--accent);
-}
-.plot.racing .two {
+.plot.many .event {
   stroke: var(--second);
-  stroke-dasharray: 7 3;
+  stroke-width: 1.2;
+  opacity: 0.6;
 }
-.plot.racing .halt {
-  stroke: var(--bright);
-  stroke-width: 1.6;
-}
-.legend .halt::before {
+.legend .event::before {
   width: 0;
   height: 14px;
   border-top: 0;
-  border-left: 3px solid var(--bright);
+  border-left: 3px solid var(--second);
+}
+
+/* The lamps of a network, stroke after stroke. */
+svg.lamps {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--field);
+  border: 1px solid var(--line);
+}
+.lamps .lit {
+  fill: var(--accent);
+}
+.lamps .other {
+  fill: var(--second);
+}
+.lamps .middle {
+  stroke: var(--second);
+  stroke-dasharray: 5 3;
+}
+.lamps .note {
+  font: 12px var(--mono);
+  fill: var(--muted);
+}
+.legend.lamps li::before {
+  width: 12px;
+  height: 12px;
+  border: 0;
+  background: var(--accent);
+}
+.legend.lamps .other::before {
+  background: var(--second);
+}
+
+/* Planets with random feedbacks: those that are lost stay in the background. */
+.plot.worlds .lost {
+  stroke: var(--muted);
+  stroke-width: 0.8;
+  opacity: 0.55;
+}
+.worlds .gone {
+  fill: var(--red);
+}
+.legend.worlds .lost::before {
+  border-top: 3px solid var(--muted);
 }

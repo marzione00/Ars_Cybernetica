@@ -7,8 +7,10 @@ import { smooth } from '../figures/engine/space.mjs';
 import { Strings } from '../system/values.mjs';
 import { run, summary } from '../system/run.mjs';
 import { curve } from './curve.mjs';
+import { isLamps, lamps } from './lamps.mjs';
 import { isNetwork, map } from './map.mjs';
 import { isService, office } from './office.mjs';
+import { isSearch, needles } from './needles.mjs';
 import { phase } from './phase.mjs';
 import { isRace, race } from './race.mjs';
 import { repertoire } from './repertoire.mjs';
@@ -18,12 +20,16 @@ import { START, stepsOf } from './steps.mjs';
 import { story } from './story.mjs';
 import { chain, sliders } from './strip.mjs';
 import { time } from './time.mjs';
+import { isWorlds, worlds } from './worlds.mjs';
 
 const VIEWS = {
   strings: { name: it`Stringhe`, draw: repertoire },
   map: { name: it`Rete`, draw: map },
   office: { name: it`Ufficio`, draw: office },
   race: { name: it`Corsa`, draw: race },
+  needles: { name: it`Unità`, draw: needles },
+  lamps: { name: it`Lampade`, draw: lamps },
+  worlds: { name: it`Pianeti`, draw: worlds },
   time: { name: it`Tempo`, draw: time },
   phase: { name: it`Fasi`, draw: phase },
   loop: { name: it`Anello`, draw: ring },
@@ -96,6 +102,9 @@ export class Machine {
       map: some(isNetwork),
       office: some(isService),
       race: some(isRace),
+      needles: some(isSearch),
+      lamps: some(isLamps),
+      worlds: some(isWorlds),
       time: moving,
       phase: moving,
       loop: moving,

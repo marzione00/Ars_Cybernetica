@@ -1,5 +1,77 @@
 # Cronologia
 
+## 0.13.0
+
+26 dicembre 2026. Capitolo 13, «Regolatori a confronto», in italiano e in inglese. Con esso il libro è completo.
+
+- Sei figure e la copertina, quattro banchi di prova, quattro esercizi.
+- Un confronto calcolato fra le tre origini della regolazione: i tentativi necessari per ottenere un apparato stabile a caso, per copie successive e con pochi collegamenti.
+- Le tre condizioni di Edelman tolte una per volta, e il soffitto di una selezione che agisce per sola durata.
+- La previsione che distinguerebbe la sorte dalla stabilità in un censimento di pianeti.
+- Pagina di ingresso: ogni capitolo mostra la propria copertina, e i pulsanti in testa sono due.
+- Corretta una regola di stile che riempiva l’area sotto le curve dei banchi; una prova nel browser la sorveglia.
+- Uso senza rete: in circa una visita su settanta un modulo si perdeva e figure e banchi restavano fermi. Il service worker risponde ora con i byte che ha verificato.
+
+
+## 0.12.0
+
+26 dicembre 2026. Capitolo 12, «Le soglie del clima», in italiano e in inglese. Con esso la terza parte è completa.
+
+- Nove figure e la copertina, cinque banchi di prova, quattro esercizi.
+- Il bilancio del calore con il ghiaccio, il suo incontro con il termostato delle rocce e la risonanza stocastica, scritti nel linguaggio dell’officina senza aggiunte.
+
+
+## 0.11.0
+
+26 dicembre 2026. Capitolo 11, «I cicli della Terra», in italiano e in inglese.
+
+- Nove figure e la copertina, quattro banchi di prova, quattro esercizi.
+- Il termostato delle rocce, l’anello delle nuvole e il ciclo dell’azoto marino, scritti nel linguaggio dell’officina senza aggiunte.
+
+
+## 0.10.0
+
+26 dicembre 2026. Capitolo 10, «Il mondo delle margherite», in italiano e in inglese.
+
+- Sette figure e la copertina, quattro banchi di prova, quattro esercizi.
+- Il modello di Watson e Lovelock è scritto per intero nel linguaggio dell’officina, che non ha richiesto alcuna aggiunta.
+- Una prova delle figure controlla che nel primo momento ogni parola sia leggibile oppure nascosta.
+
+
+## 0.9.0
+
+26 dicembre 2026. Capitolo 9, «Le definizioni di Gaia», in italiano e in inglese. Con esso comincia la terza parte.
+
+- Otto figure e la copertina, quattro banchi di prova, quattro esercizi.
+- Pianeti con retroazioni estratte a sorte nel linguaggio dell’officina (`worlds`, `lived`, `again`), con la vista «Pianeti». È una riduzione del modello di Tyrrell del 2020, e segue due volte la storia di ciascun pianeta per distinguere il meccanismo dalla fortuna.
+
+
+## 0.8.0
+
+26 dicembre 2026. Capitolo 3, «L’ordine senza selezione», in italiano e in inglese. Con esso la prima parte è completa.
+
+- Nove figure e la copertina, quattro banchi di prova, quattro esercizi.
+- Le reti booleane casuali di Kauffman nel linguaggio dell’officina (`lamps`, `still`, `cycle`, `touched`), con la vista «Lampade»: una riga per ogni rintocco, e l’effetto di una sola inversione.
+- La prova dei banchi nel browser sposta i cursori di più tacche, perché i risultati che contano eventi possono non cambiare alla prima.
+
+
+## 0.7.0
+
+26 dicembre 2026. Capitolo 2, «Cercare senza conoscere», in italiano e in inglese.
+
+- Nove figure e la copertina, quattro banchi di prova, quattro esercizi.
+- L’omeostato di Ashby nel linguaggio dell’officina (`homeostat`, `jumps`, `calm`), con la vista «Unità»: scostamenti, limiti e cambiamenti dei collegamenti, ora per ora.
+- Le viste con molte grandezze affiancate condividono un solo modulo, `machine/columns.mjs`.
+
+
+## 0.6.0
+
+26 dicembre 2026. Capitolo 1, «Correggere dopo l’errore», in italiano e in inglese.
+
+- Nove figure e la copertina, cinque banchi di prova, quattro esercizi. Il linguaggio dell’officina è rimasto quello della versione precedente.
+- `figures/engine/solve.mjs` integra le equazioni delle figure con il metodo dell’officina, e servirà ai capitoli sul clima.
+
+
 ## 0.5.0
 
 26 dicembre 2026. Capitolo 8, «Correre per restare fermi», in italiano e in inglese. Con esso la parte sull’immunità è completa.

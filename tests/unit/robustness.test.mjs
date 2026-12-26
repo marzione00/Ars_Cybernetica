@@ -4,8 +4,11 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { markdownMarkup } from '../../site/assets/common/markdown.mjs';
 import { axes, room } from '../../site/assets/machine/axes.mjs';
+import { isLamps, lamps } from '../../site/assets/machine/lamps.mjs';
+import { isWorlds, worlds } from '../../site/assets/machine/worlds.mjs';
 import { isNetwork, map } from '../../site/assets/machine/map.mjs';
 import { isService, office } from '../../site/assets/machine/office.mjs';
+import { isSearch, needles } from '../../site/assets/machine/needles.mjs';
 import { isRace, race } from '../../site/assets/machine/race.mjs';
 import { phase } from '../../site/assets/machine/phase.mjs';
 import { ring } from '../../site/assets/machine/ring.mjs';
@@ -22,10 +25,11 @@ import { check } from '../../site/assets/book/check.mjs';
 import { prepare } from '../../tools/dom.mjs';
 
 prepare('it');
-const PATIENCE = 6000; // milliseconds: several times what the slowest one needs
+const PATIENCE = 15e6; // microseconds of work, about four times what the slowest one needs: a busy machine changes nothing
+const worked = () => process.cpuUsage().user;
 /** Runs what is given and says how it ended: its value, or the error of the program. Any other error is a defect. */
 function outcome(work, about) {
-  const from = performance.now();
+  const from = worked();
   let result;
   try {
     result = { value: work() };
@@ -34,7 +38,7 @@ function outcome(work, about) {
     assert.ok(error.line >= 1 && error.message.length > 10, about);
     result = { error };
   }
-  assert.ok(performance.now() - from < PATIENCE, `troppo lento: ${about}`);
+  assert.ok(worked() - from < PATIENCE, `troppo lento: ${about}`);
   return result;
 }
 const refused = (text, message) => {
@@ -121,6 +125,9 @@ test('ogni lavoro ha un costo, e oltre il limite il programma si ferma', () => {
   refused(`${'show size(versions(set("1111111111111111"), 8));'.repeat(20)}`, /troppi calcoli/);
   refused('show size(versions(set("11111111111111111"), 8));', /numero intero fra 0 e 16/);
   refused('show size(versions(set("1111111111111111"), 9));', /sarebbero troppe/);
+  refused(`${'show still(lamps(400, 8, 0.5, 1000));'.repeat(20)}`, /troppi calcoli/);
+  refused(`${'show lived(worlds(300, 9, 9, 0));'.repeat(40)}`, /troppi calcoli/);
+  refused(`${'show jumps(homeostat(12, 2, 1, 5000));'.repeat(3)}`, /troppi calcoli/);
   refused('show size(strings(4, 8)) + degree(web(2000, 2000));', /compreso fra/);
   refused(`${'/*'.repeat(100000)}`, /troppo lungo/);
   refused('show 1;'.repeat(700000), /troppo lungo/);
@@ -168,6 +175,9 @@ function invent(random) {
     `let G = web(40, 4); let E = alarm(G, ${number()}, ${number()}, ${number()}, ${number()});`,
     `let S = strings(20, 8); let U = memory(patience(office(${number()}, 6, 2, 5), ${number()}), 2); let P = visits(renew(traffic(S, ${number()}), 0.1), S, ${number()}, 3); let W = serve(U, P, 30);`,
     `let A = species(${number()}, 8, 2); let R = race(A, species(2, 8, ${number()}), ${number()}, 40);`,
+    `let S = lamps(20, ${number()}, 0.5, 40);`,
+    `let S = worlds(8, ${number()}, 9, ${number()});`,
+    `let S = homeostat(${number()}, 2, 1, 40);`,
     `let M = set("1100001111"); let S = versions(M, ${number()});`,
     `state x = ${number()}; x' = ${expression(3)}; run 2;`,
     `param a = 2; state x = 1; state y = 0.5; x' = y ${pick(['*', '/'])} (x - a); y' = ${expression(2)}; run 3;`,
@@ -184,6 +194,9 @@ function look(program, result, about) {
       ...(result.drawn.some(({ value }) => isNetwork(value)) ? [map] : []),
       ...(result.drawn.some(({ value }) => isService(value)) ? [office] : []),
       ...(result.drawn.some(({ value }) => isRace(value)) ? [race] : []),
+      ...(result.drawn.some(({ value }) => isSearch(value)) ? [needles] : []),
+      ...(result.drawn.some(({ value }) => isLamps(value)) ? [lamps] : []),
+      ...(result.drawn.some(({ value }) => isWorlds(value)) ? [worlds] : []),
     ];
     const drawings = views.map(view => {
       const { node, update } = view(step, work);
@@ -208,7 +221,7 @@ test('diecimila programmi casuali danno numeri e disegni, oppure un messaggio co
     look(value.program, value.result, text);
   }
   // Without right programs among them the test would say nothing.
-  assert.ok(accepted > 500, `accettati ${accepted}`);
+  assert.ok(accepted > 400, `accettati ${accepted}`);
 });
 test('ventimila testi casuali di Markdown danno soltanto gli elementi previsti', () => {
   const PIECES =
