@@ -46,7 +46,7 @@ test('nelle pagine in inglese non resta testo italiano', () => {
       .split('\n')
       .forEach((line, i) => {
         const text = line
-          .replace(/^(?:sottotitolo|apertura|copertina): /, '')
+          .replace(/^copertina: .*|^(?:sottotitolo|apertura): /, '')
           .replace(/^```.*/, '')
           .replace(/<a class="tongue".*/g, '')
           .replace(/<[^>]*>/g, ' ');

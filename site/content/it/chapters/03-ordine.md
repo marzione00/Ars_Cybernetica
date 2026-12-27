@@ -1,7 +1,7 @@
 ---
-sottotitolo: Cronache dell’Anfitrite · Le lampade dei corridoi
-apertura: Cento mozzi guardavano ciascuno due lampade altrui e regolavano la propria secondo un capriccio della prima sera. Il comandante si attendeva un lampeggiare senza fine. Trovò i corridoi quasi immobili, e nessuno che ne fosse la causa.
-copertina: corridoi
+sottotitolo: Cronache di Themis · Le lampade dei sentieri
+apertura: Cento apprendisti guardavano ciascuno due lampade altrui e regolavano la propria secondo un capriccio della prima sera. Il provveditore Ilex si attendeva un lampeggiare senza fine. Trovò i sentieri quasi immobili, e nessuno che ne fosse la causa.
+copertina: sentieri
 ---
 
 ## Uno studente di medicina e una scatola di schede {#schede}
@@ -12,16 +12,16 @@ Stuart Kauffman studiava medicina a San Francisco, e si pose una domanda che i s
 
 Si sarebbe potuto prevedere un disordine completo. La rete entrò invece quasi subito in un breve ciclo, e lo ripeté senza variazioni. Provò altre reti, costruite con altri sorteggi, e il risultato fu lo stesso. Nel 1969 lo pubblicò nel *Journal of Theoretical Biology*, in un articolo di trenta pagine sulla stabilità delle reti genetiche costruite a caso. Sosteneva che una parte dell’ordine degli esseri viventi potesse non essere stata prodotta dalla selezione, per la ragione che era già presente quando la selezione cominciò.
 
-## Cento lampade {#corridoi}
+## Cento lampade {#sentieri}
 
-Nei corridoi dell’*Anfitrite* il comandante aveva davanti agli occhi una rete di Kauffman. Ogni lampada era accesa o spenta. Ogni mozzo ne osservava due, scelte la prima sera, e possedeva una regola che stabiliva che cosa fare in ciascuno dei quattro casi possibili. A ogni rintocco della campana, cioè ogni mezz’ora, tutti guardavano e tutti agivano nello stesso istante. Le regole erano state inventate senza consultarsi, e non cambiavano mai.
+Lungo i sentieri di Themis Ilex aveva davanti agli occhi una rete di Kauffman. Ogni lampada era accesa o spenta. Ogni apprendista ne osservava due, scelte la prima sera, e possedeva una regola che stabiliva che cosa fare in ciascuno dei quattro casi possibili. A ogni rintocco della campana, cioè ogni mezz’ora, tutti guardavano e tutti agivano nello stesso istante. Le regole erano state inventate senza consultarsi, e non cambiavano mai.
 
-```banco nome=corridoi titolo="Le lampade dei corridoi" vista=lamps
-// Cento lampade, ciascuna governata da un mozzo che ne osserva alcune altre.
+```banco nome=sentieri titolo="Le lampade dei sentieri" vista=lamps
+// Cento lampade, ciascuna governata da un apprendista che ne osserva alcune altre.
 
-// Quante lampade osserva ogni mozzo.
+// Quante lampade osserva ogni apprendista.
 param "lampade osservate" K = 2 in 0..6;
-// Per quanti rintocchi si seguono i corridoi.
+// Per quanti rintocchi si seguono i sentieri.
 param "rintocchi" r = 200 in 20..400;
 // Una regola casuale dice «accesa» una volta su due.
 let L = lamps(100, K, 0.5, r);
@@ -48,26 +48,26 @@ Se ogni stato conducesse a un altro scelto a caso fra tutti, il ciclo avrebbe un
 
 $$\frac{1}{2} \cdot 2^{N/2}$$
 
-con $N$ lampade. Per $N = 100$ si ottengono $2^{49} \approx 5{,}6 \cdot 10^{14}$ rintocchi. A due rintocchi per ora sono trentadue miliardi di anni, più del doppio dell’età dell’universo. Una rete nella quale ogni mozzo osservasse tutte le lampade si comporterebbe in questo modo. Osservandone due il ciclo tipico è di cinque rintocchi.
+con $N$ lampade. Per $N = 100$ si ottengono $2^{49} \approx 5{,}6 \cdot 10^{14}$ rintocchi. A due rintocchi per ora sono trentadue miliardi di anni, più del doppio dell’età dell’universo. Una rete nella quale ogni apprendista osservasse tutte le lampade si comporterebbe in questo modo. Osservandone due il ciclo tipico è di cinque rintocchi.
 ```
 
 ## Perché si fermano {#gelo}
 
-Lo scrivano dell’ufficio di sanità, che amava gli elenchi, propose di scrivere tutte le regole possibili. Chi osserva due lampade può vederle in quattro stati, e a ciascuno risponde in due modi. Le regole sono sedici.
+Cyperus, lo scrivano dell’ufficio di sanità, che amava gli elenchi, propose di scrivere tutte le regole possibili. Chi osserva due lampade può vederle in quattro stati, e a ciascuno risponde in due modi. Le regole sono sedici.
 
 ```figura nome=regole
 Le sedici regole per chi osserva due lampade. Le quattro caselle sono le risposte ai quattro stati.
 ```
 
-L’elenco conteneva la spiegazione. Due regole rispondono sempre nello stesso modo, e una lampada su otto è dunque ferma dalla prima sera. In dodici regole uno dei due stati di una lampada osservata decide da solo la risposta. Un mozzo che accende la propria quando almeno una delle due è accesa non ha bisogno di guardare la seconda, se la prima è accesa. Kauffman chiama canalizzanti le regole di questo tipo. Soltanto due su sedici, quella di accendere se le due lampade sono uguali e quella di accendere se sono diverse, obbligano a guardare sempre entrambe.
+L’elenco conteneva la spiegazione. Due regole rispondono sempre nello stesso modo, e una lampada su otto è dunque ferma dalla prima sera. In dodici regole uno dei due stati di una lampada osservata decide da solo la risposta. Un apprendista che accende la propria quando almeno una delle due è accesa non ha bisogno di guardare la seconda, se la prima è accesa. Kauffman chiama canalizzanti le regole di questo tipo. Soltanto due su sedici, quella di accendere se le due lampade sono uguali e quella di accendere se sono diverse, obbligano a guardare sempre entrambe.
 
-Le lampade ferme fermano le altre. Un mozzo che ne osserva una immobile ha di fatto una sola lampada da seguire. Se la sua regola è canalizzante, e lo stato immobile è quello che decide, si ferma anch’egli, e chi osserva lui si trova nella medesima condizione.
+Le lampade ferme fermano le altre. Un apprendista che ne osserva una immobile ha di fatto una sola lampada da seguire. Se la sua regola è canalizzante, e lo stato immobile è quello che decide, si ferma anch’egli, e chi osserva lui si trova nella medesima condizione.
 
 ```figura nome=gelo
 Una rete di cento lampade. A ogni passaggio si fermano quelle che osservano soltanto lampade ferme, oppure una che basta a decidere.
 ```
 
-Il processo lascia dietro di sé una regione immobile che attraversa tutta la nave, e dentro di essa alcuni gruppi di lampade ancora libere. Questi gruppi non comunicano più, perché ogni via fra l’uno e l’altro passa per lampade che non cambiano. Ciascuno ripete il proprio breve ciclo per conto suo. Il capitolo precedente aveva mostrato che una ricerca riesce soltanto se il sistema è diviso in parti indipendenti. Qui la divisione si produce da sola.
+Il processo lascia dietro di sé una regione immobile che attraversa tutta l’isola, e dentro di essa alcuni gruppi di lampade ancora libere. Questi gruppi non comunicano più, perché ogni via fra l’uno e l’altro passa per lampade che non cambiano. Ciascuno ripete il proprio breve ciclo per conto suo. Il capitolo precedente aveva mostrato che una ricerca riesce soltanto se il sistema è diviso in parti indipendenti. Qui la divisione si produce da sola.
 
 ```avanzato titolo="Quante lampade raggiunge il gelo"
 Sia $f$ la quota di lampade che si sanno ferme. Una lampada osservata è ferma con probabilità $f$. Se fra le $K$ osservate ve ne sono $k$ ferme, la regola si riduce a una funzione delle altre $K - k$, con $2^{K-k}$ risposte indipendenti, ed è costante con probabilità $2 \cdot 2^{-2^{K-k}}$. In una rete molto grande la quota al passaggio seguente è
@@ -79,12 +79,12 @@ Con $K = 2$ si ottiene $f' = \frac{1}{8}(1-f)^2 + f(1-f) + f^2$, e partendo da z
 
 ## Una lampada accesa per errore {#errore}
 
-La sesta sera un mozzo si addormentò, e la sua lampada rimase accesa quando avrebbe dovuto essere spenta. Il comandante volle sapere quante altre ne sarebbero state alterate. La domanda è simile a quella che la dottoressa poneva per le malattie, e si tratta nello stesso modo. Si immaginano due navi identiche, che differiscono per una sola lampada, e si conta a ogni rintocco quante sono diverse.
+La sesta sera un apprendista si addormentò, e la sua lampada rimase accesa quando avrebbe dovuto essere spenta. Ilex volle sapere quante altre ne sarebbero state alterate. La domanda è simile a quella che la dottoressa Silene poneva per le malattie, e si tratta nello stesso modo. Si immaginano due isole identiche, che differiscono per una sola lampada, e si conta a ogni rintocco quante sono diverse.
 
-Nel 1986 Bernard Derrida e Yves Pomeau trovarono un calcolo semplice. Supposero che a ogni rintocco i mozzi si scambiassero di posto e di regole. Nessuna rete reale si comporta così, e in una rete molto grande l’ipotesi conduce al risultato giusto, perché due storie distinte incontrano quasi sempre lampade diverse.
+Nel 1986 Bernard Derrida e Yves Pomeau trovarono un calcolo semplice. Supposero che a ogni rintocco gli apprendisti si scambiassero di posto e di regole. Nessuna rete reale si comporta così, e in una rete molto grande l’ipotesi conduce al risultato giusto, perché due storie distinte incontrano quasi sempre lampade diverse.
 
 ```calcolo titolo="La differenza dopo un rintocco"
-Sia $d$ la quota di lampade diverse fra le due navi. Un mozzo che ne osserva $K$ le vede tutte uguali con probabilità $(1 - d)^K$, e in tal caso agisce nello stesso modo sulle due navi. Se almeno una è diversa consulta due righe differenti della propria regola, e le risposte sono diverse una volta su due. Al rintocco seguente
+Sia $d$ la quota di lampade diverse fra le due isole. Un apprendista che ne osserva $K$ le vede tutte uguali con probabilità $(1 - d)^K$, e in tal caso agisce nello stesso modo sulle due isole. Se almeno una è diversa consulta due righe differenti della propria regola, e le risposte sono diverse una volta su due. Al rintocco seguente
 
 $$d' = \frac{1}{2} \left[ 1 - (1 - d)^K \right]$$
 
@@ -99,17 +99,17 @@ e la soluzione compresa fra zero e uno è $d = (3 - \sqrt{5})/2 \approx 0{,}382$
 La quota di lampade diverse dopo un rintocco, in funzione di quella precedente. Dove la curva incontra la diagonale la differenza non cambia più.
 ```
 
-Il coefficiente $K/2$ ha un significato che il lettore ritroverà nel capitolo 5. È il numero medio di lampade che una lampada alterata altera a sua volta, e la soglia è uno, come per un contagio. Con due lampade osservate la nave si trova esattamente sulla soglia. L’errore di un mozzo si estingue ottantotto volte su cento, e nei casi rimanenti altera poche lampade. Con tre osservate si diffonde in più di metà dei casi, e quando si diffonde i corridoi delle due navi non hanno quasi più nulla in comune.
+Il coefficiente $K/2$ ha un significato che il lettore ritroverà nel capitolo 5. È il numero medio di lampade che una lampada alterata altera a sua volta, e la soglia è uno, come per un contagio. Con due lampade osservate l’isola si trova esattamente sulla soglia. L’errore di un apprendista si estingue ottantotto volte su cento, e nei casi rimanenti altera poche lampade. Con tre osservate si diffonde in più di metà dei casi, e quando si diffonde i sentieri delle due isole non hanno quasi più nulla in comune.
 
 ```figura nome=diffusione
-Le lampade alterate dall’errore di un solo mozzo, in quattrocento reti di quattrocento lampade per ogni valore di K.
+Le lampade alterate dall’errore di un solo apprendista, in quattrocento reti di quattrocento lampade per ogni valore di K.
 ```
 
-Si può verificarlo nel banco precedente, spostando il primo cursore. Con zero o una lampada osservata i corridoi sono quasi morti, e nessuna figura vi compare. Con tre la quota ferma scende a poche lampade, e la figura non si ripete entro il tempo dell’osservazione. Con quattro il disegno somiglia alla neve. Fra la rigidità e il disordine vi è una fascia sottile, nella quale una rete conserva una struttura e possiede ancora qualcosa che cambia.
+Si può verificarlo nel banco precedente, spostando il primo cursore. Con zero o una lampada osservata i sentieri sono quasi morti, e nessuna figura vi compare. Con tre la quota ferma scende a poche lampade, e la figura non si ripete entro il tempo dell’osservazione. Con quattro il disegno somiglia alla neve. Fra la rigidità e il disordine vi è una fascia sottile, nella quale una rete conserva una struttura e possiede ancora qualcosa che cambia.
 
-## La preferenza dei mozzi {#preferenza}
+## La preferenza degli apprendisti {#preferenza}
 
-Il meccanico osservò che due lampade erano poche. I mozzi dell’altro ponte ne guardavano quattro, e i loro corridoi erano ugualmente tranquilli. Esaminando le regole si accorse che erano meno varie. Quei mozzi avevano sonno, e in quasi tutti i casi la loro risposta era di lasciare la lampada spenta.
+Il meccanico Alnus osservò che due lampade erano poche. Gli apprendisti della terrazza superiore ne guardavano quattro, e i loro sentieri erano ugualmente tranquilli. Esaminando le regole si accorse che erano meno varie. Quegli apprendisti avevano sonno, e in quasi tutti i casi la loro risposta era di lasciare la lampada spenta.
 
 La frequenza con cui le regole danno la risposta più comune è una seconda via verso l’ordine. Se vale $p$, due risposte prese a caso da una regola sono diverse con probabilità $2p(1-p)$ invece che un mezzo. Il numero medio di lampade alterate da una sola diventa $2p(1-p)K$, e l’ordine si ha quando è minore di uno.
 
@@ -117,10 +117,10 @@ La frequenza con cui le regole danno la risposta più comune è una seconda via 
 Il confine fra ordine e disordine, secondo il numero di lampade osservate e la prevalenza di una risposta.
 ```
 
-```banco nome=preferenza titolo="Mozzi assonnati" vista=lamps
-// Mozzi che osservano molte lampade e preferiscono una delle due risposte.
+```banco nome=preferenza titolo="Apprendisti assonnati" vista=lamps
+// Apprendisti che osservano molte lampade e preferiscono una delle due risposte.
 
-// Quante lampade osserva ogni mozzo.
+// Quante lampade osserva ogni apprendista.
 param "lampade osservate" K = 4 in 2..8;
 // Con quale probabilità una regola risponde «accesa».
 param "frequenza della risposta più comune" p = 0.75 in 0.5..1;
@@ -134,15 +134,15 @@ show "lampade ferme" still(L);
 show "lampade alterate alla fine" touched(L);
 ```
 
-Con quattro lampade osservate la soglia cade a $p = 0{,}85$. Le simulazioni la confermano. Le lampade ferme sono quindici su cento quando $p$ vale 0,75, e quasi novanta quando vale 0,85. Il passaggio è rapido, e chi osservasse soltanto i corridoi non saprebbe dire se i mozzi guardino poche lampade oppure molte con scarso interesse.
+Con quattro lampade osservate la soglia cade a $p = 0{,}85$. Le simulazioni la confermano. Le lampade ferme sono quindici su cento quando $p$ vale 0,75, e quasi novanta quando vale 0,85. Il passaggio è rapido, e chi osservasse soltanto i sentieri non saprebbe dire se gli apprendisti guardino poche lampade oppure molte con scarso interesse.
 
-I geni reali sono comandati spesso da più di due altri, e si comportano come i mozzi assonnati. Una raccolta di regole ricavate dagli esperimenti su organismi diversi, pubblicata nel 2002, ne conteneva soltanto di canalizzanti. Kauffman e tre colleghi se ne servirono l’anno seguente per la rete dei geni del lievito, e nel 2004 dimostrarono che le reti governate da regole di quel tipo, annidate l’una nell’altra, rimangono dalla parte dell’ordine qualunque sia il numero dei comandi. La stabilità deriva in quel caso da una proprietà delle regole. Se tale proprietà sia a sua volta un dono della chimica o un risultato della selezione è una domanda che la rete non può risolvere.
+I geni reali sono comandati spesso da più di due altri, e si comportano come gli apprendisti assonnati. Una raccolta di regole ricavate dagli esperimenti su organismi diversi, pubblicata nel 2002, ne conteneva soltanto di canalizzanti. Kauffman e tre colleghi se ne servirono l’anno seguente per la rete dei geni del lievito, e nel 2004 dimostrarono che le reti governate da regole di quel tipo, annidate l’una nell’altra, rimangono dalla parte dell’ordine qualunque sia il numero dei comandi. La stabilità deriva in quel caso da una proprietà delle regole. Se tale proprietà sia a sua volta un dono della chimica o un risultato della selezione è una domanda che la rete non può risolvere.
 
 ## La padella del cuoco {#padella}
 
-Il cuoco, che ascoltava da qualche tempo, dichiarò di produrre ordine ogni giorno senza chiederlo a nessuno. Versò in una padella uno strato sottile d’olio con un poco di polvere di spezie e la mise su un fuoco basso. Per qualche tempo l’olio rimase fermo. Poi, quasi all’improvviso, la polvere si dispose in un disegno di celle regolari, tutte della stessa grandezza.
+Il cuoco Laurus, che ascoltava da qualche tempo, dichiarò di produrre ordine ogni giorno senza chiederlo a nessuno. Versò in una padella uno strato sottile d’olio con un poco di polvere di spezie e la mise su un fuoco basso. Per qualche tempo l’olio rimase fermo. Poi, quasi all’improvviso, la polvere si dispose in un disegno di celle regolari, tutte della stessa grandezza.
 
-Lo studio di questo fenomeno cominciò a Parigi nel 1900, con gli esperimenti di Henri Bénard. Nel 1916 Lord Rayleigh ne calcolò la soglia. Il liquido vicino al fondo è più caldo, e perciò più leggero, e tende a salire. L’attrito e la conduzione del calore glielo impediscono finché la differenza di temperatura fra il basso e l’alto è piccola. Oltre un valore preciso la spinta prevale, e il liquido che sale deve ridiscendere altrove. In uno strato sottile e scoperto, come quello di Bénard e del cuoco, un’altra forza ha la parte maggiore. La superficie più calda ha una tensione minore, e il liquido vi viene trascinato verso i punti freddi. Lo si comprese soltanto negli anni Cinquanta, e la forma della soglia è la stessa.
+Lo studio di questo fenomeno cominciò a Parigi nel 1900, con gli esperimenti di Henri Bénard. Nel 1916 Lord Rayleigh ne calcolò la soglia. Il liquido vicino al fondo è più caldo, e perciò più leggero, e tende a salire. L’attrito e la conduzione del calore glielo impediscono finché la differenza di temperatura fra il basso e l’alto è piccola. Oltre un valore preciso la spinta prevale, e il liquido che sale deve ridiscendere altrove. In uno strato sottile e scoperto, come quello di Bénard e di Laurus, un’altra forza ha la parte maggiore. La superficie più calda ha una tensione minore, e il liquido vi viene trascinato verso i punti freddi. Lo si comprese soltanto negli anni Cinquanta, e la forma della soglia è la stessa.
 
 ```figura nome=celle
 Un liquido fra due piastre, sotto la soglia e oltre. Le celle vicine ruotano in versi opposti.
@@ -175,11 +175,11 @@ Gli stati possibili del liquido al crescere del riscaldamento. La linea trattegg
 
 Un disturbo di due centesimi, positivo oppure negativo, porta a due stati finali opposti. Aggiungendo un’asimmetria il verso è deciso in anticipo, e per mutarlo occorre un disturbo maggiore. Il caso sceglie fra alternative che la fisica ha predisposto, e la scelta rimane incisa nel sistema anche quando la sua causa è scomparsa.
 
-La padella e i corridoi differiscono in un punto essenziale. I mozzi seguono regole fisse e il loro ordine non richiede altro. Le celle durano finché il fuoco è acceso. Appena lo si spegne il calore si distribuisce e il disegno svanisce. Prigogine chiamò dissipative le strutture di questo genere, che esistono a spese di un flusso di energia. Un organismo appartiene alla stessa famiglia, e vi appartiene anche l’atmosfera di un pianeta riscaldato da una stella.
+La padella e i sentieri differiscono in un punto essenziale. Gli apprendisti seguono regole fisse e il loro ordine non richiede altro. Le celle durano finché il fuoco è acceso. Appena lo si spegne il calore si distribuisce e il disegno svanisce. Prigogine chiamò dissipative le strutture di questo genere, che esistono a spese di un flusso di energia. Un organismo appartiene alla stessa famiglia, e vi appartiene anche l’atmosfera di un pianeta riscaldato da una stella.
 
 ## Dove la selezione si ferma {#selezione}
 
-La dottoressa non era del tutto convinta. Concedeva che le lampade si fermassero da sole, e osservava che sulla nave molte cose erano state migliorate con pazienza, un tentativo dopo l’altro. Se la selezione è capace di conservare ogni miglioramento, potrebbe togliere di mezzo l’ordine spontaneo quando è inutile e sostituirlo con qualcosa di meglio.
+Silene non era del tutto convinta. Concedeva che le lampade si fermassero da sole, e osservava che sull’isola molte cose erano state migliorate con pazienza, un tentativo dopo l’altro. Se la selezione è capace di conservare ogni miglioramento, potrebbe togliere di mezzo l’ordine spontaneo quando è inutile e sostituirlo con qualcosa di meglio.
 
 Kauffman esaminò la questione con un secondo modello, nel quale l’adattamento di un organismo è la media dei contributi di $N$ caratteri, e il contributo di ciascuno dipende da sé stesso e da altri $K$. Il capitolo 8 lo userà per due specie che si inseguono. Qui la specie è sola. Prova una modifica alla volta, la conserva se è vantaggiosa, e si arresta quando nessuna modifica singola la migliora.
 
@@ -204,7 +204,7 @@ Una combinazione a caso vale in media un mezzo. Senza legami la specie raggiunge
 L’altezza media delle cime raggiunte da una specie, secondo i legami fra i suoi caratteri. Un mezzo è il valore di una combinazione a caso.
 ```
 
-Se ogni carattere dipende da tutti gli altri la situazione peggiora al crescere del loro numero. L’altezza delle cime raggiunte scende verso un mezzo, e una specie molto complicata finisce per trovarsi, dopo tutta la sua storia, poco sopra una combinazione estratta a sorte. Kauffman parla di una catastrofe della complessità. A essa si aggiunge un secondo limite. Ogni generazione introduce errori di copiatura, e oltre una certa quantità di informazione la selezione non riesce più a eliminarli con la rapidità con cui si producono. In entrambi i casi l’organismo possiede le proprietà tipiche dell’insieme da cui proviene, e la selezione non basta ad allontanarlo da esse.
+Se ogni carattere dipende da tutti gli altri la situazione peggiora al crescere del loro numero. L’altezza delle cime raggiunte scende verso un mezzo, e una specie molto complicata finisce per trovarsi, dopo tutta la sua storia, poco sopra una combinazione estratta a sorte. Kauffman parla di una catastrofe della complessità. A essa si aggiunge un secondo limite. Ogni generazione introduce errori di copiatura, e oltre una certa quantità di informazione la selezione non riesce più a eliminarli con la rapidità con cui si producono. Manfred Eigen lo calcolò nel 1971, e il capitolo 9 mostrerà come alcuni messaggi brevi possano aggirarlo aiutandosi in cerchio. In entrambi i casi l’organismo possiede le proprietà tipiche dell’insieme da cui proviene, e la selezione non basta ad allontanarlo da esse.
 
 Da qui la sua conclusione, che è una delle tesi più discusse del libro. Quando un carattere ordinato si trova in quasi tutti gli esseri viventi vi sono due spiegazioni. La selezione può averlo prodotto, oppure può non essere stata capace di evitarlo. Per distinguerle occorre sapere quale ordine si troverebbe comunque, e per saperlo si deve costruire un insieme di sistemi a caso e misurarlo.
 
@@ -218,7 +218,7 @@ La vicenda contiene un avvertimento che ritornerà per la Terra. Un modello semp
 
 ## Quattro forme di ordine {#paragone}
 
-| Aspetto | La macchina | Le vasche | I corridoi | La padella |
+| Aspetto | La macchina | Le vasche | I sentieri | La padella |
 | --- | --- | --- | --- | --- |
 | Chi lo ha prodotto | Un progetto | Una ricerca per tentativi | Le proprietà tipiche di una rete | Un flusso di calore oltre una soglia |
 | Esiste un valore da mantenere | Sì, la velocità richiesta | Sì, il limite del livello | No | No |
@@ -226,21 +226,31 @@ La vicenda contiene un avvertimento che ritornerà per la Terra. Un modello semp
 | Che cosa accade a un disturbo piccolo | Viene corretto | Si spegne, o provoca un nuovo scatto | Si spegne quasi sempre | Si spegne, dopo la scelta |
 | Che cosa lo distrugge | Un ritardo eccessivo | Troppi collegamenti | Troppe lampade osservate | L’interruzione del flusso |
 
-La seconda riga separa i primi due casi dagli altri. Le lampade ritornano alla propria figura dopo quasi ogni errore, e si potrebbe dire che la mantengono. Non vi è però alcuna misura di quanto se ne siano allontanate, e nessuna azione rivolta a ridurre la distanza. Un osservatore che conoscesse soltanto il comportamento potrebbe attribuire ai corridoi un regolatore che non hanno. La stabilità è un indizio di regolazione, e non ne costituisce una prova.
+La seconda riga separa i primi due casi dagli altri. Le lampade ritornano alla propria figura dopo quasi ogni errore, e si potrebbe dire che la mantengono. Non vi è però alcuna misura di quanto se ne siano allontanate, e nessuna azione rivolta a ridurre la distanza. Un osservatore che conoscesse soltanto il comportamento potrebbe attribuire ai sentieri un regolatore che non hanno. La stabilità è un indizio di regolazione, e non ne costituisce una prova.
 
-Per la biosfera la conseguenza è precisa. Un pianeta con molti organismi, molte sostanze e molte relazioni ha un comportamento tipico, che può comprendere una notevole stabilità. Prima di concludere che la vita regoli la Terra occorre sapere che cosa farebbe un pianeta simile, con relazioni assegnate a caso. Il capitolo 9 costruirà molti di questi pianeti e conterà quanti restano abitabili. Occorre anche ricordare che le relazioni reali non sono state estratte a sorte, e che un insieme casuale è un termine di confronto e nulla più.
+Per la biosfera la conseguenza è precisa. Un pianeta con molti organismi, molte sostanze e molte relazioni ha un comportamento tipico, che può comprendere una notevole stabilità. Prima di concludere che la vita regoli la Terra occorre sapere che cosa farebbe un pianeta simile, con relazioni assegnate a caso. Il capitolo 10 costruirà molti di questi pianeti e conterà quanti restano abitabili. Occorre anche ricordare che le relazioni reali non sono state estratte a sorte, e che un insieme casuale è un termine di confronto e nulla più.
+
+## Dall’isola alla Terra {#terra}
+
+La padella di Laurus si trova anche in cielo. L’aria riscaldata all’equatore sale, si sposta verso i poli, si raffredda e ridiscende intorno ai trenta gradi di latitudine, dove si trovano molti deserti. Il mantello, sotto i continenti, fa lo stesso in centinaia di milioni di anni. Le piogge e la deriva dei continenti derivano da celle che nessun vivente ha prodotto.
+
+```figura nome=isola_3
+Il terzo anello dell’isola, le lampade, e ciò che vi corrisponde sulla Terra.
+```
+
+Chi volesse attribuire a Gaia l’ordine della Terra dovrebbe prima sottrarre questa parte. Un pianeta privo di abitanti avrebbe ugualmente venti regolari, correnti, stagioni e nubi disposte in fasce. Avrebbe anche regioni immobili e regioni che cambiano, come i sentieri del bosco. Il contributo della vita comincia da ciò che resta quando l’ordine spontaneo è stato tolto dal conto. Quanto sia grande non si può indovinare, e occorre calcolare che cosa farebbe la Terra senza i suoi abitanti.
 
 ## Un orario nella terza serra {#pompa}
 
-Il comandante scrisse sul registro tre righe, una per la macchina, una per le vasche e una per le lampade. Accanto a ciascuna annotò la causa. Un progetto, una ricerca, il comportamento ordinario di una moltitudine. Gli parve che con queste tre si potesse spiegare tutto ciò che a bordo si manteneva da sé.
+Ilex scrisse sul registro tre righe, una per la macchina, una per le vasche e una per le lampade. Accanto a ciascuna annotò la causa. Un progetto, una ricerca, il comportamento ordinario di una moltitudine. Gli parve che con queste tre si potesse spiegare tutto ciò che sull’isola si manteneva da sé.
 
-La notte seguente la pompa della terza serra versò acqua per due ore. Lo fece anche la notte successiva, alla stessa ora. Non era un guasto, perché la pompa funzionava benissimo. Qualcuno, o qualcosa, le aveva dato un orario diverso. Il comandante cercò nelle tre righe una spiegazione. Un nuovo ordine era comparso, serviva a chi lo aveva portato, e la nave avrebbe dovuto riconoscerlo prima di poterlo correggere. L’ufficio di sanità possedeva un elenco delle schede vietate, e quella scheda non vi figurava.
+La notte seguente la pompa della terza serra, Bryum, versò acqua per due ore. Lo fece anche la notte successiva, alla stessa ora. Non era un guasto, perché la pompa funzionava benissimo. Qualcuno, o qualcosa, le aveva dato un orario diverso. Ilex cercò nelle tre righe una spiegazione. Un nuovo ordine era comparso, serviva a chi lo aveva portato, e l’isola avrebbe dovuto riconoscerlo prima di poterlo correggere. L’ufficio di sanità possedeva un elenco delle schede vietate, e quella scheda non vi figurava.
 
 ## Esercizi {#esercizi}
 
 ### Esercizio: Quattro lampade da osservare {#quattro}
 
-I mozzi di un ponte osservano quattro lampade ciascuno. Si calcoli quale frequenza deve avere la risposta più comune delle loro regole perché l’errore di uno di essi non si diffonda. Si dica poi che cosa accade se la risposta più comune è «spenta» anziché «accesa».
+Gli apprendisti di una terrazza osservano quattro lampade ciascuno. Si calcoli quale frequenza deve avere la risposta più comune delle loro regole perché l’errore di uno di essi non si diffonda. Si dica poi che cosa accade se la risposta più comune è «spenta» anziché «accesa».
 
 ```suggerimento
 Il numero medio di lampade alterate da una sola è $2p(1-p)K$, e deve essere minore di uno.
@@ -256,7 +266,7 @@ Sul confine $8p(1-p) = 1$, cioè $p = \left( 1 \pm \sqrt{1/2} \right)/2$. Le sol
 
 ### Esercizio: Tre lampade e tre destini {#tre_lampade}
 
-Tre lampade A, B e C seguono queste regole. A assume lo stato che aveva B, B quello che aveva A, e C si accende se almeno una fra A e B era accesa. Si scriva dove conduce ciascuno degli otto stati, e si contino i cicli. Si dica poi che cosa accade se, a corridoio spento, si accende per errore C, e che cosa accade se si accende A.
+Tre lampade A, B e C seguono queste regole. A assume lo stato che aveva B, B quello che aveva A, e C si accende se almeno una fra A e B era accesa. Si scriva dove conduce ciascuno degli otto stati, e si contino i cicli. Si dica poi che cosa accade se, a sentiero spento, si accende per errore C, e che cosa accade se si accende A.
 
 ```suggerimento
 Indicando gli stati nell’ordine A, B, C, da 100 si passa a 011.
@@ -267,15 +277,15 @@ Uno stato che conduce a sé stesso è un ciclo di lunghezza uno.
 ```
 
 ```risposta
-Si ha 000 → 000, 001 → 000, 010 → 101, 011 → 101, 100 → 011, 101 → 011, 110 → 111, 111 → 111. I cicli sono tre. Due hanno lunghezza uno, 000 e 111, e il terzo alterna 101 e 011. Accendendo C nel corridoio spento si ottiene 001, che al rintocco seguente ritorna a 000. L’errore è stato assorbito. Accendendo A si ottiene 100, che conduce al ciclo alternato, e il corridoio non ritornerà più spento. La stessa rete corregge un disturbo e ne conserva un altro come una memoria. È la differenza che Kauffman aveva in mente quando paragonava i cicli ai tipi di cellula.
+Si ha 000 → 000, 001 → 000, 010 → 101, 011 → 101, 100 → 011, 101 → 011, 110 → 111, 111 → 111. I cicli sono tre. Due hanno lunghezza uno, 000 e 111, e il terzo alterna 101 e 011. Accendendo C nel sentiero spento si ottiene 001, che al rintocco seguente ritorna a 000. L’errore è stato assorbito. Accendendo A si ottiene 100, che conduce al ciclo alternato, e il sentiero non ritornerà più spento. La stessa rete corregge un disturbo e ne conserva un altro come una memoria. È la differenza che Kauffman aveva in mente quando paragonava i cicli ai tipi di cellula.
 ```
 
-### Esercizio: Corridoi troppo attenti {#troppo_attenti}
+### Esercizio: Sentieri troppo attenti {#troppo_attenti}
 
-I mozzi osservano quattro lampade ciascuno e i corridoi non trovano pace. Si modifichi il programma in modo che ne osservino due. Il resto deve rimanere invariato.
+Gli apprendisti osservano quattro lampade ciascuno e i sentieri non trovano pace. Si modifichi il programma in modo che ne osservino due. Il resto deve rimanere invariato.
 
 ```inizio
-// Corridoi nei quali un solo errore si diffonde ovunque.
+// Sentieri nei quali un solo errore si diffonde ovunque.
 
 // Questa riga va corretta: la seconda quantità è il numero di lampade osservate.
 let L = lamps(100, 4, 0.5, 200);
@@ -284,9 +294,9 @@ show "lampade ferme" still(L);
 ```
 
 ```soluzione
-// Corridoi che si fermano quasi per intero.
+// Sentieri che si fermano quasi per intero.
 
-// Ogni mozzo osserva due lampade.
+// Ogni apprendista osserva due lampade.
 let L = lamps(100, 2, 0.5, 200);
 // Le lampade che nella seconda metà del tempo non cambiano mai.
 show "lampade ferme" still(L);

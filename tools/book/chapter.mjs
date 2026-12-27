@@ -33,7 +33,8 @@ export const prose = text =>
 /** A caption or a title: the same marks, without the paragraph. */
 const inline = text => prose(text).replace(/^\s*<p>|<\/p>\s*$/g, '');
 
-async function drawing(name) {
+/** The drawing of a figure, at its last moment. */
+export async function drawing(name) {
   const { scene, steps, show } = await drawn(name);
   if (steps) show(steps.length - 1, 1); // without JavaScript, and on paper, the figure stands at its last moment
   return scene.frame().toString();
@@ -203,6 +204,7 @@ ${onward(chapter, where.home)}
       styles: ['home/home', 'book/prose', 'figures/figures', 'machine/machine', 'book/book'],
       script: 'book/chapter',
       figures: blocksOf(book, 'figure').map(({ name }) => name),
+      part: chapter.part,
       current: path,
       main,
     }),

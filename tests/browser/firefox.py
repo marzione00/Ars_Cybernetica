@@ -189,7 +189,7 @@ def workshop(driver, base):
 
 def narrow(base):
     with firefox(width=500, height=800) as driver:
-        for address in ('', 'lab.html', *(path + '/' for path in CHAPTERS)):
+        for address in ('', 'lab.html', 'pianeta.html', 'gioco.html', *(path + '/' for path in CHAPTERS)):
             driver.get(base + address)
             time.sleep(0.4)
             if address.endswith('/'):
@@ -207,7 +207,7 @@ def alone():
             driver.get(base)
             driver.execute_async_script('navigator.serviceWorker.ready.then(() => arguments[0]())')
             until(driver, 'navigator.serviceWorker.controller !== null')
-        for address in ('', *(path + '/' for path in CHAPTERS), 'lab.html', 'en/regolatori/'):
+        for address in ('', *(path + '/' for path in CHAPTERS), 'lab.html', 'gioco.html', 'en/regolatori/'):
             driver.get(base + address)
             if address.endswith('/'):
                 until(driver, "document.documentElement.dataset.ready === 'true'")

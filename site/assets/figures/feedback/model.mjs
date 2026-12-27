@@ -1,16 +1,16 @@
-// The engine of the Amphitrite: speed in knots, steam in hundredths of the ordinary, time in minutes.
+// The engine of Themis: speed in turns a minute, steam in hundredths of the ordinary, time in minutes.
 import { solve } from '../engine/solve.mjs';
 
 export const WANTED = 16;
 const STEAM = 100;
-const POWER = 0.16; // knots for each hundredth of steam
-const [SHIP, VALVE] = [5, 2]; // how long the ship and the valve take to follow
-export const WIND = 3; // knots taken away by the head wind of the first evening
+const POWER = 0.16; // turns for each hundredth of steam
+const [WHEEL, VALVE] = [5, 2]; // how long the flywheel and the valve take to follow
+export const WIND = 3; // turns taken away by the dry wind of the first evening
 
 /** The speed that is left without a wind, once the governor has done what it can. */
 export const offset = (K, wind = WIND) => wind / (1 + POWER * K);
-/** The greatest strength of the second wheel with which the ship finds its speed again. */
-export const strongest = K => ((SHIP + VALVE) * (1 + POWER * K)) / (SHIP * VALVE * POWER);
+/** The greatest strength of the second wheel with which the engine finds its speed again. */
+export const strongest = K => ((WHEEL + VALVE) * (1 + POWER * K)) / (WHEEL * VALVE * POWER);
 
 /**
  * The course of the speed when the wind rises and falls. K is the strength of the first wheel, q that of the second;
@@ -26,7 +26,7 @@ export function voyage(
     const blows = t >= from && t < to ? wind : 0;
     const free = !careful || order < most || error < 0;
     return [
-      (POWER * s - v - blows) / SHIP,
+      (POWER * s - v - blows) / WHEEL,
       (Math.max(0, Math.min(most, order)) - s) / VALVE,
       free ? q * error : 0,
     ];

@@ -1,6 +1,6 @@
 // What the simulations of the office give, on hundreds of repetitions that would keep a page waiting. The tests repeat
 // them and compare (tests/unit/chapter-06.test.mjs). When nothing else is said the office has 100 detectors with r = 8,
-// 4 days of trial and 14 on duty; the ship has 60 cards, each one in half a copy a day; a stranger comes in 5 copies.
+// 4 days of trial and 14 on duty; the island has 60 cards, each one in half a copy a day; a stranger comes in 5 copies.
 
 /** Days of trial, share on trial, false alarms in a day. */
 export const TRIALS = [
@@ -29,7 +29,7 @@ export const HABIT = [
 ];
 // From here on three copies are needed for an alarm; of three strangers that arrive two are among ten that come back,
 // and one is new.
-/** Share of the ship's cards replaced in a day, share of returning strangers discovered without memory and with it. */
+/** Share of the island's cards replaced in a day, share of returning strangers discovered without memory and with it. */
 export const RECALL = [
   [0, 0.611, 0.941],
   [0.0025, 0.613, 0.851],

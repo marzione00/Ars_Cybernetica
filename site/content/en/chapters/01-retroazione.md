@@ -1,6 +1,6 @@
 ---
-sottotitolo: Chronicles of the Amphitrite · The cruising speed
-apertura: On the evening of departure the logbook recorded sixteen knots. It still recorded them three days later, although the sea had changed twice and nobody, when questioned by the captain, remembered having touched the steam valve.
+sottotitolo: Chronicles of Themis · The engine under the volcano
+apertura: On the evening of the landing the engine’s counter read sixteen. It still read sixteen three days later, although the wind had changed twice and nobody, when questioned by the steward Ilex, remembered having touched the steam valve.
 copertina: macchina
 ---
 
@@ -18,81 +18,81 @@ The contrivance contains neither an image of the engine nor a forecast of what w
 
 It is estimated that around 1868 some seventy-five thousand governors of this kind were at work in England. In that year James Clerk Maxwell published a memoir of fourteen pages, *On Governors*, in which for the first time a physicist asked on what conditions they kept what they promised. The word *governor* comes from the Latin *gubernator*, which in its turn translates the Greek *kybernetes*, helmsman. In 1948 Norbert Wiener drew from that name the title of a book, *Cybernetics*, and recognised in Maxwell’s memoir the first important work on the subject.
 
-## A ship without a helmsman {#anfitrite}
+## An island without a governor {#themis}
 
-The *Amphitrite* had been at sea for three days. She carried nine hundred passengers, three greenhouses that were to feed them during the crossing and a carefully compiled crew list, in which a single line had been left blank. It was that of the helmsman. The captain had noticed it on the first evening. He had looked for the helm, first on the bridge and then in the drawings of the ship, and had not found it.
+Ilex had landed on Themis three days before, to take up the post of steward. The island had nine hundred inhabitants, a volcano called Typhon, three greenhouses that fed it and a carefully compiled register of offices, in which a single line had been left blank. It was that of the governor. The new steward had noticed it on the first evening. He had looked for the governor’s house, first on the square by the harbour and then on the maps of the island, and had not found it.
 
-The ship kept her course all the same. He decided to begin with a more modest fact, which could be measured. Every hour a ship’s boy heaved the log and wrote down the speed, and in seventy-two entries in a row the figure was sixteen. During the second night a head wind had risen, during the third it had dropped. The captain sent for the mechanic and asked him who, in those hours, had governed the engine.
+The island went on working all the same. He decided to begin with a more modest fact, which could be measured. A steam engine, heated by the fumaroles of Typhon, raised the water of the spring to the terraces and the greenhouses. Every hour an apprentice read the counter, and in seventy-two entries in a row the figure was sixteen turns a minute. During the second night a dry wind had risen, which parched the terraces and obliged the engine to raise more water, during the third it had dropped. Ilex sent for the mechanic Alnus and asked him who, in those hours, had governed the engine.
 
-The mechanic took him to the flywheel room and showed him a shaft with two brass balls. He explained that a certain quantity of steam was needed to keep the ordinary speed, and that for convenience he called it a hundred. With the head wind more would have been needed. A wind like that of the second night took three knots from the ship, and with the valve fixed the speed would have gone down to thirteen. The balls, by sinking, had opened the valve.
+Alnus took him to the flywheel room and showed him a shaft with two brass balls. He explained that a certain quantity of steam was needed to keep the ordinary speed, and that for convenience he called it a hundred. With the dry wind more would have been needed. A wind like that of the second night took three turns from the engine, and with the valve fixed the speed would have gone down to thirteen. The balls, by sinking, had opened the valve.
 
 ```banco nome=vento titolo="The wind of the second night" vista=time
-// The speed of the ship when a head wind rises, with a governor that is more or less strong.
+// The speed of the engine when a dry wind rises, with a governor that is more or less strong.
 
-// How many parts of steam the governor adds for each knot lost; zero is the same as a fixed valve.
+// How many parts of steam the governor adds for each turn lost; zero is the same as a fixed valve.
 param "strength of the governor" K = 25 in 0..200;
-// How many knots the wind takes from the ship.
-param "knots taken by the wind" h = 3 in 0..6;
-// The speed of the ship, in knots.
+// How many turns the wind takes from the engine.
+param "turns taken by the wind" h = 3 in 0..6;
+// The speed of the engine, in turns.
 state v = 16;
 // The steam that passes through the valve, in parts: a hundred is the ordinary opening.
 state s = 100;
-// The ship follows the steam with a delay of five minutes; the wind rises at the tenth minute.
+// The engine follows the steam with a delay of five minutes; the wind rises at the tenth minute.
 v' = (0.16 * s - v - h * (t >= 10)) / 5;
 // The valve follows the governor with a delay of two minutes.
 s' = (100 + K * (16 - v) - s) / 2;
 // One hour.
 run 60;
-// The speed at which the ship settles.
-show "final speed, in knots" v;
+// The speed at which the engine settles.
+show "final speed, in turns" v;
 // How much is missing to be back at sixteen.
-show "deviation that remains, in knots" 16 - v;
+show "deviation that remains, in turns" 16 - v;
 ```
 
-With the valve fixed, that is with a strength equal to zero, the ship loses the three knots entirely. With twenty-five parts of steam for each knot the speed goes down to a little more than fifteen, rises again and stops at 15.4. The governor has corrected four fifths of the loss. The remaining fifth does not disappear, however long one waits.
+With the valve fixed, that is with a strength equal to zero, the engine loses the three turns entirely. With twenty-five parts of steam for each turn the speed goes down to a little more than fifteen, rises again and stops at 15.4. The governor has corrected four fifths of the loss. The remaining fifth does not disappear, however long one waits.
 
 ```figura nome=vento
-The speed of the ship after the arrival of the wind, with three governors. The dashed line marks the speed that is wanted.
+The speed of the engine after the arrival of the wind, with three governors. The dashed line marks the speed that is wanted.
 ```
 
-The captain observed that the logbook recorded sixteen knots, and not fifteen point four. The mechanic replied that a second contrivance was needed to reach sixteen, and that before showing it to him it was better to understand why the first was not enough.
+Ilex observed that the logbook recorded sixteen turns, and not fifteen point four. Alnus replied that a second contrivance was needed to reach sixteen, and that before showing it to him it was better to understand why the first was not enough.
 
 ## The deviation that remains {#scarto}
 
-The reason lies in the way in which the governor receives its orders. The valve stays more open than usual only as long as the balls stay lower than usual, and the balls stay lower only as long as the ship is slower than she should be. If the speed returned to sixteen knots the balls would rise again, the added steam would fail and the ship would slow down once more. The deviation is what keeps the valve open. A contrivance of this type needs a part of the error in order to correct the rest.
+The reason lies in the way in which the governor receives its orders. The valve stays more open than usual only as long as the balls stay lower than usual, and the balls stay lower only as long as the engine is slower than it should be. If the speed returned to sixteen turns the balls would rise again, the added steam would fail and the engine would slow down once more. The deviation is what keeps the valve open. A contrivance of this type needs a part of the error in order to correct the rest.
 
 ```calcolo titolo="How much remains"
-Let $e = 16 - v$ be the deviation, $g$ the number of knots obtained from each part of steam and $K$ the strength of the governor. In steady conditions the steam is $s = 100 + K e$, and the speed is
+Let $e = 16 - v$ be the deviation, $g$ the number of turns obtained from each part of steam and $K$ the strength of the governor. In steady conditions the steam is $s = 100 + K e$, and the speed is
 
 $$v = g \, s - h$$
 
-where $h$ is the number of knots taken by the wind. Without wind $g \cdot 100 = 16$. By substitution one obtains $16 - e = 16 + g K e - h$, and therefore
+where $h$ is the number of turns taken by the wind. Without wind $g \cdot 100 = 16$. By substitution one obtains $16 - e = 16 + g K e - h$, and therefore
 
 $$e = \frac{h}{1 + g K}$$
 
-With $g = 0.16$, $K = 25$ and $h = 3$ the denominator is 5, and the deviation is 0.6 knots. The product $g K$ is called the gain of the loop. It measures how much correction comes back, after a complete circuit, for each knot of deviation. The deviation would vanish only with an infinite gain.
+With $g = 0.16$, $K = 25$ and $h = 3$ the denominator is 5, and the deviation is 0.6 turns. The product $g K$ is called the gain of the loop. It measures how much correction comes back, after a complete circuit, for each turn of deviation. The deviation would vanish only with an infinite gain.
 ```
 
 ```figura nome=scarto
-The deviation that remains after the arrival of a wind of three knots, according to the strength of the governor.
+The deviation that remains after the arrival of a wind of three turns, according to the strength of the governor.
 ```
 
 ```banco nome=forza titolo="Doubling the strength" vista=curve
-// The deviation that remains, calculated without following the ship in time.
+// The deviation that remains, calculated without following the engine in time.
 
-// The parts of steam added for each knot lost.
+// The parts of steam added for each turn lost.
 param "strength of the governor" K = 25 in 0..200;
-// The knots taken by the wind.
-param "knots taken by the wind" h = 3 in 0..6;
-// The gain of the loop: each part of steam is worth 0.16 knots.
+// The turns taken by the wind.
+param "turns taken by the wind" h = 3 in 0..6;
+// The gain of the loop: each part of steam is worth 0.16 turns.
 let G = 0.16 * K;
 // The deviation that remains.
-show "deviation, in knots" h / (1 + G);
+show "deviation, in turns" h / (1 + G);
 // The steam required.
 show "steam" 100 + K * h / (1 + G);
 ```
 
-The curve goes down rapidly at first and then almost lies flat. Passing from 25 to 50 the deviation decreases from 0.6 to 0.33 knots, passing from 100 to 200 it decreases from 0.18 to 0.09. Strengthening the governor also has a price, which the calculation does not show and the previous bench makes visible. With a strength of 100 the speed no longer approaches its value in a single movement. It goes beyond it, turns back, goes beyond it again.
+The curve goes down rapidly at first and then almost lies flat. Passing from 25 to 50 the deviation decreases from 0.6 to 0.33 turns, passing from 100 to 200 it decreases from 0.18 to 0.09. Strengthening the governor also has a price, which the calculation does not show and the previous bench makes visible. With a strength of 100 the speed no longer approaches its value in a single movement. It goes beyond it, turns back, goes beyond it again.
 
 Maxwell separated the two cases with two words. He called *moderators* the devices like that of Watt, which reduce a deviation, and reserved the name of *governors* for those that cancel it whatever the load, within the limits of the engine. According to this distinction the most famous of governors is not a governor.
 
@@ -105,14 +105,14 @@ The relative variation of $v$ due to a relative variation of $g$ is
 
 $$\frac{g}{v} \frac{\partial v}{\partial g} = \frac{1}{1 + g K}$$
 
-If the boiler loses a tenth of its effectiveness, the ship without a governor loses a tenth of her speed, that is 1.6 knots. With $g K = 4$ she loses about a fifth of that. The same loop protects from the wind, from wear and from the mistakes of whoever built the engine, without telling them apart.
+If the boiler loses a tenth of its effectiveness, the engine without a governor loses a tenth of its speed, that is 1.6 turns. With $g K = 4$ it loses about a fifth of that. The same loop protects from the wind, from wear and from the mistakes of whoever built the engine, without telling them apart.
 ```
 
 ## The second wheel {#memoria}
 
-The mechanic called the one that carried the balls the first wheel. The second contrivance was a toothed wheel, smaller than the flywheel and almost hidden behind the boiler. It turned one way when the ship was too slow and the other way when she was too fast, and the more quickly the greater the deviation. By moving it opened or closed the same valve. When the speed was right the wheel stood still, wherever it happened to be.
+Alnus called the one that carried the balls the first wheel. The second contrivance was a toothed wheel, smaller than the flywheel and almost hidden behind the boiler. It turned one way when the engine was too slow and the other way when it was too fast, and the more quickly the greater the deviation. By moving it opened or closed the same valve. When the speed was right the wheel stood still, wherever it happened to be.
 
-The last condition sets it apart from the balls. At sixteen knots the balls have a single possible height, and the valve a single opening. The wheel can stop in any position, and keep the valve as open as is necessary even if the deviation has disappeared. The position that it has reached is the sum of all the past deviations, each multiplied by its duration.
+The last condition sets it apart from the balls. At sixteen turns the balls have a single possible height, and the valve a single opening. The wheel can stop in any position, and keep the valve as open as is necessary even if the deviation has disappeared. The position that it has reached is the sum of all the past deviations, each multiplied by its duration.
 
 ```figura nome=ruota
 Above, the deviation; below, the position of the second wheel. The wheel stops when the deviation is zero, and not before.
@@ -130,13 +130,13 @@ $$w = \frac{h}{0.16}$$
 With $h = 3$ it is 18.75 parts of steam. The wheel now contains a measure of the wind, which nobody has communicated to it.
 ```
 
-The reservation contained in the proof is essential. It establishes where the ship will stop, if she stops, and is silent about the possibility that she may never do so. In 1866 William Siemens had described a governor of this type for clocks and telescopes, and there were others in the laboratories. They worked well in some conditions and in others began to oscillate. Maxwell’s problem arose from there.
+The reservation contained in the proof is essential. It establishes where the engine will stop, if it stops, and is silent about the possibility that it may never do so. In 1866 William Siemens had described a governor of this type for clocks and telescopes, and there were others in the laboratories. They worked well in some conditions and in others began to oscillate. Maxwell’s problem arose from there.
 
 ## Hunting {#caccia}
 
 The engineers of the nineteenth century called *hunting* the motion of an engine that pursues its own speed without reaching it. The Astronomer Royal George Airy had met it in 1840 in an apparatus that was to make a telescope follow the movement of the stars, and had shown by calculation that the fault lay with the governor itself.
 
-The cause is delay. When the second wheel opens the valve the ship does not run faster at once. Two minutes are needed for the steam to increase and five for the speed to feel it. In the meantime the deviation is still there, and the wheel goes on turning. When at last the right speed has been reached the valve is too far open. The ship goes beyond it, the wheel reverses its motion, and the story is repeated in the other direction.
+The cause is delay. When the second wheel opens the valve the engine does not run faster at once. Two minutes are needed for the steam to increase and five for the speed to feel it. In the meantime the deviation is still there, and the wheel goes on turning. When at last the right speed has been reached the valve is too far open. The engine goes beyond it, the wheel reverses its motion, and the story is repeated in the other direction.
 
 ```figura nome=caccia
 The speed after the arrival of the wind, with a first wheel of strength 25 and three speeds of the second.
@@ -149,15 +149,15 @@ The speed after the arrival of the wind, with a first wheel of strength 25 and t
 param "strength of the first wheel" K = 25 in 0..100;
 // The speed of the second.
 param "speed of the second wheel" q = 5 in 0..30;
-// The speed of the ship.
+// The speed of the engine.
 state v = 16;
 // The steam.
 state s = 100;
 // The steam requested by the second wheel.
 state w = 0;
-// How far the ship has strayed in all from the speed wanted.
+// How far the engine has strayed in all from the speed wanted.
 state a = 0;
-// A wind of three knots rises at the tenth minute.
+// A wind of three turns rises at the tenth minute.
 v' = (0.16 * s - v - 3 * (t >= 10)) / 5;
 // The valve receives the sum of the two requests.
 s' = (100 + K * (16 - v) + w - s) / 2;
@@ -168,16 +168,16 @@ a' = abs(16 - v);
 // Two hours.
 run 120;
 // The speed at the end.
-show "final speed, in knots" v;
+show "final speed, in turns" v;
 // The position of the second wheel.
 show "steam added by the second wheel" w;
-// How far the ship has strayed, in all.
-show "accumulated deviation, in knots per minute" a;
+// How far the engine has strayed, in all.
+show "accumulated deviation, in turns per minute" a;
 ```
 
-With a speed of 5 the ship returns to sixteen knots in little more than half an hour, and the second figure shows the 18.75 parts of steam that were predicted. The last figure measures how far the ship has strayed in all from the speed wanted. With 15 she finds it again after long oscillations. With 25 the oscillations grow, and towards the end of the second hour the speed swings between less than eight knots and more than twenty-five. The “Phases” view shows the same story as a spiral that closes or opens.
+With a speed of 5 the engine returns to sixteen turns in little more than half an hour, and the second figure shows the 18.75 parts of steam that were predicted. The last figure measures how far the engine has strayed in all from the speed wanted. With 15 it finds it again after long oscillations. With 25 the oscillations grow, and towards the end of the second hour the speed swings between less than eight turns and more than twenty-five. The “Phases” view shows the same story as a spiral that closes or opens.
 
-When the strength of the first wheel is reduced to zero the limit becomes much lower. The second by itself tolerates a speed of barely 4.4. The two have different tasks. The second cancels the deviation and tends to make the ship oscillate, the first lets a deviation remain and damps the oscillations.
+When the strength of the first wheel is reduced to zero the limit becomes much lower. The second by itself tolerates a speed of barely 4.4. The two have different tasks. The second cancels the deviation and tends to make the engine oscillate, the first lets a deviation remain and damps the oscillations.
 
 ```calcolo titolo="The limit of the speed"
 Write the departures from the final values as multiples of $e^{\lambda t}$. The three equations give
@@ -213,13 +213,13 @@ Maxwell listed four ways in which an engine can behave after a disturbance. The 
 
 ## The valve fully open {#burrasca}
 
-On the fifth day a gale took five knots from the ship for a whole hour. Keeping sixteen would have taken more than a hundred and thirty parts of steam, and the boiler gave a hundred and twenty. The ship went on at a little more than fourteen knots, with the valve fully open. So far the logbook contained nothing strange. When the wind dropped the speed rose to nineteen, and for forty minutes it stayed above seventeen, while the passengers wondered what the hurry was about.
+On the fifth day a gale took five turns from the engine for a whole hour. Keeping sixteen would have taken more than a hundred and thirty parts of steam, and the boiler gave a hundred and twenty. The engine went on at a little more than fourteen turns, with the valve fully open. So far the logbook contained nothing strange. When the wind dropped the speed rose to nineteen, and for forty minutes it stayed above seventeen, while the inhabitants wondered what all that water was for.
 
 ```figura nome=burrasca
 The speed during the gale and afterwards, with a second wheel that always turns and with one that stops when the valve cannot open any further.
 ```
 
-The second wheel had done what it had been built for. The deviation had remained for an hour, and for an hour it had added it up. At the end it was asking for more than five hundred parts of steam beyond the ordinary, of which only twenty could be given. When the wind ceased it had to travel back the whole distance before the valve began to close. The mechanic added a stop, which blocks the wheel when the valve is at the end of its run.
+The second wheel had done what it had been built for. The deviation had remained for an hour, and for an hour it had added it up. At the end it was asking for more than five hundred parts of steam beyond the ordinary, of which only twenty could be given. When the wind ceased it had to travel back the whole distance before the valve began to close. Alnus added a stop, which blocks the wheel when the valve is at the end of its run.
 
 ```banco nome=burrasca titolo="A request that cannot be met" vista=time
 // A gale asks for more steam than the boiler can give.
@@ -228,7 +228,7 @@ The second wheel had done what it had been built for. The deviation had remained
 param "greatest steam" M = 120 in 105..200;
 // How much the stop holds the second wheel: zero if it always turns, one if it halts altogether.
 param "stop of the second wheel" f = 0 in 0..1;
-// The speed of the ship.
+// The speed of the engine.
 state v = 16;
 // The steam.
 state s = 100;
@@ -236,7 +236,7 @@ state s = 100;
 state w = 0;
 // The request as a whole, which the valve may be unable to meet.
 let u = 100 + 25 * (16 - v) + w;
-// Five knots less, from the tenth to the seventieth minute.
+// Five turns less, from the tenth to the seventieth minute.
 v' = (0.16 * s - v - 5 * (t >= 10) * (t < 70)) / 5;
 // The valve opens as far as the greatest value and no further.
 s' = (max(0, min(M, u)) - s) / 2;
@@ -252,13 +252,13 @@ When the maximum steam is raised to 140 the gale can be countered, and the diffe
 
 ## The lesson of the helmsmen {#timonieri}
 
-Correcting the course poses the same problem as correcting the speed, and makes it harder. A ship has a great inertia, and when her bow comes back towards the direction wanted it goes past it. In 1922 Nicolas Minorsky, a Russian engineer who had emigrated to the United States, published the first theoretical analysis of the automatic steering of a ship. He observed that an expert helmsman does more than look at how far the bow is off course. He looks at the speed with which it returns, and straightens the helm in advance. He also takes account of a drift that persists, and makes up for it with a slight permanent inclination.
+Correcting the course of a ship poses the same problem as correcting a speed, and makes it harder. A ship has a great inertia, and when her bow comes back towards the direction wanted it goes past it. In 1922 Nicolas Minorsky, a Russian engineer who had emigrated to the United States, published the first theoretical analysis of the automatic steering of a ship. He observed that an expert helmsman does more than look at how far the bow is off course. He looks at the speed with which it returns, and straightens the helm in advance. He also takes account of a drift that persists, and makes up for it with a slight permanent inclination.
 
 ```figura nome=tempi
 Three ways of reading the same deviation. The dashed line is what follows, which no governor knows.
 ```
 
-The governor that Minorsky proposed adds together three actions, one proportional to the present deviation, one to the sum of the past ones and one to the rate at which the deviation is changing. With a few adjustments it is the one found today in most industrial plants. The captain, to whom the mechanic told the story, remarked that they had begun by studying a helmsman and ended by doing without him.
+The governor that Minorsky proposed adds together three actions, one proportional to the present deviation, one to the sum of the past ones and one to the rate at which the deviation is changing. With a few adjustments it is the one found today in most industrial plants. Ilex, to whom Alnus told the story, remarked that they had begun by studying a helmsman and ended by doing without him.
 
 ## A bacterium and a manager of copies {#altrove}
 
@@ -299,25 +299,37 @@ The same scheme governs many services on the network. A distributed program is r
 
 ## Three governors {#paragone}
 
-| Aspect | The speed of the *Amphitrite* | The manager of the copies | The bacterium |
+| Aspect | The speed of Themis | The manager of the copies | The bacterium |
 | --- | --- | --- | --- |
 | What is measured | The height of the balls | The mean load of the copies | The activity of the receptors |
 | What is corrected | The opening of the valve | The number of copies | The groups added to the receptors |
 | Where the sum of the deviations is kept | In the position of the second wheel | In the present number of copies | In the number of the groups |
-| What produces the oscillations | The delay of the steam and of the ship | The time a copy takes to start | The delay between activity and modification of the receptors |
+| What produces the oscillations | The delay of the steam and of the engine | The time a copy takes to start | The delay between activity and modification of the receptors |
 | Who has chosen the value to be kept | The builder of the engine | Whoever administers the service | Nobody, the value is the ratio between two speeds |
 
-The last row contains the most important difference. The balls have a weight that somebody has chosen so that the equilibrium should fall at sixteen knots. The manager receives a number written in a file. The bacterium possesses an equilibrium value and no trace of a choice. Natural selection may have favoured the cells in which that ratio was suitable, and the ratio has been preserved together with the genes of the two proteins.
+The last row contains the most important difference. The balls have a weight that somebody has chosen so that the equilibrium should fall at sixteen turns. The manager receives a number written in a file. The bacterium possesses an equilibrium value and no trace of a choice. Natural selection may have favoured the cells in which that ratio was suitable, and the ratio has been preserved together with the genes of the two proteins.
 
 A caution follows for the biosphere. A quantity that returns to its value after a disturbance reveals a loop of negative sign. It does not reveal a purpose, nor does it show whether the value was chosen, selected or determined by the mere composition of the system. Whoever found in the history of the Earth a temperature that comes back would have found a feedback, and would still have to establish of what origin.
 
+## From the island to the Earth {#terra}
+
+In this book every chapter carries to the planet the result that it has just obtained. The reason is a hypothesis of 1972. The chemist James Lovelock maintained that the Earth and its inhabitants form a single system, able to keep conditions suited to life, and gave it the name of Gaia, the Greek goddess of the Earth. The hypothesis has been defended and rejected with equal energy. To judge it one must know what a regulator can do, and this is the purpose of the first eight chapters.
+
+```figura nome=isola_1
+The first loop of the island, the engine, and what answers to it on the Earth.
+```
+
+A regulator like that of Watt the Earth certainly possesses, and life has no part in it. A warmer body emits more heat. For every degree of warming the planet sends back to space about 3.3 more watts for each square metre. This is the strength $K$ of the regulator. A doubling of carbon dioxide retains about four watts for each square metre, which take the place of the wind. The deviation that remains would be $4/3.3 \approx 1.2$ degrees. Other loops, which the third part will deal with, bring it to about three.
+
+The Earth thus has a first wheel. Whether it has a second one too, which sums the deviations over time and cancels them, is a question on the scale of a billion years, and the stones of chapter 12 will answer it.
+
 ## The pipes of the first greenhouse {#tubi}
 
-The captain was satisfied. The speed maintained itself because somebody, in the shipyard, had calculated the weight of two balls, the speed of a wheel and the position of a stop. He wrote in the logbook that the engine was governed by a design, and that the designer had stayed ashore.
+Ilex was satisfied. The speed maintained itself because somebody, in a workshop on the mainland, had calculated the weight of two balls, the speed of a wheel and the position of a stop. He wrote in the logbook that the engine was governed by a design, and that the designer had never set foot on the island.
 
-The mechanic did not share his peace of mind. The greenhouses had four tanks, connected by pipes, and each poured water into the others according to its own level. The connections had been fitted in haste on the last night before departure by a workman who possessed no plan. Some were probably reversed. In a reversed loop every deviation is added to the one before, and a tank should have overflowed within a few hours.
+Alnus did not share his peace of mind. The first greenhouse, called Hedera after the ivy that covered its panes, had four tanks connected by pipes, and each poured water into the others according to its own level. The connections had been fitted in haste, on the night before the opening, by a workman who possessed no plan. Some were probably reversed. In a reversed loop every deviation is added to the one before, and a tank should have overflowed within a few hours.
 
-Five days had passed, and no tank had overflowed. The mechanic had found, under each, a box with twenty-five contacts and a pointer that now and then jumped by itself. The captain wished to know how an apparatus could correct a fault of which nobody, not even the man who had built it, knew the nature.
+Five years had passed, and no tank had overflowed. Alnus had found, under each, a box with twenty-five contacts and a pointer that now and then jumped by itself. Ilex wished to know how an apparatus could correct a fault of which nobody, not even the man who had built it, knew the nature.
 
 ## Exercises {#esercizi}
 
@@ -337,9 +349,9 @@ Without a governor the deviation is six revolutions. One needs $6 / (1 + G) \leq
 One has $1 + G \geq 12$, and the gain must be at least 11. With $G = 22$ the deviation is $6 / 23 \approx 0.26$ revolutions, and the engine turns at about 29.74. A mill that takes away twelve revolutions doubles the deviation. With $G = 11$ it rises to one revolution, twice what had been allowed, because a governor of this type reduces every disturbance in the same proportion and lets more of it through when it is greater.
 ```
 
-### Exercise: A heavier ship {#nave_pesante}
+### Exercise: A heavier engine {#macchina_pesante}
 
-A ship follows the steam with a delay of eight minutes, and her valve follows the governor with a delay of four. Each part of steam is worth 0.2 knots, and the first wheel has strength 20. Find the greatest speed of the second wheel for which the speed of the ship settles. Repeat the calculation with a valve twice as prompt, and say which of two modifications would be more effective, a prompter valve or a first wheel of twice the strength.
+An engine follows the steam with a delay of eight minutes, and its valve follows the governor with a delay of four. Each part of steam is worth 0.2 turns, and the first wheel has strength 20. Find the greatest speed of the second wheel for which the speed of the engine settles. Repeat the calculation with a valve twice as prompt, and say which of two modifications would be more effective, a prompter valve or a first wheel of twice the strength.
 
 ```suggerimento
 With delays $T$ and $\tau$ the equation is $T \tau \lambda^3 + (T + \tau) \lambda^2 + (1 + g K) \lambda + g q = 0$.
@@ -355,18 +367,18 @@ With $T = 8$, $\tau = 4$ and $g K = 4$ one has $12 \cdot 5 > 6.4 \, q$, and henc
 
 ### Exercise: A detached wheel {#ruota_staccata}
 
-The second wheel of this governor turns, and nobody has connected it to the valve. Correct the program so that the ship returns to sixteen knots. The rest must stay the same.
+The second wheel of this governor turns, and nobody has connected it to the valve. Correct the program so that the engine returns to sixteen turns. The rest must stay the same.
 
 ```inizio
 // A governor whose second wheel turns idly.
 
-// The speed of the ship.
+// The speed of the engine.
 state v = 16;
 // The steam.
 state s = 100;
 // The position of the second wheel.
 state w = 0;
-// A wind of three knots rises at the tenth minute.
+// A wind of three turns rises at the tenth minute.
 v' = (0.16 * s - v - 3 * (t >= 10)) / 5;
 // This line must be corrected: the valve ignores the second wheel.
 s' = (100 + 25 * (16 - v) - s) / 2;
@@ -381,13 +393,13 @@ show "final speed" v;
 ```soluzione confronta=andamento
 // A governor that adds up the past deviations and makes use of them.
 
-// The speed of the ship.
+// The speed of the engine.
 state v = 16;
 // The steam.
 state s = 100;
 // The position of the second wheel.
 state w = 0;
-// A wind of three knots rises at the tenth minute.
+// A wind of three turns rises at the tenth minute.
 v' = (0.16 * s - v - 3 * (t >= 10)) / 5;
 // The valve receives the sum of the two requests.
 s' = (100 + 25 * (16 - v) + w - s) / 2;
@@ -416,18 +428,18 @@ show "final speed" v;
 
 ### Exercise: A reversed connection {#invertito}
 
-A workman has fitted the governor the wrong way round. When the ship slows down the valve closes. Correct the sign of the connection. The rest must stay the same.
+A workman has fitted the governor the wrong way round. When the engine slows down the valve closes. Correct the sign of the connection. The rest must stay the same.
 
 ```inizio
 // A governor fitted the wrong way round.
 
-// The speed of the ship.
+// The speed of the engine.
 state v = 16;
 // The steam.
 state s = 100;
-// A wind of a tenth of a knot rises at the tenth minute.
+// A wind of a tenth of a turn rises at the tenth minute.
 v' = (0.16 * s - v - 0.1 * (t >= 10)) / 5;
-// This line must be corrected: the steam decreases when the ship slows down.
+// This line must be corrected: the steam decreases when the engine slows down.
 s' = (100 - 25 * (16 - v) - s) / 2;
 // Half an hour.
 run 30;
@@ -438,13 +450,13 @@ show "final speed" v;
 ```soluzione confronta=andamento
 // A governor that opposes every variation.
 
-// The speed of the ship.
+// The speed of the engine.
 state v = 16;
 // The steam.
 state s = 100;
-// A wind of a tenth of a knot rises at the tenth minute.
+// A wind of a tenth of a turn rises at the tenth minute.
 v' = (0.16 * s - v - 0.1 * (t >= 10)) / 5;
-// The steam increases when the ship slows down.
+// The steam increases when the engine slows down.
 s' = (100 + 25 * (16 - v) - s) / 2;
 // Half an hour.
 run 30;
@@ -474,3 +486,4 @@ show "final speed" v;
 - N. Wiener, *Cybernetics, or Control and Communication in the Animal and the Machine*, Wiley, New York 1948.
 - T.-M. Yi, Y. Huang, M. I. Simon, J. Doyle, *Robust Perfect Adaptation in Bacterial Chemotaxis through Integral Feedback Control*, “Proceedings of the National Academy of Sciences” 97 (2000), pp. 4649-4653.
 - *Horizontal Pod Autoscaling*, documentation of Kubernetes, <https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/>.
+- *Climate Change 2021. The Physical Science Basis*, contribution of Working Group I to the sixth report of the IPCC, Cambridge University Press, Cambridge 2021, chapter 7. The feedbacks of the climate.

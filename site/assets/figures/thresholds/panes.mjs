@@ -1,16 +1,16 @@
 // The third greenhouse with the frost that climbs on its panes, under a pale sun.
 import { it } from '../../common/i18n.mjs';
 import { Scene } from '../engine/scene.mjs';
-import { hull } from '../hull.mjs';
+import { island } from '../island.mjs';
 
 const [X, Y, W, D, H, TOP] = [130, 34, 210, 92, 58, 92];
 const FROST = 26; // how high the frost has reached
 
 export function figure() {
   const scene = new Scene(
-    it`La terza serra dell’Anfitrite: una casa di vetro la cui parte inferiore è coperta di brina, con un sole pallido basso sull’orizzonte`,
+    it`La terza serra di Themis: una casa di vetro la cui parte inferiore è coperta di brina, con un sole pallido basso sull’orizzonte`,
   );
-  hull(scene);
+  island(scene);
   const foot = [
     [X, Y],
     [X + W, Y],

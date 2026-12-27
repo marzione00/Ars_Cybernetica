@@ -1,4 +1,4 @@
-// How many copies of a card pass in one day, for a card of the ship and for a stranger, and what a threshold separates.
+// How many copies of a card pass in one day, for a card of the island and for a stranger, and what a threshold separates.
 import { it } from '../../common/i18n.mjs';
 import { percent } from '../../common/numbers.mjs';
 import { plot } from '../contagion/plot.mjs';
@@ -17,7 +17,7 @@ export const passes = {
 };
 export function figure() {
   const scene = new Sheet(
-    it`Due distribuzioni del numero di copie in un giorno: le schede della nave ne hanno quasi sempre meno di tre, le estranee cinque in media; una soglia mobile le separa`,
+    it`Due distribuzioni del numero di copie in un giorno: le schede dell’isola ne hanno quasi sempre meno di tre, le estranee cinque in media; una soglia mobile le separa`,
   );
   const at = plot(
     scene,
@@ -41,14 +41,14 @@ export function figure() {
   scene.key(
     [0, 330],
     [
-      ['blue', it`una scheda della nave`],
+      ['blue', it`una scheda dell’isola`],
       ['red', it`una scheda estranea`],
     ],
   );
   const told = THRESHOLDS.map(k => [passes.own(k), passes.stranger(k)].map(v => percent(v)));
   const steps = [
-    it`Se basta una copia, ogni estranea che un rilevatore riconosce viene segnalata. Una scheda della nave sfuggita alla prova viene segnalata nel ${told[0][0]} dei giorni.`,
-    it`Con tre copie nello stesso giorno le schede della nave vengono segnalate nell’${told[1][0]} dei giorni, le estranee ancora nel ${told[1][1]} dei casi.`,
+    it`Se basta una copia, ogni estranea che un rilevatore riconosce viene segnalata. Una scheda dell’isola sfuggita alla prova viene segnalata nel ${told[0][0]} dei giorni.`,
+    it`Con tre copie nello stesso giorno le schede dell’isola vengono segnalate nell’${told[1][0]} dei giorni, le estranee ancora nel ${told[1][1]} dei casi.`,
     it`Con sei copie i falsi allarmi scompaiono, e con essi più di metà delle scoperte: ne resta il ${told[2][1]}.`,
   ];
   const show = (k, t) => {

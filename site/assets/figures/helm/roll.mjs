@@ -1,16 +1,16 @@
-// The roll of the crew, open on the deck at the line of the helmsman, among the things that hold themselves.
+// The register of offices, open at the line of the governor, among the things that hold themselves.
 import { it } from '../../common/i18n.mjs';
 import { Scene } from '../engine/scene.mjs';
-import { hull } from '../hull.mjs';
+import { island } from '../island.mjs';
 
 const [X, Y, W, D, LINES] = [150, 74, 190, 66, 7];
 const BLANK = 3; // the line that nobody has filled
 
 export function figure() {
   const scene = new Scene(
-    it`Il ponte dell’Anfitrite con il ruolo di equipaggio aperto: tutte le righe sono scritte tranne una, e intorno stanno il regolatore a sfere, una vasca, una fila di lampade e una piccola serra`,
+    it`Themis con il registro delle cariche aperto: tutte le righe sono scritte tranne una, e intorno stanno il regolatore a sfere, una vasca, una fila di lampade e una piccola serra`,
   );
-  hull(scene);
+  island(scene);
   // The governor, the tank, the lamps and the greenhouse, behind the roll.
   scene.wire(
     [
@@ -55,6 +55,6 @@ export function figure() {
   scene.plate([92, 40, 62], [-70, -14], it`un progetto`, 'blue');
   scene.plate([171, 38, 22], [-10, -96], it`una ricerca`, 'teal');
   scene.plate([276, 38, 24], [30, -96], it`una moltitudine`, 'amber');
-  scene.plate([X + W - 30, Y + 34, 2], [40, 96], it`timoniere: . . . . . .`, 'amber');
+  scene.plate([X + W - 30, Y + 34, 2], [40, 96], it`governatore: . . . . . .`, 'amber');
   return { scene };
 }

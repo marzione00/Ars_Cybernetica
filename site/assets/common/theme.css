@@ -428,22 +428,26 @@ textarea {
     gap: 0 4px;
   }
   .brand {
-    flex: 1 1 calc(100% - 50px);
+    flex: 1 1 auto;
+    padding: 0;
   }
   .modules {
     order: 3;
-    flex: 1 1 calc(100% - 120px);
+    flex: 1 1 100%;
   }
   .modules > a,
   .chapters summary {
     min-height: 42px;
     padding: 0 8px;
   }
+  /* The credits are also at the foot of every page. */
+  .modules > a:last-child:not([aria-current]) {
+    display: none;
+  }
   .top .tongue {
     min-width: 40px;
   }
   .top .quiet {
-    order: 4;
     margin-left: 0;
     padding: 0 6px;
     font-size: 0.9rem;

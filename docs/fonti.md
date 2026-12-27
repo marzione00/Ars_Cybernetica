@@ -4,12 +4,12 @@ I libri forniti come riferimento non sono nella repository. Per tre di essi una 
 
 | Opera | Uso | Mappa |
 |---|---|---|
-| G. M. Edelman, *Darwinismo neurale*, Einaudi, 1995 | capitoli 2, 4, 6, 13 | [edelman.md](fonti/edelman.md) |
-| S. A. Kauffman, *The Origins of Order*, Oxford University Press, 1993 | capitoli 3, 4, 8 | [kauffman.md](fonti/kauffman.md) |
-| G. Nicolis, I. Prigogine, *La complessità*, Einaudi, 1991 | capitoli 3, 7, 12 | [nicolis-prigogine.md](fonti/nicolis-prigogine.md) |
+| G. M. Edelman, *Darwinismo neurale*, Einaudi, 1995 | capitoli 2, 4, 6, 14 | [edelman.md](fonti/edelman.md) |
+| S. A. Kauffman, *The Origins of Order*, Oxford University Press, 1993 | capitoli 3, 4, 8, 9 | [kauffman.md](fonti/kauffman.md) |
+| G. Nicolis, I. Prigogine, *La complessità*, Einaudi, 1991 | capitoli 3, 7, 13 | [nicolis-prigogine.md](fonti/nicolis-prigogine.md) |
 | D. Floreano, C. Mattiussi, *Bio-Inspired Artificial Intelligence*, MIT Press, 2008 | capitoli 1, 4, 6 | da fare |
-| T. Tyrrell, *On Gaia*, Princeton University Press, 2013 | capitoli 9–13 | da fare |
-| F. Jabr, *Una creatura chiamata Terra*, 2024 | capitoli 9 e 11 | da fare |
+| T. Tyrrell, *On Gaia*, Princeton University Press, 2013 | capitoli 10–14 | da fare |
+| F. Jabr, *Una creatura chiamata Terra*, 2024 | capitoli 9, 10 e 12 | da fare |
 
 Nelle mappe la parola «modulo» indica un capitolo di questo libro, con la stessa numerazione.
 
@@ -53,7 +53,7 @@ Di Kephart e White, 1991 e 1993, sono stati consultati i riassunti e, per il seg
 
 I testi in rete sono stati letti attraverso estratti. In quello di Hofmeyr e Forrest alcuni valori erano illeggibili, e il capitolo non li riporta. Di Stibor, Timmis ed Eckert, 2005, si è consultato il riassunto; di Bretscher e Cohn, 1970, il resoconto che lo stesso Bretscher ne ha dato nel 2019.
 
-L’ufficio dell’*Anfitrite* semplifica ARTIS in quattro punti: il conto dei riconoscimenti ricomincia ogni giorno, la soglia non varia con lo stato di allerta, la memoria non viene copiata negli altri uffici, e una memoria che dà un falso allarme viene sostituita. Sul destino di quest’ultima le fonti tacciono.
+Il Timo semplifica ARTIS in quattro punti: il conto dei riconoscimenti ricomincia ogni giorno, la soglia non varia con lo stato di allerta, la memoria non viene copiata negli altri uffici, e una memoria che dà un falso allarme viene sostituita. Sul destino di quest’ultima le fonti tacciono.
 
 ## Fonti consultate per il capitolo 7
 
@@ -103,7 +103,7 @@ Il calcolo delle versioni di una scheda, il modello della flotta e la formula de
 | [Yi e altri, 2000](https://pmc.ncbi.nlm.nih.gov/articles/PMC18287) | il ritorno esatto dell’attività e la metilazione dei recettori come somma dello scarto |
 | [Documentazione di Kubernetes](https://www.kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale) | formula, intervallo di quindici secondi, tolleranza del 10%, attesa di cinque minuti |
 
-I testi in rete sono stati letti attraverso estratti. La stima dei 75.000 regolatori è ripetuta in molti lavori, dei quali non si è trovata la fonte primaria. La macchina dell’*Anfitrite* e i suoi numeri sono di questo libro, come il modello del batterio, che conserva soltanto l’anello descritto da Yi e colleghi. Che il gestore di Kubernetes somma gli scarti è una lettura nostra della sua formula.
+I testi in rete sono stati letti attraverso estratti. La stima dei 75.000 regolatori è ripetuta in molti lavori, dei quali non si è trovata la fonte primaria. La macchina di Themis e i suoi numeri sono di questo libro, come il modello del batterio, che conserva soltanto l’anello descritto da Yi e colleghi. Che il gestore di Kubernetes somma gli scarti è una lettura nostra della sua formula.
 
 ## Fonti consultate per il capitolo 2
 
@@ -135,6 +135,37 @@ L’articolo di Kauffman del 1969 e quello di Samuelsson e Troein sono citati se
 
 | Fonte | Che cosa se ne trae |
 |---|---|
+| [Knoll, 2012](https://www.pnas.org/doi/10.1073/pnas.1120472109) e le interviste a Margulis | circa quindici rifiuti prima della pubblicazione del 1967, le parti accettate e quelle respinte della teoria |
+| *Writing Gaia*, a cura di Clarke e Dutreuil, 2022 | quasi trecento lettere fra il 1970 e il 2007, chi scrisse i saggi del 1974, il rifiuto di firmare quello del 1972 |
+| [Brockman, *Gaia is a Tough Bitch*](https://www.edge.org/conversation/lynn_margulis-chapter-7-gaia-is-a-tough-bitch) | la domanda sui gas, «nessun organismo mangia i propri scarti», la distanza dai modelli matematici |
+| [Zablen e altri, 1975](https://doi.org/10.1073/pnas.72.6.2418); [Yang e altri, 1985](https://doi.org/10.1073/pnas.82.13.4443) | parentela dei cloroplasti con le alghe azzurre, dei mitocondri con un gruppo di batteri che vivono presso altre cellule |
+| [Imachi e altri, 2020](https://doi.org/10.1038/s41586-019-1916-6) | la coltura di un archeo di Asgard, che vive in compagnia di altri microbi |
+| [Jeon, 1972](https://doi.org/10.1126/science.176.4039.1122); [Jeon e Ahn, 1978](https://doi.org/10.1126/science.202.4368.635) | infezione prima nociva, poi necessaria al nucleo |
+| [Lowe e altri, 2016](https://doi.org/10.1016/j.cub.2015.11.052) | vantaggio e danno secondo la luce, nessuna condizione vantaggiosa per entrambi |
+| [Bull, Molineux e Rice, 1991](https://doi.org/10.1111/j.1558-5646.1991.tb04356.x) | la mitezza prevale quando il contagio è impedito |
+| [Zhang e altri, 2010](https://doi.org/10.1038/nature08780); [Sender, Fuchs e Milo, 2016](https://doi.org/10.1371/journal.pbio.1002533) | frammenti di mitocondri riconosciuti come batteri; il conto dei batteri e delle cellule |
+| [Eigen e Schuster, 1977](https://doi.org/10.1007/BF00450633); [Eigen e altri, 1991](https://doi.org/10.1021/bi00110a001) | la soglia d’errore, l’iperciclo, l’infezione di un batterio come iperciclo |
+| [Mills, Peterson e Spiegelman, 1967](https://doi.org/10.1073/pnas.58.1.217) | dopo 74 trasferimenti l’RNA aveva perduto l’83% della lunghezza |
+| [Maynard Smith, 1979](https://doi.org/10.1038/280445a0); [Boerlijst e Hogeweg, 1991](https://doi.org/10.1016/0167-2789(91)90049-F) | il parassita dell’anello; le onde a spirale che lo respingono |
+| [Vaidya e altri, 2012](https://doi.org/10.1038/nature11549); [Mizuuchi e altri, 2022](https://doi.org/10.1038/s41467-022-29113-x); [Szostak e altri, 2016](https://doi.org/10.1371/journal.pcbi.1004853) | reti cooperative di RNA, cinque varietà da una sola; assenza, fino al 2016, di un iperciclo dimostrato in laboratorio |
+
+Di Eigen e Schuster, di Maynard Smith e di Boerlijst e Hogeweg sono stati consultati il dato bibliografico e le esposizioni di altri autori, fra i quali Kauffman, cap. 9. L’automa della figura è di questo libro: ha gli stessi ingredienti di quello del 1991 e regole più semplici. I valori sui venti fogli sono calcolati dalla prova del capitolo.
+
+## Fonti delle sezioni «Dall’isola alla Terra»
+
+| Capitolo | Fonte | Che cosa se ne trae |
+|---|---|---|
+| 1 | IPCC, sesto rapporto, gruppo I, cap. 7 | risposta di Planck di 3,2 W/m² per grado, sensibilità di circa 3 °C |
+| 5 | [Lyons, Reinhard e Planavsky, 2014](https://doi.org/10.1038/nature13068) | tracce passeggere di ossigeno prima della Grande Ossidazione |
+| 6 | [Falkowski, Fenchel e Delong, 2008](https://doi.org/10.1126/science.1153213) | i geni delle macchine molecolari passano da un microbo all’altro |
+| 7 | [Kopp e altri, 2005](https://doi.org/10.1073/pnas.0504878102); Ward, 2009; Lovelock, 1991 | la perdita del metano e il ghiaccio in circa un milione di anni; l’ipotesi di Medea; la medicina planetaria |
+| 8 | Hazen e altri, 2008 | circa 4.300 minerali, due terzi dei quali legati alla vita |
+| 14 | [Lenton e Latour, 2018](https://doi.org/10.1126/science.aau0427) | Gaia 2.0 |
+
+## Fonti consultate per il capitolo 10
+
+| Fonte | Che cosa se ne trae |
+|---|---|
 | Tyrrell, *On Gaia*, capitoli 1, 3, 9 e 10 | le definizioni di Lovelock, i cinque gradini di Kirchner, i tre indizi e il giudizio, i tempi di permanenza, l’argomento di Berner e Caldeira, l’effetto dell’osservatore |
 | [Tyrrell, 2020](https://eprints.soton.ac.uk/445510/3/Chance_played_a_role_in_determining_.pdf) | centomila pianeti, 100 ripetizioni, intervallo fra −10 e 60 °C, 8.710 riusciti almeno una volta, uno solo sempre, la prova su mille pianeti ripetuti |
 | [Lenton e altri, 2018](https://eprints.soton.ac.uk/422309); [Doolittle, 2014](https://doi.org/10.1007/s10539-013-9384-0) | la selezione sequenziale e quella per sola durata, dai riassunti |
@@ -143,7 +174,7 @@ L’articolo di Kauffman del 1969 e quello di Samuelsson e Troein sono citati se
 
 La composizione delle arie, la quantità attuale di metano e la sua permanenza appartengono alla letteratura corrente. La battuta di Douglas Adams è riferita da Kirchner a memoria, secondo una nota di Tyrrell. Il modello dell’officina è di questo libro. Ne sono nostre anche la relazione fra il ripetersi del successo e la varianza delle probabilità, che è elementare, e la misura del termostato apparente.
 
-## Fonti consultate per il capitolo 10
+## Fonti consultate per il capitolo 11
 
 | Fonte | Che cosa se ne trae |
 |---|---|
@@ -153,7 +184,7 @@ La composizione delle arie, la quantità attuale di metano e la sua permanenza a
 
 I pochi semi che giungono sempre sono una nostra aggiunta, che evita la scomparsa definitiva di una varietà e fa le veci dell’area minima di Watson e Lovelock. I valori con il ventilatore, con l’effetto rovesciato e con i fiori grigi sono calcolati qui.
 
-## Fonti consultate per il capitolo 11
+## Fonti consultate per il capitolo 12
 
 | Fonte | Che cosa se ne trae |
 |---|---|
@@ -166,7 +197,7 @@ I pochi semi che giungono sempre sono una nostra aggiunta, che evita la scompars
 
 La luce del Sole nel passato segue la formula di Gough del 1981. Tre gradi per raddoppio è il valore centrale della letteratura corrente. Il calcolo dello scarto residuo, il confronto con un regolatore integrale, il termostato con due posizioni e il modello del plancton sono di questo libro. I tempi della figura sugli anelli sono ordini di grandezza.
 
-## Fonti consultate per il capitolo 12
+## Fonti consultate per il capitolo 13
 
 | Fonte | Che cosa se ne trae |
 |---|---|
@@ -179,7 +210,7 @@ La luce del Sole nel passato segue la formula di Gough del 1981. Tre gradi per r
 
 Il passaggio del ghiaccio è descritto con una curva logistica, scelta qui. L’incontro fra il ghiaccio e le rocce riduce a due grandezze un meccanismo noto in letteratura; i suoi tempi sono indicativi. Nel banco sul ritmo il disordine è una somma di tre onde, perché nel linguaggio una quantità casuale non può dipendere dal tempo; la figura sull’accordo usa invece un disordine casuale.
 
-## Fonti consultate per il capitolo 13
+## Fonti consultate per il capitolo 14
 
 | Fonte | Che cosa se ne trae |
 |---|---|
@@ -208,7 +239,7 @@ I tentativi della figura sui costi, il confronto fra le condizioni e il rischio 
 | Kauffman, tabella 2.1: altezza delle cime, $N = 96$, $K = 0$, 2, 4, 8, 16 | 0,66, 0,71, 0,70, 0,68, 0,66 | 0,67, 0,71, 0,71, 0,69, 0,66 con $N = 24$ |
 | Tyrrell, 2020: pianeti riusciti una volta che riescono anche la seconda | 39% | 40%, con un modello più semplice |
 | Watson e Lovelock, temperature delle due varietà e intervallo di luce | 17,5 e 27,5 °C; da circa 0,7 a circa 1,6 | 17,5 e 27,5 °C; da 0,71 a 1,55 |
-| Schwartzman e Volk, raffreddamento dovuto alla vita per fattori di 10, 100, 1.000 | 15, 30, 45 gradi | 16, 32, 49 gradi, dalla formula del capitolo 11 |
+| Schwartzman e Volk, raffreddamento dovuto alla vita per fattori di 10, 100, 1.000 | 15, 30, 45 gradi | 16, 32, 49 gradi, dalla formula del capitolo 12 |
 | Nicolis e Prigogine, equazione 6.7: stati stazionari | tre, dei quali due stabili | tre, a −40, −8 e 15 °C |
 | Yang e altri, riduzione della luce che conduce al gelo | 10-10,5% | 10,9% |
 | Hoffman e altri, anidride carbonica necessaria per uscirne | circa 350 volte | circa 190 volte |

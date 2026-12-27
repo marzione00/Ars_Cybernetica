@@ -18,27 +18,27 @@ Priorità: **A** fonte portante, **B** sostegno a una lezione, **C** approfondim
 
 | Capitolo | Pagine | Contenuto | Moduli | Priorità |
 |---|---|---|---|---|
-| I | 7-53 | Autoorganizzazione in fisica, chimica e biologia; clima (par. 8) | 3, 11, 12 | A |
+| I | 7-53 | Autoorganizzazione in fisica, chimica e biologia; clima (par. 8) | 3, 12, 13 | A |
 | II | 54-92 | Non equilibrio, *feedback*, entropia, stabilità, biforcazione | 1, 3 | A |
 | III | 93-168 | Spazio delle fasi, cicli limite, attrattori, automi cellulari | 1, 3 | B |
-| IV | 169-223 | Fluttuazioni, transizioni fra stati, informazione | 3, 12 | B |
+| IV | 169-223 | Fluttuazioni, transizioni fra stati, informazione | 3, 13 | B |
 | V | 224-250 | Irreversibilità e fondamenti della meccanica | nessuno | C |
-| VI | 251-278 | Risposta immunitaria, clima, insetti sociali, sistemi umani | 6, 8, 11, 12 | A |
-| App. A, B | 281-302 | Stabilità lineare e biforcazione | 1, 12 | B |
+| VI | 251-278 | Risposta immunitaria, clima, insetti sociali, sistemi umani | 6, 8, 12, 13 | A |
+| App. A, B | 281-302 | Stabilità lineare e biforcazione | 1, 13 | B |
 | App. C | 303-310 | Moti risonanti nei sistemi conservativi | nessuno | C |
-| App. D | 311-317 | Attrattore climatico ricavato da una serie temporale | 12 | B, con cautela |
+| App. D | 311-317 | Attrattore climatico ricavato da una serie temporale | 13 | B, con cautela |
 | App. E | da 318 | Processi primordiali e cosmologia | nessuno | C |
 
 ## 3. Passi cardine
 
 | Pagine | Passo | Uso |
 |---|---|---|
-| 48-49 | Ghiaccio e albedo come ciclo di *feedback* positivo; il clima come sistema lontano dall'equilibrio | Modulo 12 |
+| 48-49 | Ghiaccio e albedo come ciclo di *feedback* positivo; il clima come sistema lontano dall'equilibrio | Modulo 13 |
 | 66-67 | Biosfera in stato di non equilibrio; piccole deviazioni accolte o amplificate | Modulo 3 |
 | 67-72 | Non linearità e *feedback*; attivazione e inibizione enzimatica | Modulo 1 |
 | 74 | Bilancio dell'entropia di un sistema aperto: scambio con l'esterno e produzione interna | Modulo 3 |
 | 158-163 | Automi cellulari e attrattori come strumenti di riconoscimento | Moduli 3 e 4 |
-| 196 | La complessità è collocata fra il disordine e un'uniformità paragonata a un fossile, che gli autori chiamano stato «omeostatico» | Moduli 3 e 13 |
+| 196 | La complessità è collocata fra il disordine e un'uniformità paragonata a un fossile, che gli autori chiamano stato «omeostatico» | Moduli 3 e 14 |
 | 258-261 | Modello della risposta immunitaria contro cellule che proliferano, equazioni 6.3-6.6 | Moduli 6 e 7 |
 | 264-266 | Bilancio energetico della Terra, tre stati stazionari, transizioni indotte dalle fluttuazioni, equazioni 6.7-6.9 | Moduli 10 e 12 |
 | 267-274 | Reclutamento delle formiche: l'imprecisione individuale favorisce la scoperta di nuove fonti | Modulo 8 |
@@ -86,9 +86,9 @@ Il libro non fornisce valori numerici per la figura 6.5. Con parametri scelti pe
 | Figura | Modulo | Che cosa mostra |
 |---|---|---|
 | Celle di Bénard | 3 | L'ordine compare oltre una soglia del vincolo termico |
-| Due valli, una soglia | 6, 12 | La stessa superficie di potenziale letta come infezione e come clima |
+| Due valli, una soglia | 6, 13 | La stessa superficie di potenziale letta come infezione e come clima |
 | Isteresi immunitaria | 7 | La guarigione richiede una risposta più intensa di quella sufficiente a prevenire |
-| Risonanza stocastica | 12 | Una forzatura debole e il rumore producono insieme il passaggio fra i due climi |
+| Risonanza stocastica | 13 | Una forzatura debole e il rumore producono insieme il passaggio fra i due climi |
 | Formiche e nuove fonti | 8 | Il tasso di errore ottimale nella ricerca |
 
 ## 7. Cautele

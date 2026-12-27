@@ -1,19 +1,19 @@
-// The deck of the Amphitrite with its machines, joined by the exchange of the cards, on a day when some carry a copy.
+// The terraces of Themis with their machines, joined by the exchange of the cards, on a day when some carry a copy.
 import { it } from '../../common/i18n.mjs';
 import { generator } from '../../system/random.mjs';
 import { grid } from '../../system/network.mjs';
 import { outbreak } from '../../system/outbreak.mjs';
 import { Scene } from '../engine/scene.mjs';
-import { hull } from '../hull.mjs';
+import { island } from '../island.mjs';
 
 const [SIDE, STEP, X, Y] = [18, 48, 62, 14];
 const DAY = 9;
 
 export function figure() {
   const scene = new Scene(
-    it`Il ponte dell’Anfitrite con quaranta macchine collegate fra loro: alcune portano una copia della scheda, altre sono state ripulite, le altre non sono mai state raggiunte`,
+    it`Le terrazze di Themis con quaranta macchine collegate fra loro: alcune portano una copia della scheda, altre sono state ripulite, le altre non sono mai state raggiunte`,
   );
-  hull(scene);
+  island(scene);
   const network = grid(40);
   const { struck, cleaned, from } = outbreak(network, 1, { spread: 0.3, find: 0.12 }, generator(33));
   const corner = i => [X + network.places[i][0] * STEP, Y + network.places[i][1] * 28];

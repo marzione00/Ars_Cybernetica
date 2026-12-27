@@ -64,9 +64,11 @@ export function place(italian, english) {
   };
 }
 export const labLink = (where, query = '') => `${where.home}lab.html${query}`;
+export const planetLink = where => where.home + both('pianeta.html', 'planet.html');
+export const gameLink = where => where.home + both('gioco.html', 'game.html');
 export const creditsLink = where => where.home + both('crediti.html', 'credits.html');
 
-/** A page. styles and script are paths under assets/, without their extension; figures are the names of those it shows. */
+/** A page. part: the part of the book, from 0, for the background. styles and script are paths under assets/, without their extension; figures are the names of those it shows. */
 export function page({
   where,
   title,
@@ -75,6 +77,7 @@ export function page({
   script,
   figures = [],
   background = true,
+  part = 1,
   current,
   main,
   bar = '',
@@ -82,6 +85,8 @@ export function page({
   const assets = where.root + 'assets/';
   const nav = [
     [labLink(where), both('Officina', 'Workshop'), 'lab'],
+    [planetLink(where), both('Pianeta', 'Planet'), 'planet'],
+    [gameLink(where), both('Gioco', 'Game'), 'game'],
     [creditsLink(where), both('Crediti', 'Credits'), 'credits'],
   ];
   return `<!doctype html>
@@ -107,7 +112,9 @@ export function page({
 ${['common/fonts', 'common/theme', 'common/signature', ...styles].map(one => `  <link rel="stylesheet" href="${assets}${one}.css">`).join('\n')}
   ${importMap(where.root, script, figures)}
   <script type="module" src="${assets}${script}.mjs"></script>${
-    background ? `\n  <script defer src="${assets}common/background.js"></script>` : ''
+    background
+      ? `\n  <script defer src="${assets}common/background.js" data-parte="${part + 1}"></script>`
+      : ''
   }
 </head>
 <body>

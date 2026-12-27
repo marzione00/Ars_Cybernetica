@@ -28,7 +28,7 @@ test('lo scarto che rimane', () => {
   // Before it settles the speed goes below its final value, and with a strength of 100 above it too.
   const strong = course('vento', { K: 100 }).filter(({ t }) => t > 15);
   assert.ok(Math.max(...strong.map(({ x }) => x)) > 16 - offset(100) + 0.01);
-  says('si ferma a 15,4', 'da 0,6 a 0,33 nodi', 'da 0,18 a 0,09', 'scesa a tredici');
+  says('si ferma a 15,4', 'da 0,6 a 0,33 giri', 'da 0,18 a 0,09', 'scesa a tredici');
 });
 test('la seconda ruota annulla lo scarto e misura il vento', () => {
   const [speed, added] = shown('seconda_ruota');
@@ -62,7 +62,7 @@ test('la caccia e il suo confine', () => {
   assert.ok(width({ K: 0, q: 5 }, 80, 120) > width({ K: 0, q: 5 }, 20, 60));
   assert.equal(Math.round((2 * Math.PI) / Math.sqrt(5 / 10)), 9);
   assert.equal(RUNS.length, 3);
-  says('fra meno di otto nodi e più di venticinque', 'circa nove minuti', '\\approx 21{,}9');
+  says('fra meno di otto giri e più di venticinque', 'circa nove minuti', '\\approx 21{,}9');
 });
 test('la burrasca', () => {
   assert.ok((16 + 5) / 0.16 > 130);
@@ -94,7 +94,7 @@ test('gli esercizi a mano', () => {
     [limit(8, 4, 4), limit(8, 2, 4), limit(8, 4, 8)].map(v => rounded(v, 1)),
     [9.4, 15.6, 16.9],
   );
-  // The same condition gives the limit of the ship of the chapter.
+  // The same condition gives the limit of the engine of the chapter.
   near(((5 + 2) * (1 + 4)) / (5 * 2 * 0.16), strongest(25), 1e-9);
   assert.ok(voyage({ K: 25, q: 22 }, 300).at(-1).t === 300);
 });

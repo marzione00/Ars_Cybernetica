@@ -1,5 +1,5 @@
 ---
-sottotitolo: Cronache dell’Anfitrite · Le vasche della prima serra
+sottotitolo: Cronache di Themis · Le vasche di Hedera
 apertura: Quattro vasche erano state collegate in una notte da un operaio che non possedeva alcuno schema. Alcuni tubi erano certamente invertiti, e una vasca avrebbe dovuto traboccare entro poche ore. Dopo cinque giorni nessuna aveva traboccato.
 copertina: vasche
 ---
@@ -14,7 +14,7 @@ Ashby lo chiamò omeostato. L’anno seguente la rivista *Time* riferì che lo c
 
 ## Quattro cassette e venticinque contatti {#vasche}
 
-Sull’*Anfitrite* le vasche della prima serra si versavano acqua a vicenda. Un tubo che partiva da una vasca troppo piena poteva riempirne un’altra oppure vuotarla, secondo il modo in cui era stato montato, e nessuno lo sapeva. Il meccanico ragionò sugli scostamenti dal livello ordinario, misurati in palmi. Lasciata a sé stessa ogni vasca riprende il proprio livello in circa un’ora, grazie a uno sfioratore. Le altre la spingono in un senso o nell’altro, ciascuna in proporzione al proprio scostamento. L’orlo si trova poco più di un palmo sopra il livello ordinario, e il fondo poco più di un palmo sotto.
+A Themis le vasche di Hedera, la prima serra, si versavano acqua a vicenda. Un tubo che partiva da una vasca troppo piena poteva riempirne un’altra oppure vuotarla, secondo il modo in cui era stato montato, e nessuno lo sapeva. Il meccanico Alnus ragionò sugli scostamenti dal livello ordinario, misurati in palmi. Lasciata a sé stessa ogni vasca riprende il proprio livello in circa un’ora, grazie a uno sfioratore. Le altre la spingono in un senso o nell’altro, ciascuna in proporzione al proprio scostamento. L’orlo si trova poco più di un palmo sopra il livello ordinario, e il fondo poco più di un palmo sotto.
 
 Sotto ogni vasca egli aprì la cassetta. Vi trovò un selettore con venticinque contatti, disposti in cerchio, e a ogni contatto corrispondeva un diverso modo di aprire e chiudere i tubi in arrivo. I venticinque modi non seguivano alcun criterio. Sembravano estratti a sorte, e come egli apprese più tardi lo erano. Una volta all’ora un orologio esaminava il galleggiante. Se la vasca si trovava a più di un palmo dal livello ordinario il selettore scattava al contatto seguente. In caso contrario non accadeva nulla.
 
@@ -39,7 +39,7 @@ Un altro campione corrisponde a un altro operaio. Con una forza di 2 una serra s
 Le prime dieci ore di una serra. Ogni curva è il livello di una vasca, i cerchi in alto segnano gli scatti dei selettori.
 ```
 
-Il comandante chiese quale delle venticinque posizioni fosse quella giusta. Il meccanico rispose che la domanda non aveva risposta. Una posizione è adatta soltanto insieme a quelle scelte dalle altre tre vasche, e la stessa combinazione diventerebbe disastrosa se un tubo venisse spostato. Le combinazioni possibili sono venticinque alla quarta, cioè 390.625. L’apparecchio non le aveva esaminate, e si era fermato alla prima che gli permetteva di fermarsi.
+Il provveditore Ilex chiese quale delle venticinque posizioni fosse quella giusta. Alnus rispose che la domanda non aveva risposta. Una posizione è adatta soltanto insieme a quelle scelte dalle altre tre vasche, e la stessa combinazione diventerebbe disastrosa se un tubo venisse spostato. Le combinazioni possibili sono venticinque alla quarta, cioè 390.625. L’apparecchio non le aveva esaminate, e si era fermato alla prima che gli permetteva di fermarsi.
 
 ## Un anello dentro un altro {#anelli}
 
@@ -51,7 +51,7 @@ I due anelli dell’omeostato. In menta quello rapido, formato dai livelli e dai
 
 L’anello lento riceve pochissima informazione. Sa soltanto se un livello ha superato il limite, e possiede una sola risposta, che è cambiare a caso. Non registra quali combinazioni ha già provato, e non misura se la nuova sia migliore della precedente. La sua efficacia proviene da un’asimmetria. Una combinazione instabile porta presto un livello oltre il limite, e con ciò si elimina da sé. Una combinazione stabile non provoca alcuno scatto, e perciò dura. Le combinazioni che restano sono quelle che non danno motivo di essere cambiate.
 
-Ashby chiamò ultrastabile un sistema di questo genere. La stabilità ordinaria consiste nel ritornare a un valore dopo un disturbo. L’ultrastabilità consiste nel ritornare a uno stato in cui la stabilità ordinaria è di nuovo possibile. Il meccanico volle metterla alla prova, e una mattina invertì tutti i tubi che partivano dalla prima vasca.
+Ashby chiamò ultrastabile un sistema di questo genere. La stabilità ordinaria consiste nel ritornare a un valore dopo un disturbo. L’ultrastabilità consiste nel ritornare a uno stato in cui la stabilità ordinaria è di nuovo possibile. Alnus volle metterla alla prova, e una mattina invertì tutti i tubi che partivano dalla prima vasca.
 
 ```figura nome=rovescio
 Le stesse vasche fra la novantesima e la centoquarantesima ora. Alla centesima vengono invertiti i tubi che partono dalla prima.
@@ -59,7 +59,7 @@ Le stesse vasche fra la novantesima e la centoquarantesima ora. Alla centesima v
 
 Per sette ore nulla cambiò. I livelli erano vicini all’ordinario, e un piccolo scostamento impiega qualche tempo a diventare visibile. Poi due vasche si allontanarono insieme, un livello superò il limite e i selettori ripresero a scattare. Dopo sette cambiamenti la serra era tranquilla. I tubi della prima vasca erano ancora invertiti. Qualche altro collegamento, altrettanto arbitrario, compensava adesso l’inversione, e chi avesse aperto le cassette per capire quale fosse avrebbe trovato soltanto numeri estratti a sorte.
 
-Il meccanico rimise allora i tubi nella posizione originaria, e scoprì un limite che la prova precedente aveva nascosto. La soluzione delle prime ore era perduta. I selettori non conservano alcuna traccia delle posizioni abbandonate, e una serra che ritorna in condizioni già incontrate può dover ricominciare la ricerca come se non le avesse mai conosciute. Un organismo che alternasse ogni giorno due ambienti con questo solo mezzo passerebbe la vita a cercare. Ashby lo riconobbe, e dedicò gli anni seguenti ad apparecchi più complicati, nei quali le soluzioni trovate potessero accumularsi. L’omeostato si adatta e non impara, e la differenza fra le due cose occuperà la seconda parte del libro, dove l’ufficio di sanità dovrà decidere quali rilevatori conservare.
+Alnus rimise allora i tubi nella posizione originaria, e scoprì un limite che la prova precedente aveva nascosto. La soluzione delle prime ore era perduta. I selettori non conservano alcuna traccia delle posizioni abbandonate, e una serra che ritorna in condizioni già incontrate può dover ricominciare la ricerca come se non le avesse mai conosciute. Un organismo che alternasse ogni giorno due ambienti con questo solo mezzo passerebbe la vita a cercare. Ashby lo riconobbe, e dedicò gli anni seguenti ad apparecchi più complicati, nei quali le soluzioni trovate potessero accumularsi. L’omeostato si adatta e non impara, e la differenza fra le due cose occuperà la seconda parte del libro, dove l’ufficio di sanità dovrà decidere quali rilevatori conservare.
 
 ## Quanti tentativi {#tentativi}
 
@@ -128,7 +128,7 @@ La probabilità di non avere ancora trovato collegamenti stabili, dopo un dato n
 
 ## Il prezzo dei collegamenti {#otto}
 
-La seconda serra aveva otto vasche, e il meccanico aveva notato che i suoi selettori scattavano ancora. La causa era ormai chiara. Una ricerca a caso riesce in poche ore con quattro vasche, e con otto può richiedere settimane. Con venti non finirebbe mai. Ashby aveva portato il ragionamento all’estremo. Se mille parti devono trovarsi contemporaneamente in ordine, ciascuna con una probabilità di un mezzo, i tentativi necessari sono due alla millesima, un numero di trecentodue cifre.
+Bellis, la seconda serra, aveva otto vasche, e Alnus aveva notato che i suoi selettori scattavano ancora. La causa era ormai chiara. Una ricerca a caso riesce in poche ore con quattro vasche, e con otto può richiedere settimane. Con venti non finirebbe mai. Ashby aveva portato il ragionamento all’estremo. Se mille parti devono trovarsi contemporaneamente in ordine, ciascuna con una probabilità di un mezzo, i tentativi necessari sono due alla millesima, un numero di trecentodue cifre.
 
 La medesima quantità di parti può essere messa in ordine molto più rapidamente se le parti sono in gran misura indipendenti. Chi apre una serratura a combinazione provando tutte le cifre insieme impiega un tempo enorme. Se la serratura lasciasse udire uno scatto per ogni cifra giusta, si potrebbe trovarle una alla volta. In una serra lo scatto corrisponde alla separazione. Un gruppo di vasche che ha raggiunto la quiete la conserva mentre l’altro cerca ancora.
 
@@ -165,11 +165,11 @@ show "cambiamenti dei collegamenti" jumps(H);
 show "serre che hanno trovato la quiete" calm(H);
 ```
 
-Con tutti i tubi aperti otto vasche richiedono centinaia di scatti, e dopo dieci giorni oltre metà delle serre li sta ancora producendo. Chiudendo tre tubi su quattro bastano pochi scatti, e la quiete arriva quasi sempre. Il meccanico chiuse i tubi. Osservò che in questo modo le vasche si aiutavano anche meno, e che un guasto in una di esse non sarebbe più stato compensato dalle lontane. Una regolazione per tentativi richiede che le parti siano collegate abbastanza da correggersi e abbastanza poco da poter cercare.
+Con tutti i tubi aperti otto vasche richiedono centinaia di scatti, e dopo dieci giorni oltre metà delle serre li sta ancora producendo. Chiudendo tre tubi su quattro bastano pochi scatti, e la quiete arriva quasi sempre. Alnus chiuse i tubi. Osservò che in questo modo le vasche si aiutavano anche meno, e che un guasto in una di esse non sarebbe più stato compensato dalle lontane. Una regolazione per tentativi richiede che le parti siano collegate abbastanza da correggersi e abbastanza poco da poter cercare.
 
 ## Quante risposte occorrono {#varieta}
 
-La dottoressa, che era scesa nella serra per esaminare alcune piante, pose una domanda diversa. Riguardava le persiane di vetro, che uno dei mozzi apriva o chiudeva secondo il tempo. Il tempo poteva presentarsi in molti modi, e le persiane avevano poche posizioni. Volle sapere quanto fosse possibile, con quelle posizioni, mantenere una temperatura costante, supponendo che il mozzo fosse il più abile del mondo.
+La dottoressa Silene, che era scesa nella serra per esaminare alcune piante, pose una domanda diversa. Riguardava le persiane di vetro, che uno degli apprendisti apriva o chiudeva secondo il tempo. Il tempo poteva presentarsi in molti modi, e le persiane avevano poche posizioni. Volle sapere quanto fosse possibile, con quelle posizioni, mantenere una temperatura costante, supponendo che l’apprendista fosse il più abile del mondo.
 
 Ashby aveva trattato il problema come un gioco nel libro che pubblicò nel 1956. Il disturbo sceglie una riga di una tabella, il regolatore sceglie una colonna dopo avere visto la riga, e la casella indica l’esito. In ogni colonna gli esiti sono tutti diversi, perché la stessa posizione delle persiane con il sole e con la nebbia dà temperature differenti.
 
@@ -195,7 +195,7 @@ Ashby riassunse il risultato in una frase, secondo la quale soltanto la varietà
 Il numero minimo di temperature con ventiquattro condizioni del tempo, secondo il numero delle posizioni delle persiane.
 ```
 
-```banco nome=persiane titolo="Il migliore dei mozzi" vista=curve
+```banco nome=persiane titolo="Il migliore degli apprendisti" vista=curve
 // Il numero minimo di esiti che un regolatore perfetto può ottenere.
 
 // In quanti modi può presentarsi il tempo.
@@ -216,7 +216,7 @@ show "varietà che rimane, in bit" e;
 
 La legge spiega una particolarità dell’omeostato. Le venticinque posizioni di ogni selettore sembravano uno spreco, dal momento che ne serviva una sola. Ciascuna è però una risposta a un guasto diverso. Un selettore con due posizioni avrebbe potuto rimediare a pochi errori di montaggio. Le combinazioni di quattro selettori sono centinaia di migliaia, e la loro varietà copre quella dei guasti che un operaio stanco può commettere in una notte. Il caso produce le risposte senza sapere a quali domande serviranno, e il limite seleziona fra di esse.
 
-Dalla legge discende anche una condizione che non riguarda il numero. Un regolatore deve ricevere informazione sul disturbo o sui suoi effetti. Con mille posizioni delle persiane, un mozzo bendato otterrebbe tante temperature diverse quante sono le condizioni del tempo.
+Dalla legge discende anche una condizione che non riguarda il numero. Un regolatore deve ricevere informazione sul disturbo o sui suoi effetti. Con mille posizioni delle persiane, un apprendista bendato otterrebbe tante temperature diverse quante sono le condizioni del tempo.
 
 ## Altri che cercano a caso {#altrove}
 
@@ -226,7 +226,7 @@ Una regola simile permise negli anni Settanta di far comunicare molti calcolator
 
 ## Tre ricerche {#paragone}
 
-| Aspetto | La serra dell’*Anfitrite* | La rete su un solo cavo | Il batterio che nuota |
+| Aspetto | La serra di Themis | La rete su un solo cavo | Il batterio che nuota |
 | --- | --- | --- | --- |
 | Che cosa segnala l’insuccesso | Un livello oltre il limite | Una collisione | Un peggioramento dell’ambiente |
 | Che cosa viene cambiato a caso | I collegamenti di una vasca | Il tempo di attesa | La direzione |
@@ -236,15 +236,25 @@ Una regola simile permise negli anni Settanta di far comunicare molti calcolator
 
 L’ultima riga impedisce di considerare l’omeostato un sistema che si regola da sé in ogni senso. I collegamenti li trova per tentativi. Il limite, l’orologio, il selettore e la regola secondo cui si scatta quando il limite è superato sono stati progettati. Ashby ne era consapevole, e distingueva le variabili essenziali di un organismo, come la temperatura del sangue o la quantità di zucchero, da tutte le altre. Un animale può modificare il proprio comportamento a caso quando ha fame, a condizione che qualcosa abbia già stabilito che la fame va evitata.
 
-Per la biosfera la ricerca per tentativi appare a prima vista una spiegazione promettente. Un pianeta che cambiasse stato ogni volta che le condizioni diventano estreme, e che conservasse quelle tollerabili, finirebbe per trovarsi in uno stato durevole. Il paragone richiede però che gli elementi siano tutti presenti. Occorre un limite, qualcosa che scatti quando il limite è superato, una sorgente di alternative e, soprattutto, la possibilità di fallire più volte senza scomparire. Una serra che trabocca si può asciugare. Il capitolo 9 chiederà quali di questi elementi la Terra possieda.
+Per la biosfera la ricerca per tentativi appare a prima vista una spiegazione promettente. Un pianeta che cambiasse stato ogni volta che le condizioni diventano estreme, e che conservasse quelle tollerabili, finirebbe per trovarsi in uno stato durevole. Il paragone richiede però che gli elementi siano tutti presenti. Occorre un limite, qualcosa che scatti quando il limite è superato, una sorgente di alternative e, soprattutto, la possibilità di fallire più volte senza scomparire. Una serra che trabocca si può asciugare. Il capitolo 10 chiederà quali di questi elementi la Terra possieda.
 
-## Le lampade dei corridoi {#lampade}
+## Dall’isola alla Terra {#terra}
 
-Il comandante aveva ormai due spiegazioni. La velocità si manteneva perché qualcuno l’aveva progettata, e i livelli delle vasche perché un congegno li aveva cercati. Restavano le lampade.
+Le vasche di Hedera trovano l’equilibrio perché un selettore scatta quando il livello supera il limite. Sulla Terra qualcosa di simile è avvenuto più volte. Organismi nuovi hanno modificato l’aria o il clima fino a renderli insopportabili per molti, una parte degli abitanti è scomparsa, e con i superstiti è cominciato un assetto diverso.
 
-Nei corridoi della nave ve n’erano cento, ciascuna affidata a un mozzo. Nessun ordine di servizio stabiliva quando accenderle. Ogni mozzo ne guardava due altre, scelte secondo il proprio capriccio, e a ogni rintocco della campana accendeva o spegneva la propria secondo una regola che si era inventato la prima sera. Il comandante si era atteso un lampeggiare senza capo né coda. Il quarto giorno, risalendo dalla sala macchine, si era accorto che quasi tutte le lampade erano ferme, e che le poche rimanenti ripetevano sempre la stessa breve figura.
+```figura nome=isola_2
+Il secondo anello dell’isola, le vasche di Hedera, e ciò che vi corrisponde sulla Terra.
+```
 
-Domandò al meccanico dove si trovasse, in quel caso, la cassetta con i contatti. Il meccanico aveva cercato e non ve n’era alcuna. Nessun limite era stato stabilito, nessun mozzo aveva mai cambiato la propria regola. L’ordine era presente e nessuno lo aveva cercato.
+La somiglianza ha un limite, che i conti di questo capitolo permettono di misurare. L’omeostato di Ashby faceva una prova ogni poche ore, e ne aveva a disposizione quante ne voleva. Le grandi crisi della Terra si contano sulle dita. Con così pochi tentativi una ricerca a caso riesce soltanto se gli assetti stabili sono frequenti, oppure se il problema è diviso in parti quasi indipendenti, come le vasche separate in gruppi. Il capitolo 10 riprenderà la questione con il nome di selezione sequenziale.
+
+## Le lampade dei sentieri {#lampade}
+
+Ilex aveva ormai due spiegazioni. La velocità si manteneva perché qualcuno l’aveva progettata, e i livelli delle vasche perché un congegno li aveva cercati. Restavano le lampade.
+
+Lungo i sentieri del bosco, fra le terrazze e la sorgente, ve n’erano cento. Erano globi di vetro colmi di acqua marina, nei quali vivevano alghe che splendono quando vengono agitate, e per accenderne uno bastava far girare una paletta. All’inizio della stagione ciascuno veniva affidato a un apprendista. Nessun ordine di servizio stabiliva quando accenderle. Ogni apprendista ne guardava due altre, scelte secondo il proprio capriccio, e a ogni rintocco della campana accendeva o spegneva la propria secondo una regola che si era inventato la prima sera. Ilex si era atteso un lampeggiare senza capo né coda. Il quarto giorno, risalendo dalla sala della macchina, si era accorto che quasi tutte le lampade erano ferme, e che le poche rimanenti ripetevano sempre la stessa breve figura.
+
+Domandò ad Alnus dove si trovasse, in quel caso, la cassetta con i contatti. Alnus aveva cercato e non ve n’era alcuna. Nessun limite era stato stabilito, nessun apprendista aveva mai cambiato la propria regola. L’ordine era presente e nessuno lo aveva cercato.
 
 ## Esercizi {#esercizi}
 
@@ -266,7 +276,7 @@ Occorrono in media cinque tentativi, cioè quindici ore. In trenta ore se ne com
 
 ### Esercizio: Trenta avarie e cinque chiavi {#avarie}
 
-Una pompa può guastarsi in trenta modi. Il meccanico dispone di cinque interventi, e lo stesso intervento applicato a guasti diversi produce risultati diversi. Si calcoli il numero minimo di risultati che egli può ottenere, e quanti interventi gli occorrerebbero per ridurli a due. Si dica infine quanti bit di varietà mancano, nella situazione iniziale, per ottenere sempre lo stesso risultato.
+Una pompa può guastarsi in trenta modi. Alnus dispone di cinque interventi, e lo stesso intervento applicato a guasti diversi produce risultati diversi. Si calcoli il numero minimo di risultati che egli può ottenere, e quanti interventi gli occorrerebbero per ridurli a due. Si dica infine quanti bit di varietà mancano, nella situazione iniziale, per ottenere sempre lo stesso risultato.
 
 ```suggerimento
 La varietà degli esiti non può essere minore di $D / R$.
@@ -277,7 +287,7 @@ In bit la varietà che manca è $\log_2 30 - \log_2 5$.
 ```
 
 ```risposta
-I risultati sono almeno $30 / 5 = 6$. Per ridurli a due occorrono $30 / 2 = 15$ interventi, per ridurli a uno ne occorrono trenta. In bit si ha $\log_2 30 - \log_2 5 = \log_2 6 \approx 2{,}58$. Il meccanico può scegliere fra aumentare il numero dei propri interventi e ridurre quello dei guasti possibili, per esempio con una pompa più semplice. Le due strade hanno lo stesso effetto sul risultato.
+I risultati sono almeno $30 / 5 = 6$. Per ridurli a due occorrono $30 / 2 = 15$ interventi, per ridurli a uno ne occorrono trenta. In bit si ha $\log_2 30 - \log_2 5 = \log_2 6 \approx 2{,}58$. Alnus può scegliere fra aumentare il numero dei propri interventi e ridurre quello dei guasti possibili, per esempio con una pompa più semplice. Le due strade hanno lo stesso effetto sul risultato.
 ```
 
 ### Esercizio: Troppi tubi {#troppi_tubi}

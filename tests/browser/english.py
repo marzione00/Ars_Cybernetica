@@ -25,6 +25,15 @@ def main():
         for name in ('en/', 'en/credits.html'):
             page.goto(base + name)
             read(page, name)
+        page.goto(base + 'en/planet.html')
+        for model in page.locator('.models button').all():
+            model.click()
+            read(page, 'planet')
+        page.goto(base + 'en/game.html')
+        while page.get_by_role('button', name='Adapt').is_enabled():
+            page.get_by_role('button', name='Adapt').click()
+            page.get_by_role('button', name='End the turn').click()
+            read(page, 'game')
         page.goto(base)
         expect(page.locator('#english')).to_be_visible()
         report('pagine: testo in inglese, e quella italiana indica la versione inglese')

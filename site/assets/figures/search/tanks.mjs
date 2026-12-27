@@ -3,7 +3,7 @@
 import { it } from '../../common/i18n.mjs';
 import { Scene } from '../engine/scene.mjs';
 import { circle } from '../engine/space.mjs';
-import { hull } from '../hull.mjs';
+import { island } from '../island.mjs';
 
 const TANKS = [
   { at: [120, 48], level: 22, colour: 'teal' },
@@ -21,9 +21,9 @@ const PIPES = [
 
 export function figure() {
   const scene = new Scene(
-    it`Quattro vasche sul ponte dell’Anfitrite, collegate da tubi in modo irregolare; davanti a ciascuna una cassetta con una lancetta, e in una l’acqua ha quasi raggiunto l’orlo`,
+    it`Le quattro vasche di Hedera, collegate da tubi in modo irregolare; davanti a ciascuna una cassetta con una lancetta, e in una l’acqua ha quasi raggiunto l’orlo`,
   );
-  hull(scene);
+  island(scene);
   for (const [a, b] of PIPES)
     scene.wire(
       [

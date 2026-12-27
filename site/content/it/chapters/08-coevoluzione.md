@@ -1,6 +1,6 @@
 ---
-sottotitolo: Cronache dell’Anfitrite · La scheda riscritta
-apertura: La scheda della terza serra era tornata con due fori spostati, e nessuna memoria l’aveva riconosciuta. Il comandante chiese quante volte ciò si potesse ripetere, e quale delle due parti si sarebbe stancata per prima.
+sottotitolo: Cronache di Themis · La scheda riscritta
+apertura: La scheda della terza serra era tornata con due fori spostati, e nessuna memoria l’aveva riconosciuta. Il provveditore Ilex chiese quante volte ciò si potesse ripetere, e quale delle due parti si sarebbe stancata per prima.
 copertina: corsa
 ---
 
@@ -34,9 +34,9 @@ In Australia la stessa vicenda fu provocata dagli uomini. Nel 1950 il virus dell
 
 ## La scheda riscritta {#versioni}
 
-Sull’*Anfitrite* la dottoressa cominciò dalla domanda del comandante che si poteva calcolare. Una scheda ha sedici posizioni. L’ufficio conserva la memoria di ogni scheda dannosa scoperta, e una memoria riconosce qualunque scheda che abbia otto posizioni contigue uguali alla propria. Chi scrive la scheda deve dunque alterarla in modo che differisca da tutte le versioni già usate in ogni gruppo di otto posizioni. Occorreva sapere quante volte possa riuscirvi.
+Su Themis la dottoressa Silene cominciò dalla domanda di Ilex che si poteva calcolare. Una scheda ha sedici posizioni. L’ufficio conserva la memoria di ogni scheda dannosa scoperta, e una memoria riconosce qualunque scheda che abbia otto posizioni contigue uguali alla propria. Chi scrive la scheda deve dunque alterarla in modo che differisca da tutte le versioni già usate in ogni gruppo di otto posizioni. Occorreva sapere quante volte possa riuscirvi.
 
-Il meccanico fornì il dato che mancava. Aveva provato la scheda su una macchina isolata, cambiando un foro per volta, e aveva trovato che gli orari sbagliati dipendevano dalle posizioni dalla quinta alla decima. Le altre dieci si potevano modificare senza che il danno cessasse. Le sei centrali dovevano restare com’erano, altrimenti la scheda sarebbe diventata innocua.
+Il meccanico Alnus fornì il dato che mancava. Aveva provato la scheda su una macchina isolata, cambiando un foro per volta, e aveva trovato che gli orari sbagliati dipendevano dalle posizioni dalla quinta alla decima. Le altre dieci si potevano modificare senza che il danno cessasse. Le sei centrali dovevano restare com’erano, altrimenti la scheda sarebbe diventata innocua.
 
 ```figura nome=riscritta
 Le versioni della scheda della terza serra. Le posizioni dalla quinta alla decima, in rosso, sono quelle dalle quali dipende il danno.
@@ -73,7 +73,7 @@ let V = versions(M, r);
 show "versioni possibili" size(V);
 ```
 
-Abbassando la soglia a sei la scheda ha una sola versione, poiché una finestra può contenere la parte dannosa e nient’altro. A dieci le versioni diventano sedici. Una soglia bassa sembrerebbe quindi preferibile, e il capitolo 4 ne ha già mostrato il prezzo. Con sei posizioni contigue ogni memoria riconoscerebbe anche una scheda della nave su undici, e i falsi allarmi sarebbero continui.
+Abbassando la soglia a sei la scheda ha una sola versione, poiché una finestra può contenere la parte dannosa e nient’altro. A dieci le versioni diventano sedici. Una soglia bassa sembrerebbe quindi preferibile, e il capitolo 4 ne ha già mostrato il prezzo. Con sei posizioni contigue ogni memoria riconoscerebbe anche una scheda dell’isola su undici, e i falsi allarmi sarebbero continui.
 
 ```avanzato titolo="Perché chi scrive non resta bloccato prima del tempo"
 Si supponga che ogni posizione sia libera e che siano già state scritte $v < 2^r$ versioni, scelte comunque purché nessuna riconosca un’altra. Ne esiste sempre una ulteriore. Si associ a ogni combinazione di $r - 1$ posizioni un nodo e a ogni combinazione di $r$ un arco, che conduce dal nodo formato dalle prime $r - 1$ a quello formato dalle ultime. In una scheda le finestre successive formano un cammino di $\ell - r + 1$ archi, uno per ciascuna finestra.
@@ -83,13 +83,13 @@ Nella finestra $i$ gli archi già percorsi sono $v$, tutti diversi. In ogni nodo
 Le versioni sono esattamente $2^r$, qualunque sia l’ordine in cui chi scrive le sceglie. Con alcune posizioni obbligate l’argomento cade, perché un nodo può avere due archi in entrata e uno in uscita, e chi sceglie male può fermarsi prima di $2^f$.
 ```
 
-La previsione fu confermata. La scheda della terza serra ricomparve altre due volte in porti diversi, sempre riscritta, e ogni volta l’ufficio impiegò alcuni giorni a scoprirla. Dopo la quarta versione non si ripresentò. La dottoressa ricordò al comandante che il calcolo valeva con una riserva. L’ufficio dispone di dieci posti per la memoria, e quattro versioni vi trovavano posto. Con una scheda da 256 versioni le prime sarebbero state dimenticate prima che le ultime venissero usate, e chi scrive avrebbe potuto ricominciare da capo.
+La previsione fu confermata. La scheda della terza serra ricomparve altre due volte su battelli diversi, sempre riscritta, e ogni volta l’ufficio impiegò alcuni giorni a scoprirla. Dopo la quarta versione non si ripresentò. Silene ricordò a Ilex che il calcolo valeva con una riserva. L’ufficio dispone di dieci posti per la memoria, e quattro versioni vi trovavano posto. Con una scheda da 256 versioni le prime sarebbero state dimenticate prima che le ultime venissero usate, e chi scrive avrebbe potuto ricominciare da capo.
 
-## Una flotta che cambia metodo {#inseguimento}
+## Un arcipelago che cambia metodo {#inseguimento}
 
 Due mesi dopo arrivò una scheda nuova. Produceva gli stessi orari sbagliati con una diversa disposizione di fori, e la parte dannosa occupava adesso le ultime posizioni. Nessuna versione della precedente le somigliava. Chi scriveva aveva rinunciato alla vecchia scheda e ne aveva composta un’altra.
 
-Lo scrivano interrogò gli uffici delle altre navi della compagnia. Ve ne erano di due generi. Alcuni guardavano con maggiore attenzione la metà sinistra delle schede, altri la destra. In ogni porto chi scriveva osservava quali uffici fossero più comuni e preparava le schede contro quelli. Le navi, a loro volta, abbandonavano il metodo che procurava i danni maggiori.
+Lo scrivano Cyperus interrogò gli uffici delle altre isole dell’arcipelago. Ve ne erano di due generi. Alcuni guardavano con maggiore attenzione la metà sinistra delle schede, altri la destra. In ogni isola chi scriveva osservava quali uffici fossero più comuni e preparava le schede contro quelli. Le isole, a loro volta, abbandonavano il metodo che procurava i danni maggiori.
 
 Sia $h$ la quota degli uffici che guardano a sinistra, e $p$ quella delle schede scritte contro di loro. Una scheda passa quando incontra l’ufficio contro il quale è stata scritta. Se prevalgono gli uffici di sinistra conviene scrivere contro di essi, e $p$ aumenta. Quando $p$ supera la metà guardare a sinistra diventa svantaggioso, e $h$ diminuisce.
 
@@ -98,9 +98,9 @@ Le due quote nel corso del tempo. Il cerchio azzurro segna il punto in cui valgo
 ```
 
 ```banco nome=inseguimento titolo="Uffici e schede si inseguono" vista=phase
-// Le navi abbandonano il metodo più colpito, chi scrive le schede si rivolge contro quello più comune.
+// Le isole abbandonano il metodo più colpito, chi scrive le schede si rivolge contro quello più comune.
 
-// La rapidità con cui le navi cambiano metodo.
+// La rapidità con cui le isole cambiano metodo.
 param "rapidità degli uffici" a = 0.1 in 0.02..0.3;
 // La rapidità con cui cambiano le schede.
 param "rapidità delle schede" b = 0.1 in 0.02..0.3;
@@ -122,7 +122,7 @@ run 700;
 show "schede che passano, in media" m;
 ```
 
-Le due quote percorrono un’orbita chiusa. Con i valori iniziali un giro dura 140 giorni, e la quota delle schede che passano oscilla fra il 40% e il 60%. La media di cinque giri è la metà. Raddoppiando la rapidità con cui le navi cambiano metodo la media non si sposta. Lo stesso accade raddoppiando quella di chi scrive. Una nave che osservasse soltanto i propri progressi vedrebbe periodi di successo e periodi di difficoltà, e potrebbe attribuire i primi al merito e i secondi alla sfortuna.
+Le due quote percorrono un’orbita chiusa. Con i valori iniziali un giro dura 140 giorni, e la quota delle schede che passano oscilla fra il 40% e il 60%. La media di cinque giri è la metà. Raddoppiando la rapidità con cui le isole cambiano metodo la media non si sposta. Lo stesso accade raddoppiando quella di chi scrive. Un’isola che osservasse soltanto i propri progressi vedrebbe periodi di successo e periodi di difficoltà, e potrebbe attribuire i primi al merito e i secondi alla sfortuna.
 
 ```calcolo titolo="La media che non si sposta"
 Il modello è
@@ -142,7 +142,7 @@ $$q = h p + (1 - h)(1 - p) = \frac{1}{2} + \frac{(2 h - 1)(2 p - 1)}{2}$$
 Dalla seconda equazione $2 h - 1$ è la derivata di $\frac{1}{b} \ln \frac{p}{1 - p}$. Il prodotto $(2 h - 1)(2 p - 1)$ è quindi la derivata di una funzione della sola $p$, e il suo integrale su un giro è zero. La media di $q$ vale $1/2$ qualunque siano $a$, $b$ e il punto di partenza.
 ```
 
-Il risultato è più forte di quanto richieda la metafora della Regina. Correre più in fretta non procura alcun vantaggio medio, neppure a chi corre da solo a una velocità maggiore dell’altro. Fermarsi sarebbe invece dannoso. Se le navi conservassero il metodo di sinistra, con $h = 0{,}8$, tutte le schede finirebbero per essere scritte contro di esso, e ne passerebbero otto su dieci.
+Il risultato è più forte di quanto richieda la metafora della Regina. Correre più in fretta non procura alcun vantaggio medio, neppure a chi corre da solo a una velocità maggiore dell’altro. Fermarsi sarebbe invece dannoso. Se le isole conservassero il metodo di sinistra, con $h = 0{,}8$, tutte le schede finirebbero per essere scritte contro di esso, e ne passerebbero otto su dieci.
 
 ```avanzato titolo="Gli avversari di ieri e di domani"
 La quantità $b \ln [h (1 - h)] + a \ln [p (1 - p)]$ resta costante lungo ogni orbita, come si verifica derivandola. Le orbite sono perciò chiuse e la loro ampiezza dipende dal punto di partenza. Vicino al centro il periodo è $4 \pi / \sqrt{a b}$, cioè 126 giorni con $a = b = 0{,}1$. A distanza maggiore è più lungo.
@@ -152,7 +152,7 @@ Si può ripetere sul modello l’esperimento di Heverlee, esponendo le schede di
 
 ## Paesaggi che si muovono {#paesaggi}
 
-Il modello della flotta contiene due soli metodi e due generi di schede. Una scheda vera ha sedici posizioni, un ufficio ha cento rilevatori, e ogni modifica agisce sulle altre parti di chi la compie. Per trattare questo caso la dottoressa ricorse a un’immagine introdotta da Sewall Wright e resa calcolabile da Stuart Kauffman.
+Il modello dell’arcipelago contiene due soli metodi e due generi di schede. Una scheda vera ha sedici posizioni, un ufficio ha cento rilevatori, e ogni modifica agisce sulle altre parti di chi la compie. Per trattare questo caso Silene ricorse a un’immagine introdotta da Sewall Wright e resa calcolabile da Stuart Kauffman.
 
 A ogni combinazione di caratteri corrisponde un adattamento, cioè una misura della riuscita di chi la possiede. Combinazioni che differiscono per un solo carattere sono vicine. L’insieme forma un paesaggio con cime e valli, nel quale una specie sale provando un carattere per volta e conservando i cambiamenti vantaggiosi. Quando raggiunge una cima si arresta.
 
@@ -303,7 +303,7 @@ Le mosse descritte da Nachenberg, nell’ordine in cui si sono succedute.
 
 Ogni mossa di chi scriveva aumentava il numero delle forme, e lasciava intatto un elemento. Il primo antivirus cercava una sequenza del virus. Quando il virus prese a cifrarsi rimase in chiaro la parte che lo decifrava, e fu cercata quella. Quando anche quest’ultima divenne variabile la ricerca dovette abbandonare la forma del programma e rivolgersi a ciò che esso fa. Il programma sospetto viene eseguito in un calcolatore simulato, dove non può arrecare danni, finché il suo corpo non compare in memoria. Il corpo deve compiere il proprio lavoro, e per questa ragione non può essere cambiato a piacere.
 
-Il meccanico dell’*Anfitrite* aveva applicato lo stesso principio quando aveva provato la scheda su una macchina isolata. Una posizione libera serve a chi si nasconde, una posizione obbligata serve a chi cerca. Il numero delle versioni dipende dalle posizioni libere nella finestra più povera, e la difesa migliora quando sceglie di guardare proprio quella.
+Alnus aveva applicato lo stesso principio quando aveva provato la scheda su una macchina isolata. Una posizione libera serve a chi si nasconde, una posizione obbligata serve a chi cerca. Il numero delle versioni dipende dalle posizioni libere nella finestra più povera, e la difesa migliora quando sceglie di guardare proprio quella.
 
 Vi è un limite che il capitolo 4 ha già incontrato. Decidere da un programma qualunque se sia un virus è impossibile in generale, come mostrò Cohen, e anche il calcolatore simulato deve a un certo punto interrompere la prova. Un programma può attendere più a lungo di chi lo osserva. La corsa riprende allora su un altro terreno.
 
@@ -313,25 +313,37 @@ L’evoluzione biologica ha prodotto soluzioni che hanno la medesima logica. I v
 
 ## Tre corse a confronto {#paragone}
 
-| Aspetto | L’*Anfitrite* e chi scrive le schede | Antivirus e virus informatici | Ospite e parassita |
+| Aspetto | Themis e chi scrive le schede | Antivirus e virus informatici | Ospite e parassita |
 | --- | --- | --- | --- |
 | Che cosa varia nell’attacco | Le posizioni libere della scheda | La forma del programma | Le molecole esposte |
 | Che cosa non può variare | Le sei posizioni che producono il danno | Il lavoro che il programma deve compiere | Le parti necessarie a infettare |
 | Come varia la difesa | Nuove memorie, un altro metodo di esame | Aggiornamenti preparati da persone | Selezione dei linfociti, rimescolamento dei geni |
 | Chi compie la mossa | Qualcuno che osserva e progetta | Qualcuno che osserva e progetta | Nessuno, la variazione è casuale |
-| Quanto dura una mossa | Un viaggio | Ore o giorni | Da giorni a molte generazioni |
+| Quanto dura una mossa | Una stagione | Ore o giorni | Da giorni a molte generazioni |
 
 La quarta riga separa l’ultima colonna dalle altre due. Chi scrive un virus informatico studia l’antivirus prima di agire, e può compiere un cambiamento che nessuna successione di piccoli miglioramenti avrebbe prodotto. Il modello dei paesaggi descrive mosse cieche, provate una per volta. Applicato ai calcolatori vale come termine di paragone, e la sua conclusione sull’altezza media non può esservi trasferita senza prove.
 
 Per la biosfera il capitolo fornisce un risultato da ricordare. In un sistema di parti che si adattano l’una all’altra ogni parte agisce a proprio vantaggio, ogni cambiamento conservato è un miglioramento per chi lo compie, e l’adattamento medio può rimanere vicino a quello di una combinazione casuale. La selezione che opera sulle parti non garantisce il buon funzionamento dell’insieme. Chi volesse sostenere che gli organismi migliorano nel loro complesso le condizioni della Terra dovrà indicare per quale via ciò accada.
 
-## La tempesta {#tempesta}
+## Dall’isola alla Terra {#terra}
 
-Il comandante ricevette due risposte. La scheda della terza serra poteva essere riscritta tre volte dopo la prima, e la prova era stata superata. Alla seconda domanda la dottoressa rispose che nessuna delle due parti si sarebbe stancata. Finché vi fosse stato qualcuno a scrivere schede l’ufficio avrebbe dovuto cambiare insieme a lui, e in media non avrebbe guadagnato terreno. Propose di giudicarlo d’ora in avanti da quanto si sarebbe perduto senza di esso.
+La vita corre anche contro qualcosa che non è vivo. Quando una specie modifica l’aria o il suolo, tutte le altre si trovano su un terreno diverso, come le specie di Kauffman quando l’avversario cambia un carattere. Il terreno però non risponde per proprio vantaggio, e la corsa è zoppa.
 
-Il comandante annotò la frase e passò a un’altra questione. Una tempesta occupava la rotta, e per quaranta giorni la nave non avrebbe toccato alcun porto. Le tre serre dovevano essere sigillate, vetri, condotti e porte. Nessuna scheda sarebbe entrata e nessuno avrebbe potuto regolare l’aria dall’esterno. Dentro sarebbero rimaste le piante, il terreno, l’acqua e ciò che vi abitava.
+```figura nome=isola_8
+L’ottavo anello dell’isola, i battelli, e ciò che vi corrisponde sulla Terra.
+```
 
-Il meccanico obiettò che in quelle condizioni ogni cosa avrebbe modificato le condizioni di tutte le altre, come le specie della dottoressa, senza che vi fosse un ufficio a sorvegliarle. Il comandante gli domandò se una serra chiusa si sarebbe governata da sé. Aggiunse che qualcuno lo aveva affermato per una serra molto più grande.
+Perfino le rocce hanno una storia che dipende da questa corsa. Robert Hazen e i suoi colleghi hanno contato le specie di minerali secondo l’epoca in cui divennero possibili. Un pianeta senza vita ne avrebbe forse millecinquecento. La Terra ne aveva, all’epoca del loro lavoro, circa 4.300, e la maggior parte esiste, direttamente o indirettamente, per opera dei viventi, soprattutto dell’ossigeno. I minerali non si riproducono e non competono. Sono la traccia lasciata sul terreno da chi correva.
+
+Se ne ricava una precisazione utile per la terza parte. Dire che la vita e la Terra si sono modificate a vicenda è esatto, e si può documentare con un martello da geologo. Dire che la Terra ne sia uscita migliore richiede di precisare per chi.
+
+## Il fumo del Tifone {#tifone}
+
+Ilex ricevette due risposte. La scheda della terza serra poteva essere riscritta tre volte dopo la prima, e la prova era stata superata. Alla seconda domanda Silene rispose che nessuna delle due parti si sarebbe stancata. Finché vi fosse stato qualcuno a scrivere schede l’ufficio avrebbe dovuto cambiare insieme a lui, e in media non avrebbe guadagnato terreno. Propose di giudicarlo d’ora in avanti da quanto si sarebbe perduto senza di esso.
+
+Ilex annotò la frase e passò a un’altra questione. Da qualche giorno il Tifone aveva ripreso a fumare. Quando fosse cominciata la cenere i battelli avrebbero smesso di attraccare, e le tre serre sarebbero state sigillate per quaranta giorni, vetri, condotti e porte. Nessuna scheda sarebbe entrata e nessuno avrebbe potuto regolare l’aria dall’esterno. Dentro sarebbero rimaste le piante, il terreno, l’acqua e ciò che vi abitava.
+
+Alnus obiettò che in quelle condizioni ogni cosa avrebbe modificato le condizioni di tutte le altre, come le specie di Silene, senza che vi fosse un ufficio a sorvegliarle. Ilex gli domandò se una serra chiusa si sarebbe governata da sé. Aggiunse che qualcuno lo aveva affermato per una serra molto più grande.
 
 ## Esercizi {#esercizi}
 
@@ -459,3 +471,4 @@ show "adattamento della seconda" fitness(R, 2);
 - E. Decaestecker e altri, *Host-Parasite ‘Red Queen’ Dynamics Archived in Pond Sediment*, «Nature» 450 (2007), pp. 870-873.
 - S. Gandon e altri, *Host-Parasite Coevolution and Patterns of Adaptation across Time and Space*, «Journal of Evolutionary Biology» 21 (2008), pp. 1861-1866.
 - C. Nachenberg, *Computer Virus-Antivirus Coevolution*, «Communications of the ACM» 40 (1997), n. 1, pp. 46-51.
+- R. M. Hazen e altri, *Mineral Evolution*, «American Mineralogist» 93 (2008), pp. 1693-1720.

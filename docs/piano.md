@@ -14,25 +14,23 @@ Edelman riassume in tre condizioni i sistemi selettivi: una sorgente di varietà
 | **6 · Un’immunità costruita** | Panum alle Fær Øer; ARTIS e LISYS | L’equilibrio fra memoria, ricambio dei rilevatori e falsi allarmi | Hofmeyr e Forrest; Glickman, Balthrop e Forrest; Floreano e Mattiussi, § 5.8 |
 | **7 · La difesa che ferisce** | Donath e Landsteiner, 1904; gli aggiornamenti difettosi del 2010 e del 2024 | Le due soglie della bistabilità e l’isteresi | Nicolis e Prigogine, cap. 6; Garay e Lefever; Axelsson |
 | **8 · Correre per restare fermi** | La legge di Van Valen, 1973; il fango di Heverlee | Il numero delle versioni di una scheda e l’effetto della coevoluzione sull’adattamento medio | Kauffman, cap. 6; Decaestecker e altri; Nachenberg |
-| **9 · Le definizioni di Gaia** | L’ipotesi di Lovelock e Margulis | La distinzione fra le cinque versioni, l’effetto dell’osservatore e una misura di quanto del successo di un pianeta appartenga al meccanismo | Tyrrell, 2013 e 2020; Jabr; Lenton e altri |
-| **10 · Il mondo delle margherite** | Watson e Lovelock, 1983 | La temperatura di due varietà che convivono, l’intervallo di regolazione e la condizione sull’effetto locale dalla quale dipende | Watson e Lovelock; Robertson e Robinson; Tyrrell |
-| **11 · I cicli della Terra** | Ebelmen, 1845; la ricerca di un termostato geologico | Lo scarto che il termostato delle rocce lascia, l’effetto della vita sul valore mantenuto e la proporzione fissata dalla concorrenza nel ciclo dell’azoto | Walker, Hays e Kasting; Schwartzman e Volk; Tyrrell; Jabr |
-| **12 · Le soglie del clima** | La Terra ghiacciata, Budyko 1969 | I tre equilibri del bilancio di energia, equazione 6.7, le due soglie e il rallentamento che le annuncia | Nicolis e Prigogine, cap. 6; Budyko; Hoffman e altri; Benzi e altri; Tyrrell |
-| **13 · Regolatori a confronto** | Le tre origini della regolazione, Wallace 1858 | Il costo in tentativi delle tre origini, le tre condizioni di Edelman tolte una per volta, una griglia di dieci regolatori e un censimento di pianeti | Edelman; Nicolis e Prigogine; Kauffman; Conant e Ashby; Ray; Tyrrell |
+| **9 · La vita in comune** | I quindici rifiuti di Lynn Margulis, 1967; gli ipercicli di Eigen | La parte di eredità oltre la quale un inquilino giova a chi lo ospita, la lunghezza massima di un messaggio copiato con errori, il numero di volte che la materia viene usata | Sagan; Jeon; Bull e altri; Eigen e Schuster; Boerlijst e Hogeweg; il carteggio Lovelock-Margulis |
+| **10 · Le definizioni di Gaia** | L’ipotesi di Lovelock e Margulis | La distinzione fra le cinque versioni, l’effetto dell’osservatore e una misura di quanto del successo di un pianeta appartenga al meccanismo | Tyrrell, 2013 e 2020; Jabr; Lenton e altri |
+| **11 · Il mondo delle margherite** | Watson e Lovelock, 1983 | La temperatura di due varietà che convivono, l’intervallo di regolazione e la condizione sull’effetto locale dalla quale dipende | Watson e Lovelock; Robertson e Robinson; Tyrrell |
+| **12 · I cicli della Terra** | Ebelmen, 1845; la ricerca di un termostato geologico | Lo scarto che il termostato delle rocce lascia, l’effetto della vita sul valore mantenuto e la proporzione fissata dalla concorrenza nel ciclo dell’azoto | Walker, Hays e Kasting; Schwartzman e Volk; Tyrrell; Jabr |
+| **13 · Le soglie del clima** | La Terra ghiacciata, Budyko 1969 | I tre equilibri del bilancio di energia, equazione 6.7, le due soglie e il rallentamento che le annuncia | Nicolis e Prigogine, cap. 6; Budyko; Hoffman e altri; Benzi e altri; Tyrrell |
+| **14 · Regolatori a confronto** | Le tre origini della regolazione, Wallace 1858 | Il costo in tentativi delle tre origini, le tre condizioni di Edelman tolte una per volta, una griglia di dieci regolatori e un censimento di pianeti | Edelman; Nicolis e Prigogine; Kauffman; Conant e Ashby; Ray; Tyrrell |
 
-## La traversata
+## La vicenda
 
-La vicenda dell’*Anfitrite* accompagna i capitoli nell’ordine. Nei primi tre l’equipaggio scopre che la velocità, la temperatura delle serre e la distribuzione dei compiti si mantengono da sole, per ragioni diverse. Dal quarto all’ottavo l’ufficio di sanità affronta le schede che si copiano. Dal nono al dodicesimo le serre vengono sigillate per una tempesta, e il meccanico deve capire fino a che punto si governino senza di lui. Nell’ultimo si legge finalmente il ruolo di equipaggio, con la riga rimasta in bianco.
+La vicenda di *Themis* accompagna i capitoli nell’ordine. Nei primi tre il provveditore scopre che la velocità della macchina, la temperatura delle serre e le lampade dei sentieri si mantengono da sole, per ragioni diverse. Dal quarto all’ottavo l’ufficio di sanità affronta le schede che si copiano. Nel nono lo stagno verde e una vecchia scheda vietata mostrano che un estraneo può diventare indispensabile. Dal decimo al tredicesimo le serre vengono sigillate contro la cenere del vulcano, e il meccanico deve capire fino a che punto si governino senza di lui. Nell’ultimo arriva la nave dell’ispettore, e si legge finalmente la riga rimasta in bianco nel registro delle cariche.
 
-Il capitolo 5 comincia dalla domanda con cui il 4 si chiude: quante schede derivano da una sola scheda sfuggita, prima che qualcuno se ne accorga. Il 6 comincia da quella con cui si chiude il 5: chi ricordi una scheda già riconosciuta, in un ufficio dove ogni rilevatore può essere sostituito. Il 7 comincia da quella con cui si chiude il 6: quanto sia costato un allarme dato dalla memoria per una scheda della nave. L’8 comincia da quella con cui si chiude il 7: quante volte una scheda possa essere riscritta per sfuggire ai rilevatori. Il 9 comincia da quella con cui si chiude l’8: se una serra sigillata si governi da sé.
+Ogni capitolo comincia dalla domanda con cui si chiude il precedente, e prima della conclusione porta sulla Terra il risultato ottenuto.
 
 ## Ordine di lavoro
 
-1. Capitolo 4, che fissa registro, ritmo, figure e strumenti. Completo.
-2. Capitoli 5–8, sull’immunità e sui virus informatici, la parte più estesa del libro. Completi.
-3. Capitoli 1–3, che forniscono la teoria della regolazione. Completi.
-4. Capitoli 9–12, e infine il 13. Completi.
+I quattordici capitoli sono completi nelle due lingue. Ciascuno comprende una decina di figure, quattro esercizi e le prove sui numeri citati. Alla terza parte appartengono anche due pagine nelle quali si gioca con i suoi modelli, *Costruisci un pianeta* e *Coabitanti*.
 
-Ogni capitolo comprende le due edizioni, una decina di figure, quattro esercizi e le prove sui numeri citati. Si pubblica un capitolo per volta, con un solo caricamento, per limitare i controlli automatici di GitHub.
+Restano da compiere la lettura integrale da parte dell’autore, i controlli su Safari e sul telefono descritti nel [protocollo](collaudo/protocollo.md), e la decisione sul deposito con DOI. Poi la versione 1.0.0.
 
-Il linguaggio dell’officina descrive reti di macchine dal capitolo 5, uffici di rilevatori dal 6, specie in corsa dall’8, omeostati dal 2, lampade dal 3 e pianeti dal 9.
+Il linguaggio dell’officina descrive reti di macchine dal capitolo 5, uffici di rilevatori dal 6, specie in corsa dall’8, omeostati dal 2, lampade dal 3 e pianeti dal 10.

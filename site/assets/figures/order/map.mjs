@@ -49,9 +49,9 @@ export function figure() {
   );
   scene.room([560, 60]);
   const steps = [
-    it`Con due lampade osservate la curva si trova sempre sotto la diagonale. A ogni rintocco due corridoi diversi si somigliano di più.`,
-    it`Partendo da corridoi quasi opposti la differenza scende a gradini, e in pochi rintocchi è trascurabile.`,
-    it`Con tre la curva comincia sopra la diagonale. Una lampada toccata in un corridoio ne altera altre, e la differenza cresce.`,
+    it`Con due lampade osservate la curva si trova sempre sotto la diagonale. A ogni rintocco due sentieri diversi si somigliano di più.`,
+    it`Partendo da sentieri quasi opposti la differenza scende a gradini, e in pochi rintocchi è trascurabile.`,
+    it`Con tre la curva comincia sopra la diagonale. Una lampada toccata in un sentiero ne altera altre, e la differenza cresce.`,
     it`Si arresta dove la curva attraversa la diagonale, a ${number(remains(3), 3)}. Più di un terzo delle lampade ha perduto ogni rapporto con lo stato che avrebbe avuto.`,
   ];
   const show = (k, t) => {

@@ -83,7 +83,7 @@ test('la soglia', () => {
   near(14 * atLeast(1, 0.5), 5.5, 0.05);
   says('da 0,69 a 0,14', 'dal 67 al 63%', 'al 29%', 'nel 22% dei casi', 'il 39% dei giorni');
 });
-test('la memoria, e la nave che cambia', () => {
+test('la memoria, e l’isola che cambia', () => {
   const at = params => mean('memoria', params, 200);
   const [none, ten, twenty, fifty] = [0, 10, 20, 50].map(m => at({ m }));
   near(none[0], 0.6, 0.02);

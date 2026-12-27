@@ -10,7 +10,7 @@ export function figure() {
   );
   const until = drawing(scene, 90, 140);
   const steps = [
-    it`Alla centesima ora il meccanico inverte i tubi che partono dalla prima vasca. Per qualche tempo nulla lo rivela, poiché i livelli sono vicini allo zero.`,
+    it`Alla centesima ora Alnus inverte i tubi che partono dalla prima vasca. Per qualche tempo nulla lo rivela, poiché i livelli sono vicini allo zero.`,
     it`Un piccolo scostamento cresce, e alla ${whole(LATE[0].t)}ª ora un livello supera il limite. I selettori riprendono a scattare.`,
     it`Dopo ${LATE.length} cambiamenti le vasche sono di nuovo stabili, con i tubi ancora invertiti. Due errori si compensano, e nessuno ha corretto il primo.`,
   ];

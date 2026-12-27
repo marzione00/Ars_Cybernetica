@@ -1,4 +1,4 @@
-// A stranger that passes often is taken for a card of the ship: the detectors that would recognise it are discarded
+// A stranger that passes often is taken for a card of the island: the detectors that would recognise it are discarded
 // during their trial.
 import { it } from '../../common/i18n.mjs';
 import { percent } from '../../common/numbers.mjs';

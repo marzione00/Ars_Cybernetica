@@ -61,11 +61,13 @@ Le ultime due righe servono per le prove nel browser e per controllare il codice
 | `unit/robustness` | programmi ostili o composti a caso, numeri estremi, limiti di calcolo, testi casuali di Markdown |
 | `unit/network` | reti e contagi, confrontati con la teoria |
 | `unit/chapter-04`, `unit/chapter-05` | i numeri citati nella prosa di ciascun capitolo |
+| `unit/game`, `unit/planet` | le regole di «Coabitanti», le partite senza lettore, il modello di «Costruisci un pianeta» |
 | `unit/chapters` | programmi, esercizi, corrispondenza fra le due lingue, figure in ogni momento |
 | `unit/notes` | un commento per ogni istruzione |
 | `unit/i18n`, `unit/pages`, `unit/modules` | traduzioni, politica delle pagine, collegamenti, dipendenze |
 | `browser/book` | un capitolo e l’officina usati come fa chi legge, anche sul telefono e senza JavaScript |
 | `browser/figures` | ogni figura percorsa per intero nelle due lingue, dentro la propria cornice |
+| `browser/play` | l’isola della pagina di ingresso, il pianeta da costruire e una partita intera di «Coabitanti» |
 | `browser/english` | nessuna parola italiana nelle pagine inglesi |
 | `browser/accessibility` | regole di axe-core nei due temi e a due larghezze, uso con la tastiera |
 | `browser/attacks` | testi e programmi ostili, cornici, ogni modulo dell’officina modificato |

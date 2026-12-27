@@ -1,4 +1,4 @@
-// How much a memory is worth on a ship that changes: the more cards are replaced, the sooner a detector that has been
+// How much a memory is worth on an island that changes: the more cards are replaced, the sooner a detector that has been
 // kept recognises one of the new ones by mistake, and is lost.
 import { it } from '../../common/i18n.mjs';
 import { percent } from '../../common/numbers.mjs';
@@ -8,12 +8,12 @@ import { RECALL } from './measured.mjs';
 
 export function figure() {
   const scene = new Sheet(
-    it`La quota di ritorni scoperti con la memoria scende dal novantaquattro al sessantadue per cento quando la nave cambia più in fretta, fino a raggiungere quella di un ufficio senza memoria`,
+    it`La quota di ritorni scoperti con la memoria scende dal novantaquattro al sessantadue per cento quando l’isola cambia più in fretta, fino a raggiungere quella di un ufficio senza memoria`,
   );
   const at = plot(
     scene,
     {
-      x: [0, 0.05, it`schede della nave sostituite ogni giorno`],
+      x: [0, 0.05, it`schede dell’isola sostituite ogni giorno`],
       y: [0.4, 1, it`ritorni scoperti`],
     },
     {

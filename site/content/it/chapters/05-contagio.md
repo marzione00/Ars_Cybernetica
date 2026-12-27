@@ -1,7 +1,7 @@
 ---
-sottotitolo: Cronache dell’Anfitrite · Il registro delle consegne
-apertura: Il comandante aveva chiesto quante schede si possano ricavare da una sola scheda sfuggita, prima che qualcuno se ne accorga. Lo scrivano ne trovò due in una settimana. Dalla prima non era stata ricavata alcuna copia, dalla seconda duecentottantaquattro.
-copertina: ponti
+sottotitolo: Cronache di Themis · Il registro delle consegne
+apertura: Il provveditore Ilex aveva chiesto quante schede si possano ricavare da una sola scheda sfuggita, prima che qualcuno se ne accorga. Lo scrivano Cyperus ne trovò due in una settimana. Dalla prima non era stata ricavata alcuna copia, dalla seconda duecentottantaquattro.
+copertina: terrazze
 ---
 
 ## Seimila macchine {#verme}
@@ -20,13 +20,13 @@ A verificarlo si dedicarono, nei laboratori IBM di Yorktown Heights, Jeffrey Kep
 
 Quasi tutti i virus, dunque, si estinguevano senza che alcuno li combattesse in particolare, e pochi si diffondevano. La differenza non dipendeva dai danni che erano capaci di produrre. Il capitolo ricostruisce il ragionamento che la spiega e, nella seconda parte, il rimedio che Kephart e White ne trassero.
 
-## La domanda del comandante {#domanda}
+## La domanda di Ilex {#domanda}
 
-Le macchine dell’*Anfitrite* che obbedivano a una scheda erano quattrocento. Ciascuna ne scambiava con poche altre, in media quattro, secondo consuetudini che nessuno aveva stabilito. Una pompa prestava la propria scheda a quella accanto, un forno la riceveva dal magazzino, il ponte inferiore ne mandava una copia al superiore. Quando fra le schede ne capitava una dannosa, il perforatore ne ricavava copie come di ogni altra, e i mozzi le consegnavano.
+Le macchine di Themis che obbedivano a una scheda erano quattrocento. Ciascuna ne scambiava con poche altre, in media quattro, secondo consuetudini che nessuno aveva stabilito. Una pompa prestava la propria scheda a quella accanto, un forno la riceveva dal magazzino, la terrazza inferiore ne mandava una copia alla superiore. Gli abitanti chiamavano quella rete il micelio, perché si era estesa da sola, come fa un fungo nel suolo del bosco, e nessuno ne possedeva la pianta. Quando fra le schede ne capitava una dannosa, il perforatore ne ricavava copie come di ogni altra, e gli apprendisti le consegnavano.
 
-Per rispondere al comandante la dottoressa aveva bisogno di due numeri. Il primo era il tempo che trascorre prima che una macchina colpita venga scoperta. Dai rapporti dei mesi precedenti risultava di quattro giorni, in media, con grandi differenze da un caso all’altro. Il secondo era la frequenza delle consegne. Lungo ciascun collegamento passava una copia ogni quattro giorni circa.
+Per rispondere a Ilex la dottoressa Silene aveva bisogno di due numeri. Il primo era il tempo che trascorre prima che una macchina colpita venga scoperta. Dai rapporti dei mesi precedenti risultava di quattro giorni, in media, con grandi differenze da un caso all’altro. Il secondo era la frequenza delle consegne. Lungo ciascun collegamento passava una copia ogni quattro giorni circa.
 
-I due tempi erano uguali, e lo scrivano ne dedusse che una scheda avesse una probabilità su due di passare lungo un dato collegamento prima di essere tolta. Con quattro collegamenti ne sarebbero derivate in media due schede. Ognuna delle due, trovandosi nella stessa condizione della prima, ne avrebbe prodotte altre due.
+I due tempi erano uguali, e Cyperus ne dedusse che una scheda avesse una probabilità su due di passare lungo un dato collegamento prima di essere tolta. Con quattro collegamenti ne sarebbero derivate in media due schede. Ognuna delle due, trovandosi nella stessa condizione della prima, ne avrebbe prodotte altre due.
 
 ```figura nome=discendenza
 La discendenza di una scheda. I tratti che non raggiungono alcuna macchina sono collegamenti lungo i quali la copia non è passata in tempo.
@@ -44,7 +44,7 @@ $$R = k \, T$$
 e vale 2 con $k = 4$. Il valore si riferisce alle prime fasi, quando le macchine all’altro capo dei collegamenti sono quasi tutte ancora intatte.
 ```
 
-Il numero medio di macchine colpite da ciascuna macchina colpita, finché le altre sono intatte, si indica con $R$. Con $R = 2$ la terza generazione conta otto schede, la decima ne conterebbe 1.024. La nave ha quattrocento macchine, e il calcolo cessa perciò di valere prima di arrivarvi. La dottoressa ne trasse una sola conclusione certa. Se ogni scheda ne produceva più di una, la discendenza poteva crescere. Se ne produceva meno di una, ogni generazione sarebbe stata in media meno numerosa della precedente, fino all’ultima.
+Il numero medio di macchine colpite da ciascuna macchina colpita, finché le altre sono intatte, si indica con $R$. Con $R = 2$ la terza generazione conta otto schede, la decima ne conterebbe 1.024. L’isola ha quattrocento macchine, e il calcolo cessa perciò di valere prima di arrivarvi. Silene ne trasse una sola conclusione certa. Se ogni scheda ne produceva più di una, la discendenza poteva crescere. Se ne produceva meno di una, ogni generazione sarebbe stata in media meno numerosa della precedente, fino all’ultima.
 
 ## Due ritmi {#ritmi}
 
@@ -89,7 +89,7 @@ Una conseguenza della soglia fu messa in rilievo da Kephart e White fin dall’a
 
 ## Un contagio che si esaurisce {#esaurimento}
 
-Sull’*Anfitrite* le cose andavano diversamente in un punto. Quando una macchina veniva ripulita, il meccanico annotava sulla cassetta la scheda che vi aveva trovato, e i mozzi non ve la riportavano più. Una macchina scoperta usciva perciò dal gioco, e il numero di quelle da colpire poteva soltanto diminuire.
+Su Themis le cose andavano diversamente in un punto. Quando una macchina veniva ripulita, il meccanico Alnus annotava sulla cassetta la scheda che vi aveva trovato, e gli apprendisti non ve la riportavano più. Una macchina scoperta usciva perciò dal gioco, e il numero di quelle da colpire poteva soltanto diminuire.
 
 Il caso era stato studiato nel 1927 da William Kermack, un chimico divenuto cieco pochi anni prima, e da Anderson McKendrick, un medico militare che aveva lavorato in India. I due si erano posti il problema della fine di un’epidemia. Si riteneva naturale che essa cessasse per mancanza di persone da infettare, oppure perché l’agente aveva perduto la propria forza. Kermack e McKendrick dimostrarono che può arrestarsi molto prima, quando numerosi individui vulnerabili rimangono e nulla è cambiato nell’agente.
 
@@ -152,7 +152,7 @@ Con $R = 2$ basta la metà. Le altre risultano difese pur non essendo state tocc
 
 ## La seconda scheda {#caso}
 
-Le due schede trovate dallo scrivano erano identiche. Provenivano dallo stesso porto, erano arrivate a pochi giorni di distanza e avevano incontrato la stessa nave. La prima era stata tolta da un forno prima che ne venisse consegnata alcuna copia. La seconda ne aveva generate 284, e per rintracciarle tutte erano occorsi trentotto giorni. Il comandante ne dedusse che la sorveglianza fosse peggiorata nel frattempo.
+Le due schede trovate da Cyperus erano identiche. Provenivano dalla stessa isola, erano arrivate a pochi giorni di distanza e avevano incontrato a Themis le stesse macchine. La prima era stata tolta da un forno prima che ne venisse consegnata alcuna copia. La seconda ne aveva generate 284, e per rintracciarle tutte erano occorsi trentotto giorni. Ilex ne dedusse che la sorveglianza fosse peggiorata nel frattempo.
 
 Un calcolo che riguarda soltanto le medie non poteva smentirlo. Il valore di $R$ dice quante macchine colpisce ciascuna in media, e una media di due è compatibile con molte macchine che non ne colpiscono nessuna. Quando le schede in circolazione sono centinaia gli scarti si compensano. Quando ve n’è una sola decide il caso, e la discendenza può interrompersi alla prima generazione.
 
@@ -175,7 +175,7 @@ show "macchine colpite" struck(E);
 show "giorni" lasts(E);
 ```
 
-Il primo campione è quello della seconda scheda, che colpisce 285 macchine, il 71% del totale. Premendo «Un altro campione» si ottiene la prima, che resta nella macchina in cui è entrata. In undici campioni su trenta la scheda non va oltre la seconda macchina. Negli altri diciannove ne colpisce fra 285 e 323. Fra i due esiti non si trova alcun caso intermedio. Se il comandante avesse assistito soltanto al primo, avrebbe giudicato innocua la scheda, e con le stesse ragioni.
+Il primo campione è quello della seconda scheda, che colpisce 285 macchine, il 71% del totale. Premendo «Un altro campione» si ottiene la prima, che resta nella macchina in cui è entrata. In undici campioni su trenta la scheda non va oltre la seconda macchina. Negli altri diciannove ne colpisce fra 285 e 323. Fra i due esiti non si trova alcun caso intermedio. Se Ilex avesse assistito soltanto al primo, avrebbe giudicato innocua la scheda, e con le stesse ragioni.
 
 La media dei trenta campioni è del 48%, una quota che nessuno di essi presenta. La formula di Kermack e McKendrick prevedeva l’80%, e coincide con la media dei soli casi in cui il contagio ha attecchito. Essa descrive ciò che accade quando le macchine colpite sono già numerose, e tace sulla probabilità di arrivarvi.
 
@@ -189,11 +189,11 @@ Con $k = 4$ la soluzione minore di uno è $q \approx 0{,}36$. Undici casi su tre
 Se ogni macchina ne colpisse un numero con legge di Poisson di media due, la probabilità sarebbe 0,20. La differenza dipende dal tempo di scoperta, che accomuna i quattro collegamenti di una stessa macchina. Alcune vengono scoperte subito e non colpiscono nessuno, altre restano nascoste a lungo e colpiscono tutte le vicine. A parità di media, una maggiore disuguaglianza rende più frequenti le estinzioni e lascia immutata la grandezza dei contagi riusciti.
 ```
 
-La risposta che la dottoressa consegnò al comandante conteneva perciò due numeri. Circa una volta su tre dalla scheda sfuggita non ne sarebbero derivate che poche. Nelle altre ne sarebbero derivate in media più di trecento, e il fatto che la volta precedente fosse andata bene non modificava la previsione.
+La risposta che Silene consegnò a Ilex conteneva perciò due numeri. Circa una volta su tre dalla scheda sfuggita non ne sarebbero derivate che poche. Nelle altre ne sarebbero derivate in media più di trecento, e il fatto che la volta precedente fosse andata bene non modificava la previsione.
 
 ## Il vicinato {#vicinanza}
 
-Il cursore dei collegamenti spostati corregge un’ipotesi che finora era rimasta nascosta. Si è supposto che ogni macchina scambi schede con altre scelte a caso su tutta la nave. Sull’*Anfitrite* una pompa le scambiava piuttosto con quella accanto. Portando il cursore a zero le quattrocento macchine si dispongono in righe, e ciascuna rimane collegata soltanto alle vicine. Il numero dei collegamenti e i due ritmi non cambiano.
+Il cursore dei collegamenti spostati corregge un’ipotesi che finora era rimasta nascosta. Si è supposto che ogni macchina scambi schede con altre scelte a caso su tutta l’isola. Su Themis una pompa le scambiava piuttosto con quella accanto. Portando il cursore a zero le quattrocento macchine si dispongono in righe, e ciascuna rimane collegata soltanto alle vicine. Il numero dei collegamenti e i due ritmi non cambiano.
 
 ```figura nome=vicinanza
 La stessa scheda in due reti con altrettanti collegamenti. Per ciascuna rete è mostrato il primo campione nel quale vengono colpite più di quaranta macchine.
@@ -203,11 +203,11 @@ Fra macchine vicine il contagio avanza come una macchia. Una macchina al suo int
 
 Kephart e White si servirono di questo effetto per spiegare una misura che contraddiceva le previsioni più allarmate. I virus dei loro archivi si diffondevano con una lentezza che nessuna crescita esponenziale può riprodurre. Impiegavano mesi o anni a diventare comuni. Gli scambi di dischetti avvenivano entro cerchie ristrette di colleghi, e quando la condivisione è locale l’aumento può ridursi a una crescita quasi lineare.
 
-La protezione offerta dal vicinato si perde con facilità. Spostando a caso cinque collegamenti su cento la media sale da 65 a 138 macchine, e supera così la metà della distanza che la separava dalla rete interamente casuale. Pochi scambi a lunga distanza portano la scheda in regioni intatte, dove ricomincia ad avanzare da un bordo nuovo. Sulla nave l’equivalente era il montacarichi della posta, che ogni mattina trasferiva alcune schede da un ponte all’altro. Il verme del 1988 non aveva avuto bisogno di alcun montacarichi, poiché per una rete di calcolatori ogni nodo è vicino a tutti gli altri.
+La protezione offerta dal vicinato si perde con facilità. Spostando a caso cinque collegamenti su cento la media sale da 65 a 138 macchine, e supera così la metà della distanza che la separava dalla rete interamente casuale. Pochi scambi a lunga distanza portano la scheda in regioni intatte, dove ricomincia ad avanzare da un bordo nuovo. Sull’isola l’equivalente era la teleferica della posta, che ogni mattina trasferiva alcune schede da una terrazza all’altra. Il verme del 1988 non aveva avuto bisogno di alcuna teleferica, poiché per una rete di calcolatori ogni nodo è vicino a tutti gli altri.
 
 ## Le macchine più collegate {#depositi}
 
-Resta un’ultima uniformità da abbandonare. Lo scrivano, contando le consegne, si accorse che i quattro collegamenti erano una media fra valori assai diversi. La maggior parte delle macchine ne aveva due o tre. I depositi ne avevano decine, perché ciascuna macchina nuova, al momento dell’installazione, veniva collegata di preferenza a quelle che già servivano molte altre.
+Resta un’ultima uniformità da abbandonare. Cyperus, contando le consegne, si accorse che i quattro collegamenti erano una media fra valori assai diversi. La maggior parte delle macchine ne aveva due o tre. I depositi ne avevano decine, perché ciascuna macchina nuova, al momento dell’installazione, veniva collegata di preferenza a quelle che già servivano molte altre.
 
 Reti cresciute in questo modo furono descritte nel 1999 da Albert-László Barabási e Réka Albert. Poco dopo Romualdo Pastor-Satorras e Alessandro Vespignani esaminarono le segnalazioni di 814 virus raccolte fra il 1996 e il 2000, e notarono che molti sopravvivevano per mesi pur essendo assai rari. In una rete uniforme una tale persistenza richiederebbe che ciascuno si trovasse, per una coincidenza, appena al di sopra della soglia. In una rete con pochi nodi collegatissimi la coincidenza diventa superflua, perché la soglia si abbassa, e tende a zero al crescere della rete.
 
@@ -246,13 +246,13 @@ show "altri collegamenti, protezione a caso" onward(A);
 show "altri collegamenti, protezione delle più collegate" onward(B);
 ```
 
-Il meccanico disponeva di quaranta cassette sigillate, nelle quali una scheda entra soltanto in sua presenza. Distribuendole a caso si riduce di poco il danno. In media, su alcune migliaia di campioni, viene ancora colpito il 38% delle macchine, contro il 51% di una nave senza cassette. Assegnandole alle quaranta macchine più collegate la quota scende all’uno per cento. Nel secondo caso una macchina raggiunta ne ha in media altri 1,5 dai quali proseguire, contro i 7,7 del primo, e con una probabilità di passaggio di un mezzo il prodotto scende al di sotto di uno.
+Alnus disponeva di quaranta cassette sigillate, nelle quali una scheda entra soltanto in sua presenza. Distribuendole a caso si riduce di poco il danno. In media, su alcune migliaia di campioni, viene ancora colpito il 38% delle macchine, contro il 51% di un’isola senza cassette. Assegnandole alle quaranta macchine più collegate la quota scende all’uno per cento. Nel secondo caso una macchina raggiunta ne ha in media altri 1,5 dai quali proseguire, contro i 7,7 del primo, e con una probabilità di passaggio di un mezzo il prodotto scende al di sotto di uno.
 
 ```figura nome=depositi
 La medesima rete con quaranta macchine protette, scelte a caso a sinistra e fra le più collegate a destra. La grandezza di un punto cresce con il numero dei collegamenti.
 ```
 
-La sicurezza ottenuta in questo modo dipende da un elenco. Se i collegamenti cambiano, o se il conteggio delle consegne è incompleto, le cassette finiscono sulle macchine sbagliate e il risultato torna a somigliare al primo. La dottoressa fece sigillare i depositi, e cominciò a cercare qualcosa che funzionasse senza conoscere la rete in anticipo.
+La sicurezza ottenuta in questo modo dipende da un elenco. Se i collegamenti cambiano, o se il conteggio delle consegne è incompleto, le cassette finiscono sulle macchine sbagliate e il risultato torna a somigliare al primo. Silene fece sigillare i depositi, e cominciò a cercare qualcosa che funzionasse senza conoscere la rete in anticipo.
 
 ## Il segnale di arresto {#allarme}
 
@@ -317,15 +317,25 @@ La differenza più importante si trova nella quarta riga. Un tessuto non può ri
 
 Il teorema di Kermack e McKendrick contiene inoltre un’indicazione che riguarda l’intero libro. Una popolazione la cui densità superi il valore critico viene riportata al di sotto dall’epidemia che essa stessa rende possibile. Se poi torna a crescere, il processo si ripete. La densità oscilla così intorno a un valore che nessuno ha fissato, e un osservatore ignaro della malattia potrebbe attribuirla a un regolatore. Il valore critico dipende dai ritmi del contagio e della guarigione. Nulla assicura che convenga alla popolazione regolata, che anzi lo subisce. Quando si tratterà della biosfera occorrerà distinguere con cura queste due affermazioni, la prima delle quali, che una grandezza si mantenga, viene spesso presa per una prova della seconda.
 
+## Dall’isola alla Terra {#terra}
+
+Anche una sostanza può avere una soglia. Le alghe azzurre produssero ossigeno per molto tempo prima che l’aria se ne riempisse. Nelle rocce di 2.500 milioni di anni fa se ne trova appena una traccia passeggera. Un paio di centinaia di milioni di anni più tardi i segni sono ovunque.
+
+```figura nome=isola_5
+Il quinto anello dell’isola, il micelio, e ciò che vi corrisponde sulla Terra.
+```
+
+Una spiegazione possibile ha la forma di questo capitolo. Ogni molecola di ossigeno incontrava presto qualcosa con cui reagire, il ferro disciolto nel mare o i gas dei vulcani, come una scheda che venga trovata prima di essere copiata. Finché ciò che lo consumava era più abbondante della produzione ogni accumulo si spegneva. I due ritmi cambiarono lentamente, e bastò che il primo scendesse sotto il secondo perché l’esito si rovesciasse. L’aria della Terra non raccontava nulla di quanto stava per accadere, proprio come il numero delle schede in circolazione non rivela se $R$ sia 0,9 oppure 1,1. Il passaggio si chiama Grande Ossidazione, e il capitolo 7 ne esaminerà le conseguenze.
+
 ## Il registro delle consegne {#registro}
 
-Il comandante approvò l’allarme e domandò chi dovesse darlo. La dottoressa rispose che per il momento nessuno era in grado. Quando lo scrivano trovava una scheda in una macchina, ignorava da dove fosse venuta e dove ne fossero state portate le copie. I mozzi lo sapevano il giorno stesso, e lo dimenticavano il giorno dopo.
+Ilex approvò l’allarme e domandò chi dovesse darlo. Silene rispose che per il momento nessuno era in grado. Quando Cyperus trovava una scheda in una macchina, ignorava da dove fosse venuta e dove ne fossero state portate le copie. Gli apprendisti lo sapevano il giorno stesso, e lo dimenticavano il giorno dopo.
 
-Si stabilì che ogni consegna fosse annotata su un foglio appeso alla macchina, con l’indicazione di quella di provenienza e di quella di destinazione. Il foglio non serviva a nulla finché tutto andava bene. Quando una scheda veniva scoperta, chi la toglieva leggeva il foglio, si recava alle macchine indicate e, se vi trovava una copia, leggeva anche il loro. Nessuno possedeva la mappa della nave, e la mappa si ricomponeva a tratti, lungo la strada che la scheda aveva percorso.
+Si stabilì che ogni consegna fosse annotata su un foglio appeso alla macchina, con l’indicazione di quella di provenienza e di quella di destinazione. Il foglio non serviva a nulla finché tutto andava bene. Quando una scheda veniva scoperta, chi la toglieva leggeva il foglio, si recava alle macchine indicate e, se vi trovava una copia, leggeva anche il loro. Nessuno possedeva la mappa del micelio, e la mappa si ricomponeva a tratti, lungo la strada che la scheda aveva percorso.
 
-Nei tre mesi seguenti sfuggirono altre cinque schede. La più fortunata raggiunse undici macchine. La dottoressa ne concluse che l’ufficio poteva permettersi rilevatori imperfetti, purché ogni scoperta venisse messa a frutto prima che la notizia invecchiasse.
+Nei tre mesi seguenti sfuggirono altre cinque schede. La più fortunata raggiunse undici macchine. Silene ne concluse che l’ufficio poteva permettersi rilevatori imperfetti, purché ogni scoperta venisse messa a frutto prima che la notizia invecchiasse.
 
-La sesta scheda fu un caso diverso. Lo scrivano ebbe l’impressione di averla già veduta, e aveva ragione, perché era quella della terza serra. Il rilevatore che un tempo l’aveva riconosciuta era stato sostituito da un altro durante uno degli aggiornamenti, e nessuno dei quattrocento in servizio se ne ricordava. Il comandante chiese allora di chi fosse il compito di ricordare, in un ufficio dove ogni elemento può essere sostituito. Il prossimo capitolo comincia da un sistema informatico costruito per rispondergli.
+La sesta scheda fu un caso diverso. Cyperus ebbe l’impressione di averla già veduta, e aveva ragione, perché era quella della terza serra. Il rilevatore che un tempo l’aveva riconosciuta era stato sostituito da un altro durante uno degli aggiornamenti, e nessuno dei quattrocento in servizio se ne ricordava. Ilex chiese allora di chi fosse il compito di ricordare, in un ufficio dove ogni elemento può essere sostituito. Il prossimo capitolo comincia da un sistema informatico costruito per rispondergli.
 
 ## Esercizi {#esercizi}
 
@@ -359,7 +369,7 @@ Un nuovo contagio precede la prima scoperta con probabilità $3 / 3{,}5 = 6/7$, 
 
 ### Esercizio: Chi viene ripulito non torna {#non_torna}
 
-Il programma descrive macchine che, una volta ripulite, tornano vulnerabili. Lo si modifichi in modo che restino protette, come sull’*Anfitrite*. Il resto deve rimanere invariato.
+Il programma descrive macchine che, una volta ripulite, tornano vulnerabili. Lo si modifichi in modo che restino protette, come su Themis. Il resto deve rimanere invariato.
 
 ```inizio
 // Una macchina ripulita torna fra le vulnerabili.
@@ -461,3 +471,4 @@ show "macchine colpite" struck(outbreak(P, 1, 0.25, 0.25));
 - A.-L. Barabási, R. Albert, *Emergence of Scaling in Random Networks*, «Science» 286 (1999), pp. 509-512.
 - R. Pastor-Satorras, A. Vespignani, *Epidemic Spreading in Scale-Free Networks*, «Physical Review Letters» 86 (2001), pp. 3200-3203.
 - A. Isaacs, J. Lindenmann, *Virus Interference. I. The Interferon*, «Proceedings of the Royal Society of London B» 147 (1957), pp. 258-267.
+- T. W. Lyons, C. T. Reinhard, N. J. Planavsky, *The Rise of Oxygen in Earth’s Early Ocean and Atmosphere*, «Nature» 506 (2014), pp. 307-315.

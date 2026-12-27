@@ -1,6 +1,6 @@
 ---
-sottotitolo: Chronicles of the Amphitrite · The rewritten card
-apertura: The card of the third greenhouse had come back with two holes moved, and no memory had recognised it. The captain asked how many times this could be repeated, and which of the two sides would tire first.
+sottotitolo: Chronicles of Themis · The rewritten card
+apertura: The card of the third greenhouse had come back with two holes moved, and no memory had recognised it. The steward Ilex asked how many times this could be repeated, and which of the two sides would tire first.
 copertina: corsa
 ---
 
@@ -34,9 +34,9 @@ In Australia the same story was brought about by men. In 1950 the myxoma virus w
 
 ## The rewritten card {#versioni}
 
-On the *Amphitrite* the doctor began with that question of the captain’s which could be calculated. A card has sixteen positions. The office keeps the memory of every harmful card that has been found, and a memory recognises any card that has eight positions in a row equal to its own. Whoever writes the card must therefore alter it so that it differs from all the versions already used in every group of eight positions. The question was how many times this can be done.
+On Themis the doctor Silene began with that question of Ilex’s which could be calculated. A card has sixteen positions. The office keeps the memory of every harmful card that has been found, and a memory recognises any card that has eight positions in a row equal to its own. Whoever writes the card must therefore alter it so that it differs from all the versions already used in every group of eight positions. The question was how many times this can be done.
 
-The mechanic supplied the missing piece of information. He had tried the card on an isolated machine, changing one hole at a time, and had found that the wrong hours depended on the positions from the fifth to the tenth. The other ten could be modified without putting an end to the damage. The six in the middle had to stay as they were, or the card would have become harmless.
+The mechanic Alnus supplied the missing piece of information. He had tried the card on an isolated machine, changing one hole at a time, and had found that the wrong hours depended on the positions from the fifth to the tenth. The other ten could be modified without putting an end to the damage. The six in the middle had to stay as they were, or the card would have become harmless.
 
 ```figura nome=riscritta
 The versions of the card of the third greenhouse. The positions from the fifth to the tenth, in red, are those on which the damage depends.
@@ -73,7 +73,7 @@ let V = versions(M, r);
 show "possible versions" size(V);
 ```
 
-When the threshold is lowered to six the card has a single version, because a window can contain the harmful part and nothing else. At ten the versions become sixteen. A low threshold would thus seem preferable, and chapter 4 has already shown its price. With six positions in a row every memory would also recognise one card of the ship in eleven, and there would be false alarms without end.
+When the threshold is lowered to six the card has a single version, because a window can contain the harmful part and nothing else. At ten the versions become sixteen. A low threshold would thus seem preferable, and chapter 4 has already shown its price. With six positions in a row every memory would also recognise one card of the island in eleven, and there would be false alarms without end.
 
 ```avanzato titolo="Why the writer is never stuck before the time"
 Suppose that every position is free and that $v < 2^r$ versions have already been written, chosen in any way provided that none recognises another. There is always a further one. Associate a node with every combination of $r - 1$ positions, and with every combination of $r$ an arc that leads from the node formed by the first $r - 1$ to the one formed by the last. In a card the successive windows form a path of $\ell - r + 1$ arcs, one for each window.
@@ -83,13 +83,13 @@ In the window $i$ the arcs already travelled are $v$, all different. Two arcs of
 The versions are exactly $2^r$, whatever the order in which the writer chooses them. With some obligatory positions the argument fails, because a node can have two arcs on the way in and one on the way out, and a writer who chooses badly can stop before $2^f$.
 ```
 
-The prediction was confirmed. The card of the third greenhouse appeared twice more in different ports, rewritten each time, and each time the office took a few days to find it. After the fourth version it did not come back. The doctor reminded the captain that the calculation held with a reservation. The office has ten places for memory, and four versions found room there. With a card of 256 versions the first ones would have been forgotten before the last were used, and the writer could have started again from the beginning.
+The prediction was confirmed. The card of the third greenhouse appeared twice more on different boats, rewritten each time, and each time the office took a few days to find it. After the fourth version it did not come back. Silene reminded Ilex that the calculation held with a reservation. The office has ten places for memory, and four versions found room there. With a card of 256 versions the first ones would have been forgotten before the last were used, and the writer could have started again from the beginning.
 
-## A fleet that changes its method {#inseguimento}
+## An archipelago that changes its method {#inseguimento}
 
 Two months later a new card arrived. It produced the same wrong hours with a different arrangement of holes, and the harmful part now occupied the last positions. No version of the previous card resembled it. Whoever was writing had given up the old card and composed another.
 
-The clerk questioned the offices of the other ships of the company. There were two kinds of them. Some looked with greater attention at the left half of the cards, others at the right. In every port the writer observed which offices were more common and prepared the cards against those. The ships, in their turn, abandoned the method that brought them the greater damage.
+The clerk Cyperus questioned the offices of the other islands of the archipelago. There were two kinds of them. Some looked with greater attention at the left half of the cards, others at the right. On every island the writer observed which offices were more common and prepared the cards against those. The islands, in their turn, abandoned the method that brought them the greater damage.
 
 Let $h$ be the share of the offices that look to the left, and $p$ that of the cards written against them. A card passes when it meets the office against which it was written. If the offices of the left prevail it pays to write against them, and $p$ increases. When $p$ exceeds one half looking to the left becomes a disadvantage, and $h$ decreases.
 
@@ -98,9 +98,9 @@ The two shares in the course of time. The blue circle marks the point at which b
 ```
 
 ```banco nome=inseguimento titolo="Offices and cards chase each other" vista=phase
-// The ships abandon the method that is struck the most, the writer turns against the most common one.
+// The islands abandon the method that is struck the most, the writer turns against the most common one.
 
-// How quickly the ships change their method.
+// How quickly the islands change their method.
 param "speed of the offices" a = 0.1 in 0.02..0.3;
 // How quickly the cards change.
 param "speed of the cards" b = 0.1 in 0.02..0.3;
@@ -122,7 +122,7 @@ run 700;
 show "cards that pass, on average" m;
 ```
 
-The two shares follow a closed orbit. With the initial values a turn lasts 140 days, and the share of the cards that pass oscillates between 40% and 60%. The mean of five turns is one half. When the speed at which the ships change their method is doubled the mean does not move. The same happens when that of the writer is doubled. A ship that observed only its own progress would see periods of success and periods of difficulty, and might attribute the former to merit and the latter to bad luck.
+The two shares follow a closed orbit. With the initial values a turn lasts 140 days, and the share of the cards that pass oscillates between 40% and 60%. The mean of five turns is one half. When the speed at which the islands change their method is doubled the mean does not move. The same happens when that of the writer is doubled. An island that observed only its own progress would see periods of success and periods of difficulty, and might attribute the former to merit and the latter to bad luck.
 
 ```calcolo titolo="The mean that does not move"
 The model is
@@ -142,7 +142,7 @@ $$q = h p + (1 - h)(1 - p) = \frac{1}{2} + \frac{(2 h - 1)(2 p - 1)}{2}$$
 From the second equation $2 h - 1$ is the derivative of $\frac{1}{b} \ln \frac{p}{1 - p}$. The product $(2 h - 1)(2 p - 1)$ is therefore the derivative of a function of $p$ alone, and its integral over a turn is zero. The mean of $q$ is $1/2$ whatever $a$, $b$ and the starting point may be.
 ```
 
-The result is stronger than the metaphor of the Queen requires. Running faster brings no advantage on average, even to somebody who alone runs faster than the other. Stopping would on the contrary be harmful. If the ships kept the method of the left, with $h = 0.8$, all the cards would end up being written against it, and eight out of ten would pass.
+The result is stronger than the metaphor of the Queen requires. Running faster brings no advantage on average, even to somebody who alone runs faster than the other. Stopping would on the contrary be harmful. If the islands kept the method of the left, with $h = 0.8$, all the cards would end up being written against it, and eight out of ten would pass.
 
 ```avanzato titolo="The adversaries of yesterday and of tomorrow"
 The quantity $b \ln [h (1 - h)] + a \ln [p (1 - p)]$ stays constant along every orbit, as one verifies by differentiating it. The orbits are therefore closed and their size depends on the starting point. Near the centre the period is $4 \pi / \sqrt{a b}$, that is 126 days with $a = b = 0.1$. Farther away it is longer.
@@ -152,7 +152,7 @@ The experiment of Heverlee can be repeated on the model, by exposing the cards o
 
 ## Landscapes that move {#paesaggi}
 
-The model of the fleet contains only two methods and two kinds of card. A real card has sixteen positions, an office has a hundred detectors, and every modification acts on the other parts of whoever makes it. To deal with this case the doctor turned to an image introduced by Sewall Wright and made calculable by Stuart Kauffman.
+The model of the archipelago contains only two methods and two kinds of card. A real card has sixteen positions, an office has a hundred detectors, and every modification acts on the other parts of whoever makes it. To deal with this case Silene turned to an image introduced by Sewall Wright and made calculable by Stuart Kauffman.
 
 To every combination of traits there corresponds a fitness, that is, a measure of the success of whoever possesses it. Combinations that differ in a single trait are neighbours. The whole forms a landscape with peaks and valleys, on which a species climbs by trying one trait at a time and keeping the changes that are of advantage. When it reaches a peak it stops.
 
@@ -303,7 +303,7 @@ The moves described by Nachenberg, in the order in which they followed one anoth
 
 Every move of the writers increased the number of the forms, and left one element untouched. The first antivirus looked for a sequence of the virus. When the virus began to encrypt itself the part that decrypted it stayed in clear, and that was looked for. When this too became variable the search had to abandon the form of the program and turn to what it does. The suspect program is executed in a simulated computer, where it can do no harm, until its body appears in the memory. The body has its own work to do, and for this reason it cannot be changed at will.
 
-The mechanic of the *Amphitrite* had applied the same principle when he had tried the card on an isolated machine. A free position is useful to those who hide, an obligatory position is useful to those who search. The number of versions depends on the free positions in the poorest window, and the defence improves when it chooses to look at precisely that one.
+Alnus had applied the same principle when he had tried the card on an isolated machine. A free position is useful to those who hide, an obligatory position is useful to those who search. The number of versions depends on the free positions in the poorest window, and the defence improves when it chooses to look at precisely that one.
 
 There is a limit that chapter 4 has already met. To decide of any program whatever whether it is a virus is impossible in general, as Cohen showed, and the simulated computer too must at some point interrupt the test. A program can wait longer than whoever is observing it. The race then starts again on other ground.
 
@@ -313,25 +313,37 @@ Biological evolution has produced solutions that have the same logic. The influe
 
 ## Three races compared {#paragone}
 
-| Aspect | The *Amphitrite* and the writer of the cards | Antivirus and computer viruses | Host and parasite |
+| Aspect | Themis and the writer of the cards | Antivirus and computer viruses | Host and parasite |
 | --- | --- | --- | --- |
 | What varies in the attack | The free positions of the card | The form of the program | The exposed molecules |
 | What cannot vary | The six positions that do the damage | The work that the program must do | The parts needed to infect |
 | How the defence varies | New memories, another method of examination | Updates prepared by people | Selection of lymphocytes, shuffling of the genes |
 | Who makes the move | Somebody who observes and designs | Somebody who observes and designs | Nobody, the variation is random |
-| How long a move lasts | A voyage | Hours or days | From days to many generations |
+| How long a move lasts | A season | Hours or days | From days to many generations |
 
 The fourth row separates the last column from the other two. The writer of a computer virus studies the antivirus before acting, and can make a change that no succession of small improvements would have produced. The model of the landscapes describes blind moves, tried one at a time. Applied to computers it is of use as a term of comparison, and its conclusion about the mean height cannot be carried over to them without evidence.
 
 For the biosphere the chapter supplies a result to be remembered. In a system of parts that adapt to one another every part acts to its own advantage, every change that is kept is an improvement for whoever makes it, and the mean fitness can stay close to that of a random combination. The selection that works on the parts does not guarantee the good working of the whole. Whoever wished to maintain that organisms taken together improve the conditions of the Earth will have to show in what way this comes about.
 
-## The storm {#tempesta}
+## From the island to the Earth {#terra}
 
-The captain received two answers. The card of the third greenhouse could be rewritten three times after the first, and the test had been passed. To the second question the doctor replied that neither of the two sides would tire. As long as there was somebody to write cards the office would have to change together with him, and on average it would gain no ground. She proposed that from then on it should be judged by what would have been lost without it.
+Life also runs against something that is not alive. When a species alters the air or the soil, all the others find themselves on different ground, like Kauffman’s species when the adversary changes a trait. The ground, however, does not answer to its own advantage, and the race is lame.
 
-The captain wrote the sentence down and passed to another matter. A storm lay across the route, and for forty days the ship would touch no port. The three greenhouses had to be sealed, panes, ducts and doors. No card would come in and nobody would be able to regulate the air from outside. Inside there would remain the plants, the soil, the water and whatever lived there.
+```figura nome=isola_8
+The eighth loop of the island, the boats, and what answers to it on the Earth.
+```
 
-The mechanic objected that in those conditions each thing would modify the conditions of all the others, like the doctor’s species, with no office to watch over them. The captain asked him whether a closed greenhouse would govern itself. He added that somebody had claimed as much for a far larger greenhouse.
+Even the rocks have a history that depends on this race. Robert Hazen and his colleagues counted the species of minerals according to the age in which they became possible. A planet without life would perhaps have fifteen hundred. The Earth had, at the time of their work, about 4,300, and most of them exist, directly or indirectly, through the work of living beings, above all of oxygen. Minerals do not reproduce and do not compete. They are the trace left on the ground by those who were running.
+
+From this one obtains a clarification that is useful for the third part. To say that life and the Earth have modified each other is exact, and can be documented with a geologist’s hammer. To say that the Earth has come out of it improved requires one to specify for whom.
+
+## The smoke of Typhon {#tifone}
+
+Ilex received two answers. The card of the third greenhouse could be rewritten three times after the first, and the test had been passed. To the second question Silene replied that neither of the two sides would tire. As long as there was somebody to write cards the office would have to change together with him, and on average it would gain no ground. She proposed that from then on it should be judged by what would have been lost without it.
+
+Ilex wrote the sentence down and passed to another matter. For some days Typhon had been smoking again. When the ash began the boats would no longer land, and the three greenhouses would be sealed for forty days, panes, ducts and doors. No card would come in and nobody would be able to regulate the air from outside. Inside there would remain the plants, the soil, the water and whatever lived there.
+
+Alnus objected that in those conditions each thing would modify the conditions of all the others, like Silene’s species, with no office to watch over them. Ilex asked him whether a closed greenhouse would govern itself. He added that somebody had claimed as much for a far larger greenhouse.
 
 ## Exercises {#esercizi}
 
@@ -459,3 +471,4 @@ show "fitness of the second" fitness(R, 2);
 - E. Decaestecker and others, *Host-Parasite ‘Red Queen’ Dynamics Archived in Pond Sediment*, “Nature” 450 (2007), pp. 870-873.
 - S. Gandon and others, *Host-Parasite Coevolution and Patterns of Adaptation across Time and Space*, “Journal of Evolutionary Biology” 21 (2008), pp. 1861-1866.
 - C. Nachenberg, *Computer Virus-Antivirus Coevolution*, “Communications of the ACM” 40 (1997), no. 1, pp. 46-51.
+- R. M. Hazen and others, *Mineral Evolution*, “American Mineralogist” 93 (2008), pp. 1693-1720.

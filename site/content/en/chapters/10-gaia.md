@@ -1,6 +1,6 @@
 ---
-sottotitolo: Chronicles of the Amphitrite · The sealed greenhouses
-apertura: According to the registers of the ship the greenhouses had been sealed eleven times before then, and eleven times they had governed themselves. The captain was reassured by this, until he asked where the registers of the other times might be.
+sottotitolo: Chronicles of Themis · The sealed greenhouses
+apertura: According to the registers of the island the greenhouses had been sealed eleven times before then, and eleven times they had governed themselves. The steward Ilex was reassured by this, until he asked where the registers of the other times might be.
 copertina: serre
 ---
 
@@ -85,9 +85,9 @@ The third clue is true in one sense and false in another. The rocks show that fo
 
 ## The register of the greenhouses {#registro}
 
-On the *Amphitrite* the three greenhouses had been sealed for two days, and the ship was rolling. The captain had asked the clerk to look in the archive for what had happened in earlier storms. The clerk found eleven registers. In each of them, at the reopening, the air was fit to breathe, the temperature moderate and the plants in good health. Eleven times in eleven the greenhouses had governed themselves. The captain declared that the thing was proved.
+On Themis the three greenhouses had been sealed for two days, and the ground trembled faintly. Ilex had asked the clerk Cyperus to look in the archive for what had happened in the earlier awakenings of the volcano. Cyperus found eleven registers. In each of them, at the reopening, the air was fit to breathe, the temperature moderate and the plants in good health. Eleven times in eleven the greenhouses had governed themselves. Ilex declared that the thing was proved.
 
-The doctor asked where the registers were kept during a storm. The clerk replied that every register stayed in its own greenhouse, hanging beside the door, so that the conditions might be noted in it before the closing. At the reopening it was carried to the archive. She then asked what was done with a greenhouse in which everything had died. The clerk consulted the regulations. In that case, to avoid contagion, the contents of the greenhouse were to be thrown into the sea. The list included the soil, the plants, the tools and the papers.
+The doctor Silene asked where the registers were kept during the closure. Cyperus replied that every register stayed in its own greenhouse, hanging beside the door, so that the conditions might be noted in it up to the last moment. At the reopening it was carried to the archive. She then asked what was done with a greenhouse in which everything had died. Cyperus consulted the regulations. In that case, to avoid contagion, the contents of the greenhouse were to be thrown into the sea. The list included the soil, the plants, the tools and the papers.
 
 The archive could therefore not contain the register of a failure. The eleven greenhouses that had succeeded were perhaps eleven in eleven, perhaps eleven in a thousand. The defect was all the more serious because the archive bore no sign of being incomplete.
 
@@ -175,7 +175,7 @@ where $\sigma^2$ is the variance of the $p_i$. If all the probabilities are equa
 For the Earth $\bar{p}$ and $\sigma^2$ are unknown. A single planet, met because it has succeeded, allows us to say that its own $p$ is not nil.
 ```
 
-Tyrrell found that almost nine planets in a hundred succeeded at least once, and that only one, among a hundred thousand, succeeded all hundred times. He concluded that the long habitability of the Earth was probably an outcome that might have been different. The model is no description of the Earth, whose feedbacks have not been drawn by lot and can be studied one by one. Chapter 11 will do so. Its usefulness lies in having replaced a choice between two words, luck and mechanism, with a measurement that admits intermediate values.
+Tyrrell found that almost nine planets in a hundred succeeded at least once, and that only one, among a hundred thousand, succeeded all hundred times. He concluded that the long habitability of the Earth was probably an outcome that might have been different. The model is no description of the Earth, whose feedbacks have not been drawn by lot and can be studied one by one. Chapter 12 will do so. Its usefulness lies in having replaced a choice between two words, luck and mechanism, with a measurement that admits intermediate values.
 
 ```banco nome=regolati titolo="The same experiment with a thermostat" vista=worlds
 // Planets to which a regulation is added that calls them back towards twenty-five degrees.
@@ -230,11 +230,21 @@ The second row distinguishes nothing, although it is the one most often quoted. 
 
 This book will not decide the question with a definition. Chapter 3 had shown that stability is a clue to regulation and does not constitute a proof of it. It is now possible to say precisely what is missing. A loop is needed of which the parts, the sign and the speed are known, and one must be able to say what would happen if it were interrupted. A proof of this kind does not depend on who observes, because the working of a loop can be studied even on a planet destined to fail.
 
-## Two colours in the second greenhouse {#fiori}
+## From the island to the Earth {#terra}
 
-The captain removed the eleven registers from the table. He asked the mechanic to forget the past storms and to tell him, for any greenhouse whatever, what loop might have restrained its temperature. Little could be seen through the panes. The ship had entered the eye of the storm, where the sky was clear. The sun was stronger than it had been in living memory, and in the first greenhouse the leaves were beginning to droop.
+From this chapter on the direction is reversed. The Earth is the subject, and the island serves to understand it. The three sealed greenhouses have over the Earth an advantage that no geologist possesses. They are three, they start from different conditions and they can be opened again.
 
-In the second the temperature was almost that of the day of the closing. The mechanic watched for a long time. The ground was covered with daisies, and there were two varieties of them. The dark ones, which before the storm had been the more numerous, were reduced to a patch in the coolest corner. The white ones occupied all the rest. Nobody had sown anything, and the flowers could not have known that the greenhouse would grow warmer.
+```figura nome=isola_10
+The tenth loop of the island, the sealed greenhouses, and what answers to it on the Earth.
+```
+
+The Earth is a greenhouse of which we possess a single register, written by those who still live in it. Two ways are left for judging it. One can build similar greenhouses on paper, as Tyrrell did with his hundred thousand planets. One can also look through the glass, search for the loops one by one and ask what each would do if the disturbance were greater. The two following chapters take the second way, the first with the flowers of Bellis and the second with the stones of Bryum.
+
+## Two colours in Bellis {#fiori}
+
+Ilex removed the eleven registers from the table. He asked the mechanic Alnus to forget the past awakenings and to tell him, for any greenhouse whatever, what loop might have restrained its temperature. Little could be seen through the panes. The wind was pushing the ash out to sea, and above the island the sky was clear. The sun was stronger than it had been in living memory, and in Hedera, the first greenhouse, the leaves were beginning to droop.
+
+In Bellis, the second, the temperature was almost that of the day of the closing. Alnus watched for a long time. The ground was covered with daisies, and there were two varieties of them. The dark ones, which before the closing had been the more numerous, were reduced to a patch in the coolest corner. The white ones occupied all the rest. Nobody had sown anything, and the flowers could not have known that the greenhouse would grow warmer.
 
 ## Exercises {#esercizi}
 

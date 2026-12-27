@@ -1,5 +1,5 @@
 // The same card in two networks with as many links: in one each machine exchanges cards with those beside it, in the
-// other with machines scattered over the whole ship.
+// other with machines scattered over the whole island.
 import { it } from '../../common/i18n.mjs';
 import { whole } from '../../common/numbers.mjs';
 import { grid, rewired } from '../../system/network.mjs';

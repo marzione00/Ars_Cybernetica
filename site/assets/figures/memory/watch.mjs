@@ -3,7 +3,7 @@ import { generator } from '../../system/random.mjs';
 import { service } from '../../system/office.mjs';
 import { randomStrings } from '../../system/strings.mjs';
 
-/** The service of an office of so many places before the sixty cards of the ship and ten strangers that come back. */
+/** The service of an office of so many places before the sixty cards of the island and ten strangers that come back. */
 export function board({ places, days, seed = 6, rate = 0.3, kept = Math.round(places / 8) }) {
   const random = generator(seed);
   const own = randomStrings(60, 16, random);

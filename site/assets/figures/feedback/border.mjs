@@ -1,4 +1,4 @@
-// The two strengths as a plane: under the line the ship comes to rest, above it the oscillations grow.
+// The two strengths as a plane: under the line the engine comes to rest, above it the oscillations grow.
 import { it } from '../../common/i18n.mjs';
 import { number, whole } from '../../common/numbers.mjs';
 import { plot } from '../contagion/plot.mjs';
@@ -28,11 +28,11 @@ export function figure() {
   );
   scene.tile([at([0, 0]), at([0, strongest(0)]), at([75, strongest(75)]), at([75, 0])], 'blue');
   scene.wire([at([0, strongest(0)]), at([75, strongest(75)])], 'curve blue');
-  scene.text(at([57, 10]), it`la nave si assesta`, '');
-  scene.text(at([18, 46]), it`la nave oscilla`, '');
+  scene.text(at([57, 10]), it`la macchina si assesta`, '');
+  scene.text(at([18, 46]), it`la macchina oscilla`, '');
   const mark = scene.ring([0, 0], 9, 'amber lit');
   const steps = [
-    it`Una seconda ruota lenta, senza la prima. La nave ritrova la propria velocità, dopo qualche oscillazione.`,
+    it`Una seconda ruota lenta, senza la prima. La macchina ritrova la propria velocità, dopo qualche oscillazione.`,
     it`Più rapida supera il limite di ${number(strongest(0), 1)}, e le oscillazioni crescono.`,
     it`Aggiungendo la prima ruota, con una forza di 25, la stessa rapidità ritorna accettabile. Il limite è salito a ${number(strongest(25), 1)}.`,
     it`Anche con la prima ruota vi è una rapidità eccessiva.`,

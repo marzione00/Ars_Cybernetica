@@ -31,8 +31,8 @@ export function figure() {
   const told = scene.text([470, 150], '', 'start');
   scene.room([740, 150]);
   const steps = [
-    it`All’inizio l’ottanta per cento delle navi della flotta guarda la metà sinistra di una scheda. Chi scrive se ne accorge, e le schede scritte contro quegli uffici aumentano.`,
-    it`Quando sono la maggioranza gli uffici che guardano a sinistra subiscono i danni maggiori, e le navi passano all’altro metodo.`,
+    it`All’inizio l’ottanta per cento delle isole dell’arcipelago guarda la metà sinistra di una scheda. Chi scrive se ne accorge, e le schede scritte contro quegli uffici aumentano.`,
+    it`Quando sono la maggioranza gli uffici che guardano a sinistra subiscono i danni maggiori, e le isole passano all’altro metodo.`,
     it`Adesso prevale l’altro ufficio, e le schede scritte contro il primo hanno perso il loro vantaggio. Chi scrive si adegua con ritardo.`,
     it`Dopo ${Math.round(DAYS)} giorni si ritorna al punto di partenza. La quota di schede che passano ha oscillato fino al ${percent(MOST)}, e in media è stata la metà.`,
   ];

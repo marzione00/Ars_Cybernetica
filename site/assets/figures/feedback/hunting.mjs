@@ -14,11 +14,11 @@ export const RUNS = [
 
 export function figure() {
   const scene = new Sheet(
-    it`La velocità dopo l’arrivo del vento, con tre rapidità della seconda ruota: la prima riporta la nave a sedici nodi, la seconda dopo molte oscillazioni, la terza produce oscillazioni che crescono`,
+    it`La velocità dopo l’arrivo del vento, con tre rapidità della seconda ruota: la prima riporta la macchina a sedici giri, la seconda dopo molte oscillazioni, la terza produce oscillazioni che crescono`,
   );
   const at = plot(
     scene,
-    { x: [0, TIME, it`minuti`], y: [13, 19, it`velocità, in nodi`] },
+    { x: [0, TIME, it`minuti`], y: [13, 19, it`velocità, in giri`] },
     {
       x: [0, 20, 40, 60, 80, 100].map(v => [v, whole(v)]),
       y: [13, 14, 15, 16, 17, 18, 19].map(v => [v, whole(v)]),
@@ -36,8 +36,8 @@ export function figure() {
     RUNS.map(({ q, colour }) => [colour, it`rapidità della seconda ruota: ${q}`]),
   );
   const steps = [
-    it`La seconda ruota gira adagio. La nave ritrova i sedici nodi in una ventina di minuti e vi rimane.`,
-    it`Girando cinque volte più in fretta la ruota supera la posizione giusta prima che la nave le abbia risposto, deve tornare indietro, e la supera di nuovo.`,
+    it`La seconda ruota gira adagio. La macchina ritrova i sedici giri in una ventina di minuti e vi rimane.`,
+    it`Girando cinque volte più in fretta la ruota supera la posizione giusta prima che la macchina le abbia risposto, deve tornare indietro, e la supera di nuovo.`,
     it`Oltre ${number(strongest(K), 1)} ogni oscillazione è più ampia della precedente. Il regolatore è diventato la causa del moto che dovrebbe correggere.`,
   ];
   const show = (k, t) =>

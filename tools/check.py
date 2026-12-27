@@ -16,7 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 # In quest'ordine: prima quelle brevi, che trovano gli errori più comuni.
-SUITES = ['book', 'figures', 'english', 'accessibility', 'attacks', 'offline']
+SUITES = ['book', 'figures', 'play', 'english', 'accessibility', 'attacks', 'offline']
 STYLE = [
     ['npx', '--no-install', 'prettier', '--check', '.'],
     ['npx', '--no-install', 'eslint', '.'],

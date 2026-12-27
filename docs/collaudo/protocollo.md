@@ -28,13 +28,15 @@ Da ripetere su un iPhone, o su un Mac con Safari, e su un telefono Android. Si a
 
 | Passo | Esito atteso |
 |---|---|
-| 1. Aprire <https://marzione00.github.io/Ars_Cybernetica/> | Tredici capitoli, ciascuno con la propria copertina; nessuno scorrimento laterale |
-| 2. Aprire «Capitoli» e scegliere il 10 | Il menu sta nello schermo e si chiude quando si sceglie |
+| 1. Aprire <https://marzione00.github.io/Ars_Cybernetica/> | Quattordici capitoli, ciascuno con la propria copertina; nessuno scorrimento laterale |
+| 2. Aprire «Capitoli» e scegliere l’11 | Il menu sta nello schermo e si chiude quando si sceglie |
 | 3. Nella prima figura premere «Passo» fino in fondo, poi «Avvia» in quella successiva | La frase cambia a ogni passo e il disegno resta nella cornice |
 | 4. Nel banco «Il suolo della seconda serra» trascinare il cursore verso destra | Curva e numeri cambiano; la pagina non scorre insieme al dito |
 | 5. Aprire il riquadro «La temperatura di due varietà che convivono» | Le formule sono leggibili, con frazioni e indici al loro posto |
 | 6. Toccare «EN» | La stessa sezione in inglese |
 | 7. Aprire l’officina, premere «Esegui» sul primo esempio, poi modificare un numero nell’editor | Il risultato compare; la tastiera non copre la riga che si scrive |
 | 8. Ruotare il telefono e tornare in verticale | La pagina si dispone di nuovo, senza parti tagliate |
-| 9. Attivare la modalità aereo e aprire il capitolo 12 | Il capitolo si apre con le sue figure |
+| 9. Attivare la modalità aereo e aprire il capitolo 14 | Il capitolo si apre con le sue figure |
 | 10. Aprire il libro dal sito personale | Si apre nella finestra del sito, e «Torna al sito» la chiude |
+| 11. Aprire «Gioco», scegliere «Diffondersi», toccare un esagono tratteggiato e concludere il turno | L’esagono si segna al tocco, le altre specie rispondono, la temperatura cambia |
+| 12. Aprire «Pianeta» e toccare «Con i microbi» | Il pianeta entra nello schermo, la storia scorre per nove secondi, poi compare il giudizio |

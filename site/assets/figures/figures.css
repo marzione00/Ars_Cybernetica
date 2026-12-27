@@ -92,6 +92,33 @@
 .solid.board .top {
   fill: var(--field);
 }
+/* The island: its rock and its ground */
+.solid.rock {
+  --hue: var(--line-2);
+}
+.solid.rock .top {
+  fill: var(--f-left);
+}
+.solid.tile.rock .top {
+  fill-opacity: 1;
+}
+.solid.land .top {
+  fill: var(--field);
+}
+.solid.leaf .top {
+  fill: var(--f-top);
+  stroke: var(--line-2);
+}
+.solid.leaf.bright .top {
+  stroke: var(--accent);
+}
+.thread path {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 0.9;
+  stroke-opacity: 0.38;
+  stroke-linecap: round;
+}
 .solid:is(.blue, .amber, .teal, .green, .red) .top {
   fill: color-mix(in srgb, var(--hue) 46%, var(--f-top));
 }
@@ -157,6 +184,18 @@
   stroke: var(--hue, var(--accent));
   stroke-width: 3.2;
   stroke-linecap: round;
+}
+
+/* A sheet of many small places: one line for each colour, made of strokes as high as a row */
+.cells path {
+  fill: none;
+  stroke: color-mix(in srgb, var(--hue) 72%, var(--field));
+}
+
+/* A loop that has been met already */
+.faint path {
+  stroke: var(--accent);
+  stroke-width: 1.3;
 }
 
 /* Texts */
@@ -241,6 +280,14 @@
   --hue: var(--red);
 }
 
+/* A sixth colour, and who enters among the others */
+.violet {
+  --hue: color-mix(in srgb, var(--f-teal), var(--red));
+}
+.intruder {
+  --hue: var(--bright);
+}
+
 /* Packets */
 /* Without a colour: the rule weighs less than those of the colours, which come before it. */
 :where(.packet) {
@@ -300,4 +347,9 @@
 /* The place of a figure that is arriving, as tall as most of them, so that the text below does not move. */
 .figure.waiting {
   min-height: 420px;
+}
+
+.scene .text.strong text {
+  font-weight: 600;
+  fill: var(--second);
 }

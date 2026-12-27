@@ -1,7 +1,7 @@
 ---
-sottotitolo: Cronache dell’Anfitrite · L’ufficio di sanità
-apertura: Quando la pompa della terza serra cominciò a versare acqua nelle ore sbagliate, lo scrivano dell’ufficio di sanità cercò la scheda responsabile nell’elenco di quelle vietate. Non ve la trovò, e l’elenco era aggiornato al porto precedente.
-copertina: anfitrite
+sottotitolo: Cronache di Themis · Il Timo
+apertura: Quando la pompa di Bryum, la terza serra, cominciò a versare acqua nelle ore sbagliate, Cyperus, lo scrivano dell’ufficio di sanità, cercò la scheda responsabile nell’elenco di quelle vietate. Non ve la trovò, e l’elenco era aggiornato all’ultimo battello postale.
+copertina: porto
 ---
 
 ## Un esperimento di trenta minuti {#cohen}
@@ -26,17 +26,17 @@ Chi costruisce una difesa deve dunque rinunciare a una delle garanzie che vorreb
 
 Un organismo si trova nella medesima condizione, e se ne libera in altro modo. Il sistema immunitario di un vertebrato reagisce a molecole che nessuno dei suoi antenati ha mai incontrato, comprese quelle fabbricate in laboratorio. Riesce al tempo stesso a tollerare le proprie. Il capitolo segue il ragionamento con cui gli immunologi hanno spiegato questa capacità, e i calcoli con i quali un gruppo di informatici ne ha ricavato, undici anni dopo il seminario di Cohen, un metodo per sorvegliare i file.
 
-## L’ufficio di sanità dell’Anfitrite {#ufficio}
+## L’ufficio di sanità di Themis {#ufficio}
 
-Nel ruolo di equipaggio dell’*Anfitrite* la riga del timoniere era ancora in bianco. Fra i documenti di bordo nessuno aveva trovato una pianta che indicasse la posizione del timone. La nave teneva la rotta ugualmente, e gli ufficiali avevano preso l’abitudine di non parlarne in presenza dei passeggeri.
+Nel registro delle cariche di Themis la riga del governatore era ancora in bianco. In archivio nessuno aveva trovato una nomina, una rinuncia o un ritratto. L’isola funzionava ugualmente, e gli impiegati avevano preso l’abitudine di non parlarne in presenza degli abitanti.
 
-Le macchine delle serre obbedivano a schede di cartone. Ciascuna scheda aveva sedici posizioni, che potevano essere forate oppure intere, e la disposizione dei fori stabiliva l’orario di una pompa, l’apertura di uno sportello o la temperatura di una vasca. A ogni scalo se ne acquistavano di nuove. All’arrivo passavano per l’ufficio di sanità, dove lo scrivano le confrontava con l’elenco delle schede vietate, lungo undici righe e trasmesso di porto in porto.
+L’ufficio di sanità si trovava sul porto. Tutti lo chiamavano il Timo, dalla pianta cresciuta accanto alla porta, che in latino si dice *Thymus*. Le macchine dell’isola obbedivano a schede di cartone. Ciascuna scheda aveva sedici posizioni, che potevano essere forate oppure intere, e la disposizione dei fori stabiliva l’orario di una pompa, l’apertura di uno sportello o la temperatura di una vasca. Il battello postale ne portava di nuove dalle altre isole dell’arcipelago. All’arrivo passavano per il Timo, dove Cyperus le confrontava con l’elenco delle schede vietate, lungo undici righe e trasmesso di isola in isola.
 
-La scheda trovata nella pompa della terza serra non corrispondeva ad alcuna delle undici righe. Oltre a sbagliare gli orari, essa azionava il perforatore di servizio della sala macchine e ne ricavava copie, che i mozzi, trovandole nel vassoio delle schede pronte, distribuivano alle altre pompe. Il meccanico la tolse. Alla dottoressa che dirigeva l’ufficio fu chiesto di aggiungere la dodicesima riga e, se possibile, di fare in modo che non occorresse mai una tredicesima.
+La scheda trovata nella pompa della terza serra non corrispondeva ad alcuna delle undici righe. Oltre a sbagliare gli orari, essa azionava il perforatore di servizio della sala della macchina e ne ricavava copie, che gli apprendisti, trovandole nel vassoio delle schede pronte, distribuivano alle altre pompe. Il meccanico Alnus la tolse. Alla dottoressa Silene, che dirigeva l’ufficio, fu chiesto di aggiungere la dodicesima riga e, se possibile, di fare in modo che non occorresse mai una tredicesima.
 
-La seconda parte della richiesta le parve la più ragionevole delle due. Dell’elenco delle schede vietate sapeva soltanto che era incompleto, e che lo sarebbe rimasto. Delle schede in servizio possedeva invece un registro esatto, sessanta righe in tutto, compilato dal meccanico alla partenza. Se si fosse riusciti a costruire uno strumento capace di accorgersi di ciò che il registro non conteneva, le schede dannose di tutti i porti futuri sarebbero state sorvegliate senza che nessuno le avesse mai descritte.
+La seconda parte della richiesta le parve la più ragionevole delle due. Dell’elenco delle schede vietate sapeva soltanto che era incompleto, e che lo sarebbe rimasto. Delle schede in servizio possedeva invece un registro esatto, sessanta righe in tutto, compilato da Alnus all’inizio della stagione. Se si fosse riusciti a costruire uno strumento capace di accorgersi di ciò che il registro non conteneva, le schede dannose di tutti i battelli futuri sarebbero state sorvegliate senza che nessuno le avesse mai descritte.
 
-Un controllo elementare consisteva nel rileggere il registro per ogni scheda in arrivo. Con sessanta righe la cosa era fattibile, e l’ufficio la praticò per qualche settimana. Il lavoro aumentava però a ogni scalo, e richiedeva che il registro fosse sempre presente e integro nel luogo in cui si eseguiva il controllo. Bastava smarrirlo, o alterarlo, perché la sorveglianza cessasse o diventasse complice. La dottoressa cercava qualcosa che si potesse suddividere fra i ponti della nave, e del quale una parte continuasse a servire quando un’altra fosse andata perduta.
+Un controllo elementare consisteva nel rileggere il registro per ogni scheda in arrivo. Con sessanta righe la cosa era fattibile, e l’ufficio la praticò per qualche settimana. Il lavoro aumentava però a ogni battello, e richiedeva che il registro fosse sempre presente e integro nel luogo in cui si eseguiva il controllo. Bastava smarrirlo, o alterarlo, perché la sorveglianza cessasse o diventasse complice. Silene cercava qualcosa che si potesse suddividere fra le tre terrazze dell’isola, e del quale una parte continuasse a servire quando un’altra fosse andata perduta.
 
 ## Due spiegazioni dell’anticorpo {#stampo}
 
@@ -62,9 +62,9 @@ Un sistema che sceglie fra forme già pronte ne deve possedere abbastanza da non
 Uno spazio di forme ridotto a due dimensioni. Al crescere del repertorio la parte scoperta si restringe, e le sovrapposizioni diventano la norma.
 ```
 
-La figura mostra due conseguenze che la dottoressa annotò. La prima è che un repertorio di dimensioni finite può coprire uno spazio molto più vasto, purché il riconoscimento sia approssimato. Un rilevatore che pretendesse una corrispondenza esatta sorveglierebbe un punto solo. La seconda è che ogni forma finisce per essere riconosciuta da più rilevatori, diversi fra loro. Edelman chiama degenerazione questa proprietà, e la distingue dalla ridondanza, che si ottiene conservando più copie del medesimo pezzo. Dove vi è degenerazione la perdita di un elemento viene compensata da altri che non gli sono identici e che, in circostanze differenti, avrebbero fatto cose differenti.
+La figura mostra due conseguenze che Silene annotò. La prima è che un repertorio di dimensioni finite può coprire uno spazio molto più vasto, purché il riconoscimento sia approssimato. Un rilevatore che pretendesse una corrispondenza esatta sorveglierebbe un punto solo. La seconda è che ogni forma finisce per essere riconosciuta da più rilevatori, diversi fra loro. Edelman chiama degenerazione questa proprietà, e la distingue dalla ridondanza, che si ottiene conservando più copie del medesimo pezzo. Dove vi è degenerazione la perdita di un elemento viene compensata da altri che non gli sono identici e che, in circostanze differenti, avrebbero fatto cose differenti.
 
-Le schede dell’*Anfitrite* si prestavano bene a un ragionamento di questo tipo. Con sedici posizioni vi sono $2^{16}$ disposizioni possibili, 65.536 in tutto, e una scheda di prova può essere messa a riscontro con una scheda in arrivo sovrapponendole. Restava da decidere quando il riscontro dovesse contare come un riconoscimento.
+Le schede di Themis si prestavano bene a un ragionamento di questo tipo. Con sedici posizioni vi sono $2^{16}$ disposizioni possibili, 65.536 in tutto, e una scheda di prova può essere messa a riscontro con una scheda in arrivo sovrapponendole. Restava da decidere quando il riscontro dovesse contare come un riconoscimento.
 
 ```figura nome=confronto
 Due regole di confronto applicate alla stessa coppia. L’una conta tutte le posizioni uguali, l’altra soltanto quelle contigue.
@@ -101,7 +101,7 @@ $$Q(N) = 1 - (1 - p)^N \approx 1 - e^{-pN}$$
 Con $N = 10.000$ si ottiene $Q \approx 0{,}432$, e il numero medio di riconoscitori è $pN \approx 0{,}57$, uguale a quello riportato da Edelman. Con centomila elementi $Q$ sale al 99,6%. La soglia di 27 esige molto. Portandola a 26 bastano diecimila riconoscitori per coprire il 93% delle stringhe, al prezzo di un riconoscimento meno preciso.
 ```
 
-Il cursore delle posizioni richieste ha un effetto assai più brusco di quello dei riconoscitori. Aggiungere elementi al repertorio conduce lentamente alla copertura completa, mentre una sola posizione in meno la raggiunge quasi per intero. Una soglia bassa sembra allora la scelta migliore, e sulla nave la si sarebbe adottata senz’altro se le schede sconosciute fossero state le uniche a passare per l’ufficio. Vi passavano però anche le sessanta del registro, e un rilevatore poco esigente avrebbe riconosciuto pure quelle.
+Il cursore delle posizioni richieste ha un effetto assai più brusco di quello dei riconoscitori. Aggiungere elementi al repertorio conduce lentamente alla copertura completa, mentre una sola posizione in meno la raggiunge quasi per intero. Una soglia bassa sembra allora la scelta migliore, e sull’isola la si sarebbe adottata senz’altro se le schede sconosciute fossero state le uniche a passare per l’ufficio. Vi passavano però anche le sessanta del registro, e un rilevatore poco esigente avrebbe riconosciuto pure quelle.
 
 ## L’educazione dei rilevatori {#selezione}
 
@@ -112,10 +112,10 @@ L’apprendimento avviene per eliminazione. Nel timo i linfociti in formazione v
 Stephanie Forrest, Alan Perelson, Lawrence Allen e Rajesh Cherukuri ne trassero, nel 1994, un procedimento per sorvegliare i dati di un calcolatore. Il file da proteggere viene diviso in stringhe della stessa lunghezza, che costituiscono il proprio. Si generano poi stringhe a caso, e si eliminano quelle che riconoscono un elemento del proprio. Le superstiti, dette rilevatori, vengono conservate e confrontate periodicamente con il file. Quando una di esse trova corrispondenza, il file è cambiato. La regola di confronto scelta dagli autori richiede $r$ posizioni uguali e contigue.
 
 ```figura nome=selezione
-La selezione negativa sulle schede dell’*Anfitrite*. I candidati e gli esiti sono quelli calcolati nel banco seguente.
+La selezione negativa sulle schede di Themis. I candidati e gli esiti sono quelli calcolati nel banco seguente.
 ```
 
-La dottoressa fece perforare a caso schede di prova e le confrontò con le sessanta del registro, chiedendo otto posizioni contigue uguali. Ogni scheda che ne avesse otto in comune con una del registro finiva nella stufa. Al quattrocentesimo rilevatore aveva perforato 1.218 schede, e la stufa ne aveva ricevute 818. Distribuì le quattrocento superstiti fra i tre ponti e chiese allo scrivano di provarle su mille schede dell’archivio del porto, nessuna delle quali era in servizio sulla nave. Ne furono riconosciute 979. Le sessanta del registro, com’era inevitabile, passarono tutte in silenzio.
+Silene fece perforare a caso schede di prova e le confrontò con le sessanta del registro, chiedendo otto posizioni contigue uguali. Ogni scheda che ne avesse otto in comune con una del registro finiva nella stufa. Al quattrocentesimo rilevatore aveva perforato 1.218 schede, e la stufa ne aveva ricevute 818. Distribuì le quattrocento superstiti fra le tre terrazze e chiese a Cyperus di provarle su mille schede dell’archivio del porto, nessuna delle quali era in servizio sull’isola. Ne furono riconosciute 979. Le sessanta del registro, com’era inevitabile, passarono tutte in silenzio.
 
 ```banco nome=selezione titolo="Quattrocento schede di prova" vista=strings
 // La selezione negativa: i rilevatori vengono scelti contro il proprio, senza sapere nulla di ciò che dovranno scoprire.
@@ -154,7 +154,7 @@ $$N_{R_0} = \frac{N_R}{(1 - P_M)^{N_S}}$$
 Per quattrocento rilevatori il risultato è 1.306. Trenta ripetizioni del banco danno una media di 1.299, con valori compresi fra 1.186 e 1.417. Nell’articolo del 1994 la stessa formula, applicata a un proprio di 128 stringhe di 32 bit, prevedeva circa 35.000 candidati per 46 rilevatori, e gli autori ne contarono 33.561.
 ```
 
-Dall’articolo provengono anche le tre proprietà che avevano attirato l’attenzione della dottoressa. Il numero dei rilevatori si può regolare secondo l’affidabilità desiderata. La probabilità di lasciar passare un’alterazione diminuisce infatti esponenzialmente con il loro numero, e per una data affidabilità non dipende dalla quantità di dati da proteggere. I rilevatori si possono poi distribuire, perché ciascuno lavora senza conoscere gli altri. Infine essi ignorano che cosa stanno cercando, e nessuna parte del procedimento richiede di avere mai visto un virus.
+Dall’articolo provengono anche le tre proprietà che avevano attirato l’attenzione di Silene. Il numero dei rilevatori si può regolare secondo l’affidabilità desiderata. La probabilità di lasciar passare un’alterazione diminuisce infatti esponenzialmente con il loro numero, e per una data affidabilità non dipende dalla quantità di dati da proteggere. I rilevatori si possono poi distribuire, perché ciascuno lavora senza conoscere gli altri. Infine essi ignorano che cosa stanno cercando, e nessuna parte del procedimento richiede di avere mai visto un virus.
 
 Il costo si concentra nella preparazione. La quantità di candidati cresce esponenzialmente con le dimensioni del proprio, come mostra la figura, e gli autori lo indicano come il limite principale del metodo.
 
@@ -164,7 +164,7 @@ Candidati da generare per ottenere 46 rilevatori di 32 bit con $r = 8$, al cresc
 
 ## Le lacune {#lacune}
 
-Se i rilevatori fossero indipendenti fra loro e dal registro, quattrocento con probabilità di riconoscimento 0,0195 lascerebbero passare meno di una scheda estranea su duemila. Alla prova dello scrivano ne erano sfuggite 21 su mille. La differenza richiedeva una spiegazione, e la dottoressa la cercò esaminando le ventuno schede.
+Se i rilevatori fossero indipendenti fra loro e dal registro, quattrocento con probabilità di riconoscimento 0,0195 lascerebbero passare meno di una scheda estranea su duemila. Alla prova di Cyperus ne erano sfuggite 21 su mille. La differenza richiedeva una spiegazione, e Silene la cercò esaminando le ventuno schede.
 
 Alcune risultarono assai simili a quelle del registro, pur senza farne parte. Per riconoscerne una occorreva un rilevatore che condividesse con essa otto posizioni contigue, e i rilevatori in grado di farlo le condividevano spesso anche con una scheda in servizio. La stufa li aveva bruciati quasi tutti. In certi casi li aveva bruciati tutti, e per quella scheda non sarebbe bastato perforarne altri diecimila.
 
@@ -191,7 +191,7 @@ show "lacune" size(H);
 show "quota sulle schede estranee" size(H) / (2^16 - s);
 ```
 
-Con la soglia di otto posizioni le lacune del registro della nave sono 258, quattro ogni mille schede estranee. A sei posizioni diventano 22.729, più di un terzo del totale. Si comprende così il calo osservato in precedenza. Una soglia bassa fa sì che ogni scheda del registro escluda un gran numero di rilevatori, e insieme ad essi va perduta la possibilità di sorvegliare le schede vicine.
+Con la soglia di otto posizioni le lacune del registro dell’isola sono 258, quattro ogni mille schede estranee. A sei posizioni diventano 22.729, più di un terzo del totale. Si comprende così il calo osservato in precedenza. Una soglia bassa fa sì che ogni scheda del registro escluda un gran numero di rilevatori, e insieme ad essi va perduta la possibilità di sorvegliare le schede vicine.
 
 ```avanzato titolo="Perché la terza stringa è una lacuna"
 Si dica finestra $i$ di una stringa il blocco di $r$ bit che comincia nella posizione $i$. Un rilevatore $d$ riconosce $x$ quando esiste una posizione $i$ nella quale le finestre di $d$ e di $x$ coincidono. Si supponga che per ogni $i$ la finestra $i$ di $x$ sia anche la finestra $i$ di qualche stringa del registro. Allora un rilevatore che riconosca $x$ riconosce, nella stessa posizione, quella stringa del registro, ed è stato eliminato. La stringa $x$ è quindi una lacuna.
@@ -199,22 +199,22 @@ Si dica finestra $i$ di una stringa il blocco di $r$ bit che comincia nella posi
 La condizione è sufficiente, e in generale non è necessaria. Una finestra di $x$ può essere assente dal registro e tuttavia inutilizzabile, perché ogni rilevatore che la contenga è costretto a riconoscere una stringa del proprio nelle posizioni vicine. Il programma del banco ne tiene conto. Costruisce per ogni posizione l’insieme delle finestre ammesse, elimina quelle che non si possono prolungare fino ai due estremi della stringa e ripete la verifica nei due sensi, secondo il metodo dei modelli di D’haeseleer, Forrest e Helman.
 ```
 
-D’haeseleer e i suoi colleghi mostrano che cambiare la regola di confronto non elimina le lacune e le sposta altrove. Ne deducono che conviene assegnare regole diverse a macchine diverse, sicché le lacune dell’una siano sorvegliate dall’altra. Il suggerimento trova un riscontro nella biologia, dove le molecole che presentano i frammenti ai linfociti variano da un individuo all’altro. Una popolazione risulta così protetta da minacce che un singolo organismo non saprebbe riconoscere. Sull’*Anfitrite* si decise che il secondo ponte avrebbe adoperato una soglia di nove posizioni. Il numero delle lacune comuni ai due ponti non fu comunicato ai passeggeri.
+D’haeseleer e i suoi colleghi mostrano che cambiare la regola di confronto non elimina le lacune e le sposta altrove. Ne deducono che conviene assegnare regole diverse a macchine diverse, sicché le lacune dell’una siano sorvegliate dall’altra. Il suggerimento trova un riscontro nella biologia, dove le molecole che presentano i frammenti ai linfociti variano da un individuo all’altro. Una popolazione risulta così protetta da minacce che un singolo organismo non saprebbe riconoscere. Su Themis si decise che la seconda terrazza avrebbe adoperato una soglia di nove posizioni. Il numero delle lacune comuni alle due terrazze non fu comunicato agli abitanti.
 
 ## Il proprio che cambia {#aggiornamento}
 
-Nel mese seguente il campanello dell’ufficio suonò quarantacinque volte in un solo pomeriggio. Il meccanico aveva corretto gli orari delle pompe per la nuova stagione, spostando un foro in ognuna delle sessanta schede. Dal suo punto di vista le schede erano le stesse. I rilevatori ne giudicarono estranee tre su quattro, e avevano ragione.
+Nel mese seguente il campanello dell’ufficio suonò quarantacinque volte in un solo pomeriggio. Alnus aveva corretto gli orari delle pompe per la nuova stagione, spostando un foro in ognuna delle sessanta schede. Dal suo punto di vista le schede erano le stesse. I rilevatori ne giudicarono estranee tre su quattro, e avevano ragione.
 
 ```banco nome=aggiornamento titolo="Un foro spostato" vista=strings
 // I rilevatori sono stati scelti contro il registro di ieri, e incontrano quello di oggi.
 
 // In quante posizioni è cambiata ciascuna scheda.
 param "fori spostati per scheda" k = 1 in 0..8;
-// Il registro alla partenza.
+// Il registro all’inizio della stagione.
 let S = strings(60, 16);
 // I rilevatori scelti contro di esso.
 let D = mature(400, S, 8);
-// Il registro dopo la correzione del meccanico.
+// Il registro dopo la correzione di Alnus.
 let N = flip(S, k);
 // La quota di schede legittime che ora provocano un allarme.
 show "falsi allarmi" seen(D, N, 8);
@@ -228,7 +228,7 @@ Un’obiezione affine fu mossa alla teoria biologica. Durante la gravidanza, con
 I due segnali. Un rilevatore che reagisce in assenza di danni viene ritirato, e la campana rimane muta.
 ```
 
-La dottoressa la adottò. Ogni rilevatore che avesse reagito a una scheda nuova sarebbe rimasto in osservazione per una settimana. Se nel frattempo il meccanico non avesse lamentato guasti, lo si sarebbe ritirato, sostituendolo con un altro scelto contro il registro aggiornato. In presenza di un guasto, la scheda segnalata sarebbe stata tolta dalla macchina per prima. L’ufficio cessò di chiedersi se una scheda fosse stata a bordo dalla partenza, e cominciò a chiedersi se la nave stesse peggio da quando la scheda era in funzione. La nuova domanda ha un costo. Un danno, per fungere da segnale, deve essere già cominciato.
+Silene la adottò. Ogni rilevatore che avesse reagito a una scheda nuova sarebbe rimasto in osservazione per una settimana. Se nel frattempo Alnus non avesse lamentato guasti, lo si sarebbe ritirato, sostituendolo con un altro scelto contro il registro aggiornato. In presenza di un guasto, la scheda segnalata sarebbe stata tolta dalla macchina per prima. L’ufficio cessò di chiedersi se una scheda fosse stata sull’isola fin dall’inizio, e cominciò a chiedersi se l’isola stesse peggio da quando la scheda era in funzione. La nuova domanda ha un costo. Un danno, per fungere da segnale, deve essere già cominciato.
 
 ## Il proprio di un processo {#processi}
 
@@ -259,17 +259,27 @@ L’ultima riga indica una differenza che Kephart sottolinea. Un organismo possi
 
 Il paragone è fecondo dove le due difese affrontano la stessa difficoltà logica, che consiste nel riconoscere un insieme illimitato di oggetti conoscendone soltanto il complemento. Diventa ingannevole quando se ne ricavano garanzie. Il fatto che i vertebrati sopravvivano non assicura che sopravviva un sistema informatico costruito a loro somiglianza, anche perché i vertebrati attuali discendono da quelli ai quali le cose sono andate bene.
 
+## Dall’isola alla Terra {#terra}
+
+Il nome dell’ufficio è una coincidenza fortunata. Si chiama timo anche l’organo, situato dietro lo sterno, nel quale i linfociti vengono provati contro il proprio, e forse gli antichi medici lo battezzarono così perché la forma ricordava loro la pianta.
+
+```figura nome=isola_4
+Il quarto anello dell’isola, il Timo, e ciò che vi corrisponde sulla Terra.
+```
+
+Applicata al pianeta la domanda del capitolo diventa difficile. Una Gaia che si difendesse dovrebbe distinguere ciò che le appartiene, e non si vede chi terrebbe il registro. Ogni specie è comparsa un giorno come una novità, estranea a tutte le altre. L’ossigeno era una scoria e un veleno, e oggi ne viviamo. Nemmeno per un organismo il confine è scritto una volta per sempre. Le nostre cellule contengono i discendenti di batteri che un tempo erano estranei, e il capitolo 9, dedicato a Lynn Margulis, racconterà come siano entrati. Il proprio è il risultato di una storia, nel corpo e forse anche sulla Terra. Nel corpo, tuttavia, vi è un luogo nel quale viene insegnato.
+
 ## Il bilancio dell’ufficio {#bilancio}
 
-Alla fine della traversata la dottoressa consegnò un rapporto di una pagina. L’ufficio disponeva di quattrocento schede di prova, distribuite su tre ponti e scelte senza sapere che cosa avrebbero incontrato. Esse riconoscevano circa 98 schede estranee su cento. Per un piccolo numero di schede, calcolabile in anticipo, il riconoscimento era impossibile. Il campanello suonava ormai di rado, e dopo ogni aggiornamento dei registri occorreva rifare una parte del lavoro. Nessuno dava ordini alle schede di prova, e la sorveglianza della nave non risiedeva in un luogo particolare.
+Alla fine della stagione Silene consegnò un rapporto di una pagina. L’ufficio disponeva di quattrocento schede di prova, distribuite su tre terrazze e scelte senza sapere che cosa avrebbero incontrato. Esse riconoscevano circa 98 schede estranee su cento. Per un piccolo numero di schede, calcolabile in anticipo, il riconoscimento era impossibile. Il campanello suonava ormai di rado, e dopo ogni aggiornamento dei registri occorreva rifare una parte del lavoro. Nessuno dava ordini alle schede di prova, e la sorveglianza dell’isola non risiedeva in un luogo particolare.
 
-Il comandante lesse il rapporto due volte. Domandò che cosa sarebbe accaduto se una delle due schede su cento avesse raggiunto il perforatore. La dottoressa rispose che dipendeva da quante altre schede ne sarebbero state ricavate prima che qualcuno se ne accorgesse, e che era un conto diverso. Il prossimo capitolo comincia da quella domanda, e considera la nave intera in luogo della singola scheda.
+Il provveditore Ilex lesse il rapporto due volte. Domandò che cosa sarebbe accaduto se una delle due schede su cento avesse raggiunto il perforatore. Silene rispose che dipendeva da quante altre schede ne sarebbero state ricavate prima che qualcuno se ne accorgesse, e che era un conto diverso. Il prossimo capitolo comincia da quella domanda, e considera l’isola intera in luogo della singola scheda.
 
 ## Esercizi {#esercizi}
 
 ### Esercizio: Il registro di duecento schede {#duecento}
 
-Su una nave più grande il registro contiene 200 schede di sedici bit. Si calcoli quante schede occorre perforare, in media, per ottenere 400 rilevatori con $r = 8$, e quale quota finisce nella stufa.
+Su un’isola più grande il registro contiene 200 schede di sedici bit. Si calcoli quante schede occorre perforare, in media, per ottenere 400 rilevatori con $r = 8$, e quale quota finisce nella stufa.
 
 ```suggerimento
 La probabilità $P_M$ non dipende dal registro e vale ancora $5/256$.
@@ -338,7 +348,7 @@ show "estranee riconosciute" seen(D, without(strings(1000, 16), S), 8);
 
 ### Esercizio: Prima della nuova stagione {#stagione}
 
-Il meccanico comunica in anticipo le schede corrette `N`. Si modifichi la preparazione dei rilevatori in modo che non reagiscano né alle vecchie né alle nuove, e si osservi quanto costa.
+Alnus comunica in anticipo le schede corrette `N`. Si modifichi la preparazione dei rilevatori in modo che non reagiscano né alle vecchie né alle nuove, e si osservi quanto costa.
 
 ```inizio
 // Il registro cambia, e i rilevatori conoscono soltanto quello vecchio.

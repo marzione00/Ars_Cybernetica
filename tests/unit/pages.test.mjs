@@ -14,6 +14,8 @@ const ready = CHAPTERS.filter(one => one.ready).map(({ path }) => path + '/index
 const PAIRS = [
   ['index.html', 'en/index.html'],
   ['lab.html', 'en/lab.html'],
+  ['pianeta.html', 'en/planet.html'],
+  ['gioco.html', 'en/game.html'],
   ['crediti.html', 'en/credits.html'],
   ...ready.map(name => [name, 'en/' + name]),
 ];

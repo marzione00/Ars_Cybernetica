@@ -4,8 +4,7 @@ import { $ } from '../common/dom.mjs';
 import { it } from '../common/i18n.mjs';
 import { header } from '../common/header.mjs';
 import { offline } from '../common/offline.mjs';
-import { drawn } from '../figures/index.mjs';
-import { Player } from '../figures/engine/player.mjs';
+import { move } from '../figures/place.mjs';
 import { Machine } from '../machine/machine.mjs';
 
 const all = (selector, node = document) => [...node.querySelectorAll(selector)];
@@ -44,13 +43,6 @@ const near = new IntersectionObserver(
   },
   { rootMargin: '600px' },
 );
-async function move(place) {
-  const figure = await drawn(place.dataset.figure);
-  if (!figure.steps) return;
-  const { node } = new Player(figure, place.querySelector('figcaption'));
-  node.id = place.id;
-  place.replaceWith(node);
-}
 function work(place) {
   const machine = new Machine();
   machine.load(place.querySelector('.explained').dataset.program, place.dataset.view);

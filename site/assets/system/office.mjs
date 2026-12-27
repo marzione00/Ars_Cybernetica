@@ -2,7 +2,7 @@
 //
 // A new detector is on trial for some days, and is discarded if it recognises a card that passes. Then it is on duty,
 // for a time that depends on chance. It raises an alarm when the cards that it recognises in one day are at least as
-// many as the threshold, and somebody goes to see. If the card belongs to the ship the detector is replaced. If it is a
+// many as the threshold, and somebody goes to see. If the card belongs to the island the detector is replaced. If it is a
 // stranger, the detector that recognised it best can be kept: it no longer dies, and one card is enough for it. When the
 // places of memory are all taken, the one that has served least recently gives its own up.
 import { contiguous, full } from './strings.mjs';
@@ -52,7 +52,7 @@ class Service {
     this.own.forEach((card, i) => this.recognises(receptor, card) && knows.push(i));
     return { receptor, knows, state: TRIAL, from, used: from };
   }
-  /** Some cards of the ship are replaced by others, which no detector has ever met. */
+  /** Some cards of the island are replaced by others, which no detector has ever met. */
   renew() {
     const { renewal } = this.traffic;
     if (!renewal) return;
@@ -135,7 +135,7 @@ class Service {
 }
 /**
  * The service of an office for so many days: { states, alarms, visits }. states holds, for each day, the state of every
- * place; alarms the day, the place and whether the card belonged to the ship; visits the strangers that have arrived,
+ * place; alarms the day, the place and whether the card belonged to the island; visits the strangers that have arrived,
  * found or not, and whether a memory recognised them.
  */
 export function service(rules, traffic, days, random) {

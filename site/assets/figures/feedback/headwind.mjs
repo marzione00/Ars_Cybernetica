@@ -1,4 +1,4 @@
-// The speed of the ship after the wind has risen, with governors of different strength.
+// The speed of the engine after the wind has risen, with governors of different strength.
 import { it } from '../../common/i18n.mjs';
 import { number, whole } from '../../common/numbers.mjs';
 import { plot } from '../contagion/plot.mjs';
@@ -14,11 +14,11 @@ const RUNS = [
 
 export function figure() {
   const scene = new Sheet(
-    it`La velocità della nave quando si leva un vento contrario: senza regolatore scende a tredici nodi, con un regolatore debole a poco più di quindici, con uno forte quasi a sedici, dopo alcune oscillazioni`,
+    it`La velocità della macchina quando si leva un vento secco: senza regolatore scende a tredici giri, con un regolatore debole a poco più di quindici, con uno forte quasi a sedici, dopo alcune oscillazioni`,
   );
   const at = plot(
     scene,
-    { x: [0, TIME, it`minuti`], y: [12.5, 16.5, it`velocità, in nodi`] },
+    { x: [0, TIME, it`minuti`], y: [12.5, 16.5, it`velocità, in giri`] },
     {
       x: [0, 10, 20, 30, 40, 50, 60].map(v => [v, whole(v)]),
       y: [13, 14, 15, 16].map(v => [v, whole(v)]),
@@ -36,9 +36,9 @@ export function figure() {
     RUNS.map(({ K, colour }) => [colour, K ? it`forza del regolatore: ${K}` : it`nessun regolatore`]),
   );
   const steps = [
-    it`Al decimo minuto si leva un vento che toglie alla nave ${WIND} nodi. Con la valvola ferma la velocità scende a ${number(WANTED - offset(0), 0)} nodi in una ventina di minuti.`,
-    it`Un regolatore aggiunge 25 parti di vapore per ogni nodo perduto. La velocità si ferma a ${number(WANTED - offset(25), 1)} nodi, e lo scarto è cinque volte minore.`,
-    it`Con una forza di 100 lo scarto scende a ${number(offset(100), 2)} nodi. La nave impiega meno tempo, e oscilla prima di fermarsi.`,
+    it`Al decimo minuto si leva un vento che toglie alla macchina ${WIND} giri. Con la valvola ferma la velocità scende a ${number(WANTED - offset(0), 0)} giri in una ventina di minuti.`,
+    it`Un regolatore aggiunge 25 parti di vapore per ogni giro perduto. La velocità si ferma a ${number(WANTED - offset(25), 1)} giri, e lo scarto è cinque volte minore.`,
+    it`Con una forza di 100 lo scarto scende a ${number(offset(100), 2)} giri. La macchina impiega meno tempo, e oscilla prima di fermarsi.`,
   ];
   const show = (k, t) => lines.forEach((line, i) => line.fade(i <= k ? 1 : 0).reveal(i === k ? t : 1));
   return { scene, steps, show };

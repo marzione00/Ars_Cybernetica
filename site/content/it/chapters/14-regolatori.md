@@ -1,7 +1,7 @@
 ---
-sottotitolo: Cronache dell’Anfitrite · La riga rimasta in bianco
-apertura: Il comandante aprì il ruolo di equipaggio alla riga del timoniere, intinse la penna e si accorse di non sapere che cosa scrivere. Durante il viaggio aveva trovato molte cose che si governavano da sé, e nessuna era quella che cercava.
-copertina: ruolo
+sottotitolo: Cronache di Themis · La riga rimasta in bianco
+apertura: Il provveditore Ilex aprì il registro delle cariche alla riga del governatore, intinse la penna e si accorse di non sapere che cosa scrivere. In un anno aveva trovato molte cose che si governavano da sé, e nessuna era quella che cercava.
+copertina: registro
 ---
 
 ## Una lettera da Ternate {#ternate}
@@ -10,15 +10,15 @@ Nel febbraio del 1858 Alfred Russel Wallace si trovava a Ternate, una piccola is
 
 Il saggio fu letto a Londra il primo luglio, insieme ad alcune pagine di Darwin. È il primo testo in cui la selezione naturale viene presentata al pubblico, e contiene un paragone fra una macchina costruita da un ingegnere e un processo che non ha avuto alcun costruttore. Il paragone è felice. Ha anche un difetto, che occupa questo capitolo. Due cose che si comportano nello stesso modo possono esistere per ragioni diverse, e le ragioni decidono che cosa accadrà quando le condizioni cambieranno.
 
-I dodici capitoli precedenti hanno esaminato regolatori di ogni genere, uno per volta. Ora si possono disporre sullo stesso tavolo.
+I tredici capitoli precedenti hanno esaminato regolatori di ogni genere, uno per volta. Ora si possono disporre sullo stesso tavolo.
 
 ## Tre nomi per una riga {#riga}
 
-Il comandante fece chiamare il meccanico, la dottoressa e lo scrivano, e mostrò loro la riga. Entro due giorni sarebbe comparsa la costa, e con essa l’ultimo porto del viaggio. Negli scali precedenti la nave era rimasta in rada, e nessuno aveva fatto domande. Questa volta il ruolo di equipaggio sarebbe stato consegnato al pilota, e una riga vuota avrebbe richiesto una spiegazione.
+Il provveditore Ilex fece chiamare il meccanico Alnus, la dottoressa Silene e lo scrivano Cyperus, e mostrò loro la riga. Entro due giorni sarebbe arrivata la nave dell’ispettore, che raccoglieva i registri delle isole dell’arcipelago. Finché il registro era rimasto in archivio nessuno aveva fatto domande. Questa volta sarebbe stato letto, e una riga vuota avrebbe richiesto una spiegazione.
 
-Il meccanico propose di scrivervi il nome del cantiere. La velocità era rimasta a sedici nodi perché qualcuno aveva calcolato il peso di due sfere, e chi ha progettato la macchina la governa anche da lontano. La dottoressa obiettò che nessun cantiere aveva previsto le schede dei porti. L’ufficio le scopriva perché possedeva quattrocento rilevatori presi a caso, e perché quelli utili venivano conservati. Propose di scrivere che la nave era governata dalle proprie prove. Lo scrivano ricordò le lampade. Nessuno le aveva progettate e nessuno le aveva provate, e in quattro giorni si erano fermate.
+Alnus propose di scrivervi il nome dell’officina che aveva costruito la macchina. La velocità era rimasta a sedici giri perché qualcuno aveva calcolato il peso di due sfere, e chi ha progettato la macchina la governa anche da lontano. Silene obiettò che nessuna officina aveva previsto le schede dei battelli. Il Timo le scopriva perché possedeva quattrocento rilevatori presi a caso, e perché quelli utili venivano conservati. Propose di scrivere che l’isola era governata dalle proprie prove. Cyperus ricordò le lampade. Nessuno le aveva progettate e nessuno le aveva provate, e in quattro giorni si erano fermate.
 
-Il comandante osservò che ciascuno aveva ragione su una parte della nave. Domandò come si potesse sapere, davanti a qualcosa che si governa da sé, a quale dei tre casi appartenesse.
+Ilex osservò che ciascuno aveva ragione su una parte dell’isola. Domandò come si potesse sapere, davanti a qualcosa che si governa da sé, a quale dei tre casi appartenesse.
 
 ## Tre linee identiche {#tracciati}
 
@@ -71,7 +71,7 @@ I tentativi necessari per ottenere un apparato stabile, secondo il numero delle 
 
 La prima è provare a caso, e il costo cresce sempre più in fretta. La seconda è provare a caso *a partire da ciò che ha funzionato meglio*. Fino a otto unità il vantaggio non esiste, e le copie costano perfino di più. Con undici unità il rapporto è di diciannove a uno a favore delle copie, e con dodici supera ottanta. È la differenza fra la selezione e la fortuna, e per vederla occorre che il problema sia abbastanza difficile. La terza possibilità non richiede alcuna ricerca. Se ogni unità è collegata a poche altre la stabilità è il caso ordinario, e basta non sforzarsi di evitarla.
 
-Sono le tre origini di cui si discuteva a bordo. Il progetto spende conoscenza. La selezione spende tentativi, e ne spende pochi perché conserva il risultato di quelli precedenti. L’ordine spontaneo non spende nulla, e non si può nemmeno chiedergli qualcosa di preciso.
+Sono le tre origini di cui si discuteva sull’isola. Il progetto spende conoscenza. La selezione spende tentativi, e ne spende pochi perché conserva il risultato di quelli precedenti. L’ordine spontaneo non spende nulla, e non si può nemmeno chiedergli qualcosa di preciso.
 
 ## Le tre condizioni {#condizioni}
 
@@ -108,7 +108,7 @@ show "rilevatori adatti, in percento" 100 * x;
 
 Nel programma si può portare a zero ciascuno dei tre cursori. Senza varietà non comparirebbe mai un rilevatore adatto. Senza effetto dell’incontro la quota resta piccolissima. Senza copie la quota sale fino al cinque per cento circa e si ferma, sebbene i rilevatori adatti vivano cinque volte più degli altri.
 
-L’ultimo caso merita attenzione, perché è quello del capitolo 9. Chi dura di più diventa più frequente, e quando scompare porta con sé ciò che lo rendeva durevole. Il successivo ricomincia da capo. La durata seleziona, e non accumula.
+L’ultimo caso merita attenzione, perché è quello del capitolo 10. Chi dura di più diventa più frequente, e quando scompare porta con sé ciò che lo rendeva durevole. Il successivo ricomincia da capo. La durata seleziona, e non accumula.
 
 ```calcolo titolo="Il soffitto di chi non lascia copie"
 Nella figura un rilevatore con $k$ posizioni corrette vive in media un tempo proporzionale a $2^{k/2}$. Quando i posti liberi vanno a rilevatori presi a caso, la quota di quelli con $k$ posizioni corrette è proporzionale alla frequenza con cui arrivano per la durata della loro vita,
@@ -134,7 +134,7 @@ Che cosa accadrebbe se tutte e tre le condizioni fossero soddisfatte si sa dal 1
 
 ## Ciò che nessuno ha cercato {#ordine}
 
-La terza origine è la più difficile da vedere, perché non lascia né un disegno né una genealogia. Le lampade del capitolo 3 si fermavano per una proprietà delle reti con pochi collegamenti. Le celle della padella nascevano da un flusso di calore, e scomparivano quando il cuoco spegneva il fuoco. Al termostato delle rocce del capitolo 11 non contribuisce alcun interesse. Il calcio si scioglie più in fretta quando fa caldo, e il clima ne risulta trattenuto.
+La terza origine è la più difficile da vedere, perché non lascia né un disegno né una genealogia. Le lampade del capitolo 3 si fermavano per una proprietà delle reti con pochi collegamenti. Le celle della padella nascevano da un flusso di calore, e scomparivano quando il cuoco Laurus spegneva il fuoco. Al termostato delle rocce del capitolo 12 non contribuisce alcun interesse. Il calcio si scioglie più in fretta quando fa caldo, e il clima ne risulta trattenuto.
 
 Stuart Kauffman ha sostenuto a lungo che l’ordine di questo tipo sia la materia prima della selezione, che lavora meglio su sistemi già ordinati in partenza. Nicolis e Prigogine vi aggiungono un’osservazione che riguarda da vicino il nostro argomento. Descrivono la complessità come un equilibrio fra ciò che innova e ciò che trattiene, e collocano ai due lati due modi di perderla. Da una parte vi è un sistema in cui ogni elemento agisce per conto proprio. Dall’altra vi è uno stato uniforme, che schiaccia ogni fluttuazione, e che essi paragonano a un fossile. Lo chiamano, fra virgolette, omeostatico.
 
@@ -157,7 +157,7 @@ Si può quindi rispondere alla domanda del titolo di questa parte. La Terra è g
 
 ## Che cosa dovremmo vedere {#eta}
 
-Un solo pianeta non permette di distinguere la fortuna dalla stabilità. Il capitolo 9 lo aveva mostrato ricominciando cento volte la storia di ciascun pianeta, e nessun astronomo può farlo. Se si potessero osservare molti pianeti di età diversa, tuttavia, una misura sarebbe possibile.
+Un solo pianeta non permette di distinguere la fortuna dalla stabilità. Il capitolo 10 lo aveva mostrato ricominciando cento volte la storia di ciascun pianeta, e nessun astronomo può farlo. Se si potessero osservare molti pianeti di età diversa, tuttavia, una misura sarebbe possibile.
 
 ```figura nome=eta
 La parte dei pianeti ancora abitabili che si perde in trecento milioni di anni, secondo l’età. Centomila pianeti calcolati per ciascuna ipotesi.
@@ -184,7 +184,7 @@ I valori del programma sono quelli della seconda popolazione. Cento pianeti per 
 
 ## Il pilota {#pilota}
 
-La costa comparve due giorni dopo l’apertura delle serre. Il pilota del porto salì a bordo da una barca, chiese il ruolo di equipaggio e domandò chi fosse al timone. Il comandante gli disse la verità. Il pilota rifletté e rispose che la cosa era insolita, e che fino a quel punto non gli sembrava preoccupante. Il mare aperto perdona. L’ingresso del porto era largo quaranta metri, fra due scogliere, e nessun congegno di bordo lo aveva mai incontrato. Fece agganciare due rimorchiatori.
+La nave dell’ispettore comparve due giorni dopo l’apertura delle serre. Posidonia, la pilota del porto, le andò incontro con una barca, e Ilex l’accompagnò con il registro sotto il braccio. L’ispettore lo sfogliò, arrivò alla riga vuota e domandò chi governasse l’isola. Ilex gli disse la verità. L’ispettore rifletté e rispose che la cosa era insolita, e che fino a quel punto non gli sembrava preoccupante. Posidonia guardava avanti. Il mare aperto perdona. L’ingresso del porto era largo quaranta metri, fra due scogliere, e nessuno dei congegni di Themis avrebbe saputo attraversarlo da sé. Ella fece agganciare due rimorchiatori.
 
 ```figura nome=pilota
 L’angolo della nave rispetto alla rotta, per tre modi di dare ordini ai rimorchiatori.
@@ -216,7 +216,7 @@ show "angolo all’ingresso, in gradi" p;
 show "rotazione, in gradi al minuto" r;
 ```
 
-Un pilota che guardi soltanto l’angolo fa oscillare la nave sempre di più. È il regolatore del capitolo 1 con un ritardo eccessivo. Il pilota del porto fece due domande, quanto pesasse la nave e quanto carbone le fosse rimasto, e poi diede ordini che sembravano sbagliati, facendo tirare in senso contrario quando la prua era ancora lontana dalla rotta.
+Un pilota che guardi soltanto l’angolo fa oscillare la nave sempre di più. È il regolatore del capitolo 1 con un ritardo eccessivo. Posidonia fece due domande, quanto pesasse la nave e quanto carbone le fosse rimasto, e poi diede ordini che sembravano sbagliati, facendo tirare in senso contrario quando la prua era ancora lontana dalla rotta.
 
 ```calcolo titolo="Perché otto minuti"
 Sia $p$ l’angolo, $r$ la rotazione e $f$ il tiro. La nave obbedisce secondo $r' = (f - r)/M$. Il pilota considera l’angolo previsto $q = p + a r$, che cambia con velocità
@@ -230,15 +230,39 @@ Nel 1970 Roger Conant e W. Ross Ashby, l’inventore dell’omeostato, dimostrar
 
 Questa circostanza ha una conseguenza che il lettore avrà già tratta. Gli esseri umani modificano oggi il clima molto più in fretta di quanto le rocce possano correggerlo, e nessuno degli anelli rapidi che conosciamo è stato selezionato per farlo al loro posto. La Terra ha superato di peggio. Lo ha fatto con altri abitanti, e in tempi nei quali una civiltà non trova riparo. Chi confida che il pianeta si governi da sé confonde la durata della vita con la propria. L’ingresso del porto è stretto, e per quel tratto occorre qualcuno che conosca la nave.
 
+## Quattro egoisti su un’isola {#coabitanti}
+
+Il ragionamento delle margherite si può mettere alla prova in una partita. Nella pagina *Coabitanti*, che si apre dalla testata del sito, quattro specie si contendono gli esagoni di un’isola. Ciascuna consuma un gas e ne emette un altro, e la temperatura dipende da tutte. La stella cresce a ogni turno, e il vulcano emette gas o cenere senza preavviso. Se il clima esce dai limiti nessuno vince. Il lettore può governare una specie, oppure lasciare che tutte e quattro siano governate dal calcolo e scelgano ogni volta ciò che le avvantaggia nel turno seguente.
+
+```figura nome=partite
+La parte delle isole ancora abitabili alla fine, in duecento partite per ciascun caso.
+```
+
+Quattro specie egoiste conservano l’isola in poco più di quattro casi su dieci. Il numero nasconde due situazioni diverse, che si distinguono osservando i loro gusti. Quando ognuna sta meglio nel clima opposto a quello che produce le isole salvate sono tre su quattro. Quando ognuna prospera nel clima che produce ne resta una su quattro. Le specie sono altrettanto egoiste nei due casi. Nel primo l’eccesso di ciascuna ritorna a suo danno e la rallenta, come accade alle margherite. La regolazione può dunque nascere fra giocatori che pensano soltanto a sé, purché il verso degli effetti sia favorevole, e nulla obbliga il verso a esserlo.
+
+Una specie può invece tenere conto della temperatura comune, e rinunciare a qualche posto. Se lo fa soltanto Anhela, che respirando scalda l’aria, le isole salvate diventano novantacinque su cento. Anhela raccoglie in media 78 punti, e ognuna delle altre più di 90. Chi si modera rende possibile la gara e vi arriva ultimo. Darwin avrebbe riconosciuto la difficoltà. Una varietà prudente soccombe dentro la propria isola, e potrebbe diffondersi soltanto se le isole avessero figlie. È una delle ragioni per le quali non ci si deve aspettare che i viventi si moderino per il bene del pianeta. Una specie che lo faccia dopo averne calcolato le conseguenze sarebbe una novità.
+
+## Dall’isola alla Terra {#terra}
+
+La mappa di Themis è completa. Quattordici anelli, incontrati uno per capitolo, tengono l’isola in funzione. Alcuni sono stati progettati, altri hanno cercato a caso, altri si sono disposti da soli, uno è un vecchio nemico divenuto indispensabile. Si toccano in molti punti, perché l’acqua della macchina alimenta le serre e il vulcano che scalda la caldaia oscura il Sole. Nessuno li ha accordati fra loro.
+
+```figura nome=isola_14
+Il quattordicesimo anello dell’isola, l’isola intera, e ciò che vi corrisponde sulla Terra.
+```
+
+Lovelock vide nella Terra una mappa simile, e la chiamò con un nome solo. Fu un’intuizione feconda, dalla quale è nato un modo di studiare insieme l’aria, le rocce e i viventi che oggi nessuno contesta. Il nome suggeriva anche un’unità che gli anelli non mostrano. Margulis preferiva parlare di molti ecosistemi che ne formano uno grandissimo, e i conti di questo libro le danno ragione.
+
+Nel 2018 Tim Lenton e il filosofo Bruno Latour hanno aggiunto un’ultima osservazione. Fino a ieri gli anelli si chiudevano senza che nessuno lo sapesse. Ora una specie li conosce, ne modifica alcuni e potrebbe costruirne di nuovi. Hanno chiamato Gaia 2.0 una Terra nella quale una parte della regolazione fosse consapevole. Sarebbe la prima volta che la riga del governatore viene riempita, e il capitolo suggerisce di riflettere, prima di prendere la penna, su quanto sia stretto l’ingresso del porto.
+
 ## La riga {#fine}
 
-La nave fu ormeggiata alle quattro del pomeriggio. I novecento passeggeri scesero senza sapere nulla delle schede, della brina e del timone, e alcuni si lamentarono delle verdure. Il pilota restituì il ruolo di equipaggio, e domandò se la riga dovesse restare com’era.
+La nave fu ormeggiata alle quattro del pomeriggio. I novecento abitanti erano scesi al porto per la posta, e non sapevano nulla delle schede, della brina e della riga. Alcuni si lamentarono delle verdure. L’ispettore restituì il registro delle cariche, e domandò se la riga dovesse restare com’era.
 
-Il comandante aveva preparato la risposta durante la notte. Scrisse due parole, che il pilota lesse ad alta voce con qualche esitazione, *sine gubernatore*. Nella colonna delle osservazioni aggiunse un rinvio ai registri, uno per la macchina, uno per le vasche, uno per le lampade, quattro per gli uffici e tre per le serre. Sotto annotò che gli ultimi due chilometri erano stati percorsi con un pilota.
+Ilex aveva preparato la risposta durante la notte. Scrisse due parole, che l’ispettore lesse ad alta voce con qualche esitazione, *sine gubernatore*. Nella colonna delle osservazioni aggiunse un rinvio agli altri registri, uno per la macchina, uno per le vasche, uno per le lampade, quattro per gli uffici, uno per lo stagno e tre per le serre. Sotto annotò che negli ultimi due chilometri la nave aveva avuto un pilota.
 
-Lo scrivano asciugò l’inchiostro e fece notare una cosa. I registri di tutto il viaggio dimostravano che la nave era arrivata. Nessuna delle navi che non erano arrivate aveva mai consegnato i propri.
+Cyperus asciugò l’inchiostro e fece notare una cosa. I registri di tutto l’anno dimostravano che Themis era ancora abitata. Dalle isole dell’arcipelago rimaste deserte nessuno aveva mai portato il proprio.
 
-Il comandante gli chiese di scrivere anche questo.
+Ilex gli chiese di scrivere anche questo.
 
 ## Esercizi {#esercizi}
 
@@ -401,3 +425,4 @@ show "angolo all’ingresso, in gradi" p;
 - G. Nicolis, I. Prigogine, *La complessità. Esplorazioni nei nuovi campi della scienza*, Einaudi, Torino 1991, pp. 195-197.
 - T. M. Lenton e altri, *Selection for Gaia across Multiple Scales*, «Trends in Ecology & Evolution» 33 (2018), pp. 633-645.
 - T. Tyrrell, *Chance Played a Role in Determining Whether Earth Stayed Habitable*, «Communications Earth & Environment» 1 (2020), 61.
+- T. M. Lenton, B. Latour, *Gaia 2.0*, «Science» 361 (2018), pp. 1066-1068.

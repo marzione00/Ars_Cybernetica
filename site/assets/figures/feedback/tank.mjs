@@ -16,7 +16,7 @@ export function figure() {
   );
   const above = plot(
     scene,
-    { x: [0, TIME, ''], y: [0, 1, it`scarto, in nodi`], height: 130 },
+    { x: [0, TIME, ''], y: [0, 1, it`scarto, in giri`], height: 130 },
     { x: [], y: [0, 0.5, 1].map(v => [v, number(v, 1)]) },
   );
   const shade = scene.tile([above([0, 0]), above([0, 0]), above([0, 0])], 'amber');
@@ -40,7 +40,7 @@ export function figure() {
   const steps = [
     it`Il mare è calmo. Lo scarto è zero e la seconda ruota non gira.`,
     it`Si leva il vento. La ruota gira tanto più in fretta quanto maggiore è lo scarto, e a ogni giro apre la valvola di un tratto.`,
-    it`La nave recupera, e la ruota rallenta. Il vapore che essa ha aggiunto è proporzionale all’area compresa fra la curva dello scarto e lo zero.`,
+    it`La macchina recupera, e la ruota rallenta. Il vapore che essa ha aggiunto è proporzionale all’area compresa fra la curva dello scarto e lo zero.`,
     it`Lo scarto è scomparso e la ruota è ferma dove si trovava, con ${number(COURSE.at(-1).w, 1)} parti di vapore in più. Ricorda il vento anche quando la velocità non ne porta più traccia.`,
   ];
   const show = (k, t) => {

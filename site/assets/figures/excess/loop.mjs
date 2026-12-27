@@ -44,7 +44,7 @@ export function figure() {
     ],
   );
   const steps = [
-    it`La squadra può ripulire cinque macchine al giorno. Quasi tutta la nave è colpita.`,
+    it`La squadra può ripulire cinque macchine al giorno. Quasi tutta l’isola è colpita.`,
     it`La squadra viene rinforzata fino a trenta. Le macchine colpite diminuiscono di poco per volta, da ${whole(Math.round(upper(5)))} a ${whole(Math.round(upper(30)))}.`,
     it`A ${number(CURE, 1)} lo stato con molte macchine colpite cessa di esistere, e il numero crolla a zero.`,
     it`La squadra viene ridotta di nuovo. A venti, dove durante l’andata le macchine colpite erano ${whole(Math.round(upper(20)))}, adesso sono zero.`,

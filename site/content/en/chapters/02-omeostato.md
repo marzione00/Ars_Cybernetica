@@ -1,5 +1,5 @@
 ---
-sottotitolo: Chronicles of the Amphitrite · The tanks of the first greenhouse
+sottotitolo: Chronicles of Themis · The tanks of Hedera
 apertura: Four tanks had been connected in one night by a workman who possessed no plan. Some of the pipes were certainly reversed, and a tank should have overflowed within a few hours. After five days none had overflowed.
 copertina: vasche
 ---
@@ -14,7 +14,7 @@ Ashby called it the homeostat. The following year the magazine *Time* reported t
 
 ## Four boxes and twenty-five contacts {#vasche}
 
-On the *Amphitrite* the tanks of the first greenhouse poured water into one another. A pipe that left a tank which was too full might fill another or empty it, according to the way in which it had been fitted, and nobody knew which. The mechanic reasoned on the deviations from the ordinary level, measured in spans. Left to itself every tank recovers its own level in about an hour, thanks to an overflow. The others push it one way or the other, each in proportion to its own deviation. The rim is a little more than a span above the ordinary level, and the bottom a little more than a span below.
+On Themis the tanks of the first greenhouse poured water into one another. A pipe that left a tank which was too full might fill another or empty it, according to the way in which it had been fitted, and nobody knew which. The mechanic Alnus reasoned on the deviations from the ordinary level, measured in spans. Left to itself every tank recovers its own level in about an hour, thanks to an overflow. The others push it one way or the other, each in proportion to its own deviation. The rim is a little more than a span above the ordinary level, and the bottom a little more than a span below.
 
 Under every tank he opened the box. He found there a selector with twenty-five contacts, arranged in a circle, and to every contact there corresponded a different way of opening and closing the incoming pipes. The twenty-five ways followed no criterion. They seemed to have been drawn by lot, and as he learned later they had been. Once an hour a clock examined the float. If the tank was more than a span away from its ordinary level the selector jumped to the next contact. Otherwise nothing happened.
 
@@ -39,7 +39,7 @@ Another sample corresponds to another workman. With a strength of 2 about one gr
 The first ten hours of a greenhouse. Each curve is the level of a tank, the circles above mark the jumps of the selectors.
 ```
 
-The captain asked which of the twenty-five positions was the right one. The mechanic replied that the question had no answer. A position is suitable only together with those chosen by the other three tanks, and the same combination would become disastrous if a pipe were moved. The possible combinations are twenty-five to the fourth power, that is 390,625. The apparatus had not examined them, and had stopped at the first that allowed it to stop.
+The steward Ilex asked which of the twenty-five positions was the right one. Alnus replied that the question had no answer. A position is suitable only together with those chosen by the other three tanks, and the same combination would become disastrous if a pipe were moved. The possible combinations are twenty-five to the fourth power, that is 390,625. The apparatus had not examined them, and had stopped at the first that allowed it to stop.
 
 ## A loop inside another {#anelli}
 
@@ -51,7 +51,7 @@ The two loops of the homeostat. In mint the quick one, formed by the levels and 
 
 The slow loop receives very little information. It knows only whether a level has gone beyond the limit, and possesses a single answer, which is to change at random. It does not record which combinations it has already tried, and does not measure whether the new one is better than the last. Its effectiveness comes from an asymmetry. An unstable combination soon carries a level beyond the limit, and thereby eliminates itself. A stable combination causes no jump, and for that reason it lasts. The combinations that remain are those that give no reason to be changed.
 
-Ashby called a system of this kind ultrastable. Ordinary stability consists in returning to a value after a disturbance. Ultrastability consists in returning to a state in which ordinary stability is possible again. The mechanic wished to put it to the test, and one morning he reversed all the pipes that left the first tank.
+Ashby called a system of this kind ultrastable. Ordinary stability consists in returning to a value after a disturbance. Ultrastability consists in returning to a state in which ordinary stability is possible again. Alnus wished to put it to the test, and one morning he reversed all the pipes that left the first tank.
 
 ```figura nome=rovescio
 The same tanks between the ninetieth and the hundred and fortieth hour. At the hundredth the pipes that leave the first are reversed.
@@ -59,7 +59,7 @@ The same tanks between the ninetieth and the hundred and fortieth hour. At the h
 
 For seven hours nothing changed. The levels were close to the ordinary, and a small deviation takes some time to become visible. Then two tanks moved away together, a level went beyond the limit and the selectors began to jump again. After seven changes the greenhouse was quiet. The pipes of the first tank were still reversed. Some other connection, equally arbitrary, now made up for the reversal, and anyone who opened the boxes to find out which would have found only numbers drawn by lot.
 
-The mechanic then put the pipes back in their original position, and discovered a limit that the previous test had concealed. The solution of the first hours was lost. The selectors keep no trace of the positions that they have left, and a greenhouse that returns to conditions already met may have to begin the search again as if it had never known them. An organism that alternated two environments every day by this means alone would spend its life searching. Ashby recognised this, and devoted the following years to more complicated apparatuses, in which the solutions that had been found could accumulate. The homeostat adapts and does not learn, and the difference between the two things will occupy the second part of the book, where the health office will have to decide which detectors to keep.
+Alnus then put the pipes back in their original position, and discovered a limit that the previous test had concealed. The solution of the first hours was lost. The selectors keep no trace of the positions that they have left, and a greenhouse that returns to conditions already met may have to begin the search again as if it had never known them. An organism that alternated two environments every day by this means alone would spend its life searching. Ashby recognised this, and devoted the following years to more complicated apparatuses, in which the solutions that had been found could accumulate. The homeostat adapts and does not learn, and the difference between the two things will occupy the second part of the book, where the health office will have to decide which detectors to keep.
 
 ## How many attempts {#tentativi}
 
@@ -128,7 +128,7 @@ The probability of not having found stable connections yet, after a given number
 
 ## The price of connections {#otto}
 
-The second greenhouse had eight tanks, and the mechanic had noticed that its selectors were still jumping. The cause was by now clear. A search at random succeeds in a few hours with four tanks, and with eight it may take weeks. With twenty it would never end. Ashby had taken the argument to its extreme. If a thousand parts must be in order at the same time, each with a probability of one half, the attempts required are two to the thousandth power, a number of three hundred and two digits.
+Bellis, the second greenhouse, had eight tanks, and Alnus had noticed that its selectors were still jumping. The cause was by now clear. A search at random succeeds in a few hours with four tanks, and with eight it may take weeks. With twenty it would never end. Ashby had taken the argument to its extreme. If a thousand parts must be in order at the same time, each with a probability of one half, the attempts required are two to the thousandth power, a number of three hundred and two digits.
 
 The same quantity of parts can be put in order much more quickly if the parts are to a great extent independent. Whoever opens a combination lock by trying all the figures together takes an enormous time. If the lock let one hear a click for every right figure, they could be found one at a time. In a greenhouse the click corresponds to separation. A group of tanks that has reached rest keeps it while the other is still searching.
 
@@ -165,11 +165,11 @@ show "changes of the connections" jumps(H);
 show "greenhouses that have found rest" calm(H);
 ```
 
-With all the pipes open eight tanks require hundreds of jumps, and after ten days more than half of the greenhouses are still producing them. When three pipes out of four are closed a few jumps are enough, and rest arrives almost always. The mechanic closed the pipes. He observed that in this way the tanks also helped one another less, and that a fault in one of them would no longer be made up for by the distant ones. A regulation by trial requires that the parts should be connected enough to correct one another and little enough to be able to search.
+With all the pipes open eight tanks require hundreds of jumps, and after ten days more than half of the greenhouses are still producing them. When three pipes out of four are closed a few jumps are enough, and rest arrives almost always. Alnus closed the pipes. He observed that in this way the tanks also helped one another less, and that a fault in one of them would no longer be made up for by the distant ones. A regulation by trial requires that the parts should be connected enough to correct one another and little enough to be able to search.
 
 ## How many answers are needed {#varieta}
 
-The doctor, who had come down to the greenhouse to examine some plants, asked a different question. It concerned the glass shutters, which one of the ship’s boys opened or closed according to the weather. The weather could present itself in many ways, and the shutters had few positions. She wished to know how far it was possible, with those positions, to keep a constant temperature, supposing the boy to be the ablest in the world.
+The doctor Silene, who had come down to the greenhouse to examine some plants, asked a different question. It concerned the glass shutters, which one of the apprentices opened or closed according to the weather. The weather could present itself in many ways, and the shutters had few positions. She wished to know how far it was possible, with those positions, to keep a constant temperature, supposing the apprentice to be the ablest in the world.
 
 Ashby had treated the problem as a game in the book that he published in 1956. The disturbance chooses a row of a table, the governor chooses a column after having seen the row, and the square shows the outcome. In every column the outcomes are all different, because the same position of the shutters in sunshine and in fog gives different temperatures.
 
@@ -195,7 +195,7 @@ Ashby summed up the result in a sentence, according to which only variety can de
 The least number of temperatures with twenty-four conditions of the weather, according to the number of positions of the shutters.
 ```
 
-```banco nome=persiane titolo="The best of boys" vista=curve
+```banco nome=persiane titolo="The best of apprentices" vista=curve
 // The least number of outcomes that a perfect governor can obtain.
 
 // In how many ways the weather can present itself.
@@ -216,7 +216,7 @@ show "variety that remains, in bits" e;
 
 The law explains a peculiarity of the homeostat. The twenty-five positions of every selector seemed a waste, since only one of them was needed. Each, however, is an answer to a different fault. A selector with two positions could have put right few mistakes of fitting. The combinations of four selectors are hundreds of thousands, and their variety covers that of the faults that a tired workman can commit in one night. Chance produces the answers without knowing which questions they will serve, and the limit selects among them.
 
-From the law there also follows a condition that does not concern number. A governor must receive information about the disturbance or about its effects. With a thousand positions of the shutters, a blindfolded boy would obtain as many different temperatures as there are conditions of the weather.
+From the law there also follows a condition that does not concern number. A governor must receive information about the disturbance or about its effects. With a thousand positions of the shutters, a blindfolded apprentice would obtain as many different temperatures as there are conditions of the weather.
 
 ## Others who search at random {#altrove}
 
@@ -226,7 +226,7 @@ A similar rule made it possible, in the nineteen-seventies, for many computers t
 
 ## Three searches {#paragone}
 
-| Aspect | The greenhouse of the *Amphitrite* | The network on a single cable | The bacterium that swims |
+| Aspect | The greenhouse of Themis | The network on a single cable | The bacterium that swims |
 | --- | --- | --- | --- |
 | What signals failure | A level beyond the limit | A collision | A worsening of the environment |
 | What is changed at random | The connections of a tank | The waiting time | The direction |
@@ -236,15 +236,25 @@ A similar rule made it possible, in the nineteen-seventies, for many computers t
 
 The last row prevents one from considering the homeostat a system that regulates itself in every sense. It finds the connections by trial. The limit, the clock, the selector and the rule by which one jumps when the limit is exceeded were designed. Ashby was aware of this, and distinguished the essential variables of an organism, such as the temperature of the blood or the quantity of sugar, from all the others. An animal can change its behaviour at random when it is hungry, on condition that something has already established that hunger is to be avoided.
 
-For the biosphere the search by trial seems at first sight a promising explanation. A planet that changed its state whenever conditions became extreme, and that kept the tolerable ones, would end up in a lasting state. The comparison requires however that the elements should all be present. One needs a limit, something that jumps when the limit is exceeded, a source of alternatives and, above all, the possibility of failing several times without disappearing. A greenhouse that overflows can be dried. Chapter 9 will ask which of these elements the Earth possesses.
+For the biosphere the search by trial seems at first sight a promising explanation. A planet that changed its state whenever conditions became extreme, and that kept the tolerable ones, would end up in a lasting state. The comparison requires however that the elements should all be present. One needs a limit, something that jumps when the limit is exceeded, a source of alternatives and, above all, the possibility of failing several times without disappearing. A greenhouse that overflows can be dried. Chapter 10 will ask which of these elements the Earth possesses.
 
-## The lamps of the corridors {#lampade}
+## From the island to the Earth {#terra}
 
-The captain now had two explanations. The speed was maintained because somebody had designed it so, and the levels of the tanks because a contrivance had searched for them. The lamps remained.
+The tanks of Hedera find their equilibrium because a selector jumps when the level exceeds the limit. On the Earth something similar has happened more than once. New organisms altered the air or the climate until they became unbearable for many, a part of the inhabitants disappeared, and with the survivors a different arrangement began.
 
-In the corridors of the ship there were a hundred, each entrusted to a boy. No standing order laid down when they were to be lit. Every boy watched two others, chosen according to his own fancy, and at every stroke of the bell he lit or put out his own according to a rule that he had invented on the first evening. The captain had expected a flickering without rhyme or reason. On the fourth day, coming up from the engine room, he had noticed that almost all the lamps were still, and that the few remaining ones kept repeating the same short figure.
+```figura nome=isola_2
+The second loop of the island, the tanks of Hedera, and what answers to it on the Earth.
+```
 
-He asked the mechanic where, in that case, the box with the contacts was. The mechanic had looked, and there was none. No limit had been set, no boy had ever changed his rule. The order was there and nobody had searched for it.
+The resemblance has a limit, which the calculations of this chapter allow us to measure. Ashby’s homeostat made an attempt every few hours, and had as many of them at its disposal as it wished. The great crises of the Earth can be counted on one’s fingers. With so few attempts a search at random succeeds only if stable arrangements are frequent, or if the problem is divided into almost independent parts, like the tanks separated into groups. Chapter 10 will take up the question again under the name of sequential selection.
+
+## The lamps of the paths {#lampade}
+
+Ilex now had two explanations. The speed was maintained because somebody had designed it so, and the levels of the tanks because a contrivance had searched for them. The lamps remained.
+
+Along the paths of the wood, between the terraces and the spring, there were a hundred. They were glass globes full of sea water, in which there lived algae that glow when they are stirred, and to light one it was enough to turn a small paddle. At the beginning of the season each was entrusted to an apprentice. No standing order laid down when they were to be lit. Every apprentice watched two others, chosen according to his own fancy, and at every stroke of the bell he lit or put out his own according to a rule that he had invented on the first evening. Ilex had expected a flickering without rhyme or reason. On the fourth day, coming up from the engine room, he had noticed that almost all the lamps were still, and that the few remaining ones kept repeating the same short figure.
+
+He asked Alnus where, in that case, the box with the contacts was. Alnus had looked, and there was none. No limit had been set, no apprentice had ever changed his rule. The order was there and nobody had searched for it.
 
 ## Exercises {#esercizi}
 
@@ -266,7 +276,7 @@ Five attempts are needed on average, that is fifteen hours. In thirty hours ten 
 
 ### Exercise: Thirty failures and five keys {#avarie}
 
-A pump can break down in thirty ways. The mechanic has five remedies, and the same remedy applied to different faults produces different results. Calculate the least number of results that he can obtain, and how many remedies he would need to reduce them to two. Say finally how many bits of variety are lacking, in the initial situation, to obtain always the same result.
+A pump can break down in thirty ways. Alnus has five remedies, and the same remedy applied to different faults produces different results. Calculate the least number of results that he can obtain, and how many remedies he would need to reduce them to two. Say finally how many bits of variety are lacking, in the initial situation, to obtain always the same result.
 
 ```suggerimento
 The variety of the outcomes cannot be less than $D / R$.
@@ -277,7 +287,7 @@ In bits the variety that is lacking is $\log_2 30 - \log_2 5$.
 ```
 
 ```risposta
-The results are at least $30 / 5 = 6$. To reduce them to two one needs $30 / 2 = 15$ remedies, to reduce them to one thirty are needed. In bits one has $\log_2 30 - \log_2 5 = \log_2 6 \approx 2.58$. The mechanic can choose between increasing the number of his remedies and reducing that of the possible faults, for example with a simpler pump. The two ways have the same effect on the result.
+The results are at least $30 / 5 = 6$. To reduce them to two one needs $30 / 2 = 15$ remedies, to reduce them to one thirty are needed. In bits one has $\log_2 30 - \log_2 5 = \log_2 6 \approx 2.58$. Alnus can choose between increasing the number of his remedies and reducing that of the possible faults, for example with a simpler pump. The two ways have the same effect on the result.
 ```
 
 ### Exercise: Too many pipes {#troppi_tubi}

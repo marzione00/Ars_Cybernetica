@@ -1,6 +1,8 @@
 /* SistemiLab · sfondo «alveare», © 2026 Marzio De Corato e Danilo Bruschi, CC BY-NC-SA 4.0.
    Copiato da https://github.com/marzione00/Archittetura_PUB_ (sl/js/sfondo.js), come in Ars Programmandi, con i colori di questo sito.
    Reticolo esagonale percorso da onde di attivazione, disegnato su una tela fissa dietro i contenuti.
+   Sul reticolo cresce un micelio, aggiunto qui: pochi fili nella prima parte del libro, molti nella terza. Il numero
+   della parte è scritto dalla pagina nell'attributo data-parte di questo script.
    È attivo soltanto alle larghezze da scrivania. Non conserva dati e non effettua richieste di rete.
    Con la preferenza di sistema per il movimento ridotto, e durante le verifiche automatiche, mostra un fotogramma fermo. */
 (() => {
@@ -11,6 +13,10 @@
   const PASSO_MS = 40; // intervallo minimo fra due fotogrammi
   const MENTA = '108,245,166';
   const AMBRA = '242,182,72';
+  const parte = Number((document.currentScript && document.currentScript.dataset.parte) || 2);
+  const SPORE = [3, 5, 8][parte - 1] || 5; // da quanti nodi parte il micelio
+  const LUNGHEZZA = [9, 15, 24][parte - 1] || 15; // celle che un filo attraversa
+  const CRESCITA = 1.6; // celle al secondo
 
   if (!window.matchMedia || !window.requestAnimationFrame) return;
   const tela = document.createElement('canvas');
@@ -38,7 +44,7 @@
   let giro = 0;
   let ultimo = 0;
   let attesa = 0;
-  let tempo = fermo() ? 7.3 : 7.3 + (Date.now() % 100000) / 1000;
+  let tempo = 7.3;
 
   const col = (rgb, a) => 'rgba(' + rgb + ',' + Math.max(0, Math.min(1, a * FORZA)).toFixed(3) + ')';
   const caso = seme => {
@@ -58,6 +64,75 @@
     c.closePath();
   };
 
+  // Il micelio: da ogni spora partono alcuni fili, che passano da un esagono a uno vicino mantenendo all'incirca la
+  // direzione, e ogni tanto si dividono. Un filo è un elenco di punti con il momento nel quale li raggiunge.
+  let fili = [];
+  const semina = () => {
+    const R = caso(97 + parte);
+    const hh = raggio * Math.sqrt(3);
+    fili = [];
+    const tende = (x, y, verso, da, celle, rami) => {
+      const punti = [[x, y]];
+      let direzione = verso;
+      for (let i = 1; i <= celle; i++) {
+        direzione += (R() - 0.5) * 1.1;
+        const passo = Math.round((direzione - Math.PI / 6) / (Math.PI / 3)) * (Math.PI / 3) + Math.PI / 6;
+        x += Math.cos(passo) * hh + (R() - 0.5) * 7;
+        y += Math.sin(passo) * hh + (R() - 0.5) * 7;
+        punti.push([x, y]);
+        if (rami > 0 && i > 2 && R() < 0.22) {
+          tende(x, y, direzione + (R() < 0.5 ? 1 : -1), da + i, Math.ceil((celle - i) * 0.8), rami - 1);
+          rami--;
+        }
+      }
+      fili.push({ punti, da });
+    };
+    for (let i = 0; i < SPORE; i++) {
+      // Le spore stanno ai lati, dove il testo non le copre.
+      const lato = i % 2 ? 0.86 + 0.14 * R() : 0.14 * R();
+      const alto = (i + R()) / SPORE;
+      for (let k = 0; k < 3; k++) tende(lato * W, alto * H, R() * 6.3, 2 * i, LUNGHEZZA, 2);
+    }
+  };
+  /** Un filo fino al punto raggiunto, come curva che passa per i punti di mezzo. */
+  const traccia = (punti, fino) => {
+    const n = Math.min(punti.length - 1, Math.floor(fino));
+    if (n < 1) return;
+    c.moveTo(punti[0][0], punti[0][1]);
+    for (let i = 1; i < n; i++)
+      c.quadraticCurveTo(
+        punti[i][0],
+        punti[i][1],
+        (punti[i][0] + punti[i + 1][0]) / 2,
+        (punti[i][1] + punti[i + 1][1]) / 2,
+      );
+    c.lineTo(punti[n][0], punti[n][1]);
+  };
+  const micelio = () => {
+    const cresciuto = fermo() ? 1e3 : (tempo - 7.3) * CRESCITA;
+    c.lineCap = 'round';
+    c.lineWidth = 1.1;
+    c.beginPath();
+    fili.forEach(f => traccia(f.punti, cresciuto - f.da));
+    c.strokeStyle = col(MENTA, 0.13 + 0.03 * parte);
+    c.stroke();
+    // Gli scambi: un punto chiaro percorre ogni filo già cresciuto.
+    c.fillStyle = col(AMBRA, 0.55);
+    fili.forEach((f, i) => {
+      const lungo = f.punti.length - 1;
+      if (cresciuto - f.da < lungo || i % (4 - parte)) return;
+      const dove = (tempo * 1.4 + i * 5.3) % (lungo + 6);
+      if (dove >= lungo) return;
+      const k = Math.floor(dove);
+      const u = dove - k;
+      const x = f.punti[k][0] * (1 - u) + f.punti[k + 1][0] * u;
+      const y = f.punti[k][1] * (1 - u) + f.punti[k + 1][1] * u;
+      c.beginPath();
+      c.arc(x, y, 1.9, 0, 6.3);
+      c.fill();
+    });
+  };
+
   // Le celle sono fissate dalla misura della finestra; una su tredici, scelta in modo deterministico, è un nodo.
   const prepara = () => {
     celle = [];
@@ -71,6 +146,7 @@
           b: 0,
           rgb: MENTA,
         });
+    semina();
   };
 
   const disegna = () => {
@@ -142,6 +218,7 @@
         c.fillRect(e.x - 2, e.y - 2, 4, 4);
       }
     });
+    micelio();
   };
 
   const quadro = () => {

@@ -52,7 +52,7 @@ export class Office {
     return this.rules.n;
   }
 }
-/** The cards that pass in front of an office: those of the ship, how often, how they change, and the strangers. */
+/** The cards that pass in front of an office: those of the island, how often, how they change, and the strangers. */
 export class Traffic {
   static letter = 'p';
   constructor(passing) {

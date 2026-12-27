@@ -64,6 +64,11 @@ export default {
   'Perché nessuna difesa è definitiva?': 'Why is no defence final?',
   'La coevoluzione fra parassita e ospite sui paesaggi accoppiati di Kauffman, e la variazione dei virus informatici.':
     'The coevolution of parasite and host on Kauffman’s coupled landscapes, and the variation of computer viruses.',
+  'La vita': 'Living',
+  'in comune': 'together',
+  'Che cosa accade quando l’estraneo resta?': 'What happens when the stranger stays?',
+  'Lynn Margulis e la cellula nata da una convivenza fra batteri, le amebe di Jeon, gli ipercicli di Eigen e i loro parassiti, e la domanda sui gas dalla quale cominciò la collaborazione con Lovelock.':
+    'Lynn Margulis and the cell born of bacteria living together, Jeon’s amoebae, Eigen’s hypercycles and their parasites, and the question about gases with which the collaboration with Lovelock began.',
   'Le definizioni': 'The definitions',
   'di Gaia': 'of Gaia',
   'Che cosa afferma, esattamente, l’ipotesi di Lovelock?': 'What exactly does Lovelock’s hypothesis state?',
@@ -87,7 +92,7 @@ export default {
     'The multiple states of climate, the frozen Earth, hysteresis and the transitions that cannot be retraced.',
   Regolatori: 'Regulators',
   'a confronto': 'compared',
-  'Chi governa quando manca il timoniere?': 'Who governs when there is no helmsman?',
+  'Chi governa un’isola senza governatore?': 'Who governs an island without a governor?',
   'Le tre origini della regolazione, che sono la selezione, il progetto e l’ordine spontaneo, applicate alla macchina, all’organismo e alla biosfera.':
     'The three origins of regulation, which are selection, design and spontaneous order, applied to the machine, the organism and the biosphere.',
   // book/check.mjs
@@ -190,10 +195,10 @@ export default {
     'The share of the offices that look to the left and that of the cards written against them follow a closed orbit around the point at which both are equal to one half',
   'uffici che guardano a sinistra': 'offices that look to the left',
   'schede scritte contro di loro': 'cards written against them',
-  'All’inizio l’ottanta per cento delle navi della flotta guarda la metà sinistra di una scheda. Chi scrive se ne accorge, e le schede scritte contro quegli uffici aumentano.':
-    'At the beginning eighty per cent of the ships of the fleet look at the left half of a card. The writer notices it, and the cards written against those offices increase.',
-  'Quando sono la maggioranza gli uffici che guardano a sinistra subiscono i danni maggiori, e le navi passano all’altro metodo.':
-    'When these are the majority the offices that look to the left suffer the greater damage, and the ships go over to the other method.',
+  'All’inizio l’ottanta per cento delle isole dell’arcipelago guarda la metà sinistra di una scheda. Chi scrive se ne accorge, e le schede scritte contro quegli uffici aumentano.':
+    'At the beginning eighty per cent of the islands of the archipelago look at the left half of a card. The writer notices it, and the cards written against those offices increase.',
+  'Quando sono la maggioranza gli uffici che guardano a sinistra subiscono i danni maggiori, e le isole passano all’altro metodo.':
+    'When these are the majority the offices that look to the left suffer the greater damage, and the islands go over to the other method.',
   'Adesso prevale l’altro ufficio, e le schede scritte contro il primo hanno perso il loro vantaggio. Chi scrive si adegua con ritardo.':
     'Now the other office prevails, and the cards written against the first have lost their advantage. The writer adapts with a delay.',
   'Dopo {0} giorni si ritorna al punto di partenza. La quota di schede che passano ha oscillato fino al {1}, e in media è stata la metà.':
@@ -352,12 +357,6 @@ export default {
   'Al diciottesimo sono {0} e {1}. Il ritmo di ogni singolo passaggio è rimasto lo stesso nelle due reti.':
     'On the eighteenth they are {0} and {1}. The rate of every single passage has stayed the same in the two networks.',
   'giorno {0}, macchine colpite: {1}': 'day {0}, machines struck: {1}',
-  // figures/contagion/ship.mjs
-  'Il ponte dell’Anfitrite con quaranta macchine collegate fra loro: alcune portano una copia della scheda, altre sono state ripulite, le altre non sono mai state raggiunte':
-    'The deck of the Amphitrite with forty machines linked with one another: some carry a copy of the card, others have been cleaned, the rest have never been reached',
-  'mai raggiunta': 'never reached',
-  'scoperta e ripulita': 'found and cleaned',
-  'porta una copia': 'carries a copy',
   // figures/contagion/signal.mjs
   'Undici macchine, sei delle quali portano la scheda: scoperta la prima, l’allarme passa alle vicine e si ferma dove la scheda non c’è':
     'Eleven machines, six of which carry the card: once the first is found out, the alarm passes to its neighbours and stops where the card is absent',
@@ -384,6 +383,12 @@ export default {
   'equazione di Kermack e McKendrick': 'equation of Kermack and McKendrick',
   'media delle simulazioni in cui il contagio ha attecchito':
     'mean of the simulations in which the contagion took hold',
+  // figures/contagion/terraces.mjs
+  'Le terrazze di Themis con quaranta macchine collegate fra loro: alcune portano una copia della scheda, altre sono state ripulite, le altre non sono mai state raggiunte':
+    'The terraces of Themis with forty machines linked with one another: some carry a copy of the card, others have been cleaned, the rest have never been reached',
+  'mai raggiunta': 'never reached',
+  'scoperta e ripulita': 'found and cleaned',
+  'porta una copia': 'carries a copy',
   // figures/cycles/clouds.mjs
   'Un anello di cinque caselle: la luce e il calore, il plancton, il gas di zolfo, i grani su cui si formano le gocce, le nuvole; ogni freccia ha un segno, e due frecce sono cerchiate perché le misure non le hanno confermate':
     'A loop of five boxes: light and heat, plankton, the sulphur gas, the grains on which drops form, the clouds; every arrow has a sign, and two arrows are circled because the measurements have not confirmed them',
@@ -485,8 +490,8 @@ export default {
   'Quelli che riducono la variazione agiscono più tardi. Il mare assorbe una parte dell’anidride carbonica in secoli, il calcare del fondo in millenni, le rocce la riportano indietro in centinaia di migliaia di anni.':
     'Those that reduce the variation act later. The sea absorbs a part of the carbon dioxide in centuries, the limestone of the bottom in millennia, the rocks bring it back in hundreds of thousands of years.',
   // figures/cycles/stones.mjs
-  'L’interno della terza serra dell’Anfitrite: due vasche d’acqua, un mucchio di pietre scure in parte coperte da una crosta bianca, e una stufa accesa in un angolo':
-    'The inside of the third greenhouse of the Amphitrite: two tanks of water, a heap of dark stones partly covered with a white crust, and a lighted stove in a corner',
+  'L’interno della terza serra di Themis: due vasche d’acqua, un mucchio di pietre scure in parte coperte da una crosta bianca, e una stufa accesa in un angolo':
+    'The inside of the third greenhouse of Themis: two tanks of water, a heap of dark stones partly covered with a white crust, and a lighted stove in a corner',
   vasca: 'tank',
   'pietre e crosta bianca': 'stones and white crust',
   stufa: 'stove',
@@ -511,8 +516,8 @@ export default {
   'Al crescere della luce le bianche ne prendono il posto. Il suolo scoperto resta quasi invariato, un terzo circa, e cambia soltanto il colore di quello coperto.':
     'As the light increases the white ones take their place. The uncovered ground remains almost unchanged, about a third, and only the colour of the covered ground changes.',
   // figures/daisies/ground.mjs
-  'Il suolo della seconda serra dell’Anfitrite, coperto di margherite bianche; quelle scure occupano soltanto l’angolo più lontano dal sole':
-    'The ground of the second greenhouse of the Amphitrite, covered with white daisies; the dark ones occupy only the corner farthest from the sun',
+  'Il suolo della seconda serra di Themis, coperto di margherite bianche; quelle scure occupano soltanto l’angolo più lontano dal sole':
+    'The ground of the second greenhouse of Themis, covered with white daisies; the dark ones occupy only the corner farthest from the sun',
   // figures/daisies/growing.mjs
   'La crescita di una margherita in funzione della sua temperatura: un arco nullo a cinque e a quaranta gradi, con la cima a ventidue e mezzo; due segni alla stessa altezza, uno a diciassette e mezzo per le bianche e uno a ventisette e mezzo per le scure':
     'The growth of a daisy against its temperature: an arch that is nil at five and at forty degrees, with its summit at twenty-two and a half; two marks at the same height, one at seventeen and a half for the white ones and one at twenty-seven and a half for the dark ones',
@@ -634,8 +639,8 @@ export default {
   'Con mezza giornata la ripresa prevale dovunque. Qualunque numero di macchine ferme si riduce a zero.':
     'With half a day the restarts prevail everywhere. Any number of stopped machines is reduced to zero.',
   // figures/excess/kitchens.mjs
-  'Il ponte dell’Anfitrite: le macchine delle cucine sono ferme, e altre intorno a loro sono state fermate in seguito dagli allarmi':
-    'The deck of the Amphitrite: the machines of the kitchens are stopped, and others around them have been stopped later by the alarms',
+  'Una terrazza di Themis: le macchine delle cucine sono ferme, e altre intorno a loro sono state fermate in seguito dagli allarmi':
+    'A terrace of Themis: the machines of the kitchens are stopped, and others around them have been stopped later by the alarms',
   'cucine ferme': 'silent kitchens',
   'fermate in seguito': 'stopped later',
   'in funzione': 'working',
@@ -645,8 +650,8 @@ export default {
   'macchine che la squadra può ripulire in un giorno': 'machines that the crew can clean in a day',
   'stati nei quali il numero si mantiene': 'states in which the number is maintained',
   'soglia fra i due': 'threshold between the two',
-  'La squadra può ripulire cinque macchine al giorno. Quasi tutta la nave è colpita.':
-    'The crew can clean five machines per day. Almost the whole ship is struck.',
+  'La squadra può ripulire cinque macchine al giorno. Quasi tutta l’isola è colpita.':
+    'The crew can clean five machines per day. Almost the whole island is struck.',
   'La squadra viene rinforzata fino a trenta. Le macchine colpite diminuiscono di poco per volta, da {0} a {1}.':
     'The crew is reinforced up to thirty. The machines struck decrease a little at a time, from {0} to {1}.',
   'A {0} lo stato con molte macchine colpite cessa di esistere, e il numero crolla a zero.':
@@ -722,26 +727,26 @@ export default {
   vapore: 'steam',
   'La macchina gira alla velocità voluta. Le sfere si trovano all’altezza alla quale la valvola lascia passare il vapore ordinario.':
     'The engine turns at the speed wanted. The balls stand at the height at which the valve lets the ordinary steam through.',
-  'Si leva un vento contrario, e la nave rallenta. Le sfere girano più adagio e scendono.':
-    'A head wind rises, and the ship slows down. The balls turn more slowly and sink.',
-  'Il manicotto che scende con le sfere apre la valvola. Con più vapore la nave riprende quasi tutta la velocità perduta, e si stabilizza a {0} nodi.':
-    'The sleeve that sinks with the balls opens the valve. With more steam the ship recovers almost all the speed that was lost, and settles at {0} knots.',
-  'Il vento cade. La valvola è ancora aperta, la nave accelera e le sfere salgono.':
-    'The wind drops. The valve is still open, the ship runs faster and the balls rise.',
+  'Si leva un vento secco, e la macchina rallenta. Le sfere girano più adagio e scendono.':
+    'A dry wind rises, and the engine slows down. The balls turn more slowly and sink.',
+  'Il manicotto che scende con le sfere apre la valvola. Con più vapore la macchina riprende quasi tutta la velocità perduta, e si stabilizza a {0} giri.':
+    'The sleeve that sinks with the balls opens the valve. With more steam the engine recovers almost all the speed that was lost, and settles at {0} turns.',
+  'Il vento cade. La valvola è ancora aperta, la macchina accelera e le sfere salgono.':
+    'The wind drops. The valve is still open, the engine runs faster and the balls rise.',
   'Salendo chiudono la valvola, e ogni grandezza ritorna al valore iniziale. Nessuno ha dato un ordine.':
     'As they rise they close the valve, and every quantity returns to its initial value. Nobody has given an order.',
-  'velocità: {0} nodi': 'speed: {0} knots',
+  'velocità: {0} giri': 'speed: {0} turns',
   'vapore: {0}': 'steam: {0}',
-  'vento contrario: {0} nodi': 'head wind: {0} knots',
+  'vento secco: {0} giri': 'dry wind: {0} turns',
   // figures/feedback/border.mjs
   'Un piano con la forza della prima ruota in orizzontale e la rapidità della seconda in verticale; una retta che sale separa la regione in cui la velocità si stabilizza da quella in cui oscilla sempre di più':
     'A plane with the strength of the first wheel across and the speed of the second upwards; a rising straight line separates the region in which the speed settles from the one in which it oscillates more and more',
   'forza della prima ruota': 'strength of the first wheel',
   'rapidità della seconda': 'speed of the second',
-  'la nave si assesta': 'the ship settles',
-  'la nave oscilla': 'the ship oscillates',
-  'Una seconda ruota lenta, senza la prima. La nave ritrova la propria velocità, dopo qualche oscillazione.':
-    'A slow second wheel, without the first. The ship finds her speed again, after some oscillations.',
+  'la macchina si assesta': 'the engine settles',
+  'la macchina oscilla': 'the engine oscillates',
+  'Una seconda ruota lenta, senza la prima. La macchina ritrova la propria velocità, dopo qualche oscillazione.':
+    'A slow second wheel, without the first. The engine finds its speed again, after some oscillations.',
   'Più rapida supera il limite di {0}, e le oscillazioni crescono.':
     'When it is quicker it exceeds the limit of {0}, and the oscillations grow.',
   'Aggiungendo la prima ruota, con una forza di 25, la stessa rapidità ritorna accettabile. Il limite è salito a {0}.':
@@ -751,71 +756,71 @@ export default {
   'Rinforzando la prima il punto rientra nella regione stabile.':
     'When the first is strengthened the point comes back into the stable region.',
   // figures/feedback/engine.mjs
-  'Il ponte di macchina dell’Anfitrite: la caldaia, il volano, il regolatore con due sfere che comanda la valvola del vapore, e il ruolo dell’equipaggio con una riga in bianco':
-    'The engine deck of the Amphitrite: the boiler, the flywheel, the governor with two balls that commands the steam valve, and the crew list with a blank line',
+  'La sala della macchina di Themis: la caldaia, il volano, il regolatore con due sfere che comanda la valvola del vapore, e il registro delle cariche con una riga in bianco':
+    'The engine room of Themis: the boiler, the flywheel, the governor with two balls that commands the steam valve, and the register of offices with a blank line',
   caldaia: 'boiler',
   regolatore: 'governor',
   volano: 'flywheel',
-  'timoniere: . . . . . .': 'helmsman: . . . . . .',
+  'governatore: . . . . . .': 'governor: . . . . . .',
   // figures/feedback/headwind.mjs
-  'La velocità della nave quando si leva un vento contrario: senza regolatore scende a tredici nodi, con un regolatore debole a poco più di quindici, con uno forte quasi a sedici, dopo alcune oscillazioni':
-    'The speed of the ship when a head wind rises: without a governor it goes down to thirteen knots, with a weak governor to a little more than fifteen, with a strong one almost to sixteen, after a few oscillations',
+  'La velocità della macchina quando si leva un vento secco: senza regolatore scende a tredici giri, con un regolatore debole a poco più di quindici, con uno forte quasi a sedici, dopo alcune oscillazioni':
+    'The speed of the engine when a dry wind rises: without a governor it goes down to thirteen turns, with a weak governor to a little more than fifteen, with a strong one almost to sixteen, after a few oscillations',
   minuti: 'minutes',
-  'velocità, in nodi': 'speed, in knots',
+  'velocità, in giri': 'speed, in turns',
   'forza del regolatore: {0}': 'strength of the governor: {0}',
   'nessun regolatore': 'no governor',
-  'Al decimo minuto si leva un vento che toglie alla nave {0} nodi. Con la valvola ferma la velocità scende a {1} nodi in una ventina di minuti.':
-    'At the tenth minute a wind rises that takes {0} knots from the ship. With the valve fixed the speed goes down to {1} knots in some twenty minutes.',
-  'Un regolatore aggiunge 25 parti di vapore per ogni nodo perduto. La velocità si ferma a {0} nodi, e lo scarto è cinque volte minore.':
-    'A governor adds 25 parts of steam for each knot lost. The speed stops at {0} knots, and the deviation is five times smaller.',
-  'Con una forza di 100 lo scarto scende a {0} nodi. La nave impiega meno tempo, e oscilla prima di fermarsi.':
-    'With a strength of 100 the deviation goes down to {0} knots. The ship takes less time, and oscillates before she settles.',
+  'Al decimo minuto si leva un vento che toglie alla macchina {0} giri. Con la valvola ferma la velocità scende a {1} giri in una ventina di minuti.':
+    'At the tenth minute a wind rises that takes {0} turns from the engine. With the valve fixed the speed goes down to {1} turns in some twenty minutes.',
+  'Un regolatore aggiunge 25 parti di vapore per ogni giro perduto. La velocità si ferma a {0} giri, e lo scarto è cinque volte minore.':
+    'A governor adds 25 parts of steam for each turn lost. The speed stops at {0} turns, and the deviation is five times smaller.',
+  'Con una forza di 100 lo scarto scende a {0} giri. La macchina impiega meno tempo, e oscilla prima di fermarsi.':
+    'With a strength of 100 the deviation goes down to {0} turns. The engine takes less time, and oscillates before it settles.',
   // figures/feedback/hunting.mjs
-  'La velocità dopo l’arrivo del vento, con tre rapidità della seconda ruota: la prima riporta la nave a sedici nodi, la seconda dopo molte oscillazioni, la terza produce oscillazioni che crescono':
-    'The speed after the arrival of the wind, with three speeds of the second wheel: the first brings the ship back to sixteen knots, the second after many oscillations, the third produces oscillations that grow',
+  'La velocità dopo l’arrivo del vento, con tre rapidità della seconda ruota: la prima riporta la macchina a sedici giri, la seconda dopo molte oscillazioni, la terza produce oscillazioni che crescono':
+    'The speed after the arrival of the wind, with three speeds of the second wheel: the first brings the engine back to sixteen turns, the second after many oscillations, the third produces oscillations that grow',
   'rapidità della seconda ruota: {0}': 'speed of the second wheel: {0}',
-  'La seconda ruota gira adagio. La nave ritrova i sedici nodi in una ventina di minuti e vi rimane.':
-    'The second wheel turns slowly. The ship finds the sixteen knots again in some twenty minutes and stays there.',
-  'Girando cinque volte più in fretta la ruota supera la posizione giusta prima che la nave le abbia risposto, deve tornare indietro, e la supera di nuovo.':
-    'Turning five times more quickly the wheel passes the right position before the ship has answered it, has to turn back, and passes it again.',
+  'La seconda ruota gira adagio. La macchina ritrova i sedici giri in una ventina di minuti e vi rimane.':
+    'The second wheel turns slowly. The engine finds the sixteen turns again in some twenty minutes and stays there.',
+  'Girando cinque volte più in fretta la ruota supera la posizione giusta prima che la macchina le abbia risposto, deve tornare indietro, e la supera di nuovo.':
+    'Turning five times more quickly the wheel passes the right position before the engine has answered it, has to turn back, and passes it again.',
   'Oltre {0} ogni oscillazione è più ampia della precedente. Il regolatore è diventato la causa del moto che dovrebbe correggere.':
     'Beyond {0} every oscillation is wider than the one before. The governor has become the cause of the motion that it should correct.',
   // figures/feedback/offset.mjs
-  'Lo scarto che rimane diminuisce al crescere della forza del regolatore, da tre nodi verso zero, sempre più lentamente e senza raggiungerlo':
-    'The deviation that remains decreases as the strength of the governor grows, from three knots towards zero, more and more slowly and without reaching it',
+  'Lo scarto che rimane diminuisce al crescere della forza del regolatore, da tre giri verso zero, sempre più lentamente e senza raggiungerlo':
+    'The deviation that remains decreases as the strength of the governor grows, from three turns towards zero, more and more slowly and without reaching it',
   'forza del regolatore': 'strength of the governor',
-  'scarto che rimane, in nodi': 'deviation that remains, in knots',
-  'Senza regolatore la nave perde tutti i {0} nodi che il vento le toglie.':
-    'Without a governor the ship loses all the {0} knots that the wind takes from her.',
-  'Con una forza di {0} lo scarto è di {1} nodi, il {2} di quello iniziale.':
-    'With a strength of {0} the deviation is {1} knots, {2} of the initial one.',
-  'Bastano {0} parti di vapore per nodo perché lo scarto scenda a {1}.':
-    '{0} parts of steam for each knot are enough for the deviation to go down to {1}.',
-  'scarto: {0} nodi': 'deviation: {0} knots',
+  'scarto che rimane, in giri': 'deviation that remains, in turns',
+  'Senza regolatore la macchina perde tutti i {0} giri che il vento le toglie.':
+    'Without a governor the engine loses all the {0} turns that the wind takes from it.',
+  'Con una forza di {0} lo scarto è di {1} giri, il {2} di quello iniziale.':
+    'With a strength of {0} the deviation is {1} turns, {2} of the initial one.',
+  'Bastano {0} parti di vapore per giro perché lo scarto scenda a {1}.':
+    '{0} parts of steam for each turn are enough for the deviation to go down to {1}.',
+  'scarto: {0} giri': 'deviation: {0} turns',
   // figures/feedback/stop.mjs
-  'La velocità durante una burrasca di un’ora e dopo: la nave non riesce a tenere i sedici nodi, e quando il vento cade li supera a lungo, perché la seconda ruota ha continuato a girare':
-    'The speed during a gale of one hour and afterwards: the ship cannot keep the sixteen knots, and when the wind drops she exceeds them for a long time, because the second wheel has gone on turning',
+  'La velocità durante una burrasca di un’ora e dopo: la macchina non riesce a tenere i sedici giri, e quando il vento cade li supera a lungo, perché la seconda ruota ha continuato a girare':
+    'The speed during a gale of one hour and afterwards: the engine cannot keep the sixteen turns, and when the wind drops it exceeds them for a long time, because the second wheel has gone on turning',
   'la seconda ruota gira sempre': 'the second wheel always turns',
   'si arresta quando la valvola è tutta aperta': 'it stops when the valve is fully open',
-  'Una burrasca toglie alla nave cinque nodi. La valvola si apre del tutto, e il vapore basta soltanto per {0} nodi.':
-    'A gale takes five knots from the ship. The valve opens completely, and the steam is enough only for {0} knots.',
+  'Una burrasca toglie alla macchina cinque giri. La valvola si apre del tutto, e il vapore basta soltanto per {0} giri.':
+    'A gale takes five turns from the engine. The valve opens completely, and the steam is enough only for {0} turns.',
   'Lo scarto rimane, e la seconda ruota continua a girare senza effetto. Alla fine dell’ora chiede {0} parti di vapore che la valvola non può dare.':
     'The deviation remains, and the second wheel goes on turning without effect. At the end of the hour it asks for {0} parts of steam that the valve cannot give.',
-  'Il vento cade. La ruota deve percorrere a ritroso tutta la strada, e per più di quaranta minuti la nave supera la velocità voluta, fino a {0} nodi.':
-    'The wind drops. The wheel has to travel back the whole way, and for more than forty minutes the ship exceeds the speed wanted, up to {0} knots.',
-  'Se la ruota si arresta quando la valvola è tutta aperta, la nave ritrova la propria velocità in una decina di minuti.':
-    'If the wheel stops when the valve is fully open, the ship finds her speed again in some ten minutes.',
+  'Il vento cade. La ruota deve percorrere a ritroso tutta la strada, e per più di quaranta minuti la macchina supera la velocità voluta, fino a {0} giri.':
+    'The wind drops. The wheel has to travel back the whole way, and for more than forty minutes the engine exceeds the speed wanted, up to {0} turns.',
+  'Se la ruota si arresta quando la valvola è tutta aperta, la macchina ritrova la propria velocità in una decina di minuti.':
+    'If the wheel stops when the valve is fully open, the engine finds its speed again in some ten minutes.',
   // figures/feedback/tank.mjs
   'In alto lo scarto dalla velocità voluta, che cresce quando si leva il vento e poi si annulla; in basso la posizione della seconda ruota, che sale finché vi è uno scarto e si arresta quando è scomparso':
     'Above, the deviation from the speed wanted, which grows when the wind rises and then vanishes; below, the position of the second wheel, which rises as long as there is a deviation and stops when it has disappeared',
-  'scarto, in nodi': 'deviation, in knots',
+  'scarto, in giri': 'deviation, in turns',
   'vapore aggiunto dalla seconda ruota': 'steam added by the second wheel',
   'Il mare è calmo. Lo scarto è zero e la seconda ruota non gira.':
     'The sea is calm. The deviation is zero and the second wheel does not turn.',
   'Si leva il vento. La ruota gira tanto più in fretta quanto maggiore è lo scarto, e a ogni giro apre la valvola di un tratto.':
     'The wind rises. The wheel turns the more quickly the greater the deviation, and at every turn it opens the valve a little further.',
-  'La nave recupera, e la ruota rallenta. Il vapore che essa ha aggiunto è proporzionale all’area compresa fra la curva dello scarto e lo zero.':
-    'The ship recovers, and the wheel slows down. The steam that it has added is proportional to the area between the curve of the deviation and zero.',
+  'La macchina recupera, e la ruota rallenta. Il vapore che essa ha aggiunto è proporzionale all’area compresa fra la curva dello scarto e lo zero.':
+    'The engine recovers, and the wheel slows down. The steam that it has added is proportional to the area between the curve of the deviation and zero.',
   'Lo scarto è scomparso e la ruota è ferma dove si trovava, con {0} parti di vapore in più. Ricorda il vento anche quando la velocità non ne porta più traccia.':
     'The deviation has disappeared and the wheel stands where it was, with {0} more parts of steam. It remembers the wind even when the speed no longer bears a trace of it.',
   // figures/feedback/tenses.mjs
@@ -865,8 +870,8 @@ export default {
   'Alla fine la sorgente sembra fatta per i suoi abitanti, e l’acqua tiepida li uccide. La corrispondenza è perfetta, e nessuno ha regolato la temperatura.':
     'In the end the spring seems made for its inhabitants, and tepid water kills them. The correspondence is perfect, and nobody has regulated the temperature.',
   // figures/gaia/greenhouses.mjs
-  'Tre serre di vetro sul ponte dell’Anfitrite, chiuse per la tempesta, con le piante all’interno e un sigillo su ciascuna porta':
-    'Three greenhouses of glass on the deck of the Amphitrite, closed for the storm, with the plants inside and a seal on each door',
+  'Le tre serre di Themis, chiuse contro la cenere del vulcano, con le piante all’interno e un sigillo su ciascuna porta':
+    'The three greenhouses of Themis, closed against the ash of the volcano, with the plants inside and a seal on each door',
   serra: 'greenhouse',
   'porta sigillata': 'sealed door',
   // figures/gaia/ladder.mjs
@@ -1015,9 +1020,30 @@ export default {
     'The lymphocytes and the species satisfy the three conditions without any help. They are the only ones in the table.',
   'Le rocce non ne soddisfano alcuna, e regolano ugualmente. La biosfera ne soddisfa due, e la terza le manca, perché non ha discendenti.':
     'The rocks satisfy none of them, and regulate all the same. The biosphere satisfies two, and lacks the third, because it has no descendants.',
+  // figures/helm/matches.mjs
+  'Sei barre: la parte delle isole ancora abitabili dopo quattordici turni, secondo i gusti delle quattro specie e secondo quante di loro si curano della temperatura comune':
+    'Six bars: the share of islands still habitable after fourteen turns, according to the tastes of the four species and to how many of them mind the common temperature',
+  'egoiste, gusti a caso': 'selfish, tastes at random',
+  'egoiste, gusti opposti all’effetto': 'selfish, tastes opposite to the effect',
+  'egoiste, gusti uguali all’effetto': 'selfish, tastes equal to the effect',
+  'prudente soltanto Viridia': 'only Viridia prudent',
+  'prudente soltanto Anhela': 'only Anhela prudent',
+  'prudenti tutte': 'all prudent',
+  'Quattro specie egoiste, con preferenze tirate a sorte. Poco più di quattro isole su dieci sono ancora abitabili alla fine.':
+    'Four selfish species, with preferences drawn by lot. Little more than four islands out of ten are still habitable at the end.',
+  'Le stesse specie, ma ciascuna preferisce il clima opposto a quello che produce. Il proprio eccesso le nuoce e la rallenta, e si salvano tre isole su quattro.':
+    'The same species, but each prefers the climate opposite to the one that it produces. Its own excess harms it and slows it down, and three islands out of four are saved.',
+  'Ciascuna prospera nel clima che produce, e lo spinge oltre. Se ne salva una su quattro.':
+    'Each thrives in the climate that it produces, and pushes it further. One out of four is saved.',
+  'Una sola specie si cura della temperatura di tutti. Se è Viridia, che raffredda, non cambia quasi nulla.':
+    'A single species minds the temperature of all. If it is Viridia, which cools, almost nothing changes.',
+  'Se è Anhela, che scalda, si salvano quasi tutte le isole. Anhela raccoglie meno punti di chiunque altro.':
+    'If it is Anhela, which warms, almost all the islands are saved. Anhela collects fewer points than anybody else.',
+  'Se lo fanno tutte e quattro, l’isola si salva quasi sempre.':
+    'If all four do so, the island is almost always saved.',
   // figures/helm/roll.mjs
-  'Il ponte dell’Anfitrite con il ruolo di equipaggio aperto: tutte le righe sono scritte tranne una, e intorno stanno il regolatore a sfere, una vasca, una fila di lampade e una piccola serra':
-    'The deck of the Amphitrite with the crew list open: all the lines are written except one, and around it stand the flyball governor, a tank, a row of lamps and a small greenhouse',
+  'Themis con il registro delle cariche aperto: tutte le righe sono scritte tranne una, e intorno stanno il regolatore a sfere, una vasca, una fila di lampade e una piccola serra':
+    'Themis with the register of offices open: all the lines are written except one, and around it stand the flyball governor, a tank, a row of lamps and a small greenhouse',
   'un progetto': 'a design',
   'una ricerca': 'a search',
   'una moltitudine': 'a multitude',
@@ -1072,6 +1098,12 @@ export default {
     'Damage is observed, and no detector points to its cause. A fault of the machine produces this case, and the remedy must be sought elsewhere.',
   'Il riconoscimento e il danno si presentano insieme. L’allarme suona, e indica quale stringa isolare.':
     'Recognition and damage occur together. The alarm rings, and says which string to isolate.',
+  // figures/immunity/harbour.mjs
+  'Il porto di Themis, con le serre, la casa vuota del governatore e l’ufficio di sanità al quale arrivano le schede':
+    'The harbour of Themis, with the greenhouses, the empty house of the governor and the health office where the cards arrive',
+  serre: 'greenhouses',
+  'casa vuota': 'empty house',
+  'ufficio di sanità': 'health office',
   // figures/immunity/holes.mjs
   'Due stringhe del proprio e una terza, estranea, le cui finestre di quattro bit compaiono tutte nelle prime due':
     'Two strings of self and a third, foreign one, whose windows of four bits all appear in the first two',
@@ -1117,12 +1149,6 @@ export default {
     'It becomes a detector. Whatever it recognises from now on will be, by construction, foreign to the register.',
   'Per ottenere quattrocento rilevatori sono occorsi {0} candidati. Gli altri {1} sono andati allo scarto.':
     'Obtaining four hundred detectors took {0} candidates. The other {1} were discarded.',
-  // figures/immunity/ship.mjs
-  'Il ponte dell’Anfitrite, con le serre, la torre del timone vuota e l’ufficio di sanità al quale arrivano le schede':
-    'The deck of the Amphitrite, with the greenhouses, the empty tower of the helm and the health office where the cards arrive',
-  serre: 'greenhouses',
-  'il timone mancante': 'the missing helm',
-  'ufficio di sanità': 'health office',
   // figures/immunity/space.mjs
   'Uno spazio di forme sul quale ciascun rilevatore copre un cerchio; aumentando i rilevatori la parte scoperta si riduce':
     'A space of shapes on which each detector covers a circle; as the detectors increase, the uncovered part shrinks',
@@ -1179,8 +1205,8 @@ export default {
     'A detector is punched at random, without any information on what it will have to look for.',
   'Per alcuni giorni resta in prova. Osserva le schede che passano, e le sue segnalazioni non vengono ascoltate.':
     'For some days it stays on trial. It observes the cards that pass, and what it flags is not listened to.',
-  'Se in quei giorni riconosce una scheda, si suppone che questa appartenga alla nave, e il rilevatore viene sostituito.':
-    'If in those days it recognises a card, this is taken to belong to the ship, and the detector is replaced.',
+  'Se in quei giorni riconosce una scheda, si suppone che questa appartenga all’isola, e il rilevatore viene sostituito.':
+    'If in those days it recognises a card, this is taken to belong to the island, and the detector is replaced.',
   'Se non ha riconosciuto nulla, entra in servizio.': 'If it has recognised nothing, it goes on duty.',
   'Dopo un tempo che dipende dal caso viene sostituito comunque, anche quando non ha commesso errori.':
     'After a time that depends on chance it is replaced in any case, even when it has made no mistakes.',
@@ -1243,25 +1269,25 @@ export default {
   'Il giorno {0} la stessa scheda ritorna, e la memoria la riconosce alla prima copia.':
     'On day {0} the same card comes back, and the memory recognises it at the first copy.',
   // figures/memory/offices.mjs
-  'Il ponte dell’Anfitrite con quattro uffici di sanità: in ciascuno alcuni rilevatori sono in prova, altri in servizio, pochi sono conservati come memoria':
-    'The deck of the Amphitrite with four health offices: in each of them some detectors are on trial, others on duty, a few are kept as memory',
+  'Themis con quattro uffici di sanità: in ciascuno alcuni rilevatori sono in prova, altri in servizio, pochi sono conservati come memoria':
+    'Themis with four health offices: in each of them some detectors are on trial, others on duty, a few are kept as memory',
   // figures/memory/patience.mjs
-  'Due distribuzioni del numero di copie in un giorno: le schede della nave ne hanno quasi sempre meno di tre, le estranee cinque in media; una soglia mobile le separa':
-    'Two distributions of the number of copies in one day: the cards of the ship almost always have fewer than three, the foreign ones five on average; a threshold that moves separates them',
+  'Due distribuzioni del numero di copie in un giorno: le schede dell’isola ne hanno quasi sempre meno di tre, le estranee cinque in media; una soglia mobile le separa':
+    'Two distributions of the number of copies in one day: the cards of the island almost always have fewer than three, the foreign ones five on average; a threshold that moves separates them',
   'copie in un giorno': 'copies in one day',
   frequenza: 'frequency',
-  'una scheda della nave': 'a card of the ship',
+  'una scheda dell’isola': 'a card of the island',
   'una scheda estranea': 'a foreign card',
-  'Se basta una copia, ogni estranea che un rilevatore riconosce viene segnalata. Una scheda della nave sfuggita alla prova viene segnalata nel {0} dei giorni.':
-    'If one copy is enough, every foreign card that a detector recognises is flagged. A card of the ship that has escaped the trial is flagged on {0} of the days.',
-  'Con tre copie nello stesso giorno le schede della nave vengono segnalate nell’{0} dei giorni, le estranee ancora nel {1} dei casi.':
-    'With three copies on the same day the cards of the ship are flagged on {0} of the days, the foreign ones still in {1} of cases.',
+  'Se basta una copia, ogni estranea che un rilevatore riconosce viene segnalata. Una scheda dell’isola sfuggita alla prova viene segnalata nel {0} dei giorni.':
+    'If one copy is enough, every foreign card that a detector recognises is flagged. A card of the island that has escaped the trial is flagged on {0} of the days.',
+  'Con tre copie nello stesso giorno le schede dell’isola vengono segnalate nell’{0} dei giorni, le estranee ancora nel {1} dei casi.':
+    'With three copies on the same day the cards of the island are flagged on {0} of the days, the foreign ones still in {1} of cases.',
   'Con sei copie i falsi allarmi scompaiono, e con essi più di metà delle scoperte: ne resta il {0}.':
     'With six copies the false alarms disappear, and with them more than half of the discoveries: {0} of them remain.',
   // figures/memory/recall.mjs
-  'La quota di ritorni scoperti con la memoria scende dal novantaquattro al sessantadue per cento quando la nave cambia più in fretta, fino a raggiungere quella di un ufficio senza memoria':
-    'The share of returns discovered with memory falls from ninety-four to sixty-two per cent when the ship changes more quickly, until it reaches that of an office without memory',
-  'schede della nave sostituite ogni giorno': 'cards of the ship replaced every day',
+  'La quota di ritorni scoperti con la memoria scende dal novantaquattro al sessantadue per cento quando l’isola cambia più in fretta, fino a raggiungere quella di un ufficio senza memoria':
+    'The share of returns discovered with memory falls from ninety-four to sixty-two per cent when the island changes more quickly, until it reaches that of an office without memory',
+  'schede dell’isola sostituite ogni giorno': 'cards of the island replaced every day',
   'ritorni scoperti': 'returns discovered',
   // figures/memory/trial.mjs
   'I falsi allarmi diminuiscono, da cinque al giorno a quasi nessuno, mentre la quota dei rilevatori in prova sale da un sesto alla metà':
@@ -1278,12 +1304,12 @@ export default {
   'frequenza della risposta più comune': 'frequency of the most common answer',
   ordine: 'order',
   disordine: 'disorder',
-  'Due lampade osservate e regole senza preferenze. I corridoi si trovano proprio sul confine.':
-    'Two lamps watched and rules without preferences. The corridors lie exactly on the border.',
+  'Due lampade osservate e regole senza preferenze. I sentieri si trovano proprio sul confine.':
+    'Two lamps watched and rules without preferences. The paths lie exactly on the border.',
   'Con quattro lampade osservate le figure diventano irregolari e lunghissime.':
     'With four lamps watched the patterns become irregular and extremely long.',
-  'Se i mozzi preferiscono una delle due risposte, tre volte su quattro, il disordine si attenua senza scomparire.':
-    'If the boys prefer one of the two answers, three times in four, the disorder is lessened without disappearing.',
+  'Se gli apprendisti preferiscono una delle due risposte, tre volte su quattro, il disordine si attenua senza scomparire.':
+    'If the apprentices prefer one of the two answers, three times in four, the disorder is lessened without disappearing.',
   'Con nove volte su dieci le lampade ritornano ordinate. Il confine per quattro si trova all’{0}.':
     'With nine times in ten the lamps are orderly again. The border for four lies at {0}.',
   'Con otto lampade osservate la stessa preferenza non basta più. Il confine è salito al {0}.':
@@ -1310,11 +1336,6 @@ export default {
     'Beyond a precise threshold the liquid begins to move and divides into cells about as wide as the layer is high. Neighbouring cells turn in opposite directions.',
   'Ripetendo l’esperimento la soglia è la stessa, mentre il verso della prima cella può essere l’altro. Lo decide un disturbo troppo piccolo per essere osservato.':
     'If the experiment is repeated the threshold is the same, while the direction of the first cell may be the other. It is decided by a disturbance too small to be observed.',
-  // figures/order/corridors.mjs
-  'Il ponte dell’Anfitrite di notte, con file di lampade nei corridoi: alcune accese, altre spente, e fra loro pochi collegamenti che mostrano quali lampade un mozzo osserva':
-    'The deck of the Amphitrite by night, with rows of lamps in the corridors: some lit, others out, and among them a few connections that show which lamps a ship’s boy watches',
-  'lampade ferme': 'lamps that are still',
-  'lampade che cambiano ancora': 'lamps that go on changing',
   // figures/order/freeze.mjs
   'Cento lampade disposte in un rettangolo: prima si fermano quelle con una regola costante, poi quelle che le osservano, e così di seguito, finché ne restano libere poche':
     'A hundred lamps arranged in a rectangle: first those with a constant rule stop, then those that watch them, and so on, until few remain free',
@@ -1334,14 +1355,19 @@ export default {
     'The difference after a stroke against the one before it: with two lamps watched the curve lies under the diagonal and the difference vanishes, with three it crosses the diagonal and the difference stops at thirty-eight hundredths',
   'lampade diverse prima del rintocco': 'lamps that differ before the stroke',
   'lampade diverse dopo': 'lamps that differ after it',
-  'Con due lampade osservate la curva si trova sempre sotto la diagonale. A ogni rintocco due corridoi diversi si somigliano di più.':
-    'With two lamps watched the curve always lies under the diagonal. At every stroke two different corridors grow more alike.',
-  'Partendo da corridoi quasi opposti la differenza scende a gradini, e in pochi rintocchi è trascurabile.':
-    'Starting from corridors that are almost opposite the difference descends by steps, and in a few strokes it is negligible.',
-  'Con tre la curva comincia sopra la diagonale. Una lampada toccata in un corridoio ne altera altre, e la differenza cresce.':
-    'With three the curve begins above the diagonal. A lamp touched in a corridor alters others, and the difference grows.',
+  'Con due lampade osservate la curva si trova sempre sotto la diagonale. A ogni rintocco due sentieri diversi si somigliano di più.':
+    'With two lamps watched the curve always lies under the diagonal. At every stroke two different paths grow more alike.',
+  'Partendo da sentieri quasi opposti la differenza scende a gradini, e in pochi rintocchi è trascurabile.':
+    'Starting from paths that are almost opposite the difference descends by steps, and in a few strokes it is negligible.',
+  'Con tre la curva comincia sopra la diagonale. Una lampada toccata in un sentiero ne altera altre, e la differenza cresce.':
+    'With three the curve begins above the diagonal. A lamp touched in a path alters others, and the difference grows.',
   'Si arresta dove la curva attraversa la diagonale, a {0}. Più di un terzo delle lampade ha perduto ogni rapporto con lo stato che avrebbe avuto.':
     'It comes to a halt where the curve crosses the diagonal, at {0}. More than a third of the lamps have lost all relation to the state that they would have had.',
+  // figures/order/paths.mjs
+  'Themis di notte, con le lampade lungo i sentieri: alcune accese, altre spente, e fra loro pochi collegamenti che mostrano quali lampade un apprendista osserva':
+    'Themis by night, with the lamps along the paths: some lit, others out, and among them a few connections that show which lamps an apprentice watches',
+  'lampade ferme': 'lamps that are still',
+  'lampade che cambiano ancora': 'lamps that go on changing',
   // figures/order/rules.mjs
   'Le sedici regole possibili con due lampade osservate, ciascuna con le sue quattro risposte: due sono costanti, dodici vengono decise dallo stato di una sola lampada, due richiedono sempre di guardarle entrambe':
     'The sixteen rules that are possible with two lamps watched, each with its four answers: two are constant, twelve are decided by the state of a single lamp, two always require both to be looked at',
@@ -1474,8 +1500,8 @@ export default {
   'Triplicandola otto vasche sono stabili una volta su mille. Un apparecchio più ricco è più difficile da trovare in ordine.':
     'When it is trebled eight tanks are stable once in a thousand. A richer apparatus is harder to find in order.',
   // figures/search/tanks.mjs
-  'Quattro vasche sul ponte dell’Anfitrite, collegate da tubi in modo irregolare; davanti a ciascuna una cassetta con una lancetta, e in una l’acqua ha quasi raggiunto l’orlo':
-    'Four tanks on the deck of the Amphitrite, connected by pipes in an irregular way; in front of each a box with a pointer, and in one the water has almost reached the rim',
+  'Le quattro vasche di Hedera, collegate da tubi in modo irregolare; davanti a ciascuna una cassetta con una lancetta, e in una l’acqua ha quasi raggiunto l’orlo':
+    'The four tanks of Hedera, connected by pipes in an irregular way; in front of each a box with a pointer, and in one the water has almost reached the rim',
   'vicina all’orlo': 'close to the rim',
   // figures/search/trials.mjs
   'La probabilità di non avere ancora trovato collegamenti stabili dopo un certo numero di tentativi: con quattro vasche scende sotto un centesimo entro nove, con otto è ancora superiore a otto decimi dopo dodici':
@@ -1490,8 +1516,8 @@ export default {
   // figures/search/turned.mjs
   'I livelli delle quattro vasche prima e dopo la centesima ora, quando i tubi di una vengono invertiti: un disturbo li porta oltre il limite, i selettori scattano e la stabilità ritorna':
     'The levels of the four tanks before and after the hundredth hour, when the pipes of one are reversed: a disturbance carries them beyond the limit, the selectors jump and stability returns',
-  'Alla centesima ora il meccanico inverte i tubi che partono dalla prima vasca. Per qualche tempo nulla lo rivela, poiché i livelli sono vicini allo zero.':
-    'At the hundredth hour the mechanic reverses the pipes that leave the first tank. For some time nothing reveals it, because the levels are close to zero.',
+  'Alla centesima ora Alnus inverte i tubi che partono dalla prima vasca. Per qualche tempo nulla lo rivela, poiché i livelli sono vicini allo zero.':
+    'At the hundredth hour Alnus reverses the pipes that leave the first tank. For some time nothing reveals it, because the levels are close to zero.',
   'Un piccolo scostamento cresce, e alla {0}ª ora un livello supera il limite. I selettori riprendono a scattare.':
     'A small deviation grows, and at hour {0} a level goes beyond the limit. The selectors begin to jump again.',
   'Dopo {0} cambiamenti le vasche sono di nuovo stabili, con i tubi ancora invertiti. Due errori si compensano, e nessuno ha corretto il primo.':
@@ -1508,6 +1534,209 @@ export default {
   'Con dodici restano {0} temperature.': 'With twelve {0} temperatures are left.',
   'Per averne una sola occorrono tante posizioni quante sono le condizioni del tempo.':
     'To have only one of them as many positions are needed as there are conditions of the weather.',
+  // figures/section/island.mjs
+  'Lo spaccato dell’isola di Themis, con il porto, le terrazze, le serre, il vulcano e ciò che si trova sotto terra; un anello segna {0}, e un globo ricorda ciò che vi corrisponde sulla Terra: {1}':
+    'The section of the island of Themis, with the harbour, the terraces, the greenhouses, the volcano and what lies under the ground; a loop marks {0}, and a globe recalls what answers to it on the Earth: {1}',
+  'Lo spaccato dell’isola di Themis; quattordici anelli, uno per capitolo, si accendono uno dopo l’altro sulla macchina, sulle serre, sulle lampade, sull’ufficio di sanità, sullo stagno, sul vulcano':
+    'The section of the island of Themis; fourteen loops, one for each chapter, light up one after another on the engine, on the greenhouses, on the lamps, on the health office, on the pond, on the volcano',
+  // figures/section/loops.mjs
+  'la macchina': 'the engine',
+  'il calore emesso': 'the heat emitted',
+  'Le sfere della macchina aprono e chiudono la valvola del vapore. Il vapore viene dalle fumarole, e l’acqua sale fino alle serre.':
+    'The balls of the engine open and close the steam valve. The steam comes from the fumaroles, and the water rises to the greenhouses.',
+  'La Terra possiede un regolatore dello stesso genere. Quando si scalda emette più calore verso lo spazio, e lo scarto si riduce senza scomparire.':
+    'The Earth possesses a regulator of the same kind. When it warms it emits more heat towards space, and the deviation is reduced without disappearing.',
+  'le vasche di Hedera': 'the tanks of Hedera',
+  'gli assetti instabili': 'the unstable arrangements',
+  'Nella prima serra quattro vasche cercano a caso i collegamenti che le tengono in ordine.':
+    'In the first greenhouse four tanks search at random for the connections that keep them in order.',
+  'Più volte la vita ha reso instabile il proprio ambiente, e un altro assetto ha preso il posto del precedente. Il pianeta può ripetere la ricerca poche volte.':
+    'More than once life has made its own environment unstable, and another arrangement has taken the place of the one before. The planet can repeat the search only a few times.',
+  'le lampade': 'the lamps',
+  'le celle dell’aria': 'the cells of the air',
+  'Lungo i sentieri le lampade si fermano da sole, perché ciascuna ne segue due.':
+    'Along the paths the lamps stop by themselves, because each of them follows two.',
+  'L’aria e il mantello della Terra si dispongono in grandi celle, come l’olio nella padella. Nessuno le ha scelte, e nessun vivente le ha prodotte.':
+    'The air and the mantle of the Earth arrange themselves in large cells, like the oil in the pan. Nobody has chosen them, and no living being has produced them.',
+  'il Timo': 'the Thymus',
+  'il confine del proprio': 'the border of the self',
+  'Accanto al porto, nell’ufficio di sanità, i rilevatori vengono messi alla prova contro le schede dell’isola.':
+    'Beside the harbour, in the health office, the detectors are put to the test against the cards of the island.',
+  'Una cellula animale contiene i discendenti di un batterio, e li considera propri. Il confine del proprio dipende da una storia.':
+    'An animal cell contains the descendants of a bacterium, and considers them its own. The border of the self depends on a history.',
+  'il micelio': 'the mycelium',
+  'l’ossigeno': 'the oxygen',
+  'Sotto le terrazze corre la rete degli scambi, per la quale una scheda dannosa si diffonde oppure si spegne.':
+    'Under the terraces runs the network of the exchanges, along which a harmful card spreads or dies out.',
+  'Anche una novità chimica può spegnersi o diffondersi. L’ossigeno rimase scarso finché le rocce ne consumavano più di quanto i microbi ne producessero.':
+    'A chemical novelty too can die out or spread. Oxygen remained scarce as long as the rocks consumed more of it than the microbes produced.',
+  'la memoria': 'the memory',
+  'i geni dei microbi': 'the genes of the microbes',
+  'Quattro uffici conservano i rilevatori riusciti e sostituiscono tutti gli altri.':
+    'Four offices keep the detectors that have succeeded and replace all the others.',
+  'Sulla Terra le ricette dei grandi cicli sono conservate nei geni dei microbi, che se le trasmettono da una catastrofe all’altra.':
+    'On the Earth the recipes of the great cycles are kept in the genes of the microbes, which hand them on from one catastrophe to the next.',
+  'le cucine': 'the kitchens',
+  'la grande ossidazione': 'the great oxidation',
+  'Un falso allarme ferma le cucine, e ogni macchina ferma ne provoca altre.':
+    'A false alarm stops the kitchens, and every machine that is stopped causes others to stop.',
+  'La vita può ferire sé stessa. L’ossigeno avvelenò molti microbi e distrusse, a quanto sembra, il gas che teneva calda la Terra.':
+    'Life can wound itself. Oxygen poisoned many microbes and destroyed, it seems, the gas that kept the Earth warm.',
+  'i battelli': 'the boats',
+  'i minerali': 'the minerals',
+  'Con i battelli arrivano schede riscritte, e l’ufficio deve cambiare insieme a chi le scrive.':
+    'With the boats there arrive rewritten cards, and the office must change together with whoever writes them.',
+  'Una specie corre insieme alle altre. Le rocce cambiano anch’esse, e non corrono contro nessuno.':
+    'A species runs together with the others. The rocks change too, and run against nobody.',
+  'lo stagno': 'the pond',
+  'gli scarti degli altri': 'the refuse of others',
+  'Nello stagno vivono animali verdi di una sola cellula, che tengono in vita le alghe che hanno ingerito.':
+    'In the pond there live green animals of a single cell, which keep alive the algae that they have swallowed.',
+  'L’aria della Terra è fatta in gran parte di scarti. Ciò che un mestiere abbandona è il nutrimento di un altro.':
+    'The air of the Earth is made in large part of refuse. What one trade throws away is the food of another.',
+  'le serre sigillate': 'the sealed greenhouses',
+  'l’aria improbabile': 'the improbable air',
+  'Le tre serre vengono sigillate, e dei fallimenti passati non è rimasto alcun registro.':
+    'The three greenhouses are sealed, and of the past failures no register has been left.',
+  'La Terra è una serra della quale possediamo un solo registro, scritto da chi vi abita ancora.':
+    'The Earth is a greenhouse of which we possess a single register, written by those who still live in it.',
+  Bellis: 'Bellis',
+  'il colore del suolo': 'the colour of the ground',
+  'In Bellis le margherite bianche e quelle scure trattengono la temperatura, crescendo ciascuna per proprio conto.':
+    'In Bellis the white daisies and the dark ones hold the temperature, each growing on its own account.',
+  'Sulla Terra il colore della vegetazione modifica il clima, e non sempre dalla parte desiderata.':
+    'On the Earth the colour of vegetation alters the climate, and not always in the direction desired.',
+  Bryum: 'Bryum',
+  'le rocce e i vulcani': 'the rocks and the volcanoes',
+  'In Bryum la stufa emette anidride carbonica e le pietre la consumano, più in fretta quando fa caldo.':
+    'In Bryum the stove emits carbon dioxide and the stones consume it, faster when it is warm.',
+  'I vulcani e le rocce della Terra fanno lo stesso, in centinaia di migliaia di anni.':
+    'The volcanoes and the rocks of the Earth do the same, over hundreds of thousands of years.',
+  'la cenere': 'the ash',
+  'il ghiaccio': 'the ice',
+  'La cenere del Tifone copre il Sole, e la brina che si forma sui vetri rimanda la luce che resta.':
+    'The ash of Typhon covers the Sun, and the frost that forms on the panes sends back the light that is left.',
+  'Il ghiaccio della Terra è bianco come quella brina. Oltre una certa estensione non si è più fermato.':
+    'The ice of the Earth is as white as that frost. Beyond a certain extent it did not stop again.',
+  'l’isola intera': 'the whole island',
+  'L’isola è governata in molti luoghi e in molti modi, e la riga del governatore resta in bianco.':
+    'The island is governed in many places and in many ways, and the line of the governor stays blank.',
+  'Anche la Terra è governata in molti luoghi e in molti modi. Gli anelli di questa figura non formano un solo regolatore.':
+    'The Earth too is governed in many places and in many ways. The loops of this figure do not form a single regulator.',
+  // figures/symbiosis/amoeba.mjs
+  'La quota delle amebe che non saprebbero più vivere senza batteri resta vicina a zero per cento generazioni, poi sale in fretta e dopo duecento è quasi completa':
+    'The share of the amoebae that could no longer live without bacteria stays close to zero for a hundred generations, then rises quickly and after two hundred is almost complete',
+  'generazioni dopo l’infezione': 'generations after the infection',
+  'amebe che dipendono dai batteri': 'amoebae that depend on the bacteria',
+  'All’inizio un’ameba può fare a meno dei batteri che la abitano. Se ne possiede il prodotto può anche perdere il gene che lo fabbrica, e chi lo perde risparmia qualcosa.':
+    'At first an amoeba can do without the bacteria that inhabit it. If it has their product it can also lose the gene that makes it, and one that loses it saves something.',
+  'Chi togliesse i batteri dopo {0} generazioni guarirebbe la coltura. Dipende da loro soltanto il {1} delle amebe.':
+    'Whoever removed the bacteria after {0} generations would cure the culture. Only {1} of the amoebae depend on them.',
+  'Dopo {0} generazioni ne dipende il {1}. La stessa cura, applicata allora, le ucciderebbe quasi tutte.':
+    'After {0} generations {1} of them do. The same cure, applied then, would kill almost all of them.',
+  // figures/symbiosis/cell.mjs
+  'Una cellula vista dall’alto: al centro il nucleo, intorno cinque mitocondri allungati e quattro cloroplasti rotondi, ciascuno con un proprio filo di geni':
+    'A cell seen from above: in the middle the nucleus, around it five long mitochondria and four round chloroplasts, each with a thread of genes of its own',
+  nucleo: 'nucleus',
+  'antico batterio': 'ancient bacterium',
+  'antica alga': 'ancient alga',
+  // figures/symbiosis/evidence.mjs
+  mitocondrio: 'mitochondrion',
+  cloroplasto: 'chloroplast',
+  flagello: 'flagellum',
+  'Una tavola con tre righe e tre colonne: mitocondrio e cloroplasto hanno una doppia parete, geni propri e parenti fra i batteri; il flagello non ha nulla di tutto questo':
+    'A table with three rows and three columns: mitochondrion and chloroplast have a double wall, genes of their own and relatives among bacteria; the flagellum has none of this',
+  'doppia parete': 'double wall',
+  'geni propri': 'own genes',
+  'batteri affini': 'related bacteria',
+  sì: 'yes',
+  no: 'no',
+  'Un batterio che è entrato avvolto dalla membrana di chi lo ha ingerito conserva due pareti, la propria e quella ricevuta.':
+    'A bacterium that entered wrapped in the membrane of whoever swallowed it keeps two walls, its own and the one received.',
+  'Un antico organismo possiede geni. Mitocondri e cloroplasti ne hanno, distinti da quelli del nucleo, e la cellula non sa fabbricarne uno senza partire da un altro.':
+    'An ancient organism possesses genes. Mitochondria and chloroplasts have some, distinct from those of the nucleus, and the cell cannot make one of them without starting from another.',
+  'Se quei geni sono di un batterio devono somigliare a quelli di qualche batterio vivente. Il confronto, compiuto fra il 1975 e il 1985, indicò i parenti di entrambi. Per il flagello non si è trovato nulla.':
+    'If those genes belong to a bacterium they must resemble those of some living bacterium. The comparison, carried out between 1975 and 1985, pointed to the relatives of both. For the flagellum nothing has been found.',
+  // figures/symbiosis/hypercycle.mjs
+  'Tre messaggi disposti ad anello, uniti da frecce che indicano l’aiuto di ciascuno al seguente, e un quarto che riceve aiuto dal primo e non ne dà; l’area di ogni disco è la quota di posto che il messaggio occupa':
+    'Three messages arranged in a ring, joined by arrows that show the help of each to the next, and a fourth that receives help from the first and gives none; the area of every disc is the share of the room that the message occupies',
+  primo: 'first',
+  secondo: 'second',
+  terzo: 'third',
+  parassita: 'parasite',
+  'Senza aiuto i tre messaggi si contendono le stesse sostanze. Il primo si copia un poco più in fretta, e alla fine occupa il {0} del posto.':
+    'Without help the three messages contend for the same substances. The first is copied a little faster, and in the end occupies {0} of the room.',
+  'Se ciascuno favorisce la copia del seguente, e il terzo quella del primo, restano tutti e tre. Chi rallenta frena anche gli altri, e nessuno può prevalere.':
+    'If each favours the copying of the next, and the third that of the first, all three remain. Whoever slows down also holds back the others, and none can prevail.',
+  'Un messaggio riceve dal primo una volta e mezza l’aiuto che ne riceve il secondo, e non ne dà ad alcuno. Il secondo viene soppiantato, e con esso il terzo che ne dipendeva. Il parassita occupa il {0} del posto.':
+    'A message receives from the first one and a half times the help that the second receives from it, and gives none to anybody. The second is supplanted, and with it the third, which depended on it. The parasite occupies {0} of the room.',
+  // figures/symbiosis/mildness.mjs
+  'Tre curve con una cima ciascuna: quanto più spesso l’inquilino viene ereditato, tanto più la cima si sposta verso una pressione debole; una linea verticale segna la pressione oltre la quale chi ospita perde':
+    'Three curves with one summit each: the more often the lodger is inherited, the more the summit moves towards a weak pressure; a vertical line marks the pressure beyond which the host loses',
+  'pressione su chi ospita, uno è la massima': 'pressure on the host, one is the greatest',
+  'guadagno dell’inquilino, rispetto alla propria cima': 'gain of the lodger, compared with its own summit',
+  'oltre, chi ospita perde': 'beyond, the host loses',
+  'ereditato nel {0} dei casi': 'inherited in {0} of cases',
+  'Se una nuova casa su due viene contagiata e l’altra ereditata, conviene la pressione massima. Chi ospita perde {0}.':
+    'If one new house in two is reached by contagion and the other inherited, the greatest pressure pays best. The host loses {0}.',
+  'Con due terzi di eredità la cima cade a {0}, dove ciò che l’inquilino dà e ciò che toglie si compensano.':
+    'With two thirds of inheritance the summit falls at {0}, where what the lodger gives and what it takes away balance.',
+  'Con nove decimi di eredità conviene una pressione di {0}, e chi ospita guadagna {1}. L’inquilino è rimasto egoista, e il suo interesse coincide quasi per intero con quello altrui.':
+    'With nine tenths of inheritance a pressure of {0} pays best, and the host gains {1}. The lodger has remained selfish, and its interest coincides almost entirely with that of the other.',
+  // figures/symbiosis/refuse.mjs
+  'Quante volte il carbonio di un vaso sigillato è stato usato: con le sole piante la linea si ferma a uno, con chi consuma i loro resti continua a salire':
+    'How many times the carbon of a sealed jar has been used: with plants alone the line stops at one, with somebody who eats their remains it goes on rising',
+  'giorni dalla chiusura del vaso': 'days since the jar was closed',
+  'volte che il carbonio è stato usato': 'times the carbon has been used',
+  'piante sole': 'plants alone',
+  'piante e chi ne consuma i resti': 'plants and those that eat their remains',
+  'Con le sole piante tutto il carbonio dell’aria finisce nei loro resti in una decina di giorni. È stato usato una volta, e non accade altro.':
+    'With plants alone all the carbon of the air ends up in their remains within some ten days. It has been used once, and nothing else happens.',
+  'Con pochi microbi che consumano i resti l’aria viene rifornita. Dopo {0} giorni il carbonio è stato usato {1} volte, e la linea continua a salire.':
+    'With a few microbes that eat the remains the air is replenished. After {0} days the carbon has been used {1} times, and the line goes on rising.',
+  // figures/symbiosis/spirals.mjs
+  'Un foglio di piccole caselle, colorate secondo il messaggio che le occupa; da una disposizione a caso si formano onde a spirale, che respingono una macchia di parassiti':
+    'A sheet of small squares, coloured according to the message that occupies them; from an arrangement at random spiral waves form, which push back a patch of parasites',
+  'parassita; gli altri colori sono i {0} messaggi': 'parasite; the other colours are the {0} messages',
+  'Sei messaggi sono sparsi a caso su un foglio. Ognuno aiuta la copia del seguente, se gli sta accanto. I posti vuoti vengono occupati dalle copie dei vicini.':
+    'Six messages are scattered at random over a sheet. Each helps the copying of the next, if it stands beside it. The empty places are taken by the copies of the neighbours.',
+  'Se il foglio viene rimescolato di continuo ognuno incontra chiunque. In pochi istanti l’anello si spezza, anche senza parassiti, e un messaggio occupa quasi tutto il posto.':
+    'If the sheet is stirred without pause each meets anybody. In a few moments the ring breaks, even without parasites, and one message occupies almost all the room.',
+  'Si ricomincia, e ognuno resta fra i propri vicini. Dopo {0} istanti i messaggi si sono disposti in onde. Ogni colore avanza dove si trova quello che lo aiuta, e dove le onde si avvolgono si forma una spirale.':
+    'One begins again, and each remains among its own neighbours. After {0} moments the messages have arranged themselves in waves. Every colour advances where the one that helps it is found, and where the waves wind round a spiral forms.',
+  'Una macchia di parassiti, che ricevono un quinto di aiuto in più e non ne danno, entra nel mezzo del foglio e si allunga fra le onde.':
+    'A patch of parasites, which receive a fifth more help and give none, enters the middle of the sheet and stretches out among the waves.',
+  'Le onde continuano a nascere dal centro delle spirali e spingono la macchia lontano. Il parassita consuma il messaggio che lo aiuta, resta senza sostegno e scompare.':
+    'The waves go on being born from the centre of the spirals and push the patch away. The parasite consumes the message that helps it, is left without support and disappears.',
+  // figures/symbiosis/tree.mjs
+  'Un albero che cresce dal basso: dai batteri si staccano due rami, quello che respira ossigeno e quello delle alghe azzurre, che entrano uno dopo l’altro nel ramo della cellula con nucleo; un terzo ingresso, quello del flagello, è tratteggiato':
+    'A tree that grows from below: from the bacteria two branches depart, the one that breathes oxygen and the one of the blue-green algae, which enter one after the other the branch of the cell with a nucleus; a third entry, that of the flagellum, is dashed',
+  batteri: 'bacteria',
+  'animali e funghi': 'animals and fungi',
+  'origine comune': 'common origin',
+  'respira ossigeno': 'breathes oxygen',
+  'piante e alghe': 'plants and algae',
+  'cattura la luce': 'captures light',
+  'flagello: non confermato': 'flagellum: not confirmed',
+  'Un albero ordinario si divide e basta. La cellula con nucleo ne era un ramo fra gli altri, e la sua complessità si spiegava con un lungo accumulo di piccole variazioni.':
+    'An ordinary tree divides and does nothing else. The cell with a nucleus was one branch among others, and its complexity was explained by a long accumulation of small variations.',
+  'Nella ricostruzione di Margulis due rami si riuniscono. Un batterio capace di respirare ossigeno entra in un’altra cellula e vi resta. I suoi discendenti sono i mitocondri.':
+    'In the reconstruction of Margulis two branches meet again. A bacterium able to breathe oxygen enters another cell and stays there. Its descendants are the mitochondria.',
+  'Più tardi una di quelle cellule trattiene anche un’alga azzurra. I discendenti di questa sono i cloroplasti, e la linea che ne deriva comprende tutte le piante.':
+    'Later one of those cells keeps a blue-green alga as well. The descendants of the latter are the chloroplasts, and the line that derives from it comprises all the plants.',
+  'Margulis sosteneva un terzo ingresso, dal quale sarebbe venuto il flagello. Le prove non sono arrivate, e la linea resta tratteggiata.':
+    'Margulis maintained a third entry, from which the flagellum would have come. The evidence has not arrived, and the line remains dashed.',
+  // figures/symbiosis/within.mjs
+  'A sinistra una cellula con tre mitocondri, a destra una sentinella del sangue; quando la cellula si rompe i frammenti dei mitocondri raggiungono la sentinella, che li scambia per batteri':
+    'On the left a cell with three mitochondria, on the right a sentinel of the blood; when the cell breaks the fragments of the mitochondria reach the sentinel, which takes them for bacteria',
+  sentinella: 'sentinel',
+  cellula: 'cell',
+  'Finché la cellula è integra i suoi mitocondri restano al chiuso. Le sentinelle del sangue non li incontrano, e nulla indica che la loro origine sia estranea.':
+    'As long as the cell is whole its mitochondria stay indoors. The sentinels of the blood do not meet them, and nothing shows that their origin is foreign.',
+  'Una ferita rompe molte cellule e versa nel sangue frammenti di mitocondri. Alcuni conservano tratti che nel resto del corpo non si trovano, e che i batteri possiedono.':
+    'A wound breaks many cells and pours fragments of mitochondria into the blood. Some keep traits that are found nowhere else in the body, and that bacteria possess.',
+  'Le sentinelle rispondono come davanti a un’infezione. L’infiammazione che segue un trauma grave può somigliare a quella provocata dai batteri, e nel sangue di batteri non ve ne sono.':
+    'The sentinels answer as they would to an infection. The inflammation that follows a serious trauma can resemble the one caused by bacteria, and in the blood there are no bacteria.',
   // figures/thresholds/budget.mjs
   'Il calore assorbito e quello emesso dalla Terra secondo la temperatura: il primo è basso quando è coperta di ghiaccio e sale rapidamente fra meno venti e zero gradi, il secondo cresce con regolarità; si incontrano a meno quaranta, a meno otto e a quindici gradi':
     'The heat absorbed and the heat emitted by the Earth according to the temperature: the first is low when it is covered with ice and rises rapidly between minus twenty and zero degrees, the second grows regularly; they meet at minus forty, at minus eight and at fifteen degrees',
@@ -1542,22 +1771,22 @@ export default {
   'Dopo {0} volte la quantità ordinaria, a {1} gradi, il ghiaccio comincia a ritirarsi, e il ritiro accelera. In pochi secoli la temperatura arriva a {2} gradi, perché il gas è ancora tutto nell’aria.':
     'After {0} times the ordinary quantity, at {1} degrees, the ice begins to withdraw, and the withdrawal quickens. In a few centuries the temperature reaches {2} degrees, because the gas is still all in the air.',
   // figures/thresholds/family.mjs
-  'Tre grafici affiancati della stessa forma: le macchine colpite secondo l’impegno dei mozzi, la temperatura della serra delle margherite secondo la luce della stella, la temperatura della Terra secondo la luce del Sole; in ciascuno l’andata e il ritorno seguono due vie':
-    'Three graphs side by side of the same form: the machines struck according to the effort of the ship’s boys, the temperature of the greenhouse of the daisies according to the light of the star, the temperature of the Earth according to the light of the Sun; in each of them the way out and the way back follow two paths',
-  'schede a bordo': 'cards on board',
-  'impegno dei mozzi': 'effort of the ship’s boys',
+  'Tre grafici affiancati della stessa forma: le macchine colpite secondo l’impegno della squadra, la temperatura della serra delle margherite secondo la luce della stella, la temperatura della Terra secondo la luce del Sole; in ciascuno l’andata e il ritorno seguono due vie':
+    'Three graphs side by side of the same form: the machines struck according to the effort of the crew, the temperature of the greenhouse of the daisies according to the light of the star, the temperature of the Earth according to the light of the Sun; in each of them the way out and the way back follow two paths',
+  'schede sull’isola': 'cards on the island',
+  'impegno della squadra': 'effort of the crew',
   margherite: 'daisies',
   'luce del Sole': 'light of the Sun',
   andata: 'way out',
   'Nel capitolo 7 le schede dannose, una volta diffuse, richiedevano per essere eliminate un impegno molto maggiore di quello che le avrebbe tenute lontane.':
     'In chapter 7 the harmful cards, once they had spread, required for their elimination a much greater effort than the one that would have kept them away.',
-  'Nel capitolo 10 i fiori resistevano a una stella più forte di quella sotto la quale sarebbero potuti rinascere.':
-    'In chapter 10 the flowers held out against a star stronger than the one under which they could have been born again.',
+  'Nel capitolo 11 i fiori resistevano a una stella più forte di quella sotto la quale sarebbero potuti rinascere.':
+    'In chapter 11 the flowers held out against a star stronger than the one under which they could have been born again.',
   'La Terra si comporta allo stesso modo. In tutti e tre i casi un anello che aggrava è compreso fra due che correggono, e la storia decide fra due stati possibili.':
     'The Earth behaves in the same way. In all three cases a loop that aggravates is enclosed between two that correct, and history decides between two possible states.',
   // figures/thresholds/panes.mjs
-  'La terza serra dell’Anfitrite: una casa di vetro la cui parte inferiore è coperta di brina, con un sole pallido basso sull’orizzonte':
-    'The third greenhouse of the Amphitrite: a house of glass whose lower part is covered with frost, with a pale sun low on the horizon',
+  'La terza serra di Themis: una casa di vetro la cui parte inferiore è coperta di brina, con un sole pallido basso sull’orizzonte':
+    'The third greenhouse of Themis: a house of glass whose lower part is covered with frost, with a pale sun low on the horizon',
   brina: 'frost',
   'sole pallido': 'pale sun',
   // figures/thresholds/return.mjs
@@ -1606,6 +1835,83 @@ export default {
     'Today an unusual year would be forgotten in about {0} years. While the light decreases the temperature changes little, and the return becomes slower.',
   'Vicino alla soglia il ritorno richiede un tempo sempre maggiore. La valle è quasi piana, e la sfera vi si attarda. È un segnale che si può misurare prima del salto.':
     'Near the threshold the return requires an ever longer time. The valley is almost flat, and the ball lingers there. It is a signal that can be measured before the leap.',
+  // game/air.mjs
+  'L’aria dell’isola': 'The air of the island',
+  'Temperatura: {0} gradi': 'Temperature: {0} degrees',
+  // game/board.mjs
+  'L’isola': 'The island',
+  libero: 'free',
+  'il Tifone': 'Typhon',
+  // game/main.mjs
+  'Concludi il turno': 'End the turn',
+  '{0} vive male, e abbandona {1} posti.': '{0} lives badly, and abandons {1} places.',
+  'Prima {0}, con {1} punti. {2} è al posto numero {3}.':
+    'First {0}, with {1} points. {2} comes in place number {3}.',
+  'governata dal lettore': 'governed by the reader',
+  '{0} punti · {1} posti · preferisce {2}° · vive al {3}':
+    '{0} points · {1} places · prefers {2}° · lives at {3}',
+  'Partita conclusa': 'Match over',
+  'Turno {0} di {1}': 'Turn {0} of {1}',
+  'Si scelga che cosa fa {0} in questo turno.': 'Choose what {0} does in this turn.',
+  'Tutte egoiste': 'All selfish',
+  'Una sola prudente, Viridia': 'Only one prudent, Viridia',
+  'Una sola prudente, Anhela': 'Only one prudent, Anhela',
+  'Tutte prudenti': 'All prudent',
+  'Specie da governare': 'Species to govern',
+  'Le altre': 'The others',
+  egoiste: 'selfish',
+  prudenti: 'prudent',
+  'Nuova isola': 'New island',
+  Azioni: 'Actions',
+  'Che cosa è accaduto': 'What has happened',
+  'Quando nessuno guarda': 'When nobody is watching',
+  'Cento isole diverse, governate soltanto dal calcolo. Una specie egoista sceglie ciò che le dà più nel turno seguente. Una prudente considera anche quanto la temperatura si allontana dai venti gradi.':
+    'A hundred different islands, governed by calculation alone. A selfish species chooses what gives it most in the next turn. A prudent one also considers how far the temperature strays from twenty degrees.',
+  'Gioca cento partite per ogni caso': 'Play a hundred matches for each case',
+  Giocatori: 'Players',
+  'isole ancora abitabili': 'islands still habitable',
+  'punti di {0}': 'points of {0}',
+  // game/words.mjs
+  'alga verde: prende il carbonio, lascia ossigeno': 'green alga: takes carbon, leaves oxygen',
+  raffredda: 'cools',
+  'verme dei prati: respira l’ossigeno, lascia carbonio': 'meadow worm: breathes oxygen, leaves carbon',
+  scalda: 'warms',
+  'microbo del fango: prende il carbonio, lascia metano': 'mud microbe: takes carbon, leaves methane',
+  'scalda molto': 'warms greatly',
+  'microbo delle pietre: consuma il metano, lascia carbonio':
+    'stone microbe: consumes methane, leaves carbon',
+  carbonio: 'carbon',
+  metano: 'methane',
+  acqua: 'water',
+  prato: 'meadow',
+  fango: 'mud',
+  pietra: 'stone',
+  Diffondersi: 'Spread',
+  'Occupa uno o due posti liberi vicini ai propri.': 'Occupies one or two free places near its own.',
+  '{0} si diffonde.': '{0} spreads.',
+  Contendere: 'Contend',
+  'Prende un posto vicino a chi vi si trova peggio.':
+    'Takes a nearby place from somebody who is worse off there.',
+  '{0} caccia un’altra specie da un posto.': '{0} drives another species from a place.',
+  Convivere: 'Live together',
+  'Entra in un posto di chi produce il suo nutrimento, o se ne nutre. Restano entrambi, e vivono meglio.':
+    'Enters a place of whoever produces its food, or feeds on it. Both remain, and live better.',
+  '{0} entra in casa di un’altra specie, e vi resta.':
+    '{0} enters the house of another species, and stays there.',
+  Adattarsi: 'Adapt',
+  'Sposta di quattro gradi al più la temperatura preferita verso quella presente.':
+    'Shifts the preferred temperature by four degrees at most towards the present one.',
+  '{0} si adatta alla temperatura presente.': '{0} adapts to the present temperature.',
+  Moderarsi: 'Restrain itself',
+  'Per questo turno trasforma meno della metà del gas consueto.':
+    'For this turn it transforms less than half the usual gas.',
+  '{0} si modera.': '{0} restrains itself.',
+  'Il Tifone emette gas, e l’aria si scalda.': 'Typhon emits gas, and the air grows warmer.',
+  'La cenere del Tifone copre il Sole per un turno.': 'The ash of Typhon covers the Sun for a turn.',
+  'Dopo quattordici turni l’isola è ancora abitabile.': 'After fourteen turns the island is still habitable.',
+  'L’isola è gelata, e hanno perduto tutti.': 'The island is frozen, and everybody has lost.',
+  'L’isola è troppo calda per chiunque, e hanno perduto tutti.':
+    'The island is too hot for anybody, and everybody has lost.',
   // lab/editor.mjs
   Programma: 'Program',
   // lab/guide.mjs
@@ -1754,8 +2060,8 @@ export default {
     '{0} is an office of {1} detectors: they recognise {2} equal contiguous positions, stay on trial for {3} days and on duty for {4} on average.',
   'Per dare l’allarme occorrono {0} copie nello stesso giorno.': 'An alarm takes {0} copies on the same day.',
   'I posti per la memoria sono {0}.': 'The places for memory are {0}.',
-  '{0} è il passaggio di {1} schede della nave, ciascuna in {2} copie al giorno in media.':
-    '{0} is the passage of {1} cards of the ship, each in {2} copies a day on average.',
+  '{0} è il passaggio di {1} schede dell’isola, ciascuna in {2} copie al giorno in media.':
+    '{0} is the passage of {1} cards of the island, each in {2} copies a day on average.',
   'Ogni giorno ne viene sostituito il {0}.': 'Every day {0} of them are replaced.',
   'Le schede estranee sono {0} al giorno.': 'The foreign cards are {0} a day.',
   '{0} è il servizio dell’ufficio per {1} giorni: delle {2} schede estranee arrivate ne sono state scoperte {3}, e i falsi allarmi sono stati {4}.':
@@ -1794,6 +2100,55 @@ export default {
   perduto: 'lost',
   'Nessun pianeta è ancora stato formato.': 'No planet has been formed yet.',
   'periodi di venticinque milioni di anni': 'periods of twenty-five million years',
+  // planet/globe.mjs
+  'Il pianeta visto dallo spazio': 'The planet seen from space',
+  // planet/main.mjs
+  'Senza vulcani': 'Without volcanoes',
+  'Senza rocce': 'Without rocks',
+  'Vulcani e rocce': 'Volcanoes and rocks',
+  'Con i microbi': 'With the microbes',
+  'Microbi e più vulcani': 'Microbes and more volcanoes',
+  'Tutto, con gli accidenti': 'Everything, with the accidents',
+  'La temperatura del pianeta dalla nascita della stella; una fascia indica i valori ai quali è abitabile':
+    'The temperature of the planet since the birth of the star; a band shows the values at which it is habitable',
+  'miliardi di anni dalla nascita della stella': 'billions of years since the birth of the star',
+  'temperatura media, in gradi': 'mean temperature, in degrees',
+  oggi: 'today',
+  'Vulcani, rispetto alla Terra': 'Volcanoes, compared with the Earth',
+  'Rocce esposte alla pioggia': 'Rocks exposed to the rain',
+  Accidenti: 'Accidents',
+  'Il ghiaccio rimanda la luce': 'The ice sends back the light',
+  'Microbi che consumano le rocce': 'Microbes that wear the rocks away',
+  'Margherite chiare e scure': 'Pale and dark daisies',
+  microbi: 'microbes',
+  nessuno: 'none',
+  '{0} miliardi di anni · {1} gradi': '{0} billion years · {1} degrees',
+  'Pianeti già pronti': 'Planets already prepared',
+  'Comincia la storia': 'Begin the story',
+  'Altri accidenti': 'Other accidents',
+  'Gli ultimi pianeti costruiti': 'The last planets built',
+  viventi: 'the living',
+  accidenti: 'accidents',
+  'miliardi di anni abitabili, su sei': 'billions of habitable years, out of six',
+  // planet/verdict.mjs
+  'Il pianeta è rimasto gelato dal principio alla fine. Alla luce di una stella giovane manca il riparo del gas dei vulcani.':
+    'The planet has remained frozen from beginning to end. In the light of a young star it lacks the shelter of the gas of the volcanoes.',
+  'Il pianeta si è scaldato oltre ogni limite, perché i vulcani danno più gas di quanto le rocce riescano a consumare.':
+    'The planet has warmed beyond every limit, because the volcanoes give more gas than the rocks are able to consume.',
+  'Il gas dei vulcani si accumula, perché nulla lo consuma, e il pianeta si scalda oltre ogni limite.':
+    'The gas of the volcanoes accumulates, because nothing consumes it, and the planet warms beyond every limit.',
+  'Il ghiaccio ha coperto il pianeta {0} volte. Ogni volta le rocce sepolte hanno smesso di consumare il gas dei vulcani, che accumulandosi lo ha liberato.':
+    'Ice has covered the planet {0} times. Each time the buried rocks have ceased to consume the gas of the volcanoes, which by accumulating has set it free.',
+  'Il ghiaccio ha coperto il pianeta una volta, e il gas dei vulcani lo ha liberato.':
+    'Ice has covered the planet once, and the gas of the volcanoes has set it free.',
+  'Il pianeta non è mai uscito dalla fascia. Le rocce consumano più gas quando fa caldo e meno quando fa freddo, mentre la stella cresce.':
+    'The planet has never left the band. The rocks consume more gas when it is warm and less when it is cold, while the star grows.',
+  'I microbi sono scomparsi dopo {0} miliardi di anni.': 'The microbes disappeared after {0} billion years.',
+  'I microbi sono ancora vivi.': 'The microbes are still alive.',
+  'Le margherite sono scomparse dopo {0} miliardi di anni.':
+    'The daisies disappeared after {0} billion years.',
+  'Le margherite sono ancora vive.': 'The daisies are still alive.',
+  'Abitabile per {0} miliardi di anni su {1}.': 'Habitable for {0} billion years out of {1}.',
   // system/budget.mjs
   'Il programma richiede troppi calcoli.': 'The program asks for too much work.',
   // system/compile.mjs

@@ -17,6 +17,11 @@ const others = [...modulesOf('tests/', ROOT), ...modulesOf('tools/', ROOT)];
 const short = url => url.slice(ROOT.href.length).replace('site/assets/', '');
 const target = (url, from) => new URL(from, url).href;
 
+/** The names of a declaration, those of an array included. */
+const declared = declaration =>
+  (declaration?.declarations ?? (declaration ? [declaration] : [])).flatMap(({ id }) =>
+    (id.elements ?? [id]).map(({ name }) => name),
+  );
 const known = new Map();
 function about(url) {
   if (known.has(url)) return known.get(url);
@@ -27,9 +32,7 @@ function about(url) {
     if (node.type === 'ExportDefaultDeclaration') exported.add('default');
     if (node.type === 'ExportNamedDeclaration') {
       for (const { exported: name } of node.specifiers) exported.add(name.name);
-      const { declaration } = node;
-      for (const item of declaration?.declarations ?? (declaration ? [declaration] : []))
-        exported.add(item.id.name);
+      for (const name of declared(node.declaration)) exported.add(name);
     }
     if (node.type !== 'ImportDeclaration' && !(node.type.startsWith('Export') && node.source)) continue;
     const names = node.specifiers.map(item =>
@@ -77,7 +80,7 @@ test('every export is used by another module of the site or by a test', () => {
 // common ← system ← figures ← machine ← book ← lab: what is shared knows nobody, and the calculations do not know the page
 // that shows them.
 test('the parts of the site depend on each other in one direction', () => {
-  const ORDER = ['common', 'system', 'figures', 'machine', 'book', 'lab', 'home'];
+  const ORDER = ['common', 'system', 'figures', 'machine', 'book', 'lab', 'planet', 'game', 'home'];
   for (const url of site)
     for (const [from] of about(url).imported) {
       if (!from.startsWith('.')) continue;

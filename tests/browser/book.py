@@ -13,19 +13,19 @@ MODEL = 'proprio/'  # the chapter whose sections and exercises are named here
 
 def entry(page, base):
     page.goto(base)
-    expect(page.locator('.choices > li')).to_have_count(13)
+    expect(page.locator('.choices > li')).to_have_count(14)
     expect(page.locator('.choices > .ready')).to_have_count(len(CHAPTERS))
     names = page.locator('.choices .ready h3 a').all_inner_texts()
     for name in names:
         page.goto(base)
         page.locator('.choices').get_by_role('link', name=name).click()
         expect(page.locator('h1')).to_have_text(name)
-    report('pagina di ingresso: tredici capitoli, quelli pronti si aprono')
+    report('pagina di ingresso: quattordici capitoli, quelli pronti si aprono')
     menu = page.locator('#chapters')
     title = menu.locator('summary')
     for name in names:
         page.goto(base + 'crediti.html')
-        expect(menu.locator('li')).to_have_count(13)
+        expect(menu.locator('li')).to_have_count(14)
         expect(menu.locator('a')).to_have_count(len(CHAPTERS))
         title.click()
         menu.get_by_role('link', name=name).click()
@@ -149,7 +149,7 @@ def workshop(page, base):
     assert typed.input_value().strip()
     typed.fill('show 7;')
     choice = page.locator('#chapter')
-    expect(choice.locator('option')).to_have_count(13)
+    expect(choice.locator('option')).to_have_count(14)
     ready_ones = choice.locator('option:not([disabled])')
     expect(ready_ones).to_have_count(len(CHAPTERS))
     page.click('#tab-examples')
@@ -188,7 +188,14 @@ def phone(base):
     for width in (360, 390):
         with chromium(viewport={'width': width, 'height': 740}, has_touch=True, is_mobile=True) as context:
             page = watched(context, base)
-            for address in ('', 'crediti.html', 'lab.html', *(path + '/' for path in CHAPTERS)):
+            for address in (
+                '',
+                'crediti.html',
+                'lab.html',
+                'pianeta.html',
+                'gioco.html',
+                *(path + '/' for path in CHAPTERS),
+            ):
                 page.goto(base + address)
                 page.wait_for_timeout(400)
                 if address.endswith('/'):

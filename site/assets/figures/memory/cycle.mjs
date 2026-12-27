@@ -76,7 +76,7 @@ export function figure() {
   const steps = [
     it`Un rilevatore viene perforato a caso, senza alcuna informazione su ciò che dovrà cercare.`,
     it`Per alcuni giorni resta in prova. Osserva le schede che passano, e le sue segnalazioni non vengono ascoltate.`,
-    it`Se in quei giorni riconosce una scheda, si suppone che questa appartenga alla nave, e il rilevatore viene sostituito.`,
+    it`Se in quei giorni riconosce una scheda, si suppone che questa appartenga all’isola, e il rilevatore viene sostituito.`,
     it`Se non ha riconosciuto nulla, entra in servizio.`,
     it`Dopo un tempo che dipende dal caso viene sostituito comunque, anche quando non ha commesso errori.`,
     it`Durante il servizio può riconoscere una scheda più volte in breve tempo. Dà allora l’allarme, e qualcuno va a verificare.`,

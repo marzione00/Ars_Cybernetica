@@ -1,6 +1,22 @@
 // The figures by name, as the chapters call them. Each one is loaded when a page shows it, and returns
 // { scene, steps, show }: see engine/player.mjs.
 const FIGURES = {
+  // The section of the island: whole on the first page, up to its own loop in each chapter
+  isola: () => import('./section/island.mjs'),
+  isola_1: () => import('./section/island.mjs'),
+  isola_2: () => import('./section/island.mjs'),
+  isola_3: () => import('./section/island.mjs'),
+  isola_4: () => import('./section/island.mjs'),
+  isola_5: () => import('./section/island.mjs'),
+  isola_6: () => import('./section/island.mjs'),
+  isola_7: () => import('./section/island.mjs'),
+  isola_8: () => import('./section/island.mjs'),
+  isola_9: () => import('./section/island.mjs'),
+  isola_10: () => import('./section/island.mjs'),
+  isola_11: () => import('./section/island.mjs'),
+  isola_12: () => import('./section/island.mjs'),
+  isola_13: () => import('./section/island.mjs'),
+  isola_14: () => import('./section/island.mjs'),
   // Correcting after the error
   macchina: () => import('./feedback/engine.mjs'),
   sfere: () => import('./feedback/balls.mjs'),
@@ -24,7 +40,7 @@ const FIGURES = {
   gioco: () => import('./search/game.mjs'),
   varieta: () => import('./search/variety.mjs'),
   // Order without selection
-  corridoi: () => import('./order/corridors.mjs'),
+  sentieri: () => import('./order/paths.mjs'),
   regole: () => import('./order/rules.mjs'),
   gelo: () => import('./order/freeze.mjs'),
   stati: () => import('./order/states.mjs'),
@@ -35,7 +51,7 @@ const FIGURES = {
   rami: () => import('./order/branches.mjs'),
   cime: () => import('./order/summits.mjs'),
   // Self and nonself
-  anfitrite: () => import('./immunity/ship.mjs'),
+  porto: () => import('./immunity/harbour.mjs'),
   stampo: () => import('./immunity/template.mjs'),
   forme: () => import('./immunity/space.mjs'),
   confronto: () => import('./immunity/matching.mjs'),
@@ -46,7 +62,7 @@ const FIGURES = {
   pericolo: () => import('./immunity/danger.mjs'),
   contraddizione: () => import('./immunity/contradiction.mjs'),
   // The threshold of contagion
-  ponti: () => import('./contagion/ship.mjs'),
+  terrazze: () => import('./contagion/terraces.mjs'),
   stima: () => import('./contagion/estimate.mjs'),
   discendenza: () => import('./contagion/descent.mjs'),
   bilancio: () => import('./contagion/balance.mjs'),
@@ -93,6 +109,16 @@ const FIGURES = {
   arresto: () => import('./chase/halt.mjs'),
   altezza: () => import('./chase/heights.mjs'),
   mosse: () => import('./chase/moves.mjs'),
+  // Life in common
+  cellula: () => import('./symbiosis/cell.mjs'),
+  albero: () => import('./symbiosis/tree.mjs'),
+  prove: () => import('./symbiosis/evidence.mjs'),
+  dipendenza: () => import('./symbiosis/amoeba.mjs'),
+  mitezza: () => import('./symbiosis/mildness.mjs'),
+  iperciclo: () => import('./symbiosis/hypercycle.mjs'),
+  spirali: () => import('./symbiosis/spirals.mjs'),
+  dentro: () => import('./symbiosis/within.mjs'),
+  scarti: () => import('./symbiosis/refuse.mjs'),
   // The definitions of Gaia
   serre: () => import('./gaia/greenhouses.mjs'),
   arie: () => import('./gaia/airs.mjs'),
@@ -135,15 +161,16 @@ const FIGURES = {
   memoria_lunga: () => import('./thresholds/warning.mjs'),
   famiglia: () => import('./thresholds/family.mjs'),
   // Regulators compared
-  ruolo: () => import('./helm/roll.mjs'),
+  registro: () => import('./helm/roll.mjs'),
   tracciati: () => import('./helm/traces.mjs'),
   fatica: () => import('./helm/effort.mjs'),
   condizioni: () => import('./helm/conditions.mjs'),
   griglia: () => import('./helm/lights.mjs'),
   eta: () => import('./helm/ages.mjs'),
+  partite: () => import('./helm/matches.mjs'),
   pilota: () => import('./helm/harbour.mjs'),
 };
 export const NAMES = Object.keys(FIGURES);
 
 /** The figure with that name: { scene, steps, show }. */
-export const drawn = async name => (await FIGURES[name]()).figure();
+export const drawn = async name => (await FIGURES[name]()).figure(name);

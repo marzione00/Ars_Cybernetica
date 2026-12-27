@@ -6,9 +6,9 @@ Registro, impianto e convenzioni sono nella [guida di stile](stile.md). Qui si t
 
 ```
 ---
-sottotitolo: Cronache dell’Anfitrite · L’ufficio di sanità
+sottotitolo: Cronache di Themis · Il Timo
 apertura: Quando la pompa della terza serra cominciò a versare acqua nelle ore sbagliate, …
-copertina: anfitrite
+copertina: porto
 ---
 ```
 

@@ -1,5 +1,5 @@
 ---
-sottotitolo: Chronicles of the Amphitrite · The frost on the third greenhouse
+sottotitolo: Chronicles of Themis · The frost on Bryum
 apertura: The ice had climbed halfway up the panes. The stove was burning, the stones had ceased to consume its gas, and the thermostat was doing its duty with admirable precision. The greenhouse went on growing colder.
 copertina: brina
 ---
@@ -53,7 +53,7 @@ At fifteen degrees ice is scarce and $b$ is almost nil. The bracket is negative 
 
 ## The ball and the valley {#valle}
 
-The mechanic found it easier to think of a ball on a piece of ground. Its position is the temperature, the slope is the speed with which it changes. The stable climates are valleys.
+The mechanic Alnus found it easier to think of a ball on a piece of ground. Its position is the temperature, the slope is the speed with which it changes. The stable climates are valleys.
 
 ```figura nome=valle
 The ground on which the temperature moves, while the light of the Sun decreases.
@@ -194,7 +194,7 @@ For the glaciations, out of which it was born, the explanation has not held. The
 
 ## Before the leap {#segnale}
 
-The doctor wished to know whether a climate close to the threshold gave any sign of it. The temperature of the greenhouse, before the frost, had shown nothing unusual. The mechanic replied that the temperature does not say much, and that one has to observe how it returns.
+The doctor Silene wished to know whether a climate close to the threshold gave any sign of it. The temperature of the greenhouse, before the frost, had shown nothing unusual. Alnus replied that the temperature does not say much, and that one has to observe how it returns.
 
 ```figura nome=memoria_lunga
 The time in which a disturbance is reduced to about a third, while the light approaches the threshold.
@@ -235,25 +235,37 @@ This slowing down can be measured in a series of observations, since every year 
 Three systems of a different nature. In each of them the way out does not coincide with the way back.
 ```
 
-| Aspect | The cards on board | The greenhouse of the daisies | The Earth and the ice |
+| Aspect | The cards on the island | The greenhouse of the daisies | The Earth and the ice |
 | --- | --- | --- | --- |
-| The two states | Clean ship, invaded ship | Garden, desert | Temperate climate, frost |
+| The two states | Clean island, invaded island | Garden, desert | Temperate climate, frost |
 | The loop that aggravates | Every machine struck strikes others | Fewer flowers, less shade for the flowers | More ice, less heat |
 | The loop that restrains | The work of the crew | The competition between the colours | The heat emitted |
 | What shifts the threshold | The number of men in the crew | The light of the star | The light of the Sun, the gases of the air |
 | The way back | A much larger crew | A much weaker star | Millions of years of volcanoes |
 
-The three columns have in common a mathematical form and little else. The form makes it possible to transfer some predictions, for example that the way back will require more than the way out and that near the threshold the system will slow down. It does not make it possible to transfer the values, nor to conclude that the Earth is ill like a ship. An analogy of this kind suggests what to look for, and leaves the whole of the work of finding it to be done.
+The three columns have in common a mathematical form and little else. The form makes it possible to transfer some predictions, for example that the way back will require more than the way out and that near the threshold the system will slow down. It does not make it possible to transfer the values, nor to conclude that the Earth is ill like an island. An analogy of this kind suggests what to look for, and leaves the whole of the work of finding it to be done.
 
 To the question that runs through this part of the book the chapter adds an element. An Earth that has frozen at least twice was not protected by a regulator worthy of trust. It returned by a way that depends on the volcanoes, which have no relation to life, and which life passed through in some corner that had remained liquid. Whoever maintains that the Earth is homeostatic must understand a word that comprises this as well. Finally one clarification is needed. The thresholds that are discussed today, those of the ice sheets of Greenland and of Antarctica, of the tropical forests and of the currents of the Atlantic, are different from that of Budyko, concern a warming and are much closer. They have the figure in common with it.
 
+## From the island to the Earth {#terra}
+
+The ash of Typhon stayed in the sky for ten days, and the frost of the panes did the rest. On the Earth too volcanoes darken the Sun, and they do so above all with the droplets that form from their sulphur. Those of Pinatubo, in 1991, cooled the planet by about half a degree for a couple of years, and the valley was deep enough to bring it back.
+
+```figura nome=isola_13
+The thirteenth loop of the island, the ash, and what answers to it on the Earth.
+```
+
+The same volcano that cools in a year warms over millions of years, with the gas that the rocks covered by ice no longer consume. Bryum went through the whole story in forty days, and came out of it with a green patch as wide as a hand. From a similar patch, in some sea that had remained open, all animals and all plants descend. That the patch remained is a fact. That it had to remain is not written in any of the equations of this chapter.
+
+Whoever wishes to repeat the story for six billion years can do so on the page *Build a planet*, which opens from the header of the site and brings together the equations of the third part. With volcanoes and rocks, without any inhabitant, the planet remains habitable from beginning to end. When microbes that hasten the wearing of the stones are added it freezes many times, and the habitable time is reduced to less than half. When the volcanoes are doubled the same microbes leave almost no trace.
+
 ## The three doors {#porte}
 
-On the thirty-eighth day the sky cleared. The third greenhouse was white to the ridge, and the sun slid over it without entering. The mechanic had stopped looking at the thermometer and was watching the stove, whose smoke had for ten days found no stones left to consume it. On the thirty-ninth day, towards noon, a slab of ice came away from the pane, and an hour later there was none left. In the evening it was hotter inside the greenhouse than in the kitchens.
+On the thirty-eighth day the sky cleared. Bryum was white to the ridge, and the sun slid over it without entering. Alnus had stopped looking at the thermometer and was watching the stove, whose smoke had for ten days found no stones left to consume it. On the thirty-ninth day, towards noon, a slab of ice came away from the pane, and an hour later there was none left. In the evening it was hotter inside the greenhouse than in the kitchens.
 
-On the fortieth day the doors were opened. In the first greenhouse everything was dead. In the second the daisies were alive, and almost all of them white. In the third the mosses were blackened, except for a green patch as wide as a hand, behind the stove. The clerk took the three registers and asked which he was to carry to the archive. The captain replied that he would carry all three, and that from that day on it would always be done so.
+On the fortieth day the doors were opened. In Hedera everything was dead. In Bellis the daisies were alive, and almost all of them white. In Bryum the mosses were blackened, except for a green patch as wide as a hand, behind the stove. The clerk Cyperus took the three registers and asked which he was to carry to the archive. The steward Ilex replied that he would carry all three, and that from that day on it would always be done so.
 
-Then he returned to his cabin. The ship had crossed the storm at her usual speed, the tanks were at their level, the lamps of the corridors had stopped, the office had discovered two cards. He took the crew list and opened it at the line that had been left blank.
+Then he returned to his room. The engine had turned for forty days at its usual speed, the tanks were at their level, the lamps of the paths had stopped, the Thymus had discovered two cards. He took the register of offices and opened it at the line that had been left blank.
 
 ## Exercises {#esercizi}
 

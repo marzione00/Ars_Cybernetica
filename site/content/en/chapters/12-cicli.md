@@ -1,6 +1,6 @@
 ---
-sottotitolo: Chronicles of the Amphitrite · The third greenhouse
-apertura: In the third greenhouse not a flower grew, and the temperature returned to its own value there like a ship to her course. It took days. The mechanic had never seen so slow a device, nor one that nobody had an interest in building.
+sottotitolo: Chronicles of Themis · Bryum
+apertura: In Bryum, the third greenhouse, not a flower grew, and the temperature returned to its own value there like a ship to her course. It took days. The mechanic Alnus had never seen so slow a device, nor one that nobody had an interest in building.
 copertina: pietre
 ---
 
@@ -14,7 +14,7 @@ There remained a question that he did not ask. Why should the two quantities eve
 
 ## The carbon cycle {#giro}
 
-The third greenhouse of the *Amphitrite* contained what was needed to study it. The stove poured carbon dioxide into the enclosed air. The dark stones of the ballast were basalt, like that of Ebelmen, finely crushed, and the water that dripped from the panes kept them wet. The white crust was limestone.
+The third greenhouse of Themis contained what was needed to study it. The stove poured carbon dioxide into the enclosed air. The dark stones of the ballast were basalt, like that of Ebelmen, finely crushed, and the water that dripped from the panes kept them wet. The white crust was limestone.
 
 ```figura nome=giro
 The journey of the carbon on the Earth. A complete cycle lasts hundreds of millions of years.
@@ -22,7 +22,7 @@ The journey of the carbon on the Earth. A complete cycle lasts hundreds of milli
 
 On the Earth the cycle comprises the volcanoes, the air, the rocks, the rivers and the bottom of the sea. It is linked with another circulation, much more rapid, in which the plants take carbon dioxide from the air and restore it when they die and decompose. That circulation is enormous and almost balanced. Every year there pass between the air and living beings quantities of carbon hundreds of times greater than those of the volcanoes. For a history of millions of years, however, only what enters and leaves the circuit counts, and what enters passes through the volcanoes, what leaves through the rocks.
 
-The quantity of carbon contained in the air and in the sea is equal to about four hundred thousand years of emissions of the volcanoes. Chapter 9 had drawn from this a reason for disquiet. A reservoir that is renewed in so short a time can be exhausted in as much.
+The quantity of carbon contained in the air and in the sea is equal to about four hundred thousand years of emissions of the volcanoes. Chapter 10 had drawn from this a reason for disquiet. A reservoir that is renewed in so short a time can be exhausted in as much.
 
 ## A valve that nobody sets {#valvola}
 
@@ -95,7 +95,7 @@ The thermostat of the rocks offers a solution. On a cold Earth the consumption s
 
 ## The patience of the rocks {#pazienza}
 
-The captain asked the mechanic how much time was needed. In the greenhouse the stones had been reduced to minute fragments and the correction took days. On the Earth the mountains offer the rain a much smaller surface in proportion to the air.
+The steward Ilex asked Alnus how much time was needed. In the greenhouse the stones had been reduced to minute fragments and the correction took days. On the Earth the mountains offer the rain a much smaller surface in proportion to the air.
 
 ```figura nome=lentezza
 The temperature after a sudden doubling of the carbon dioxide, when nothing disturbs it any longer.
@@ -111,7 +111,7 @@ The figure shows an unhappy circumstance. The quickest loops are for the most pa
 
 ## Whom the mosses benefit {#muschi}
 
-On the stones of the greenhouse there grew mosses. The doctor lifted one with a pair of tongs, on the other side of the pane, and showed that the rock beneath it was more worn. Roots, fungi and lichens dissolve the stone with their own acids and keep it moist. They do so to obtain potassium, phosphorus and iron from it. The climate has no part in the matter, and the moss that wears away the rock to feed itself cools the air of all in the same measure, which is negligible.
+On the stones of the greenhouse there grew mosses. The doctor Silene lifted one with a pair of tongs, on the other side of the pane, and showed that the rock beneath it was more worn. Roots, fungi and lichens dissolve the stone with their own acids and keep it moist. They do so to obtain potassium, phosphorus and iron from it. The climate has no part in the matter, and the moss that wears away the rock to feed itself cools the air of all in the same measure, which is negligible.
 
 In 1989 David Schwartzman and Tyler Volk calculated how much the whole of them counted. If today the rocks were worn away ten times faster than on an Earth without life, the latter would be fifteen degrees warmer. With a factor of a hundred the difference would rise to thirty, with a thousand to forty-five. The exact factor is debated, and the estimates range from a few units to several hundred. The formula of the thermostat leads to similar values. With a factor of ten one obtains sixteen degrees, with a hundred thirty-two.
 
@@ -181,7 +181,7 @@ show "temperature" T;
 
 On the cold side the plants strengthen the thermostat. A warming favours them, they consume more rock and the correction is more energetic than the one that the rocks would carry out by themselves. On the warm side the effect is reversed, and a warming that harms them weakens the correction until it turns it into its contrary. With very active volcanoes the Earth may find itself in two states. In one it is green, at twenty-seven degrees. In the other it is almost bare, at forty-three. The figure of the bench marks with an empty circle the point that separates them.
 
-It is the third time that the book meets two stable states and a threshold between them, after the ship overrun by the card and the garden of the daisies. The next chapter will look for them in the climate of the Earth, where one of the two has already been visited.
+It is the third time that the book meets two stable states and a threshold between them, after the island overrun by the card and the garden of the daisies. The next chapter will look for them in the climate of the Earth, where one of the two has already been visited.
 
 ## The clouds of the plankton {#nuvole}
 
@@ -236,7 +236,7 @@ show "microbes that take nitrogen from the air" x;
 
 To take nitrogen from the air costs much energy, and those who do so grow more slowly than the others. When dissolved nitrogen abounds these microbes lose the race. When it is scarce the ordinary plankton slows down, they prevail, and in dying they leave in the water what they have gathered. Multiply the destruction by ten. The proportion changes by a few tenths, and the microbes become ten times more numerous.
 
-It is the mechanism of the daisies. Two species live together only when they grow equally fast, and this fixes the proportion, at a little less than sixteen. The part that is missing is the cost. Chapter 10 had shown that a loop of this type requires a condition, that the common benefit be a by-product of the private benefit. Here the condition is satisfied. Whoever takes nitrogen from the air keeps it for himself as long as he lives, and competition rewards him precisely when the others are short of it.
+It is the mechanism of the daisies. Two species live together only when they grow equally fast, and this fixes the proportion, at a little less than sixteen. The part that is missing is the cost. Chapter 11 had shown that a loop of this type requires a condition, that the common benefit be a by-product of the private benefit. Here the condition is satisfied. Whoever takes nitrogen from the air keeps it for himself as long as he lives, and competition rewards him precisely when the others are short of it.
 
 ## Three loops {#paragone}
 
@@ -252,11 +252,21 @@ The third row answers the question with which the preceding chapter closed. A lo
 
 The Earth thus appears regulated in part and in different ways. Some proportions of the sea are governed by life. The temperature is restrained, over extremely long times, by a chemical reaction that life has made faster without making it more precise. Over the times in which the history of living beings unfolds, which are much shorter, no recognised thermostat protects the climate. Whoever used a single word for the three cases would say something true of one, something doubtful of another and something false of the third.
 
+## From the island to the Earth {#terra}
+
+Bryum is an Earth in miniature, and differs from the original above all in its clock. The stove takes the place of the volcanoes, the stones that of the continents, the white crust that of the limestone that gathers in the seas. The stones of the greenhouse have been crushed, and offer the water an enormous surface compared with the air that they have to clean. What on the Earth requires hundreds of thousands of years is accomplished there in a few days.
+
+```figura nome=isola_12
+The twelfth loop of the island, Bryum, and what answers to it on the Earth.
+```
+
+The miniature clarifies a point on which those who defend Gaia and those who criticise it can agree. The loop of the rocks would work in a greenhouse without mosses, and with the mosses it works at a lower temperature. Life has entered it like a workman who speeds up a machine already in motion. In the loop of nitrogen, on the other hand, it occupies every place, and if it were removed nothing would be left to regulate.
+
 ## The ice on the panes {#ghiaccio}
 
-On the twenty-eighth day the wind went round to the north. A cloud of ash, which had set out from some island, covered the sky, and the sun became a pale disc. In the third greenhouse the temperature began to fall. The mechanic calculated that the stones would slow down and that the stove, in a week, would bring the warmth back to its value. The forecast was correct.
+On the twenty-eighth day the wind went round. The ash of Typhon, which until then had been pushed out to sea, covered the sky, and the sun became a pale disc. In the third greenhouse the temperature began to fall. Alnus calculated that the stones would slow down and that the stove, in a week, would bring the warmth back to its value. The forecast was correct.
 
-On the thirtieth day frost appeared on the panes of the greenhouse. It was a white strip, along the lower edge, and the little light that reached it was sent back towards the sea. The next day the strip was wider. The greenhouse was cooling because it was white, and was becoming whiter because it was cooling. The mechanic did his calculation again and realised that he had forgotten something. The stove needed a week, and the ice needed half of one.
+On the thirtieth day frost appeared on the panes of the greenhouse. It was a white strip, along the lower edge, and the little light that reached it was sent back towards the sea. The next day the strip was wider. The greenhouse was cooling because it was white, and was becoming whiter because it was cooling. Alnus did his calculation again and realised that he had forgotten something. The stove needed a week, and the ice needed half of one.
 
 ## Exercises {#esercizi}
 

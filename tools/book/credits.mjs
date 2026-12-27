@@ -96,8 +96,8 @@ ${[
 ].join('\n')}
     </ul>
     <p>${both(
-      'La nave Anfitrite, il suo equipaggio e i suoi registri sono invenzioni di questo libro. I nomi, le date e le misure delle parti storiche provengono dalle fonti citate.',
-      'The ship Amphitrite, her crew and her registers are inventions of this book. The names, dates and measurements of the historical parts come from the sources cited.',
+      'L’isola di Themis, i suoi abitanti e i suoi registri sono invenzioni di questo libro. I nomi, le date e le misure delle parti storiche provengono dalle fonti citate.',
+      'The island of Themis, its inhabitants and its registers are inventions of this book. The names, dates and measurements of the historical parts come from the sources cited.',
     )}</p>
 ${h2('calcolo')}
     <p>${both(

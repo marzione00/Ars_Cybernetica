@@ -26,9 +26,15 @@ function plane(scene, column, [x0, x1], [y0, y1], names) {
 
 export function figure() {
   const scene = new Sheet(
-    it`Tre grafici affiancati della stessa forma: le macchine colpite secondo l’impegno dei mozzi, la temperatura della serra delle margherite secondo la luce della stella, la temperatura della Terra secondo la luce del Sole; in ciascuno l’andata e il ritorno seguono due vie`,
+    it`Tre grafici affiancati della stessa forma: le macchine colpite secondo l’impegno della squadra, la temperatura della serra delle margherite secondo la luce della stella, la temperatura della Terra secondo la luce del Sole; in ciascuno l’andata e il ritorno seguono due vie`,
   );
-  const cards = plane(scene, 0, [0, CURE * 1.35], [0, ALL], [it`schede a bordo`, it`impegno dei mozzi`]);
+  const cards = plane(
+    scene,
+    0,
+    [0, CURE * 1.35],
+    [0, ALL],
+    [it`schede sull’isola`, it`impegno della squadra`],
+  );
   const many = 60;
   const grid = Array.from({ length: many + 1 }, (_, i) => (CURE * 1.35 * i) / many);
   const high = p => (p >= CURE ? 0 : Math.max(0, ...levels(p)));
@@ -48,7 +54,7 @@ export function figure() {
   );
   const steps = [
     it`Nel capitolo 7 le schede dannose, una volta diffuse, richiedevano per essere eliminate un impegno molto maggiore di quello che le avrebbe tenute lontane.`,
-    it`Nel capitolo 10 i fiori resistevano a una stella più forte di quella sotto la quale sarebbero potuti rinascere.`,
+    it`Nel capitolo 11 i fiori resistevano a una stella più forte di quella sotto la quale sarebbero potuti rinascere.`,
     it`La Terra si comporta allo stesso modo. In tutti e tre i casi un anello che aggrava è compreso fra due che correggono, e la storia decide fra due stati possibili.`,
   ];
   const show = (k, t) =>

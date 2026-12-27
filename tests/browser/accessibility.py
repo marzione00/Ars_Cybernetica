@@ -10,6 +10,10 @@ PLACES = [
     ('crediti.html', None),
     ('en/', None),
     ('en/credits.html', None),
+    ('pianeta.html', '.models button:last-child'),
+    ('en/planet.html', None),
+    ('gioco.html', '.actions button:first-child'),
+    ('en/game.html', '.trials button'),
     *((path + '/', None) for path in CHAPTERS),
     *((f'en/{path}/', None) for path in CHAPTERS),
     ('', '#chapters summary'),
@@ -18,6 +22,9 @@ PLACES = [
     ('lab.html?capitolo=4&esercizio=stagione', '#check'),
     ("lab.html#state x = 1; state y = 0; x' = -y; y' = x; run 9; show x;", None),
 ]
+
+# The pages whose parts are made in the browser say when they are ready, like the chapters.
+WORKING = ('lab.html', 'pianeta.html', 'planet.html', 'gioco.html', 'game.html')
 
 
 def judge(page, where):
@@ -64,7 +71,7 @@ def main():
                     for address, control in PLACES:
                         page.goto(base + address)
                         chapter = address.removeprefix('en/').rstrip('/') in CHAPTERS
-                        if 'lab.html' in address or chapter:
+                        if chapter or any(name in address for name in WORKING):
                             page.wait_for_selector('html[data-ready=true]')
                         if control:
                             page.evaluate('s => document.querySelector(s).click()', control)

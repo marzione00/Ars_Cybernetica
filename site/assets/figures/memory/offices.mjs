@@ -1,9 +1,9 @@
-// The deck of the Amphitrite with its four offices, each with the detectors on trial, on duty and kept as memory, as they
+// The terraces of Themis with its four offices, each with the detectors on trial, on duty and kept as memory, as they
 // stand on a day of service.
 import { it } from '../../common/i18n.mjs';
 import { DUTY, MEMORY, TRIAL } from '../../system/office.mjs';
 import { Scene } from '../engine/scene.mjs';
-import { hull } from '../hull.mjs';
+import { island } from '../island.mjs';
 import { board } from './watch.mjs';
 
 const [SIDE, STEP, COLUMNS, ROWS] = [11, 15, 5, 4];
@@ -17,9 +17,9 @@ const LOOK = { [TRIAL]: ['', 5], [DUTY]: ['teal', 14], [MEMORY]: ['amber', 34] }
 
 export function figure() {
   const scene = new Scene(
-    it`Il ponte dell’Anfitrite con quattro uffici di sanità: in ciascuno alcuni rilevatori sono in prova, altri in servizio, pochi sono conservati come memoria`,
+    it`Themis con quattro uffici di sanità: in ciascuno alcuni rilevatori sono in prova, altri in servizio, pochi sono conservati come memoria`,
   );
-  hull(scene);
+  island(scene);
   const day = board({ places: COLUMNS * ROWS * CORNERS.length, days: 90 }).states.at(-1);
   const seen = {};
   const order = CORNERS.map((corner, office) => ({ corner, office })).sort(

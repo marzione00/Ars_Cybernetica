@@ -196,7 +196,9 @@ export class Scene {
   // ---- Lines
   /** A line through some points: a track, a wire, an axis. reveal(share) draws only its beginning. */
   wire(points, name = 'track') {
-    const path = svg('path', { d: line(this.points(points)), pathLength: 1 });
+    // A line is as long as one, so that a share of it can be drawn; the dashes of a dashed one are in units of the drawing.
+    const whole = name.includes('dashed') ? null : 1;
+    const path = svg('path', { d: line(this.points(points)), pathLength: whole });
     const part = this.add(new Part(this, name, path));
     part.reveal = share => {
       path.setAttribute('stroke-dasharray', `${share} 2`);

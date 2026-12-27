@@ -1,5 +1,17 @@
 # Cronologia
 
+## 0.15.0
+
+27 dicembre 2026. Il libro cambia ambientazione, acquista un capitolo e si avvicina alla teoria di Gaia.
+
+- La vicenda si svolge su Themis, un’isola vulcanica senza governatore, che prende il posto della nave. I personaggi hanno un nome, preso dalle piante. Nomi, luoghi e calendario sono fissati in [La vicenda](vicenda.md).
+- Capitolo 9, «La vita in comune»: Lynn Margulis e la simbiosi, le amebe di Jeon, la soglia fra inquilini miti e aggressivi, gli ipercicli di Eigen e Schuster con i loro parassiti, le onde a spirale di Boerlijst e Hogeweg, il carteggio con Lovelock. I capitoli successivi avanzano di un numero.
+- In ogni capitolo la sezione «Dall’isola alla Terra», con uno spaccato animato dell’isola nel quale si accende un anello per volta. L’intera successione apre la pagina di ingresso.
+- «Costruisci un pianeta»: sei miliardi di anni di un pianeta scelto dal lettore, con le equazioni della terza parte.
+- «Coabitanti»: un gioco originale nel quale quattro specie si contendono gli esagoni di un’isola e ne condividono l’aria. Il capitolo 14 discute milleduecento partite giocate senza lettore.
+- Sullo sfondo cresce un micelio, rado nella prima parte e fitto nella terza.
+- Corrette le linee tratteggiate delle figure, che apparivano continue, e un indirizzo lungo che allargava la pagina del capitolo 1 sui telefoni.
+
 ## 0.14.0
 
 27 dicembre 2026. Rilettura integrale del libro nelle due lingue, in vista della versione 1.0.0.

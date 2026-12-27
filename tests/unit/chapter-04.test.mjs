@@ -17,7 +17,7 @@ test('il repertorio di Darwin I', () => {
   assert.ok(means('darwin', { m: 26 })[0].mean > 0.92);
   says('41,8%', '42,9%', '36,8 e il 49,3%', '93%');
 });
-test('la selezione sull’Anfitrite', () => {
+test('la selezione a Themis', () => {
   assert.deepEqual(shown('selezione'), [0.979, 0, 1218]);
   const { mean, least, most } = means('selezione')[2];
   assert.deepEqual([Math.round(mean), least, most], [1299, 1186, 1417]);

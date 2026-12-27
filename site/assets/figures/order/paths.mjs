@@ -1,18 +1,18 @@
-// The corridors of the Amphitrite at night: a hundred lamps, most of them still, a few that go on changing.
+// The paths of the wood at night: a hundred lamps, most of them still, a few that go on changing.
 import { it } from '../../common/i18n.mjs';
 import { generator } from '../../system/random.mjs';
 import { network } from '../../system/lamps.mjs';
 import { Scene } from '../engine/scene.mjs';
-import { hull } from '../hull.mjs';
+import { island } from '../island.mjs';
 import { freezing } from './model.mjs';
 
 const [COLUMNS, ROWS] = [12, 4];
 
 export function figure() {
   const scene = new Scene(
-    it`Il ponte dell’Anfitrite di notte, con file di lampade nei corridoi: alcune accese, altre spente, e fra loro pochi collegamenti che mostrano quali lampade un mozzo osserva`,
+    it`Themis di notte, con le lampade lungo i sentieri: alcune accese, altre spente, e fra loro pochi collegamenti che mostrano quali lampade un apprendista osserva`,
   );
-  hull(scene);
+  island(scene);
   const n = COLUMNS * ROWS;
   const { watched } = network({ n, K: 2, lit: 0.5 }, generator(5));
   const when = freezing(network({ n, K: 2, lit: 0.5 }, generator(5)));

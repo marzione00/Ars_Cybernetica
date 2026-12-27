@@ -36,9 +36,9 @@ export function figure() {
   scene.text(at([6.6, 0.62]), it`disordine`, '');
   const mark = scene.ring([0, 0], 9, 'amber lit');
   const steps = [
-    it`Due lampade osservate e regole senza preferenze. I corridoi si trovano proprio sul confine.`,
+    it`Due lampade osservate e regole senza preferenze. I sentieri si trovano proprio sul confine.`,
     it`Con quattro lampade osservate le figure diventano irregolari e lunghissime.`,
-    it`Se i mozzi preferiscono una delle due risposte, tre volte su quattro, il disordine si attenua senza scomparire.`,
+    it`Se gli apprendisti preferiscono una delle due risposte, tre volte su quattro, il disordine si attenua senza scomparire.`,
     it`Con nove volte su dieci le lampade ritornano ordinate. Il confine per quattro si trova all’${percent(border(4))}.`,
     it`Con otto lampade osservate la stessa preferenza non basta più. Il confine è salito al ${percent(border(8))}.`,
   ];

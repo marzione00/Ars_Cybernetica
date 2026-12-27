@@ -20,7 +20,7 @@ Un nome si dichiara prima di usarlo e una volta sola. Un parametro con estremi e
 
 **Reti.** `grid`, `web` e `hubs` costruiscono una rete di macchine, `rewire`, `protect` e `protecthubs` la modificano. `outbreak` e `alarm` vi fanno correre una scheda e ne danno il corso, che `struck`, `peak` e `lasts` misurano. Una rete ha da 4 a 2.000 macchine.
 
-**Uffici.** `office` descrive un ufficio di rilevatori, `patience` ne alza la soglia di allarme, `memory` vi riserva dei posti. `traffic` descrive le schede della nave che gli passano davanti, `renew` ne sostituisce una parte ogni giorno, `visits` vi aggiunge schede estranee, e si può ripetere. `serve` li mette insieme e dà il servizio, che `trial`, `kept`, `mistakes`, `found` ed `ever` misurano. Un ufficio ha fino a 1.000 rilevatori, un servizio fino a 2.000 giorni.
+**Uffici.** `office` descrive un ufficio di rilevatori, `patience` ne alza la soglia di allarme, `memory` vi riserva dei posti. `traffic` descrive le schede dell’isola che gli passano davanti, `renew` ne sostituisce una parte ogni giorno, `visits` vi aggiunge schede estranee, e si può ripetere. `serve` li mette insieme e dà il servizio, che `trial`, `kept`, `mistakes`, `found` ed `ever` misurano. Un ufficio ha fino a 1.000 rilevatori, un servizio fino a 2.000 giorni.
 
 **Versioni di una scheda.** `versions(M, r)` scrive una scheda finché ogni altra versione sarebbe riconosciuta da una delle precedenti; `M` è una sola stringa, che segna con 1 le posizioni che possono cambiare, sedici al massimo.
 

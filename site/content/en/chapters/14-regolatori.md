@@ -1,7 +1,7 @@
 ---
-sottotitolo: Chronicles of the Amphitrite · The line left blank
-apertura: The captain opened the crew list at the line of the helmsman, dipped his pen and realised that he did not know what to write. During the voyage he had found many things that governed themselves, and none of them was the one he was looking for.
-copertina: ruolo
+sottotitolo: Chronicles of Themis · The line left blank
+apertura: The steward Ilex opened the register of offices at the line of the governor, dipped his pen and realised that he did not know what to write. In a year he had found many things that governed themselves, and none of them was the one he was looking for.
+copertina: registro
 ---
 
 ## A letter from Ternate {#ternate}
@@ -10,15 +10,15 @@ In February 1858 Alfred Russel Wallace was at Ternate, a small volcanic island o
 
 The essay was read in London on the first of July, together with some pages by Darwin. It is the first text in which natural selection is presented to the public, and it contains a comparison between a machine built by an engineer and a process that has had no builder. The comparison is a happy one. It also has a defect, which is the concern of this chapter. Two things that behave in the same way may exist for different reasons, and the reasons decide what will happen when conditions change.
 
-The twelve preceding chapters have examined regulators of every kind, one at a time. They can now be set out on the same table.
+The thirteen preceding chapters have examined regulators of every kind, one at a time. They can now be set out on the same table.
 
 ## Three names for one line {#riga}
 
-The captain sent for the mechanic, the doctor and the clerk, and showed them the line. Within two days the coast would appear, and with it the last port of the voyage. At the earlier ports of call the ship had stayed at anchor outside, and nobody had asked questions. This time the crew list would be handed to the pilot, and an empty line would have called for an explanation.
+The steward Ilex sent for the mechanic Alnus, the doctor Silene and the clerk Cyperus, and showed them the line. Within two days the ship of the inspector would arrive, to collect the registers of the islands of the archipelago. As long as the register had stayed in the archive nobody had asked questions. This time it would be read, and an empty line would have called for an explanation.
 
-The mechanic proposed to write there the name of the shipyard. The speed had stayed at sixteen knots because someone had calculated the weight of two balls, and whoever designs a machine governs it even from afar. The doctor objected that no shipyard had foreseen the cards of the ports. The office discovered them because it possessed four hundred detectors taken at random, and because the useful ones were kept. She proposed to write that the ship was governed by her own trials. The clerk recalled the lamps. Nobody had designed them and nobody had tried them, and in four days they had stopped.
+Alnus proposed to write there the name of the workshop that had built the engine. The speed had stayed at sixteen turns because someone had calculated the weight of two balls, and whoever designs a machine governs it even from afar. Silene objected that no workshop had foreseen the cards of the boats. The Thymus discovered them because it possessed four hundred detectors taken at random, and because the useful ones were kept. She proposed to write that the island was governed by its own trials. Cyperus recalled the lamps. Nobody had designed them and nobody had tried them, and in four days they had stopped.
 
-The captain observed that each of them was right about a part of the ship. He asked how one could know, in front of something that governs itself, to which of the three cases it belonged.
+Ilex observed that each of them was right about a part of the island. He asked how one could know, in front of something that governs itself, to which of the three cases it belonged.
 
 ## Three identical lines {#tracciati}
 
@@ -71,7 +71,7 @@ The attempts needed to obtain a stable apparatus, according to the number of uni
 
 The first is to try at random, and its cost grows faster and faster. The second is to try at random *starting from what has worked best*. Up to eight units the advantage does not exist, and copies even cost more. With eleven units the ratio is nineteen to one in favour of the copies, and with twelve it exceeds eighty. It is the difference between selection and luck, and to see it the problem must be difficult enough. The third possibility requires no search. If each unit is connected to few others stability is the ordinary case, and it is enough not to go out of one’s way to avoid it.
 
-These are the three origins that were being discussed on board. Design spends knowledge. Selection spends attempts, and spends few of them because it keeps the result of the earlier ones. Spontaneous order spends nothing, and nothing precise can be asked of it either.
+These are the three origins that were being discussed on the island. Design spends knowledge. Selection spends attempts, and spends few of them because it keeps the result of the earlier ones. Spontaneous order spends nothing, and nothing precise can be asked of it either.
 
 ## The three conditions {#condizioni}
 
@@ -108,7 +108,7 @@ show "suitable detectors, in per cent" 100 * x;
 
 In the program each of the three sliders can be brought to zero. Without variety a suitable detector would never appear. Without any effect of the encounter the share remains tiny. Without copies the share rises to about five per cent and stops, although the suitable detectors live five times longer than the others.
 
-The last case deserves attention, because it is that of chapter 9. What lasts longer becomes more frequent, and when it disappears it takes with it what made it lasting. The next one begins again from the start. Duration selects, and does not accumulate.
+The last case deserves attention, because it is that of chapter 10. What lasts longer becomes more frequent, and when it disappears it takes with it what made it lasting. The next one begins again from the start. Duration selects, and does not accumulate.
 
 ```calcolo titolo="The ceiling of those who leave no copies"
 In the figure a detector with $k$ correct positions lives on average for a time proportional to $2^{k/2}$. When the vacant places go to detectors taken at random, the share of those with $k$ correct positions is proportional to the frequency with which they arrive multiplied by the length of their life,
@@ -134,7 +134,7 @@ What would happen if all three conditions were satisfied has been known since 19
 
 ## What nobody has sought {#ordine}
 
-The third origin is the hardest to see, because it leaves neither a drawing nor a genealogy. The lamps of chapter 3 stopped because of a property of networks with few connections. The cells of the pan were born of a flow of heat, and disappeared when the cook put out the fire. No interest contributes to the thermostat of the rocks in chapter 11. Calcium dissolves faster when it is warm, and the climate is held back as a result.
+The third origin is the hardest to see, because it leaves neither a drawing nor a genealogy. The lamps of chapter 3 stopped because of a property of networks with few connections. The cells of the pan were born of a flow of heat, and disappeared when the cook Laurus put out the fire. No interest contributes to the thermostat of the rocks in chapter 12. Calcium dissolves faster when it is warm, and the climate is held back as a result.
 
 Stuart Kauffman has long maintained that order of this type is the raw material of selection, which works better on systems that are already ordered to begin with. Nicolis and Prigogine add an observation that closely concerns our subject. They describe complexity as a balance between what innovates and what holds back, and place on its two sides two ways of losing it. On one side there is a system in which each element acts on its own account. On the other there is a uniform state, which crushes every fluctuation, and which they compare to a fossil. They call it, in quotation marks, homeostatic.
 
@@ -157,7 +157,7 @@ One can thus answer the question of the title of this part. The Earth is governe
 
 ## What we ought to see {#eta}
 
-A single planet does not allow luck to be told from stability. Chapter 9 showed it by beginning again a hundred times the history of each planet, and no astronomer can do that. If many planets of different ages could be observed, however, a measurement would be possible.
+A single planet does not allow luck to be told from stability. Chapter 10 showed it by beginning again a hundred times the history of each planet, and no astronomer can do that. If many planets of different ages could be observed, however, a measurement would be possible.
 
 ```figura nome=eta
 The part of the planets still habitable that is lost in three hundred million years, according to age. A hundred thousand planets calculated for each hypothesis.
@@ -184,7 +184,7 @@ The values of the program are those of the second population. A hundred planets 
 
 ## The pilot {#pilota}
 
-The coast appeared two days after the opening of the greenhouses. The harbour pilot came on board from a boat, asked for the crew list and enquired who was at the helm. The captain told him the truth. The pilot reflected and answered that the thing was unusual, and that up to that point it did not seem to him worrying. The open sea forgives. The entrance of the harbour was forty metres wide, between two reefs, and no device on board had ever met it. He had two tugs made fast.
+The ship of the inspector appeared two days after the opening of the greenhouses. Posidonia, the harbour pilot, went out to meet it in a boat, and Ilex accompanied her with the register under his arm. The inspector leafed through it, came to the empty line and asked who governed the island. Ilex told him the truth. The inspector reflected and answered that the thing was unusual, and that up to that point it did not seem to him worrying. Posidonia was looking ahead. The open sea forgives. The entrance of the harbour was forty metres wide, between two reefs, and none of the devices of Themis could have passed through it by itself. She had two tugs made fast.
 
 ```figura nome=pilota
 The angle of the ship from the route, for three ways of giving orders to the tugs.
@@ -216,7 +216,7 @@ show "angle at the entrance, in degrees" p;
 show "turning, in degrees a minute" r;
 ```
 
-A pilot who looks only at the angle makes the ship oscillate more and more. He is the regulator of chapter 1 with an excessive delay. The harbour pilot asked two questions, how much the ship weighed and how much coal was left to her, and then gave orders that seemed wrong, making the tugs pull the opposite way while the bow was still far from the route.
+A pilot who looks only at the angle makes the ship oscillate more and more. He is the regulator of chapter 1 with an excessive delay. Posidonia asked two questions, how much the ship weighed and how much coal was left to her, and then gave orders that seemed wrong, making the tugs pull the opposite way while the bow was still far from the route.
 
 ```calcolo titolo="Why eight minutes"
 Let $p$ be the angle, $r$ the turning and $f$ the pull. The ship obeys according to $r' = (f - r)/M$. The pilot considers the foreseen angle $q = p + a r$, which changes with speed
@@ -230,15 +230,39 @@ In 1970 Roger Conant and W. Ross Ashby, the inventor of the homeostat, proved a 
 
 This circumstance has a consequence that the reader will already have drawn. Human beings are today modifying the climate much faster than the rocks can correct it, and none of the fast loops that we know was selected to do so in their place. The Earth has overcome worse. It did so with other inhabitants, and over times in which a civilisation finds no shelter. Whoever trusts that the planet will govern itself mistakes the duration of life for his own. The entrance of the harbour is narrow, and for that stretch someone is needed who knows the ship.
 
+## Four egoists on an island {#coabitanti}
+
+The reasoning of the daisies can be put to the test in a match. On the page *Cohabitants*, which opens from the header of the site, four species contend for the hexagons of an island. Each consumes one gas and emits another, and the temperature depends on all of them. The star grows at every turn, and the volcano emits gas or ash without warning. If the climate leaves its limits nobody wins. The reader can govern one species, or let all four be governed by calculation and choose each time what benefits them in the next turn.
+
+```figura nome=partite
+The share of islands still habitable at the end, in two hundred matches for each case.
+```
+
+Four selfish species preserve the island in little more than four cases out of ten. The number conceals two different situations, which can be told apart by observing their tastes. When each is better off in the climate opposite to the one that it produces the islands saved are three out of four. When each thrives in the climate that it produces one out of four is left. The species are equally selfish in the two cases. In the first the excess of each returns to its own harm and slows it down, as happens to the daisies. Regulation can therefore arise among players who think only of themselves, provided that the direction of the effects is favourable, and nothing obliges the direction to be so.
+
+A species can instead take account of the common temperature, and give up some places. If only Anhela does so, which by breathing warms the air, the islands saved become ninety-five out of a hundred. Anhela collects 78 points on average, and each of the others more than 90. Whoever shows restraint makes the race possible and comes last in it. Darwin would have recognised the difficulty. A prudent variety succumbs within its own island, and could spread only if islands had daughters. This is one of the reasons why living beings should not be expected to restrain themselves for the good of the planet. A species that did so after calculating the consequences would be a novelty.
+
+## From the island to the Earth {#terra}
+
+The map of Themis is complete. Fourteen loops, met one in each chapter, keep the island at work. Some were designed, others searched at random, others arranged themselves, one is an old enemy that has become indispensable. They touch one another at many points, because the water of the engine feeds the greenhouses and the volcano that heats the boiler darkens the Sun. Nobody has tuned them to one another.
+
+```figura nome=isola_14
+The fourteenth loop of the island, the whole island, and what answers to it on the Earth.
+```
+
+Lovelock saw a similar map in the Earth, and called it by a single name. It was a fruitful intuition, from which there was born a way of studying the air, the rocks and living beings together that nobody disputes today. The name also suggested a unity that the loops do not show. Margulis preferred to speak of many ecosystems that form a very large one, and the calculations of this book prove her right.
+
+In 2018 Tim Lenton and the philosopher Bruno Latour added a last observation. Until yesterday the loops closed without anybody knowing it. Now one species knows them, alters some of them and could build new ones. They called Gaia 2.0 an Earth in which a part of the regulation were conscious. It would be the first time that the line of the governor is filled in, and the chapter suggests reflecting, before taking up the pen, on how narrow the entrance of the harbour is.
+
 ## The line {#fine}
 
-The ship was moored at four in the afternoon. The nine hundred passengers went ashore knowing nothing of the cards, of the frost and of the helm, and some complained of the vegetables. The pilot returned the crew list, and asked whether the line was to stay as it was.
+The ship was moored at four in the afternoon. The nine hundred inhabitants had come down to the harbour for the mail, and knew nothing of the cards, of the frost and of the line. Some complained of the vegetables. The inspector returned the register of offices, and asked whether the line was to stay as it was.
 
-The captain had prepared his answer during the night. He wrote two words, which the pilot read aloud with some hesitation, *sine gubernatore*. In the column for remarks he added a reference to the registers, one for the machine, one for the tanks, one for the lamps, four for the offices and three for the greenhouses. Below it he noted that the last two kilometres had been covered with a pilot.
+Ilex had prepared his answer during the night. He wrote two words, which the inspector read aloud with some hesitation, *sine gubernatore*. In the column for remarks he added a reference to the other registers, one for the engine, one for the tanks, one for the lamps, four for the offices, one for the pond and three for the greenhouses. Below it he noted that over the last two kilometres the ship had had a pilot.
 
-The clerk blotted the ink and pointed something out. The registers of the whole voyage proved that the ship had arrived. None of the ships that had not arrived had ever handed in theirs.
+Cyperus blotted the ink and pointed something out. The registers of the whole year proved that Themis was still inhabited. From the islands of the archipelago that had been left deserted nobody had ever brought one.
 
-The captain asked him to write that down as well.
+Ilex asked him to write that down as well.
 
 ## Exercises {#esercizi}
 
@@ -401,3 +425,4 @@ show "angle at the entrance, in degrees" p;
 - G. Nicolis, I. Prigogine, *Exploring Complexity. An Introduction*, W. H. Freeman, New York 1989, chapter 4.
 - T. M. Lenton and others, *Selection for Gaia across Multiple Scales*, “Trends in Ecology & Evolution” 33 (2018), pp. 633-645.
 - T. Tyrrell, *Chance Played a Role in Determining Whether Earth Stayed Habitable*, “Communications Earth & Environment” 1 (2020), 61.
+- T. M. Lenton, B. Latour, *Gaia 2.0*, “Science” 361 (2018), pp. 1066-1068.

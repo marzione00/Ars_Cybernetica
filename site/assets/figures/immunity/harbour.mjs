@@ -1,14 +1,14 @@
-// The Amphitrite: the greenhouses, the health office at the landing stage, the cards that come on board.
+// The harbour of Themis: the greenhouses, the health office, the cards that the boats bring, the empty house.
 import { it } from '../../common/i18n.mjs';
 import { Scene } from '../engine/scene.mjs';
 import { circle } from '../engine/space.mjs';
-import { hull } from '../hull.mjs';
+import { island } from '../island.mjs';
 
 export function figure() {
   const scene = new Scene(
-    it`Il ponte dell’Anfitrite, con le serre, la torre del timone vuota e l’ufficio di sanità al quale arrivano le schede`,
+    it`Il porto di Themis, con le serre, la casa vuota del governatore e l’ufficio di sanità al quale arrivano le schede`,
   );
-  hull(scene);
+  island(scene);
   // Three greenhouses.
   for (const x of [84, 170, 256]) {
     scene.disc([x, 52, 0], 34, 6, 'blue');
@@ -23,23 +23,25 @@ export function figure() {
     ])
       scene.ball([x + dx, 52 + dy, 13], 4, 'teal');
   }
-  // The tower, with an empty ring where the wheel should be.
-  scene.box([350, 28, 0], [52, 52, 48], '');
-  scene.box([344, 22, 48], [64, 64, 5], '');
-  scene.wire(circle([376, 54, 80], 20, { across: 'yz' }), 'curve amber dashed');
+  // The house of the governor: a roof, and a door that is only an outline.
+  scene.box([350, 28, 0], [56, 52, 34], '');
+  scene.box([344, 22, 34], [68, 64, 5], '');
+  scene.box([356, 34, 39], [44, 40, 8], '');
   scene.wire(
     [
-      [376, 54, 53],
-      [376, 54, 60],
+      [368, 80, 0],
+      [368, 80, 26],
+      [388, 80, 26],
+      [388, 80, 0],
     ],
-    'curve',
+    'curve amber dashed',
   );
   // The office and the cards.
   scene.box([300, 104, 0], [58, 40, 30], 'amber');
   scene.box([296, 100, 30], [66, 48, 4], 'amber');
   for (let i = 0; i < 5; i++) scene.box([96 + i * 38, 118, 0], [5, 26, 30], i === 2 ? 'red' : 'blue');
   scene.plate([170, 52, 40], [-120, -62], it`serre`, 'blue');
-  scene.plate([376, 54, 100], [30, -26], it`il timone mancante`, 'amber');
+  scene.plate([388, 80, 20], [70, -50], it`casa vuota`, 'amber');
   scene.plate([329, 124, 34], [60, 92], it`ufficio di sanità`, 'amber');
   return { scene };
 }

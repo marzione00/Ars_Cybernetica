@@ -2,8 +2,8 @@
 import { EN, both } from '../../site/assets/common/i18n.mjs';
 import { CHAPTERS, PARTS } from '../../site/assets/book/chapters.mjs';
 import { drawn } from '../../site/assets/figures/index.mjs';
-import { manuscript } from './chapter.mjs';
-import { NAME, SUBTITLE, escape, labLink, page, place } from './frame.mjs';
+import { drawing, manuscript } from './chapter.mjs';
+import { NAME, SUBTITLE, escape, gameLink, labLink, page, place, planetLink } from './frame.mjs';
 
 const ROMAN = ['I', 'II', 'III', 'IV'];
 export async function homePage() {
@@ -27,6 +27,13 @@ export async function homePage() {
           </div>${ready ? `\n          <div class="cover">${covers.get(number)}</div>` : ''}
         </li>`;
   };
+  const tool = (href, symbol, name, about) => `    <section class="machine-path">
+      ${stand(symbol, 70)}
+      <div>
+        <h2><a href="${href}">${name}</a></h2>
+        <p>${about}</p>
+      </div>
+    </section>`;
   const main = `  <main class="page" id="testo">
     <div class="opening">
       <div>
@@ -36,12 +43,23 @@ export async function homePage() {
         <p class="tools"><a class="button primary" href="${where.home}${CHAPTERS[0].path}/">${both('Comincia dal capitolo 1', 'Begin with chapter 1')}</a> <a class="button" href="${labLink(where)}">${both('Apri l’officina', 'Open the workshop')}</a></p>
       </div>
       <p class="lead">${both(
-        'Un libro online sui sistemi che si regolano, con un’officina per costruirli. La prima parte tratta delle macchine che correggono un errore, la seconda dei sistemi immunitari e dei virus informatici, la terza della biosfera e della teoria di Gaia. Il filo che le unisce è una domanda antica, chi governi quando il posto del timoniere è vuoto. I calcoli si svolgono nel browser, senza registrazione né installazioni.',
-        'An online book about systems that regulate themselves, with a workshop to build them. The first part deals with machines that correct an error, the second with immune systems and computer viruses, the third with the biosphere and Gaia theory. The thread that joins them is an ancient question, who governs when the helmsman’s place is empty. The calculations take place in the browser, with no registration and nothing to install.',
+        'Un libro online sui sistemi che si regolano, con un’officina per costruirli. La prima parte tratta delle macchine che correggono un errore, la seconda dei sistemi immunitari e dei virus informatici, la terza della biosfera e della teoria di Gaia. Il filo che le unisce è una domanda antica, chi governi quando il posto del governatore è vuoto. La accompagna la vicenda di Themis, un’isola vulcanica nella quale quel posto non è mai stato occupato. I calcoli si svolgono nel browser, senza registrazione né installazioni.',
+        'An online book about systems that regulate themselves, with a workshop to build them. The first part deals with machines that correct an error, the second with immune systems and computer viruses, the third with the biosphere and Gaia theory. The thread that joins them is an ancient question, who governs when the governor’s place is empty. It is accompanied by the story of Themis, a volcanic island where that place has never been filled. The calculations take place in the browser, with no registration and nothing to install.',
       )}</p>
     </div>
-${EN ? '' : '    <p id="english" class="again" lang="en" hidden><a class="button" href="en/" hreflang="en">This site is also available in English</a></p>\n'}${PARTS.map(
-    ({ name, about }, i) => `    <section class="part">
+${EN ? '' : '    <p id="english" class="again" lang="en" hidden><a class="button" href="en/" hreflang="en">This site is also available in English</a></p>\n'}    <section class="isle" aria-label="${both('L’isola di Themis', 'The island of Themis')}">
+      <h2>${both('Quattordici anelli, nessun governatore', 'Fourteen loops, no governor')}</h2>
+      <p>${both(
+        'Ogni capitolo aggiunge un anello all’isola, e mostra che cosa vi corrisponde sulla Terra.',
+        'Every chapter adds a loop to the island, and shows what answers to it on the Earth.',
+      )}</p>
+      <figure class="figure" id="isle" data-figure="isola">
+        <div class="stage" tabindex="0">${await drawing('isola')}</div>
+        <figcaption>${both('Lo spaccato di Themis, dal porto al Tifone.', 'The section of Themis, from the harbour to Typhon.')}</figcaption>
+      </figure>
+    </section>
+${PARTS.map(
+  ({ name, about }, i) => `    <section class="part">
       <h2><span>${both('Parte', 'Part')} ${ROMAN[i]}</span> ${escape(name)}</h2>
       <p>${escape(about)}</p>
       <ol class="choices">
@@ -50,7 +68,7 @@ ${CHAPTERS.filter(({ part }) => part === i)
   .join('\n')}
       </ol>
     </section>`,
-  ).join('\n')}
+).join('\n')}
     <section class="machine-path">
       ${stand('omeostato', 70)}
       <div>
@@ -61,6 +79,8 @@ ${CHAPTERS.filter(({ part }) => part === i)
         )}</p>
       </div>
     </section>
+${tool(planetLink(where), 'pianeta', both('Costruisci un pianeta', 'Build a planet'), both('Vulcani, rocce, ghiaccio, microbi e margherite. Per quanto tempo un pianeta resta abitabile dipende da chi vi si trova, e da quando.', 'Volcanoes, rocks, ice, microbes and daisies. For how long a planet remains habitable depends on who is found there, and when.'))}
+${tool(gameLink(where), 'coabitanti', both('Coabitanti', 'Cohabitants'), both('Un gioco sugli esagoni di Themis. Quattro specie si contendono il terreno e respirano la stessa aria. Se il clima si guasta perdono tutte.', 'A game on the hexagons of Themis. Four species contend for the ground and breathe the same air. If the climate is ruined they all lose.'))}
   </main>`;
   return [
     where.file,
@@ -73,6 +93,7 @@ ${CHAPTERS.filter(({ part }) => part === i)
       ),
       styles: ['home/home', 'figures/figures'],
       script: 'home/home',
+      figures: ['isola'],
       current: 'home',
       main,
     }),

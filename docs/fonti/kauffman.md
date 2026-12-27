@@ -30,10 +30,10 @@ Priorità: **A** fonte portante, **B** sostegno a una lezione, **C** approfondim
 | 3 | 69-120 | Flusso di popolazioni sui paesaggi, soglia d'errore, ricombinazione | 5, 8 | B |
 | 4 | 121-172 | Maturazione della risposta immunitaria, spazio delle forme, repertorio anticorpale | 4, 6 | A |
 | 5 | 173-235 | Attrattori, reti booleane, Ashby, margine del caos | 2, 3 | A |
-| 6 | 237-281 | Coevoluzione, Regina Rossa, valanghe di estinzioni, Tierra | 8, 12, 13 | A |
+| 6 | 237-281 | Coevoluzione, Regina Rossa, valanghe di estinzioni, Tierra | 8, 13, 14 | A |
 | 7 | 287-341 | Origine della vita, insiemi autocatalitici | 3, 9 | B |
-| 8 | 343-356 | Metabolismo connesso come percolazione | 11 | C |
-| 9 | 357-367 | Ipercicli e codice | nessuno | C |
+| 8 | 343-356 | Metabolismo connesso come percolazione | 12 | C |
+| 9 | 357-367 | Ipercicli e codice | 9 | B |
 | 10 | 369-404 | Stringhe che agiscono su stringhe, grammatiche casuali, decidibilità | 5, 8 | B |
 | 11 | 411-440 | Architettura delle reti geniche | 3 | C |
 | 12 | 441-522 | Tipi cellulari come attrattori, stabilità omeostatica | 3 | B |
@@ -46,7 +46,7 @@ Priorità: **A** fonte portante, **B** sostegno a una lezione, **C** approfondim
 |---|---|---|
 | 209-211 | L'omeostato di Ashby è letto come cammino adattativo nello spazio dei parametri; i «muri di costanza» di Ashby anticipano le componenti congelate | Cerniera fra i moduli 2 e 3 |
 | 193, tab. 5.1 | Stabilità omeostatica alta per K = 2, bassa per connettività elevate | Figura principale del modulo 3 |
-| 298 | L'omeostasi come proprietà attesa dei sistemi in cui ogni variabile dipende da poche altre | Tesi del modulo 3, da riprendere nel 13 |
+| 298 | L'omeostasi come proprietà attesa dei sistemi in cui ogni variabile dipende da poche altre | Tesi del modulo 3, da riprendere nel 14 |
 | 123-142 | Selezione clonale e ipermutazione descritte con il modello NK; limiti dichiarati alle pp. 141-142 | Modulo 6 |
 | 146 | Spazio delle forme di Perelson e Oster: quanti anticorpi occorrono per coprirlo | Moduli 4 e 6; coincide con il par. 5.5 di *Bio-Inspired AI* |
 | 171-172 | Repertorio umano dell'ordine di 10^8 anticorpi | Modulo 4 |
@@ -105,7 +105,7 @@ Condizione da verificare (p. 279): la coevoluzione riesce quando l'accoppiamento
 | Paesaggio NK con anticorpo in salita | 6 | La mutazione somatica raggiunge un ottimo locale e vi si ferma |
 | Paesaggi accoppiati | 8 | Ogni mossa dell'ospite deforma il rilievo del parassita |
 | Memoria di Tierra | 5, 8 | Programmi astratti che occupano, copiano e perdono spazio |
-| Valanghe di estinzioni | 12 | Frequenza degli eventi in funzione della loro ampiezza |
+| Valanghe di estinzioni | 13 | Frequenza degli eventi in funzione della loro ampiezza |
 
 Le figure vanno calcolate dai modelli. La mappa non prevede la riproduzione di illustrazioni del volume, che è protetto da diritti riservati.
 

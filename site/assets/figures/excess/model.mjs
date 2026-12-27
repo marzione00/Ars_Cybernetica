@@ -1,4 +1,4 @@
-// The two models of the chapter on the harm done by a defence, in the units of the ship: machines and days.
+// The two models of the chapter on the harm done by a defence, in the units of the island: machines and days.
 //
 //   cards that spread    x' = GROWTH x (1 − x / ALL) − p x / (HALF + x)
 //   alarms that spread   y' = s + CHECKS y² / (PAIR² + y²) − y / T

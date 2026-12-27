@@ -1,6 +1,6 @@
 ---
-sottotitolo: Cronache dell’Anfitrite · Le serre sigillate
-apertura: Secondo i registri della nave le serre erano state sigillate undici volte prima di allora, e undici volte si erano governate da sé. Il comandante ne fu rassicurato, finché non domandò dove si trovassero i registri delle altre volte.
+sottotitolo: Cronache di Themis · Le serre sigillate
+apertura: Secondo i registri dell’isola le serre erano state sigillate undici volte prima di allora, e undici volte si erano governate da sé. Il provveditore Ilex ne fu rassicurato, finché non domandò dove si trovassero i registri delle altre volte.
 copertina: serre
 ---
 
@@ -85,9 +85,9 @@ Il terzo indizio è vero in un senso e falso in un altro. Le rocce mostrano che 
 
 ## Il registro delle serre {#registro}
 
-Sull’*Anfitrite* le tre serre erano state sigillate da due giorni, e la nave rullava. Il comandante aveva chiesto allo scrivano di cercare nell’archivio che cosa fosse accaduto nelle tempeste precedenti. Lo scrivano trovò undici registri. In ciascuno, alla riapertura, l’aria era respirabile, la temperatura moderata e le piante in buona salute. Undici volte su undici le serre si erano governate da sé. Il comandante dichiarò che la cosa era dimostrata.
+Su Themis le tre serre erano state sigillate da due giorni, e la terra tremava appena. Ilex aveva chiesto allo scrivano Cyperus di cercare nell’archivio che cosa fosse accaduto nei risvegli precedenti del vulcano. Cyperus trovò undici registri. In ciascuno, alla riapertura, l’aria era respirabile, la temperatura moderata e le piante in buona salute. Undici volte su undici le serre si erano governate da sé. Ilex dichiarò che la cosa era dimostrata.
 
-La dottoressa domandò dove fossero conservati i registri durante una tempesta. Lo scrivano rispose che ogni registro restava nella propria serra, appeso accanto alla porta, perché vi si annotassero le condizioni prima della chiusura. Alla riapertura veniva portato in archivio. Ella domandò allora che cosa si facesse di una serra nella quale tutto fosse morto. Lo scrivano consultò il regolamento. In quel caso, per evitare il contagio, il contenuto della serra andava gettato in mare. L’elenco comprendeva il terreno, le piante, gli attrezzi e le carte.
+La dottoressa Silene domandò dove fossero conservati i registri durante la chiusura. Cyperus rispose che ogni registro restava nella propria serra, appeso accanto alla porta, perché vi si annotassero le condizioni fino all’ultimo momento. Alla riapertura veniva portato in archivio. Ella domandò allora che cosa si facesse di una serra nella quale tutto fosse morto. Cyperus consultò il regolamento. In quel caso, per evitare il contagio, il contenuto della serra andava gettato in mare. L’elenco comprendeva il terreno, le piante, gli attrezzi e le carte.
 
 L’archivio non poteva dunque contenere il registro di un fallimento. Le undici serre riuscite erano forse undici su undici, forse undici su mille. Il difetto era tanto più grave in quanto l’archivio non recava alcun segno di essere incompleto.
 
@@ -175,7 +175,7 @@ dove $\sigma^2$ è la varianza delle $p_i$. Se tutte le probabilità sono uguali
 Per la Terra $\bar{p}$ e $\sigma^2$ sono ignoti. Un solo pianeta, incontrato perché è riuscito, consente di dire che la sua $p$ non è nulla.
 ```
 
-Tyrrell trovò che quasi nove pianeti su cento riuscivano almeno una volta, e che uno soltanto, fra centomila, riusciva tutte e cento le volte. Ne concluse che la lunga abitabilità della Terra fu probabilmente un esito che avrebbe potuto essere diverso. Il modello non è una descrizione della Terra, le cui retroazioni non sono state estratte a sorte e si possono studiare una per una. Il capitolo 11 lo farà. La sua utilità è di avere sostituito una scelta fra due parole, fortuna e meccanismo, con una misura che ammette valori intermedi.
+Tyrrell trovò che quasi nove pianeti su cento riuscivano almeno una volta, e che uno soltanto, fra centomila, riusciva tutte e cento le volte. Ne concluse che la lunga abitabilità della Terra fu probabilmente un esito che avrebbe potuto essere diverso. Il modello non è una descrizione della Terra, le cui retroazioni non sono state estratte a sorte e si possono studiare una per una. Il capitolo 12 lo farà. La sua utilità è di avere sostituito una scelta fra due parole, fortuna e meccanismo, con una misura che ammette valori intermedi.
 
 ```banco nome=regolati titolo="Lo stesso esperimento con un termostato" vista=worlds
 // Pianeti ai quali si aggiunge una regolazione che li richiama verso i venticinque gradi.
@@ -230,11 +230,21 @@ La seconda riga non distingue nulla, benché sia quella citata più spesso. La p
 
 Questo libro non deciderà la questione con una definizione. Il capitolo 3 aveva mostrato che la stabilità è un indizio di regolazione e che non ne costituisce una prova. Ora si può precisare che cosa manchi. Occorre un anello di cui si conoscano le parti, il segno e la velocità, e si deve poter dire che cosa accadrebbe se venisse interrotto. Una prova di questo genere non dipende da chi osserva, perché il funzionamento di un anello si può studiare anche in un pianeta destinato a fallire.
 
-## Due colori nella seconda serra {#fiori}
+## Dall’isola alla Terra {#terra}
 
-Il comandante tolse gli undici registri dal tavolo. Chiese al meccanico di dimenticare le tempeste passate e di dirgli, per una serra qualunque, quale anello avrebbe potuto trattenerne la temperatura. Attraverso i vetri si vedeva poco. La nave era entrata nell’occhio della tempesta, dove il cielo era sereno. Il sole era più forte di quanto fosse stato a memoria d’uomo, e nella prima serra le foglie cominciavano a piegarsi.
+Da questo capitolo in poi il percorso si inverte. La Terra è l’argomento, e l’isola serve a capirla. Le tre serre sigillate hanno su di essa un vantaggio che nessun geologo possiede. Sono tre, partono da condizioni diverse e si possono riaprire.
 
-Nella seconda la temperatura era quasi quella del giorno della chiusura. Il meccanico guardò a lungo. Il terreno era coperto di margherite, e ve n’erano di due varietà. Quelle scure, che prima della tempesta erano le più numerose, si erano ridotte a una macchia nell’angolo più fresco. Le bianche occupavano tutto il resto. Nessuno aveva seminato nulla, e i fiori non potevano avere saputo che la serra si sarebbe scaldata.
+```figura nome=isola_10
+Il decimo anello dell’isola, le serre sigillate, e ciò che vi corrisponde sulla Terra.
+```
+
+La Terra è una serra della quale possediamo un registro solo, scritto da chi vi abita ancora. Per giudicarla restano due vie. Si possono costruire serre simili sulla carta, come fece Tyrrell con i suoi centomila pianeti. Si può anche guardare attraverso il vetro, cercare gli anelli uno per uno e chiedersi che cosa farebbe ciascuno se il disturbo fosse più grande. I due capitoli seguenti prendono la seconda via, il primo con i fiori di Bellis e il secondo con le pietre di Bryum.
+
+## Due colori in Bellis {#fiori}
+
+Ilex tolse gli undici registri dal tavolo. Chiese al meccanico Alnus di dimenticare i risvegli passati e di dirgli, per una serra qualunque, quale anello avrebbe potuto trattenerne la temperatura. Attraverso i vetri si vedeva poco. Il vento spingeva la cenere al largo, e sopra l’isola il cielo era sereno. Il sole era più forte di quanto fosse stato a memoria d’uomo, e in Hedera, la prima serra, le foglie cominciavano a piegarsi.
+
+In Bellis, la seconda, la temperatura era quasi quella del giorno della chiusura. Alnus guardò a lungo. Il terreno era coperto di margherite, e ve n’erano di due varietà. Quelle scure, che prima della chiusura erano le più numerose, si erano ridotte a una macchia nell’angolo più fresco. Le bianche occupavano tutto il resto. Nessuno aveva seminato nulla, e i fiori non potevano avere saputo che la serra si sarebbe scaldata.
 
 ## Esercizi {#esercizi}
 

@@ -2,13 +2,13 @@
 import { it } from '../../common/i18n.mjs';
 import { generator } from '../../system/random.mjs';
 import { Scene } from '../engine/scene.mjs';
-import { hull } from '../hull.mjs';
+import { island } from '../island.mjs';
 
 export function figure() {
   const scene = new Scene(
-    it`Il suolo della seconda serra dell’Anfitrite, coperto di margherite bianche; quelle scure occupano soltanto l’angolo più lontano dal sole`,
+    it`Il suolo della seconda serra di Themis, coperto di margherite bianche; quelle scure occupano soltanto l’angolo più lontano dal sole`,
   );
-  hull(scene);
+  island(scene);
   const random = generator(6);
   for (let row = 0; row < 5; row++)
     for (let k = 0; k < 13; k++) {

@@ -1,6 +1,6 @@
 ---
-sottotitolo: Chronicles of the Amphitrite · Four offices
-apertura: The card of the third greenhouse had come back, and the detector that had once recognised it had been replaced. The captain asked whose task it was to remember in an office where every element can be changed.
+sottotitolo: Chronicles of Themis · Four offices
+apertura: The card of the third greenhouse had come back, and the detector that had once recognised it had been replaced. The steward Ilex asked whose task it was to remember in an office where every element can be changed.
 copertina: uffici
 ---
 
@@ -20,11 +20,11 @@ The same difficulty meets whoever builds an artificial defence. A system that re
 
 ## The register of the cards that are found {#registro_trovate}
 
-The clerk’s answer to the captain was the most natural one. It was enough to reopen the list of banned cards, which had stood at eleven lines for months, and to add to it every card that was discovered. The list could only grow longer, and would have forgotten nothing. If the sixth card had been entered in it the first time, it would not have got through.
+The clerk Cyperus’s answer to Ilex was the most natural one. It was enough to reopen the list of banned cards, which had stood at eleven lines for months, and to add to it every card that was discovered. The list could only grow longer, and would have forgotten nothing. If the sixth card had been entered in it the first time, it would not have got through.
 
-The doctor acknowledged the advantage and raised two objections. A line of the list recognises a single card. The detector that had discovered the first one recognised many others, all those that had eight contiguous positions in common with it, and among them a good part of the versions that could be obtained by changing a few holes. It was better to keep the detector. The second objection concerned the place. After the incident of the two hundred and eighty-four copies it was known that cards passed from one machine to another without going through the office, and a single office could not see them.
+The doctor Silene acknowledged the advantage and raised two objections. A line of the list recognises a single card. The detector that had discovered the first one recognised many others, all those that had eight contiguous positions in common with it, and among them a good part of the versions that could be obtained by changing a few holes. It was better to keep the detector. The second objection concerned the place. After the incident of the two hundred and eighty-four copies it was known that cards passed from one machine to another without going through the office, and a single office could not see them.
 
-It was therefore decided to divide it into four, one for each deck and one in the engine room. Each had a hundred places. Every morning the ship’s boys passed in front of the hundred detectors the copies that they were going to deliver that day in their part of the ship, and if one was recognised the alarm, following the delivery sheets, held for the other three as well. It remained to be settled who was to occupy the hundred places, and for how long.
+It was therefore decided to divide it into four, one for each terrace and one in the engine room. Each had a hundred places. Every morning the apprentices passed in front of the hundred detectors the copies that they were going to deliver that day in their part of the island, and if one was recognised the alarm, following the delivery sheets, held for the other three as well. It remained to be settled who was to occupy the hundred places, and for how long.
 
 ## Fifty computers {#lisys}
 
@@ -36,13 +36,13 @@ Each computer hosts a hundred detectors, random strings of 49 bits that recognis
 The life of a detector according to Hofmeyr and Forrest. Three of its stages can end in a replacement, and only one leads to memory.
 ```
 
-There are four decisions in the figure, and to each corresponds a number to be chosen. One has to settle for how many days a detector stays on trial, for how many it remains on duty, how many times it must recognise something before raising the alarm, how many places are reserved for memory. Hofmeyr and Forrest chose four days of trial, a mean life of fourteen, ten recognitions, and a memory that could occupy at most a tenth of the places. The next sections examine the choices one at a time, in the *Amphitrite*’s office of a hundred places, with cards of sixteen positions and the threshold of eight contiguous positions.
+There are four decisions in the figure, and to each corresponds a number to be chosen. One has to settle for how many days a detector stays on trial, for how many it remains on duty, how many times it must recognise something before raising the alarm, how many places are reserved for memory. Hofmeyr and Forrest chose four days of trial, a mean life of fourteen, ten recognitions, and a memory that could occupy at most a tenth of the places. The next sections examine the choices one at a time, in Themis’s office of a hundred places, with cards of sixteen positions and the threshold of eight contiguous positions.
 
 ## The days of trial {#prova}
 
-The mechanic’s register counted sixty cards in service, and in chapter 4 the detectors had been compared with all of them. The four offices gave the register up. The mechanic changed the cards without telling anybody, and an inexact list would have produced detectors that flag the cards of the ship. A new detector was placed instead in a separate tray, in front of which the copies passed as they did in front of the others. If in those days it recognised one it ended up in the stove, and another took its place.
+The mechanic Alnus’s register counted sixty cards in service, and in chapter 4 the detectors had been compared with all of them. The four offices gave the register up. Alnus changed the cards without telling anybody, and an inexact list would have produced detectors that flag the cards of the island. A new detector was placed instead in a separate tray, in front of which the copies passed as they did in front of the others. If in those days it recognised one it ended up in the stove, and another took its place.
 
-A card of the ship passed on average once every two days. In a single day of trial a detector therefore meets fewer than half of them, and it can go on duty although it recognises one that it has not seen. It will flag it the first time that it meets it, and the alarm will be false.
+A card of the island passed on average once every two days. In a single day of trial a detector therefore meets fewer than half of them, and it can go on duty although it recognises one that it has not seen. It will flag it the first time that it meets it, and the alarm will be false.
 
 ```banco nome=ufficio titolo="An office in its steady state" vista=office
 // A hundred detectors that go on trial, serve and are replaced.
@@ -51,11 +51,11 @@ A card of the ship passed on average once every two days. In a single day of tri
 param "days of trial" T = 4 in 1..14;
 // For how many days it stays on duty, on average.
 param "days on duty" V = 14 in 2..60;
-// The sixty cards of the ship.
+// The sixty cards of the island.
 let S = strings(60, 16);
 // A hundred places, and eight contiguous positions for a recognition.
 let U = office(100, 8, T, V);
-// Each card of the ship passes in half a copy a day, on average.
+// Each card of the island passes in half a copy a day, on average.
 let P = traffic(S, 0.5);
 // Three hundred days of service.
 let W = serve(U, P, 300);
@@ -71,23 +71,23 @@ With four days of trial the first sample gives 0.71 false alarms per day. With a
 To each length of the trial corresponds a point. The line is the prediction of the calculation that follows, the circles are means of a hundred simulations.
 ```
 
-The article of 2000 makes it possible to check the reckoning on a real case. A trial of four days followed by fourteen on duty takes up four days out of eighteen, 22% of the time. The share of immature detectors measured by Hofmeyr and Forrest was 23%, with an uncertainty of one point. On the ship it is larger because the sixty cards rule out many candidates, and on average almost three candidates are needed for one to pass the trial.
+The article of 2000 makes it possible to check the reckoning on a real case. A trial of four days followed by fourteen on duty takes up four days out of eighteen, 22% of the time. The share of immature detectors measured by Hofmeyr and Forrest was 23%, with an uncertainty of one point. On the island it is larger because the sixty cards rule out many candidates, and on average almost three candidates are needed for one to pass the trial.
 
 ```calcolo titolo="How many false alarms to expect"
-Two random cards have eight equal contiguous positions with probability $P_M = 5/256$. A candidate therefore recognises on average $\lambda = 60 \, P_M \approx 1.17$ cards of the ship. A card that passes in $a$ copies a day on average, with a Poisson law, does not appear at all in $T$ days with probability $e^{-a T}$. The candidate passes the trial if it meets none of them, that is, with probability
+Two random cards have eight equal contiguous positions with probability $P_M = 5/256$. A candidate therefore recognises on average $\lambda = 60 \, P_M \approx 1.17$ cards of the island. A card that passes in $a$ copies a day on average, with a Poisson law, does not appear at all in $T$ days with probability $e^{-a T}$. The candidate passes the trial if it meets none of them, that is, with probability
 
 $$\pi(T) = e^{-\lambda (1 - e^{-a T})}$$
 
-For $a = 1/2$ and $T = 4$ one has $\pi \approx 0.36$. A detector that has passed it still recognises, without anybody knowing, $\lambda \, e^{-a T} \approx 0.16$ cards of the ship. In an office of a hundred places 5.2 go on duty every day, and 13% of them meet one of those cards before being replaced. The product is 0.69 false alarms per day. Three hundred simulations give 0.70 on average.
+For $a = 1/2$ and $T = 4$ one has $\pi \approx 0.36$. A detector that has passed it still recognises, without anybody knowing, $\lambda \, e^{-a T} \approx 0.16$ cards of the island. In an office of a hundred places 5.2 go on duty every day, and 13% of them meet one of those cards before being replaced. The product is 0.69 false alarms per day. Three hundred simulations give 0.70 on average.
 
 Every further day of trial reduces the unknown cards by a factor $e^{-a} \approx 0.61$. The false alarms therefore decrease exponentially, while the time taken away from duty grows only in proportion.
 ```
 
-A longer trial then seems always advisable, provided that the office has enough places. The doctor set it at four days, and postponed the final decision until she had understood what happens to foreign cards.
+A longer trial then seems always advisable, provided that the office has enough places. Silene set it at four days, and postponed the final decision until she had understood what happens to foreign cards.
 
 ## Why replace what works {#ricambio}
 
-A detector that has passed the trial and has given no false alarms shows no defect. The mechanic, who would have kept a pump in that condition running until the end of the voyage, asked for what reason it should be replaced after two weeks.
+A detector that has passed the trial and has given no false alarms shows no defect. Alnus, who would have kept a pump in that condition running until it wore out, asked for what reason it should be replaced after two weeks.
 
 The reason concerns the cards that the office lets through. A hundred detectors with a threshold of eight positions recognise about two thirds of the foreign cards, and one third escapes. If the detectors stay the same, it is always the same ones that escape. A card that has got through once will get through every time, and whoever put it into circulation, having discovered this, can use it at will. With this argument Hofmeyr and Forrest justify the limited duration of their detectors. A defence that changes has as many holes as a fixed one, and nobody can know where they will be tomorrow.
 
@@ -96,7 +96,7 @@ The reason concerns the cards that the office lets through. A hundred detectors 
 
 // With four hundred days the detectors remain almost always the same.
 param "days on duty" V = 14 in 2..400;
-// The cards of the ship.
+// The cards of the island.
 let S = strings(60, 16);
 // Twenty foreign cards.
 let X = without(strings(20, 16), S);
@@ -121,22 +121,22 @@ The share of cards still unknown after one, two, three arrivals. At first the tu
 ```avanzato titolo="Why the fall is not faster"
 After the first arrival 35.5% of the cards remain unknown. If at each return the card found an entirely new office, and if all the cards were equally recognisable, after the second the square of it would remain, that is, 12.6%. What is observed is 23.8%.
 
-Between one arrival and the next twenty days pass on average, and one detector in four is still in its place, since $e^{-20/14} \approx 0.24$. There is then a cause that time does not remove. A foreign card similar to many cards of the ship can be recognised only by a few detectors, since almost all the suitable ones are discarded during the trial. The easy cards are discovered at the first or at the second arrival, and among those that remain the difficult ones are more and more numerous. At the limit stand the holes of chapter 4, which no admissible detector recognises.
+Between one arrival and the next twenty days pass on average, and one detector in four is still in its place, since $e^{-20/14} \approx 0.24$. There is then a cause that time does not remove. A foreign card similar to many cards of the island can be recognised only by a few detectors, since almost all the suitable ones are discarded during the trial. The easy cards are discovered at the first or at the second arrival, and among those that remain the difficult ones are more and more numerous. At the limit stand the holes of chapter 4, which no admissible detector recognises.
 ```
 
-The holes do not depend on the turnover, because they derive from the register. That of the ship admits 258 of them, four for every thousand foreign cards, and admits them for all four offices. Hofmeyr and Forrest remedied this by having each computer read the connections in its own way, with the positions shuffled in a different order.
+The holes do not depend on the turnover, because they derive from the register. That of the island admits 258 of them, four for every thousand foreign cards, and admits them for all four offices. Hofmeyr and Forrest remedied this by having each computer read the connections in its own way, with the positions shuffled in a different order.
 
 ```avanzato titolo="Four offices, four ways of reading"
 Suppose that each office reads the sixteen positions in an order fixed at random, the same for the cards and for the detectors. Eight positions that are contiguous for one office are scattered for another. The register is the same, and the blocks of eight positions that are obtained from it are different, so that each office has holes of its own.
 
-When all the 65,536 strings are examined, the register of the ship has 258 holes in the natural order. The cards that are holes for all four offices, in four orders chosen at random, are two. Repeating the calculation on thirty registers, the holes of one office are 253 on average, and those common to four offices are sixteen in all, one for every two registers. In the article of 2000 the diversity of the readings improves up to three times the recognition of the strings most similar to the self. In the study of 2005, on different data, the same device did not produce a measurable improvement.
+When all the 65,536 strings are examined, the register of the island has 258 holes in the natural order. The cards that are holes for all four offices, in four orders chosen at random, are two. Repeating the calculation on thirty registers, the holes of one office are 253 on average, and those common to four offices are sixteen in all, one for every two registers. In the article of 2000 the diversity of the readings improves up to three times the recognition of the strings most similar to the self. In the study of 2005, on different data, the same device did not produce a measurable improvement.
 ```
 
 ## A card that passes every day {#abitudine}
 
-The clerk, who kept count of the arrivals, noticed an exception. A card of unknown origin passed almost every morning through the office of the lower deck, and had never been flagged. It belonged to a fan bought at the last port of call, and the mechanic confirmed that he had never entered it in the register.
+Cyperus, who kept count of the arrivals, noticed an exception. A card of unknown origin passed almost every morning through the office of the lower terrace, and had never been flagged. It belonged to a fan brought by the last boat, and Alnus confirmed that he had never entered it in the register.
 
-The turnover explains what had happened. A detector able to recognise it would have had to spend four days on trial without meeting it. A card that passes every day eliminates all the detectors that concern it before they go on duty, exactly as the cards of the ship do. The trial cannot distinguish what belongs to the ship from what is frequent.
+The turnover explains what had happened. A detector able to recognise it would have had to spend four days on trial without meeting it. A card that passes every day eliminates all the detectors that concern it before they go on duty, exactly as the cards of the island do. The trial cannot distinguish what belongs to the island from what is frequent.
 
 ```figura nome=abitudine
 The discovery of a foreign card depends on how often it comes back. On the horizontal axis each mark is worth twice the one before.
@@ -148,9 +148,9 @@ The organism faces the same ambiguity, and chapter 4 gave an example of it with 
 
 ## Three copies in one day {#pazienza}
 
-So far a single recognition has been enough to raise the alarm. A harmful card and a card of the ship that has escaped the trial differ, however, in one respect that is not written in their holes. The first arrives in many copies close together, because it reproduces itself. The second passes from time to time. LISYS makes use of this by giving each detector a counter, which grows with every recognition and is cleared as time passes, and by letting the alarm go off only beyond a certain value.
+So far a single recognition has been enough to raise the alarm. A harmful card and a card of the island that has escaped the trial differ, however, in one respect that is not written in their holes. The first arrives in many copies close together, because it reproduces itself. The second passes from time to time. LISYS makes use of this by giving each detector a counter, which grows with every recognition and is cleared as time passes, and by letting the alarm go off only beyond a certain value.
 
-In the four offices the count began again every morning. A card of the ship passes on average in half a copy a day, a foreign one in five.
+In the four offices the count began again every morning. A card of the island passes on average in half a copy a day, a foreign one in five.
 
 ```figura nome=pazienza
 The number of copies that pass in one day. The dimmed bars stay below the threshold and produce no alarms.
@@ -163,7 +163,7 @@ The number of copies that pass in one day. The dimmed bars stay below the thresh
 param "copies required" k = 3 in 1..8;
 // In how many copies a foreign card arrives, on average.
 param "copies of a foreign card" m = 5 in 1..20;
-// The cards of the ship.
+// The cards of the island.
 let S = strings(60, 16);
 // Three thousand foreign cards: it is rare for one to come back.
 let X = without(strings(3000, 16), S);
@@ -185,7 +185,7 @@ The second slider shows to which adversary the defence remains exposed. A card t
 
 ## The second signal {#conferma}
 
-When a detector raised the alarm, the doctor went to look. If the card belonged to the ship the detector ended up in the stove, if it was foreign it was praised. The check cost time, and it had an effect that can be grasped by imagining it abolished. A detector that recognises a card of the ship flags it on 39% of the days, and without the check it would do so for all the two weeks of its life, about five times. With the check it does so only once.
+When a detector raised the alarm, Silene went to look. If the card belonged to the island the detector ended up in the stove, if it was foreign it was praised. The check cost time, and it had an effect that can be grasped by imagining it abolished. A detector that recognises a card of the island flags it on 39% of the days, and without the check it would do so for all the two weeks of its life, about five times. With the check it does so only once.
 
 In 1970 Peter Bretscher and Melvin Cohn had attributed to the immune system a control of the same kind. A lymphocyte that recognises its antigen receives a first signal. If it also receives a second one, of a different origin, it is activated. If the first remains alone, the lymphocyte is put out of action. The dangerous lymphocytes that have escaped the thymus would thus eliminate themselves, at the first opportunity on which they recognise something that nobody else has found suspicious.
 
@@ -203,16 +203,16 @@ The two privileges answer different defects. The long life ensures that the dete
 
 Hofmeyr and Forrest measured the overall effect with a thousand foreign connections generated at random. At the first passage 25% of them were recognised. Twenty days later, with a memory that could occupy at most a tenth of the detectors, the same connections were presented again, and 75% of them were recognised.
 
-The captain thus had the answer that he was waiting for. In each office a part of the hundred places would be due to the detectors that had discovered something. It remained to be decided how many places to grant, and the clerk observed that every place given to memory was taken away from the search for new cards.
+Ilex thus had the answer that he was waiting for. In each office a part of the hundred places would be due to the detectors that had discovered something. It remained to be decided how many places to grant, and Cyperus observed that every place given to memory was taken away from the search for new cards.
 
 ```banco nome=memoria titolo="The places of memory" vista=office
 // Two foreign cards out of three have already arrived in the past. The detectors that discover them can be kept.
 
 // How many places, out of a hundred, are due at most to memory.
 param "places for memory" m = 20 in 0..50;
-// Which share of the cards of the ship is replaced every day.
-param "cards of the ship replaced per day" c = 0 in 0..0.05;
-// The cards of the ship.
+// Which share of the cards of the island is replaced every day.
+param "cards of the island replaced per day" c = 0 in 0..0.05;
+// The cards of the island.
 let S = strings(60, 16);
 // Ten foreign cards that come back.
 let K = without(strings(10, 16), S);
@@ -234,18 +234,18 @@ show "places occupied by memory" kept(W);
 show "false alarms per day" mistakes(W);
 ```
 
-The proportion between returns and novelties is the one suggested by the viruses of 1995, ten of which had caused more than two incidents out of three. Without memory 60% of the returns are discovered, with twenty places 91%. The first ten places give most of the gain, because ten are the cards to be remembered. The clerk’s fear proves unfounded. The new cards discovered go from 63 to 70%. A detector that has been kept also recognises cards different from the one that earned it the place, and it is always on duty, while the others spend a third of their time on trial.
+The proportion between returns and novelties is the one suggested by the viruses of 1995, ten of which had caused more than two incidents out of three. Without memory 60% of the returns are discovered, with twenty places 91%. The first ten places give most of the gain, because ten are the cards to be remembered. Cyperus’s fear proves unfounded. The new cards discovered go from 63 to 70%. A detector that has been kept also recognises cards different from the one that earned it the place, and it is always on duty, while the others spend a third of their time on trial.
 
 Beyond twenty places nothing more happens. When the slider is taken to fifty the memory goes on occupying seventeen of them on average, since a new detector is kept only if the card was not already remembered. The memory grows as long as it has something to add, and the limit is needed for the cases in which the foreign cards are very many. When it is reached, ARTIS sacrifices the memory that has been idle longest.
 
-## A ship that changes {#cambiamento}
+## An island that changes {#cambiamento}
 
-If this were how things stood it would be best to keep everything that has been successful, and the turnover would only have the task of filling the empty places. The second slider of the bench introduces the circumstance that prevents it. The mechanic was constantly replacing some card, and a detector that had been kept had never seen the new ones. It had passed its trial with the cards of that time.
+If this were how things stood it would be best to keep everything that has been successful, and the turnover would only have the task of filling the empty places. The second slider of the bench introduces the circumstance that prevents it. Alnus was constantly replacing some card, and a detector that had been kept had never seen the new ones. It had passed its trial with the cards of that time.
 
-When the share of cards replaced every day is taken to one in a hundred, the returns discovered fall from 91 to 75%. With five in a hundred they are 62%, as in an office without memory. At the same time the places occupied are reduced to seven and then to two. Nobody has decided to empty them. A memory raises the alarm at the first copy, and it is enough for the ship to adopt a card that resembles it for the alarm to be false, for the check to disprove it and for the detector to be lost.
+When the share of cards replaced every day is taken to one in a hundred, the returns discovered fall from 91 to 75%. With five in a hundred they are 62%, as in an office without memory. At the same time the places occupied are reduced to seven and then to two. Nobody has decided to empty them. A memory raises the alarm at the first copy, and it is enough for the island to adopt a card that resembles it for the alarm to be false, for the check to disprove it and for the detector to be lost.
 
 ```figura nome=ricordo
-The value of memory as the ship changes more or less quickly. The lower line is not affected, because ordinary detectors are replaced more quickly than the cards.
+The value of memory as the island changes more or less quickly. The lower line is not affected, because ordinary detectors are replaced more quickly than the cards.
 ```
 
 ```calcolo titolo="How long a memory lasts"
@@ -258,11 +258,11 @@ With $N_S = 60$, $P_M = 5/256$ and $c = 0.01$ the result is $L \approx 85$ days.
 The reckoning can be checked without following any detector. Every memory that is lost produces a false alarm, and with $M$ memories $M / L$ more of them are expected per day. In the simulations with $c = 0.01$ the memories are 7.3 on average and the false alarms go from 0.29 to 0.37 per day. This gives $L \approx 7.3 / 0.08 \approx 90$ days.
 ```
 
-A rule follows from this. The ten cards of the example come back each every fifty days on average. A memory that lasts eighty-five days usually witnesses the return, one that lasts seventeen has usually already disappeared. To keep a detector is useful when the threat comes back before the ship has changed enough to make the detector dangerous. The memory of a defensive system therefore has a suitable duration, and what sets it is the speed at which the thing that is protected changes.
+A rule follows from this. The ten cards of the example come back each every fifty days on average. A memory that lasts eighty-five days usually witnesses the return, one that lasts seventeen has usually already disappeared. To keep a detector is useful when the threat comes back before the island has changed enough to make the detector dangerous. The memory of a defensive system therefore has a suitable duration, and what sets it is the speed at which the thing that is protected changes.
 
 ## A point on a curve {#equilibrio}
 
-The doctor gathered the results in a single drawing, taking a ship that replaces one card in a hundred every day. An office is represented there by a point, which indicates how many foreign cards it discovers and how often it is wrong. When the number of copies required is changed the point moves along a curve.
+Silene gathered the results in a single drawing, taking an island that replaces one card in a hundred every day. An office is represented there by a point, which indicates how many foreign cards it discovers and how often it is wrong. When the number of copies required is changed the point moves along a curve.
 
 ```figura nome=equilibrio
 The discoveries and the false alarms as the copies required vary, from one to six, on average over three hundred simulations. Two foreign cards out of three are returns.
@@ -272,7 +272,7 @@ The curve is steep on the left and almost flat on the right. Starting from zero 
 
 The memory shifts the whole curve upwards, and its contribution consists in this. There is however an exception in the lower corner, where the two curves cross. A memory is content with one copy whatever threshold is imposed on the other detectors, and its false alarms cannot be eliminated by raising it. An office that could not bear more than one false alarm every two weeks would do better to give up remembering.
 
-The word balance refers here to a situation different from that of the previous chapter. No force brings the office back to the point that has been chosen. Whoever designed it has placed it there, and if the ship begins to change faster the point moves without any alarm to report it.
+The word balance refers here to a situation different from that of the previous chapter. No force brings the office back to the point that has been chosen. Whoever designed it has placed it there, and if the island begins to change faster the point moves without any alarm to report it.
 
 ## LISYS put to the test {#verifica}
 
@@ -294,25 +294,35 @@ The judgement should be set beside what the calculations have shown. LISYS works
 
 ## An office, a network, an organism {#paragone}
 
-| Function | The office of the *Amphitrite* | LISYS | Vertebrate |
+| Function | The office of Themis | LISYS | Vertebrate |
 | --- | --- | --- | --- |
 | What is recognised | A card with sixteen holes | A connection, 49 bits | A fragment of a molecule |
 | Where the trial takes place | In a tray, among the cards that pass | In the network, among ordinary traffic | In the thymus, before entering the circulation |
-| Who confirms | The doctor | The operator, within a day | A second signal from other cells |
+| Who confirms | Silene | The operator, within a day | A second signal from other cells |
 | Life of an ordinary element | Two weeks | Two weeks | Variable, from days to years |
 | Form of the memory | A detector that is kept | A detector that is kept, copied into the neighbouring nodes | A population of cells and antibodies that is renewed |
 
 The last row contains the greatest difference. In the two artificial systems to remember means to withdraw a piece from replacement. In the Faroe Islands the memory of 1781 had passed through sixty-five years in a body that replaced its own elements, in all probability including those charged with remembering. A population can keep a character that none of its members keeps, provided that those that die are replaced by others that resemble them. LISYS has nothing of the kind, since its detectors do not reproduce. An objection of the same sort will arise for the biosphere, which for billions of years has maintained the conditions of life through species that are almost all extinct.
 
-There is then the question of what is learnt. The office has never possessed a definition of a harmful card. From habit it has derived a definition of the self, and from the doctor’s check the correction of its errors. All that it knows about harm comes to it from the latter.
+There is then the question of what is learnt. The office has never possessed a definition of a harmful card. From habit it has derived a definition of the self, and from Silene’s check the correction of its errors. All that it knows about harm comes to it from the latter.
+
+## From the island to the Earth {#terra}
+
+Carbon, nitrogen and sulphur go round the Earth because there are reactions that minerals by themselves hardly carry out. Microbes perform them with a few molecular machines, invented in very ancient times and left almost identical. Paul Falkowski, Tom Fenchel and Edward Delong observed in 2008 that the species become extinct and the machines remain, because the genes that describe them pass from one microbe to another.
+
+```figura nome=isola_6
+The sixth loop of the island, the memory, and what answers to it on the Earth.
+```
+
+It is a memory without an office. No detector is kept by anybody’s order, and the copies are scattered in innumerable stores, so that no catastrophe reaches them all. An Earth that lost the greater part of its species would keep the recipes for beginning again. The comparison with this chapter also shows what is missing. The doctor remembers the enemies in order to recognise them when they come back. The genes of the microbes keep what gave a living to those that carried them, and contain no instruction on how the planet should be.
 
 ## The check that did not take place {#notte}
 
-The four offices worked for three months as expected. The sixth card turned up again twice and was removed at the first copy. The captain read the reports with satisfaction, and asked for what reason the doctor went on getting up at night.
+The four offices worked for three months as expected. The sixth card turned up again twice and was removed at the first copy. Ilex read the reports with satisfaction, and asked for what reason Silene went on getting up at night.
 
-The answer came during the next crossing. The mechanic had adapted the timetables of the kitchens to a different time zone, and the new card had eight positions in common with that of the third greenhouse. The memory of the office of the lower deck recognised it at the first copy. The alarm followed the delivery sheets, as had been established, and the machines that had received the card were stopped one after the other. They were the ovens, the cold rooms and the boilers that served nine hundred passengers. That night the doctor was asleep.
+The answer came in the autumn. Alnus had adapted the timetables of the common kitchens to the shorter days, and the new card had eight positions in common with that of the third greenhouse. The memory of the office of the lower terrace recognised it at the first copy. The alarm followed the delivery sheets, as had been established, and the machines that had received the card were stopped one after the other. They were the ovens, the cold rooms and the boilers that served nine hundred inhabitants. That night Silene was asleep.
 
-There was no harmful card on board. The damage, for the first time since the departure, had been produced entirely by the defence. The following morning the captain asked how much it had cost, and whether a hostile card could have done better.
+There was no harmful card on the island. The damage, for the first time since the office had existed, had been produced entirely by the defence. The following morning Ilex asked how much it had cost, and whether a hostile card could have done better.
 
 ## Exercises {#esercizi}
 
@@ -334,7 +344,7 @@ In 2005 the share is $20 / 34 \approx 59\%$, against $4 / 18 \approx 22\%$ in 20
 
 ### Exercise: A useful memory {#ricordo_utile}
 
-A ship has 120 cards and replaces five in a thousand of them every day. Two random cards have eight equal contiguous positions with probability $5/256$. Calculate the mean duration of a memory. Suppose that the duration and the interval between two arrivals of the same foreign card follow an exponential law, and calculate with what probability the memory is still present at the return of a card that comes back every thirty days on average, and of one that comes back every three hundred.
+An island has 120 cards and replaces five in a thousand of them every day. Two random cards have eight equal contiguous positions with probability $5/256$. Calculate the mean duration of a memory. Suppose that the duration and the interval between two arrivals of the same foreign card follow an exponential law, and calculate with what probability the memory is still present at the return of a card that comes back every thirty days on average, and of one that comes back every three hundred.
 
 ```suggerimento
 The mean duration is $L = 1 / (c \, N_S \, P_M)$.
@@ -355,7 +365,7 @@ The office of the program discovers the cards that come back a little more than 
 ```inizio
 // An office that forgets.
 
-// The cards of the ship.
+// The cards of the island.
 let S = strings(60, 16);
 // Ten foreign cards that come back.
 let K = without(strings(10, 16), S);
@@ -372,7 +382,7 @@ show "returns discovered" found(W, K);
 ```soluzione
 // An office that remembers.
 
-// The cards of the ship.
+// The cards of the island.
 let S = strings(60, 16);
 // Ten foreign cards that come back.
 let K = without(strings(10, 16), S);
@@ -406,7 +416,7 @@ The office of the program keeps the detectors on trial for one day, and gives ab
 ```inizio
 // A hasty office.
 
-// The cards of the ship.
+// The cards of the island.
 let S = strings(60, 16);
 // This line has to be corrected: one copy is enough to raise the alarm.
 let U = office(100, 8, 1, 14);
@@ -423,7 +433,7 @@ show "false alarms per day" mistakes(W);
 ```soluzione
 // An office that waits for four copies.
 
-// The cards of the ship.
+// The cards of the island.
 let S = strings(60, 16);
 // The trial stays short, and the alarm requires four copies.
 let U = patience(office(100, 8, 1, 14), 4);
@@ -460,3 +470,4 @@ show "false alarms per day" mistakes(W);
 - J. Kim, P. J. Bentley, *An Evaluation of Negative Selection in an Artificial Immune System for Network Intrusion Detection*, Proceedings of the Genetic and Evolutionary Computation Conference, 2001.
 - T. Stibor, J. Timmis, C. Eckert, *On the Appropriateness of Negative Selection Defined over Hamming Shape-Space as a Network Intrusion Detection System*, Proceedings of the 2005 IEEE Congress on Evolutionary Computation, pp. 995-1002.
 - D. Floreano, C. Mattiussi, *Bio-Inspired Artificial Intelligence*, MIT Press, Cambridge (Mass.) 2008, §§ 5.7 and 5.8.
+- P. G. Falkowski, T. Fenchel, E. F. Delong, *The Microbial Engines That Drive Earth’s Biogeochemical Cycles*, “Science” 320 (2008), pp. 1034-1039.

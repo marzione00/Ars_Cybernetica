@@ -51,9 +51,9 @@ export function figure() {
   ];
   const steps = [
     it`La macchina gira alla velocità voluta. Le sfere si trovano all’altezza alla quale la valvola lascia passare il vapore ordinario.`,
-    it`Si leva un vento contrario, e la nave rallenta. Le sfere girano più adagio e scendono.`,
-    it`Il manicotto che scende con le sfere apre la valvola. Con più vapore la nave riprende quasi tutta la velocità perduta, e si stabilizza a ${number(MOMENTS[2].speed, 1)} nodi.`,
-    it`Il vento cade. La valvola è ancora aperta, la nave accelera e le sfere salgono.`,
+    it`Si leva un vento secco, e la macchina rallenta. Le sfere girano più adagio e scendono.`,
+    it`Il manicotto che scende con le sfere apre la valvola. Con più vapore la macchina riprende quasi tutta la velocità perduta, e si stabilizza a ${number(MOMENTS[2].speed, 1)} giri.`,
+    it`Il vento cade. La valvola è ancora aperta, la macchina accelera e le sfere salgono.`,
     it`Salendo chiudono la valvola, e ogni grandezza ritorna al valore iniziale. Nessuno ha dato un ordine.`,
   ];
   const show = (k, t) => {
@@ -80,9 +80,9 @@ export function figure() {
     ]);
     const open = 0.5 + (steam - 100) / 40;
     plate.draw([-1, 1].map(side => [420 + side * 23 * Math.sin(open), 200 - side * 23 * Math.cos(open)]));
-    said[0].write(it`velocità: ${number(speed, 1)} nodi`);
+    said[0].write(it`velocità: ${number(speed, 1)} giri`);
     said[1].write(it`vapore: ${whole(Math.round(steam))}`);
-    said[2].write(it`vento contrario: ${number(to.wind, 0)} nodi`);
+    said[2].write(it`vento secco: ${number(to.wind, 0)} giri`);
   };
   return { scene, steps, show };
 }

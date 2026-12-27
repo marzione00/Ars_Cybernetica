@@ -1,6 +1,6 @@
 ---
-sottotitolo: Cronache dell’Anfitrite · La terza serra
-apertura: Nella terza serra non cresceva un fiore, e la temperatura vi ritornava al proprio valore come una nave alla rotta. Impiegava giorni. Il meccanico non aveva mai visto un congegno tanto lento, né uno che nessuno avesse interesse a costruire.
+sottotitolo: Cronache di Themis · Bryum
+apertura: In Bryum, la terza serra, non cresceva un fiore, e la temperatura vi ritornava al proprio valore come una nave alla rotta. Impiegava giorni. Il meccanico Alnus non aveva mai visto un congegno tanto lento, né uno che nessuno avesse interesse a costruire.
 copertina: pietre
 ---
 
@@ -14,7 +14,7 @@ Restava una domanda che egli non pose. Perché mai le due quantità dovrebbero e
 
 ## Il giro del carbonio {#giro}
 
-La terza serra dell’*Anfitrite* conteneva quanto occorreva per studiarla. La stufa versava anidride carbonica nell’aria chiusa. Le pietre scure della zavorra erano basalto, come quello di Ebelmen, frantumata finemente, e l’acqua che gocciolava dai vetri le teneva bagnate. La crosta bianca era calcare.
+La terza serra di Themis conteneva quanto occorreva per studiarla. La stufa versava anidride carbonica nell’aria chiusa. Le pietre scure della zavorra erano basalto, come quello di Ebelmen, frantumata finemente, e l’acqua che gocciolava dai vetri le teneva bagnate. La crosta bianca era calcare.
 
 ```figura nome=giro
 Il cammino del carbonio sulla Terra. Un giro completo dura centinaia di milioni di anni.
@@ -22,7 +22,7 @@ Il cammino del carbonio sulla Terra. Un giro completo dura centinaia di milioni 
 
 Sulla Terra il giro comprende i vulcani, l’aria, le rocce, i fiumi e il fondo del mare. Si lega a un’altra circolazione, molto più rapida, nella quale le piante prendono l’anidride carbonica dall’aria e la restituiscono quando muoiono e si decompongono. Quella circolazione è enorme e quasi in pareggio. Ogni anno passano fra l’aria e gli esseri viventi quantità di carbonio centinaia di volte maggiori di quelle dei vulcani. Per una storia di milioni di anni conta però soltanto ciò che entra ed esce dal circuito, e chi entra passa dai vulcani, chi esce dalle rocce.
 
-La quantità di carbonio contenuta nell’aria e nel mare è pari a circa quattrocentomila anni di emissioni dei vulcani. Il capitolo 9 ne aveva tratto un motivo di inquietudine. Una riserva che si rinnova in così poco tempo può esaurirsi in altrettanto.
+La quantità di carbonio contenuta nell’aria e nel mare è pari a circa quattrocentomila anni di emissioni dei vulcani. Il capitolo 10 ne aveva tratto un motivo di inquietudine. Una riserva che si rinnova in così poco tempo può esaurirsi in altrettanto.
 
 ## Una valvola che nessuno regola {#valvola}
 
@@ -95,7 +95,7 @@ Il termostato delle rocce offre una soluzione. In una Terra fredda il consumo ra
 
 ## La pazienza delle rocce {#pazienza}
 
-Il comandante chiese al meccanico quanto tempo occorresse. Nella serra le pietre erano state ridotte in frammenti minuti e la correzione richiedeva giorni. Sulla Terra le montagne offrono alla pioggia una superficie molto minore in proporzione all’aria.
+Il provveditore Ilex chiese ad Alnus quanto tempo occorresse. Nella serra le pietre erano state ridotte in frammenti minuti e la correzione richiedeva giorni. Sulla Terra le montagne offrono alla pioggia una superficie molto minore in proporzione all’aria.
 
 ```figura nome=lentezza
 La temperatura dopo un raddoppio improvviso dell’anidride carbonica, quando nulla la disturba più.
@@ -111,7 +111,7 @@ La figura mostra una circostanza infelice. Gli anelli più rapidi sono in maggio
 
 ## A chi giovano i muschi {#muschi}
 
-Sulle pietre della serra crescevano muschi. La dottoressa ne sollevò uno con una pinza, dall’altra parte del vetro, e mostrò che la roccia sotto di esso era più consumata. Radici, funghi e licheni sciolgono la pietra con i propri acidi e la tengono umida. Lo fanno per ricavarne potassio, fosforo e ferro. Il clima non ha parte nella faccenda, e il muschio che consuma la roccia per nutrirsi raffredda l’aria di tutti nella stessa misura, che è trascurabile.
+Sulle pietre della serra crescevano muschi. La dottoressa Silene ne sollevò uno con una pinza, dall’altra parte del vetro, e mostrò che la roccia sotto di esso era più consumata. Radici, funghi e licheni sciolgono la pietra con i propri acidi e la tengono umida. Lo fanno per ricavarne potassio, fosforo e ferro. Il clima non ha parte nella faccenda, e il muschio che consuma la roccia per nutrirsi raffredda l’aria di tutti nella stessa misura, che è trascurabile.
 
 Nel 1989 David Schwartzman e Tyler Volk calcolarono quanto contasse l’insieme. Se oggi le rocce si consumassero dieci volte più in fretta che su una Terra senza vita, questa sarebbe più calda di quindici gradi. Con un fattore di cento la differenza salirebbe a trenta, con mille a quarantacinque. Il fattore esatto è discusso, e le stime vanno da qualche unità a parecchie centinaia. La formula del termostato conduce a valori vicini. Con un fattore di dieci si ottengono sedici gradi, con cento trentadue.
 
@@ -181,7 +181,7 @@ show "temperatura" T;
 
 Dal lato freddo le piante rafforzano il termostato. Un riscaldamento le favorisce, esse consumano altra roccia e la correzione è più energica di quella che le rocce compirebbero da sole. Dal lato caldo l’effetto si rovescia, e un riscaldamento che le danneggi indebolisce la correzione fino a mutarla nel suo contrario. Con vulcani molto attivi la Terra può trovarsi in due stati. In uno è verde e ha ventisette gradi. Nell’altro è quasi nuda e ne ha quarantatré. La figura del banco segna con un cerchio vuoto il punto che li separa.
 
-È la terza volta che il libro incontra due stati stabili e una soglia fra di essi, dopo la nave invasa dalla scheda e il giardino delle margherite. Il prossimo capitolo li cercherà nel clima della Terra, dove uno dei due è già stato visitato.
+È la terza volta che il libro incontra due stati stabili e una soglia fra di essi, dopo l’isola invasa dalla scheda e il giardino delle margherite. Il prossimo capitolo li cercherà nel clima della Terra, dove uno dei due è già stato visitato.
 
 ## Le nuvole del plancton {#nuvole}
 
@@ -236,7 +236,7 @@ show "microbi che prendono l’azoto dall’aria" x;
 
 Prendere l’azoto dall’aria costa molta energia, e chi lo fa cresce più lentamente degli altri. Quando l’azoto disciolto abbonda questi microbi perdono la gara. Quando scarseggia il plancton ordinario rallenta, essi prevalgono, e morendo lasciano nell’acqua ciò che hanno raccolto. Il lettore moltiplichi per dieci la distruzione. La proporzione cambia di pochi decimi, e i microbi diventano dieci volte più numerosi.
 
-È il meccanismo delle margherite. Due specie convivono soltanto quando crescono con la stessa rapidità, e ciò fissa la proporzione, a poco meno di sedici. La parte che manca è il costo. Il capitolo 10 aveva mostrato che un anello di questo tipo richiede una condizione, che il beneficio comune sia un sottoprodotto del beneficio proprio. Qui la condizione è soddisfatta. Chi prende l’azoto dall’aria lo tiene per sé finché vive, e la concorrenza lo premia proprio quando agli altri manca.
+È il meccanismo delle margherite. Due specie convivono soltanto quando crescono con la stessa rapidità, e ciò fissa la proporzione, a poco meno di sedici. La parte che manca è il costo. Il capitolo 11 aveva mostrato che un anello di questo tipo richiede una condizione, che il beneficio comune sia un sottoprodotto del beneficio proprio. Qui la condizione è soddisfatta. Chi prende l’azoto dall’aria lo tiene per sé finché vive, e la concorrenza lo premia proprio quando agli altri manca.
 
 ## Tre anelli {#paragone}
 
@@ -252,11 +252,21 @@ La terza riga risponde alla domanda con cui il capitolo precedente si chiudeva. 
 
 La Terra appare così regolata in parte e in modi diversi. Alcune proporzioni del mare sono governate dalla vita. La temperatura è trattenuta, sui tempi lunghissimi, da una reazione chimica che la vita ha reso più rapida senza renderla più precisa. Sui tempi in cui si svolge la storia degli esseri viventi, che sono molto più brevi, nessun termostato riconosciuto protegge il clima. Chi usasse una sola parola per i tre casi direbbe qualcosa di vero di uno, di dubbio di un altro e di falso del terzo.
 
+## Dall’isola alla Terra {#terra}
+
+Bryum è una Terra in miniatura, e differisce dall’originale soprattutto per l’orologio. La stufa fa le veci dei vulcani, le pietre quelle dei continenti, la crosta bianca quella del calcare che si accumula nei mari. Le pietre della serra sono state frantumate, e offrono all’acqua una superficie enorme rispetto all’aria che devono ripulire. Ciò che sulla Terra richiede centinaia di migliaia di anni vi si compie in pochi giorni.
+
+```figura nome=isola_12
+Il dodicesimo anello dell’isola, Bryum, e ciò che vi corrisponde sulla Terra.
+```
+
+La miniatura chiarisce un punto sul quale chi difende Gaia e chi la critica possono trovarsi d’accordo. L’anello delle rocce funzionerebbe in una serra senza muschi, e con i muschi funziona a una temperatura più bassa. La vita vi è entrata come un operaio che accelera una macchina già in moto. Nell’anello dell’azoto occupa invece ogni posto, e se la si togliesse non resterebbe nulla da regolare.
+
 ## Il ghiaccio sui vetri {#ghiaccio}
 
-Il ventottesimo giorno il vento girò da nord. Una nube di cenere, partita da qualche isola, coprì il cielo, e il sole divenne un disco pallido. Nella terza serra la temperatura cominciò a scendere. Il meccanico calcolò che le pietre avrebbero rallentato e che la stufa, in una settimana, avrebbe riportato il calore al suo valore. La previsione era corretta.
+Il ventottesimo giorno il vento girò. La cenere del Tifone, che fino ad allora era stata spinta al largo, coprì il cielo, e il sole divenne un disco pallido. Nella terza serra la temperatura cominciò a scendere. Alnus calcolò che le pietre avrebbero rallentato e che la stufa, in una settimana, avrebbe riportato il calore al suo valore. La previsione era corretta.
 
-Il trentesimo giorno sui vetri della serra comparve la brina. Era una striscia bianca, lungo il bordo inferiore, e la poca luce che la raggiungeva veniva rimandata verso il mare. Il giorno seguente la striscia era più larga. La serra si raffreddava perché era bianca, e diventava più bianca perché si raffreddava. Il meccanico rifece il calcolo e si accorse di avere dimenticato qualcosa. La stufa aveva bisogno di una settimana, e al ghiaccio ne bastava mezza.
+Il trentesimo giorno sui vetri della serra comparve la brina. Era una striscia bianca, lungo il bordo inferiore, e la poca luce che la raggiungeva veniva rimandata verso il mare. Il giorno seguente la striscia era più larga. La serra si raffreddava perché era bianca, e diventava più bianca perché si raffreddava. Alnus rifece il calcolo e si accorse di avere dimenticato qualcosa. La stufa aveva bisogno di una settimana, e al ghiaccio ne bastava mezza.
 
 ## Esercizi {#esercizi}
 

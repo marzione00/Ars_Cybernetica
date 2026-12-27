@@ -43,10 +43,12 @@ def main():
             )
             context.set_offline(True)
             for address, selector in (
-                ('', '.choices .cover svg'),
+                ('', '.isle .count'),
                 *((path + '/', '.figure .count') for path in CHAPTERS),
                 ('lab.html', '.machine .results'),
                 *((f'en/{path}/', '.figure .count') for path in CHAPTERS),
+                ('pianeta.html', '.globe'),
+                ('gioco.html', '.place'),
                 ('crediti.html', '.licence'),
             ):
                 page.goto(base + address)

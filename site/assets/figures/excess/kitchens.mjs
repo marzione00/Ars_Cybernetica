@@ -1,9 +1,9 @@
-// The deck of the Amphitrite on the morning after the alarm: the machines of the kitchens stopped, and around them those
+// The terraces of Themis on the morning after the alarm: the machines of the kitchens stopped, and around them those
 // that the alarm has reached afterwards.
 import { it } from '../../common/i18n.mjs';
 import { grid } from '../../system/network.mjs';
 import { Scene } from '../engine/scene.mjs';
-import { hull } from '../hull.mjs';
+import { island } from '../island.mjs';
 
 const [SIDE, STEP, X, Y] = [18, 48, 62, 14];
 const KITCHENS = new Set([10, 11, 18, 19]);
@@ -11,9 +11,9 @@ const REACHED = new Set([2, 9, 12, 17, 20, 26, 27]);
 
 export function figure() {
   const scene = new Scene(
-    it`Il ponte dell’Anfitrite: le macchine delle cucine sono ferme, e altre intorno a loro sono state fermate in seguito dagli allarmi`,
+    it`Una terrazza di Themis: le macchine delle cucine sono ferme, e altre intorno a loro sono state fermate in seguito dagli allarmi`,
   );
-  hull(scene);
+  island(scene);
   const { places, links } = grid(40);
   const corner = i => [X + places[i][0] * STEP, Y + places[i][1] * 28];
   const middle = i => corner(i).map(v => v + SIDE / 2);

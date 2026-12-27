@@ -1,6 +1,6 @@
 ---
-sottotitolo: Cronache dell’Anfitrite · Quattro uffici
-apertura: La scheda della terza serra era tornata, e il rilevatore che un tempo l’aveva riconosciuta era stato sostituito. Il comandante domandò di chi fosse il compito di ricordare in un ufficio dove ogni elemento può essere cambiato.
+sottotitolo: Cronache di Themis · Quattro uffici
+apertura: La scheda della terza serra era tornata, e il rilevatore che un tempo l’aveva riconosciuta era stato sostituito. Il provveditore Ilex domandò di chi fosse il compito di ricordare in un ufficio dove ogni elemento può essere cambiato.
 copertina: uffici
 ---
 
@@ -20,11 +20,11 @@ La stessa difficoltà si presenta a chi costruisce una difesa artificiale. Un si
 
 ## Il registro delle schede trovate {#registro_trovate}
 
-La risposta dello scrivano al comandante fu la più naturale. Bastava riaprire l’elenco delle schede vietate, fermo da mesi a undici righe, e aggiungervi ogni scheda che venisse scoperta. L’elenco poteva soltanto allungarsi, e non avrebbe dimenticato nulla. La sesta scheda, se vi fosse stata iscritta la prima volta, non sarebbe passata.
+La risposta dello scrivano Cyperus a Ilex fu la più naturale. Bastava riaprire l’elenco delle schede vietate, fermo da mesi a undici righe, e aggiungervi ogni scheda che venisse scoperta. L’elenco poteva soltanto allungarsi, e non avrebbe dimenticato nulla. La sesta scheda, se vi fosse stata iscritta la prima volta, non sarebbe passata.
 
-La dottoressa ne riconobbe il vantaggio e fece due obiezioni. Una riga dell’elenco riconosce una sola scheda. Il rilevatore che aveva scoperto la prima ne riconosceva invece molte altre, tutte quelle che avevano in comune con esso otto posizioni contigue, e fra queste buona parte delle versioni che se ne potevano ottenere cambiando qualche foro. Era preferibile conservare il rilevatore. La seconda obiezione riguardava il luogo. Dopo l’incidente delle duecentottantaquattro copie si sapeva che le schede passavano da una macchina all’altra senza attraversare l’ufficio, e un unico ufficio non poteva vederle.
+La dottoressa Silene ne riconobbe il vantaggio e fece due obiezioni. Una riga dell’elenco riconosce una sola scheda. Il rilevatore che aveva scoperto la prima ne riconosceva invece molte altre, tutte quelle che avevano in comune con esso otto posizioni contigue, e fra queste buona parte delle versioni che se ne potevano ottenere cambiando qualche foro. Era preferibile conservare il rilevatore. La seconda obiezione riguardava il luogo. Dopo l’incidente delle duecentottantaquattro copie si sapeva che le schede passavano da una macchina all’altra senza attraversare l’ufficio, e un unico ufficio non poteva vederle.
 
-Si decise perciò di dividerlo in quattro, uno per ciascun ponte e uno in sala macchine. Ognuno ebbe cento posti. Ogni mattina i mozzi facevano passare davanti ai cento rilevatori le copie che avrebbero consegnato in giornata nella loro parte della nave, e se una veniva riconosciuta l’allarme, percorrendo i fogli delle consegne, valeva anche per le altre tre. Restava da stabilire chi occupasse i cento posti, e per quanto tempo.
+Si decise perciò di dividerlo in quattro, uno per ciascuna terrazza e uno nella sala della macchina. Ognuno ebbe cento posti. Ogni mattina gli apprendisti facevano passare davanti ai cento rilevatori le copie che avrebbero consegnato in giornata nella loro parte dell’isola, e se una veniva riconosciuta l’allarme, percorrendo i fogli delle consegne, valeva anche per le altre tre. Restava da stabilire chi occupasse i cento posti, e per quanto tempo.
 
 ## Cinquanta calcolatori {#lisys}
 
@@ -36,13 +36,13 @@ Ogni calcolatore ospita cento rilevatori, stringhe casuali di 49 bit che riconos
 La vita di un rilevatore secondo Hofmeyr e Forrest. Da tre dei suoi stadi si esce per essere sostituiti, e da uno soltanto si passa alla memoria.
 ```
 
-Nella figura vi sono quattro decisioni, e a ciascuna corrisponde un numero da scegliere. Si deve stabilire per quanti giorni un rilevatore resti in prova, per quanti rimanga in servizio, quante volte debba riconoscere qualcosa prima di dare l’allarme, quanti posti siano riservati alla memoria. Hofmeyr e Forrest scelsero quattro giorni di prova, una vita media di quattordici, dieci riconoscimenti, e una memoria che poteva occupare al massimo un decimo dei posti. Le prossime sezioni esaminano le scelte una alla volta, nell’ufficio di cento posti dell’*Anfitrite*, con schede di sedici posizioni e la soglia di otto posizioni contigue.
+Nella figura vi sono quattro decisioni, e a ciascuna corrisponde un numero da scegliere. Si deve stabilire per quanti giorni un rilevatore resti in prova, per quanti rimanga in servizio, quante volte debba riconoscere qualcosa prima di dare l’allarme, quanti posti siano riservati alla memoria. Hofmeyr e Forrest scelsero quattro giorni di prova, una vita media di quattordici, dieci riconoscimenti, e una memoria che poteva occupare al massimo un decimo dei posti. Le prossime sezioni esaminano le scelte una alla volta, nell’ufficio di cento posti di Themis, con schede di sedici posizioni e la soglia di otto posizioni contigue.
 
 ## I giorni di prova {#prova}
 
-Il registro del meccanico contava sessanta schede in servizio, e nel capitolo 4 i rilevatori erano stati confrontati con tutte. I quattro uffici rinunciarono al registro. Il meccanico cambiava le schede senza avvisare, e un elenco inesatto avrebbe prodotto rilevatori che segnalano le schede della nave. Un rilevatore nuovo veniva invece messo in un vassoio a parte, davanti al quale le copie passavano come davanti agli altri. Se in quei giorni ne riconosceva una finiva nella stufa, e un altro prendeva il suo posto.
+Il registro del meccanico Alnus contava sessanta schede in servizio, e nel capitolo 4 i rilevatori erano stati confrontati con tutte. I quattro uffici rinunciarono al registro. Alnus cambiava le schede senza avvisare, e un elenco inesatto avrebbe prodotto rilevatori che segnalano le schede dell’isola. Un rilevatore nuovo veniva invece messo in un vassoio a parte, davanti al quale le copie passavano come davanti agli altri. Se in quei giorni ne riconosceva una finiva nella stufa, e un altro prendeva il suo posto.
 
-Una scheda della nave passava in media una volta ogni due giorni. In un solo giorno di prova un rilevatore ne incontra perciò meno di metà, e può entrare in servizio pur riconoscendone una che non ha visto. La segnalerà la prima volta che la incontra, e l’allarme sarà falso.
+Una scheda dell’isola passava in media una volta ogni due giorni. In un solo giorno di prova un rilevatore ne incontra perciò meno di metà, e può entrare in servizio pur riconoscendone una che non ha visto. La segnalerà la prima volta che la incontra, e l’allarme sarà falso.
 
 ```banco nome=ufficio titolo="Un ufficio in regime" vista=office
 // Cento rilevatori che entrano in prova, prestano servizio e vengono sostituiti.
@@ -51,11 +51,11 @@ Una scheda della nave passava in media una volta ogni due giorni. In un solo gio
 param "giorni di prova" T = 4 in 1..14;
 // Quanti giorni resta in servizio, in media.
 param "giorni di servizio" V = 14 in 2..60;
-// Le sessanta schede della nave.
+// Le sessanta schede dell’isola.
 let S = strings(60, 16);
 // Cento posti, e otto posizioni contigue per un riconoscimento.
 let U = office(100, 8, T, V);
-// Ogni scheda della nave passa in media in mezza copia al giorno.
+// Ogni scheda dell’isola passa in media in mezza copia al giorno.
 let P = traffic(S, 0.5);
 // Trecento giorni di servizio.
 let W = serve(U, P, 300);
@@ -71,23 +71,23 @@ Con quattro giorni di prova il primo campione dà 0,71 falsi allarmi al giorno. 
 Ogni durata della prova corrisponde a un punto. La linea è la previsione del calcolo che segue, i cerchi sono medie di cento simulazioni.
 ```
 
-L’articolo del 2000 permette di controllare il conto su un caso reale. Una prova di quattro giorni seguita da quattordici di servizio occupa quattro giorni su diciotto, il 22% del tempo. La quota di rilevatori immaturi misurata da Hofmeyr e Forrest fu del 23%, con un’incertezza di un punto. Sulla nave è maggiore perché le sessanta schede escludono molti candidati, e occorrono in media quasi tre candidati perché uno superi la prova.
+L’articolo del 2000 permette di controllare il conto su un caso reale. Una prova di quattro giorni seguita da quattordici di servizio occupa quattro giorni su diciotto, il 22% del tempo. La quota di rilevatori immaturi misurata da Hofmeyr e Forrest fu del 23%, con un’incertezza di un punto. Sull’isola è maggiore perché le sessanta schede escludono molti candidati, e occorrono in media quasi tre candidati perché uno superi la prova.
 
 ```calcolo titolo="Quanti falsi allarmi attendersi"
-Due schede casuali hanno otto posizioni contigue uguali con probabilità $P_M = 5/256$. Un candidato riconosce quindi in media $\lambda = 60 \, P_M \approx 1{,}17$ schede della nave. Una scheda che passa in $a$ copie al giorno in media, con legge di Poisson, non si presenta affatto in $T$ giorni con probabilità $e^{-a T}$. Il candidato supera la prova se non ne incontra alcuna, cioè con probabilità
+Due schede casuali hanno otto posizioni contigue uguali con probabilità $P_M = 5/256$. Un candidato riconosce quindi in media $\lambda = 60 \, P_M \approx 1{,}17$ schede dell’isola. Una scheda che passa in $a$ copie al giorno in media, con legge di Poisson, non si presenta affatto in $T$ giorni con probabilità $e^{-a T}$. Il candidato supera la prova se non ne incontra alcuna, cioè con probabilità
 
 $$\pi(T) = e^{-\lambda (1 - e^{-a T})}$$
 
-Per $a = 1/2$ e $T = 4$ si ha $\pi \approx 0{,}36$. Un rilevatore che l’ha superata riconosce ancora, senza che nessuno lo sappia, $\lambda \, e^{-a T} \approx 0{,}16$ schede della nave. In un ufficio di cento posti ne entrano in servizio 5,2 al giorno, e il 13% di essi incontra una di quelle schede prima di essere sostituito. Il prodotto è 0,69 falsi allarmi al giorno. Trecento simulazioni danno in media 0,70.
+Per $a = 1/2$ e $T = 4$ si ha $\pi \approx 0{,}36$. Un rilevatore che l’ha superata riconosce ancora, senza che nessuno lo sappia, $\lambda \, e^{-a T} \approx 0{,}16$ schede dell’isola. In un ufficio di cento posti ne entrano in servizio 5,2 al giorno, e il 13% di essi incontra una di quelle schede prima di essere sostituito. Il prodotto è 0,69 falsi allarmi al giorno. Trecento simulazioni danno in media 0,70.
 
 Ogni giorno di prova in più riduce le schede sconosciute di un fattore $e^{-a} \approx 0{,}61$. I falsi allarmi diminuiscono quindi in modo esponenziale, mentre il tempo sottratto al servizio cresce soltanto in proporzione.
 ```
 
-Una prova più lunga sembra allora sempre conveniente, purché l’ufficio abbia posti a sufficienza. La dottoressa la fissò in quattro giorni, e rimandò la decisione definitiva a quando avesse capito che cosa accade alle schede estranee.
+Una prova più lunga sembra allora sempre conveniente, purché l’ufficio abbia posti a sufficienza. Silene la fissò in quattro giorni, e rimandò la decisione definitiva a quando avesse capito che cosa accade alle schede estranee.
 
 ## Perché sostituire ciò che funziona {#ricambio}
 
-Un rilevatore che ha superato la prova e non ha dato falsi allarmi non presenta alcun difetto. Il meccanico, che avrebbe tenuto in funzione una pompa in quelle condizioni fino alla fine del viaggio, domandò per quale ragione dovesse essere sostituito dopo due settimane.
+Un rilevatore che ha superato la prova e non ha dato falsi allarmi non presenta alcun difetto. Alnus, che avrebbe tenuto in funzione una pompa in quelle condizioni fino a consumarla, domandò per quale ragione dovesse essere sostituito dopo due settimane.
 
 La ragione riguarda le schede che l’ufficio lascia passare. Cento rilevatori con soglia di otto posizioni riconoscono circa due terzi delle schede estranee, e un terzo sfugge. Se i rilevatori restano gli stessi, sono sempre le stesse a sfuggire. Una scheda passata una volta passerà ogni volta, e chi l’ha messa in circolazione, avendolo scoperto, può servirsene quanto vuole. Hofmeyr e Forrest giustificano con questo argomento la durata limitata dei loro rilevatori. Una difesa che cambia ha altrettante lacune di una difesa fissa, e nessuno può sapere dove si troveranno domani.
 
@@ -96,7 +96,7 @@ La ragione riguarda le schede che l’ufficio lascia passare. Cento rilevatori c
 
 // Con quattrocento giorni i rilevatori restano quasi sempre gli stessi.
 param "giorni di servizio" V = 14 in 2..400;
-// Le schede della nave.
+// Le schede dell’isola.
 let S = strings(60, 16);
 // Venti schede estranee.
 let X = without(strings(20, 16), S);
@@ -121,22 +121,22 @@ La quota di schede ancora sconosciute dopo uno, due, tre arrivi. All’inizio il
 ```avanzato titolo="Perché la discesa non è più rapida"
 Dopo il primo arrivo resta sconosciuto il 35,5% delle schede. Se a ogni ritorno la scheda trovasse un ufficio del tutto nuovo, e se tutte le schede fossero ugualmente riconoscibili, dopo il secondo ne resterebbe il quadrato, cioè il 12,6%. Se ne osserva il 23,8%.
 
-Fra un arrivo e il successivo trascorrono in media venti giorni, e un rilevatore su quattro è ancora al proprio posto, poiché $e^{-20/14} \approx 0{,}24$. Vi è poi una causa che il tempo non elimina. Una scheda estranea simile a molte schede della nave può essere riconosciuta soltanto da pochi rilevatori, giacché quasi tutti quelli adatti vengono scartati durante la prova. Le schede facili vengono scoperte al primo o al secondo arrivo, e fra quelle rimaste le difficili sono sempre più numerose. Al limite si trovano le lacune del capitolo 4, che nessun rilevatore ammesso riconosce.
+Fra un arrivo e il successivo trascorrono in media venti giorni, e un rilevatore su quattro è ancora al proprio posto, poiché $e^{-20/14} \approx 0{,}24$. Vi è poi una causa che il tempo non elimina. Una scheda estranea simile a molte schede dell’isola può essere riconosciuta soltanto da pochi rilevatori, giacché quasi tutti quelli adatti vengono scartati durante la prova. Le schede facili vengono scoperte al primo o al secondo arrivo, e fra quelle rimaste le difficili sono sempre più numerose. Al limite si trovano le lacune del capitolo 4, che nessun rilevatore ammesso riconosce.
 ```
 
-Le lacune non dipendono dal ricambio, perché derivano dal registro. Quella della nave ne ammette 258, quattro ogni mille schede estranee, e le ammette per tutti e quattro gli uffici. Hofmeyr e Forrest vi posero rimedio facendo leggere a ogni calcolatore le connessioni a modo proprio, con le posizioni rimescolate secondo un ordine diverso.
+Le lacune non dipendono dal ricambio, perché derivano dal registro. Quella dell’isola ne ammette 258, quattro ogni mille schede estranee, e le ammette per tutti e quattro gli uffici. Hofmeyr e Forrest vi posero rimedio facendo leggere a ogni calcolatore le connessioni a modo proprio, con le posizioni rimescolate secondo un ordine diverso.
 
 ```avanzato titolo="Quattro uffici, quattro modi di leggere"
 Si supponga che ogni ufficio legga le sedici posizioni in un ordine fissato a caso, uguale per le schede e per i rilevatori. Otto posizioni contigue per un ufficio sono sparse per un altro. Il registro è lo stesso, e i blocchi di otto posizioni che se ne ricavano sono differenti, sicché ogni ufficio ha lacune proprie.
 
-Esaminando tutte le 65.536 stringhe, il registro della nave ha 258 lacune nell’ordine naturale. Le schede che sono lacune per tutti e quattro gli uffici, in quattro ordini scelti a caso, sono due. Ripetendo il calcolo su trenta registri le lacune di un ufficio sono in media 253, e quelle comuni a quattro uffici sono in tutto sedici, una ogni due registri. Nell’articolo del 2000 la diversità delle letture migliora fino a tre volte il riconoscimento delle stringhe più simili al proprio. Nello studio del 2005, su dati diversi, lo stesso accorgimento non produsse un miglioramento misurabile.
+Esaminando tutte le 65.536 stringhe, il registro dell’isola ha 258 lacune nell’ordine naturale. Le schede che sono lacune per tutti e quattro gli uffici, in quattro ordini scelti a caso, sono due. Ripetendo il calcolo su trenta registri le lacune di un ufficio sono in media 253, e quelle comuni a quattro uffici sono in tutto sedici, una ogni due registri. Nell’articolo del 2000 la diversità delle letture migliora fino a tre volte il riconoscimento delle stringhe più simili al proprio. Nello studio del 2005, su dati diversi, lo stesso accorgimento non produsse un miglioramento misurabile.
 ```
 
 ## Una scheda che passa tutti i giorni {#abitudine}
 
-Lo scrivano, che teneva il conto degli arrivi, notò un’eccezione. Una scheda di provenienza ignota passava quasi ogni mattina dall’ufficio del ponte inferiore, e non era mai stata segnalata. Apparteneva a un ventilatore acquistato all’ultimo scalo, e il meccanico confermò di non averla mai iscritta nel registro.
+Cyperus, che teneva il conto degli arrivi, notò un’eccezione. Una scheda di provenienza ignota passava quasi ogni mattina dall’ufficio della terrazza inferiore, e non era mai stata segnalata. Apparteneva a un ventilatore arrivato con l’ultimo battello, e Alnus confermò di non averla mai iscritta nel registro.
 
-Il ricambio spiega l’accaduto. Un rilevatore capace di riconoscerla avrebbe dovuto trascorrere quattro giorni in prova senza incontrarla. Una scheda che passa ogni giorno elimina tutti i rilevatori che la riguardano prima che entrino in servizio, esattamente come fanno le schede della nave. La prova non sa distinguere ciò che è proprio da ciò che è frequente.
+Il ricambio spiega l’accaduto. Un rilevatore capace di riconoscerla avrebbe dovuto trascorrere quattro giorni in prova senza incontrarla. Una scheda che passa ogni giorno elimina tutti i rilevatori che la riguardano prima che entrino in servizio, esattamente come fanno le schede dell’isola. La prova non sa distinguere ciò che è proprio da ciò che è frequente.
 
 ```figura nome=abitudine
 La scoperta di una scheda estranea dipende da quanto spesso ritorna. Sull’asse orizzontale ogni segno vale il doppio del precedente.
@@ -148,9 +148,9 @@ L’organismo si trova davanti alla stessa ambiguità, e il capitolo 4 ne ha dat
 
 ## Tre copie in un giorno {#pazienza}
 
-Finora un solo riconoscimento è bastato a dare l’allarme. Una scheda dannosa e una scheda della nave sfuggita alla prova differiscono però in un aspetto che non è scritto nei loro fori. La prima arriva in molte copie ravvicinate, perché si riproduce. La seconda passa di tanto in tanto. LISYS se ne serve attribuendo a ogni rilevatore un contatore, che cresce a ogni riconoscimento e si azzera con il tempo, e facendo scattare l’allarme soltanto oltre un certo valore.
+Finora un solo riconoscimento è bastato a dare l’allarme. Una scheda dannosa e una scheda dell’isola sfuggita alla prova differiscono però in un aspetto che non è scritto nei loro fori. La prima arriva in molte copie ravvicinate, perché si riproduce. La seconda passa di tanto in tanto. LISYS se ne serve attribuendo a ogni rilevatore un contatore, che cresce a ogni riconoscimento e si azzera con il tempo, e facendo scattare l’allarme soltanto oltre un certo valore.
 
-Nei quattro uffici il conto ricominciava ogni mattina. Una scheda della nave passa in media in mezza copia al giorno, una estranea in cinque.
+Nei quattro uffici il conto ricominciava ogni mattina. Una scheda dell’isola passa in media in mezza copia al giorno, una estranea in cinque.
 
 ```figura nome=pazienza
 Il numero di copie che passano in un giorno. Le barre attenuate restano al di sotto della soglia e non producono allarmi.
@@ -163,7 +163,7 @@ Il numero di copie che passano in un giorno. Le barre attenuate restano al di so
 param "copie richieste" k = 3 in 1..8;
 // In quante copie arriva una scheda estranea, in media.
 param "copie di una scheda estranea" m = 5 in 1..20;
-// Le schede della nave.
+// Le schede dell’isola.
 let S = strings(60, 16);
 // Tremila schede estranee: è raro che una ritorni.
 let X = without(strings(3000, 16), S);
@@ -185,7 +185,7 @@ Il secondo cursore mostra a quale avversario la difesa resta esposta. Una scheda
 
 ## Il secondo segnale {#conferma}
 
-Quando un rilevatore dava l’allarme, la dottoressa andava a vedere. Se la scheda apparteneva alla nave il rilevatore finiva nella stufa, se era estranea veniva lodato. La verifica costava tempo, e aveva un effetto che si coglie immaginando di abolirla. Un rilevatore che riconosce una scheda della nave la segnala il 39% dei giorni, e senza verifica lo farebbe per tutte le due settimane della sua vita, all’incirca cinque volte. Con la verifica lo fa una volta sola.
+Quando un rilevatore dava l’allarme, Silene andava a vedere. Se la scheda apparteneva all’isola il rilevatore finiva nella stufa, se era estranea veniva lodato. La verifica costava tempo, e aveva un effetto che si coglie immaginando di abolirla. Un rilevatore che riconosce una scheda dell’isola la segnala il 39% dei giorni, e senza verifica lo farebbe per tutte le due settimane della sua vita, all’incirca cinque volte. Con la verifica lo fa una volta sola.
 
 Nel 1970 Peter Bretscher e Melvin Cohn avevano attribuito al sistema immunitario un controllo dello stesso genere. Un linfocita che riconosce il proprio antigene riceve un primo segnale. Se ne riceve anche un secondo, di altra origine, si attiva. Se il primo rimane solo, il linfocita viene messo fuori gioco. I linfociti pericolosi sfuggiti al timo si eliminerebbero quindi da sé, alla prima occasione in cui riconoscono qualcosa che nessun altro ha trovato sospetto.
 
@@ -203,16 +203,16 @@ I due privilegi rispondono a difetti diversi. La lunga vita fa sì che il rileva
 
 Hofmeyr e Forrest misurarono l’effetto complessivo con mille connessioni estranee generate a caso. Al primo passaggio ne fu riconosciuto il 25%. Venti giorni più tardi, con una memoria che poteva occupare al massimo un decimo dei rilevatori, le stesse connessioni furono presentate di nuovo, e ne fu riconosciuto il 75%.
 
-Il comandante ebbe così la risposta che attendeva. In ciascun ufficio una parte dei cento posti sarebbe spettata ai rilevatori che avevano scoperto qualcosa. Rimaneva da decidere quanti posti concedere, e lo scrivano osservò che ogni posto dato alla memoria era tolto alla ricerca di schede nuove.
+Ilex ebbe così la risposta che attendeva. In ciascun ufficio una parte dei cento posti sarebbe spettata ai rilevatori che avevano scoperto qualcosa. Rimaneva da decidere quanti posti concedere, e Cyperus osservò che ogni posto dato alla memoria era tolto alla ricerca di schede nuove.
 
 ```banco nome=memoria titolo="I posti della memoria" vista=office
 // Due schede estranee su tre sono già arrivate in passato. I rilevatori che le scoprono possono essere conservati.
 
 // Quanti posti, su cento, spettano al massimo alla memoria.
 param "posti per la memoria" m = 20 in 0..50;
-// Quale quota delle schede della nave viene sostituita ogni giorno.
-param "schede della nave sostituite al giorno" c = 0 in 0..0.05;
-// Le schede della nave.
+// Quale quota delle schede dell’isola viene sostituita ogni giorno.
+param "schede dell’isola sostituite al giorno" c = 0 in 0..0.05;
+// Le schede dell’isola.
 let S = strings(60, 16);
 // Dieci schede estranee che ritornano.
 let K = without(strings(10, 16), S);
@@ -234,18 +234,18 @@ show "posti occupati dalla memoria" kept(W);
 show "falsi allarmi al giorno" mistakes(W);
 ```
 
-La proporzione fra ritorni e novità è quella suggerita dai virus del 1995, dieci dei quali avevano causato più di due incidenti su tre. Senza memoria vengono scoperti il 60% dei ritorni, con venti posti il 91%. I primi dieci posti danno la maggior parte del guadagno, perché dieci sono le schede da ricordare. Il timore dello scrivano si rivela infondato. Le schede nuove scoperte passano dal 63 al 70%. Un rilevatore conservato riconosce anche schede diverse da quella che gli ha procurato il posto, ed è sempre in servizio, mentre gli altri trascorrono un terzo del tempo in prova.
+La proporzione fra ritorni e novità è quella suggerita dai virus del 1995, dieci dei quali avevano causato più di due incidenti su tre. Senza memoria vengono scoperti il 60% dei ritorni, con venti posti il 91%. I primi dieci posti danno la maggior parte del guadagno, perché dieci sono le schede da ricordare. Il timore di Cyperus si rivela infondato. Le schede nuove scoperte passano dal 63 al 70%. Un rilevatore conservato riconosce anche schede diverse da quella che gli ha procurato il posto, ed è sempre in servizio, mentre gli altri trascorrono un terzo del tempo in prova.
 
 Oltre i venti posti non accade più nulla. Portando il cursore a cinquanta la memoria continua a occuparne in media diciassette, dato che un nuovo rilevatore viene conservato soltanto se la scheda non era già ricordata. La memoria cresce finché ha qualcosa da aggiungere, e il limite serve per i casi in cui le schede estranee siano moltissime. Quando lo si raggiunge, ARTIS sacrifica la memoria rimasta inattiva più a lungo.
 
-## Una nave che cambia {#cambiamento}
+## Un’isola che cambia {#cambiamento}
 
-Se le cose stessero così converrebbe conservare tutto ciò che ha avuto successo, e il ricambio avrebbe soltanto il compito di riempire i vuoti. Il secondo cursore del banco introduce la circostanza che lo impedisce. Il meccanico sostituiva di continuo qualche scheda, e un rilevatore conservato non aveva mai visto quelle nuove. Aveva superato la prova con le schede di allora.
+Se le cose stessero così converrebbe conservare tutto ciò che ha avuto successo, e il ricambio avrebbe soltanto il compito di riempire i vuoti. Il secondo cursore del banco introduce la circostanza che lo impedisce. Alnus sostituiva di continuo qualche scheda, e un rilevatore conservato non aveva mai visto quelle nuove. Aveva superato la prova con le schede di allora.
 
-Portando a una su cento la quota di schede sostituite ogni giorno, i ritorni scoperti scendono dal 91 al 75%. Con cinque su cento sono il 62%, come in un ufficio senza memoria. Nello stesso tempo i posti occupati si riducono a sette e poi a due. Nessuno ha deciso di svuotarli. Una memoria dà l’allarme alla prima copia, e basta che la nave adotti una scheda che le somiglia perché l’allarme sia falso, la verifica lo smentisca e il rilevatore venga perduto.
+Portando a una su cento la quota di schede sostituite ogni giorno, i ritorni scoperti scendono dal 91 al 75%. Con cinque su cento sono il 62%, come in un ufficio senza memoria. Nello stesso tempo i posti occupati si riducono a sette e poi a due. Nessuno ha deciso di svuotarli. Una memoria dà l’allarme alla prima copia, e basta che l’isola adotti una scheda che le somiglia perché l’allarme sia falso, la verifica lo smentisca e il rilevatore venga perduto.
 
 ```figura nome=ricordo
-Il valore della memoria al variare della rapidità con cui la nave cambia. La linea inferiore non ne risente, perché i rilevatori comuni vengono sostituiti più in fretta delle schede.
+Il valore della memoria al variare della rapidità con cui l’isola cambia. La linea inferiore non ne risente, perché i rilevatori comuni vengono sostituiti più in fretta delle schede.
 ```
 
 ```calcolo titolo="Quanto dura un ricordo"
@@ -258,11 +258,11 @@ Con $N_S = 60$, $P_M = 5/256$ e $c = 0{,}01$ risulta $L \approx 85$ giorni. Con 
 Il conto si può controllare senza seguire alcun rilevatore. Ogni memoria perduta produce un falso allarme, e con $M$ memorie se ne attendono in più $M / L$ al giorno. Nelle simulazioni con $c = 0{,}01$ le memorie sono in media 7,3 e i falsi allarmi passano da 0,29 a 0,37 al giorno. Si ottiene $L \approx 7{,}3 / 0{,}08 \approx 90$ giorni.
 ```
 
-Ne discende una regola. Le dieci schede dell’esempio ritornano ciascuna ogni cinquanta giorni in media. Un ricordo che dura ottantacinque giorni assiste di solito al ritorno, uno che ne dura diciassette di solito è già scomparso. Conservare un rilevatore è utile quando la minaccia ritorna prima che la nave sia cambiata abbastanza da renderlo pericoloso. La memoria di un sistema difensivo ha dunque una durata conveniente, e a fissarla è la velocità con cui cambia ciò che viene protetto.
+Ne discende una regola. Le dieci schede dell’esempio ritornano ciascuna ogni cinquanta giorni in media. Un ricordo che dura ottantacinque giorni assiste di solito al ritorno, uno che ne dura diciassette di solito è già scomparso. Conservare un rilevatore è utile quando la minaccia ritorna prima che l’isola sia cambiata abbastanza da renderlo pericoloso. La memoria di un sistema difensivo ha dunque una durata conveniente, e a fissarla è la velocità con cui cambia ciò che viene protetto.
 
 ## Un punto su una curva {#equilibrio}
 
-La dottoressa riunì i risultati in un solo disegno, prendendo una nave che sostituisce una scheda su cento al giorno. Un ufficio vi è rappresentato da un punto, che indica quante schede estranee scopre e quante volte si sbaglia. Cambiando il numero di copie richieste il punto si sposta lungo una curva.
+Silene riunì i risultati in un solo disegno, prendendo un’isola che sostituisce una scheda su cento al giorno. Un ufficio vi è rappresentato da un punto, che indica quante schede estranee scopre e quante volte si sbaglia. Cambiando il numero di copie richieste il punto si sposta lungo una curva.
 
 ```figura nome=equilibrio
 Le scoperte e i falsi allarmi al variare delle copie richieste, da una a sei, in media su trecento simulazioni. Due schede estranee su tre sono ritorni.
@@ -272,7 +272,7 @@ La curva è ripida a sinistra e quasi piatta a destra. Partendo da zero falsi al
 
 La memoria sposta l’intera curva verso l’alto, e in questo consiste il suo contributo. Vi è tuttavia un’eccezione nell’angolo inferiore, dove le due curve si incrociano. Una memoria si accontenta di una copia qualunque sia la soglia imposta agli altri rilevatori, e i suoi falsi allarmi non possono essere eliminati aumentandola. Un ufficio che non sopportasse più di un falso allarme ogni due settimane farebbe meglio a rinunciare a ricordare.
 
-La parola equilibrio indica qui una situazione diversa da quella del capitolo precedente. Nessuna forza riporta l’ufficio nel punto scelto. Chi lo ha progettato ve lo ha collocato, e se la nave comincia a cambiare più in fretta il punto si sposta senza che alcun allarme lo segnali.
+La parola equilibrio indica qui una situazione diversa da quella del capitolo precedente. Nessuna forza riporta l’ufficio nel punto scelto. Chi lo ha progettato ve lo ha collocato, e se l’isola comincia a cambiare più in fretta il punto si sposta senza che alcun allarme lo segnali.
 
 ## LISYS alla prova {#verifica}
 
@@ -294,25 +294,35 @@ Il giudizio va accostato a ciò che i calcoli hanno mostrato. LISYS funziona con
 
 ## Un ufficio, una rete, un organismo {#paragone}
 
-| Funzione | L’ufficio dell’*Anfitrite* | LISYS | Vertebrato |
+| Funzione | L’ufficio di Themis | LISYS | Vertebrato |
 | --- | --- | --- | --- |
 | Che cosa viene riconosciuto | Una scheda di sedici fori | Una connessione, 49 bit | Un frammento di molecola |
 | Dove avviene la prova | In un vassoio, fra le schede di passaggio | Nella rete, fra il traffico ordinario | Nel timo, prima dell’ingresso in circolazione |
-| Chi conferma | La dottoressa | L’operatore, entro un giorno | Un secondo segnale di altre cellule |
+| Chi conferma | Silene | L’operatore, entro un giorno | Un secondo segnale di altre cellule |
 | Durata di un elemento comune | Due settimane | Due settimane | Variabile, da giorni ad anni |
 | Forma della memoria | Un rilevatore conservato | Un rilevatore conservato, copiato nei nodi vicini | Una popolazione di cellule e di anticorpi che si rinnova |
 
 L’ultima riga contiene la differenza maggiore. Nei due sistemi artificiali ricordare significa sottrarre un pezzo alla sostituzione. Nelle Fær Øer il ricordo del 1781 aveva attraversato sessantacinque anni in un corpo che sostituiva i propri elementi, compresi con ogni probabilità quelli incaricati di ricordare. Una popolazione può conservare un carattere che nessuno dei suoi membri conserva, purché chi muore venga sostituito da chi gli somiglia. LISYS non dispone di nulla di simile, poiché i suoi rilevatori non si riproducono. Un’obiezione dello stesso genere si presenterà per la biosfera, che da miliardi di anni mantiene le condizioni della vita attraverso specie quasi tutte estinte.
 
-Vi è poi la questione di ciò che viene appreso. L’ufficio non ha mai posseduto una definizione di scheda dannosa. Ha ricavato dall’abitudine una definizione di proprio, e dalla verifica della dottoressa la correzione degli errori. Tutto ciò che sa del danno gli proviene da quest’ultima.
+Vi è poi la questione di ciò che viene appreso. L’ufficio non ha mai posseduto una definizione di scheda dannosa. Ha ricavato dall’abitudine una definizione di proprio, e dalla verifica di Silene la correzione degli errori. Tutto ciò che sa del danno gli proviene da quest’ultima.
+
+## Dall’isola alla Terra {#terra}
+
+Il carbonio, l’azoto e lo zolfo girano per la Terra perché vi sono reazioni che i minerali da soli compiono a stento. I microbi le eseguono con poche macchine molecolari, inventate in tempi antichissimi e rimaste quasi identiche. Paul Falkowski, Tom Fenchel ed Edward Delong hanno osservato nel 2008 che le specie si estinguono e le macchine restano, perché i geni che le descrivono passano da un microbo all’altro.
+
+```figura nome=isola_6
+Il sesto anello dell’isola, la memoria, e ciò che vi corrisponde sulla Terra.
+```
+
+È una memoria senza ufficio. Nessun rilevatore viene conservato per ordine di qualcuno, e le copie sono disperse in innumerevoli depositi, sicché nessuna catastrofe le raggiunge tutte. Una Terra che perdesse la maggior parte delle specie conserverebbe le ricette per ricominciare. Il paragone con questo capitolo mostra anche che cosa manchi. La dottoressa ricorda i nemici per riconoscerli al ritorno. I geni dei microbi conservano ciò che ha dato da vivere a chi li portava, e non contengono alcuna istruzione su come debba essere il pianeta.
 
 ## La verifica che non vi fu {#notte}
 
-I quattro uffici lavorarono per tre mesi come previsto. La sesta scheda si ripresentò due volte e fu tolta alla prima copia. Il comandante lesse i rapporti con soddisfazione, e chiese per quale motivo la dottoressa continuasse ad alzarsi di notte.
+I quattro uffici lavorarono per tre mesi come previsto. La sesta scheda si ripresentò due volte e fu tolta alla prima copia. Ilex lesse i rapporti con soddisfazione, e chiese per quale motivo Silene continuasse ad alzarsi di notte.
 
-La risposta arrivò durante la traversata successiva. Il meccanico aveva adattato gli orari delle cucine a un fuso diverso, e la scheda nuova aveva in comune otto posizioni con quella della terza serra. La memoria dell’ufficio del ponte inferiore la riconobbe alla prima copia. L’allarme percorse i fogli delle consegne, com’era stato stabilito, e le macchine che avevano ricevuto la scheda vennero fermate una dopo l’altra. Si trattava dei forni, delle celle frigorifere e dei bollitori che servivano novecento passeggeri. Quella notte la dottoressa dormiva.
+La risposta arrivò in autunno. Alnus aveva adattato gli orari delle cucine comuni alle giornate più corte, e la scheda nuova aveva in comune otto posizioni con quella della terza serra. La memoria dell’ufficio della terrazza inferiore la riconobbe alla prima copia. L’allarme percorse i fogli delle consegne, com’era stato stabilito, e le macchine che avevano ricevuto la scheda vennero fermate una dopo l’altra. Si trattava dei forni, delle celle frigorifere e dei bollitori che servivano novecento abitanti. Quella notte Silene dormiva.
 
-Nessuna scheda dannosa era a bordo. Il danno, per la prima volta dalla partenza, era stato prodotto per intero dalla difesa. La mattina seguente il comandante domandò quanto fosse costato, e se una scheda ostile avrebbe potuto fare di meglio.
+Nessuna scheda dannosa era sull’isola. Il danno, per la prima volta da quando l’ufficio esisteva, era stato prodotto per intero dalla difesa. La mattina seguente Ilex domandò quanto fosse costato, e se una scheda ostile avrebbe potuto fare di meglio.
 
 ## Esercizi {#esercizi}
 
@@ -334,7 +344,7 @@ Nel 2005 la quota è $20 / 34 \approx 59\%$, contro $4 / 18 \approx 22\%$ del 20
 
 ### Esercizio: Un ricordo utile {#ricordo_utile}
 
-Una nave ha 120 schede e ne sostituisce ogni giorno cinque su mille. Due schede casuali hanno otto posizioni contigue uguali con probabilità $5/256$. Si calcoli la durata media di una memoria. Si supponga che la durata e l’intervallo fra due arrivi della stessa scheda estranea abbiano legge esponenziale, e si calcoli con quale probabilità la memoria è ancora presente al ritorno di una scheda che torna in media ogni trenta giorni, e di una che torna in media ogni trecento.
+Un’isola ha 120 schede e ne sostituisce ogni giorno cinque su mille. Due schede casuali hanno otto posizioni contigue uguali con probabilità $5/256$. Si calcoli la durata media di una memoria. Si supponga che la durata e l’intervallo fra due arrivi della stessa scheda estranea abbiano legge esponenziale, e si calcoli con quale probabilità la memoria è ancora presente al ritorno di una scheda che torna in media ogni trenta giorni, e di una che torna in media ogni trecento.
 
 ```suggerimento
 La durata media è $L = 1 / (c \, N_S \, P_M)$.
@@ -355,7 +365,7 @@ L’ufficio del programma scopre le schede che ritornano poco più di una volta 
 ```inizio
 // Un ufficio che dimentica.
 
-// Le schede della nave.
+// Le schede dell’isola.
 let S = strings(60, 16);
 // Dieci schede estranee che ritornano.
 let K = without(strings(10, 16), S);
@@ -372,7 +382,7 @@ show "ritorni scoperti" found(W, K);
 ```soluzione
 // Un ufficio che ricorda.
 
-// Le schede della nave.
+// Le schede dell’isola.
 let S = strings(60, 16);
 // Dieci schede estranee che ritornano.
 let K = without(strings(10, 16), S);
@@ -406,7 +416,7 @@ L’ufficio del programma tiene i rilevatori in prova per un giorno, e dà circa
 ```inizio
 // Un ufficio frettoloso.
 
-// Le schede della nave.
+// Le schede dell’isola.
 let S = strings(60, 16);
 // Questa riga va corretta: basta una copia per dare l’allarme.
 let U = office(100, 8, 1, 14);
@@ -423,7 +433,7 @@ show "falsi allarmi al giorno" mistakes(W);
 ```soluzione
 // Un ufficio che attende quattro copie.
 
-// Le schede della nave.
+// Le schede dell’isola.
 let S = strings(60, 16);
 // La prova resta breve, e l’allarme richiede quattro copie.
 let U = patience(office(100, 8, 1, 14), 4);
@@ -460,3 +470,4 @@ show "falsi allarmi al giorno" mistakes(W);
 - J. Kim, P. J. Bentley, *An Evaluation of Negative Selection in an Artificial Immune System for Network Intrusion Detection*, Proceedings of the Genetic and Evolutionary Computation Conference, 2001.
 - T. Stibor, J. Timmis, C. Eckert, *On the Appropriateness of Negative Selection Defined over Hamming Shape-Space as a Network Intrusion Detection System*, Proceedings of the 2005 IEEE Congress on Evolutionary Computation, pp. 995-1002.
 - D. Floreano, C. Mattiussi, *Bio-Inspired Artificial Intelligence*, MIT Press, Cambridge (Mass.) 2008, §§ 5.7 e 5.8.
+- P. G. Falkowski, T. Fenchel, E. F. Delong, *The Microbial Engines That Drive Earth’s Biogeochemical Cycles*, «Science» 320 (2008), pp. 1034-1039.

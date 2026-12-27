@@ -1,6 +1,6 @@
 ---
-sottotitolo: Cronache dell’Anfitrite · Le cucine ferme
-apertura: Il falso allarme era durato una notte, e undici giorni dopo le macchine ferme erano più numerose della prima mattina. Il comandante volle sapere quanto fosse costato, e se una scheda ostile avrebbe potuto fare di meglio.
+sottotitolo: Cronache di Themis · Le cucine ferme
+apertura: Il falso allarme era durato una notte, e undici giorni dopo le macchine ferme erano più numerose della prima mattina. Il provveditore Ilex volle sapere quanto fosse costato, e se una scheda ostile avrebbe potuto fare di meglio.
 copertina: cucine
 ---
 
@@ -32,22 +32,22 @@ I tre casi hanno un tratto comune. Un virus deve diffondersi una macchina alla v
 
 ## Undici giorni dopo {#mattina}
 
-Le macchine delle cucine fermate nella notte erano ventiquattro. La dottoressa, svegliata all’alba, riconobbe l’errore, fece togliere dal servizio il rilevatore che lo aveva commesso e ordinò di riavviarle. Ogni macchina doveva essere controllata prima di ripartire, e il controllo richiedeva in media un giorno. Secondo ogni previsione nel giro di pochi giorni tutte avrebbero funzionato. Undici giorni più tardi ne risultavano ferme cinquantadue, e poche erano quelle del primo giorno.
+Le macchine delle cucine fermate nella notte erano ventiquattro. La dottoressa Silene, svegliata all’alba, riconobbe l’errore, fece togliere dal servizio il rilevatore che lo aveva commesso e ordinò di riavviarle. Ogni macchina doveva essere controllata prima di ripartire, e il controllo richiedeva in media un giorno. Secondo ogni previsione nel giro di pochi giorni tutte avrebbero funzionato. Undici giorni più tardi ne risultavano ferme cinquantadue, e poche erano quelle del primo giorno.
 
-Lo scrivano ricostruì l’accaduto attraverso i fogli delle consegne. Una cella frigorifera ferma non riceveva più schede e non ne consegnava. Le macchine che dipendevano da essa venivano regolate con schede di riserva, mai passate davanti ai rilevatori. Quando in un giorno se ne incontravano due, l’ufficio dava l’allarme e fermava un’altra macchina. Nessuna scheda dannosa era a bordo, e ciascun allarme era la conseguenza corretta di un allarme precedente.
+Lo scrivano Cyperus ricostruì l’accaduto attraverso i fogli delle consegne. Una cella frigorifera ferma non riceveva più schede e non ne consegnava. Le macchine che dipendevano da essa venivano regolate con schede di riserva, mai passate davanti ai rilevatori. Quando in un giorno se ne incontravano due, l’ufficio dava l’allarme e fermava un’altra macchina. Nessuna scheda dannosa era sull’isola, e ciascun allarme era la conseguenza corretta di un allarme precedente.
 
-Il comandante chiese un confronto. Secondo i calcoli del capitolo 5 una scheda ostile, con l’allarme in funzione, colpiva in media tredici macchine, e ciascuna veniva scoperta entro quattro giorni circa. Il danno medio ammontava quindi a una cinquantina di giornate di macchina, e probabilmente a meno. L’errore della difesa ne era costato fino a quel momento 528. Una scheda ostile, dovette ammettere la dottoressa, non avrebbe saputo fare di meglio.
+Ilex chiese un confronto. Secondo i calcoli del capitolo 5 una scheda ostile, con l’allarme in funzione, colpiva in media tredici macchine, e ciascuna veniva scoperta entro quattro giorni circa. Il danno medio ammontava quindi a una cinquantina di giornate di macchina, e probabilmente a meno. L’errore della difesa ne era costato fino a quel momento 528. Una scheda ostile, dovette ammettere Silene, non avrebbe saputo fare di meglio.
 
 ## Perché l’errore costa più della minaccia {#diffusione}
 
-La sproporzione ha una prima causa che non riguarda la durata. Una scheda dannosa scoperta presto si trova in poche macchine. Una scheda della nave scambiata per dannosa si trova in tutte quelle che la usano, e quanto più è utile tanto più è diffusa. Le ventiquattro macchine delle cucine erano state fermate insieme perché obbedivano alla medesima scheda. Per la stessa ragione l’errore del 2010 fu disastroso. Il componente messo in quarantena era presente in ogni installazione di quel sistema.
+La sproporzione ha una prima causa che non riguarda la durata. Una scheda dannosa scoperta presto si trova in poche macchine. Una scheda dell’isola scambiata per dannosa si trova in tutte quelle che la usano, e quanto più è utile tanto più è diffusa. Le ventiquattro macchine delle cucine erano state fermate insieme perché obbedivano alla medesima scheda. Per la stessa ragione l’errore del 2010 fu disastroso. Il componente messo in quarantena era presente in ogni installazione di quel sistema.
 
 ```calcolo titolo="Fermare subito o verificare prima"
 Sia $p$ la probabilità che un allarme sia fondato. Fermare subito costa $C$ quando l’allarme è falso. Attendere la verifica costa $D$ quando è fondato, perché nel frattempo la scheda si propaga. Conviene fermare subito se
 
 $$p \, D > (1 - p) \, C \qquad \text{cioè} \qquad \frac{D}{C} > \frac{1 - p}{p}$$
 
-Nell’ufficio del capitolo 6, su una nave che sostituisce una scheda su cento al giorno, si scoprivano 0,213 schede estranee al giorno e si davano 0,37 falsi allarmi. Ne segue $p = 0{,}213 / 0{,}583 \approx 0{,}37$, e il rapporto a destra vale 1,7. L’arresto immediato è giustificato quando il danno di un ritardo supera di 1,7 volte quello di un errore. Per una scheda che si trova in una macchina sola la condizione si verifica di frequente. Per una che ne governa ventiquattro il costo $C$ è ventiquattro volte maggiore, e la condizione cade.
+Nell’ufficio del capitolo 6, su un’isola che sostituisce una scheda su cento al giorno, si scoprivano 0,213 schede estranee al giorno e si davano 0,37 falsi allarmi. Ne segue $p = 0{,}213 / 0{,}583 \approx 0{,}37$, e il rapporto a destra vale 1,7. L’arresto immediato è giustificato quando il danno di un ritardo supera di 1,7 volte quello di un errore. Per una scheda che si trova in una macchina sola la condizione si verifica di frequente. Per una che ne governa ventiquattro il costo $C$ è ventiquattro volte maggiore, e la condizione cade.
 ```
 
 Un allarme su tre, dunque, era fondato. In una rete di calcolatori la proporzione è di solito assai peggiore. Nel 1999 Stefan Axelsson fece il conto per una piccola installazione che registrava centomila eventi al giorno, due dei quali appartenenti a un’intrusione. Se il sistema riconosce ogni intrusione e sbaglia una volta ogni centomila eventi innocui, gli allarmi fondati sono due su tre. Se sbaglia una volta su mille sono due su cento, e nessuno, osserva l’autore, vi presterà più attenzione.
@@ -58,7 +58,7 @@ La quota di allarmi fondati quando le intrusioni sono due su centomila eventi e 
 
 ## Una squadra e il suo limite {#squadra}
 
-Per comprendere come un sistema possa rimanere in uno stato dopo che ne è scomparsa la causa la dottoressa partì da un caso più semplice, nel quale la difesa non commette errori. Il meccanico disponeva di una squadra che ripuliva le macchine colpite. Quando erano poche le trovava e le ripuliva in proporzione al loro numero. Quando erano molte ogni uomo era occupato, e il lavoro compiuto in un giorno non poteva superare un massimo.
+Per comprendere come un sistema possa rimanere in uno stato dopo che ne è scomparsa la causa Silene partì da un caso più semplice, nel quale la difesa non commette errori. Il meccanico Alnus disponeva di una squadra che ripuliva le macchine colpite. Quando erano poche le trovava e le ripuliva in proporzione al loro numero. Quando erano molte ogni uomo era occupato, e il lavoro compiuto in un giorno non poteva superare un massimo.
 
 Grégoire Nicolis e Ilya Prigogine presentano lo stesso modello per la risposta immunitaria contro le cellule di un tumore. L’idea proviene da un lavoro del 1978 di Ricardo Garay e René Lefever. Le cellule citotossiche si legano a un bersaglio, lo distruggono e tornano libere. Finché i bersagli sono rari le cellule restano in attesa, quando abbondano sono tutte impegnate e la distruzione procede a ritmo costante. L’applicazione alle macchine è una scelta di questo libro, e conserva la forma delle equazioni.
 
@@ -105,7 +105,7 @@ $$\beta_c = \frac{(1 + \theta)^2}{4 \theta}$$
 Quando $\theta < 1$ e $1 < \beta < \beta_c$ sono entrambe positive. La minore è la soglia, la maggiore è lo stato in cui la scheda si mantiene. Con $g = 0{,}25$, $K = 40$ e $N = 400$ si ha $\theta = 0{,}1$ e $\beta_c = 3{,}025$. In macchine al giorno le due condizioni diventano $p > 10$ e $p > 30{,}25$.
 ```
 
-Le due condizioni rispondono a domande diverse. Una squadra che può ripulire più di dieci macchine al giorno impedisce a una scheda isolata di diffondersi. Per liberare la nave quando la scheda si è già diffusa ne occorrono più di trenta. Curare richiede tre volte il lavoro che sarebbe bastato a prevenire. Il rapporto dipende soltanto da $\theta$, e cresce quando la squadra si satura presto rispetto alle dimensioni della nave.
+Le due condizioni rispondono a domande diverse. Una squadra che può ripulire più di dieci macchine al giorno impedisce a una scheda isolata di diffondersi. Per liberare l’isola quando la scheda si è già diffusa ne occorrono più di trenta. Curare richiede tre volte il lavoro che sarebbe bastato a prevenire. Il rapporto dipende soltanto da $\theta$, e cresce quando la squadra si satura presto rispetto alle dimensioni dell’isola.
 
 ```figura nome=valli
 Il modello rappresentato come un pendio. Il numero delle macchine colpite scende verso il fondo di una delle due valli, e la partenza decide quale.
@@ -125,7 +125,7 @@ e le macchine ripulite in un giorno sono $k_2 E_1 = p \, x / (K + x)$, con $p = 
 
 ## La strada del ritorno {#ritorno}
 
-Un sistema con due stati stabili conserva traccia del proprio passato. Si supponga che la nave sia quasi interamente colpita e che la squadra venga rinforzata un poco per volta. Le macchine colpite diminuiscono, da 308 con venti ripuliture al giorno a 200 con trenta, e chi osservasse soltanto questo tratto concluderebbe che ogni rinforzo produce un beneficio modesto. Appena oltre trenta il numero crolla a zero. Se poi la squadra viene ridotta di nuovo a venti la scheda non ritorna, e la nave resta pulita con lo stesso numero di uomini che prima non era bastato.
+Un sistema con due stati stabili conserva traccia del proprio passato. Si supponga che l’isola sia quasi interamente colpita e che la squadra venga rinforzata un poco per volta. Le macchine colpite diminuiscono, da 308 con venti ripuliture al giorno a 200 con trenta, e chi osservasse soltanto questo tratto concluderebbe che ogni rinforzo produce un beneficio modesto. Appena oltre trenta il numero crolla a zero. Se poi la squadra viene ridotta di nuovo a venti la scheda non ritorna, e l’isola resta pulita con lo stesso numero di uomini che prima non era bastato.
 
 ```figura nome=ritorno
 Il numero delle macchine colpite dipende dalla squadra e da ciò che è accaduto prima. L’andata e il ritorno seguono strade diverse.
@@ -134,7 +134,7 @@ Il numero delle macchine colpite dipende dalla squadra e da ciò che è accaduto
 ```banco nome=andata titolo="Rinforzare la squadra e ridurla" vista=phase
 // La squadra cresce per quattrocento giorni e poi diminuisce con lo stesso ritmo.
 
-// Le schede dannose che entrano ogni giorno dai porti: senza di esse una nave pulita resterebbe tale per sempre.
+// Le schede dannose che entrano ogni giorno con i battelli: senza di esse un’isola pulita resterebbe tale per sempre.
 param "schede dannose in arrivo ogni giorno" u = 0.1 in 0.01..2;
 // Il lavoro massimo della squadra, che all’inizio non esiste.
 state p = 0;
@@ -152,11 +152,11 @@ show "macchine colpite alla fine" x;
 
 La traiettoria racchiude un’area. Quando la squadra può ripulire venti macchine al giorno quelle colpite sono 313 all’andata e meno di una al ritorno. Il crollo avviene a trentasette e la ricaduta a sei, un poco oltre le soglie calcolate, poiché la squadra cambia di continuo e il numero delle macchine impiega qualche settimana a seguirla. Rallentando la variazione i due salti si avvicinerebbero a trenta e a dieci.
 
-Questa dipendenza dal percorso si chiama isteresi. Si osserva in un metallo magnetizzato e, come si vedrà nel capitolo 12, in un pianeta coperto di ghiaccio, il cui bilancio di energia ha la stessa forma. La sua conseguenza pratica riguarda i confronti. Due navi con squadre identiche possono trovarsi in condizioni opposte, e l’esame della squadra non rivelerebbe alcuna differenza. Una diagnosi richiede di conoscere la storia.
+Questa dipendenza dal percorso si chiama isteresi. Si osserva in un metallo magnetizzato e, come si vedrà nel capitolo 13, in un pianeta coperto di ghiaccio, il cui bilancio di energia ha la stessa forma. La sua conseguenza pratica riguarda i confronti. Due isole con squadre identiche possono trovarsi in condizioni opposte, e l’esame della squadra non rivelerebbe alcuna differenza. Una diagnosi richiede di conoscere la storia.
 
 ## Quando la difesa si alimenta da sola {#innesco}
 
-Il modello della squadra spiega per quale motivo una malattia possa persistere. La dottoressa lo riscrisse scambiando le parti. La grandezza che si mantiene è adesso il numero delle macchine ferme, e a farla crescere sono gli allarmi.
+Il modello della squadra spiega per quale motivo una malattia possa persistere. Silene lo riscrisse scambiando le parti. La grandezza che si mantiene è adesso il numero delle macchine ferme, e a farla crescere sono gli allarmi.
 
 Una macchina ferma ne rende sospette altre. L’allarme richiede due anomalie nello stesso giorno, sicché con poche macchine ferme è assai raro, e aumenta all’incirca con il quadrato del loro numero. Quando le macchine ferme sono molte interviene un limite, perché l’ufficio può fermarne al massimo sessanta al giorno. Le verifiche agiscono in senso contrario. Se ognuna dura in media $T$ giorni, le macchine rimesse in moto in un giorno sono il numero di quelle ferme diviso per $T$.
 
@@ -223,7 +223,7 @@ Il parallelo con le malattie autoimmuni va mantenuto entro i suoi limiti. Un tes
 
 ## Il freno {#freno}
 
-Abbreviare le verifiche non era sempre possibile. Il meccanico propose una regola che agisse sugli allarmi. L’ufficio avrebbe tenuto il conto delle macchine ferme nei giorni precedenti, e quanto più il numero era alto, tanto più severo sarebbe stato nel fermarne altre.
+Abbreviare le verifiche non era sempre possibile. Alnus propose una regola che agisse sugli allarmi. L’ufficio avrebbe tenuto il conto delle macchine ferme nei giorni precedenti, e quanto più il numero era alto, tanto più severo sarebbe stato nel fermarne altre.
 
 La biologia conosce un meccanismo simile. Nel 1995 Shimon Sakaguchi descrisse una classe di linfociti T che calmano gli altri. I topi ai quali il timo viene asportato tre giorni dopo la nascita sviluppano varie malattie autoimmuni, e Sakaguchi mostrò che ne vengono protetti ricevendo i linfociti che mancano loro. Nel 2001 Mary Brunkow e Fred Ramsdell trovarono il gene la cui mutazione rende gravemente malata una stirpe di topi osservata fin dagli anni Quaranta. Lo stesso gene, denominato FOXP3, è alterato in una rara malattia autoimmune dei bambini, e si vide poi che governa lo sviluppo dei linfociti descritti da Sakaguchi. Nel 2025 i tre hanno ricevuto il premio Nobel. La selezione nel timo, che il capitolo 4 aveva preso a modello, lascia sfuggire alcuni linfociti pericolosi, e altri linfociti li tengono a freno per tutta la vita.
 
@@ -272,7 +272,7 @@ Il freno interviene quando l’errore è già avvenuto. Una seconda regola ne li
 Il file del 19 luglio 2024 rimase in distribuzione settantotto minuti. Le barre indicano la quota di macchine che avrebbe raggiunto con una distribuzione uniforme più lenta.
 ```
 
-La lentezza ha a sua volta un costo. Mentre le macchine attendono restano esposte alla minaccia contro la quale l’aggiornamento era stato preparato. La dottoressa ne fece il calcolo per i nuovi rilevatori, che ogni mese venivano distribuiti alle quattrocento macchine. Un gruppo su cinquanta conteneva un difetto, e il difetto veniva riconosciuto sei ore dopo la prima installazione. Una macchina non aggiornata aveva quattro probabilità su diecimila al giorno di essere colpita.
+La lentezza ha a sua volta un costo. Mentre le macchine attendono restano esposte alla minaccia contro la quale l’aggiornamento era stato preparato. Silene ne fece il calcolo per i nuovi rilevatori, che ogni mese venivano distribuiti alle quattrocento macchine. Un gruppo su cinquanta conteneva un difetto, e il difetto veniva riconosciuto sei ore dopo la prima installazione. Una macchina non aggiornata aveva quattro probabilità su diecimila al giorno di essere colpita.
 
 ```banco nome=scaglioni titolo="Il tempo di una distribuzione" vista=curve
 // La perdita attesa da un aggiornamento, secondo il tempo in cui viene distribuito alle quattrocento macchine.
@@ -315,7 +315,7 @@ La radice quadrata rende la scelta meno delicata di quanto sembri. Una minaccia 
 
 ## Tre modi di ferirsi {#paragone}
 
-| Aspetto | L’ufficio dell’*Anfitrite* | Rete di calcolatori | Vertebrato |
+| Aspetto | L’ufficio di Themis | Rete di calcolatori | Vertebrato |
 | --- | --- | --- | --- |
 | Che cosa viene scambiato per una minaccia | La scheda delle cucine | Un componente del sistema | Una molecola dei propri tessuti |
 | Quanto è diffuso | In ventiquattro macchine | In ogni installazione | In un organo, o in tutto il corpo |
@@ -327,19 +327,31 @@ La penultima riga segnala una differenza importante. Chi amministra una rete pu�
 
 Per la biosfera il capitolo lascia due avvertimenti. Il primo riguarda la stabilità. Le cinquantadue macchine ferme formavano uno stato stabile, che resisteva alle perturbazioni e ritornava al proprio valore quando se ne riavviava qualcuna. Un osservatore che giudicasse un sistema dalla sua capacità di mantenersi l’avrebbe trovato ben regolato. La stabilità di uno stato non dice nulla sul suo valore per chi vi abita. Il secondo riguarda gli anelli di retroazione. Quello che spegne un’epidemia e quello che mantiene accesa una difesa sono costruiti con i medesimi pezzi, e a separarli è il valore di un parametro.
 
+## Dall’isola alla Terra {#terra}
+
+Lovelock chiamava *geofisiologia* lo studio della Terra come sistema vivente, e nel 1991 intitolò un libro alla medicina planetaria. Se si accetta l’immagine, anche il pianeta deve avere le proprie malattie autoimmuni.
+
+```figura nome=isola_7
+Il settimo anello dell’isola, le cucine, e ciò che vi corrisponde sulla Terra.
+```
+
+La più grave cominciò quando l’ossigeno superò la soglia. Era un veleno per la maggior parte dei microbi di allora, che ancora oggi sopravvivono soltanto dove l’aria non arriva. Forse fece di più. La Terra era riscaldata dal metano, prodotto da altri microbi, e l’ossigeno lo distrugge. Robert Kopp e i suoi colleghi hanno calcolato che la perdita di quel riparo poté bastare a coprire di ghiaccio il pianeta in un milione di anni. La vita aveva colpito la vita, e la reazione si era alimentata da sola come quella delle cucine.
+
+Peter Ward ha raccolto episodi di questo genere in un libro del 2009, e ha proposto di sostituire a Gaia un altro nome, quello di Medea, che nella tragedia uccide i propri figli. Il suo elenco corregge chi vede ovunque armonia. Presta però il fianco alla stessa obiezione. Medea sceglie, come sceglierebbe una Gaia benevola, e nessuno dei microbi di allora sceglieva qualcosa. Il capitolo ha mostrato che per ferirsi non occorre un’intenzione. Occorre un anello che si alimenta, e un freno che arriva tardi.
+
 ## Il ritorno della scheda {#variante}
 
-La dottoressa adottò tre provvedimenti. La verifica di una macchina ferma avrebbe avuto la precedenza su ogni altro lavoro, e sarebbe durata al massimo mezza giornata. Una seconda persona l’avrebbe sostituita durante la notte. I nuovi rilevatori sarebbero stati distribuiti in cinque giorni, un ponte per volta. Alla fine della settimana nessuna macchina era più ferma, e le cucine avevano ripreso a servire i novecento passeggeri.
+Silene adottò tre provvedimenti. La verifica di una macchina ferma avrebbe avuto la precedenza su ogni altro lavoro, e sarebbe durata al massimo mezza giornata. Una seconda persona l’avrebbe sostituita durante la notte. I nuovi rilevatori sarebbero stati distribuiti in cinque giorni, una terrazza per volta. Alla fine della settimana nessuna macchina era più ferma, e le cucine avevano ripreso a servire i novecento abitanti.
 
-Il comandante lesse il rapporto fino in fondo, e osservò che per la prima volta vi si parlava delle difese più che delle schede. Domandò se queste ultime, nel frattempo, fossero rimaste ferme.
+Ilex lesse il rapporto fino in fondo, e osservò che per la prima volta vi si parlava delle difese più che delle schede. Domandò se queste ultime, nel frattempo, fossero rimaste ferme.
 
-Lo scrivano gli porse una scheda arrivata quella mattina. Era quella della terza serra, e nessuna memoria l’aveva riconosciuta. Due fori erano stati spostati di una posizione, e gli orari erano sbagliati come prima. Qualcuno, in uno dei porti, aveva scoperto quale parte della scheda i rilevatori guardassero, e l’aveva riscritta. Il comandante chiese quante volte ciò si potesse ripetere, e quale delle due parti si sarebbe stancata per prima.
+Cyperus gli porse una scheda arrivata quella mattina. Era quella della terza serra, e nessuna memoria l’aveva riconosciuta. Due fori erano stati spostati di una posizione, e gli orari erano sbagliati come prima. Qualcuno, in un’altra isola, aveva scoperto quale parte della scheda i rilevatori guardassero, e l’aveva riscritta. Ilex chiese quante volte ciò si potesse ripetere, e quale delle due parti si sarebbe stancata per prima.
 
 ## Esercizi {#esercizi}
 
-### Esercizio: Un’altra nave {#altra_nave}
+### Esercizio: Un’altra isola {#altra_nave}
 
-Una nave ha trecento macchine. Una scheda vi cresce al ritmo $g = 0{,}2$ al giorno, e la squadra raggiunge metà del proprio lavoro massimo quando le macchine colpite sono trenta. Si calcoli quante macchine al giorno la squadra deve poter ripulire per impedire a una scheda isolata di diffondersi, e quante per liberare la nave quando la scheda si è già diffusa. Con una squadra da dodici macchine al giorno si trovino la soglia e lo stato in cui la scheda si mantiene.
+Un’isola ha trecento macchine. Una scheda vi cresce al ritmo $g = 0{,}2$ al giorno, e la squadra raggiunge metà del proprio lavoro massimo quando le macchine colpite sono trenta. Si calcoli quante macchine al giorno la squadra deve poter ripulire per impedire a una scheda isolata di diffondersi, e quante per liberare l’isola quando la scheda si è già diffusa. Con una squadra da dodici macchine al giorno si trovino la soglia e lo stato in cui la scheda si mantiene.
 
 ```suggerimento
 Si calcolino $\theta = K / N$ e la quantità $g K$, che corrisponde a $\beta = 1$.
@@ -350,7 +362,7 @@ Per la seconda parte $\beta = 2$, e occorre risolvere $\theta u^2 - (1 - \theta)
 ```
 
 ```risposta
-Si ha $\theta = 30 / 300 = 0{,}1$ e $g K = 6$. Per prevenire bastano più di 6 macchine al giorno, per curare ne occorrono più di $3{,}025 \cdot 6 \approx 18{,}2$. Il rapporto è lo stesso dell’*Anfitrite*, perché $\theta$ è uguale. Con dodici macchine al giorno $\beta = 2$ e l’equazione ha le soluzioni $u = (0{,}9 \pm \sqrt{0{,}41}) / 0{,}2$, cioè 1,30 e 7,70. La soglia si trova a 39 macchine, lo stato permanente a 231.
+Si ha $\theta = 30 / 300 = 0{,}1$ e $g K = 6$. Per prevenire bastano più di 6 macchine al giorno, per curare ne occorrono più di $3{,}025 \cdot 6 \approx 18{,}2$. Il rapporto è lo stesso di Themis, perché $\theta$ è uguale. Con dodici macchine al giorno $\beta = 2$ e l’equazione ha le soluzioni $u = (0{,}9 \pm \sqrt{0{,}41}) / 0{,}2$, cioè 1,30 e 7,70. La soglia si trova a 39 macchine, lo stato permanente a 231.
 ```
 
 ### Esercizio: Quanto può durare una verifica {#durata_verifica}
@@ -366,7 +378,7 @@ Con $T = 1$ gli equilibri risolvono $y^2 - 48 y + 144 = 0$.
 ```
 
 ```risposta
-La durata massima è $2 H / A = 24 / 48$ di giorno, cioè dodici ore. Con verifiche di un giorno si ha $y = 24 \pm \sqrt{576 - 144} = 24 \pm 20{,}8$. Un errore che ferma quattro macchine innesca gli allarmi, uno che ne ferma tre si spegne, e lo stato permanente conta quasi 45 macchine. La soglia è più bassa di quella dell’*Anfitrite* perché bastano dodici macchine ferme, invece di venti, a provocare metà degli allarmi possibili.
+La durata massima è $2 H / A = 24 / 48$ di giorno, cioè dodici ore. Con verifiche di un giorno si ha $y = 24 \pm \sqrt{576 - 144} = 24 \pm 20{,}8$. Un errore che ferma quattro macchine innesca gli allarmi, uno che ne ferma tre si spegne, e lo stato permanente conta quasi 45 macchine. La soglia è più bassa di quella di Themis perché bastano dodici macchine ferme, invece di venti, a provocare metà degli allarmi possibili.
 ```
 
 ### Esercizio: Una squadra senza limiti {#senza_limiti}
@@ -471,3 +483,5 @@ show "macchine ferme" y;
 - S. Sakaguchi e altri, *Immunologic Self-Tolerance Maintained by Activated T Cells Expressing IL-2 Receptor Alpha-Chains (CD25)*, «Journal of Immunology» 155 (1995), pp. 1151-1164.
 - CrowdStrike, *External Technical Root Cause Analysis: Channel File 291*, 6 agosto 2024.
 - G. Bruneau, *McAfee DAT 5958 Update Issues*, SANS Internet Storm Center, 21 aprile 2010. I sintomi e la necessità di intervenire su ogni macchina.
+- R. E. Kopp e altri, *The Paleoproterozoic Snowball Earth. A Climate Disaster Triggered by the Evolution of Oxygenic Photosynthesis*, «Proceedings of the National Academy of Sciences» 102 (2005), pp. 11131-11136.
+- P. Ward, *The Medea Hypothesis. Is Life on Earth Ultimately Self-Destructive?*, Princeton University Press, Princeton 2009.

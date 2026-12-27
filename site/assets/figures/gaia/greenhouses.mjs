@@ -1,7 +1,7 @@
-// The three greenhouses of the Amphitrite, sealed for the storm, with the plants inside.
+// The three greenhouses of Themis, sealed against the ash, with the plants inside.
 import { it } from '../../common/i18n.mjs';
 import { Scene } from '../engine/scene.mjs';
-import { hull } from '../hull.mjs';
+import { island } from '../island.mjs';
 
 const [W, D, H, TOP] = [92, 74, 34, 56];
 const PLACES = [
@@ -37,9 +37,9 @@ function house(scene, [x, y], colour) {
 
 export function figure() {
   const scene = new Scene(
-    it`Tre serre di vetro sul ponte dell’Anfitrite, chiuse per la tempesta, con le piante all’interno e un sigillo su ciascuna porta`,
+    it`Le tre serre di Themis, chiuse contro la cenere del vulcano, con le piante all’interno e un sigillo su ciascuna porta`,
   );
-  hull(scene);
+  island(scene);
   PLACES.forEach(([x, y], i) => {
     for (let k = 0; k < 6; k++) {
       const [px, py] = [x + 16 + (k % 3) * 28, y + 20 + Math.floor(k / 3) * 34];

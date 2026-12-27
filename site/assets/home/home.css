@@ -108,6 +108,16 @@
   min-height: 48px;
   padding: 0 22px;
 }
+.isle {
+  margin-top: 34px;
+}
+.isle p {
+  margin: 4px 0 14px;
+  color: var(--soft);
+}
+.isle .figure p {
+  margin: 0;
+}
 .choices {
   list-style: none;
   padding: 0;

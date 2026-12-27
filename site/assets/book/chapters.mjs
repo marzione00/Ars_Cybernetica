@@ -1,4 +1,4 @@
-// The thirteen chapters, in the order of the book, and the four parts that hold them. A chapter that is not ready is
+// The fourteen chapters, in the order of the book, and the four parts that hold them. A chapter that is not ready is
 // announced on the first page, without a link. Its text is in content/<language>/chapters/<number>-<path>.md.
 import { it } from '../common/i18n.mjs';
 
@@ -100,6 +100,16 @@ export const CHAPTERS = [
   },
   {
     number: 9,
+    path: 'simbiosi',
+    ready: true,
+    part: 2,
+    symbol: 'cellula',
+    title: [it`La vita`, it`in comune`],
+    use: it`Che cosa accade quando l’estraneo resta?`,
+    about: it`Lynn Margulis e la cellula nata da una convivenza fra batteri, le amebe di Jeon, gli ipercicli di Eigen e i loro parassiti, e la domanda sui gas dalla quale cominciò la collaborazione con Lovelock.`,
+  },
+  {
+    number: 10,
     path: 'gaia',
     part: 2,
     symbol: 'pianeta',
@@ -109,7 +119,7 @@ export const CHAPTERS = [
     ready: true,
   },
   {
-    number: 10,
+    number: 11,
     path: 'daisyworld',
     part: 2,
     symbol: 'margherite',
@@ -119,7 +129,7 @@ export const CHAPTERS = [
     ready: true,
   },
   {
-    number: 11,
+    number: 12,
     path: 'cicli',
     part: 2,
     symbol: 'cicli',
@@ -129,7 +139,7 @@ export const CHAPTERS = [
     ready: true,
   },
   {
-    number: 12,
+    number: 13,
     path: 'instabilita',
     part: 2,
     symbol: 'soglia',
@@ -139,12 +149,12 @@ export const CHAPTERS = [
     ready: true,
   },
   {
-    number: 13,
+    number: 14,
     path: 'regolatori',
     part: 3,
     symbol: 'bilancia',
     title: [it`Regolatori`, it`a confronto`],
-    use: it`Chi governa quando manca il timoniere?`,
+    use: it`Chi governa un’isola senza governatore?`,
     about: it`Le tre origini della regolazione, che sono la selezione, il progetto e l’ordine spontaneo, applicate alla macchina, all’organismo e alla biosfera.`,
     ready: true,
   },

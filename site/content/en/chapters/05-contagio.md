@@ -1,7 +1,7 @@
 ---
-sottotitolo: Chronicles of the Amphitrite · The delivery register
-apertura: The captain had asked how many cards can be made from a single card that escapes, before anybody notices. The clerk found two in one week. From the first no copy had been made, from the second two hundred and eighty-four.
-copertina: ponti
+sottotitolo: Chronicles of Themis · The delivery register
+apertura: The steward Ilex had asked how many cards can be made from a single card that escapes, before anybody notices. The clerk Cyperus found two in one week. From the first no copy had been made, from the second two hundred and eighty-four.
+copertina: terrazze
 ---
 
 ## Six thousand machines {#verme}
@@ -20,13 +20,13 @@ At the IBM laboratories in Yorktown Heights, Jeffrey Kephart and Steve White set
 
 Almost all viruses, then, died out without anybody fighting them in particular, and a few spread. The difference did not depend on the damage that they were able to do. The chapter reconstructs the reasoning that explains it and, in its second part, the remedy that Kephart and White drew from it.
 
-## The captain’s question {#domanda}
+## Ilex’s question {#domanda}
 
-Four hundred machines on the *Amphitrite* obeyed a card. Each of them exchanged cards with a few others, four on average, according to habits that nobody had established. A pump lent its card to the one beside it, an oven received it from the storeroom, the lower deck sent a copy to the upper one. When a harmful card turned up among the others, the punch made copies of it as of any other, and the ship’s boys delivered them.
+Four hundred machines on Themis obeyed a card. Each of them exchanged cards with a few others, four on average, according to habits that nobody had established. A pump lent its card to the one beside it, an oven received it from the storeroom, the lower terrace sent a copy to the upper one. The inhabitants called that network the mycelium, because it had spread by itself, as a fungus does in the soil of a wood, and nobody possessed a plan of it. When a harmful card turned up among the others, the punch made copies of it as of any other, and the apprentices delivered them.
 
-To answer the captain the doctor needed two numbers. The first was the time that passes before a machine that has been struck is found out. From the reports of the previous months it came to four days on average, with large differences from case to case. The second was the frequency of the deliveries. Along each link a copy passed about once every four days.
+To answer Ilex the doctor Silene needed two numbers. The first was the time that passes before a machine that has been struck is found out. From the reports of the previous months it came to four days on average, with large differences from case to case. The second was the frequency of the deliveries. Along each link a copy passed about once every four days.
 
-The two times were equal, and the clerk deduced that a card had one chance in two of passing along a given link before it was removed. With four links, two cards would be made from it on average. Each of the two, being in the same condition as the first, would have produced two more.
+The two times were equal, and Cyperus deduced that a card had one chance in two of passing along a given link before it was removed. With four links, two cards would be made from it on average. Each of the two, being in the same condition as the first, would have produced two more.
 
 ```figura nome=discendenza
 The descendants of a card. The strokes that reach no machine are links along which the copy did not pass in time.
@@ -44,7 +44,7 @@ $$R = k \, T$$
 and it equals 2 when $k = 4$. The value refers to the early stages, when the machines at the other end of the links are almost all still untouched.
 ```
 
-The mean number of machines struck by each machine that has been struck, as long as the others are untouched, is written $R$. With $R = 2$ the third generation has eight cards, and the tenth would have 1,024. The ship has four hundred machines, and the calculation therefore ceases to hold before getting there. The doctor drew one certain conclusion from it. If every card produced more than one other, the line of descent could grow. If it produced fewer than one, each generation would on average be smaller than the previous one, down to the last.
+The mean number of machines struck by each machine that has been struck, as long as the others are untouched, is written $R$. With $R = 2$ the third generation has eight cards, and the tenth would have 1,024. The island has four hundred machines, and the calculation therefore ceases to hold before getting there. Silene drew one certain conclusion from it. If every card produced more than one other, the line of descent could grow. If it produced fewer than one, each generation would on average be smaller than the previous one, down to the last.
 
 ## Two rates {#ritmi}
 
@@ -89,7 +89,7 @@ One consequence of the threshold was stressed by Kephart and White from the arti
 
 ## A contagion that runs out {#esaurimento}
 
-On the *Amphitrite* things were different in one respect. When a machine was cleaned, the mechanic wrote on its box which card he had found there, and the ship’s boys no longer delivered it. A machine that had been found out was therefore out of the game, and the number of those left to strike could only decrease.
+On Themis things were different in one respect. When a machine was cleaned, the mechanic Alnus wrote on its box which card he had found there, and the apprentices no longer delivered it. A machine that had been found out was therefore out of the game, and the number of those left to strike could only decrease.
 
 The case had been studied in 1927 by William Kermack, a chemist who had gone blind a few years earlier, and by Anderson McKendrick, an army doctor who had worked in India. The two had asked what brings an epidemic to an end. It was considered natural that it should stop for want of people to infect, or because the agent had lost its strength. Kermack and McKendrick proved that it can stop much earlier, when many vulnerable individuals remain and nothing has changed in the agent.
 
@@ -152,7 +152,7 @@ With $R = 2$ half of them is enough. The others are defended although nobody has
 
 ## The second card {#caso}
 
-The two cards that the clerk had found were identical. They came from the same port, had arrived a few days apart and had met the same ship. The first had been removed from an oven before any copy was delivered. The second had generated 284, and it had taken thirty-eight days to trace them all. The captain inferred that the surveillance had got worse in the meantime.
+The two cards that Cyperus had found were identical. They came from the same island, had arrived a few days apart and had met the same machines on Themis. The first had been removed from an oven before any copy was delivered. The second had generated 284, and it had taken thirty-eight days to trace them all. Ilex inferred that the surveillance had got worse in the meantime.
 
 A calculation that deals only with averages could not prove him wrong. The value of $R$ says how many machines each one strikes on average, and an average of two is compatible with many machines that strike none. When the cards in circulation are hundreds the deviations compensate one another. When there is only one, chance decides, and the line of descent can break off at the first generation.
 
@@ -175,7 +175,7 @@ show "machines struck" struck(E);
 show "days" lasts(E);
 ```
 
-The first sample is that of the second card, which strikes 285 machines, 71% of the total. Pressing “Another sample” gives the first one, which stays in the machine where it entered. In eleven samples out of thirty the card does not go beyond the second machine. In the other nineteen it strikes between 285 and 323. No case falls between the two outcomes. If the captain had seen only the first, he would have judged the card harmless, and with equally good reasons.
+The first sample is that of the second card, which strikes 285 machines, 71% of the total. Pressing “Another sample” gives the first one, which stays in the machine where it entered. In eleven samples out of thirty the card does not go beyond the second machine. In the other nineteen it strikes between 285 and 323. No case falls between the two outcomes. If Ilex had seen only the first, he would have judged the card harmless, and with equally good reasons.
 
 The mean of the thirty samples is 48%, a share that none of them shows. The formula of Kermack and McKendrick predicted 80%, and it agrees with the mean of the cases in which the contagion took hold. It describes what happens when the machines struck are already many, and is silent on the probability of getting that far.
 
@@ -189,11 +189,11 @@ With $k = 4$ the solution smaller than one is $q \approx 0.36$. Eleven cases out
 If each machine struck a number of others with a Poisson law of mean two, the probability would be 0.20. The difference depends on the time of discovery, which the four links of a machine have in common. Some machines are found out at once and strike none, others stay hidden for a long time and strike all those around them. For the same mean, a greater inequality makes extinctions more frequent and leaves the size of the successful contagions unchanged.
 ```
 
-The answer that the doctor delivered to the captain therefore contained two numbers. About one time in three, few cards or none would come from the one that had escaped. In the other cases more than three hundred would come from it on average, and the fact that things had gone well the previous time did not change the forecast.
+The answer that Silene delivered to Ilex therefore contained two numbers. About one time in three, few cards or none would come from the one that had escaped. In the other cases more than three hundred would come from it on average, and the fact that things had gone well the previous time did not change the forecast.
 
 ## The neighbourhood {#vicinanza}
 
-The slider of the links moved at random corrects an assumption that had remained hidden until now. It has been supposed that every machine exchanges cards with others chosen at random all over the ship. On the *Amphitrite* a pump exchanged them rather with the one beside it. With the slider at zero the four hundred machines stand in rows, and each stays linked only to those next to it. The number of links and the two rates do not change.
+The slider of the links moved at random corrects an assumption that had remained hidden until now. It has been supposed that every machine exchanges cards with others chosen at random all over the island. On Themis a pump exchanged them rather with the one beside it. With the slider at zero the four hundred machines stand in rows, and each stays linked only to those next to it. The number of links and the two rates do not change.
 
 ```figura nome=vicinanza
 The same card in two networks with as many links. For each network the first sample in which more than forty machines are struck is shown.
@@ -203,11 +203,11 @@ Among neighbouring machines the contagion advances like a stain. A machine insid
 
 Kephart and White used this effect to explain a measurement that contradicted the most alarmed forecasts. The viruses in their archives spread with a slowness that no exponential growth can reproduce. They took months or years to become common. Floppy disks were exchanged within small circles of colleagues, and when sharing is local the increase can be reduced to an almost linear growth.
 
-The protection offered by the neighbourhood is easily lost. If five links in a hundred are moved at random the mean rises from 65 to 138 machines, and thus covers more than half of the distance that separated it from the entirely random network. A few exchanges over a long distance carry the card into untouched regions, where it begins to advance again from a new edge. On the ship the equivalent was the mail hoist, which every morning moved some cards from one deck to another. The worm of 1988 had had no need of a hoist, because for a computer network every node is near all the others.
+The protection offered by the neighbourhood is easily lost. If five links in a hundred are moved at random the mean rises from 65 to 138 machines, and thus covers more than half of the distance that separated it from the entirely random network. A few exchanges over a long distance carry the card into untouched regions, where it begins to advance again from a new edge. On the island the equivalent was the mail cableway, which every morning moved some cards from one terrace to another. The worm of 1988 had had no need of a cableway, because for a computer network every node is near all the others.
 
 ## The machines with most links {#depositi}
 
-One last uniformity remains to be given up. While counting the deliveries, the clerk noticed that the four links were an average of very different values. Most of the machines had two or three. The storerooms had dozens, because each new machine, when it was installed, was linked by preference to those that already served many others.
+One last uniformity remains to be given up. While counting the deliveries, Cyperus noticed that the four links were an average of very different values. Most of the machines had two or three. The storerooms had dozens, because each new machine, when it was installed, was linked by preference to those that already served many others.
 
 Networks that have grown in this way were described in 1999 by Albert-László Barabási and Réka Albert. Shortly afterwards Romualdo Pastor-Satorras and Alessandro Vespignani examined the reports of 814 viruses collected between 1996 and 2000, and noticed that many survived for months although they were very rare. In a uniform network such persistence would require each of them to be, by coincidence, just above the threshold. In a network with a few nodes that have a great many links the coincidence becomes superfluous, because the threshold falls, and tends to zero as the network grows.
 
@@ -246,13 +246,13 @@ show "other links, protection at random" onward(A);
 show "other links, protection of the most linked" onward(B);
 ```
 
-The mechanic had forty sealed boxes, into which a card enters only in his presence. Handing them out at random reduces the damage very little. On average, over a few thousand samples, 38% of the machines are still struck, against 51% on a ship without boxes. If they are assigned to the forty machines with most links the share falls to one per cent. In the second case a machine that is reached has on average 1.5 others from which to go on, against 7.7 in the first, and with a probability of passage of one half the product falls below one.
+Alnus had forty sealed boxes, into which a card enters only in his presence. Handing them out at random reduces the damage very little. On average, over a few thousand samples, 38% of the machines are still struck, against 51% on an island without boxes. If they are assigned to the forty machines with most links the share falls to one per cent. In the second case a machine that is reached has on average 1.5 others from which to go on, against 7.7 in the first, and with a probability of passage of one half the product falls below one.
 
 ```figura nome=depositi
 The same network with forty machines protected, chosen at random on the left and among those with most links on the right. The size of a point grows with the number of its links.
 ```
 
-The safety obtained in this way depends on a list. If the links change, or if the count of the deliveries is incomplete, the boxes end up on the wrong machines and the result becomes similar to the first again. The doctor had the storerooms sealed, and began to look for something that would work without knowing the network in advance.
+The safety obtained in this way depends on a list. If the links change, or if the count of the deliveries is incomplete, the boxes end up on the wrong machines and the result becomes similar to the first again. Silene had the storerooms sealed, and began to look for something that would work without knowing the network in advance.
 
 ## The kill signal {#allarme}
 
@@ -317,15 +317,25 @@ The most important difference is in the fourth row. A tissue cannot redraw its o
 
 The theorem of Kermack and McKendrick also contains an indication that concerns the whole book. A population whose density exceeds the critical value is brought back below it by the epidemic that the population itself makes possible. If it then grows again, the process is repeated. The density thus oscillates around a value that nobody has set, and an observer unaware of the disease could attribute it to a regulator. The critical value depends on the rates of contagion and of recovery. Nothing ensures that it suits the population that is regulated, which in fact undergoes it. When the biosphere is dealt with, two statements will have to be carefully distinguished, the first of which, that a quantity is maintained, is often taken as proof of the second.
 
+## From the island to the Earth {#terra}
+
+A substance too can have a threshold. The blue-green algae produced oxygen for a long time before the air was filled with it. In rocks 2,500 million years old there is barely a passing trace of it. A couple of hundred million years later the signs are everywhere.
+
+```figura nome=isola_5
+The fifth loop of the island, the mycelium, and what answers to it on the Earth.
+```
+
+A possible explanation has the form of this chapter. Every molecule of oxygen soon met something to react with, the iron dissolved in the sea or the gases of the volcanoes, like a card that is found before it is copied. As long as what consumed it was more abundant than the production every accumulation died out. The two rates changed slowly, and it was enough for the first to fall below the second for the outcome to be reversed. The air of the Earth told nothing of what was about to happen, just as the number of cards in circulation does not reveal whether $R$ is 0.9 or 1.1. The passage is called the Great Oxidation, and chapter 7 will examine its consequences.
+
 ## The delivery register {#registro}
 
-The captain approved the alarm and asked who was to give it. The doctor answered that for the time being nobody was able to. When the clerk found a card in a machine, he did not know where it had come from or where its copies had been taken. The ship’s boys knew it on the same day, and forgot it on the next.
+Ilex approved the alarm and asked who was to give it. Silene answered that for the time being nobody was able to. When Cyperus found a card in a machine, he did not know where it had come from or where its copies had been taken. The apprentices knew it on the same day, and forgot it on the next.
 
-It was decided that every delivery would be written on a sheet hung on the machine, with the machine it came from and the one it was going to. The sheet was of no use as long as all went well. When a card was discovered, whoever removed it read the sheet, went to the machines indicated and, if a copy was found there, read their sheets too. Nobody possessed the map of the ship, and the map was put together again in stretches, along the road that the card had taken.
+It was decided that every delivery would be written on a sheet hung on the machine, with the machine it came from and the one it was going to. The sheet was of no use as long as all went well. When a card was discovered, whoever removed it read the sheet, went to the machines indicated and, if a copy was found there, read their sheets too. Nobody possessed the map of the mycelium, and the map was put together again in stretches, along the road that the card had taken.
 
-In the following three months five more cards escaped. The luckiest of them reached eleven machines. The doctor concluded that the office could afford imperfect detectors, provided that each discovery was put to use before the news grew old.
+In the following three months five more cards escaped. The luckiest of them reached eleven machines. Silene concluded that the office could afford imperfect detectors, provided that each discovery was put to use before the news grew old.
 
-The sixth card was a different case. The clerk had the impression that he had seen it before, and he was right, because it was the one from the third greenhouse. The detector that had once recognised it had been replaced by another during one of the updates, and none of the four hundred in service remembered it. The captain then asked whose task it was to remember, in an office where every element can be replaced. The next chapter begins with a computer system built to answer him.
+The sixth card was a different case. Cyperus had the impression that he had seen it before, and he was right, because it was the one from the third greenhouse. The detector that had once recognised it had been replaced by another during one of the updates, and none of the four hundred in service remembered it. Ilex then asked whose task it was to remember, in an office where every element can be replaced. The next chapter begins with a computer system built to answer him.
 
 ## Exercises {#esercizi}
 
@@ -359,7 +369,7 @@ A new contagion precedes the first discovery with probability $3 / 3.5 = 6/7$, w
 
 ### Exercise: Once cleaned, no return {#non_torna}
 
-The program describes machines that become vulnerable again once they have been cleaned. Change it so that they stay protected, as on the *Amphitrite*. The rest must remain as it is.
+The program describes machines that become vulnerable again once they have been cleaned. Change it so that they stay protected, as on Themis. The rest must remain as it is.
 
 ```inizio
 // A machine that has been cleaned goes back among the vulnerable ones.
@@ -461,3 +471,4 @@ show "machines struck" struck(outbreak(P, 1, 0.25, 0.25));
 - A.-L. Barabási, R. Albert, *Emergence of Scaling in Random Networks*, “Science” 286 (1999), pp. 509-512.
 - R. Pastor-Satorras, A. Vespignani, *Epidemic Spreading in Scale-Free Networks*, “Physical Review Letters” 86 (2001), pp. 3200-3203.
 - A. Isaacs, J. Lindenmann, *Virus Interference. I. The Interferon*, “Proceedings of the Royal Society of London B” 147 (1957), pp. 258-267.
+- T. W. Lyons, C. T. Reinhard, N. J. Planavsky, *The Rise of Oxygen in Earth’s Early Ocean and Atmosphere*, “Nature” 506 (2014), pp. 307-315.

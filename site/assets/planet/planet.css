@@ -1,0 +1,177 @@
+/* The page «Costruisci un pianeta»: the choices on the left, the planet and its story on the right. The page of the game
+   uses the first rules too. */
+.play {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: clamp(24px, 4vw, 44px) clamp(14px, 3vw, 24px) 48px;
+}
+.play h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+.play h2 {
+  margin: 36px 0 8px;
+  font-size: 1.45rem;
+}
+.play p {
+  max-width: 78ch;
+}
+.play p + p,
+.play .wide {
+  margin-top: 12px;
+}
+.play .lead {
+  margin-top: 12px;
+  color: var(--soft);
+  font-size: 1.08rem;
+}
+.play table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 540px;
+  font-size: 0.95rem;
+}
+.play caption {
+  padding: 0 0 6px;
+  text-align: left;
+  font: 600 1.05rem var(--title);
+  color: var(--bright);
+}
+.play th,
+.play td {
+  padding: 8px 14px 8px 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+.play thead th {
+  color: var(--accent);
+  font-weight: 600;
+}
+.play .wide {
+  overflow-x: auto;
+}
+.play .tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+#planet {
+  display: grid;
+  grid-template-columns: minmax(260px, 1fr) minmax(0, 2fr);
+  gap: 18px 30px;
+  margin-top: 24px;
+}
+#planet > .wide {
+  grid-column: 1 / -1;
+}
+.choices-of-planet {
+  display: grid;
+  align-content: start;
+  gap: 14px;
+  padding: 16px 18px;
+  border: 1px solid var(--line-2);
+  background: var(--surface);
+}
+.models {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 6px;
+}
+.models button {
+  border-color: var(--line-3);
+  min-height: 38px;
+  font-size: 0.88rem;
+}
+.check {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  min-height: 30px;
+  color: var(--soft);
+}
+.check input {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--accent);
+}
+.sky {
+  padding: 14px 18px;
+  border: 1px solid var(--line-2);
+  background: var(--deep);
+}
+.globe {
+  display: block;
+  width: min(100%, 460px);
+  margin: 0 auto;
+}
+.clock {
+  text-align: center;
+  font-family: var(--mono);
+  color: var(--accent);
+}
+.sky .stage {
+  margin-top: 10px;
+  overflow-x: auto;
+}
+.verdict {
+  min-height: 4.8em;
+  margin-top: 10px;
+}
+.solid.habitable .top {
+  fill: var(--accent);
+  fill-opacity: 0.1;
+  stroke: none;
+}
+.globe .star,
+.globe .rays {
+  fill: #f2b648;
+  stroke: #c98a1e;
+  stroke-width: 2;
+}
+.globe .air {
+  fill: none;
+  stroke: var(--second);
+  stroke-opacity: 0.35;
+}
+.globe .sea {
+  fill: color-mix(in srgb, #2f6fb0 60%, var(--deep));
+}
+.globe .lands ellipse {
+  fill: color-mix(in srgb, #b08a55 65%, var(--deep));
+}
+.globe .moss ellipse {
+  fill: color-mix(in srgb, #3f9d5b 80%, var(--deep));
+}
+.globe .moss,
+.globe .flower {
+  transition: opacity 0.4s;
+}
+.globe .flower.pale {
+  fill: #f7f4ea;
+}
+.globe .flower.dark {
+  fill: #2a2030;
+}
+.globe .ice {
+  fill: #eef6fa;
+  fill-opacity: 0.93;
+}
+.globe .heat {
+  fill: #e0452e;
+}
+.globe .cone {
+  fill: #5b3a2c;
+}
+.globe .plume {
+  fill: none;
+  stroke: #d9d2c6;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-opacity: 0.8;
+}
+@media (max-width: 860px) {
+  #planet {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

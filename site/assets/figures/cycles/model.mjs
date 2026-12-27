@@ -1,4 +1,4 @@
-// The thermostat of the rocks (Walker, Hays and Kasting, 1981), for the figures of chapter 11. Carbon dioxide and the
+// The thermostat of the rocks (Walker, Hays and Kasting, 1981), for the figures of chapter 12. Carbon dioxide and the
 // weathering of the rocks are in units of their value before industry, time is in millions of years.
 
 export const NOW = 15; // degrees

@@ -1,6 +1,6 @@
 ---
-sottotitolo: Chronicles of the Amphitrite · The second greenhouse
-apertura: The sun was ever stronger and the second greenhouse was ever cooler. The captain asked the mechanic whether the flowers knew it. The mechanic replied that the flowers knew only how to grow.
+sottotitolo: Chronicles of Themis · Bellis
+apertura: The sun was ever stronger and Bellis, the second greenhouse, was ever cooler. The steward Ilex asked the mechanic Alnus whether the flowers knew it. Alnus replied that the flowers knew only how to grow.
 copertina: margherite
 ---
 
@@ -14,7 +14,7 @@ The parable takes place on a grey planet, without sea and without clouds, which 
 
 ## White flowers, dark flowers {#fiori}
 
-The mechanic of the *Amphitrite* had the same scene before him, under a dome of glass. He noted down its rules, which were four.
+On Themis Alnus had the same scene before him, under a dome of glass. He noted down its rules, which were four.
 
 Every daisy grows well at about twenty-two and a half degrees, and does not grow at all below five and above forty. Every daisy dies after some time, and leaves its place free. White petals send back three quarters of the light that they receive, bare ground sends back half of it, dark petals a quarter. Where the light is sent back it is cooler, and for that reason a patch of white flowers is always cooler than the average, one of dark flowers always warmer.
 
@@ -93,7 +93,7 @@ The ground covered by the two varieties during the same history.
 
 ## Two half regulators {#segni}
 
-The captain wished to compare the flowers with the balls of the engine. In the governor of chapter 1 a single quantity, the height of the balls, corrects in both directions. The mechanic looked for its counterpart in the greenhouse and found two correctors, each of which worked on one side only.
+Ilex wished to compare the flowers with the balls of the engine. In the governor of chapter 1 a single quantity, the height of the balls, corrects in both directions. Alnus looked for its counterpart in the greenhouse and found two correctors, each of which worked on one side only.
 
 ```figura nome=segni
 What each variety does when the temperature moves away from the preferred one. “Bring back” indicates a loop that corrects, “push away” one that aggravates.
@@ -142,7 +142,7 @@ show "ground covered at the end" w + b;
 show "temperature at the end" T;
 ```
 
-If the two sliders are exchanged the star starts strong and grows weaker. The way back is different from the way out. The flowers that had disappeared at a light of about 1.55 reappear only when it has fallen to 1.2. The reader who remembers the figure of chapter 7 will recognise the same form. There they were two states of the ship, free of the card or overrun by it, separated by two different thresholds. Here they are a garden and a desert.
+If the two sliders are exchanged the star starts strong and grows weaker. The way back is different from the way out. The flowers that had disappeared at a light of about 1.55 reappear only when it has fallen to 1.2. The reader who remembers the figure of chapter 7 will recognise the same form. There they were two states of the island, free of the card or overrun by it, separated by two different thresholds. Here they are a garden and a desert.
 
 ```figura nome=deserto
 Out and back. Between the two thresholds the same star can shine on a greenhouse in flower or on an empty one.
@@ -152,7 +152,7 @@ From this there follows a warning about the use of the word regulation. The gree
 
 ## The fan {#ventilatore}
 
-A ship’s boy proposed an improvement. In the greenhouse there were a fan and a cord to work it from the outside. The corner of the dark flowers was sultry, the white patches were cold, and it would have been enough to stir the air for all the plants to enjoy the same temperature, that is the average one, which was almost perfect. The mechanic took the cord out of his hand.
+An apprentice proposed an improvement. In the greenhouse there were a fan and a cord to work it from the outside. The corner of the dark flowers was sultry, the white patches were cold, and it would have been enough to stir the air for all the plants to enjoy the same temperature, that is the average one, which was almost perfect. Alnus took the cord out of his hand.
 
 ```figura nome=vicino
 The temperature of the greenhouse in three worlds, which differ only in the effect of a flower on itself.
@@ -195,7 +195,7 @@ The parable therefore answers the objection of the biologists, and the answer ha
 
 ## To adapt or to regulate {#adattarsi}
 
-The doctor raised another difficulty. The daisies of the article prefer twenty-two and a half degrees for all eternity. In the preceding chapter it had been seen that living beings adapt to the environment in which they find themselves, and that much of their good reception is due to this. She asked what would have happened to daisies able to do the same.
+The doctor Silene raised another difficulty. The daisies of the article prefer twenty-two and a half degrees for all eternity. In the preceding chapter it had been seen that living beings adapt to the environment in which they find themselves, and that much of their good reception is due to this. She asked what would have happened to daisies able to do the same.
 
 In 1998 David Robertson and Jennifer Robinson carried out the calculation. They let the preferred temperature move towards the present one. The regulation grew weaker, and with a rapid and unlimited adaptation it disappeared. A flower that does well in every case no longer has any reason to offer opposition.
 
@@ -262,11 +262,21 @@ The first row is the one that matters for the Gaia hypothesis. A regulator needs
 
 As for the Earth, the parable does not prove that this happens. Its author did not claim so. On the Earth the colour of vegetation has a measurable effect on climate, and one that is not always of the sign that one would wish. The dark forests of the north cover the bright snow and warm their own region. The temperature of the entire planet depends in greater measure on the gases of the air, for which the condition of the model is not satisfied. Whoever looks for a thermostat will have to study carbon dioxide, and to ask whether a loop can exist that nobody gains by closing.
 
+## From the island to the Earth {#terra}
+
+The daisies of Bellis have some relatives on the Earth, and none is as docile as they are. A forest of conifers is dark and warms the neighbourhood of the snow that it covers. A tropical forest sends much water up into the air, covers itself with clouds and in this way cools itself. A pale desert sends back the light, warms little the air that lies above it and is left without rain.
+
+```figura nome=isola_11
+The eleventh loop of the island, Bellis, and what answers to it on the Earth.
+```
+
+In each of these cases the colour or the breath of the plants alters the place in which they themselves live, and the first condition of the parable is respected. The second, that the advantage of the individual should go in the direction that is useful to the whole, must be checked case by case, and is often missing. The regulation of the daisies is therefore possible on the Earth by regions, and has not been demonstrated for the entire planet.
+
 ## The third greenhouse {#terza}
 
-In the first greenhouse, where a single variety of plants of a dark green grew, the leaves had fallen by the ninth day. In the second the white ones were still holding. The mechanic believed that he had understood, and went down to verify the third, expecting to find it in the condition of the first. There were no flowers of any kind. There were tanks of water, a heap of dark stones brought as ballast, mosses and algae, and in a corner the stove, which burned slowly and which nobody could reach any longer.
+In Hedera, where a single variety of plants of a dark green grew, the leaves had fallen by the ninth day. In Bellis the white ones were still holding. Alnus believed that he had understood, and went down to verify Bryum, the third, expecting to find it in the condition of the first. There were no flowers of any kind. There were tanks of water, a heap of dark stones that had come down from Typhon, mosses and algae, and in a corner the stove, which burned slowly and which nobody could reach any longer.
 
-The thermometer that hung behind the pane marked a few degrees more than usual. The next day it marked somewhat fewer, and the following day fewer again. The temperature was falling towards the ordinary one with extreme slowness, as if somebody were correcting it and had all the time he wanted. The mechanic looked at the stones. Where the water wetted them they were covered with a white crust that had not been there at the time of the closing.
+The thermometer that hung behind the pane marked a few degrees more than usual. The next day it marked somewhat fewer, and the following day fewer again. The temperature was falling towards the ordinary one with extreme slowness, as if somebody were correcting it and had all the time he wanted. Alnus looked at the stones. Where the water wetted them they were covered with a white crust that had not been there at the time of the closing.
 
 ## Exercises {#esercizi}
 

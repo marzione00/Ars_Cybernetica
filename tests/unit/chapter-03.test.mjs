@@ -21,11 +21,11 @@ const differing = ({ rows, twin }) => {
 };
 
 test('le cento lampade', () => {
-  const runs = all('corridoi', {}, 300);
+  const runs = all('sentieri', {}, 300);
   near(runs.reduce((sum, [still]) => sum + still, 0) / 300, 0.76, 0.03, 'ferme');
   near(middle(runs.map(([, cycle]) => cycle)), 5, 1, 'ciclo');
   near(runs.filter(([, , touched]) => touched === 0).length / 300, 0.88, 0.05, 'errori spenti');
-  const three = all('corridoi', { K: 3 }, 60);
+  const three = all('sentieri', { K: 3 }, 60);
   assert.ok(three.filter(([, cycle]) => cycle === 0).length > 50);
   assert.equal(String(2n ** 100n).length, 31);
   assert.equal(rounded(2 ** 49 / 1e14, 1), 5.6);
@@ -51,7 +51,7 @@ test('perché si fermano', () => {
   assert.equal(LEADS.size, 8);
   says('ne fermano in media 59', 'si arresta a 0,012');
 });
-test('la differenza fra due navi', () => {
+test('la differenza fra due isole', () => {
   assert.equal(rounded(remains(3), 3), 0.382);
   near(remains(3), (3 - Math.sqrt(5)) / 2, 1e-9);
   assert.ok(after(1e-6, 3) > 1.4e-6 && after(0.2, 2) < 0.2);
@@ -65,7 +65,7 @@ test('la differenza fra due navi', () => {
     if (K > 2) near(spread.reduce((a, b) => a + b, 0) / spread.length, SPREAD[K], 0.03, `K ${K}`);
   }
 });
-test('la preferenza dei mozzi', () => {
+test('la preferenza degli apprendisti', () => {
   assert.deepEqual(
     [border(4), 1 - border(4)].map(p => rounded(p, 3)),
     [0.854, 0.146],

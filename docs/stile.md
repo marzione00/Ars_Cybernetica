@@ -4,7 +4,7 @@ Il libro segue l’impostazione di [Ars Inferendi](https://github.com/marzione00
 
 ## Il lavoro del testo
 
-Il lettore deve comprendere una difficoltà prima che compaia il nome della teoria che la risolve. L’apertura storica espone la difficoltà così come si presentò a chi la incontrò per primo, con date, nomi e misure presi dalla fonte. La vicenda della nave la ripropone in un caso abbastanza piccolo da poterlo calcolare. Prima di scrivere si fissa il risultato che il lettore dovrà saper ricavare da solo, e si dedica lo spazio maggiore al passaggio meno evidente.
+Il lettore deve comprendere una difficoltà prima che compaia il nome della teoria che la risolve. L’apertura storica espone la difficoltà così come si presentò a chi la incontrò per primo, con date, nomi e misure presi dalla fonte. La vicenda dell’isola la ripropone in un caso abbastanza piccolo da poterlo calcolare. Prima di scrivere si fissa il risultato che il lettore dovrà saper ricavare da solo, e si dedica lo spazio maggiore al passaggio meno evidente.
 
 ## Prosa
 
@@ -15,30 +15,33 @@ Il lettore deve comprendere una difficoltà prima che compaia il nome della teor
 - Le domande trovano posto negli esercizi, nella pagina di ingresso e in bocca ai personaggi.
 - La media attesa è di circa venti parole per periodo, con forti oscillazioni. Le frasi brevi servono a fissare un fatto.
 
-## La nave
+## L’isola
 
-L’*Anfitrite* è una nave di linea con tre serre, novecento passeggeri e nessun timone. Le sue macchine obbediscono a schede di cartone con sedici posizioni. L’ambientazione serve al calcolo: ogni oggetto della vicenda corrisponde a una grandezza del modello, e la corrispondenza non viene mai lasciata implicita quando può ingannare.
+*Themis* è un’isola vulcanica con tre terrazze, tre serre, novecento abitanti e nessun governatore. Le sue macchine obbediscono a schede di cartone con sedici posizioni. Nomi, luoghi, calendario e mappa degli anelli sono fissati in [La vicenda](vicenda.md). L’ambientazione serve al calcolo: ogni oggetto della vicenda corrisponde a una grandezza del modello, e la corrispondenza non viene mai lasciata implicita quando può ingannare.
 
 | Personaggio | Compito |
 |---|---|
-| la dottoressa | dirige l’ufficio di sanità e pone i problemi dell’immunità |
-| lo scrivano | tiene i registri ed esegue le prove |
-| il meccanico | cura le macchine e le serre, e cambia le schede senza avvisare |
-| il comandante | legge i rapporti e formula la domanda da cui comincia il capitolo seguente |
+| Silene, la dottoressa | dirige il Timo, l’ufficio di sanità, e pone i problemi dell’immunità |
+| Cyperus, lo scrivano | tiene i registri ed esegue le prove |
+| Alnus, il meccanico | cura le macchine e le serre, e cambia le schede senza avvisare |
+| Ilex, il provveditore | legge i rapporti e formula la domanda da cui comincia il capitolo seguente |
+| Laurus, il cuoco | dirige le cucine comuni |
+| Posidonia, la pilota del porto | conduce le navi all’ormeggio |
 
-I personaggi non hanno nome. I fatti storici e quelli della nave stanno in paragrafi distinti, e la pagina dei crediti dichiara che la nave è un’invenzione.
+I nomi sono quelli di piante mediterranee. Alla prima comparsa in un capitolo il nome è accompagnato dal ruolo. I fatti storici e quelli dell’isola stanno in paragrafi distinti, e la pagina dei crediti dichiara che l’isola è un’invenzione.
 
 ## Impianto di un capitolo
 
 1. Il problema storico, con la sua fonte primaria.
-2. Lo stesso problema a bordo, con numeri scelti da noi.
+2. Lo stesso problema sull’isola, con numeri scelti da noi.
 3. La teoria, sviluppata nell’ordine in cui le difficoltà si presentano. Ogni risultato è seguito da un banco di prova.
 4. I limiti del risultato e gli scarti fra previsione ed esperimento, spiegati.
 5. Un confronto esplicito fra organismo, macchina e biosfera, con ciò che non si trasferisce dall’uno all’altra.
-6. La domanda che apre il capitolo successivo.
-7. Quattro esercizi, due da svolgere a mano e due nell’officina, e le letture.
+6. La sezione *Dall’isola alla Terra*, con lo spaccato di Themis e l’anello del capitolo. Vi si dice che cosa il risultato permette di affermare del pianeta, e che cosa no.
+7. La domanda che apre il capitolo successivo.
+8. Quattro esercizi, due da svolgere a mano e due nell’officina, e le letture.
 
-Un capitolo comprende da 5.000 a 6.500 parole e una decina di figure.
+Un capitolo comprende da 5.000 a 7.000 parole e una decina di figure.
 
 ## Tre livelli di lettura
 
@@ -72,4 +75,4 @@ Dove una fonte usa simboli diversi si adottano quelli di questa tabella e lo si 
 
 ## Le due lingue
 
-La versione inglese espone lo stesso argomento e gli stessi calcoli, e rispetta la sintassi della lingua d’arrivo. I programmi coincidono salvo i commenti e le etichette. La nave si chiama *Amphitrite*; il proprio è *self*, l’estraneo *nonself* o *foreign*, le lacune sono *holes*, il banco è *bench*, l’officina *workshop*.
+La versione inglese espone lo stesso argomento e gli stessi calcoli, e rispetta la sintassi della lingua d’arrivo. I programmi coincidono salvo i commenti e le etichette. L’isola si chiama *Themis* e il vulcano *Typhon*, i nomi delle persone e delle serre restano gli stessi, il Timo diventa *the Thymus*; il proprio è *self*, l’estraneo *nonself* o *foreign*, le lacune sono *holes*, il banco è *bench*, l’officina *workshop*.

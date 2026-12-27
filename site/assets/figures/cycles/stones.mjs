@@ -2,13 +2,13 @@
 import { it } from '../../common/i18n.mjs';
 import { generator } from '../../system/random.mjs';
 import { Scene } from '../engine/scene.mjs';
-import { hull } from '../hull.mjs';
+import { island } from '../island.mjs';
 
 export function figure() {
   const scene = new Scene(
-    it`L’interno della terza serra dell’Anfitrite: due vasche d’acqua, un mucchio di pietre scure in parte coperte da una crosta bianca, e una stufa accesa in un angolo`,
+    it`L’interno della terza serra di Themis: due vasche d’acqua, un mucchio di pietre scure in parte coperte da una crosta bianca, e una stufa accesa in un angolo`,
   );
-  hull(scene);
+  island(scene);
   for (const [x, y] of [
     [90, 46],
     [92, 116],

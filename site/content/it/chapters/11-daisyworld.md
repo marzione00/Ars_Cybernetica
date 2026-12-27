@@ -1,6 +1,6 @@
 ---
-sottotitolo: Cronache dell’Anfitrite · La seconda serra
-apertura: Il sole era sempre più forte e la seconda serra era sempre più fresca. Il comandante domandò al meccanico se i fiori lo sapessero. Il meccanico rispose che i fiori sapevano soltanto crescere.
+sottotitolo: Cronache di Themis · Bellis
+apertura: Il sole era sempre più forte e Bellis, la seconda serra, era sempre più fresca. Il provveditore Ilex domandò al meccanico Alnus se i fiori lo sapessero. Alnus rispose che i fiori sapevano soltanto crescere.
 copertina: margherite
 ---
 
@@ -14,7 +14,7 @@ La parabola si svolge su un pianeta grigio, privo di mare e di nuvole, che ruota
 
 ## Fiori bianchi, fiori scuri {#fiori}
 
-Il meccanico dell’*Anfitrite* aveva davanti la stessa scena, sotto una cupola di vetro. Ne annotò le regole, che erano quattro.
+A Themis Alnus aveva davanti la stessa scena, sotto una cupola di vetro. Ne annotò le regole, che erano quattro.
 
 Ogni margherita cresce bene intorno ai ventidue gradi e mezzo, e non cresce affatto sotto i cinque e sopra i quaranta. Ogni margherita muore dopo qualche tempo, e lascia libero il proprio posto. I petali bianchi rimandano tre quarti della luce che ricevono, il suolo nudo ne rimanda la metà, i petali scuri un quarto. Dove la luce viene rimandata fa più fresco, e perciò una macchia di fiori bianchi è sempre più fresca della media, una di fiori scuri sempre più calda.
 
@@ -93,7 +93,7 @@ Il suolo coperto dalle due varietà durante la stessa storia.
 
 ## Due mezzi regolatori {#segni}
 
-Il comandante volle confrontare i fiori con le sfere della macchina. Nel regolatore del capitolo 1 una sola grandezza, l’altezza delle sfere, corregge in entrambi i sensi. Il meccanico cercò il corrispondente nella serra e trovò due correttori, ciascuno dei quali funzionava da una parte sola.
+Ilex volle confrontare i fiori con le sfere della macchina. Nel regolatore del capitolo 1 una sola grandezza, l’altezza delle sfere, corregge in entrambi i sensi. Alnus cercò il corrispondente nella serra e trovò due correttori, ciascuno dei quali funzionava da una parte sola.
 
 ```figura nome=segni
 Che cosa fa ciascuna varietà quando la temperatura si allontana dalla preferita. «Riportano» indica un anello che corregge, «allontanano» uno che aggrava.
@@ -142,7 +142,7 @@ show "suolo coperto alla fine" w + b;
 show "temperatura alla fine" T;
 ```
 
-Scambiando i due cursori la stella parte forte e si indebolisce. Il percorso di ritorno è diverso da quello di andata. I fiori che erano scomparsi a una luce di circa 1,55 ricompaiono soltanto quando essa è scesa a 1,2. Il lettore che ricorda la figura del capitolo 7 riconoscerà la stessa forma. Là erano due stati della nave, libera dalla scheda oppure invasa, separati da due soglie diverse. Qui sono un giardino e un deserto.
+Scambiando i due cursori la stella parte forte e si indebolisce. Il percorso di ritorno è diverso da quello di andata. I fiori che erano scomparsi a una luce di circa 1,55 ricompaiono soltanto quando essa è scesa a 1,2. Il lettore che ricorda la figura del capitolo 7 riconoscerà la stessa forma. Là erano due stati dell’isola, libera dalla scheda oppure invasa, separati da due soglie diverse. Qui sono un giardino e un deserto.
 
 ```figura nome=deserto
 Andata e ritorno. Fra le due soglie la stessa stella può illuminare una serra fiorita o una serra vuota.
@@ -152,7 +152,7 @@ Ne segue un avvertimento sull’uso della parola regolazione. La serra mantiene 
 
 ## Il ventilatore {#ventilatore}
 
-Un mozzo propose un miglioramento. Nella serra vi erano un ventilatore e una cordicella per azionarlo dall’esterno. L’angolo dei fiori scuri era afoso, le macchie bianche erano fredde, e sarebbe bastato mescolare l’aria perché tutte le piante godessero della stessa temperatura, cioè di quella media, che era quasi perfetta. Il meccanico gli prese la cordicella di mano.
+Un apprendista propose un miglioramento. Nella serra vi erano un ventilatore e una cordicella per azionarlo dall’esterno. L’angolo dei fiori scuri era afoso, le macchie bianche erano fredde, e sarebbe bastato mescolare l’aria perché tutte le piante godessero della stessa temperatura, cioè di quella media, che era quasi perfetta. Alnus gli prese la cordicella di mano.
 
 ```figura nome=vicino
 La temperatura della serra in tre mondi, che differiscono soltanto per l’effetto di un fiore su sé stesso.
@@ -195,7 +195,7 @@ La parabola risponde dunque all’obiezione dei biologi, e la risposta ha una co
 
 ## Adattarsi oppure regolare {#adattarsi}
 
-La dottoressa sollevò un’altra difficoltà. Le margherite dell’articolo preferiscono per l’eternità ventidue gradi e mezzo. Nel capitolo precedente si era visto che gli esseri viventi si adattano all’ambiente in cui si trovano, e che a questo si deve gran parte della loro buona accoglienza. Domandò che cosa sarebbe accaduto a margherite capaci di fare lo stesso.
+La dottoressa Silene sollevò un’altra difficoltà. Le margherite dell’articolo preferiscono per l’eternità ventidue gradi e mezzo. Nel capitolo precedente si era visto che gli esseri viventi si adattano all’ambiente in cui si trovano, e che a questo si deve gran parte della loro buona accoglienza. Domandò che cosa sarebbe accaduto a margherite capaci di fare lo stesso.
 
 Nel 1998 David Robertson e Jennifer Robinson eseguirono il calcolo. Lasciarono che la temperatura preferita si spostasse verso quella presente. La regolazione si indebolì, e con un adattamento rapido e senza limiti scomparve. Un fiore che si trova bene in ogni caso non ha più ragione di opporsi.
 
@@ -262,11 +262,21 @@ La prima riga è quella che conta per l’ipotesi di Gaia. Un regolatore ha biso
 
 Quanto alla Terra, la parabola non prova che ciò accada. Il suo autore non lo pretendeva. Sulla Terra il colore della vegetazione ha un effetto misurabile sul clima, e non sempre del segno che si vorrebbe. I boschi scuri del nord coprono la neve chiara e scaldano la propria regione. La temperatura dell’intero pianeta dipende in misura maggiore dai gas dell’aria, per i quali la condizione del modello non è soddisfatta. Chi cerca un termostato dovrà studiare l’anidride carbonica, e domandarsi se possa esistere un anello che nessuno guadagni a chiudere.
 
+## Dall’isola alla Terra {#terra}
+
+Le margherite di Bellis hanno alcuni parenti sulla Terra, e nessuno è docile come loro. Una foresta di conifere è scura e scalda i dintorni della neve che copre. Una foresta tropicale fa salire molta acqua nell’aria, si copre di nuvole e in questo modo si raffredda. Un deserto chiaro rimanda la luce, riscalda poco l’aria che gli sta sopra e resta senza pioggia.
+
+```figura nome=isola_11
+L’undicesimo anello dell’isola, Bellis, e ciò che vi corrisponde sulla Terra.
+```
+
+In ciascuno di questi casi il colore o il respiro delle piante modifica il luogo in cui esse stesse vivono, e la prima condizione della parabola è rispettata. La seconda, che il vantaggio dell’individuo vada nella direzione utile all’insieme, va controllata caso per caso, e spesso manca. La regolazione delle margherite è dunque possibile sulla Terra per regioni, e non è stata dimostrata per il pianeta intero.
+
 ## La terza serra {#terza}
 
-Nella prima serra, dove cresceva una sola varietà di piante di un verde scuro, le foglie erano cadute al nono giorno. Nella seconda le bianche tenevano ancora. Il meccanico credette di avere capito, e scese a verificare la terza, aspettandosi di trovarla nelle condizioni della prima. Non vi erano fiori di alcun genere. Vi erano vasche d’acqua, un mucchio di pietre scure portate come zavorra, muschi e alghe, e in un angolo la stufa, che bruciava lentamente e che nessuno poteva più raggiungere.
+In Hedera, dove cresceva una sola varietà di piante di un verde scuro, le foglie erano cadute al nono giorno. In Bellis le bianche tenevano ancora. Alnus credette di avere capito, e scese a verificare Bryum, la terza, aspettandosi di trovarla nelle condizioni della prima. Non vi erano fiori di alcun genere. Vi erano vasche d’acqua, un mucchio di pietre scure scese dal Tifone, muschi e alghe, e in un angolo la stufa, che bruciava lentamente e che nessuno poteva più raggiungere.
 
-Il termometro appeso dietro il vetro segnava qualche grado più del solito. Il giorno dopo ne segnava qualcuno di meno, e così il seguente. La temperatura scendeva verso quella ordinaria con una lentezza estrema, come se qualcuno la stesse correggendo e avesse tutto il tempo che voleva. Il meccanico guardò le pietre. Dove l’acqua le bagnava erano coperte di una crosta bianca che al momento della chiusura non c’era.
+Il termometro appeso dietro il vetro segnava qualche grado più del solito. Il giorno dopo ne segnava qualcuno di meno, e così il seguente. La temperatura scendeva verso quella ordinaria con una lentezza estrema, come se qualcuno la stesse correggendo e avesse tutto il tempo che voleva. Alnus guardò le pietre. Dove l’acqua le bagnava erano coperte di una crosta bianca che al momento della chiusura non c’era.
 
 ## Esercizi {#esercizi}
 

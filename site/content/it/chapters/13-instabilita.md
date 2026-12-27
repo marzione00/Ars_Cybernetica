@@ -1,5 +1,5 @@
 ---
-sottotitolo: Cronache dell’Anfitrite · La brina sulla terza serra
+sottotitolo: Cronache di Themis · La brina su Bryum
 apertura: Il ghiaccio era salito fino a metà dei vetri. La stufa bruciava, le pietre avevano smesso di consumare il suo gas, e il termostato compiva il proprio dovere con una precisione ammirevole. La serra continuava a raffreddarsi.
 copertina: brina
 ---
@@ -53,7 +53,7 @@ A quindici gradi il ghiaccio è scarso e $b$ è quasi nullo. La parentesi è neg
 
 ## La sfera e la valle {#valle}
 
-Il meccanico trovò più facile pensare a una sfera su un terreno. La sua posizione è la temperatura, il pendio è la velocità con cui cambia. I climi stabili sono valli.
+Il meccanico Alnus trovò più facile pensare a una sfera su un terreno. La sua posizione è la temperatura, il pendio è la velocità con cui cambia. I climi stabili sono valli.
 
 ```figura nome=valle
 Il terreno sul quale si muove la temperatura, mentre la luce del Sole diminuisce.
@@ -194,7 +194,7 @@ Per le glaciazioni, dalle quali era nato, la spiegazione non ha retto. Le misure
 
 ## Prima del salto {#segnale}
 
-La dottoressa volle sapere se un clima prossimo alla soglia lo desse a vedere. La temperatura della serra, prima della brina, non aveva nulla di insolito. Il meccanico rispose che la temperatura non dice molto, e che bisogna osservare come essa ritorna.
+La dottoressa Silene volle sapere se un clima prossimo alla soglia lo desse a vedere. La temperatura della serra, prima della brina, non aveva nulla di insolito. Alnus rispose che la temperatura non dice molto, e che bisogna osservare come essa ritorna.
 
 ```figura nome=memoria_lunga
 Il tempo in cui un disturbo si riduce a un terzo circa, mentre la luce si avvicina alla soglia.
@@ -235,25 +235,37 @@ Questo rallentamento si può misurare in una serie di osservazioni, poiché ogni
 Tre sistemi di natura diversa. In ciascuno la via dell’andata non coincide con quella del ritorno.
 ```
 
-| Aspetto | Le schede a bordo | La serra delle margherite | La Terra e il ghiaccio |
+| Aspetto | Le schede sull’isola | La serra delle margherite | La Terra e il ghiaccio |
 | --- | --- | --- | --- |
-| I due stati | Nave pulita, nave invasa | Giardino, deserto | Clima temperato, gelo |
+| I due stati | Isola pulita, isola invasa | Giardino, deserto | Clima temperato, gelo |
 | L’anello che aggrava | Ogni macchina colpita ne colpisce altre | Meno fiori, meno ombra per i fiori | Più ghiaccio, meno calore |
 | L’anello che trattiene | Il lavoro della squadra | La concorrenza fra i colori | Il calore emesso |
 | Che cosa sposta la soglia | Il numero degli uomini nella squadra | La luce della stella | La luce del Sole, i gas dell’aria |
 | La via del ritorno | Una squadra molto più numerosa | Una stella molto più debole | Milioni di anni di vulcani |
 
-Le tre colonne hanno in comune una forma matematica e poco altro. La forma consente di trasferire alcune previsioni, per esempio che il ritorno richiederà più dell’andata e che vicino alla soglia il sistema rallenterà. Non consente di trasferire i valori, né di concludere che la Terra sia malata come una nave. Un’analogia di questo genere suggerisce che cosa cercare, e lascia da fare per intero il lavoro di trovarlo.
+Le tre colonne hanno in comune una forma matematica e poco altro. La forma consente di trasferire alcune previsioni, per esempio che il ritorno richiederà più dell’andata e che vicino alla soglia il sistema rallenterà. Non consente di trasferire i valori, né di concludere che la Terra sia malata come un’isola. Un’analogia di questo genere suggerisce che cosa cercare, e lascia da fare per intero il lavoro di trovarlo.
 
 Per la domanda che percorre questa parte del libro il capitolo aggiunge un elemento. Una Terra che si è ghiacciata almeno due volte non è stata protetta da un regolatore degno di fiducia. È ritornata per una via che dipende dai vulcani, i quali non hanno alcun rapporto con la vita, e che la vita ha attraversato in qualche angolo rimasto liquido. Chi sostiene che la Terra sia omeostatica deve intendere una parola che comprenda anche questo. Occorre infine una precisazione. Le soglie di cui si discute oggi, quelle delle calotte della Groenlandia e dell’Antartide, delle foreste tropicali e delle correnti dell’Atlantico, sono diverse da quella di Budyko, riguardano un riscaldamento e sono molto più vicine. Hanno in comune con essa la figura.
 
+## Dall’isola alla Terra {#terra}
+
+La cenere del Tifone rimase in cielo dieci giorni, e la brina dei vetri fece il resto. Anche sulla Terra i vulcani oscurano il Sole, e lo fanno soprattutto con le goccioline che si formano dal loro zolfo. Quelle del Pinatubo, nel 1991, raffreddarono il pianeta di circa mezzo grado per un paio d’anni, e la valle era abbastanza profonda da riportarlo indietro.
+
+```figura nome=isola_13
+Il tredicesimo anello dell’isola, la cenere, e ciò che vi corrisponde sulla Terra.
+```
+
+Lo stesso vulcano che raffredda in un anno riscalda in milioni di anni, con il gas che le rocce coperte dal ghiaccio non consumano più. Bryum ha percorso l’intera vicenda in quaranta giorni, e ne è uscita con una macchia verde larga come una mano. Da una macchia simile, in qualche mare rimasto aperto, discendono tutti gli animali e tutte le piante. Che la macchia sia rimasta è un fatto. Che dovesse rimanere non è scritto in nessuna delle equazioni di questo capitolo.
+
+Chi vuole ripetere la vicenda per sei miliardi di anni può farlo nella pagina *Costruisci un pianeta*, che si apre dalla testata del sito e riunisce le equazioni della terza parte. Con i vulcani e le rocce, senza alcun abitante, il pianeta resta abitabile dal principio alla fine. Aggiungendo microbi che accelerano il consumo delle pietre gela molte volte, e il tempo abitabile si riduce a meno della metà. Raddoppiando i vulcani gli stessi microbi quasi non lasciano traccia.
+
 ## Le tre porte {#porte}
 
-Il trentottesimo giorno il cielo si aprì. La terza serra era bianca fino al colmo, e il sole vi scivolava sopra senza entrare. Il meccanico aveva smesso di guardare il termometro e guardava la stufa, il cui fumo da dieci giorni non trovava più pietre da consumare. Il trentanovesimo giorno, verso mezzogiorno, una lastra di ghiaccio si staccò dal vetro, e un’ora dopo non ve n’era più. La sera dentro la serra faceva più caldo che nelle cucine.
+Il trentottesimo giorno il cielo si aprì. Bryum era bianca fino al colmo, e il sole vi scivolava sopra senza entrare. Alnus aveva smesso di guardare il termometro e guardava la stufa, il cui fumo da dieci giorni non trovava più pietre da consumare. Il trentanovesimo giorno, verso mezzogiorno, una lastra di ghiaccio si staccò dal vetro, e un’ora dopo non ve n’era più. La sera dentro la serra faceva più caldo che nelle cucine.
 
-Il quarantesimo giorno le porte furono aperte. Nella prima serra tutto era morto. Nella seconda le margherite erano vive, e quasi tutte bianche. Nella terza i muschi erano anneriti, tranne una macchia verde larga come una mano, dietro la stufa. Lo scrivano prese i tre registri e domandò quali dovesse portare in archivio. Il comandante rispose che li avrebbe portati tutti e tre, e che da quel giorno si sarebbe fatto sempre così.
+Il quarantesimo giorno le porte furono aperte. In Hedera tutto era morto. In Bellis le margherite erano vive, e quasi tutte bianche. In Bryum i muschi erano anneriti, tranne una macchia verde larga come una mano, dietro la stufa. Lo scrivano Cyperus prese i tre registri e domandò quali dovesse portare in archivio. Il provveditore Ilex rispose che li avrebbe portati tutti e tre, e che da quel giorno si sarebbe fatto sempre così.
 
-Poi ritornò nella propria cabina. La nave aveva attraversato la tempesta alla velocità consueta, le vasche erano al livello, le lampade dei corridoi si erano fermate, l’ufficio aveva scoperto due schede. Prese il ruolo di equipaggio e lo aprì alla riga rimasta in bianco.
+Poi ritornò nella propria stanza. La macchina aveva girato per quaranta giorni alla velocità consueta, le vasche erano al livello, le lampade dei sentieri si erano fermate, il Timo aveva scoperto due schede. Prese il registro delle cariche e lo aprì alla riga rimasta in bianco.
 
 ## Esercizi {#esercizi}
 

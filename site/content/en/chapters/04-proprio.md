@@ -1,7 +1,7 @@
 ---
-sottotitolo: Chronicles of the Amphitrite · The health office
-apertura: When the pump of the third greenhouse began to run at the wrong hours, the clerk of the health office looked for the card responsible in the list of those that were banned. It was not there, although the list was up to date as of the previous port.
-copertina: anfitrite
+sottotitolo: Chronicles of Themis · The Thymus
+apertura: When the pump of Bryum, the third greenhouse, began to run at the wrong hours, Cyperus, the clerk of the health office, looked for the card responsible in the list of those that were banned. It was not there, although the list was up to date as of the last mail boat.
+copertina: porto
 ---
 
 ## A thirty-minute experiment {#cohen}
@@ -26,17 +26,17 @@ Anyone who builds a defence must therefore give up one of the guarantees they wo
 
 An organism finds itself in the same condition, and escapes from it in another way. The immune system of a vertebrate reacts to molecules that none of its ancestors ever met, including those made in a laboratory. At the same time it manages to tolerate its own. This chapter follows the reasoning with which immunologists explained this ability, and the calculations by which a group of computer scientists drew from it, eleven years after Cohen’s seminar, a method for watching over files.
 
-## The health office of the Amphitrite {#ufficio}
+## The health office of Themis {#ufficio}
 
-On the crew list of the *Amphitrite* the line for the helmsman was still blank. Among the documents on board nobody had found a plan showing the position of the helm. The ship kept her course all the same, and the officers had fallen into the habit of not mentioning the matter in front of the passengers.
+In the register of offices of Themis the line for the governor was still blank. In the archive nobody had found an appointment, a resignation or a portrait. The island went on working all the same, and the officials had fallen into the habit of not mentioning the matter in front of the inhabitants.
 
-The machines of the greenhouses obeyed cardboard cards. Each card had sixteen positions, which could be either punched or whole, and the arrangement of the holes set the timetable of a pump, the opening of a shutter or the temperature of a tank. New ones were bought at every port of call. On arrival they went through the health office, where the clerk compared them with the list of banned cards, eleven lines long and handed on from port to port.
+The health office stood by the harbour. Everybody called it the Thymus, after the plant of thyme that had grown beside the door. The machines of the island obeyed cardboard cards. Each card had sixteen positions, which could be either punched or whole, and the arrangement of the holes set the timetable of a pump, the opening of a shutter or the temperature of a tank. The mail boat brought new ones from the other islands of the archipelago. On arrival they went through the Thymus, where Cyperus compared them with the list of banned cards, eleven lines long and handed on from island to island.
 
-The card found in the pump of the third greenhouse did not match any of the eleven lines. Besides getting the timetable wrong, it operated the service punch in the engine room and produced copies of itself, which the ship’s boys, finding them in the tray of finished cards, distributed to the other pumps. The mechanic removed it. The doctor who ran the office was asked to add a twelfth line and, if possible, to see to it that a thirteenth would never be needed.
+The card found in the pump of the third greenhouse did not match any of the eleven lines. Besides getting the timetable wrong, it operated the service punch in the engine room and produced copies of itself, which the apprentices, finding them in the tray of finished cards, distributed to the other pumps. The mechanic Alnus removed it. The doctor Silene, who ran the office, was asked to add a twelfth line and, if possible, to see to it that a thirteenth would never be needed.
 
-The second part of the request seemed to her the more reasonable of the two. All she knew of the list of banned cards was that it was incomplete, and that it would remain so. Of the cards in service she had an exact register, sixty lines in all, compiled by the mechanic at departure. If an instrument could be built that noticed whatever the register did not contain, the harmful cards of every future port would be watched for without anyone ever having described them.
+The second part of the request seemed to her the more reasonable of the two. All she knew of the list of banned cards was that it was incomplete, and that it would remain so. Of the cards in service she had an exact register, sixty lines in all, compiled by Alnus at the beginning of the season. If an instrument could be built that noticed whatever the register did not contain, the harmful cards of every future boat would be watched for without anyone ever having described them.
 
-An elementary check consisted in reading the register again for every card that arrived. With sixty lines this was feasible, and for a few weeks the office did so. The work grew at every port of call, however, and it required the register to be present and intact wherever the check was carried out. If it were lost, or altered, the surveillance would cease or become an accomplice. The doctor was looking for something that could be divided among the decks of the ship, and part of which would go on being useful when another part was gone.
+An elementary check consisted in reading the register again for every card that arrived. With sixty lines this was feasible, and for a few weeks the office did so. The work grew with every boat, however, and it required the register to be present and intact wherever the check was carried out. If it were lost, or altered, the surveillance would cease or become an accomplice. Silene was looking for something that could be divided among the three terraces of the island, and part of which would go on being useful when another part was gone.
 
 ## Two explanations of the antibody {#stampo}
 
@@ -62,9 +62,9 @@ A system that chooses among ready-made shapes must own enough of them never to b
 A space of shapes reduced to two dimensions. As the repertoire grows the uncovered part shrinks, and overlaps become the norm.
 ```
 
-The figure shows two consequences that the doctor wrote down. The first is that a repertoire of finite size can cover a much larger space, provided that recognition is approximate. A detector that demanded an exact match would watch over a single point. The second is that every shape ends up being recognised by several detectors, different from one another. Edelman calls this property degeneracy, and distinguishes it from redundancy, which is obtained by keeping several copies of the same piece. Where there is degeneracy the loss of an element is made up for by others that are not identical to it and that, in different circumstances, would have done different things.
+The figure shows two consequences that Silene wrote down. The first is that a repertoire of finite size can cover a much larger space, provided that recognition is approximate. A detector that demanded an exact match would watch over a single point. The second is that every shape ends up being recognised by several detectors, different from one another. Edelman calls this property degeneracy, and distinguishes it from redundancy, which is obtained by keeping several copies of the same piece. Where there is degeneracy the loss of an element is made up for by others that are not identical to it and that, in different circumstances, would have done different things.
 
-The cards of the *Amphitrite* lent themselves well to reasoning of this kind. With sixteen positions there are $2^{16}$ possible arrangements, 65,536 in all, and a test card can be checked against an arriving card by laying one over the other. It remained to decide when the check should count as a recognition.
+The cards of Themis lent themselves well to reasoning of this kind. With sixteen positions there are $2^{16}$ possible arrangements, 65,536 in all, and a test card can be checked against an arriving card by laying one over the other. It remained to decide when the check should count as a recognition.
 
 ```figura nome=confronto
 Two matching rules applied to the same pair. One counts all the positions that agree, the other only those in a row.
@@ -101,7 +101,7 @@ $$Q(N) = 1 - (1 - p)^N \approx 1 - e^{-pN}$$
 With $N = 10,000$ we obtain $Q \approx 0.432$, and the mean number of recognisers is $pN \approx 0.57$, equal to the one reported by Edelman. With a hundred thousand elements $Q$ rises to 99.6%. The threshold of 27 demands a great deal. If it is lowered to 26, ten thousand recognisers are enough to cover 93% of the strings, at the price of a less precise recognition.
 ```
 
-The slider of the required positions has a far more abrupt effect than that of the recognisers. Adding elements to the repertoire leads slowly to complete coverage, while a single position less reaches it almost entirely. A low threshold then looks like the best choice, and on the ship it would have been adopted without further ado if unknown cards had been the only ones to go through the office. The sixty of the register went through it as well, however, and an undemanding detector would have recognised those too.
+The slider of the required positions has a far more abrupt effect than that of the recognisers. Adding elements to the repertoire leads slowly to complete coverage, while a single position less reaches it almost entirely. A low threshold then looks like the best choice, and on the island it would have been adopted without further ado if unknown cards had been the only ones to go through the office. The sixty of the register went through it as well, however, and an undemanding detector would have recognised those too.
 
 ## The education of the detectors {#selezione}
 
@@ -112,10 +112,10 @@ The learning proceeds by elimination. In the thymus the developing lymphocytes a
 From this Stephanie Forrest, Alan Perelson, Lawrence Allen and Rajesh Cherukuri drew, in 1994, a procedure for watching over the data of a computer. The file to be protected is divided into strings of the same length, which make up the self. Strings are then generated at random, and those that recognise an element of self are eliminated. The survivors, called detectors, are kept and periodically compared with the file. When one of them finds a match, the file has changed. The matching rule chosen by the authors requires $r$ equal positions in a row.
 
 ```figura nome=selezione
-Negative selection on the cards of the *Amphitrite*. The candidates and the outcomes are those computed in the bench below.
+Negative selection on the cards of Themis. The candidates and the outcomes are those computed in the bench below.
 ```
 
-The doctor had test cards punched at random and compared them with the sixty of the register, asking for eight equal positions in a row. Every card that shared eight with one of the register ended up in the stove. By the four hundredth detector she had punched 1,218 cards, and the stove had received 818 of them. She distributed the four hundred survivors among the three decks and asked the clerk to try them on a thousand cards from the archive of the port, none of which was in service on the ship. Of these, 979 were recognised. The sixty of the register, as was inevitable, all went through in silence.
+Silene had test cards punched at random and compared them with the sixty of the register, asking for eight equal positions in a row. Every card that shared eight with one of the register ended up in the stove. By the four hundredth detector she had punched 1,218 cards, and the stove had received 818 of them. She distributed the four hundred survivors among the three terraces and asked Cyperus to try them on a thousand cards from the archive of the port, none of which was in service on the island. Of these, 979 were recognised. The sixty of the register, as was inevitable, all went through in silence.
 
 ```banco nome=selezione titolo="Four hundred test cards" vista=strings
 // Negative selection: the detectors are chosen against self, knowing nothing of what they will have to discover.
@@ -154,7 +154,7 @@ $$N_{R_0} = \frac{N_R}{(1 - P_M)^{N_S}}$$
 candidates. For four hundred detectors the result is 1,306. Thirty repetitions of the bench give a mean of 1,299, with values between 1,186 and 1,417. In the 1994 article the same formula, applied to a self of 128 strings of 32 bits, predicted about 35,000 candidates for 46 detectors, and the authors counted 33,561.
 ```
 
-The article also supplies the three properties that had attracted the doctor’s attention. The number of detectors can be tuned to the reliability that is wanted. The probability of letting an alteration through decreases exponentially with their number, and for a given reliability it does not depend on the amount of data to be protected. The detectors can also be distributed, because each works without knowing the others. Finally, they do not know what they are looking for, and no part of the procedure requires anyone to have ever seen a virus.
+The article also supplies the three properties that had attracted Silene’s attention. The number of detectors can be tuned to the reliability that is wanted. The probability of letting an alteration through decreases exponentially with their number, and for a given reliability it does not depend on the amount of data to be protected. The detectors can also be distributed, because each works without knowing the others. Finally, they do not know what they are looking for, and no part of the procedure requires anyone to have ever seen a virus.
 
 The cost is concentrated in the preparation. The quantity of candidates grows exponentially with the size of self, as the figure shows, and the authors name this as the main limitation of the method.
 
@@ -164,7 +164,7 @@ Candidates to be generated in order to obtain 46 detectors of 32 bits with $r = 
 
 ## The holes {#lacune}
 
-If the detectors were independent of one another and of the register, four hundred of them with a recognition probability of 0.0195 would let through fewer than one foreign card in two thousand. In the clerk’s trial 21 out of a thousand had escaped. The difference called for an explanation, and the doctor looked for it by examining the twenty-one cards.
+If the detectors were independent of one another and of the register, four hundred of them with a recognition probability of 0.0195 would let through fewer than one foreign card in two thousand. In Cyperus’s trial 21 out of a thousand had escaped. The difference called for an explanation, and Silene looked for it by examining the twenty-one cards.
 
 Some of them turned out to be very similar to those of the register, without belonging to it. To recognise one of them it took a detector that shared eight positions in a row with it, and the detectors able to do so often shared them with a card in service as well. The stove had burnt almost all of them. In certain cases it had burnt every one, and for that card it would not have been enough to punch ten thousand more.
 
@@ -191,7 +191,7 @@ show "holes" size(H);
 show "share of the foreign cards" size(H) / (2^16 - s);
 ```
 
-With the threshold of eight positions the holes of the ship’s register are 258, four in every thousand foreign cards. At six positions they become 22,729, more than a third of the total. This explains the fall observed earlier. A low threshold makes every card of the register exclude a large number of detectors, and with them goes the possibility of watching over the cards nearby.
+With the threshold of eight positions the holes of the island’s register are 258, four in every thousand foreign cards. At six positions they become 22,729, more than a third of the total. This explains the fall observed earlier. A low threshold makes every card of the register exclude a large number of detectors, and with them goes the possibility of watching over the cards nearby.
 
 ```avanzato titolo="Why the third string is a hole"
 Call window $i$ of a string the block of $r$ bits that begins in position $i$. A detector $d$ recognises $x$ when there is a position $i$ in which the windows of $d$ and of $x$ coincide. Suppose that for every $i$ window $i$ of $x$ is also window $i$ of some string of the register. Then a detector that recognises $x$ recognises, in the same position, that string of the register, and has been eliminated. The string $x$ is therefore a hole.
@@ -199,22 +199,22 @@ Call window $i$ of a string the block of $r$ bits that begins in position $i$. A
 The condition is sufficient, and in general it is not necessary. A window of $x$ may be absent from the register and still be unusable, because every detector that contains it is forced to recognise a string of self in the positions nearby. The program of the bench takes this into account. For each position it builds the set of admissible windows, removes those that cannot be extended to both ends of the string and repeats the check in the two directions, following the method of templates of D’haeseleer, Forrest and Helman.
 ```
 
-D’haeseleer and his colleagues show that changing the matching rule does not remove the holes, and moves them elsewhere. They conclude that it is advisable to assign different rules to different machines, so that the holes of one are watched over by another. The suggestion has a counterpart in biology, where the molecules that present the fragments to the lymphocytes vary from one individual to another. A population is thus protected from threats that a single organism could not recognise. On the *Amphitrite* it was decided that the second deck would use a threshold of nine positions. The number of holes common to the two decks was not disclosed to the passengers.
+D’haeseleer and his colleagues show that changing the matching rule does not remove the holes, and moves them elsewhere. They conclude that it is advisable to assign different rules to different machines, so that the holes of one are watched over by another. The suggestion has a counterpart in biology, where the molecules that present the fragments to the lymphocytes vary from one individual to another. A population is thus protected from threats that a single organism could not recognise. On Themis it was decided that the second terrace would use a threshold of nine positions. The number of holes common to the two terraces was not disclosed to the inhabitants.
 
 ## A self that changes {#aggiornamento}
 
-In the following month the bell of the office rang forty-five times in a single afternoon. The mechanic had corrected the timetables of the pumps for the new season, moving one hole in each of the sixty cards. From his point of view the cards were the same. The detectors judged three out of four of them to be foreign, and they were right.
+In the following month the bell of the office rang forty-five times in a single afternoon. Alnus had corrected the timetables of the pumps for the new season, moving one hole in each of the sixty cards. From his point of view the cards were the same. The detectors judged three out of four of them to be foreign, and they were right.
 
 ```banco nome=aggiornamento titolo="One hole moved" vista=strings
 // The detectors were chosen against yesterday’s register, and they meet today’s.
 
 // In how many positions each card has changed.
 param "holes moved per card" k = 1 in 0..8;
-// The register at departure.
+// The register at the beginning of the season.
 let S = strings(60, 16);
 // The detectors chosen against it.
 let D = mature(400, S, 8);
-// The register after the mechanic’s correction.
+// The register after Alnus’s correction.
 let N = flip(S, k);
 // The share of legitimate cards that now raise an alarm.
 show "false alarms" seen(D, N, 8);
@@ -228,7 +228,7 @@ A related objection was raised against the biological theory. During pregnancy, 
 The two signals. A detector that reacts in the absence of damage is withdrawn, and the bell stays silent.
 ```
 
-The doctor adopted it. Every detector that had reacted to a new card would remain under observation for a week. If in the meantime the mechanic had reported no faults, it would be withdrawn and replaced with another chosen against the updated register. If there was a fault, the card that had been reported would be the first to be taken out of the machine. The office stopped asking whether a card had been on board since departure, and began to ask whether the ship had been worse off since the card had been in use. The new question has a cost. Damage, in order to serve as a signal, must already have begun.
+Silene adopted it. Every detector that had reacted to a new card would remain under observation for a week. If in the meantime Alnus had reported no faults, it would be withdrawn and replaced with another chosen against the updated register. If there was a fault, the card that had been reported would be the first to be taken out of the machine. The office stopped asking whether a card had been on the island from the beginning, and began to ask whether the island had been worse off since the card had been in use. The new question has a cost. Damage, in order to serve as a signal, must already have begun.
 
 ## The self of a process {#processi}
 
@@ -259,17 +259,27 @@ The last line points to a difference that Kephart stresses. An organism has bill
 
 The comparison is fruitful where the two defences face the same logical difficulty, which consists in recognising an unlimited set of objects while knowing only its complement. It becomes misleading when guarantees are drawn from it. The fact that vertebrates survive does not ensure the survival of a computer system built in their likeness, partly because the vertebrates of today descend from those for which things went well.
 
+## From the island to the Earth {#terra}
+
+The name of the office is a fortunate coincidence. The thymus is also the organ, behind the breastbone, in which lymphocytes are tested against the self, and it may be that the ancient physicians gave it that name because its shape reminded them of the plant.
+
+```figura nome=isola_4
+The fourth loop of the island, the Thymus, and what answers to it on the Earth.
+```
+
+Applied to the planet the question of the chapter becomes difficult. A Gaia that defended itself would have to tell apart what belongs to it, and one does not see who would keep the register. Every species appeared one day as a novelty, foreign to all the others. Oxygen was a waste and a poison, and today we live on it. Not even for an organism is the border written once and for all. Our cells contain the descendants of bacteria that were once foreign, and chapter 9, devoted to Lynn Margulis, will tell how they came in. The self is the outcome of a history, in the body and perhaps on the Earth as well. In the body, however, there is a place where it is taught.
+
 ## The balance of the office {#bilancio}
 
-At the end of the crossing the doctor delivered a report of one page. The office had four hundred test cards, distributed over three decks and chosen without knowing what they would meet. They recognised about 98 foreign cards in a hundred. For a small number of cards, which could be calculated in advance, recognition was impossible. The bell now rang rarely, and after each update of the registers part of the work had to be done again. Nobody gave orders to the test cards, and the surveillance of the ship did not reside in any particular place.
+At the end of the season Silene delivered a report of one page. The office had four hundred test cards, distributed over three terraces and chosen without knowing what they would meet. They recognised about 98 foreign cards in a hundred. For a small number of cards, which could be calculated in advance, recognition was impossible. The bell now rang rarely, and after each update of the registers part of the work had to be done again. Nobody gave orders to the test cards, and the surveillance of the island did not reside in any particular place.
 
-The captain read the report twice. He asked what would have happened if one of the two cards in a hundred had reached the punch. The doctor answered that it depended on how many other cards would have been made from it before anyone noticed, and that this was a different calculation. The next chapter begins with that question, and considers the whole ship in place of the single card.
+The steward Ilex read the report twice. He asked what would have happened if one of the two cards in a hundred had reached the punch. Silene answered that it depended on how many other cards would have been made from it before anyone noticed, and that this was a different calculation. The next chapter begins with that question, and considers the whole island in place of the single card.
 
 ## Exercises {#esercizi}
 
 ### Exercise: The register of two hundred cards {#duecento}
 
-On a larger ship the register contains 200 cards of sixteen bits. Work out how many cards must be punched, on average, to obtain 400 detectors with $r = 8$, and what share of them ends up in the stove.
+On a larger island the register contains 200 cards of sixteen bits. Work out how many cards must be punched, on average, to obtain 400 detectors with $r = 8$, and what share of them ends up in the stove.
 
 ```suggerimento
 The probability $P_M$ does not depend on the register and is still $5/256$.
@@ -338,7 +348,7 @@ show "foreign cards recognised" seen(D, without(strings(1000, 16), S), 8);
 
 ### Exercise: Before the new season {#stagione}
 
-The mechanic announces the corrected cards `N` in advance. Change the preparation of the detectors so that they react neither to the old cards nor to the new ones, and observe how much it costs.
+Alnus announces the corrected cards `N` in advance. Change the preparation of the detectors so that they react neither to the old cards nor to the new ones, and observe how much it costs.
 
 ```inizio
 // The register changes, and the detectors know only the old one.

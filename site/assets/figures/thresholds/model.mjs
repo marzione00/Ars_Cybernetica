@@ -1,5 +1,5 @@
 // The balance of heat of a planet whose ice sends back the light (Budyko and Sellers, 1969; Nicolis and Prigogine,
-// equation 6.7), for the figures of chapter 12. Temperatures are in kelvins inside, in degrees outside.
+// equation 6.7), for the figures of chapter 13. Temperatures are in kelvins inside, in degrees outside.
 
 const [SUNLIGHT, STEFAN] = [1361, 5.67e-8];
 export const LEAK = 0.61; // the share of the heat of the ground that reaches space

@@ -18,6 +18,7 @@ package.json, *.toml    strumenti di chi modifica il codice: il sito non ne dipe
 
 ```
 site/index.html, lab.html, crediti.html    ingresso, officina, crediti
+site/pianeta.html, gioco.html              «Costruisci un pianeta» e «Coabitanti»
 site/proprio/index.html                    un capitolo, con il suo percorso
 site/en/                                   le stesse pagine in inglese
 site/content/it/, en/                      chapters/, i manoscritti; la guida dell’officina
@@ -36,7 +37,9 @@ Ogni cartella di `site/assets/` conosce soltanto quelle che la precedono in ques
 | `machine/` | un programma al lavoro: cursori, passi, viste, valori. È lo stesso componente nei capitoli e nell’officina |
 | `book/` | elenco dei capitoli, lettura dei manoscritti, pagina di un capitolo, commenti, verifica degli esercizi |
 | `lab/` | l’officina: scelta del capitolo, editor, esempi, esercizi, guida, condivisione |
-| `home/` | pagina di ingresso |
+| `planet/` | «Costruisci un pianeta»: il modello, il globo, i comandi, le frasi che concludono una storia |
+| `game/` | «Coabitanti»: `rules`, le regole; `rivals`, chi gioca da sé; `trials`, le partite senza lettore; `board` e `air`, i disegni |
+| `home/` | pagina di ingresso, con lo spaccato dell’isola |
 
 ## Come nasce la pagina di un capitolo
 

@@ -51,7 +51,7 @@ function officeOf(name, { rules: { n, r, trial, life, threshold, places } }) {
 }
 function trafficOf(name, { passing: { own, copies, renewal, visits } }) {
   const told = [
-    it`${name} è il passaggio di ${whole(own.length)} schede della nave, ciascuna in ${number(copies, 2)} copie al giorno in media.`,
+    it`${name} è il passaggio di ${whole(own.length)} schede dell’isola, ciascuna in ${number(copies, 2)} copie al giorno in media.`,
   ];
   if (renewal) told.push(it`Ogni giorno ne viene sostituito il ${percent(renewal, 2)}.`);
   const rate = visits.reduce((sum, one) => sum + one.rate, 0);

@@ -1,8 +1,8 @@
 // The office in its steady state, by the theory: how many detectors are on trial and how many false alarms they give,
-// when every card of the ship passes in a copies a day, independently of the others.
+// when every card of the island passes in a copies a day, independently of the others.
 const CARDS = 60;
 const MATCH = 5 / 256; // the probability that two cards of 16 places have 8 equal places in a row
-const MOST = 40; // cards of the ship that a detector may recognise: more than these are never met
+const MOST = 40; // cards of the island that a detector may recognise: more than these are never met
 
 /** The probability of k events when their mean is known. */
 export function poisson(k, mean) {
@@ -16,7 +16,7 @@ export const atLeast = (k, mean) =>
 
 /** { trial, mistakes, passed }: the share on trial, the false alarms in a day, the share of candidates that pass. */
 export function steady({ n = 100, trial = 4, life = 14, threshold = 1, copies = 0.5 } = {}) {
-  const known = CARDS * MATCH; // cards of the ship that a candidate recognises, on average
+  const known = CARDS * MATCH; // cards of the island that a candidate recognises, on average
   const alive = day => Math.exp(-known * (1 - Math.exp(-copies * day)));
   const passed = alive(trial);
   // The days on trial of the candidates that follow one another in a place, until one passes.

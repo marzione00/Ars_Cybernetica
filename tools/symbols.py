@@ -170,6 +170,18 @@ def corsa():
     return s
 
 
+def cellula():
+    # A cell seen from above, with its nucleus and two old guests.
+    s = Scene(centre=(32, 34))
+    s.ring(0, 0, 0, 27, fill=DARK)
+    s.ring(0, 0, 2, 27)
+    s.ring(-3, -4, 3, 10, fill=MID)
+    s.ring(-3, -4, 6, 4, fill=HIGH)
+    for x, y in ((14, 8), (-12, 15), (12, -16)):
+        s.box(x - 5, y - 2.5, 1, 10, 5, 5, top=AMBER)
+    return s
+
+
 def pianeta():
     s = Scene(centre=(32, 32))
     s.ball(0, 0, 0, 24.2, fill=LOW)
@@ -227,6 +239,20 @@ def bilancia():
     return s
 
 
+def coabitanti():
+    # Four hexagons that touch one another, each with somebody on it.
+    s = Scene(centre=(32, 36))
+    for (x, y), top, who in (
+        ((-13, -13), MID, LIT),
+        ((13, -13), LOW, AMBER),
+        ((-13, 13), LOW, AMBER),
+        ((13, 13), MID, LIT),
+    ):
+        s.path([(x + 12.4 * cos(pi * i / 3), y + 12.4 * sin(pi * i / 3), 0) for i in range(6)], fill=top)
+        s.ball(x, y, 4, 4.6, fill=who)
+    return s
+
+
 NAMES = [
     'regolatore',
     'omeostato',
@@ -236,11 +262,13 @@ NAMES = [
     'rilevatore',
     'errore',
     'corsa',
+    'cellula',
     'pianeta',
     'margherite',
     'cicli',
     'soglia',
     'bilancia',
+    'coabitanti',
 ]
 
 
