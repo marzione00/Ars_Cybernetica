@@ -14,7 +14,7 @@ Ashby called it the homeostat. The following year the magazine *Time* reported t
 
 ## Four boxes and twenty-five contacts {#vasche}
 
-On Themis the tanks of the first greenhouse poured water into one another. A pipe that left a tank which was too full might fill another or empty it, according to the way in which it had been fitted, and nobody knew which. The mechanic Alnus reasoned on the deviations from the ordinary level, measured in spans. Left to itself every tank recovers its own level in about an hour, thanks to an overflow. The others push it one way or the other, each in proportion to its own deviation. The rim is a little more than a span above the ordinary level, and the bottom a little more than a span below.
+On Themis the tanks of Hedera, the first greenhouse, poured water into one another. A pipe that left a tank which was too full might fill another or empty it, according to the way in which it had been fitted, and nobody knew which. The mechanic Alnus reasoned on the deviations from the ordinary level, measured in spans. Left to itself every tank recovers its own level in about an hour, thanks to an overflow. The others push it one way or the other, each in proportion to its own deviation. The rim is a little more than a span above the ordinary level, and the bottom a little more than a span below.
 
 Under every tank he opened the box. He found there a selector with twenty-five contacts, arranged in a circle, and to every contact there corresponded a different way of opening and closing the incoming pipes. The twenty-five ways followed no criterion. They seemed to have been drawn by lot, and as he learned later they had been. Once an hour a clock examined the float. If the tank was more than a span away from its ordinary level the selector jumped to the next contact. Otherwise nothing happened.
 
@@ -128,7 +128,7 @@ The probability of not having found stable connections yet, after a given number
 
 ## The price of connections {#otto}
 
-Bellis, the second greenhouse, had eight tanks, and Alnus had noticed that its selectors were still jumping. The cause was by now clear. A search at random succeeds in a few hours with four tanks, and with eight it may take weeks. With twenty it would never end. Ashby had taken the argument to its extreme. If a thousand parts must be in order at the same time, each with a probability of one half, the attempts required are two to the thousandth power, a number of three hundred and two digits.
+In the same night the pipes of Bellis, the second greenhouse, had been refitted too, and Bellis had eight tanks. Alnus had noticed that its selectors were still jumping. The cause was by now clear. A search at random succeeds in a few hours with four tanks, and with eight it may take weeks. With twenty it would never end. Ashby had taken the argument to its extreme. If a thousand parts must be in order at the same time, each with a probability of one half, the attempts required are two to the thousandth power, a number of three hundred and two digits.
 
 The same quantity of parts can be put in order much more quickly if the parts are to a great extent independent. Whoever opens a combination lock by trying all the figures together takes an enormous time. If the lock let one hear a click for every right figure, they could be found one at a time. In a greenhouse the click corresponds to separation. A group of tanks that has reached rest keeps it while the other is still searching.
 

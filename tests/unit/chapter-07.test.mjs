@@ -10,11 +10,10 @@ import { generator } from '../../site/assets/system/random.mjs';
 import { holes, randomStrings, recognisable } from '../../site/assets/system/strings.mjs';
 import { measure } from '../support/office.mjs';
 import { quoted, rounded } from '../support/quoted.mjs';
+import { near } from '../support/numbers.mjs';
 
 const { shown, means, says } = quoted('07-artificiale.md');
 const mean = (name, params, times = 120) => means(name, params, times).map(one => one.mean);
-const near = (a, b, error, text = '') =>
-  assert.ok(Math.abs(a - b) <= error, `${text} ${a} ≠ ${b} ± ${error}`);
 const P = 5 / 256;
 
 test('i giorni di prova', () => {

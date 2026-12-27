@@ -1,6 +1,6 @@
 # Piano del libro
 
-Il filo del libro è l’origine della regolazione. Un sistema può mantenere uno stato perché qualcuno lo ha progettato a tale scopo, perché è stato selezionato fra molti che non lo facevano, oppure perché la sua composizione rende stabile quello stato senza che nulla lo abbia scelto. Le tre origini lasciano tracce diverse. Le prime due parti insegnano a riconoscerle in casi in cui la risposta è nota, la terza le cerca nella biosfera.
+Il filo del libro è l’origine della regolazione. Un sistema può mantenere uno stato perché qualcuno lo ha progettato a tale scopo, perché è stato selezionato fra molti che non lo facevano, oppure perché la sua composizione rende stabile quello stato senza che nulla lo abbia scelto. Le tre origini lasciano tracce diverse. Le prime due parti insegnano a riconoscerle in casi in cui la risposta è nota, la terza le cerca nella biosfera, la quarta le confronta.
 
 Edelman riassume in tre condizioni i sistemi selettivi: una sorgente di varietà, l’incontro con un ambiente indipendente, la moltiplicazione differenziale di ciò che riesce. Tyrrell osserva che alla biosfera manca una popolazione di pianeti fra i quali scegliere. Il confronto fra le due pagine regge l’ultimo capitolo.
 
@@ -24,11 +24,11 @@ Edelman riassume in tre condizioni i sistemi selettivi: una sorgente di varietà
 
 ## La vicenda
 
-La vicenda di *Themis* accompagna i capitoli nell’ordine. Nei primi quattro il provveditore scopre che la velocità della macchina, la temperatura delle serre, le lampade dei sentieri e i sassi del selciato si mantengono da soli, per ragioni diverse. Dal quinto al nono l’ufficio di sanità affronta le schede che si copiano. Nel decimo lo stagno verde e una vecchia scheda vietata mostrano che un estraneo può diventare indispensabile. Dall’undicesimo al quattordicesimo le serre vengono sigillate contro la cenere del vulcano, e il meccanico deve capire fino a che punto si governino senza di lui. Nell’ultimo arriva la nave dell’ispettore, e si legge finalmente la riga rimasta in bianco nel registro delle cariche.
+La vicenda di *Themis* accompagna i capitoli nell’ordine. Nei primi quattro il provveditore scopre che la velocità della macchina, il livello delle vasche, le lampade dei sentieri e i sassi del selciato si mantengono da soli, per ragioni diverse. Dal quinto al nono l’ufficio di sanità affronta le schede che si copiano. Nel decimo lo stagno verde e una vecchia scheda vietata mostrano che un estraneo può diventare indispensabile. Dall’undicesimo al quattordicesimo le serre vengono sigillate contro la cenere del vulcano, e il meccanico deve capire fino a che punto si governino senza di lui. Nell’ultimo arriva la nave dell’ispettore, e si legge finalmente la riga rimasta in bianco nel registro delle cariche.
 
 Ogni capitolo comincia dalla domanda con cui si chiude il precedente, e prima della conclusione porta sulla Terra il risultato ottenuto.
 
-## Ordine di lavoro
+## A che punto è
 
 I quindici capitoli sono completi nelle due lingue. Ciascuno comprende una decina di figure, quattro esercizi e le prove sui numeri citati. Quattro laboratori permettono di giocare con i modelli: *Il gioco della vita* e *Le lampade di Kauffman* per la prima parte, *Costruisci un pianeta* e *Coabitanti* per la terza.
 

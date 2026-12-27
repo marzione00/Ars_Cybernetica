@@ -2,7 +2,7 @@
 // the beginning has been forgotten.
 import { it } from '../../common/i18n.mjs';
 import { percent } from '../../common/numbers.mjs';
-import { plot } from '../contagion/plot.mjs';
+import { measured, plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { LEFT, SOWN } from './model.mjs';
 
@@ -23,7 +23,7 @@ export function figure() {
     ['hexagon', 'amber'],
   ].map(([lattice, colour]) => {
     const points = LEFT[lattice].map((left, i) => at([SOWN[i], left]));
-    return [scene.wire(points, `curve ${colour}`), ...points.map(point => scene.ring(point, 4, colour))];
+    return measured(scene, points, colour);
   });
   scene.key(
     [0, 330],

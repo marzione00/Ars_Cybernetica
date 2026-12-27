@@ -7,7 +7,7 @@
 //   { kind: 'bench', name, title, view, text } text: the program
 //   { kind: 'lab', name, text }                name: a page of LABS in tools/book/frame.mjs; text: what one can do there
 //   { kind: 'detail', depth, title, text }     depth: 2 for a calculation, 3 for a proof
-//   { kind: 'exercise', id, title, text, hints, answer, start, solution, compare, wrong, rules }
+//   { kind: 'exercise', id, title, text, hints, answer, start, solution, compare, wrong }
 const FENCE = /^```(\w+)(.*)$/;
 const SECTION = /^## (.+?) \{#([a-z0-9_-]+)\}$/;
 const EXERCISE = /^### (?:Esercizio|Exercise): (.+?) \{#([a-z0-9_]+)\}$/;
@@ -46,7 +46,7 @@ export function readChapter(source) {
       sections.push(section);
     } else if (task) {
       flush();
-      exercise = { kind: 'exercise', id: task[2], title: task[1], text: '', hints: [], wrong: [], rules: [] };
+      exercise = { kind: 'exercise', id: task[2], title: task[1], text: '', hints: [], wrong: [] };
       section.blocks.push(exercise);
     } else if (fence) {
       const inside = [];
@@ -80,8 +80,6 @@ const PIECES = {
   soluzione: (exercise, given, text) =>
     Object.assign(exercise, { solution: text, compare: given.confronta ?? 'valori' }),
   sbagliata: (exercise, _, text) => exercise.wrong.push(text),
-  regola: (exercise, given, text) =>
-    exercise.rules.push({ refuse: given.vieta ?? null, demand: given.richiede ?? null, message: text }),
 };
 function place(name, given, body, section, exercise) {
   if (Object.hasOwn(BLOCKS, name)) section.blocks.push(BLOCKS[name](given, body));

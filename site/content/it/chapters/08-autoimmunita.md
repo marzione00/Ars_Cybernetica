@@ -349,7 +349,7 @@ Cyperus gli porse una scheda arrivata quella mattina. Era quella della terza ser
 
 ## Esercizi {#esercizi}
 
-### Esercizio: Un’altra isola {#altra_nave}
+### Esercizio: Un’altra isola {#altra_isola}
 
 Un’isola ha trecento macchine. Una scheda vi cresce al ritmo $g = 0{,}2$ al giorno, e la squadra raggiunge metà del proprio lavoro massimo quando le macchine colpite sono trenta. Si calcoli quante macchine al giorno la squadra deve poter ripulire per impedire a una scheda isolata di diffondersi, e quante per liberare l’isola quando la scheda si è già diffusa. Con una squadra da dodici macchine al giorno si trovino la soglia e lo stato in cui la scheda si mantiene.
 

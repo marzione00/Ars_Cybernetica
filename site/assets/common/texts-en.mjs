@@ -276,6 +276,132 @@ export default {
     'Six positions are necessary to the damage, and they are scattered. The poorest window has {0} free ones, and the versions are reduced to {1}.',
   'Le sei posizioni sono contigue, come nella scheda della terza serra. Tre finestre le contengono tutte e ne hanno libere {0}. Le versioni sono {1}.':
     'The six positions are in a row, as in the card of the third greenhouse. Three windows contain them all and have {0} free ones. The versions are {1}.',
+  // figures/comparison/ages.mjs
+  'La parte dei pianeti ancora abitabili che si perde in trecento milioni di anni, secondo la loro età: se decide la sorte resta intorno a un quarto, se i pianeti sono diversi scende da quattro decimi a poco più di un decimo':
+    'The part of the planets still habitable that is lost in three hundred million years, according to their age: if luck decides it stays around a quarter, if the planets are different it falls from four tenths to little more than one tenth',
+  'età dei pianeti, in milioni di anni': 'age of the planets, in millions of years',
+  'perduti nei successivi trecento milioni di anni': 'lost in the next three hundred million years',
+  'tutti uguali davanti alla sorte': 'all equal before luck',
+  'alcuni più stabili di altri': 'some more stable than others',
+  'Pianeti nei quali decide soltanto la sorte. Dopo i primi tempi se ne perde sempre la stessa parte, e un pianeta vecchio corre lo stesso rischio di uno giovane.':
+    'Planets in which luck alone decides. After the earliest times the same part of them is always lost, and an old planet runs the same risk as a young one.',
+  'Pianeti con anelli diversi. I peggiori scompaiono per primi, e quelli che rimangono sono i più stabili. Dopo tre miliardi di anni i superstiti sono il {0} in entrambi i casi, e soltanto le età li distinguono.':
+    'Planets with different loops. The worst disappear first, and those that remain are the most stable. After three billion years the survivors are {0} in both cases, and only the ages tell them apart.',
+  // figures/comparison/conditions.mjs
+  'Quante posizioni su sedici corrispondono alla scheda, in media, nel corso di quattrocento turni: con le tre condizioni la corrispondenza sale, cade quando la scheda cambia e risale; senza varietà si ferma prima, senza incontro resta a otto, senza moltiplicazione si ferma poco sopra nove':
+    'How many positions out of sixteen match the card, on average, in the course of four hundred rounds: with the three conditions the match rises, falls when the card changes and rises again; without variety it stops earlier, without encounter it stays at eight, without multiplication it stops a little above nine',
+  turni: 'rounds',
+  'posizioni che corrispondono, in media': 'positions that match, on average',
+  'arriva un’altra scheda': 'another card arrives',
+  'tutte e tre': 'all three',
+  'senza varietà': 'without variety',
+  'senza incontro': 'without encounter',
+  'senza copie': 'without copies',
+  'Quattrocento rilevatori presi a caso. Quelli che somigliano di più alla scheda durano di più, i posti liberi vanno a copie dei superstiti, e qualche copia è diversa dall’originale. La somiglianza cresce, e ricresce quando la scheda cambia.':
+    'Four hundred detectors taken at random. Those that resemble the card more last longer, the vacant places go to copies of the survivors, and some copies differ from the original. The resemblance grows, and grows again when the card changes.',
+  'Senza errori di copia la prima ascesa è identica, perché la varietà iniziale è sufficiente. Contro la seconda scheda ne è rimasta poca, e l’ascesa si arresta.':
+    'Without errors of copying the first ascent is identical, because the initial variety is sufficient. Against the second card little of it is left, and the ascent comes to a halt.',
+  'Se la durata non dipende dalla scheda, i rilevatori si copiano e variano senza alcuna direzione.':
+    'If their duration does not depend on the card, the detectors are copied and vary without any direction.',
+  'Se i posti liberi vanno a rilevatori nuovi, i migliori durano a lungo e muoiono senza discendenti. La somiglianza sale fino a nove posizioni e mezzo, e non oltre.':
+    'If the vacant places go to new detectors, the best ones last long and die without descendants. The resemblance rises to nine and a half positions, and no further.',
+  // figures/comparison/effort.mjs
+  'I tentativi necessari per ottenere un apparato stabile, su scala logaritmica, contro il numero delle unità: a caso crescono sempre più in fretta fino a migliaia, per copie successive arrivano a qualche centinaio, con pochi collegamenti restano poco più di uno':
+    'The attempts needed to obtain a stable apparatus, on a logarithmic scale, against the number of units: at random they grow faster and faster up to thousands, through successive copies they reach a few hundred, with few connections they stay little above one',
+  'unità dell’apparato': 'units of the apparatus',
+  'tentativi necessari, in media': 'attempts needed, on average',
+  'a caso': 'at random',
+  'per copie': 'through copies',
+  'pochi collegamenti': 'few connections',
+  'Si provano apparati interi, uno dopo l’altro. Con quattro unità ne occorrono due o tre, con nove quasi trecento, con undici più di settemila.':
+    'Whole apparatuses are tried, one after the other. With four units two or three are needed, with nine almost three hundred, with eleven more than seven thousand.',
+  'Si fanno dieci copie di un apparato, ciascuna con un collegamento cambiato, si conserva la migliore e si ricomincia. Fino a otto unità non vi è alcun vantaggio. A undici i tentativi sono circa quattrocento.':
+    'Ten copies of an apparatus are made, each with one connection changed, the best is kept and the process begins again. Up to eight units there is no advantage. At eleven the attempts are about four hundred.',
+  'Se ogni unità è collegata in media a una sola delle altre, più di quattro apparati su cinque sono stabili al primo tentativo, qualunque sia il numero delle unità.':
+    'If each unit is connected on average to only one of the others, more than four apparatuses out of five are stable at the first attempt, whatever the number of units.',
+  // figures/comparison/harbour.mjs
+  'L’angolo della nave rispetto alla rotta in trenta minuti: senza guardare avanti le oscillazioni crescono, con la previsione adatta a una nave leggera si smorzano lentamente, con quella adatta alla nave vera l’angolo si riduce senza oscillare':
+    'The angle of the ship from the route in thirty minutes: without looking ahead the oscillations grow, with the forecast suited to a light ship they die down slowly, with that suited to the real ship the angle shrinks without oscillating',
+  minuti: 'minutes',
+  'angolo dalla rotta, in gradi': 'angle from the route, in degrees',
+  'guarda l’angolo': 'looks at the angle',
+  'pensa a una nave leggera': 'thinks of a light ship',
+  'conosce la nave': 'knows the ship',
+  'Il pilota fa tirare i rimorchiatori in proporzione all’angolo che vede. La nave è pesante, obbedisce con otto minuti di ritardo, e le correzioni ingrandiscono l’errore.':
+    'The pilot makes the tugs pull in proportion to the angle that he sees. The ship is heavy, obeys with a delay of eight minutes, and the corrections enlarge the error.',
+  'Tiene conto anche di quanto la nave sta girando, e la immagina quattro volte più leggera di com’è. Le oscillazioni si riducono, e dopo mezz’ora non sono ancora finite.':
+    'He also takes account of how fast the ship is turning, and imagines her four times lighter than she is. The oscillations are reduced, and after half an hour they are not yet over.',
+  'La conosce, e corregge l’angolo che la nave avrà fra otto minuti. Il regolatore contiene una copia di ciò che regola.':
+    'He knows her, and corrects the angle that the ship will have in eight minutes. The regulator contains a copy of what it regulates.',
+  // figures/comparison/lights.mjs
+  'regolatore a sfere': 'flyball governor',
+  'vasche e contatti': 'tanks and contacts',
+  'elenco delle firme': 'list of signatures',
+  'rilevatori a caso': 'detectors at random',
+  'ufficio con memoria': 'office with memory',
+  'virus informatico': 'computer virus',
+  linfociti: 'lymphocytes',
+  'specie viventi': 'living species',
+  'rocce e vulcani': 'rocks and volcanoes',
+  biosfera: 'biosphere',
+  'Una griglia con dieci regolatori e le tre condizioni della selezione: soltanto i linfociti e le specie le possiedono tutte da sé; alle difese informatiche e ai virus ne fornisce qualcuna una persona; alla biosfera manca la moltiplicazione':
+    'A grid with ten regulators and the three conditions of selection: only the lymphocytes and the species possess all of them by themselves; to the defences of computers and to viruses a person supplies some of them; the biosphere lacks multiplication',
+  varietà: 'variety',
+  incontro: 'encounter',
+  moltiplicazione: 'multiplication',
+  manca: 'missing',
+  'da sé': 'by itself',
+  'per mano di qualcuno': 'by someone’s hand',
+  'La macchina e le vasche. Il costruttore ha immaginato le varianti, le ha provate e ha riprodotto la migliore. La cassetta dei contatti varia e prova da sola, e non lascia copie.':
+    'The machine and the tanks. The builder imagined the variants, tried them and reproduced the best. The box with the contacts varies and tries by itself, and leaves no copies.',
+  'Le difese informatiche, e ciò da cui difendono. In ciascuna almeno una condizione manca o dipende da una persona. Al virus manca la varietà, che gli fornisce il suo autore.':
+    'The defences of computers, and what they defend against. In each of them at least one condition is missing or depends on a person. The virus lacks variety, which its author supplies.',
+  'I linfociti e le specie soddisfano le tre condizioni senza alcun aiuto. Sono i soli della tavola.':
+    'The lymphocytes and the species satisfy the three conditions without any help. They are the only ones in the table.',
+  'Le rocce non ne soddisfano alcuna, e regolano ugualmente. La biosfera ne soddisfa due, e la terza le manca, perché non ha discendenti.':
+    'The rocks satisfy none of them, and regulate all the same. The biosphere satisfies two, and lacks the third, because it has no descendants.',
+  // figures/comparison/matches.mjs
+  'Sei barre: la parte delle isole ancora abitabili dopo quattordici turni, secondo i gusti delle quattro specie e secondo quante di loro si curano della temperatura comune':
+    'Six bars: the share of islands still habitable after fourteen turns, according to the tastes of the four species and to how many of them mind the common temperature',
+  'egoiste, gusti a caso': 'selfish, tastes at random',
+  'egoiste, gusti opposti all’effetto': 'selfish, tastes opposite to the effect',
+  'egoiste, gusti uguali all’effetto': 'selfish, tastes equal to the effect',
+  'prudente soltanto Viridia': 'only Viridia prudent',
+  'prudente soltanto Anhela': 'only Anhela prudent',
+  'prudenti tutte': 'all prudent',
+  'Quattro specie egoiste, con preferenze tirate a sorte. Poco più di quattro isole su dieci sono ancora abitabili alla fine.':
+    'Four selfish species, with preferences drawn by lot. Little more than four islands out of ten are still habitable at the end.',
+  'Le stesse specie, ma ciascuna preferisce il clima opposto a quello che produce. Il proprio eccesso le nuoce e la rallenta, e si salvano tre isole su quattro.':
+    'The same species, but each prefers the climate opposite to the one that it produces. Its own excess harms it and slows it down, and three islands out of four are saved.',
+  'Ciascuna prospera nel clima che produce, e lo spinge oltre. Se ne salva una su quattro.':
+    'Each thrives in the climate that it produces, and pushes it further. One out of four is saved.',
+  'Una sola specie si cura della temperatura di tutti. Se è Viridia, che raffredda, non cambia quasi nulla.':
+    'A single species minds the temperature of all. If it is Viridia, which cools, almost nothing changes.',
+  'Se è Anhela, che scalda, si salvano quasi tutte le isole. Anhela raccoglie meno punti di chiunque altro.':
+    'If it is Anhela, which warms, almost all the islands are saved. Anhela collects fewer points than anybody else.',
+  'Se lo fanno tutte e quattro, l’isola si salva quasi sempre.':
+    'If all four do so, the island is almost always saved.',
+  // figures/comparison/roll.mjs
+  'Themis con il registro delle cariche aperto: tutte le righe sono scritte tranne una, e intorno stanno il regolatore a sfere, una vasca, una fila di lampade e una piccola serra':
+    'Themis with the register of offices open: all the lines are written except one, and around it stand the flyball governor, a tank, a row of lamps and a small greenhouse',
+  'un progetto': 'a design',
+  'una ricerca': 'a search',
+  'una moltitudine': 'a multitude',
+  'governatore: . . . . . .': 'governor: . . . . . .',
+  // figures/comparison/traces.mjs
+  'Lo scarto di tre regolatori nel tempo: con un disturbo piccolo le tre linee coincidono, con uno grande due di esse sfuggono verso l’alto, con uno contrario sfugge verso il basso la terza':
+    'The deviation of three regulators over time: with a small disturbance the three lines coincide, with a large one two of them escape upwards, with an opposite one the third escapes downwards',
+  tempo: 'time',
+  scarto: 'discarded',
+  macchina: 'machine',
+  organismo: 'organism',
+  rocce: 'rocks',
+  'Un disturbo ordinario. Una valvola calcolata, un corpo che reagisce e una reazione chimica lo contengono nella stessa misura, e nessuno potrebbe dire quale linea appartenga a quale.':
+    'An ordinary disturbance. A calculated valve, a body that reacts and a chemical reaction contain it to the same extent, and nobody could say which line belongs to which.',
+  'Un disturbo sette volte maggiore. La valvola è tutta aperta e non può fare altro. Il corpo resiste per qualche tempo, poi si esaurisce. Le rocce reagiscono di più quanto più fa caldo, e trattengono lo scarto.':
+    'A disturbance seven times greater. The valve is wide open and can do nothing more. The body resists for some time, then is exhausted. The rocks react the more the warmer it is, and hold the deviation.',
+  'Un disturbo contrario. La valvola e il corpo tengono. Le rocce non possono consumare meno di nulla, e lo scarto cresce senza limite.':
+    'An opposite disturbance. The valve and the body hold. The rocks cannot consume less than nothing, and the deviation grows without limit.',
   // figures/contagion/balance.mjs
   'Il ritmo del contagio e quello della scoperta al crescere della quota di macchine colpite; oltre la soglia le due linee si incontrano in un punto diverso da zero':
     'The rate of contagion and that of discovery as the share of machines struck increases; above the threshold the two lines meet at a point other than zero',
@@ -482,7 +608,6 @@ export default {
   'calotte di ghiaccio': 'ice sheets',
   'acqua profonda del mare': 'deep water of the sea',
   'calcare del fondo': 'limestone of the bottom',
-  'rocce e vulcani': 'rocks and volcanoes',
   'Sei anelli del clima su una scala dei tempi che va da giorni a milioni di anni: il vapore, la neve e il ghiaccio aggravano le variazioni e agiscono in fretta; il mare profondo, il calcare e le rocce le riducono, e l’ultimo impiega centinaia di migliaia di anni':
     'Six loops of the climate on a scale of times that goes from days to millions of years: the vapour, the snow and the ice aggravate the variations and act quickly; the deep sea, the limestone and the rocks reduce them, and the last takes hundreds of thousands of years',
   'un anno': 'a year',
@@ -767,23 +892,10 @@ export default {
   caldaia: 'boiler',
   regolatore: 'governor',
   volano: 'flywheel',
-  'governatore: . . . . . .': 'governor: . . . . . .',
-  // figures/feedback/headwind.mjs
-  'La velocità della macchina quando si leva un vento secco: senza regolatore scende a tredici giri, con un regolatore debole a poco più di quindici, con uno forte quasi a sedici, dopo alcune oscillazioni':
-    'The speed of the engine when a dry wind rises: without a governor it goes down to thirteen turns, with a weak governor to a little more than fifteen, with a strong one almost to sixteen, after a few oscillations',
-  minuti: 'minutes',
-  'velocità, in giri': 'speed, in turns',
-  'forza del regolatore: {0}': 'strength of the governor: {0}',
-  'nessun regolatore': 'no governor',
-  'Al decimo minuto si leva un vento che toglie alla macchina {0} giri. Con la valvola ferma la velocità scende a {1} giri in una ventina di minuti.':
-    'At the tenth minute a wind rises that takes {0} turns from the engine. With the valve fixed the speed goes down to {1} turns in some twenty minutes.',
-  'Un regolatore aggiunge 25 parti di vapore per ogni giro perduto. La velocità si ferma a {0} giri, e lo scarto è cinque volte minore.':
-    'A governor adds 25 parts of steam for each turn lost. The speed stops at {0} turns, and the deviation is five times smaller.',
-  'Con una forza di 100 lo scarto scende a {0} giri. La macchina impiega meno tempo, e oscilla prima di fermarsi.':
-    'With a strength of 100 the deviation goes down to {0} turns. The engine takes less time, and oscillates before it settles.',
   // figures/feedback/hunting.mjs
   'La velocità dopo l’arrivo del vento, con tre rapidità della seconda ruota: la prima riporta la macchina a sedici giri, la seconda dopo molte oscillazioni, la terza produce oscillazioni che crescono':
     'The speed after the arrival of the wind, with three speeds of the second wheel: the first brings the engine back to sixteen turns, the second after many oscillations, the third produces oscillations that grow',
+  'velocità, in giri': 'speed, in turns',
   'rapidità della seconda ruota: {0}': 'speed of the second wheel: {0}',
   'La seconda ruota gira adagio. La macchina ritrova i sedici giri in una ventina di minuti e vi rimane.':
     'The second wheel turns slowly. The engine finds the sixteen turns again in some twenty minutes and stays there.',
@@ -833,13 +945,23 @@ export default {
   'La curva di uno scarto nel tempo con tre letture: l’altezza nel momento presente, l’area percorsa nel passato, la pendenza che ne indica il seguito':
     'The curve of a deviation in time with three readings: the height at the present moment, the area covered in the past, the slope that shows what follows',
   adesso: 'now',
-  tempo: 'time',
   'Il primo modo guarda lo scarto presente. È quello del regolatore di Watt: a ogni scarto corrisponde un’apertura della valvola.':
     'The first way looks at the present deviation. It is that of Watt’s governor: to every deviation there corresponds an opening of the valve.',
   'Il secondo somma gli scarti passati. È quello della seconda ruota, che non si arresta finché ne rimane uno.':
     'The second adds up the past deviations. It is that of the second wheel, which does not stop as long as one remains.',
   'Il terzo guarda la pendenza, e agisce prima che lo scarto si sia formato. È quello di un buon timoniere, che allenta la barra mentre la prua sta ancora tornando.':
     'The third looks at the slope, and acts before the deviation has formed. It is that of a good helmsman, who eases the helm while the bow is still coming back.',
+  // figures/feedback/wind.mjs
+  'La velocità della macchina quando si leva un vento secco: senza regolatore scende a tredici giri, con un regolatore debole a poco più di quindici, con uno forte quasi a sedici, dopo alcune oscillazioni':
+    'The speed of the engine when a dry wind rises: without a governor it goes down to thirteen turns, with a weak governor to a little more than fifteen, with a strong one almost to sixteen, after a few oscillations',
+  'forza del regolatore: {0}': 'strength of the governor: {0}',
+  'nessun regolatore': 'no governor',
+  'Al decimo minuto si leva un vento che toglie alla macchina {0} giri. Con la valvola ferma la velocità scende a {1} giri in una ventina di minuti.':
+    'At the tenth minute a wind rises that takes {0} turns from the engine. With the valve fixed the speed goes down to {1} turns in some twenty minutes.',
+  'Un regolatore aggiunge 25 parti di vapore per ogni giro perduto. La velocità si ferma a {0} giri, e lo scarto è cinque volte minore.':
+    'A governor adds 25 parts of steam for each turn lost. The speed stops at {0} turns, and the deviation is five times smaller.',
+  'Con una forza di 100 lo scarto scende a {0} giri. La macchina impiega meno tempo, e oscilla prima di fermarsi.':
+    'With a strength of 100 the deviation goes down to {0} turns. The engine takes less time, and oscillates before it settles.',
   // figures/gaia/airs.mjs
   Venere: 'Venus',
   Terra: 'Earth',
@@ -944,128 +1066,6 @@ export default {
     'The durable arrangements are {0}, and nothing has favoured them. They occupy however {1} of the time.',
   'Chi osserva il pianeta in un istante preso a caso lo trova quasi certamente in uno di essi. È una selezione senza discendenti, compiuta dalla sola durata.':
     'Whoever observes the planet at an instant taken at random almost certainly finds it in one of them. It is a selection without descendants, carried out by duration alone.',
-  // figures/helm/ages.mjs
-  'La parte dei pianeti ancora abitabili che si perde in trecento milioni di anni, secondo la loro età: se decide la sorte resta intorno a un quarto, se i pianeti sono diversi scende da quattro decimi a poco più di un decimo':
-    'The part of the planets still habitable that is lost in three hundred million years, according to their age: if luck decides it stays around a quarter, if the planets are different it falls from four tenths to little more than one tenth',
-  'età dei pianeti, in milioni di anni': 'age of the planets, in millions of years',
-  'perduti nei successivi trecento milioni di anni': 'lost in the next three hundred million years',
-  'tutti uguali davanti alla sorte': 'all equal before luck',
-  'alcuni più stabili di altri': 'some more stable than others',
-  'Pianeti nei quali decide soltanto la sorte. Dopo i primi tempi se ne perde sempre la stessa parte, e un pianeta vecchio corre lo stesso rischio di uno giovane.':
-    'Planets in which luck alone decides. After the earliest times the same part of them is always lost, and an old planet runs the same risk as a young one.',
-  'Pianeti con anelli diversi. I peggiori scompaiono per primi, e quelli che rimangono sono i più stabili. Dopo tre miliardi di anni i superstiti sono il {0} in entrambi i casi, e soltanto le età li distinguono.':
-    'Planets with different loops. The worst disappear first, and those that remain are the most stable. After three billion years the survivors are {0} in both cases, and only the ages tell them apart.',
-  // figures/helm/conditions.mjs
-  'Quante posizioni su sedici corrispondono alla scheda, in media, nel corso di quattrocento turni: con le tre condizioni la corrispondenza sale, cade quando la scheda cambia e risale; senza varietà si ferma prima, senza incontro resta a otto, senza moltiplicazione si ferma poco sopra nove':
-    'How many positions out of sixteen match the card, on average, in the course of four hundred rounds: with the three conditions the match rises, falls when the card changes and rises again; without variety it stops earlier, without encounter it stays at eight, without multiplication it stops a little above nine',
-  turni: 'rounds',
-  'posizioni che corrispondono, in media': 'positions that match, on average',
-  'arriva un’altra scheda': 'another card arrives',
-  'tutte e tre': 'all three',
-  'senza varietà': 'without variety',
-  'senza incontro': 'without encounter',
-  'senza copie': 'without copies',
-  'Quattrocento rilevatori presi a caso. Quelli che somigliano di più alla scheda durano di più, i posti liberi vanno a copie dei superstiti, e qualche copia è diversa dall’originale. La somiglianza cresce, e ricresce quando la scheda cambia.':
-    'Four hundred detectors taken at random. Those that resemble the card more last longer, the vacant places go to copies of the survivors, and some copies differ from the original. The resemblance grows, and grows again when the card changes.',
-  'Senza errori di copia la prima ascesa è identica, perché la varietà iniziale è sufficiente. Contro la seconda scheda ne è rimasta poca, e l’ascesa si arresta.':
-    'Without errors of copying the first ascent is identical, because the initial variety is sufficient. Against the second card little of it is left, and the ascent comes to a halt.',
-  'Se la durata non dipende dalla scheda, i rilevatori si copiano e variano senza alcuna direzione.':
-    'If their duration does not depend on the card, the detectors are copied and vary without any direction.',
-  'Se i posti liberi vanno a rilevatori nuovi, i migliori durano a lungo e muoiono senza discendenti. La somiglianza sale fino a nove posizioni e mezzo, e non oltre.':
-    'If the vacant places go to new detectors, the best ones last long and die without descendants. The resemblance rises to nine and a half positions, and no further.',
-  // figures/helm/effort.mjs
-  'I tentativi necessari per ottenere un apparato stabile, su scala logaritmica, contro il numero delle unità: a caso crescono sempre più in fretta fino a migliaia, per copie successive arrivano a qualche centinaio, con pochi collegamenti restano poco più di uno':
-    'The attempts needed to obtain a stable apparatus, on a logarithmic scale, against the number of units: at random they grow faster and faster up to thousands, through successive copies they reach a few hundred, with few connections they stay little above one',
-  'unità dell’apparato': 'units of the apparatus',
-  'tentativi necessari, in media': 'attempts needed, on average',
-  'a caso': 'at random',
-  'per copie': 'through copies',
-  'pochi collegamenti': 'few connections',
-  'Si provano apparati interi, uno dopo l’altro. Con quattro unità ne occorrono due o tre, con nove quasi trecento, con undici più di settemila.':
-    'Whole apparatuses are tried, one after the other. With four units two or three are needed, with nine almost three hundred, with eleven more than seven thousand.',
-  'Si fanno dieci copie di un apparato, ciascuna con un collegamento cambiato, si conserva la migliore e si ricomincia. Fino a otto unità non vi è alcun vantaggio. A undici i tentativi sono circa quattrocento.':
-    'Ten copies of an apparatus are made, each with one connection changed, the best is kept and the process begins again. Up to eight units there is no advantage. At eleven the attempts are about four hundred.',
-  'Se ogni unità è collegata in media a una sola delle altre, più di quattro apparati su cinque sono stabili al primo tentativo, qualunque sia il numero delle unità.':
-    'If each unit is connected on average to only one of the others, more than four apparatuses out of five are stable at the first attempt, whatever the number of units.',
-  // figures/helm/harbour.mjs
-  'L’angolo della nave rispetto alla rotta in trenta minuti: senza guardare avanti le oscillazioni crescono, con la previsione adatta a una nave leggera si smorzano lentamente, con quella adatta alla nave vera l’angolo si riduce senza oscillare':
-    'The angle of the ship from the route in thirty minutes: without looking ahead the oscillations grow, with the forecast suited to a light ship they die down slowly, with that suited to the real ship the angle shrinks without oscillating',
-  'angolo dalla rotta, in gradi': 'angle from the route, in degrees',
-  'guarda l’angolo': 'looks at the angle',
-  'pensa a una nave leggera': 'thinks of a light ship',
-  'conosce la nave': 'knows the ship',
-  'Il pilota fa tirare i rimorchiatori in proporzione all’angolo che vede. La nave è pesante, obbedisce con otto minuti di ritardo, e le correzioni ingrandiscono l’errore.':
-    'The pilot makes the tugs pull in proportion to the angle that he sees. The ship is heavy, obeys with a delay of eight minutes, and the corrections enlarge the error.',
-  'Tiene conto anche di quanto la nave sta girando, e la immagina quattro volte più leggera di com’è. Le oscillazioni si riducono, e dopo mezz’ora non sono ancora finite.':
-    'He also takes account of how fast the ship is turning, and imagines her four times lighter than she is. The oscillations are reduced, and after half an hour they are not yet over.',
-  'La conosce, e corregge l’angolo che la nave avrà fra otto minuti. Il regolatore contiene una copia di ciò che regola.':
-    'He knows her, and corrects the angle that the ship will have in eight minutes. The regulator contains a copy of what it regulates.',
-  // figures/helm/lights.mjs
-  'regolatore a sfere': 'flyball governor',
-  'vasche e contatti': 'tanks and contacts',
-  'elenco delle firme': 'list of signatures',
-  'rilevatori a caso': 'detectors at random',
-  'ufficio con memoria': 'office with memory',
-  'virus informatico': 'computer virus',
-  linfociti: 'lymphocytes',
-  'specie viventi': 'living species',
-  biosfera: 'biosphere',
-  'Una griglia con dieci regolatori e le tre condizioni della selezione: soltanto i linfociti e le specie le possiedono tutte da sé; alle difese informatiche e ai virus ne fornisce qualcuna una persona; alla biosfera manca la moltiplicazione':
-    'A grid with ten regulators and the three conditions of selection: only the lymphocytes and the species possess all of them by themselves; to the defences of computers and to viruses a person supplies some of them; the biosphere lacks multiplication',
-  varietà: 'variety',
-  incontro: 'encounter',
-  moltiplicazione: 'multiplication',
-  manca: 'missing',
-  'da sé': 'by itself',
-  'per mano di qualcuno': 'by someone’s hand',
-  'La macchina e le vasche. Il costruttore ha immaginato le varianti, le ha provate e ha riprodotto la migliore. La cassetta dei contatti varia e prova da sola, e non lascia copie.':
-    'The machine and the tanks. The builder imagined the variants, tried them and reproduced the best. The box with the contacts varies and tries by itself, and leaves no copies.',
-  'Le difese informatiche, e ciò da cui difendono. In ciascuna almeno una condizione manca o dipende da una persona. Al virus manca la varietà, che gli fornisce il suo autore.':
-    'The defences of computers, and what they defend against. In each of them at least one condition is missing or depends on a person. The virus lacks variety, which its author supplies.',
-  'I linfociti e le specie soddisfano le tre condizioni senza alcun aiuto. Sono i soli della tavola.':
-    'The lymphocytes and the species satisfy the three conditions without any help. They are the only ones in the table.',
-  'Le rocce non ne soddisfano alcuna, e regolano ugualmente. La biosfera ne soddisfa due, e la terza le manca, perché non ha discendenti.':
-    'The rocks satisfy none of them, and regulate all the same. The biosphere satisfies two, and lacks the third, because it has no descendants.',
-  // figures/helm/matches.mjs
-  'Sei barre: la parte delle isole ancora abitabili dopo quattordici turni, secondo i gusti delle quattro specie e secondo quante di loro si curano della temperatura comune':
-    'Six bars: the share of islands still habitable after fourteen turns, according to the tastes of the four species and to how many of them mind the common temperature',
-  'egoiste, gusti a caso': 'selfish, tastes at random',
-  'egoiste, gusti opposti all’effetto': 'selfish, tastes opposite to the effect',
-  'egoiste, gusti uguali all’effetto': 'selfish, tastes equal to the effect',
-  'prudente soltanto Viridia': 'only Viridia prudent',
-  'prudente soltanto Anhela': 'only Anhela prudent',
-  'prudenti tutte': 'all prudent',
-  'Quattro specie egoiste, con preferenze tirate a sorte. Poco più di quattro isole su dieci sono ancora abitabili alla fine.':
-    'Four selfish species, with preferences drawn by lot. Little more than four islands out of ten are still habitable at the end.',
-  'Le stesse specie, ma ciascuna preferisce il clima opposto a quello che produce. Il proprio eccesso le nuoce e la rallenta, e si salvano tre isole su quattro.':
-    'The same species, but each prefers the climate opposite to the one that it produces. Its own excess harms it and slows it down, and three islands out of four are saved.',
-  'Ciascuna prospera nel clima che produce, e lo spinge oltre. Se ne salva una su quattro.':
-    'Each thrives in the climate that it produces, and pushes it further. One out of four is saved.',
-  'Una sola specie si cura della temperatura di tutti. Se è Viridia, che raffredda, non cambia quasi nulla.':
-    'A single species minds the temperature of all. If it is Viridia, which cools, almost nothing changes.',
-  'Se è Anhela, che scalda, si salvano quasi tutte le isole. Anhela raccoglie meno punti di chiunque altro.':
-    'If it is Anhela, which warms, almost all the islands are saved. Anhela collects fewer points than anybody else.',
-  'Se lo fanno tutte e quattro, l’isola si salva quasi sempre.':
-    'If all four do so, the island is almost always saved.',
-  // figures/helm/roll.mjs
-  'Themis con il registro delle cariche aperto: tutte le righe sono scritte tranne una, e intorno stanno il regolatore a sfere, una vasca, una fila di lampade e una piccola serra':
-    'Themis with the register of offices open: all the lines are written except one, and around it stand the flyball governor, a tank, a row of lamps and a small greenhouse',
-  'un progetto': 'a design',
-  'una ricerca': 'a search',
-  'una moltitudine': 'a multitude',
-  // figures/helm/traces.mjs
-  'Lo scarto di tre regolatori nel tempo: con un disturbo piccolo le tre linee coincidono, con uno grande due di esse sfuggono verso l’alto, con uno contrario sfugge verso il basso la terza':
-    'The deviation of three regulators over time: with a small disturbance the three lines coincide, with a large one two of them escape upwards, with an opposite one the third escapes downwards',
-  scarto: 'discarded',
-  macchina: 'machine',
-  organismo: 'organism',
-  rocce: 'rocks',
-  'Un disturbo ordinario. Una valvola calcolata, un corpo che reagisce e una reazione chimica lo contengono nella stessa misura, e nessuno potrebbe dire quale linea appartenga a quale.':
-    'An ordinary disturbance. A calculated valve, a body that reacts and a chemical reaction contain it to the same extent, and nobody could say which line belongs to which.',
-  'Un disturbo sette volte maggiore. La valvola è tutta aperta e non può fare altro. Il corpo resiste per qualche tempo, poi si esaurisce. Le rocce reagiscono di più quanto più fa caldo, e trattengono lo scarto.':
-    'A disturbance seven times greater. The valve is wide open and can do nothing more. The body resists for some time, then is exhausted. The rocks react the more the warmer it is, and hold the deviation.',
-  'Un disturbo contrario. La valvola e il corpo tengono. Le rocce non possono consumare meno di nulla, e lo scarto cresce senza limite.':
-    'An opposite disturbance. The valve and the body hold. The rocks cannot consume less than nothing, and the deviation grows without limit.',
   // figures/immunity/contradiction.mjs
   'Il programma P interroga il verificatore su sé stesso: se la risposta è «virus» non fa nulla, se è «innocuo» si propaga':
     'Program P asks the verifier about itself: if the answer is “virus” it does nothing, if it is “harmless” it spreads',

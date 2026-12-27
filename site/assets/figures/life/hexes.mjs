@@ -2,10 +2,11 @@
 import { it } from '../../common/i18n.mjs';
 import { whole } from '../../common/numbers.mjs';
 import { Sheet } from '../engine/sheet.mjs';
-import { Patch, follow } from './patch.mjs';
+import { Patch, follow, passing } from './patch.mjs';
 
 const [WIDE, SIZE, GAP] = [17, 10, 10];
 const LONG = [0, 1, 15, 45];
+const generation = passing(LONG);
 
 export function figure() {
   const scene = new Sheet(
@@ -36,8 +37,7 @@ export function figure() {
     it`Dopo quarantacinque la rosa ha compiuto tre giri, e l’aliante si è spostato di nove posti.`,
   ];
   const show = (k, t) => {
-    const from = k ? LONG[k - 1] : 0;
-    const now = Math.round(from + (LONG[k] - from) * t);
+    const now = generation(k, t);
     for (const { patch, colour, at } of kinds) patch.fill(at(now), colour);
     count.write(it`generazione ${whole(now)}`);
   };

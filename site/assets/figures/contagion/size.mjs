@@ -6,7 +6,7 @@ import { web } from '../../system/network.mjs';
 import { outbreak } from '../../system/outbreak.mjs';
 import { generator } from '../../system/random.mjs';
 import { Sheet } from '../engine/sheet.mjs';
-import { along, plot } from './plot.mjs';
+import { along, plot } from '../engine/plot.mjs';
 
 const [MACHINES, LINKS, FIND, RUNS] = [400, 4, 0.25, 40];
 const TRIED = [1.4, 1.7, 2, 2.4, 2.8, 3.2];

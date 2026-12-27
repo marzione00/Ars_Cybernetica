@@ -4,7 +4,7 @@ import { it } from '../../common/i18n.mjs';
 import { number, whole } from '../../common/numbers.mjs';
 import { generator } from '../../system/random.mjs';
 import { homeostat } from '../../system/homeostat.mjs';
-import { plot } from '../contagion/plot.mjs';
+import { plot } from '../engine/plot.mjs';
 
 const HUES = ['blue', 'amber', 'teal', 'red'];
 export const TURNED = 100;

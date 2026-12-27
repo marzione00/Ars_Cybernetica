@@ -199,9 +199,6 @@
   stroke-dasharray: 5 5;
 }
 
-.arrow.bold path {
-  stroke-width: 4;
-}
 .dots path {
   fill: none;
   stroke: var(--hue, var(--accent));
@@ -366,10 +363,6 @@
   .figure .tools {
     display: none;
   }
-}
-/* The place of a figure that is arriving, as tall as most of them, so that the text below does not move. */
-.figure.waiting {
-  min-height: 420px;
 }
 
 .scene .text.strong text {

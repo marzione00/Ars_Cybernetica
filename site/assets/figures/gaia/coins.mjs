@@ -1,7 +1,7 @@
 // The argument of Berner and Caldeira: how likely it is that nothing has gone wrong, if every time it was a matter of luck.
 import { it } from '../../common/i18n.mjs';
 import { number, whole } from '../../common/numbers.mjs';
-import { plot } from '../contagion/plot.mjs';
+import { plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 
 /** Millions of years in which a deficit of one quarter would empty the air and the sea of carbon. */

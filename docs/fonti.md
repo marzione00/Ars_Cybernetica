@@ -2,16 +2,53 @@
 
 I libri forniti come riferimento non sono nella repository. Per tre di essi una mappa indica, pagina per pagina, dove si trova ciascun argomento e quale capitolo lo usa. Le mappe riassumono con parole proprie e servono a ritrovare i passi sull’originale.
 
-| Opera | Uso | Mappa |
+| Opera | Dove serve | Mappa |
 |---|---|---|
 | G. M. Edelman, *Darwinismo neurale*, Einaudi, 1995 | capitoli 2, 5, 7, 15 | [edelman.md](fonti/edelman.md) |
 | S. A. Kauffman, *The Origins of Order*, Oxford University Press, 1993 | capitoli 3, 4, 5, 9, 10 | [kauffman.md](fonti/kauffman.md) |
 | G. Nicolis, I. Prigogine, *La complessità*, Einaudi, 1991 | capitoli 3, 8, 14 | [nicolis-prigogine.md](fonti/nicolis-prigogine.md) |
-| D. Floreano, C. Mattiussi, *Bio-Inspired Artificial Intelligence*, MIT Press, 2008 | capitoli 1, 5, 7 | da fare |
-| T. Tyrrell, *On Gaia*, Princeton University Press, 2013 | capitoli 11–15 | da fare |
-| F. Jabr, *Una creatura chiamata Terra*, 2024 | capitoli 10, 11 e 13 | da fare |
+| D. Floreano, C. Mattiussi, *Bio-Inspired Artificial Intelligence*, MIT Press, 2008 | capitoli 1, 5, 7 | nelle tabelle dei capitoli |
+| T. Tyrrell, *On Gaia*, Princeton University Press, 2013 | capitoli 11–15 | nelle tabelle dei capitoli |
+| F. Jabr, *Una creatura chiamata Terra*, Aboca, 2025 | capitoli 10, 11, 13 | nelle tabelle dei capitoli |
 
-Nelle mappe la parola «modulo» indica un capitolo di questo libro, con la stessa numerazione.
+## Fonti consultate per il capitolo 1
+
+| Fonte | Che cosa se ne trae |
+|---|---|
+| [Maxwell, 1868](https://en.wikisource.org/wiki/On_Governors) | moderatori e regolatori, i quattro moti dopo un disturbo, l’equazione di terzo grado |
+| [Bennett, 1996](https://www.scribd.com/document/401665600/02-HistoryofAutoCtrl-pdf) | la lettera di Boulton del 28 maggio 1788, il disegno di novembre, il primo uso all’inizio del 1789 |
+| [Bissell](https://www.control.lth.se/fileadmin/control/Education/DoctorateProgram/HistoryOfControl/2016/Bissell_history_of_automatic_control.pdf) | le copie del 1793, Airy 1840, Siemens, Routh 1877, Hurwitz 1895, Minorsky 1922 |
+| [IEEE Control Systems Magazine, ottobre 2016](https://edisciplinas.usp.br/mod/resource/view.php?id=1214139) | la stima di circa 75.000 regolatori intorno al 1868 |
+| [Yi e altri, 2000](https://pmc.ncbi.nlm.nih.gov/articles/PMC18287) | il ritorno esatto dell’attività e la metilazione dei recettori come somma dello scarto |
+| [Documentazione di Kubernetes](https://www.kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale) | formula, intervallo di quindici secondi, tolleranza del 10%, attesa di cinque minuti |
+
+I testi in rete sono stati letti attraverso estratti. La stima dei 75.000 regolatori è ripetuta in molti lavori, dei quali non si è trovata la fonte primaria. La macchina di Themis e i suoi numeri sono di questo libro, come il modello del batterio, che conserva soltanto l’anello descritto da Yi e colleghi. Che il gestore di Kubernetes somma gli scarti è una lettura nostra della sua formula.
+
+## Fonti consultate per il capitolo 2
+
+| Fonte | Che cosa se ne trae |
+|---|---|
+| [Homeostat, Wikipedia](https://en.wikipedia.org/wiki/Homeostat), con i riferimenti all’archivio di Ashby | la data del 16 marzo 1948, Barnwood House, i comandi della Royal Air Force, il suggerimento di Turing, il giudizio riferito da *Time* |
+| [British Library, 2016](https://britishlibrary.typepad.co.uk/science/2016/04/the-thinking-machine.html) | la biografia e i due libri |
+| [Ashby, *Design for a Brain*, capitolo 8, in un’esposizione in rete](https://strix.timkellogg.me/cybernetics/ashby-homeostat/) | quattro unità, venticinque posizioni, 390.625 combinazioni, numeri a caso di Fisher e Yates, le prove con i fili invertiti e con gli aghi legati |
+| [Voce sulla varietà](https://en.wikipedia.org/wiki/Variety_(cybernetics)) | il gioco fra disturbo e regolatore, la legge della varietà necessaria |
+| [May, 1972](https://www.mit.edu/~kardar/research/seminars/Populations/papers/May1972.pdf) e [Somorjai e Goswami, 1972](https://www.nature.com/articles/236466a0.pdf) | il risultato di Gardner e Ashby sulla quota critica dei collegamenti, con 4, 7 e 10 variabili |
+| [Metcalfe e Boggs, 1976](https://www.cs.cornell.edu/courses/cs414/2004fa/ethernet.pdf); [lezione sullo standard 802.3](https://sites.ecse.rpi.edu/~koushik/shivkuma-teaching/fall99/ccn_4mac/tsld015.htm) | l’attesa casuale dopo una collisione, il raddoppio fino a 1.024, i sedici tentativi |
+| Kauffman, pp. 209-211; Floreano e Mattiussi, § 3.13 | l’adattamento come cammino fra i valori dei parametri |
+
+I libri di Ashby non sono stati letti per intero. L’argomento delle mille parti è suo nella sostanza, mentre la formulazione con due alla millesima è nostra. L’omeostato dell’officina semplifica l’originale: gli scostamenti ritornano a zero in un’ora, ogni unità cambia l’intero gruppo dei propri collegamenti e l’orologio scatta ogni ora.
+
+## Fonti consultate per il capitolo 3
+
+| Fonte | Che cosa se ne trae |
+|---|---|
+| Kauffman, pp. 192-203 | le reti casuali, la lunghezza dei cicli con $K = N$ e con $K = 2$, il calcolo di Derrida e Pomeau, la parte immobile |
+| Kauffman, capitolo 2 e tabella 2.1 | l’altezza delle cime secondo $K$, i due limiti della selezione, i tipi di cellula e la radice quadrata del numero dei geni |
+| Nicolis e Prigogine, pp. 7-18 | le celle di Bénard: dimensione, numero di molecole, soglia ripetibile e verso imprevedibile |
+| [Kauffman, Peterson, Samuelsson e Troein, 2003](https://pmc.ncbi.nlm.nih.gov/articles/PMC299805) e [2004](https://pmc.ncbi.nlm.nih.gov/articles/PMC534611) | le regole canalizzanti nella raccolta di Harris e colleghi, la stabilità delle reti con regole annidate |
+| [Block, 1956](https://www.nature.com/articles/178650a0); [storia degli esperimenti di Bénard](https://arxiv.org/pdf/1712.07039) | la tensione superficiale come causa delle celle in uno strato sottile e scoperto |
+
+L’articolo di Kauffman del 1969 e quello di Samuelsson e Troein sono citati senza averne letto il testo completo; il contenuto del secondo è quello del titolo e del riassunto. Gli anni di studio di Kauffman e le schede perforate provengono dai suoi racconti autobiografici. Il calcolo della parte immobile, quello dei trentadue miliardi di anni e il banco della padella sono di questo libro.
 
 ## Fonti consultate per il capitolo 4
 
@@ -25,7 +62,7 @@ Nelle mappe la parola «modulo» indica un capitolo di questo libro, con la stes
 
 Sono calcoli originali del sito, ripetuti in piccolo dalle prove: la quota delle ceneri sui due reticoli, l’effetto di un colpo, le ventidue ferite dell’aliante, il comportamento delle sei regole vicine a quella di Conway, la dimostrazione che con la regola di Bays nulla sta fermo, il valore 465.163.192 per l’argomento di Moore, che nelle esposizioni si trova arrotondato a 465.163.200. Le figure esagonali diverse dall’aliante sono state cercate qui, e possono essere note ad altri con altri nomi. Il libro di von Neumann, quello di Berlekamp, Conway e Guy e quello di Maturana e Varela sono citati attraverso le esposizioni di altri autori.
 
-## Fonti primarie consultate per il capitolo 5
+## Fonti consultate per il capitolo 5
 
 | Fonte | Che cosa se ne trae |
 |---|---|
@@ -102,46 +139,7 @@ Il modello di Nicolis e Prigogine riguarda cellule tumorali. L’applicazione a 
 
 Gli articoli in rete sono stati letti attraverso estratti; di Bak, Flyvbjerg e Lautrup, 1992, si è consultato il riassunto. L’articolo di Van Valen del 1973 è citato attraverso Solé e Newman. Il ruolo attribuito a Hamilton e la revisione semestrale del vaccino antinfluenzale appartengono alla letteratura corrente e non sono stati ricontrollati su una fonte primaria.
 
-Il calcolo delle versioni di una scheda, il modello della flotta e la formula dell’adattamento medio sono di questo libro. Il secondo è una forma nota dei modelli con due strategie che si inseguono.
-
-## Fonti consultate per il capitolo 1
-
-| Fonte | Che cosa se ne trae |
-|---|---|
-| [Maxwell, 1868](https://en.wikisource.org/wiki/On_Governors) | moderatori e regolatori, i quattro moti dopo un disturbo, l’equazione di terzo grado |
-| [Bennett, 1996](https://www.scribd.com/document/401665600/02-HistoryofAutoCtrl-pdf) | la lettera di Boulton del 28 maggio 1788, il disegno di novembre, il primo uso all’inizio del 1789 |
-| [Bissell](https://www.control.lth.se/fileadmin/control/Education/DoctorateProgram/HistoryOfControl/2016/Bissell_history_of_automatic_control.pdf) | le copie del 1793, Airy 1840, Siemens, Routh 1877, Hurwitz 1895, Minorsky 1922 |
-| [IEEE Control Systems Magazine, ottobre 2016](https://edisciplinas.usp.br/mod/resource/view.php?id=1214139) | la stima di circa 75.000 regolatori intorno al 1868 |
-| [Yi e altri, 2000](https://pmc.ncbi.nlm.nih.gov/articles/PMC18287) | il ritorno esatto dell’attività e la metilazione dei recettori come somma dello scarto |
-| [Documentazione di Kubernetes](https://www.kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale) | formula, intervallo di quindici secondi, tolleranza del 10%, attesa di cinque minuti |
-
-I testi in rete sono stati letti attraverso estratti. La stima dei 75.000 regolatori è ripetuta in molti lavori, dei quali non si è trovata la fonte primaria. La macchina di Themis e i suoi numeri sono di questo libro, come il modello del batterio, che conserva soltanto l’anello descritto da Yi e colleghi. Che il gestore di Kubernetes somma gli scarti è una lettura nostra della sua formula.
-
-## Fonti consultate per il capitolo 2
-
-| Fonte | Che cosa se ne trae |
-|---|---|
-| [Homeostat, Wikipedia](https://en.wikipedia.org/wiki/Homeostat), con i riferimenti all’archivio di Ashby | la data del 16 marzo 1948, Barnwood House, i comandi della Royal Air Force, il suggerimento di Turing, il giudizio riferito da *Time* |
-| [British Library, 2016](https://britishlibrary.typepad.co.uk/science/2016/04/the-thinking-machine.html) | la biografia e i due libri |
-| [Ashby, *Design for a Brain*, capitolo 9, in un’esposizione in rete](https://strix.timkellogg.me/cybernetics/ashby-homeostat/) | quattro unità, venticinque posizioni, 390.625 combinazioni, numeri a caso di Fisher e Yates, le prove con i fili invertiti e con gli aghi legati |
-| [Voce sulla varietà](https://en.wikipedia.org/wiki/Variety_(cybernetics)) | il gioco fra disturbo e regolatore, la legge della varietà necessaria |
-| [May, 1972](https://www.mit.edu/~kardar/research/seminars/Populations/papers/May1972.pdf) e [Somorjai e Goswami, 1972](https://www.nature.com/articles/236466a0.pdf) | il risultato di Gardner e Ashby sulla quota critica dei collegamenti, con 4, 7 e 10 variabili |
-| [Metcalfe e Boggs, 1976](https://www.cs.cornell.edu/courses/cs414/2004fa/ethernet.pdf); [lezione sullo standard 802.3](https://sites.ecse.rpi.edu/~koushik/shivkuma-teaching/fall99/ccn_4mac/tsld015.htm) | l’attesa casuale dopo una collisione, il raddoppio fino a 1.024, i sedici tentativi |
-| Kauffman, pp. 209-211; Floreano e Mattiussi, § 3.13 | l’adattamento come cammino fra i valori dei parametri |
-
-I libri di Ashby non sono stati letti per intero. L’argomento delle mille parti è suo nella sostanza, mentre la formulazione con due alla millesima è nostra. L’omeostato dell’officina semplifica l’originale: gli scostamenti ritornano a zero in un’ora, ogni unità cambia l’intero gruppo dei propri collegamenti e l’orologio scatta ogni ora.
-
-## Fonti consultate per il capitolo 3
-
-| Fonte | Che cosa se ne trae |
-|---|---|
-| Kauffman, pp. 192-203 | le reti casuali, la lunghezza dei cicli con $K = N$ e con $K = 2$, il calcolo di Derrida e Pomeau, la parte immobile |
-| Kauffman, capitolo 2 e tabella 2.1 | l’altezza delle cime secondo $K$, i due limiti della selezione, i tipi di cellula e la radice quadrata del numero dei geni |
-| Nicolis e Prigogine, pp. 7-18 | le celle di Bénard: dimensione, numero di molecole, soglia ripetibile e verso imprevedibile |
-| [Kauffman, Peterson, Samuelsson e Troein, 2003](https://pmc.ncbi.nlm.nih.gov/articles/PMC299805) e [2004](https://pmc.ncbi.nlm.nih.gov/articles/PMC534611) | le regole canalizzanti nella raccolta di Harris e colleghi, la stabilità delle reti con regole annidate |
-| [Block, 1956](https://www.nature.com/articles/178650a0); [storia degli esperimenti di Bénard](https://arxiv.org/pdf/1712.07039) | la tensione superficiale come causa delle celle in uno strato sottile e scoperto |
-
-L’articolo di Kauffman del 1969 e quello di Samuelsson e Troein sono citati senza averne letto il testo completo; il contenuto del secondo è quello del titolo e del riassunto. Gli anni di studio di Kauffman e le schede perforate provengono dai suoi racconti autobiografici. Il calcolo della parte immobile, quello dei trentadue miliardi di anni e il banco della padella sono di questo libro.
+Il calcolo delle versioni di una scheda, il modello dell’arcipelago e la formula dell’adattamento medio sono di questo libro. Il secondo è una forma nota dei modelli con due strategie che si inseguono.
 
 ## Fonti consultate per il capitolo 10
 
@@ -162,17 +160,6 @@ L’articolo di Kauffman del 1969 e quello di Samuelsson e Troein sono citati se
 | [Vaidya e altri, 2012](https://doi.org/10.1038/nature11549); [Mizuuchi e altri, 2022](https://doi.org/10.1038/s41467-022-29113-x); [Szostak e altri, 2016](https://doi.org/10.1371/journal.pcbi.1004853) | reti cooperative di RNA, cinque varietà da una sola; assenza, fino al 2016, di un iperciclo dimostrato in laboratorio |
 
 Di Eigen e Schuster, di Maynard Smith e di Boerlijst e Hogeweg sono stati consultati il dato bibliografico e le esposizioni di altri autori, fra i quali Kauffman, cap. 9. L’automa della figura è di questo libro: ha gli stessi ingredienti di quello del 1991 e regole più semplici. I valori sui venti fogli sono calcolati dalla prova del capitolo.
-
-## Fonti delle sezioni «Dall’isola alla Terra»
-
-| Capitolo | Fonte | Che cosa se ne trae |
-|---|---|---|
-| 1 | IPCC, sesto rapporto, gruppo I, cap. 7 | risposta di Planck di 3,2 W/m² per grado, sensibilità di circa 3 °C |
-| 5 | [Lyons, Reinhard e Planavsky, 2014](https://doi.org/10.1038/nature13068) | tracce passeggere di ossigeno prima della Grande Ossidazione |
-| 6 | [Falkowski, Fenchel e Delong, 2008](https://doi.org/10.1126/science.1153213) | i geni delle macchine molecolari passano da un microbo all’altro |
-| 7 | [Kopp e altri, 2005](https://doi.org/10.1073/pnas.0504878102); Ward, 2009; Lovelock, 1991 | la perdita del metano e il ghiaccio in circa un milione di anni; l’ipotesi di Medea; la medicina planetaria |
-| 8 | Hazen e altri, 2008 | circa 4.300 minerali, due terzi dei quali legati alla vita |
-| 14 | [Lenton e Latour, 2018](https://doi.org/10.1126/science.aau0427) | Gaia 2.0 |
 
 ## Fonti consultate per il capitolo 11
 
@@ -214,7 +201,7 @@ La luce del Sole nel passato segue la formula di Gough del 1981. Tre gradi per r
 | Fonte | Che cosa se ne trae |
 |---|---|
 | Nicolis e Prigogine, pp. 261-267 | l’equazione 6.7, i tre stati, il potenziale, l’effetto delle fluttuazioni e del ritmo dell’orbita |
-| Tyrrell, *On Gaia*, capitolo 9 | i massi caduti dai ghiacci, il magnetismo, la sopravvivenza delle alghe, il balzo da circa −15 a +40 gradi |
+| Tyrrell, *On Gaia*, capitolo 8 | i massi caduti dai ghiacci, il magnetismo, la sopravvivenza delle alghe, il balzo da circa −15 a +40 gradi |
 | [Rassegna di Hoffman](https://www.eoas.ubc.ca/~mjelline/212_website/resources/Required-Reading/Hoffman_panglacialstatereview.pdf); [Hoffman e altri, 1998](https://dschrag.scholars.harvard.edu/file_url/279) | Budyko e la «Terra bianca», Walker, Hays e Kasting nel 1981, un bar in venti milioni di anni, 350 volte la quantità attuale |
 | [Yang e altri, 2012](https://www.atmosp.physics.utoronto.ca/%7epeltier/pubs_recent/Yang,%20J.,%20et%20al.,%20The%20initiation%20of%20soft%20snowball%20and%20hard%20snowball%20climates%20in%20CCSM3_part1,%20J.%20Climate%2025,%202711-2736,%202012.pdf); [Pierrehumbert, 2005](https://courses.seas.harvard.edu/climate/seminars/pdfs/pierrehumbert_05.pdf) | la soglia del 10-10,5% in un modello completo; la difficoltà di uscire dal ghiaccio |
 | [Benzi, 2010](https://npg.copernicus.org/articles/17/431/2010/npg-17-431-2010.pdf); [Hänggi e altri](https://www.physik.uni-augsburg.de/theo1/hanggi/Papers/551.pdf) | la notte del febbraio 1980, il lavoro parallelo di Catherine Nicolis, il giudizio successivo sui dati |
@@ -233,6 +220,17 @@ Il passaggio del ghiaccio è descritto con una curva logistica, scelta qui. L’
 | [Ray, Tierra](https://faculty.cc.gatech.edu/~turk/bio_sim/articles/tierra_thomas_ray.pdf); [Levy, 1992](https://wiki.eecs.yorku.ca/course_archive/2009-10/W/4461/_media/levy92.pdf); [Kelly, *Out of Control*, cap. 15](https://kk.org/outofcontrol/ch15-a.html) | il programma di ottanta istruzioni, i parassiti di quarantacinque, il calcolatore immaginario |
 
 I tentativi della figura sui costi, il confronto fra le condizioni e il rischio dei pianeti secondo l’età sono calcoli originali del sito, ripetuti in piccolo dalle prove. I tre regolatori sottoposti allo stesso disturbo sono modelli scelti qui per mostrare tre specie di limite. La griglia dei dieci regolatori estende i criteri di Edelman a casi che egli non tratta.
+
+## Fonti delle sezioni «Dall’isola alla Terra»
+
+| Capitolo | Fonte | Che cosa se ne trae |
+|---|---|---|
+| 1 | IPCC, sesto rapporto, gruppo I, cap. 7 | risposta di Planck di 3,2 W/m² per grado, sensibilità di circa 3 °C. Il capitolo usa 3,3, che è il valore della formula del capitolo 14 |
+| 6 | [Lyons, Reinhard e Planavsky, 2014](https://doi.org/10.1038/nature13068) | tracce passeggere di ossigeno prima della Grande Ossidazione |
+| 7 | [Falkowski, Fenchel e Delong, 2008](https://doi.org/10.1126/science.1153213) | i geni delle macchine molecolari passano da un microbo all’altro |
+| 8 | [Kopp e altri, 2005](https://doi.org/10.1073/pnas.0504878102); Ward, 2009; Lovelock, 1991 | la perdita del metano e il ghiaccio in circa un milione di anni; l’ipotesi di Medea; la medicina planetaria |
+| 9 | Hazen e altri, 2008 | circa 4.300 minerali, due terzi dei quali legati alla vita |
+| 15 | [Lenton e Latour, 2018](https://doi.org/10.1126/science.aau0427) | Gaia 2.0 |
 
 ## Risultati rifatti
 

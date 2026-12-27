@@ -8,7 +8,7 @@ SPDX-FileCopyrightText = "2026 Marzio De Corato"
 SPDX-License-Identifier = "CC-BY-NC-SA-4.0"
 
 [[annotations]]
-path = "site/assets/common/background.js"
+path = "site/assets/common/background.mjs"
 SPDX-FileCopyrightText = "2026 Marzio De Corato e Danilo Bruschi (SistemiLab)"
 SPDX-License-Identifier = "CC-BY-NC-SA-4.0"
 

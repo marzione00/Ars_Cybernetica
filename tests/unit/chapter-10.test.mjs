@@ -14,11 +14,10 @@ import {
   profit,
 } from '../../site/assets/figures/symbiosis/model.mjs';
 import { ENDED, ENTERED, FORMED, STIRRED, film } from '../../site/assets/figures/symbiosis/spirals.mjs';
+import { near } from '../support/numbers.mjs';
 import { quoted, rounded } from '../support/quoted.mjs';
 
 const { shown, says } = quoted('10-simbiosi.md');
-const near = (a, b, error, text = '') =>
-  assert.ok(Math.abs(a - b) <= error, `${text} ${a} ≠ ${b} ± ${error}`);
 
 test('le amebe di Jeon', () => {
   assert.deepEqual([EDGE, SLIP], [0.06, 1e-5]);

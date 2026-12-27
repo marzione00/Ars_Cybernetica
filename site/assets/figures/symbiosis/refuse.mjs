@@ -1,7 +1,7 @@
 // How many times each atom of carbon is used in a sealed jar, with plants alone and with someone who eats their refuse.
 import { it } from '../../common/i18n.mjs';
 import { number, whole } from '../../common/numbers.mjs';
-import { plot } from '../contagion/plot.mjs';
+import { inTurn, plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { jar } from './model.mjs';
 
@@ -38,6 +38,5 @@ export function figure() {
     it`Con le sole piante tutto il carbonio dell’aria finisce nei loro resti in una decina di giorni. È stato usato una volta, e non accade altro.`,
     it`Con pochi microbi che consumano i resti l’aria viene rifornita. Dopo ${whole(DAYS)} giorni il carbonio è stato usato ${number(TOGETHER.at(-1).turned, 1)} volte, e la linea continua a salire.`,
   ];
-  const show = (k, t) => lines.forEach((line, i) => line.fade(i <= k ? 1 : 0).reveal(i === k ? t : 1));
-  return { scene, steps, show };
+  return { scene, steps, show: inTurn(lines) };
 }

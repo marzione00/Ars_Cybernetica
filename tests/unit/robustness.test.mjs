@@ -139,7 +139,7 @@ test('ogni lavoro ha un costo, e oltre il limite il programma si ferma', () => {
   assert.throws(() => new Budget(WORK).spend(WORK + 1, 3), { name: 'ProgramError', line: 3 });
 });
 test('la verifica di un esercizio respinge i testi senza misura', () => {
-  const exercise = { solution: 'show 1;', compare: 'valori', rules: [{ demand: 'show', message: 'manca' }] };
+  const exercise = { solution: 'show 1;', compare: 'valori' };
   assert.equal(check('show 1;', exercise).passed, true);
   for (const text of ['/*'.repeat(100000), 'show 1e999;', '', 'show 2;', 'let a = 1;'])
     assert.equal(outcome(() => check(text, exercise), text.slice(0, 30)).value.passed, false);

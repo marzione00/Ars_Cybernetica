@@ -91,7 +91,7 @@ ${[
   book(
     'F. Jabr',
     both('Una creatura chiamata Terra', 'Becoming Earth'),
-    both('traduzione di Becoming Earth, 2024', 'Random House, 2024'),
+    both('Aboca, 2025', 'Random House, 2024'),
   ),
 ].join('\n')}
     </ul>
@@ -125,7 +125,7 @@ ${h2('garanzie')}
       where,
       title: `${both('Licenza e crediti', 'Licence and credits')} · ${NAME}`,
       description: both(`Licenza, fonti e limiti di ${NAME}.`, `Licence, sources and limits of ${NAME}.`),
-      styles: ['home/home'],
+      styles: ['common/page', 'home/credits'],
       script: 'common/theme-page',
       current: 'credits',
       main,

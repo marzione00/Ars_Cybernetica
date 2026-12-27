@@ -1,7 +1,7 @@
 // How an infection becomes indispensable: the share of amoebae that could no longer live without their bacteria.
 import { it } from '../../common/i18n.mjs';
 import { percent, whole } from '../../common/numbers.mjs';
-import { along, plot } from '../contagion/plot.mjs';
+import { along, plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { lost } from './model.mjs';
 

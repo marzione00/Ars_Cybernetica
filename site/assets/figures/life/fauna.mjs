@@ -3,10 +3,11 @@
 import { it } from '../../common/i18n.mjs';
 import { whole } from '../../common/numbers.mjs';
 import { Sheet } from '../engine/sheet.mjs';
-import { Patch, follow } from './patch.mjs';
+import { Patch, follow, passing } from './patch.mjs';
 
 const [WIDE, SIZE, GAP] = [15, 11, 12];
 const LONG = [0, 1, 8, 24]; // generations at each moment
+const generation = passing(LONG);
 
 export function figure() {
   const scene = new Sheet(
@@ -31,8 +32,7 @@ export function figure() {
     it`Dopo ventiquattro generazioni il pulsar si è ripetuto otto volte. L’aliante ha percorso sei caselle in diagonale, e nessuna delle caselle di partenza ne fa più parte.`,
   ];
   const show = (k, t) => {
-    const from = k ? LONG[k - 1] : 0;
-    const now = Math.round(from + (LONG[k] - from) * t);
+    const now = generation(k, t);
     for (const { patch, colour, at } of kinds) patch.fill(at(now), colour);
     count.write(it`generazione ${whole(now)}`);
   };

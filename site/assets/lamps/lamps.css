@@ -32,12 +32,6 @@
   --basin-5: #5d7a00;
   --basin-6: #6b6047;
 }
-.table-of-lamps {
-  display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(0, 2fr);
-  gap: 18px 26px;
-  margin-top: 18px;
-}
 .wood-frame,
 .map-frame {
   border: 1px solid var(--line-2);
@@ -57,18 +51,6 @@
 .wood:focus-visible {
   outline: 2px solid var(--second);
   outline-offset: 3px;
-}
-.table-of-lamps .side {
-  display: grid;
-  align-content: start;
-  gap: 14px;
-  padding: 14px 18px;
-  border: 1px solid var(--line-2);
-  background: var(--surface);
-}
-.table-of-lamps .side h2 {
-  margin: 4px 0 0;
-  font-size: 1.15rem;
 }
 .logbook {
   border: 1px solid var(--line);
@@ -162,9 +144,4 @@
   max-width: 760px;
   margin-top: 12px;
   overflow-x: auto;
-}
-@media (max-width: 860px) {
-  .table-of-lamps {
-    grid-template-columns: minmax(0, 1fr);
-  }
 }

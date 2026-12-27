@@ -1,7 +1,7 @@
 // A thermostat with two valleys may never come to rest: the planet freezes and melts again, for ever.
 import { it } from '../../common/i18n.mjs';
 import { whole } from '../../common/numbers.mjs';
-import { plot } from '../contagion/plot.mjs';
+import { plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { DOUBLING, absorbed, albedo, emitted } from './model.mjs';
 

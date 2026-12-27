@@ -2,7 +2,7 @@
 // one that is enough.
 import { it } from '../../common/i18n.mjs';
 import { whole } from '../../common/numbers.mjs';
-import { plot } from '../contagion/plot.mjs';
+import { plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { stops } from './model.mjs';
 

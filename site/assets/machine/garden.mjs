@@ -1,37 +1,26 @@
 // The game of life, generation after generation: the board with its living places, and below how many they are.
 import { el, svg } from '../common/dom.mjs';
 import { it } from '../common/i18n.mjs';
+import { centre, extent, outline } from '../figures/life/places.mjs';
 import { Garden } from '../system/values.mjs';
 import { film, lastOf } from './film.mjs';
 import { nothing } from './time.mjs';
 
 const [WIDTH, SIDE, CURVE] = [640, 380, 90]; // the drawing, the board in it, the curve
 const TOP = 0.12; // the share at the top of the curve: the first generations may go beyond it
-const ROW = Math.sqrt(3) / 2; // the height of a row of hexagons, against the width of one
+const FULL = 0.88; // how much of its room a place takes
 
-/** The outline of a place whose centre is at a point, a little smaller than the place. */
-const outlines = {
-  square: r => `m${-r} ${-r}h${2 * r}v${2 * r}h${-2 * r}z`,
-  hexagon: r => {
-    const [a, b] = [r * 1.1547, r * 0.57735];
-    return `m0 ${-a}l${r} ${b}v${a}l${-r} ${b}l${-r} ${-b}v${-a}z`;
-  },
-};
-/** Where the places of a board stand: at(i) is the centre of each. */
+/** The board in the drawing: where it begins, how high it is, and the path of some of its places. */
 function grid({ lattice, n }) {
-  const hexagons = lattice === 'hexagon';
-  const step = SIDE / (hexagons ? n + 0.5 : n);
-  const high = hexagons ? step * (ROW * (n - 1) + 1.155) : SIDE;
+  const [across, down] = extent(lattice, n, n);
+  const step = SIDE / across;
   const left = (WIDTH - SIDE) / 2;
-  const at = i => {
-    const [x, y] = [i % n, Math.floor(i / n)];
-    return hexagons
-      ? [left + step * (x + 0.5 + (y % 2) / 2), step * (0.5775 + y * ROW)]
-      : [left + step * (x + 0.5), step * (y + 0.5)];
+  const shape = outline(lattice, step * FULL);
+  const place = i => {
+    const [x, y] = centre(lattice, i % n, Math.floor(i / n));
+    return `M${(left + step * x).toFixed(1)} ${(step * y).toFixed(1)}${shape}`;
   };
-  const outline = outlines[lattice](Number((step * 0.44).toFixed(2)));
-  const draw = places => places.map(i => at(i)).map(([x, y]) => `M${x.toFixed(1)} ${y.toFixed(1)}${outline}`);
-  return { left, high, draw };
+  return { left, high: step * down, draw: places => places.map(place).join('') };
 }
 function drawing(value) {
   const { frames, n, half } = value;
@@ -68,7 +57,7 @@ function drawing(value) {
   return {
     node,
     at: t => {
-      living.setAttribute('d', draw([...frames[t]]).join(''));
+      living.setAttribute('d', draw([...frames[t]]));
       const [x, y] = at(t);
       cursor.setAttribute('cx', x);
       cursor.setAttribute('cy', y);
@@ -91,8 +80,6 @@ export function garden(step, work) {
   return film(
     {
       drawing: drawing(value),
-      legend: null,
-      curve: { node: null, at: () => {} },
       end: value.frames.length - 1,
       whole: true,
       unit: it`generazione`,

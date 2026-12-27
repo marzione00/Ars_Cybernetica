@@ -2,7 +2,7 @@
 // wrong by twelve times.
 import { it } from '../../common/i18n.mjs';
 import { percent } from '../../common/numbers.mjs';
-import { along, plot } from '../contagion/plot.mjs';
+import { along, plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { LEFT, SOWN, balanced, mixed } from './model.mjs';
 

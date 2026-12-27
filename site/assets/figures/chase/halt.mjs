@@ -1,7 +1,7 @@
 // How many of a thousand pairs of species are still running after so many generations.
 import { it } from '../../common/i18n.mjs';
 import { percent, whole } from '../../common/numbers.mjs';
-import { plot } from '../contagion/plot.mjs';
+import { plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { RUNNING } from './measured.mjs';
 

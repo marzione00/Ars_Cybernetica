@@ -1,7 +1,7 @@
 // The three conditions of a selective system: all of them, and each one taken away in turn.
 import { it } from '../../common/i18n.mjs';
 import { whole } from '../../common/numbers.mjs';
-import { plot } from '../contagion/plot.mjs';
+import { inTurn, plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { MATCHES } from './measured.mjs';
 
@@ -44,6 +44,5 @@ export function figure() {
     it`Se la durata non dipende dalla scheda, i rilevatori si copiano e variano senza alcuna direzione.`,
     it`Se i posti liberi vanno a rilevatori nuovi, i migliori durano a lungo e muoiono senza discendenti. La somiglianza sale fino a nove posizioni e mezzo, e non oltre.`,
   ];
-  const show = (k, t) => lines.forEach((part, i) => part.fade(i <= k ? 1 : 0).reveal(i === k ? t : 1));
-  return { scene, steps, show };
+  return { scene, steps, show: inTurn(lines) };
 }

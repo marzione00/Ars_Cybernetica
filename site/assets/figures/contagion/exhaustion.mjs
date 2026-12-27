@@ -6,7 +6,7 @@ import { compile } from '../../system/compile.mjs';
 import { run } from '../../system/run.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { mix } from '../engine/space.mjs';
-import { plot } from './plot.mjs';
+import { plot } from '../engine/plot.mjs';
 
 const [RATIO, FIND, DAYS] = [2, 0.25, 60];
 const PROGRAM = `state x = 1 - 1 / 400; state y = 1 / 400;

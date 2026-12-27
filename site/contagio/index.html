@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-xWu0NAdoMPSspmvjo0oxzUcLsnzdgwYSSNYDLNq34dQ='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-0KdWO5lYAV/fIE8IjR7+gbKxNbC8m5R6KtkFtS/3BAQ='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="author" content="Marzio De Corato">
@@ -19,41 +19,44 @@
   <script src="../assets/common/guard.js" integrity="sha384-6QuerTVsMJKXvNb6e+3UdRvF0+sxmsR5MUZ0dir5NWIRSVXd/u8xlvcEl/WrARDh"></script>
   <script src="../assets/common/theme.js" integrity="sha384-1nfH/WyuoRvaSjlDT1fGQgypmnRkNr7MwjqCb/nhmkMZWTzXLtPQAvfLN6Jr3dBW"></script>
   <link rel="stylesheet" href="../assets/common/fonts.css" integrity="sha384-lpte+PTY+Nt5Yv5vy5i+mTWIO5snPvXskX5ytbNUFxwbEVGTUvB8DbX6SncJs/L4">
-  <link rel="stylesheet" href="../assets/common/theme.css" integrity="sha384-WtPhbcqUaU/lu89uhE/PQNi6rMFxSdFcBqvbrplWeyzgdQDRqdxQRuBzFaQZS0jw">
+  <link rel="stylesheet" href="../assets/common/theme.css" integrity="sha384-QLmi460ZofPxg65exnrMLpJFRTKLkVEjkOB8aByQ3LNbIstoLCOD6sFJXYnA/z/m">
   <link rel="stylesheet" href="../assets/common/signature.css" integrity="sha384-eVQW0a0PpURYClAVqfo2vnTJ4Rohkxx1jbZPCjYKDqIjv5nzrV06/ueYa268gQHT">
-  <link rel="stylesheet" href="../assets/home/home.css" integrity="sha384-7iUVALEo9a5ftD4iuBV2ZA41Jtchq7uoZ+KxQZ7iCZwttLx4Kcjwnj8WO8hdzoGs">
-  <link rel="stylesheet" href="../assets/book/prose.css" integrity="sha384-SVpU32jbzAxZ/Gtt8R/cmvIxtofLpNrXbe6Hl0vJAYOMlyHnVjJu7mM0DWnRPoTn">
-  <link rel="stylesheet" href="../assets/figures/figures.css" integrity="sha384-jvs8g7qO9FYL69Y88WHIk7hRx+VTmkundWfgR+zEvyzEXzGc4K1GQPmQ/r1qhekD">
+  <link rel="stylesheet" href="../assets/common/page.css" integrity="sha384-hQkmZZMFdG6C5Xtyf/8PqYEk7Gwf29MGrgsrljv93eaDkuInSXQ/Sq2aklY7uUIf">
+  <link rel="stylesheet" href="../assets/book/prose.css" integrity="sha384-NkaDZpBSMsQ/TqYahEDZaorm1kigwOQY7tvGQ/9PSxnBr5g4OCpzFVk7c9m2gme3">
+  <link rel="stylesheet" href="../assets/figures/figures.css" integrity="sha384-Vt6T5RZehAmKB2X+55jtX1vaQdcxvx2HRsFBdp/C07PDcJ+3bafhTVtcGdQbJNZg">
   <link rel="stylesheet" href="../assets/machine/machine.css" integrity="sha384-I8GRU5ZPVbdmP46LJPYPUl8CiqTZMnEkOY14u4D6EUZ233eT0HI1jF/NEY1sTiwy">
-  <link rel="stylesheet" href="../assets/book/book.css" integrity="sha384-/OHFjBhxxPxXUx+yjRV5B63uJnQR/94Y35nC7gbe6LOE8TyGSsM5G3K/asfn7g4y">
+  <link rel="stylesheet" href="../assets/book/book.css" integrity="sha384-rIuPKahhIDLq5mg7YQ3JCy02E+9NmPKf/59E5dEWcPkeerLaRqBoyOQhGSBNwMM6">
   <script type="importmap">{
  "integrity": {
   "../assets/book/chapter.mjs": "sha384-t76Nmb1H4JvzcvC2jkEk3NRYUoWZsxK19+vAypi83eT8rIB7lM+0ReBfLWw0v9b9",
+  "../assets/common/background.mjs": "sha384-dPap/NkLHlng3cumxWbjfICau8M6FUNV5mOxXK1gkP9MrDrPGhJF+5c4F+6DKzDP",
   "../assets/common/dom.mjs": "sha384-EHlUihYb+B6aZk+0CMTZADnruE1o5JePYC8DPUnZts3ALl7UMDFsNbGVwADWn6dN",
   "../assets/common/header.mjs": "sha384-M5B+q0CA+VnYZwCwQQmg2gmgOIXsOVGFU0vIgxdBLY5LESn/cfVzeGw5/e7R/+3y",
   "../assets/common/i18n.mjs": "sha384-1CnS5tm+8pnYnvJ1KKwysJeLKtbgHYMwupdlcUrN8LmSsivDR8A/nOGIDPTSSJDa",
   "../assets/common/markdown.mjs": "sha384-r9SKDH3PH7HgZTS6B1Io3v+wQ8o5BcFkuK4TKFCv1a7pGIBrbHvIokzI97ox2y2d",
   "../assets/common/math.mjs": "sha384-eGkZvrVlpVBo6PExTJjyX95ZPzBGubAgD0jlWkcBrHSIUMaU1RmiDGVizaI0A8Wh",
+  "../assets/common/mycelium.mjs": "sha384-7xvqCOWw7NT5mJb/GnSZrkMvyqugC3JWkWFa+hqGsK0Luh4gKppyFQjCw0N5u3OZ",
   "../assets/common/numbers.mjs": "sha384-/64gzXKNTfJGLgbZ6CEYHxAvMZjLgGuzu4Z11F2auITzcyFXi+Xd6HkpHlADGbyL",
   "../assets/common/offline.mjs": "sha384-2FSn7kQWOO2dgo/LyJ9A96BNdqjwO/uQ1C9Y5Gac1DOUHggVwalQHmQQZAzCya9M",
   "../assets/common/theme-button.mjs": "sha384-0OsJ5kkPmP+0LMUSM84gF9ajMRTSDzi0h4R6TgMiy/txtZwVPSDWzM1cAVS1PngX",
-  "../assets/figures/contagion/balance.mjs": "sha384-sregmBLxHDd/V59H8/OsZToLm7deM9CMgvT13A2sPJGa35Rx8DOw17CuStTF4QIe",
+  "../assets/figures/contagion/balance.mjs": "sha384-6vpQe9i0ToN8E3PBme7z2ZfxAqJ4XyTjqGs037Ud6YG2qaT+EYDjCulRqaOjraPM",
   "../assets/figures/contagion/depots.mjs": "sha384-/H8MLB4aEAu5kMZGS3HRFFaitDzbUPU5pMYMEI1jozE6H3fT2+0vF2USX1Blfc5X",
   "../assets/figures/contagion/descent.mjs": "sha384-P4aZqW01JZpWpFPdxZDBGEhS/VsWfMfJO33mW5MgQnrKeZKRKR4W2zQbH2ygBI1d",
   "../assets/figures/contagion/estimate.mjs": "sha384-JQEi0dm+n03g8phUPLRJkbcAjx14gpBep5RkDajWYSf7uoWhTQCSVeSkUnv4po7V",
-  "../assets/figures/contagion/exhaustion.mjs": "sha384-Ufq3azqzcUPlOFqJ52R1mTnB1wQoYwHIRBQn46HR719elA7ST+OfIAXQLoGpQoyS",
-  "../assets/figures/contagion/incident.mjs": "sha384-VwBm3sSRKJRPNmyYRKW6uExPPuC7sKXwu3P4XnMZFut1dBEcUm/Y5Xht1M33Jn4w",
+  "../assets/figures/contagion/exhaustion.mjs": "sha384-Vvew4L2yueZyPgBJmJYsulHxHzFYq72K4356DwYBeGKZDjj2FVdSFjyiqgF/xHfe",
+  "../assets/figures/contagion/incident.mjs": "sha384-hDoSXEkWS0b1Ei/BqyLE829CaDGgMkiKwr80D4ddKvPtTRCtC9nMgHXecVZtRmir",
   "../assets/figures/contagion/nearness.mjs": "sha384-8MZd9A4af7Acfj23mBVMFNQebuVxtrCshadEv2/J/UUKxughWqOJtay4vGJR+32X",
   "../assets/figures/contagion/pair.mjs": "sha384-lw3k0bE3rvkv58lxtirMy7DxOLzGGTjGlx5QW/eqDd5BZuEhGFCj6Dc5c89Pfxnm",
-  "../assets/figures/contagion/plot.mjs": "sha384-Xy02Lj+kKQxYXv9gl8bnhxXx5fhp0muK3SCwp9u1DLNAT56lYmjZ/yLGOyUCjroj",
   "../assets/figures/contagion/signal.mjs": "sha384-jz/ajc6noyaJghhiCx48DSpt7X75/qF0z5KyNp8qv1nR3k8IhaqboYLeUUDCGUdy",
-  "../assets/figures/contagion/size.mjs": "sha384-Ix35nUscsyyBXaFhK1G23oYLXvSLeAw0daDeiNQ4YPrGOLVf3V0Y4V9RG/oYwafD",
+  "../assets/figures/contagion/size.mjs": "sha384-NDrYPnwfljbdsids7FtPZqwgLL/vhZd3GQcs1VTNbVR1tzAtit5Md91ooHaxOufu",
   "../assets/figures/engine/net.mjs": "sha384-v8H1m+fR/lVTEZZmBpeZ+uuiS1DXSs/Km2F8ms29/rezUmEUDaY+FSnwt3fSQ4qc",
   "../assets/figures/engine/player.mjs": "sha384-ZsdqqE1KcQAlFKYJkbi8Mh/A7J5ZVhLdikkt1ALJaK2abY6VbPl3F2CgZeCLxX1c",
+  "../assets/figures/engine/plot.mjs": "sha384-Djl553gqrpSHyeXM23wAkyvAIGf1L2rJ6WESsFyFL3HaMvA2IQR53ykCoatDbQWW",
   "../assets/figures/engine/scene.mjs": "sha384-WvnNqUmH0fJf0ZNZKT0TO69kSJhifhxuz7qXc9ppgzpaELUqPAo99WkuaBcGoRck",
   "../assets/figures/engine/sheet.mjs": "sha384-TRGzusE+mquMzGdSD/JDUBxjG5gZcx06GTevPDb6jUlfYGu2ezRHrqJ48pnOJp0L",
   "../assets/figures/engine/space.mjs": "sha384-sh21tSEw51FjCV6GjdRiXxin+Q4kY9gs+ieDHH2Rpp7oyXhw0cY517IBaORyXq7G",
-  "../assets/figures/index.mjs": "sha384-b7lv1efU4ocpfKpwInQFMH/uos2wHq7i97HmT3pIu2YLsaWNy8J89VDHr7f+GhYv",
+  "../assets/figures/index.mjs": "sha384-esRcnBTmNTmMPBjocx+YMS3MDE43lccge3qM+R3vwugCZxWiazCcxgff7zxON45O",
+  "../assets/figures/life/places.mjs": "sha384-YfLnpvQQQAuz5+qk4ENe+WR0vwVc6PNTmqnrIFSwEZbGtntZnBjoiW2YTdhPCrx6",
   "../assets/figures/place.mjs": "sha384-Utl06ZHkcNWu1fkJFySA8fblMJ4y688QnU6cN/1tRQ+vvBI+9FuRWcwLp6G23fdD",
   "../assets/figures/section/island.mjs": "sha384-d3qwZ7TM6tWB4iHmH/3bgs7ILx5nP/20FsTHEBvDJ7CoXuqP2d4El5kBwVTmKXmv",
   "../assets/figures/section/land.mjs": "sha384-ppOlI9+kZyxvPGa/Th6FCa13fhrf76RHGILXDkNNPvw/OXTQeGwhZc/tbiUdQmTf",
@@ -62,9 +65,9 @@
   "../assets/machine/columns.mjs": "sha384-HT7SuJuC0dW++qVYBtK5hwzhml2Vx0KnvPVO+95cbI3dG33r2GOzDeQbLngiOBRe",
   "../assets/machine/controls.mjs": "sha384-UNGHh3ibAEuHbPyA7n8lu8DtfV9tKjHTndXCeAtKbrnS56p6dQl3iOnUh8VpFoqL",
   "../assets/machine/curve.mjs": "sha384-SpE09SlEonWAZPqOiIbs+r8Yl62x4TJrZaZr6GFyXTMHAMQXorHp6mMpvKnd/DNf",
-  "../assets/machine/film.mjs": "sha384-0SXkJT0s4rDSCbYSCeBQha3uBDHjkrXwHG/WrWuQ+EduiSTJsL3C7OgpVVgZf530",
-  "../assets/machine/garden.mjs": "sha384-eI8icXc9qq2EkzodWaMJhN8+rFaE94wwHWok/SFylvrClo9EnznuVhDG+QgLS0RF",
-  "../assets/machine/lamps.mjs": "sha384-bzlbiZp/EtUtVo1iClpi6hJQUrDbWIZujXD5LGSI2hGwkCL0X+eqhZa5wYR+MEB5",
+  "../assets/machine/film.mjs": "sha384-Gi8VUVvWfHPQGyEMu5lSGT6+XYw6IaCIBFRXiryDkRZPnW9Vi+rYkz5G3UB/f/Pu",
+  "../assets/machine/garden.mjs": "sha384-i4nMYwriC3uBzja6AUdzpUWtR5Ewv39oj79A3wgD4W4djHucwFuH8QssewPCPsLS",
+  "../assets/machine/lamps.mjs": "sha384-0gegGQxdGsmN3rSksuSLS17JeSzZXY0mspUG++214SVd6qx8MeEBarQQdH5NkUv3",
   "../assets/machine/machine.mjs": "sha384-EMIuyKYO2Sfl1TbF/oCixrEY6vyMPjJn/DrEQ44aH919NG+MxgFpKuMWktGWcwI/",
   "../assets/machine/map.mjs": "sha384-N3h+QZD2SXhwp2Ti7JzfYXe1caaoZm1jrI71CSAvTe08azvnQyMFAkZ1NeRNADpz",
   "../assets/machine/needles.mjs": "sha384-/rYzqyjzZ7kEgdsc6wQPIfY/mRLMjS7uPMSP3XV2YTsMuMp8QTnbKCe76q62XMM8",
@@ -78,7 +81,7 @@
   "../assets/machine/story.mjs": "sha384-qDGuJgio4mq71VIH630Nj+9Bn2qWtVz12EQveZsJnFSi7+KjOHw6XsRvwyWQpLXq",
   "../assets/machine/strip.mjs": "sha384-MxM+tgAe6lzWgZokirJSPNyoVU9a0skBC0PE7tZ/25I1JflA9nMEIlgbQiG2HP6e",
   "../assets/machine/time.mjs": "sha384-t+ZX+suCfpcN7QSGddoc0TZmj9Ziezf1G908QH/RGpAVIDWF25L0QJwY9cvVyJFO",
-  "../assets/machine/worlds.mjs": "sha384-MMrIanWznpjlJGRxeMNy9+g8VcvvGJTmGk38Xzez/LtTpdtyOxPYhIjfwYDPvDUX",
+  "../assets/machine/worlds.mjs": "sha384-r3wbhcMIemGB35BmLyJbwijyYGvyMXjJTQmSAwgGdKOI9/riYqYPsC4VZ3OtldpC",
   "../assets/system/budget.mjs": "sha384-scujvmuIgc+K02oReL3ssFV+JlzAJAOvzNPGrS4M6ztW4VOnDOVnmWBdu7nVtUOk",
   "../assets/system/compile.mjs": "sha384-uXWDB7sYMmq3dQMirvMEL3zcEy8MaVqfQ4dw3LkgQJcP+RdGFCxf2juEiThdch+n",
   "../assets/system/demands.mjs": "sha384-ZuvZ9lEkAhmFZrbnrl/iuS+tzML1yP8SHtdTmjboac3vngCRBq0MigOx7N3NGia0",
@@ -110,7 +113,7 @@
  }
 }</script>
   <script type="module" src="../assets/book/chapter.mjs" integrity="sha384-t76Nmb1H4JvzcvC2jkEk3NRYUoWZsxK19+vAypi83eT8rIB7lM+0ReBfLWw0v9b9"></script>
-  <script defer src="../assets/common/background.js" data-parte="2" integrity="sha384-Aky4Rg0+b9MNiqi0mG3njRohRq60LjcNjrf4Y6u2PuuBOPB+MKWnOADa5b7dm5iX"></script>
+  <script type="module" src="../assets/common/background.mjs" data-part="2" integrity="sha384-dPap/NkLHlng3cumxWbjfICau8M6FUNV5mOxXK1gkP9MrDrPGhJF+5c4F+6DKzDP"></script>
 </head>
 <body>
   <a class="skip" href="#testo">Vai al testo</a>
@@ -518,7 +521,7 @@ show &quot;giorni&quot; lasts(E);"><div class="line whole"><div class="note"><p>
 <h2>Per approfondire</h2>
 <ul><li>M. W. Eichin, J. A. Rochlis, <em>With Microscope and Tweezers: An Analysis of the Internet Virus of November 1988</em>, Proceedings of the 1989 IEEE Symposium on Research in Security and Privacy, pp. 326-343. La cronologia, il controllo saltato una volta su sette e l’origine della cifra di seimila macchine.</li><li>E. H. Spafford, <em>The Internet Worm Program: An Analysis</em>, Purdue Technical Report CSD-TR-823, 1988.</li><li>W. O. Kermack, A. G. McKendrick, <em>A Contribution to the Mathematical Theory of Epidemics</em>, «Proceedings of the Royal Society of London A» 115 (1927), pp. 700-721.</li><li>J. O. Kephart, S. R. White, <em>Directed-Graph Epidemiological Models of Computer Viruses</em>, Proceedings of the 1991 IEEE Computer Society Symposium on Research in Security and Privacy, pp. 343-359. La soglia e la prima proposta del segnale di arresto.</li><li>J. O. Kephart, S. R. White, <em>Measuring and Modeling Computer Virus Prevalence</em>, Proceedings of the 1993 IEEE Computer Society Symposium on Research in Security and Privacy, pp. 2-15.</li><li>S. R. White, J. O. Kephart, D. M. Chess, <em>Computer Viruses: A Global Perspective</em>, Proceedings of the 5th Virus Bulletin International Conference, Boston 1995, pp. 165-181. Le misure citate nella prima sezione e le due simulazioni.</li><li>J. O. Kephart, G. B. Sorkin, D. M. Chess, S. R. White, <em>Fighting Computer Viruses</em>, «Scientific American» 277 (1997), n. 5, pp. 88-93.</li><li>A.-L. Barabási, R. Albert, <em>Emergence of Scaling in Random Networks</em>, «Science» 286 (1999), pp. 509-512.</li><li>R. Pastor-Satorras, A. Vespignani, <em>Epidemic Spreading in Scale-Free Networks</em>, «Physical Review Letters» 86 (2001), pp. 3200-3203.</li><li>A. Isaacs, J. Lindenmann, <em>Virus Interference. I. The Interferon</em>, «Proceedings of the Royal Society of London B» 147 (1957), pp. 258-267.</li><li>T. W. Lyons, C. T. Reinhard, N. J. Planavsky, <em>The Rise of Oxygen in Earth’s Early Ocean and Atmosphere</em>, «Nature» 506 (2014), pp. 307-315.</li></ul>
 </section>
-<p class="onward"><span></span> Capitolo 7 · <a href="../artificiale/">Un’immunità costruita</a></p>
+<p class="onward">Capitolo 7 · <a href="../artificiale/">Un’immunità costruita</a></p>
       </article>
     </div>
   </main>

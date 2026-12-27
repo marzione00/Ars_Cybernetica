@@ -73,7 +73,6 @@ export function worlds(step, work) {
     {
       drawing: drawing(value),
       legend: legend(),
-      curve: { node: null, at: () => {} },
       end: value.end,
       whole: true,
       unit: it`periodi di venticinque milioni di anni`,

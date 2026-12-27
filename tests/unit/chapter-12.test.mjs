@@ -13,11 +13,10 @@ import {
 } from '../../site/assets/figures/daisies/model.mjs';
 import { CASES } from '../../site/assets/figures/daisies/nearby.mjs';
 import { QUICKNESS } from '../../site/assets/figures/daisies/yielding.mjs';
+import { near } from '../support/numbers.mjs';
 import { quoted, rounded } from '../support/quoted.mjs';
 
 const { shown, says } = quoted('12-daisyworld.md');
-const near = (a, b, error, text = '') =>
-  assert.ok(Math.abs(a - b) <= error, `${text} ${a} ≠ ${b} ± ${error}`);
 
 test('la serra sotto tre stelle', () => {
   const at = L => shown('margherite', { L }).map(v => rounded(v, 1));

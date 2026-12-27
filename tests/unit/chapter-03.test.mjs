@@ -9,12 +9,10 @@ import { count } from '../../site/assets/figures/order/rules.mjs';
 import { LEADS, RING } from '../../site/assets/figures/order/states.mjs';
 import { lamps, network } from '../../site/assets/system/lamps.mjs';
 import { generator } from '../../site/assets/system/random.mjs';
+import { middle, near } from '../support/numbers.mjs';
 import { quoted, rounded } from '../support/quoted.mjs';
 
 const { all, means, shown, says } = quoted('03-ordine.md');
-const near = (a, b, error, text = '') =>
-  assert.ok(Math.abs(a - b) <= error, `${text} ${a} ≠ ${b} ± ${error}`);
-const middle = list => list.toSorted((a, b) => a - b)[Math.floor(list.length / 2)];
 const differing = ({ rows, twin }) => {
   const [a, b] = [rows.at(-1), twin.at(-1)];
   return a.filter((v, i) => v !== b[i]).length / a.length;

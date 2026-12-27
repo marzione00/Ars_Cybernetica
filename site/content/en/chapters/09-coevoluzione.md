@@ -349,7 +349,7 @@ Alnus objected that in those conditions each thing would modify the conditions o
 
 ### Exercise: A longer card {#scheda_lunga}
 
-A company uses cards of twenty positions. In a harmful card the damage depends on the positions from the eighth to the eleventh, and the others can be changed. Calculate how many versions of it there are when a memory recognises six equal positions in a row, and how many when it requires ten. Find the threshold with which the card has a single version, and explain why it would not be convenient to adopt it.
+In another archipelago the cards have twenty positions. In a harmful card the damage depends on the positions from the eighth to the eleventh, and the others can be changed. Calculate how many versions of it there are when a memory recognises six equal positions in a row, and how many when it requires ten. Find the threshold with which the card has a single version, and explain why it would not be convenient to adopt it.
 
 ```suggerimento
 Look for the window that contains the greatest number of obligatory positions, and count the free positions in it.

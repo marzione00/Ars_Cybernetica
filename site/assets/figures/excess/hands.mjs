@@ -2,7 +2,7 @@
 // machines in a day. Between the smallest crew that prevents and the smallest that cures the lines meet twice.
 import { it } from '../../common/i18n.mjs';
 import { whole } from '../../common/numbers.mjs';
-import { along, plot } from '../contagion/plot.mjs';
+import { along, plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { mix } from '../engine/space.mjs';
 import { ALL, cleaned, levels, spread } from './model.mjs';

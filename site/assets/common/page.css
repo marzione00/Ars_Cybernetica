@@ -1,0 +1,78 @@
+/* What the pages with a title and a text have in common: the first page, the chapters, the laboratories, the credits. The
+   workshop, which fills the whole window, does without it. */
+.page {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: clamp(24px, 4vw, 44px) clamp(14px, 3vw, 24px) 48px;
+}
+.opening {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: 14px 40px;
+  align-items: end;
+}
+.opening h1 {
+  font-size: clamp(2.5rem, 5.4vw, 4.1rem);
+  line-height: 0.98;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+}
+.opening h1 em {
+  display: block;
+  font-style: normal;
+  color: var(--accent);
+  text-shadow: 0 0 34px var(--glow);
+}
+.ask {
+  margin-top: 14px;
+  padding-left: 14px;
+  border-left: 3px solid var(--second);
+  font-size: 1.2rem;
+  color: var(--ink);
+}
+.opening .tools {
+  margin-top: 20px;
+}
+.lead {
+  color: var(--soft);
+  font-size: 1.1rem;
+}
+/* The background is drawn by background.mjs on wide screens; the veil keeps the text legible. */
+#background,
+#veil {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+}
+#veil {
+  background: linear-gradient(
+    90deg,
+    rgb(9 11 10 / 0) 0,
+    rgb(9 11 10 / 0.78) 22%,
+    rgb(9 11 10 / 0.78) 78%,
+    rgb(9 11 10 / 0) 100%
+  );
+}
+:root[data-theme='chiaro'] #background,
+:root[data-theme='chiaro'] #veil {
+  display: none;
+}
+@media (max-width: 899.98px), print {
+  #background,
+  #veil {
+    display: none;
+  }
+}
+@media (max-width: 760px) {
+  .opening {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lead {
+    font-size: 1rem;
+  }
+}

@@ -1,7 +1,7 @@
 // What a longer trial gives and what it costs: the share of detectors that are not on duty, and the false alarms.
 import { it } from '../../common/i18n.mjs';
 import { number, percent } from '../../common/numbers.mjs';
-import { plot } from '../contagion/plot.mjs';
+import { plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { steady } from './balance.mjs';
 import { TRIALS } from './measured.mjs';

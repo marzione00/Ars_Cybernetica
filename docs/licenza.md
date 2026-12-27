@@ -30,7 +30,7 @@ La stessa sintesi si legge nel sito, alla pagina [Licenza e crediti](https://mar
 - In un testo: «Ars Cybernetica, di Marzio De Corato, <https://marzione00.github.io/Ars_Cybernetica/>, licenza CC BY-NC-SA 4.0».
 - In un programma che riprende un esempio: un commento con «Da Ars Cybernetica, di Marzio De Corato, CC BY-NC-SA 4.0» e l’indicazione delle modifiche.
 
-## Slide e libri
+## Libri e articoli
 
 I libri e gli articoli citati come fonti appartengono ai rispettivi titolari e non sono inclusi nella repository. Le mappe in [`docs/fonti/`](fonti) indicano dove si trova ciascun argomento e lo riassumono con parole proprie.
 

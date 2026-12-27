@@ -3,7 +3,7 @@ import { it } from '../../common/i18n.mjs';
 import { whole } from '../../common/numbers.mjs';
 import { generator } from '../../system/random.mjs';
 import { worlds } from '../../system/worlds.mjs';
-import { plot } from '../contagion/plot.mjs';
+import { plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 
 export const SIXTY = worlds({ n: 60, strength: 0, accidents: 10, pull: 0 }, generator(16));

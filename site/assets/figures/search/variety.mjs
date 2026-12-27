@@ -1,7 +1,7 @@
 // The least number of outcomes that a governor can leave, against the number of its answers.
 import { it } from '../../common/i18n.mjs';
 import { whole } from '../../common/numbers.mjs';
-import { plot } from '../contagion/plot.mjs';
+import { plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 
 export const WEATHERS = 24;

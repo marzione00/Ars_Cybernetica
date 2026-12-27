@@ -1,7 +1,7 @@
 // Three regulators of different origin: alike on ordinary days, unlike when the disturbance leaves the range they know.
 import { it } from '../../common/i18n.mjs';
 import { whole } from '../../common/numbers.mjs';
-import { plot } from '../contagion/plot.mjs';
+import { plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 
 const BY = 0.01;

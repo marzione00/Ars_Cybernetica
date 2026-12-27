@@ -8,13 +8,10 @@ import { wounds } from '../../site/assets/figures/life/wound.mjs';
 import { FORMS, put } from '../../site/assets/system/forms.mjs';
 import { Board } from '../../site/assets/system/life.mjs';
 import { generator } from '../../site/assets/system/random.mjs';
+import { mean, middle, near } from '../support/numbers.mjs';
 import { quoted, rounded } from '../support/quoted.mjs';
 
 const { all, means, says } = quoted('04-vita.md');
-const near = (a, b, error, text = '') =>
-  assert.ok(Math.abs(a - b) <= error, `${text} ${a} ≠ ${b} ± ${error}`);
-const middle = list => list.toSorted((a, b) => a - b)[Math.floor(list.length / 2)];
-const mean = list => list.reduce((a, b) => a + b, 0) / list.length;
 const run = (board, generations) => {
   for (let i = 0; i < generations; i++) board.step();
   return board;

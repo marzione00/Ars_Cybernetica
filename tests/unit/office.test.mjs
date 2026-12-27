@@ -8,9 +8,7 @@ import { generator } from '../../site/assets/system/random.mjs';
 import { run } from '../../site/assets/system/run.mjs';
 import { randomStrings } from '../../site/assets/system/strings.mjs';
 import { measure } from '../support/office.mjs';
-
-const near = (a, b, error, text = '') =>
-  assert.ok(Math.abs(a - b) <= error, `${text} ${a} ≠ ${b} ± ${error}`);
+import { near } from '../support/numbers.mjs';
 
 test('ogni rilevatore passa per la prova, e la memoria nasce da una scoperta', () => {
   for (let seed = 1; seed <= 30; seed++) {

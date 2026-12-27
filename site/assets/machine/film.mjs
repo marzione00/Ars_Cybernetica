@@ -13,14 +13,18 @@ export function lastOf({ program, result }, item, wanted) {
   return result.drawn.findLast(one => wanted(one.value) && order(one.item) <= order(item));
 }
 /**
- * drawing and curve are { node, at(day) }; legend is a node. «whole» is for a course that goes on by whole days, «made»
- * says that the present instruction has made it; «unit» is the name of what passes, when it is not a day.
+ * drawing and curve are { node, at(day) }, legend is a node; a view can do without the last two. «whole» is for a course
+ * that goes on by whole days, «made» says that the present instruction has made it; «unit» is the name of what passes,
+ * when it is not a day.
  */
-export function film({ drawing, legend, curve, end, whole = false, unit = it`giorno`, made }, work) {
+export function film(
+  { drawing, legend = null, curve = null, end, whole = false, unit = it`giorno`, made },
+  work,
+) {
   const show = day => {
     const at = whole ? Math.round(day) : day;
     drawing.at(at);
-    curve.at(at);
+    curve?.at(at);
   };
   const day = slider({
     label: unit,
@@ -40,7 +44,7 @@ export function film({ drawing, legend, curve, end, whole = false, unit = it`gio
     drawing.node,
     legend,
     el('div', { class: 'sliders' }, day),
-    curve.node,
+    curve?.node,
   );
   const update = share => {
     show(share * end);

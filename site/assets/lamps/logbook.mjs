@@ -1,5 +1,6 @@
 // The logbook of the wood: a row for each stroke, a column for each lamp. The lamps that come to rest stand together on
 // the left, so that the still region can be seen.
+import { colours, sharpen } from '../play/canvas.mjs';
 
 const ROWS = 52;
 
@@ -10,20 +11,17 @@ export class Logbook {
   }
   /** order: the lamps from left to right. */
   begin(order, width) {
-    const sharp = Math.min(2, devicePixelRatio || 1);
     this.order = order;
     this.rows = [];
     this.width = width;
     this.cell = width / order.length;
     this.deep = Math.min(7, Math.max(2.6, this.cell));
-    this.canvas.width = Math.round(width * sharp);
-    this.canvas.height = Math.round(this.deep * ROWS * sharp);
-    this.pen.setTransform(sharp, 0, 0, sharp, 0, 0);
+    sharpen(width, this.deep * ROWS, this.canvas);
     this.dress();
   }
   dress() {
-    const style = getComputedStyle(this.canvas);
-    for (const name of ['glow', 'wrong']) this[name] = style.getPropertyValue(`--${name}-of-lamp`).trim();
+    const colour = colours(this.canvas);
+    for (const name of ['glow', 'wrong']) this[name] = colour(`--${name}-of-lamp`);
   }
   add(state, twin) {
     this.rows.push({ state, twin });

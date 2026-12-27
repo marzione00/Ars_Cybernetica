@@ -8,11 +8,10 @@ import { GROUPS, JOINED, STABLE } from '../../site/assets/figures/search/measure
 import { chance } from '../../site/assets/figures/search/stability.mjs';
 import { waiting } from '../../site/assets/figures/search/trials.mjs';
 import { WEATHERS, least } from '../../site/assets/figures/search/variety.mjs';
+import { near } from '../support/numbers.mjs';
 import { quoted, rounded } from '../support/quoted.mjs';
 
 const { all, means, shown, says } = quoted('02-omeostato.md');
-const near = (a, b, error, text = '') =>
-  assert.ok(Math.abs(a - b) <= error, `${text} ${a} ≠ ${b} ± ${error}`);
 
 test('le quattro vasche', () => {
   assert.equal(25 ** 4, 390625);

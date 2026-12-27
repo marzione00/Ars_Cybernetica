@@ -1,6 +1,6 @@
 # Guida di stile
 
-Il libro segue l’impostazione di [Ars Inferendi](https://github.com/marzione00/Ars_Inferendi): capitoli lunghi, un problema storico come punto di partenza, una vicenda che attraversa i capitoli, esperimenti collocati nel punto in cui il ragionamento li richiede. Il [capitolo 5](../site/content/it/chapters/05-proprio.md) è il campione. Il formato dei file è descritto in [Scrivere un capitolo](scrivere-un-capitolo.md).
+Il libro segue l’impostazione di [Ars Inferendi](https://github.com/marzione00/Ars_Inferendi): capitoli lunghi, un problema storico come punto di partenza, una vicenda che attraversa i capitoli, esperimenti collocati nel punto in cui il ragionamento li richiede. Il [capitolo 5](../site/content/it/chapters/05-proprio.md), scritto per primo, ne è un esempio. Il formato dei file è descritto in [Scrivere un capitolo](scrivere-un-capitolo.md).
 
 ## Il lavoro del testo
 
@@ -41,7 +41,7 @@ I nomi sono quelli di piante mediterranee. Alla prima comparsa in un capitolo il
 7. La domanda che apre il capitolo successivo.
 8. Quattro esercizi, due da svolgere a mano e due nell’officina, e le letture.
 
-Un capitolo comprende da 5.000 a 7.000 parole e una decina di figure.
+Un capitolo comprende da 3.500 a 6.000 parole e una decina di figure.
 
 ## Tre livelli di lettura
 
@@ -71,7 +71,7 @@ Dove una fonte usa simboli diversi si adottano quelli di questa tabella e lo si 
 
 ## Il nome
 
-*Ars cybernetica* è l’arte del timoniere: *kybernan* e *gubernare* sono lo stesso verbo, passato dal greco al latino. Il motto, *sine gubernatore*, dichiara che il timoniere manca. Il titolo resta in latino nelle due edizioni. Il libro tratta della regolazione in generale; la sicurezza informatica ne occupa la seconda parte, e il sottotitolo lo precisa.
+*Ars cybernetica* è l’arte del timoniere: *kybernan* e *gubernare* sono lo stesso verbo, passato dal greco al latino. Il motto, *sine gubernatore*, dichiara che il timoniere manca. Il titolo resta in latino nelle due edizioni. Il sottotitolo, *Regolazione, immunità e teoria di Gaia*, nomina le prime tre parti; la sicurezza informatica si trova nella seconda, accanto al sistema immunitario.
 
 ## Le due lingue
 

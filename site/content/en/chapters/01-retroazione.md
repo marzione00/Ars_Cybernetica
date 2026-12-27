@@ -313,7 +313,7 @@ A caution follows for the biosphere. A quantity that returns to its value after 
 
 ## From the island to the Earth {#terra}
 
-In this book every chapter carries to the planet the result that it has just obtained. The reason is a hypothesis of 1972. The chemist James Lovelock maintained that the Earth and its inhabitants form a single system, able to keep conditions suited to life, and gave it the name of Gaia, the Greek goddess of the Earth. The hypothesis has been defended and rejected with equal energy. To judge it one must know what a regulator can do, and this is the purpose of the first nine chapters.
+In this book every chapter carries to the planet the result that it has just obtained. The reason is a hypothesis of 1972. The chemist James Lovelock maintained that the Earth and its inhabitants form a single system, able to keep conditions suited to life, and gave it the name of Gaia, the Greek goddess of the Earth. The hypothesis has been defended and rejected with equal energy. To judge it one must know what a regulator can do, and this is the purpose of the first ten chapters.
 
 ```figura nome=isola_1
 The first loop of the island, the engine, and what answers to it on the Earth.
@@ -327,9 +327,9 @@ The Earth thus has a first wheel. Whether it has a second one too, which sums th
 
 Ilex was satisfied. The speed maintained itself because somebody, in a workshop on the mainland, had calculated the weight of two balls, the speed of a wheel and the position of a stop. He wrote in the logbook that the engine was governed by a design, and that the designer had never set foot on the island.
 
-Alnus did not share his peace of mind. The first greenhouse, called Hedera after the ivy that covered its panes, had four tanks connected by pipes, and each poured water into the others according to its own level. The connections had been fitted in haste, on the night before the opening, by a workman who possessed no plan. Some were probably reversed. In a reversed loop every deviation is added to the one before, and a tank should have overflowed within a few hours.
+Alnus did not share his peace of mind. The first greenhouse, called Hedera after the ivy that covered its panes, had four tanks connected by pipes, and each poured water into the others according to its own level. The connections had been refitted in haste, on the night before Ilex landed, by a workman who possessed no plan. Some were probably reversed. In a reversed loop every deviation is added to the one before, and a tank should have overflowed within a few hours.
 
-Five years had passed, and no tank had overflowed. Alnus had found, under each, a box with twenty-five contacts and a pointer that now and then jumped by itself. Ilex wished to know how an apparatus could correct a fault of which nobody, not even the man who had built it, knew the nature.
+Five days had passed, and no tank had overflowed. Alnus had found, under each, a box with twenty-five contacts and a pointer that now and then jumped by itself. Ilex wished to know how an apparatus could correct a fault of which nobody, not even the man who had built it, knew the nature.
 
 ## Exercises {#esercizi}
 

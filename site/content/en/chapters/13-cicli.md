@@ -1,6 +1,6 @@
 ---
 sottotitolo: Chronicles of Themis · Bryum
-apertura: In Bryum, the third greenhouse, not a flower grew, and the temperature returned to its own value there like a ship to her course. It took days. The mechanic Alnus had never seen so slow a device, nor one that nobody had an interest in building.
+apertura: In Bryum, the third greenhouse, not a flower grew, and the temperature returned to its own value there like the water of a tank to its level. It took days. The mechanic Alnus had never seen so slow a device, nor one that nobody had an interest in building.
 copertina: pietre
 ---
 
@@ -14,13 +14,13 @@ There remained a question that he did not ask. Why should the two quantities eve
 
 ## The carbon cycle {#giro}
 
-The third greenhouse of Themis contained what was needed to study it. The stove poured carbon dioxide into the enclosed air. The dark stones of the ballast were basalt, like that of Ebelmen, finely crushed, and the water that dripped from the panes kept them wet. The white crust was limestone.
+The third greenhouse of Themis contained what was needed to study it. The stove poured carbon dioxide into the enclosed air. The dark stones that had come down from Typhon were basalt, like that of Ebelmen, finely crushed, and the water that dripped from the panes kept them wet. The white crust was limestone.
 
 ```figura nome=giro
 The journey of the carbon on the Earth. A complete cycle lasts hundreds of millions of years.
 ```
 
-On the Earth the cycle comprises the volcanoes, the air, the rocks, the rivers and the bottom of the sea. It is linked with another circulation, much more rapid, in which the plants take carbon dioxide from the air and restore it when they die and decompose. That circulation is enormous and almost balanced. Every year there pass between the air and living beings quantities of carbon hundreds of times greater than those of the volcanoes. For a history of millions of years, however, only what enters and leaves the circuit counts, and what enters passes through the volcanoes, what leaves through the rocks.
+On the Earth the cycle comprises the volcanoes, the air, the rocks, the rivers and the bottom of the sea. It is linked with another circulation, much more rapid, in which the plants take carbon dioxide from the air and restore it when they die and decompose. That circulation is enormous and almost balanced. Every year there pass between the air and living beings quantities of carbon about a thousand times greater than those of the volcanoes. For a history of millions of years, however, only what enters and leaves the circuit counts, and what enters passes through the volcanoes, what leaves through the rocks.
 
 The quantity of carbon contained in the air and in the sea is equal to about four hundred thousand years of emissions of the volcanoes. Chapter 11 had drawn from this a reason for disquiet. A reservoir that is renewed in so short a time can be exhausted in as much.
 

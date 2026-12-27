@@ -6,9 +6,8 @@ import { degree, grid, hubs, onward, rewired, shield, web } from '../../site/ass
 import { carrying, outbreak } from '../../site/assets/system/outbreak.mjs';
 import { generator } from '../../site/assets/system/random.mjs';
 import { run } from '../../site/assets/system/run.mjs';
+import { near } from '../support/numbers.mjs';
 
-const near = (a, b, error, text = '') =>
-  assert.ok(Math.abs(a - b) <= error, `${text} ${a} ≠ ${b} ± ${error}`);
 const pairs = ({ links }) => links.map(([a, b]) => (a < b ? `${a} ${b}` : `${b} ${a}`));
 
 test('le reti hanno i collegamenti dichiarati, senza ripetizioni', () => {

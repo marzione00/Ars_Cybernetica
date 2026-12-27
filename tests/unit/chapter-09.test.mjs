@@ -15,12 +15,10 @@ import { MARKS } from '../../site/assets/figures/chase/windows.mjs';
 import { generator } from '../../site/assets/system/random.mjs';
 import { race } from '../../site/assets/system/race.mjs';
 import { contiguous, matchProbability } from '../../site/assets/system/strings.mjs';
+import { mean, near } from '../support/numbers.mjs';
 import { quoted, rounded } from '../support/quoted.mjs';
 
 const { shown, means, says } = quoted('09-coevoluzione.md');
-const near = (a, b, error, text = '') =>
-  assert.ok(Math.abs(a - b) <= error, `${text} ${a} ≠ ${b} ± ${error}`);
-const mean = list => list.reduce((sum, v) => sum + v, 0) / list.length;
 
 test('la curva dei mammiferi', () => {
   // Newman and Palmer (1999): 1585 genera, with a time constant of 4.41 ± 0.08 million years.

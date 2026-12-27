@@ -69,7 +69,6 @@ export function lamps(step, work) {
     {
       drawing: drawing(value),
       legend: legend(),
-      curve: { node: null, at: () => {} },
       end: value.rows.length - 1,
       whole: true,
       unit: it`rintocco`,

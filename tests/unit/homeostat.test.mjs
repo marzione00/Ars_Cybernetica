@@ -4,9 +4,7 @@ import assert from 'node:assert/strict';
 import { chance, stable, together } from '../../site/assets/figures/search/stability.mjs';
 import { homeostat } from '../../site/assets/system/homeostat.mjs';
 import { generator } from '../../site/assets/system/random.mjs';
-
-const near = (a, b, error, text = '') =>
-  assert.ok(Math.abs(a - b) <= error, `${text} ${a} ≠ ${b} ± ${error}`);
+import { near } from '../support/numbers.mjs';
 
 test('un’unità cambia i collegamenti soltanto oltre il limite, allo scoccare dell’ora', () => {
   for (let seed = 1; seed <= 20; seed++) {

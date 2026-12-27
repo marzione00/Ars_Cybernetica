@@ -1,10 +1,10 @@
 # Configurazione della repository
 
-Queste impostazioni si attivano nell’account GitHub: nessun file della repository può farlo. Nessuna è ancora stata attivata.
+Queste impostazioni si attivano nell’account GitHub: nessun file della repository può farlo. La prima è attiva, e il sito viene pubblicato. Il 27 dicembre 2026 non risultavano regole sul ramo `main` né la segnalazione privata delle vulnerabilità; le altre voci si possono controllare soltanto dall’account.
 
 ## Necessaria
 
-- [ ] **Settings → Pages → Source: GitHub Actions**. Finché manca, il flusso `pubblica.yml` esegue i controlli e salta la pubblicazione.
+- [x] **Settings → Pages → Source: GitHub Actions**. Senza questa impostazione il flusso `pubblica.yml` esegue i controlli e salta la pubblicazione.
 
 ## Raccomandate
 

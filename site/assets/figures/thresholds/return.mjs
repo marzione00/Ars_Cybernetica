@@ -1,7 +1,7 @@
 // The temperature of the planet while the light fades and while it grows again.
 import { it } from '../../common/i18n.mjs';
 import { number, percent, whole } from '../../common/numbers.mjs';
-import { along, plot } from '../contagion/plot.mjs';
+import { along, plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { FOLDS, balances } from './model.mjs';
 

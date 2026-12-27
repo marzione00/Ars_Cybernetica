@@ -1,7 +1,7 @@
 // The two strengths as a plane: under the line the engine comes to rest, above it the oscillations grow.
 import { it } from '../../common/i18n.mjs';
 import { number, whole } from '../../common/numbers.mjs';
-import { plot } from '../contagion/plot.mjs';
+import { plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { mixPoint } from '../engine/space.mjs';
 import { strongest } from './model.mjs';

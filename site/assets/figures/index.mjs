@@ -21,7 +21,7 @@ const FIGURES = {
   // Correcting after the error
   macchina: () => import('./feedback/engine.mjs'),
   sfere: () => import('./feedback/balls.mjs'),
-  vento: () => import('./feedback/headwind.mjs'),
+  vento: () => import('./feedback/wind.mjs'),
   scarto: () => import('./feedback/offset.mjs'),
   ruota: () => import('./feedback/tank.mjs'),
   caccia: () => import('./feedback/hunting.mjs'),
@@ -175,14 +175,14 @@ const FIGURES = {
   memoria_lunga: () => import('./thresholds/warning.mjs'),
   famiglia: () => import('./thresholds/family.mjs'),
   // Regulators compared
-  registro: () => import('./helm/roll.mjs'),
-  tracciati: () => import('./helm/traces.mjs'),
-  fatica: () => import('./helm/effort.mjs'),
-  condizioni: () => import('./helm/conditions.mjs'),
-  griglia: () => import('./helm/lights.mjs'),
-  eta: () => import('./helm/ages.mjs'),
-  partite: () => import('./helm/matches.mjs'),
-  pilota: () => import('./helm/harbour.mjs'),
+  registro: () => import('./comparison/roll.mjs'),
+  tracciati: () => import('./comparison/traces.mjs'),
+  fatica: () => import('./comparison/effort.mjs'),
+  condizioni: () => import('./comparison/conditions.mjs'),
+  griglia: () => import('./comparison/lights.mjs'),
+  eta: () => import('./comparison/ages.mjs'),
+  partite: () => import('./comparison/matches.mjs'),
+  pilota: () => import('./comparison/harbour.mjs'),
 };
 export const NAMES = Object.keys(FIGURES);
 

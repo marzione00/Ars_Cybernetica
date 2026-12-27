@@ -1,5 +1,6 @@
 // The lamps among the trees, drawn on a canvas: globes of sea water, lit or not, and the glances that join them. When a
 // lamp changes, a spark runs towards those that watch it.
+import { colours, sharpen } from '../play/canvas.mjs';
 
 const GOLDEN = Math.PI * (3 - Math.sqrt(5));
 const SQUASH = 0.62; // the ground is seen from the side
@@ -15,10 +16,7 @@ export class Wood {
   fit({ watched }, width) {
     const n = watched.length;
     const height = Math.round(width * (width < 520 ? 0.92 : 0.66));
-    const sharp = Math.min(2, devicePixelRatio || 1);
-    this.canvas.width = Math.round(width * sharp);
-    this.canvas.height = Math.round(height * sharp);
-    this.pen.setTransform(sharp, 0, 0, sharp, 0, 0);
+    sharpen(width, height, this.canvas);
     Object.assign(this, { width, height, n, watched });
     const flat = height / width / SQUASH; // how far the ground reaches in depth, against its width
     this.size = Math.min(17, Math.max(5.5, width / (3.4 * Math.sqrt(n) + 6)));
@@ -34,16 +32,16 @@ export class Wood {
     this.dress();
   }
   dress() {
-    const style = getComputedStyle(this.canvas);
-    const colour = name => style.getPropertyValue(name).trim();
+    const colour = colours(this.canvas);
     for (const name of ['glow', 'glass', 'rim', 'post', 'glance', 'wrong', 'calm', 'mark', 'ink'])
       this[name] = colour(`--${name}-of-lamp`);
   }
   /** The lamp under a point, or null. */
   under(x, y) {
     let [best, least] = [null, Math.max(20, this.size * 1.7)];
-    this.spots.forEach(([a, b], i) => {
-      const far = Math.hypot(a - x, b - this.size * 1.5 - y);
+    this.spots.forEach((_, i) => {
+      const [a, b] = this.globe(i);
+      const far = Math.hypot(a - x, b - y);
       if (far < least) [best, least] = [i, far];
     });
     return best;

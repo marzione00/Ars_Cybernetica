@@ -19,7 +19,7 @@ import { legend, curves } from '../../site/assets/machine/time.mjs';
 import { table } from '../../site/assets/machine/results.mjs';
 import { compile } from '../../site/assets/system/compile.mjs';
 import { run } from '../../site/assets/system/run.mjs';
-import { LABS, NAME, escape, labAddress, labLink, page, place } from './frame.mjs';
+import { LABS, NAME, ROMAN, escape, labAddress, labLink, page, place } from './frame.mjs';
 
 const CONTENT = new URL(`../../site/content/${LANG}/chapters/`, import.meta.url);
 export const manuscript = ({ number, path }) =>
@@ -93,7 +93,6 @@ function outcome(text) {
   }));
   return `${pictureOf(result, system.duration)}${table(rows, both('Valori mostrati', 'Values shown'))}`;
 }
-const PARTS_IN_ROMAN = ['I', 'II', 'III', 'IV'];
 
 /** The blocks of a section as markup, each kind with its own writer; the figures are numbered as they come. */
 function writers(number, lab, where) {
@@ -152,7 +151,7 @@ ${inside.join('\n')}
 }
 const opening = ({ number, part, title }, book, cover, workshop) => `    <header class="opening">
       <div>
-        <p class="eyebrow">${both('Parte', 'Part')} ${PARTS_IN_ROMAN[part]} · ${escape(PARTS[part].name)} / ${both('Capitolo', 'Chapter')} ${number}</p>
+        <p class="eyebrow">${both('Parte', 'Part')} ${ROMAN[part]} · ${escape(PARTS[part].name)} / ${both('Capitolo', 'Chapter')} ${number}</p>
         <h1>${escape(title[0])} <em>${escape(title[1])}</em></h1>
         <p class="ask">${inline(book.sottotitolo)}</p>
         <p class="lead">${inline(book.apertura)}</p>
@@ -182,10 +181,7 @@ ${sections.map(({ id, title }) => `            <a href="#${id}">${inline(title)}
 function onward(chapter, home) {
   const later = CHAPTERS[CHAPTERS.indexOf(chapter) + 1];
   if (!later) return '';
-  const name = escape(titleOf(later));
-  return `<p class="onward"><span>${later.ready ? '' : both('In preparazione', 'In preparation')}</span> ${both('Capitolo', 'Chapter')} ${later.number} · ${
-    later.ready ? `<a href="${home}${later.path}/">${name}</a>` : name
-  }</p>`;
+  return `<p class="onward">${both('Capitolo', 'Chapter')} ${later.number} · <a href="${home}${later.path}/">${escape(titleOf(later))}</a></p>`;
 }
 export async function chapterPage(chapter) {
   const { number, path } = chapter;
@@ -212,7 +208,7 @@ ${onward(chapter, where.home)}
       where,
       title: `${titleOf(chapter)} · ${NAME}`,
       description: chapter.about,
-      styles: ['home/home', 'book/prose', 'figures/figures', 'machine/machine', 'book/book'],
+      styles: ['common/page', 'book/prose', 'figures/figures', 'machine/machine', 'book/book'],
       script: 'book/chapter',
       figures: blocksOf(book, 'figure').map(({ name }) => name),
       part: chapter.part,

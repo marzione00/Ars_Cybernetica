@@ -1,7 +1,7 @@
 // The border between order and disorder: how many lamps are watched, and how often a rule gives the same answer.
 import { it } from '../../common/i18n.mjs';
 import { percent, whole } from '../../common/numbers.mjs';
-import { along, plot } from '../contagion/plot.mjs';
+import { along, plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { mixPoint } from '../engine/space.mjs';
 import { border } from './model.mjs';

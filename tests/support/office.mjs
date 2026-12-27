@@ -2,8 +2,7 @@
 import { MEMORY, TRIAL, inState, service } from '../../site/assets/system/office.mjs';
 import { generator } from '../../site/assets/system/random.mjs';
 import { randomStrings } from '../../site/assets/system/strings.mjs';
-
-const mean = list => list.reduce((sum, value) => sum + value, 0) / (list.length || 1);
+import { mean } from './numbers.mjs';
 
 /**
  * rules and traffic complete the office of the chapter; visits is a list of { count, rate, copies }, strangers chosen at

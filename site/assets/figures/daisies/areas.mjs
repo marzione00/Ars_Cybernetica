@@ -1,7 +1,7 @@
 // The ground that each daisy covers while the star grows brighter.
 import { it } from '../../common/i18n.mjs';
 import { number, percent } from '../../common/numbers.mjs';
-import { plot } from '../contagion/plot.mjs';
+import { plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { sweep } from './model.mjs';
 import { LIGHTS } from './star.mjs';

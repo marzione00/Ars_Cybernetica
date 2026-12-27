@@ -7,10 +7,8 @@ import { race } from '../../site/assets/system/race.mjs';
 import { generator } from '../../site/assets/system/random.mjs';
 import { contiguous } from '../../site/assets/system/strings.mjs';
 import { mostVersions, versions } from '../../site/assets/system/versions.mjs';
+import { mean, near } from '../support/numbers.mjs';
 
-const near = (a, b, error, text = '') =>
-  assert.ok(Math.abs(a - b) <= error, `${text} ${a} ≠ ${b} ± ${error}`);
-const mean = list => list.reduce((sum, v) => sum + v, 0) / list.length;
 const pair = (K, C, generations, seed) => race({ N: 24, links: [K, K], C }, generations, generator(seed));
 const many = (times, make) => Array.from({ length: times }, (_, i) => make(i + 1));
 

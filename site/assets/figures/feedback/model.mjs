@@ -16,7 +16,7 @@ export const strongest = K => ((WHEEL + VALVE) * (1 + POWER * K)) / (WHEEL * VAL
  * The course of the speed when the wind rises and falls. K is the strength of the first wheel, q that of the second;
  * «most» is as far as the valve opens, and «careful» stops the second wheel while the valve is at its end.
  */
-export function voyage(
+export function course(
   { K = 0, q = 0, wind = WIND, from = 10, to = Infinity, most = 1000, careful = false },
   time,
 ) {

@@ -1,12 +1,12 @@
 // The laboratory of the game of life: the board, its commands, the rule, the forms to lay down, who lives there.
-import { $, button, el, still } from '../common/dom.mjs';
+import { button, el, still } from '../common/dom.mjs';
 import { it } from '../common/i18n.mjs';
-import { header } from '../common/header.mjs';
 import { percent, whole } from '../common/numbers.mjs';
-import { offline } from '../common/offline.mjs';
 import { Patch } from '../figures/life/patch.mjs';
 import { Sheet } from '../figures/engine/sheet.mjs';
 import { slider } from '../machine/controls.mjs';
+import { pointed } from '../play/canvas.mjs';
+import { attend, film, heads, lay, menu } from '../play/page.mjs';
 import { FORMS, placed, put } from '../system/forms.mjs';
 import { Board, LATTICES, Past } from '../system/life.mjs';
 import { generator } from '../system/random.mjs';
@@ -89,11 +89,10 @@ function rested() {
   count();
 }
 /** One frame: a new generation when its time has come, and the columns that rise and sink meanwhile. */
-function turn(now) {
+const animate = film(now => {
   if (!state.playing && now - state.last > PASSAGE * 1.2) {
     tiles.draw();
-    state.waiting = false;
-    return;
+    return false;
   }
   const lasts = 1000 / state.speed;
   if (state.playing && now - state.last >= lasts) {
@@ -102,13 +101,8 @@ function turn(now) {
   }
   const passage = Math.min(PASSAGE, lasts * 0.8);
   tiles.draw(still() ? 1 : Math.min(1, Math.max(0, (performance.now() - state.last) / passage)));
-  requestAnimationFrame(turn);
-}
-function animate() {
-  if (state.waiting) return;
-  state.waiting = true;
-  requestAnimationFrame(turn);
-}
+  return true;
+});
 function start() {
   if (!state.board.living) sow();
   state.playing = true;
@@ -159,7 +153,7 @@ function strike() {
   state.board.strike(BLOW, generator(state.seed));
   touched(it`Due posti su cento sono stati invertiti.`);
 }
-function lay(name) {
+function show(name) {
   const { lattice, board } = state;
   const { rule } = FORMS[lattice][name];
   setRule(rule ?? LATTICES[lattice].rule);
@@ -172,14 +166,15 @@ function lay(name) {
 }
 
 // ---- The board and its rule
+/** The width that the frame leaves to the board. */
+const room = () => Math.max(260, frame.clientWidth - 20);
 /** Makes a board as large as the frame allows. */
 function build() {
   const { lattice, size } = state;
-  const width = Math.max(260, frame.clientWidth - 20);
+  const width = room();
   const wide = Math.round(WIDTHS[size] * Math.max(1, Math.min(1.8, width / 420)));
   const high = Math.round((wide * (width < 560 ? 1.15 : 0.74)) / 2) * 2;
   state.board = new Board(lattice, wide, high);
-  state.width = width;
   tiles.cursor = null;
   tiles.fit(state.board, width);
 }
@@ -220,14 +215,10 @@ function mark(place, alive) {
   state.board.set(place, alive);
   touched();
 }
-const pointed = ({ clientX, clientY }) => {
-  const box = canvas.getBoundingClientRect();
-  const scale = state.width / box.width;
-  return tiles.under((clientX - box.left) * scale, (clientY - box.top) * scale);
-};
+const under = event => tiles.under(...pointed(tiles, event));
 canvas.addEventListener('pointerdown', event => {
   if (event.button) return;
-  const place = pointed(event);
+  const place = under(event);
   if (place === null) return;
   // A finger that slides scrolls the page, unless the reader has asked to draw with it.
   if (event.pointerType !== 'touch' || state.drawing) {
@@ -237,10 +228,10 @@ canvas.addEventListener('pointerdown', event => {
   } else state.tapped = place;
 });
 canvas.addEventListener('pointermove', event => {
-  if (state.stroke !== undefined) mark(pointed(event), state.stroke);
+  if (state.stroke !== undefined) mark(under(event), state.stroke);
 });
 canvas.addEventListener('pointerup', event => {
-  if (state.tapped !== undefined && pointed(event) === state.tapped)
+  if (state.tapped !== undefined && under(event) === state.tapped)
     mark(state.tapped, !state.board.cells[state.tapped]);
   state.stroke = state.tapped = undefined;
 });
@@ -268,19 +259,17 @@ canvas.addEventListener('blur', () => {
 });
 
 // ---- The page
-/** A menu: options as [value, text]. */
-function menu(label, name, options, changed) {
-  const field = el(
-    'select',
-    {},
-    options.map(([value, text]) => el('option', { value, selected: state[name] === value }, text)),
+/** A menu for a part of the state on which the whole board depends. */
+const choice = (label, name, options) =>
+  menu(
+    label,
+    options,
+    value => {
+      state[name] = value;
+      renew();
+    },
+    state[name],
   );
-  field.addEventListener('change', () => {
-    state[name] = field.value;
-    changed();
-  });
-  return el('label', { class: 'menu' }, el('span', {}, label), field);
-}
 /** The picture of a form, drawn as in the figures of the chapter. */
 function picture(lattice, name) {
   const points = placed(lattice, name);
@@ -311,7 +300,7 @@ function gallery() {
         {},
         el(
           'button',
-          { type: 'button', onclick: () => lay(name) },
+          { type: 'button', onclick: () => show(name) },
           el('span', { class: 'picture' }, picture(lattice, name)),
           el('strong', {}, NAMES[lattice][name]),
           el('span', { class: 'about' }, about),
@@ -335,38 +324,27 @@ const drawn = button(
   },
   { 'aria-pressed': 'false', class: 'finger' },
 );
-header();
-offline();
-$('life').replaceChildren(
+lay(
+  'life',
   el(
     'div',
     { class: 'tools' },
-    menu(
-      it`Posti`,
-      'lattice',
-      [
-        ['hexagon', it`esagoni`],
-        ['square', it`quadrati`],
-      ],
-      renew,
-    ),
-    menu(
-      it`Grandezza`,
-      'size',
-      [
-        ['large', it`grandi`],
-        ['medium', it`medi`],
-        ['small', it`piccoli`],
-      ],
-      renew,
-    ),
+    choice(it`Posti`, 'lattice', [
+      ['hexagon', it`esagoni`],
+      ['square', it`quadrati`],
+    ]),
+    choice(it`Grandezza`, 'size', [
+      ['large', it`grandi`],
+      ['medium', it`medi`],
+      ['small', it`piccoli`],
+    ]),
   ),
   el(
     'div',
-    { class: 'table-of-life' },
+    { class: 'desk' },
     el(
       'div',
-      { class: 'left-side' },
+      {},
       frame,
       el(
         'div',
@@ -388,15 +366,7 @@ $('life').replaceChildren(
           'table',
           {},
           el('caption', {}, it`Chi abita il reticolo`),
-          el(
-            'thead',
-            {},
-            el(
-              'tr',
-              {},
-              [it`figura`, it`quante`, it`quota`].map(text => el('th', { scope: 'col' }, text)),
-            ),
-          ),
+          heads([it`figura`, it`quante`, it`quota`]),
           people,
         ),
       ),
@@ -433,11 +403,12 @@ $('life').replaceChildren(
   el('section', {}, el('h2', {}, it`Figure da posare`), cards),
 );
 renew();
-new MutationObserver(() => {
-  tiles.dress();
-  animate();
-}).observe(document.documentElement, { attributeFilter: ['data-theme'] });
-addEventListener('resize', () => {
-  if (Math.abs(frame.clientWidth - 20 - state.width) > 60) renew();
+attend({
+  dress: () => {
+    tiles.dress();
+    animate();
+  },
+  room,
+  renew,
 });
 document.documentElement.dataset.ready = 'true';

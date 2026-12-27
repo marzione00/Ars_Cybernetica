@@ -17,11 +17,10 @@ import { FOLLOWED } from '../../site/assets/figures/thresholds/tuned.mjs';
 import { ground } from '../../site/assets/figures/thresholds/valley.mjs';
 import { memory } from '../../site/assets/figures/thresholds/warning.mjs';
 import { generator } from '../../site/assets/system/random.mjs';
+import { near } from '../support/numbers.mjs';
 import { quoted, rounded } from '../support/quoted.mjs';
 
 const { frames, shown, says } = quoted('14-instabilita.md');
-const near = (a, b, error, text = '') =>
-  assert.ok(Math.abs(a - b) <= error, `${text} ${a} ≠ ${b} ± ${error}`);
 
 test('i tre equilibri', () => {
   assert.deepEqual(

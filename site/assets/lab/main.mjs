@@ -15,9 +15,8 @@ import { shelf } from './shelf.mjs';
 const PANELS = ['examples', 'exercises', 'guide'];
 const query = new URLSearchParams(location.search);
 const asked = (italian, english) => query.get(italian) ?? query.get(english);
-const ready = CHAPTERS.filter(one => one.ready);
-const numbered = number => ready.find(one => one.number === Number(number));
-let chapter = numbered(asked('capitolo', 'chapter')) ?? ready[0];
+const numbered = number => CHAPTERS.find(one => one.number === Number(number));
+let chapter = numbered(asked('capitolo', 'chapter')) ?? CHAPTERS[0];
 
 const machine = new Machine({ line: line => editor.show(line) });
 const editor = new Editor($('editor-host'), { change: edited, run });

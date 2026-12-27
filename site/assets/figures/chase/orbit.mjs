@@ -1,7 +1,7 @@
 // The chase between the offices and the cards: the two shares go round, and their mean is the centre.
 import { it } from '../../common/i18n.mjs';
 import { percent } from '../../common/numbers.mjs';
-import { plot } from '../contagion/plot.mjs';
+import { plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { chase, passing, turn } from './model.mjs';
 

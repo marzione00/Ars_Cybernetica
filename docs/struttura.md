@@ -7,7 +7,7 @@ CITATION.cff            dati per la citazione
 .github/                controlli automatici, pubblicazione, segnalazioni di sicurezza
 site/                   il sito: tutto ciò che viene pubblicato, e soltanto questo
 docs/                   documentazione
-tests/                  prove automatiche
+tests/                  prove automatiche: unit/, browser/, e support/, ciò che più prove usano
 tools/                  comandi per costruire, controllare e aggiornare
 package.json, *.toml    strumenti di chi modifica il codice: il sito non ne dipende
 ```
@@ -32,17 +32,18 @@ Ogni cartella di `site/assets/` conosce soltanto quelle che la precedono in ques
 
 | Cartella | Contenuto |
 |---|---|
-| `common/` | lingue, elementi della pagina, numeri, Markdown e formule, uso senza rete, regola sulle pagine che possono mostrare l’officina, tema, intestazione con i menu dei capitoli e dei laboratori |
+| `common/` | lingue, elementi della pagina, numeri, Markdown e formule, uso senza rete, regola sulle pagine che possono mostrare l’officina, tema, intestazione con i menu dei capitoli e dei laboratori; gli stili di ogni pagina, in `theme.css`, e quelli delle pagine con un titolo e un testo, in `page.css` |
 | `system/` | il linguaggio e i calcoli: `words`, `expressions`, `compile`, `functions` (con `string-functions`, `network-functions`, `office-functions`, `race-functions`, `search-functions`, `lamp-functions`, `life-functions` e `world-functions`), `strings`, `network`, `outbreak`, `office`, `race`, `versions`, `homeostat`, `lamps`, `life`, `forms`, `worlds`, `values`, `demands`, `random`, `budget`, `run`, `loop` |
-| `figures/` | le figure; `engine/` contiene la scena isometrica, il foglio piano e la cornice con i comandi |
+| `figures/` | le figure, una cartella per capitolo; `engine/` contiene ciò che hanno in comune: la scena isometrica, il foglio piano, gli assi, la cornice con i comandi |
 | `machine/` | un programma al lavoro: cursori, passi, viste, valori. È lo stesso componente nei capitoli e nell’officina |
 | `book/` | elenco dei capitoli, lettura dei manoscritti, pagina di un capitolo, commenti, verifica degli esercizi |
 | `lab/` | l’officina: scelta del capitolo, editor, esempi, esercizi, guida, condivisione |
+| `play/` | ciò che i laboratori hanno in comune: come si apre una pagina, i menu, le tavole, il movimento, la misura e i colori delle tele |
 | `life/` | «Il gioco della vita»: `tiles`, il selciato disegnato su una tela; `census`, chi vi abita; `record`, la curva; `words`, i nomi delle figure e la galleria |
 | `lamps/` | «Le lampade di Kauffman»: `net`, dove conduce una rete; `wood`, `logbook` e `basins`, i tre disegni; `rule`, la regola di una lampada; `crowd`, le molte reti |
 | `planet/` | «Costruisci un pianeta»: il modello, il globo, i comandi, le frasi che concludono una storia |
 | `game/` | «Coabitanti»: `rules`, le regole; `rivals`, chi gioca da sé; `trials`, le partite senza lettore; `board` e `air`, i disegni |
-| `home/` | pagina di ingresso, con lo spaccato dell’isola |
+| `home/` | pagina di ingresso, con lo spaccato dell’isola, e lo stile dei crediti |
 
 ## Come nasce la pagina di un capitolo
 

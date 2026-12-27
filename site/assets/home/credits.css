@@ -1,0 +1,79 @@
+/* The page of the licence and of the credits. */
+.credits {
+  max-width: 900px;
+}
+.credits h1 {
+  font-size: clamp(2rem, 5vw, 2.9rem);
+}
+.credits h2 {
+  scroll-margin-top: 16px;
+  margin: 34px 0 8px;
+  font-size: 1.45rem;
+}
+.credits p,
+.credits li {
+  max-width: 74ch;
+}
+.credits p + p,
+.credits ul,
+.credits ul + p,
+.credits .wide + p {
+  margin-top: 12px;
+}
+.credits ul {
+  padding-left: 1.3em;
+}
+.credits li + li {
+  margin-top: 6px;
+}
+.credits li::marker {
+  color: var(--accent);
+}
+.credits .licence {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border: 1px solid var(--accent);
+  background:
+    linear-gradient(135deg, var(--accent) 8px, transparent 8px) 0 0 / 16px 16px no-repeat,
+    var(--raised);
+}
+.licence strong {
+  font: 600 1.25rem var(--title);
+  color: var(--bright);
+}
+.credits .wide {
+  overflow-x: auto;
+  margin-top: 12px;
+}
+.credits table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 520px;
+  font-size: 0.96rem;
+}
+.credits th,
+.credits td {
+  text-align: left;
+  vertical-align: top;
+  padding: 9px 16px 9px 0;
+  border-bottom: 1px solid var(--line);
+}
+.credits thead th {
+  color: var(--accent);
+  font-weight: 600;
+}
+.credits tbody th {
+  color: var(--bright);
+  font-weight: 600;
+}
+.credits .contents {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin-top: 18px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--line);
+}
+.credits .contents a {
+  padding: 4px 0;
+}

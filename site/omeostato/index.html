@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-fhpU1RQsi8jN1hznsQ5PTXTpaLB2ZhY06zyBwvMo6lE='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-7q5mxra8kDbicp0v0bV8u9VFgl1RWkwXPH8kJ7Ojhqo='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="author" content="Marzio De Corato">
@@ -19,44 +19,47 @@
   <script src="../assets/common/guard.js" integrity="sha384-6QuerTVsMJKXvNb6e+3UdRvF0+sxmsR5MUZ0dir5NWIRSVXd/u8xlvcEl/WrARDh"></script>
   <script src="../assets/common/theme.js" integrity="sha384-1nfH/WyuoRvaSjlDT1fGQgypmnRkNr7MwjqCb/nhmkMZWTzXLtPQAvfLN6Jr3dBW"></script>
   <link rel="stylesheet" href="../assets/common/fonts.css" integrity="sha384-lpte+PTY+Nt5Yv5vy5i+mTWIO5snPvXskX5ytbNUFxwbEVGTUvB8DbX6SncJs/L4">
-  <link rel="stylesheet" href="../assets/common/theme.css" integrity="sha384-WtPhbcqUaU/lu89uhE/PQNi6rMFxSdFcBqvbrplWeyzgdQDRqdxQRuBzFaQZS0jw">
+  <link rel="stylesheet" href="../assets/common/theme.css" integrity="sha384-QLmi460ZofPxg65exnrMLpJFRTKLkVEjkOB8aByQ3LNbIstoLCOD6sFJXYnA/z/m">
   <link rel="stylesheet" href="../assets/common/signature.css" integrity="sha384-eVQW0a0PpURYClAVqfo2vnTJ4Rohkxx1jbZPCjYKDqIjv5nzrV06/ueYa268gQHT">
-  <link rel="stylesheet" href="../assets/home/home.css" integrity="sha384-7iUVALEo9a5ftD4iuBV2ZA41Jtchq7uoZ+KxQZ7iCZwttLx4Kcjwnj8WO8hdzoGs">
-  <link rel="stylesheet" href="../assets/book/prose.css" integrity="sha384-SVpU32jbzAxZ/Gtt8R/cmvIxtofLpNrXbe6Hl0vJAYOMlyHnVjJu7mM0DWnRPoTn">
-  <link rel="stylesheet" href="../assets/figures/figures.css" integrity="sha384-jvs8g7qO9FYL69Y88WHIk7hRx+VTmkundWfgR+zEvyzEXzGc4K1GQPmQ/r1qhekD">
+  <link rel="stylesheet" href="../assets/common/page.css" integrity="sha384-hQkmZZMFdG6C5Xtyf/8PqYEk7Gwf29MGrgsrljv93eaDkuInSXQ/Sq2aklY7uUIf">
+  <link rel="stylesheet" href="../assets/book/prose.css" integrity="sha384-NkaDZpBSMsQ/TqYahEDZaorm1kigwOQY7tvGQ/9PSxnBr5g4OCpzFVk7c9m2gme3">
+  <link rel="stylesheet" href="../assets/figures/figures.css" integrity="sha384-Vt6T5RZehAmKB2X+55jtX1vaQdcxvx2HRsFBdp/C07PDcJ+3bafhTVtcGdQbJNZg">
   <link rel="stylesheet" href="../assets/machine/machine.css" integrity="sha384-I8GRU5ZPVbdmP46LJPYPUl8CiqTZMnEkOY14u4D6EUZ233eT0HI1jF/NEY1sTiwy">
-  <link rel="stylesheet" href="../assets/book/book.css" integrity="sha384-/OHFjBhxxPxXUx+yjRV5B63uJnQR/94Y35nC7gbe6LOE8TyGSsM5G3K/asfn7g4y">
+  <link rel="stylesheet" href="../assets/book/book.css" integrity="sha384-rIuPKahhIDLq5mg7YQ3JCy02E+9NmPKf/59E5dEWcPkeerLaRqBoyOQhGSBNwMM6">
   <script type="importmap">{
  "integrity": {
   "../assets/book/chapter.mjs": "sha384-t76Nmb1H4JvzcvC2jkEk3NRYUoWZsxK19+vAypi83eT8rIB7lM+0ReBfLWw0v9b9",
+  "../assets/common/background.mjs": "sha384-dPap/NkLHlng3cumxWbjfICau8M6FUNV5mOxXK1gkP9MrDrPGhJF+5c4F+6DKzDP",
   "../assets/common/dom.mjs": "sha384-EHlUihYb+B6aZk+0CMTZADnruE1o5JePYC8DPUnZts3ALl7UMDFsNbGVwADWn6dN",
   "../assets/common/header.mjs": "sha384-M5B+q0CA+VnYZwCwQQmg2gmgOIXsOVGFU0vIgxdBLY5LESn/cfVzeGw5/e7R/+3y",
   "../assets/common/i18n.mjs": "sha384-1CnS5tm+8pnYnvJ1KKwysJeLKtbgHYMwupdlcUrN8LmSsivDR8A/nOGIDPTSSJDa",
   "../assets/common/markdown.mjs": "sha384-r9SKDH3PH7HgZTS6B1Io3v+wQ8o5BcFkuK4TKFCv1a7pGIBrbHvIokzI97ox2y2d",
   "../assets/common/math.mjs": "sha384-eGkZvrVlpVBo6PExTJjyX95ZPzBGubAgD0jlWkcBrHSIUMaU1RmiDGVizaI0A8Wh",
+  "../assets/common/mycelium.mjs": "sha384-7xvqCOWw7NT5mJb/GnSZrkMvyqugC3JWkWFa+hqGsK0Luh4gKppyFQjCw0N5u3OZ",
   "../assets/common/numbers.mjs": "sha384-/64gzXKNTfJGLgbZ6CEYHxAvMZjLgGuzu4Z11F2auITzcyFXi+Xd6HkpHlADGbyL",
   "../assets/common/offline.mjs": "sha384-2FSn7kQWOO2dgo/LyJ9A96BNdqjwO/uQ1C9Y5Gac1DOUHggVwalQHmQQZAzCya9M",
   "../assets/common/theme-button.mjs": "sha384-0OsJ5kkPmP+0LMUSM84gF9ajMRTSDzi0h4R6TgMiy/txtZwVPSDWzM1cAVS1PngX",
-  "../assets/figures/contagion/plot.mjs": "sha384-Xy02Lj+kKQxYXv9gl8bnhxXx5fhp0muK3SCwp9u1DLNAT56lYmjZ/yLGOyUCjroj",
   "../assets/figures/engine/net.mjs": "sha384-v8H1m+fR/lVTEZZmBpeZ+uuiS1DXSs/Km2F8ms29/rezUmEUDaY+FSnwt3fSQ4qc",
   "../assets/figures/engine/player.mjs": "sha384-ZsdqqE1KcQAlFKYJkbi8Mh/A7J5ZVhLdikkt1ALJaK2abY6VbPl3F2CgZeCLxX1c",
+  "../assets/figures/engine/plot.mjs": "sha384-Djl553gqrpSHyeXM23wAkyvAIGf1L2rJ6WESsFyFL3HaMvA2IQR53ykCoatDbQWW",
   "../assets/figures/engine/scene.mjs": "sha384-WvnNqUmH0fJf0ZNZKT0TO69kSJhifhxuz7qXc9ppgzpaELUqPAo99WkuaBcGoRck",
   "../assets/figures/engine/sheet.mjs": "sha384-TRGzusE+mquMzGdSD/JDUBxjG5gZcx06GTevPDb6jUlfYGu2ezRHrqJ48pnOJp0L",
   "../assets/figures/engine/space.mjs": "sha384-sh21tSEw51FjCV6GjdRiXxin+Q4kY9gs+ieDHH2Rpp7oyXhw0cY517IBaORyXq7G",
-  "../assets/figures/index.mjs": "sha384-b7lv1efU4ocpfKpwInQFMH/uos2wHq7i97HmT3pIu2YLsaWNy8J89VDHr7f+GhYv",
+  "../assets/figures/index.mjs": "sha384-esRcnBTmNTmMPBjocx+YMS3MDE43lccge3qM+R3vwugCZxWiazCcxgff7zxON45O",
+  "../assets/figures/life/places.mjs": "sha384-YfLnpvQQQAuz5+qk4ENe+WR0vwVc6PNTmqnrIFSwEZbGtntZnBjoiW2YTdhPCrx6",
   "../assets/figures/place.mjs": "sha384-Utl06ZHkcNWu1fkJFySA8fblMJ4y688QnU6cN/1tRQ+vvBI+9FuRWcwLp6G23fdD",
   "../assets/figures/search/apart.mjs": "sha384-HUaSc4kyspK98AvSn/ivId94EooZ+lw/Ryw0+E6XAS0gRY+SeQaTg0y8pMmo4n/p",
-  "../assets/figures/search/course.mjs": "sha384-cGbrZ442s4J2JRuC4g4BO+2K3Qt5gcu2+n8i+kcnbehujZJBoCNrFuEmhhS2znz2",
+  "../assets/figures/search/course.mjs": "sha384-STC4ZBPe636dHXQUogwNOD2XWuXfL0HZDu92KVWcwI/MInlIvy9uvjRINTaze47j",
   "../assets/figures/search/game.mjs": "sha384-3hlvQP/e1rkyx5nvWoV56C1CRjLQbMS+CN/Dfu/+/HoH/1Ej8BATk49pChX5NYpq",
-  "../assets/figures/search/joined.mjs": "sha384-+NW/0L9RUwWhdQJBa0WUUbx9C5NPNv3Oz3ZFxNjzPvNkV+/nv/NT2y+PpEYw9XO3",
+  "../assets/figures/search/joined.mjs": "sha384-acG6DFUnb1HEnLpvSJ864iEToyOs/UJlI/rrBOsDpei6vBKVw2NeMrrjVFpQ+ccm",
   "../assets/figures/search/jumps.mjs": "sha384-FywEth7lZUC8hsEPADEIyMpe/rKEQt+Qh4qgrHkVEyp9leuA4UEFPNZzK21EdENV",
   "../assets/figures/search/loops.mjs": "sha384-ZfuJfq7zoCg9rjgGL7SJFk6G07DpP+itXUtzQu79FiorrRCFEQdxvyKnr+V4a7H9",
   "../assets/figures/search/measured.mjs": "sha384-j8xTJyTDSfoGmCjEEIylmWAhfJ0qI5jNIntBdyiPn2TPaYV4AXD7CfGgAcIDISNK",
-  "../assets/figures/search/number.mjs": "sha384-lqSGlIR7HAq4/+DgVMJVkFkDFq3zU0USfpT4XHw4ByEUYTc3zBk3YQ8MJ4drMS5Q",
+  "../assets/figures/search/number.mjs": "sha384-U4gu0pFG5x7kSAocB59GYqOmPu1pTj9Whpo1bPCo3g/jnQq5WZwgLJKuVpRTeY8n",
   "../assets/figures/search/stability.mjs": "sha384-oYrGow/YAf6inS1HYNIMQVgYBh3kuQrCdMjiKDjnPEHe+JTqx1tIB/jnMuJX8DFR",
-  "../assets/figures/search/trials.mjs": "sha384-Qc1l6q1w0hEUFou0Sxc9pZktY6NVk5pH5SkMXp+Nd1i8GtiKP8rEJ7kURyJ/7aCP",
+  "../assets/figures/search/trials.mjs": "sha384-JYLSwUHPf+CzDrQXDhREKQjs9dqWcHxDQa2MY5F6CICua8mAfP0Fb+8zsRs01fYW",
   "../assets/figures/search/turned.mjs": "sha384-x/EKfRR5w50qjRCisxGPqAjVnZ0KAVOKcPF8lsoKeQswkxMaICv+86iPLUPZnRNw",
-  "../assets/figures/search/variety.mjs": "sha384-c2nyyRCwsmD7InYI+QTc3XR9swLPdDmFqeiv9F5f1GPQWiY2cRGFt1lCDxbKVqgZ",
+  "../assets/figures/search/variety.mjs": "sha384-mo5mCoz6jlRKz4OvxMvVwlHY1a/apmO0deTxSLXWfXc/jC4u4vX2ISoV/Ul2+q8S",
   "../assets/figures/section/island.mjs": "sha384-d3qwZ7TM6tWB4iHmH/3bgs7ILx5nP/20FsTHEBvDJ7CoXuqP2d4El5kBwVTmKXmv",
   "../assets/figures/section/land.mjs": "sha384-ppOlI9+kZyxvPGa/Th6FCa13fhrf76RHGILXDkNNPvw/OXTQeGwhZc/tbiUdQmTf",
   "../assets/figures/section/loops.mjs": "sha384-ptMq9uORT1j+juo//gqI+Jx2dQORN7L1F/VRxbxxPTADtvocw60QBriU4+OROGIR",
@@ -64,9 +67,9 @@
   "../assets/machine/columns.mjs": "sha384-HT7SuJuC0dW++qVYBtK5hwzhml2Vx0KnvPVO+95cbI3dG33r2GOzDeQbLngiOBRe",
   "../assets/machine/controls.mjs": "sha384-UNGHh3ibAEuHbPyA7n8lu8DtfV9tKjHTndXCeAtKbrnS56p6dQl3iOnUh8VpFoqL",
   "../assets/machine/curve.mjs": "sha384-SpE09SlEonWAZPqOiIbs+r8Yl62x4TJrZaZr6GFyXTMHAMQXorHp6mMpvKnd/DNf",
-  "../assets/machine/film.mjs": "sha384-0SXkJT0s4rDSCbYSCeBQha3uBDHjkrXwHG/WrWuQ+EduiSTJsL3C7OgpVVgZf530",
-  "../assets/machine/garden.mjs": "sha384-eI8icXc9qq2EkzodWaMJhN8+rFaE94wwHWok/SFylvrClo9EnznuVhDG+QgLS0RF",
-  "../assets/machine/lamps.mjs": "sha384-bzlbiZp/EtUtVo1iClpi6hJQUrDbWIZujXD5LGSI2hGwkCL0X+eqhZa5wYR+MEB5",
+  "../assets/machine/film.mjs": "sha384-Gi8VUVvWfHPQGyEMu5lSGT6+XYw6IaCIBFRXiryDkRZPnW9Vi+rYkz5G3UB/f/Pu",
+  "../assets/machine/garden.mjs": "sha384-i4nMYwriC3uBzja6AUdzpUWtR5Ewv39oj79A3wgD4W4djHucwFuH8QssewPCPsLS",
+  "../assets/machine/lamps.mjs": "sha384-0gegGQxdGsmN3rSksuSLS17JeSzZXY0mspUG++214SVd6qx8MeEBarQQdH5NkUv3",
   "../assets/machine/machine.mjs": "sha384-EMIuyKYO2Sfl1TbF/oCixrEY6vyMPjJn/DrEQ44aH919NG+MxgFpKuMWktGWcwI/",
   "../assets/machine/map.mjs": "sha384-N3h+QZD2SXhwp2Ti7JzfYXe1caaoZm1jrI71CSAvTe08azvnQyMFAkZ1NeRNADpz",
   "../assets/machine/needles.mjs": "sha384-/rYzqyjzZ7kEgdsc6wQPIfY/mRLMjS7uPMSP3XV2YTsMuMp8QTnbKCe76q62XMM8",
@@ -80,7 +83,7 @@
   "../assets/machine/story.mjs": "sha384-qDGuJgio4mq71VIH630Nj+9Bn2qWtVz12EQveZsJnFSi7+KjOHw6XsRvwyWQpLXq",
   "../assets/machine/strip.mjs": "sha384-MxM+tgAe6lzWgZokirJSPNyoVU9a0skBC0PE7tZ/25I1JflA9nMEIlgbQiG2HP6e",
   "../assets/machine/time.mjs": "sha384-t+ZX+suCfpcN7QSGddoc0TZmj9Ziezf1G908QH/RGpAVIDWF25L0QJwY9cvVyJFO",
-  "../assets/machine/worlds.mjs": "sha384-MMrIanWznpjlJGRxeMNy9+g8VcvvGJTmGk38Xzez/LtTpdtyOxPYhIjfwYDPvDUX",
+  "../assets/machine/worlds.mjs": "sha384-r3wbhcMIemGB35BmLyJbwijyYGvyMXjJTQmSAwgGdKOI9/riYqYPsC4VZ3OtldpC",
   "../assets/system/budget.mjs": "sha384-scujvmuIgc+K02oReL3ssFV+JlzAJAOvzNPGrS4M6ztW4VOnDOVnmWBdu7nVtUOk",
   "../assets/system/compile.mjs": "sha384-uXWDB7sYMmq3dQMirvMEL3zcEy8MaVqfQ4dw3LkgQJcP+RdGFCxf2juEiThdch+n",
   "../assets/system/demands.mjs": "sha384-ZuvZ9lEkAhmFZrbnrl/iuS+tzML1yP8SHtdTmjboac3vngCRBq0MigOx7N3NGia0",
@@ -112,7 +115,7 @@
  }
 }</script>
   <script type="module" src="../assets/book/chapter.mjs" integrity="sha384-t76Nmb1H4JvzcvC2jkEk3NRYUoWZsxK19+vAypi83eT8rIB7lM+0ReBfLWw0v9b9"></script>
-  <script defer src="../assets/common/background.js" data-parte="1" integrity="sha384-Aky4Rg0+b9MNiqi0mG3njRohRq60LjcNjrf4Y6u2PuuBOPB+MKWnOADa5b7dm5iX"></script>
+  <script type="module" src="../assets/common/background.mjs" data-part="1" integrity="sha384-dPap/NkLHlng3cumxWbjfICau8M6FUNV5mOxXK1gkP9MrDrPGhJF+5c4F+6DKzDP"></script>
 </head>
 <body>
   <a class="skip" href="#testo">Vai al testo</a>
@@ -311,7 +314,7 @@ show &quot;scostamento finale della prima&quot; x;"><div class="line whole"><div
 </section>
 <section id="otto">
 <h2>Il prezzo dei collegamenti</h2>
-<p>Bellis, la seconda serra, aveva otto vasche, e Alnus aveva notato che i suoi selettori scattavano ancora. La causa era ormai chiara. Una ricerca a caso riesce in poche ore con quattro vasche, e con otto può richiedere settimane. Con venti non finirebbe mai. Ashby aveva portato il ragionamento all’estremo. Se mille parti devono trovarsi contemporaneamente in ordine, ciascuna con una probabilità di un mezzo, i tentativi necessari sono due alla millesima, un numero di trecentodue cifre.</p><p>La medesima quantità di parti può essere messa in ordine molto più rapidamente se le parti sono in gran misura indipendenti. Chi apre una serratura a combinazione provando tutte le cifre insieme impiega un tempo enorme. Se la serratura lasciasse udire uno scatto per ogni cifra giusta, si potrebbe trovarle una alla volta. In una serra lo scatto corrisponde alla separazione. Un gruppo di vasche che ha raggiunto la quiete la conserva mentre l’altro cerca ancora.</p>
+<p>Nella stessa notte erano stati rifatti anche i tubi di Bellis, la seconda serra, che di vasche ne aveva otto. Alnus aveva notato che i suoi selettori scattavano ancora. La causa era ormai chiara. Una ricerca a caso riesce in poche ore con quattro vasche, e con otto può richiedere settimane. Con venti non finirebbe mai. Ashby aveva portato il ragionamento all’estremo. Se mille parti devono trovarsi contemporaneamente in ordine, ciascuna con una probabilità di un mezzo, i tentativi necessari sono due alla millesima, un numero di trecentodue cifre.</p><p>La medesima quantità di parti può essere messa in ordine molto più rapidamente se le parti sono in gran misura indipendenti. Chi apre una serratura a combinazione provando tutte le cifre insieme impiega un tempo enorme. Se la serratura lasciasse udire uno scatto per ogni cifra giusta, si potrebbe trovarle una alla volta. In una serra lo scatto corrisponde alla separazione. Un gruppo di vasche che ha raggiunto la quiete la conserva mentre l’altro cerca ancora.</p>
 <figure class="figure" id="fig-2-6" data-figure="gruppi">
 <div class="stage" tabindex="0"><svg class="scene" role="img" aria-label="Otto vasche in un solo gruppo richiedono in media settantasette tentativi; in due gruppi di quattro o in quattro di due ne bastano cinque se si procede un gruppo alla volta, meno se si procede insieme" viewBox="-24 -52 642 392"><g><g class="solid tile red"><path class="top" d="M0 0L21 0L21 30L0 30Z"></path><text x="10.5" y="20"></text></g><g class="solid tile red"><path class="top" d="M24 0L45 0L45 30L24 30Z"></path><text x="34.5" y="20"></text></g><g class="solid tile red"><path class="top" d="M48 0L69 0L69 30L48 30Z"></path><text x="58.5" y="20"></text></g><g class="solid tile red"><path class="top" d="M72 0L93 0L93 30L72 30Z"></path><text x="82.5" y="20"></text></g><g class="solid tile red"><path class="top" d="M96 0L117 0L117 30L96 30Z"></path><text x="106.5" y="20"></text></g><g class="solid tile red"><path class="top" d="M120 0L141 0L141 30L120 30Z"></path><text x="130.5" y="20"></text></g><g class="solid tile red"><path class="top" d="M144 0L165 0L165 30L144 30Z"></path><text x="154.5" y="20"></text></g><g class="solid tile red"><path class="top" d="M168 0L189 0L189 30L168 30Z"></path><text x="178.5" y="20"></text></g><g class="text start quiet"><text x="0" y="52">tutte insieme</text></g><g class="solid tile red"><path class="top" d="M250 0L561.2 0L561.2 18L250 18Z"></path><text x="405.6" y="14"></text></g><g class="text start"><text x="569.2" y="15">77</text></g><g class="solid tile blue"><path class="top" d="M0 92L21 92L21 122L0 122Z"></path><text x="10.5" y="112"></text></g><g class="solid tile blue"><path class="top" d="M24 92L45 92L45 122L24 122Z"></path><text x="34.5" y="112"></text></g><g class="solid tile blue"><path class="top" d="M48 92L69 92L69 122L48 122Z"></path><text x="58.5" y="112"></text></g><g class="solid tile blue"><path class="top" d="M72 92L93 92L93 122L72 122Z"></path><text x="82.5" y="112"></text></g><g class="solid tile blue"><path class="top" d="M105 92L126 92L126 122L105 122Z"></path><text x="115.5" y="112"></text></g><g class="solid tile blue"><path class="top" d="M129 92L150 92L150 122L129 122Z"></path><text x="139.5" y="112"></text></g><g class="solid tile blue"><path class="top" d="M153 92L174 92L174 122L153 122Z"></path><text x="163.5" y="112"></text></g><g class="solid tile blue"><path class="top" d="M177 92L198 92L198 122L177 122Z"></path><text x="187.5" y="112"></text></g><g class="text start quiet"><text x="0" y="144">due gruppi di quattro</text></g><g class="solid tile blue"><path class="top" d="M250 92L364.6 92L364.6 110L250 110Z"></path><text x="307.309" y="106"></text></g><g class="text start"><text x="372.6" y="107">5</text></g><g class="solid tile amber"><path class="top" d="M250 118L337.7 118L337.7 136L250 136Z"></path><text x="293.843" y="132"></text></g><g class="text start"><text x="345.7" y="133">3,4</text></g><g class="solid tile blue"><path class="top" d="M0 184L21 184L21 214L0 214Z"></path><text x="10.5" y="204"></text></g><g class="solid tile blue"><path class="top" d="M24 184L45 184L45 214L24 214Z"></path><text x="34.5" y="204"></text></g><g class="solid tile blue"><path class="top" d="M57 184L78 184L78 214L57 214Z"></path><text x="67.5" y="204"></text></g><g class="solid tile blue"><path class="top" d="M81 184L102 184L102 214L81 214Z"></path><text x="91.5" y="204"></text></g><g class="solid tile blue"><path class="top" d="M114 184L135 184L135 214L114 214Z"></path><text x="124.5" y="204"></text></g><g class="solid tile blue"><path class="top" d="M138 184L159 184L159 214L138 214Z"></path><text x="148.5" y="204"></text></g><g class="solid tile blue"><path class="top" d="M171 184L192 184L192 214L171 214Z"></path><text x="181.5" y="204"></text></g><g class="solid tile blue"><path class="top" d="M195 184L216 184L216 214L195 214Z"></path><text x="205.5" y="204"></text></g><g class="text start quiet"><text x="0" y="236">quattro gruppi di due</text></g><g class="solid tile blue"><path class="top" d="M250 184L365.3 184L365.3 202L250 202Z"></path><text x="307.665" y="198"></text></g><g class="text start"><text x="373.3" y="199">5</text></g><g class="solid tile amber"><path class="top" d="M250 210L291.3 210L291.3 228L250 228Z"></path><text x="270.673" y="224"></text></g><g class="text start"><text x="299.3" y="225">1,8</text></g><g class="text start quiet"><text x="250" y="-14">tentativi in media, su scala logaritmica</text></g></g><g></g><g><g class="key blue"><rect class="mark" x="250" y="276" width="14" height="14"></rect><text x="274" y="288">un gruppo dopo l’altro</text></g><g class="key amber"><rect class="mark" x="250" y="300" width="14" height="14"></rect><text x="274" y="312">tutti nello stesso tempo</text></g></g></svg></div>
 <figcaption><b>Fig. 2.6</b> Otto vasche, da mettere in quiete insieme oppure a gruppi separati. Ogni barra è il numero medio dei tentativi, su scala logaritmica.</figcaption>
@@ -465,7 +468,7 @@ show &quot;varietà che rimane, in bit&quot; e;"><div class="line whole"><div cl
 <h2>Per approfondire</h2>
 <ul><li>W. R. Ashby, <em>Design for a Brain. The Origin of Adaptive Behaviour</em>, Chapman &amp; Hall, Londra 1952; seconda edizione 1960. L’omeostato nel capitolo 8, i sistemi collegati per intero e quelli divisi nei capitoli 11 e 12.</li><li>W. R. Ashby, <em>An Introduction to Cybernetics</em>, Chapman &amp; Hall, Londra 1956, capitolo 11. La varietà necessaria.</li><li><em>The Thinking Machine</em>, «Time», 24 gennaio 1949.</li><li>M. R. Gardner, W. R. Ashby, <em>Connectance of Large Dynamic (Cybernetic) Systems: Critical Values for Stability</em>, «Nature» 228 (1970), p. 784.</li><li>R. M. May, <em>Will a Large Complex System Be Stable?</em>, «Nature» 238 (1972), pp. 413-414.</li><li>R. M. Metcalfe, D. R. Boggs, <em>Ethernet: Distributed Packet Switching for Local Computer Networks</em>, «Communications of the ACM» 19 (1976), pp. 395-404.</li><li>S. A. Kauffman, <em>The Origins of Order</em>, Oxford University Press, New York 1993, pp. 209-211. L’omeostato come cammino fra i valori dei parametri.</li><li>D. Floreano, C. Mattiussi, <em>Bio-Inspired Artificial Intelligence</em>, MIT Press, Cambridge (Massachusetts) 2008, paragrafo 3.13.</li></ul>
 </section>
-<p class="onward"><span></span> Capitolo 3 · <a href="../ordine/">L’ordine senza selezione</a></p>
+<p class="onward">Capitolo 3 · <a href="../ordine/">L’ordine senza selezione</a></p>
       </article>
     </div>
   </main>

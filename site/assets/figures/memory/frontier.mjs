@@ -2,7 +2,7 @@
 // threshold moves it along a curve; the memory moves the curve.
 import { it } from '../../common/i18n.mjs';
 import { number, percent } from '../../common/numbers.mjs';
-import { plot } from '../contagion/plot.mjs';
+import { plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { BALANCE } from './measured.mjs';
 

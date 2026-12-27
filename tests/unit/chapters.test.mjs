@@ -36,11 +36,9 @@ test('l’elenco dei capitoli e i manoscritti si corrispondono', () => {
     CHAPTERS.map(({ number }) => number),
     CHAPTERS.map((_, i) => i + 1),
   );
-  const ready = CHAPTERS.filter(one => one.ready).map(
-    ({ number, path }) => `${String(number).padStart(2, '0')}-${path}.md`,
-  );
-  assert.deepEqual(FILES, ready);
-  assert.deepEqual(ENGLISH_FILES, ready);
+  const files = CHAPTERS.map(({ number, path }) => `${String(number).padStart(2, '0')}-${path}.md`);
+  assert.deepEqual(FILES, files);
+  assert.deepEqual(ENGLISH_FILES, files);
   assert.equal(new Set(CHAPTERS.map(({ path }) => path)).size, CHAPTERS.length);
   for (const { part, title } of CHAPTERS) assert.ok(PARTS[part] && title.length === 2);
 });

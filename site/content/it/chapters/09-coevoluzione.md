@@ -349,7 +349,7 @@ Alnus obiettò che in quelle condizioni ogni cosa avrebbe modificato le condizio
 
 ### Esercizio: Una scheda più lunga {#scheda_lunga}
 
-Una compagnia usa schede di venti posizioni. In una scheda dannosa il danno dipende dalle posizioni dall’ottava all’undicesima, e le altre si possono cambiare. Si calcoli quante versioni ne esistono quando una memoria riconosce sei posizioni contigue uguali, e quante quando ne richiede dieci. Si trovi la soglia con la quale la scheda ha una sola versione, e si spieghi perché non sarebbe conveniente adottarla.
+In un altro arcipelago le schede hanno venti posizioni. In una scheda dannosa il danno dipende dalle posizioni dall’ottava all’undicesima, e le altre si possono cambiare. Si calcoli quante versioni ne esistono quando una memoria riconosce sei posizioni contigue uguali, e quante quando ne richiede dieci. Si trovi la soglia con la quale la scheda ha una sola versione, e si spieghi perché non sarebbe conveniente adottarla.
 
 ```suggerimento
 Si cerchi la finestra che contiene il maggior numero di posizioni obbligate, e vi si contino le posizioni libere.

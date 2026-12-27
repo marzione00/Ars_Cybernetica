@@ -1,8 +1,8 @@
 // The numbers quoted in chapter 15, «Regolatori a confronto».
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { LOOKS, angles } from '../../site/assets/figures/helm/harbour.mjs';
-import { GROUPS } from '../../site/assets/figures/helm/lights.mjs';
+import { LOOKS, angles } from '../../site/assets/figures/comparison/harbour.mjs';
+import { GROUPS } from '../../site/assets/figures/comparison/lights.mjs';
 import {
   CHANCE,
   COPIES,
@@ -11,17 +11,16 @@ import {
   MATCHES,
   SPARSE,
   UNITS,
-} from '../../site/assets/figures/helm/measured.mjs';
-import { PUSHES, deviations } from '../../site/assets/figures/helm/traces.mjs';
+} from '../../site/assets/figures/comparison/measured.mjs';
+import { PUSHES, deviations } from '../../site/assets/figures/comparison/traces.mjs';
 import { chance } from '../../site/assets/figures/search/stability.mjs';
 import { generator } from '../../site/assets/system/random.mjs';
 import { feedbacks, follow } from '../../site/assets/system/worlds.mjs';
+import { near } from '../support/numbers.mjs';
 import { climb, detectors } from '../support/selection.mjs';
 import { quoted, rounded } from '../support/quoted.mjs';
 
 const { shown, says } = quoted('15-regolatori.md');
-const near = (a, b, error, text = '') =>
-  assert.ok(Math.abs(a - b) <= error, `${text} ${a} ≠ ${b} ± ${error}`);
 
 test('tre regolatori e lo stesso disturbo', () => {
   assert.deepEqual(

@@ -8,11 +8,10 @@ import { LEFT, SIXTY } from '../../site/assets/figures/gaia/observers.mjs';
 import { FEW, LIVES, LONGEST, SHARE, SHORTEST, SPAN } from '../../site/assets/figures/gaia/sieve.mjs';
 import { generator } from '../../site/assets/system/random.mjs';
 import { feedbacks, follow, pushed, worlds } from '../../site/assets/system/worlds.mjs';
+import { near } from '../support/numbers.mjs';
 import { quoted, rounded } from '../support/quoted.mjs';
 
 const { means, shown, says } = quoted('11-gaia.md');
-const near = (a, b, error, text = '') =>
-  assert.ok(Math.abs(a - b) <= error, `${text} ${a} ≠ ${b} ± ${error}`);
 const END = 121; // temperatures of a planet that has lasted
 
 test('l’aria e i tempi di permanenza', () => {

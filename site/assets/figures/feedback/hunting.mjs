@@ -1,16 +1,16 @@
 // The same second wheel, turned more and more quickly: a return, a dance that dies away, a dance that grows.
 import { it } from '../../common/i18n.mjs';
 import { number, whole } from '../../common/numbers.mjs';
-import { plot } from '../contagion/plot.mjs';
+import { plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
-import { WANTED, strongest, voyage } from './model.mjs';
+import { WANTED, course, strongest } from './model.mjs';
 
 const [TIME, K] = [100, 25];
 export const RUNS = [
   { q: 3, colour: 'blue' },
   { q: 15, colour: 'amber' },
   { q: 25, colour: 'red' },
-].map(one => ({ ...one, list: voyage({ K, q: one.q }, TIME) }));
+].map(one => ({ ...one, list: course({ K, q: one.q }, TIME) }));
 
 export function figure() {
   const scene = new Sheet(

@@ -16,11 +16,10 @@ import {
   written,
 } from '../../site/assets/system/strings.mjs';
 import { pieces } from '../../site/assets/system/words.mjs';
+import { near } from '../support/numbers.mjs';
 
 const values = (text, options) => run(compile(text), options).shown.map(({ value }) => value);
 const repeat = (program, options) => summary(samples(program, options));
-const near = (a, b, error, text = '') =>
-  assert.ok(Math.abs(a - b) <= error, `${text} ${a} ≠ ${b} ± ${error}`);
 
 test('le operazioni hanno le precedenze consuete', () => {
   assert.deepEqual(

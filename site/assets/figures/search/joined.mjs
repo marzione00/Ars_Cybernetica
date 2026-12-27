@@ -1,7 +1,7 @@
 // The share of stable apparatuses against how many of the possible connections exist (Gardner and Ashby, 1970).
 import { it } from '../../common/i18n.mjs';
 import { percent } from '../../common/numbers.mjs';
-import { plot } from '../contagion/plot.mjs';
+import { plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { JOINED } from './measured.mjs';
 

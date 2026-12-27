@@ -2,7 +2,7 @@
 import { it } from '../../common/i18n.mjs';
 import { number } from '../../common/numbers.mjs';
 import { solve } from '../engine/solve.mjs';
-import { along, plot } from '../contagion/plot.mjs';
+import { along, plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 
 /** The speed of the liquid, for a heating r in units of the threshold and a slight asymmetry of the pan. */

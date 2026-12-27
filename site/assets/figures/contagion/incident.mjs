@@ -3,7 +3,7 @@
 import { it } from '../../common/i18n.mjs';
 import { number } from '../../common/numbers.mjs';
 import { Sheet } from '../engine/sheet.mjs';
-import { along, plot } from './plot.mjs';
+import { along, plot } from '../engine/plot.mjs';
 
 const TOP = 10;
 export const alone = ratio => 1 / (1 - ratio);

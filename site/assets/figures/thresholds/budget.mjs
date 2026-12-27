@@ -1,7 +1,7 @@
 // What the planet absorbs and what it sends out, at every temperature: three meetings.
 import { it } from '../../common/i18n.mjs';
 import { whole } from '../../common/numbers.mjs';
-import { along, plot } from '../contagion/plot.mjs';
+import { along, plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { absorbed, balances, emitted } from './model.mjs';
 

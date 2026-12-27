@@ -1,7 +1,7 @@
 // How long the rocks take: the carbon dioxide has been doubled at once, and then left alone.
 import { it } from '../../common/i18n.mjs';
 import { number, whole } from '../../common/numbers.mjs';
-import { plot } from '../contagion/plot.mjs';
+import { plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { solve } from '../engine/solve.mjs';
 import { NOW, SLOWNESS, degrees, rate } from './model.mjs';

@@ -13,7 +13,7 @@ Marzio De Corato, 2026, licenza [CC BY-NC-SA 4.0](../LICENSE).
 
 ## Da SistemiLab
 
-Marzio De Corato e Danilo Bruschi, 2026, <https://github.com/marzione00/Archittetura_PUB_>, licenza [CC BY-NC-SA 4.0](../LICENSE): lo sfondo a esagoni, `site/assets/common/background.js`.
+Marzio De Corato e Danilo Bruschi, 2026, <https://github.com/marzione00/Archittetura_PUB_>, licenza [CC BY-NC-SA 4.0](../LICENSE): lo sfondo a esagoni, `site/assets/common/background.mjs`, riscritto in inglese con i colori di questo sito. Il micelio che vi cresce sopra, `mycelium.mjs`, è di questo sito.
 
 I simboli in `site/assets/images/symbols.svg` sono originali e vengono disegnati da `tools/symbols.py` nello stile di quelli di SistemiLab. Il marchio `mark.svg` e le icone che ne derivano sono originali.
 

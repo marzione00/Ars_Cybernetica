@@ -1,9 +1,8 @@
 // «Coabitanti»: the page of the game. The reader governs a species, the other three choose by themselves.
-import { $, button, el, svg } from '../common/dom.mjs';
+import { button, el, svg } from '../common/dom.mjs';
 import { it } from '../common/i18n.mjs';
-import { header } from '../common/header.mjs';
 import { number, percent, whole } from '../common/numbers.mjs';
-import { offline } from '../common/offline.mjs';
+import { heads, lay, menu } from '../play/page.mjs';
 import { Air } from './air.mjs';
 import { Board, being } from './board.mjs';
 import { choose } from './rivals.mjs';
@@ -123,16 +122,6 @@ function start() {
   log.replaceChildren();
   refresh();
 }
-/** A menu: options as [value, text]. */
-function menu(label, options, change) {
-  const field = el(
-    'select',
-    {},
-    options.map(([value, text]) => el('option', { value }, text)),
-  );
-  field.addEventListener('change', () => change(field.value));
-  return el('label', { class: 'menu' }, el('span', {}, label), field);
-}
 
 // ---- A hundred matches without a reader
 const NAMED = [
@@ -168,10 +157,9 @@ function experiment(rows) {
   step(0);
 }
 
-header();
-offline();
 const rows = el('tbody');
-$('game').replaceChildren(
+lay(
+  'game',
   el(
     'div',
     { class: 'tools' },
@@ -198,7 +186,7 @@ $('game').replaceChildren(
   ),
   el(
     'div',
-    { class: 'table-of-game' },
+    { class: 'desk even' },
     el('div', { class: 'board-frame' }, board.node),
     el(
       'div',
@@ -228,19 +216,7 @@ $('game').replaceChildren(
       el(
         'table',
         {},
-        el(
-          'thead',
-          {},
-          el(
-            'tr',
-            {},
-            [
-              it`Giocatori`,
-              it`isole ancora abitabili`,
-              ...PEOPLE.map(({ name }) => it`punti di ${name}`),
-            ].map(text => el('th', { scope: 'col' }, text)),
-          ),
-        ),
+        heads([it`Giocatori`, it`isole ancora abitabili`, ...PEOPLE.map(({ name }) => it`punti di ${name}`)]),
         rows,
       ),
     ),

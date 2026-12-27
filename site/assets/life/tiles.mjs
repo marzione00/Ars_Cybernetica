@@ -1,24 +1,14 @@
 // The board of the laboratory, drawn on a canvas as a pavement seen from a little above: a living place is a column that
 // rises, and its colour tells for how long it has been alive. What has just died leaves a trace that fades.
+import { centre, corners, extent } from '../figures/life/places.mjs';
+import { colours, sharpen } from '../play/canvas.mjs';
 
-const ROW = Math.sqrt(3) / 2;
 const TILT = 0.84; // how much the depth is shortened
 const LIFT = 0.62; // the height of a living column, against the width of a place
+const MARGIN = 0.12; // above and below the board, against the same width
 const FADING = 0.86; // what remains of a trace after a generation
 const AGES = [1, 4, 20, 100, Infinity]; // the last generation of each colour
 const COLOURS = ['--young', '--grown', '--ripe', '--old', '--ancient'];
-const EDGES = {
-  hexagon: [0, 1, 2, 3, 4, 5].map(i => [
-    Math.sin((Math.PI * i) / 3) / Math.sqrt(3),
-    -Math.cos((Math.PI * i) / 3) / Math.sqrt(3),
-  ]),
-  square: [
-    [-0.5, -0.5],
-    [0.5, -0.5],
-    [0.5, 0.5],
-    [-0.5, 0.5],
-  ],
-};
 // The corners between which the visible sides go down.
 const SIDES = {
   hexagon: [
@@ -38,20 +28,14 @@ export class Tiles {
   /** Prepares the drawing of a board, in so many pixels of width. */
   fit(board, width) {
     const { lattice, wide, high } = board;
-    const hexagons = lattice === 'hexagon';
-    const sharp = Math.min(2, devicePixelRatio || 1);
+    const [across, down] = extent(lattice, wide, high);
     this.board = board;
-    this.step = width / (wide + (hexagons ? 0.5 : 0));
-    this.row = this.step * TILT * (hexagons ? ROW : 1);
-    this.top = this.step * (LIFT + 0.62);
-    const height = this.top + this.row * (high - 1) + this.step * 0.62;
-    for (const one of [this.canvas, this.ground]) {
-      one.width = Math.round(width * sharp);
-      one.height = Math.round(height * sharp);
-      one.getContext('2d').setTransform(sharp, 0, 0, sharp, 0, 0);
-    }
-    const size = this.step * (this.step > 7 ? 0.93 : 0.98);
-    this.corners = EDGES[lattice].map(([x, y]) => [x * size, y * size * TILT]);
+    this.width = width;
+    this.step = width / across;
+    this.top = this.step * (LIFT + MARGIN);
+    sharpen(width, this.top + this.step * (down * TILT + MARGIN), this.canvas, this.ground);
+    const full = this.step * (this.step > 7 ? 0.93 : 0.98);
+    this.corners = corners(lattice).map(([x, y]) => [x * full, y * full * TILT]);
     this.rows = Array.from({ length: high }, (_, y) => y);
     for (const name of ['was', 'now']) this[name] = new Uint8Array(wide * high);
     this.tones = new Uint8Array(wide * high);
@@ -61,8 +45,7 @@ export class Tiles {
   }
   /** Reads the colours of the theme and draws the empty places, which do not change. */
   dress() {
-    const style = getComputedStyle(this.canvas);
-    const colour = name => style.getPropertyValue(name).trim();
+    const colour = colours(this.canvas);
     this.colours = COLOURS.map(colour);
     [this.trace, this.mark] = ['--trace', '--second'].map(colour);
     const pen = this.ground.getContext('2d');
@@ -78,14 +61,14 @@ export class Tiles {
   /** The centre of a place, in pixels. */
   centre(i) {
     const { wide, lattice } = this.board;
-    const y = Math.floor(i / wide);
-    const shift = lattice === 'hexagon' ? (y % 2) / 2 : 0;
-    return [(0.5 + (i % wide) + shift) * this.step, this.top + y * this.row];
+    const [x, y] = centre(lattice, i % wide, Math.floor(i / wide));
+    return [x * this.step, this.top + y * this.step * TILT];
   }
   /** The place under a point, given in pixels; null outside the board. */
   under(x, y) {
     const { wide, high } = this.board;
-    const about = Math.round((y - this.top) / this.row);
+    const [first, next] = [this.centre(0)[1], this.centre(wide)[1]];
+    const about = Math.round((y - first) / (next - first));
     let [best, least] = [null, 0.6 * this.step];
     for (let row = about - 1; row <= about + 1; row++) {
       if (row < 0 || row >= high) continue;

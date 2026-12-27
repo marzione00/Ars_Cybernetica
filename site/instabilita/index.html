@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-pkdZIM/UIPfUZk8c2vnrTVhHkUKIeg1B7zzm5zqeLQA='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-AKO9myZxvbVd4s5lscx8mgeoQX/yUNxT/Mop+Q+sa/M='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="author" content="Marzio De Corato">
@@ -19,56 +19,59 @@
   <script src="../assets/common/guard.js" integrity="sha384-6QuerTVsMJKXvNb6e+3UdRvF0+sxmsR5MUZ0dir5NWIRSVXd/u8xlvcEl/WrARDh"></script>
   <script src="../assets/common/theme.js" integrity="sha384-1nfH/WyuoRvaSjlDT1fGQgypmnRkNr7MwjqCb/nhmkMZWTzXLtPQAvfLN6Jr3dBW"></script>
   <link rel="stylesheet" href="../assets/common/fonts.css" integrity="sha384-lpte+PTY+Nt5Yv5vy5i+mTWIO5snPvXskX5ytbNUFxwbEVGTUvB8DbX6SncJs/L4">
-  <link rel="stylesheet" href="../assets/common/theme.css" integrity="sha384-WtPhbcqUaU/lu89uhE/PQNi6rMFxSdFcBqvbrplWeyzgdQDRqdxQRuBzFaQZS0jw">
+  <link rel="stylesheet" href="../assets/common/theme.css" integrity="sha384-QLmi460ZofPxg65exnrMLpJFRTKLkVEjkOB8aByQ3LNbIstoLCOD6sFJXYnA/z/m">
   <link rel="stylesheet" href="../assets/common/signature.css" integrity="sha384-eVQW0a0PpURYClAVqfo2vnTJ4Rohkxx1jbZPCjYKDqIjv5nzrV06/ueYa268gQHT">
-  <link rel="stylesheet" href="../assets/home/home.css" integrity="sha384-7iUVALEo9a5ftD4iuBV2ZA41Jtchq7uoZ+KxQZ7iCZwttLx4Kcjwnj8WO8hdzoGs">
-  <link rel="stylesheet" href="../assets/book/prose.css" integrity="sha384-SVpU32jbzAxZ/Gtt8R/cmvIxtofLpNrXbe6Hl0vJAYOMlyHnVjJu7mM0DWnRPoTn">
-  <link rel="stylesheet" href="../assets/figures/figures.css" integrity="sha384-jvs8g7qO9FYL69Y88WHIk7hRx+VTmkundWfgR+zEvyzEXzGc4K1GQPmQ/r1qhekD">
+  <link rel="stylesheet" href="../assets/common/page.css" integrity="sha384-hQkmZZMFdG6C5Xtyf/8PqYEk7Gwf29MGrgsrljv93eaDkuInSXQ/Sq2aklY7uUIf">
+  <link rel="stylesheet" href="../assets/book/prose.css" integrity="sha384-NkaDZpBSMsQ/TqYahEDZaorm1kigwOQY7tvGQ/9PSxnBr5g4OCpzFVk7c9m2gme3">
+  <link rel="stylesheet" href="../assets/figures/figures.css" integrity="sha384-Vt6T5RZehAmKB2X+55jtX1vaQdcxvx2HRsFBdp/C07PDcJ+3bafhTVtcGdQbJNZg">
   <link rel="stylesheet" href="../assets/machine/machine.css" integrity="sha384-I8GRU5ZPVbdmP46LJPYPUl8CiqTZMnEkOY14u4D6EUZ233eT0HI1jF/NEY1sTiwy">
-  <link rel="stylesheet" href="../assets/book/book.css" integrity="sha384-/OHFjBhxxPxXUx+yjRV5B63uJnQR/94Y35nC7gbe6LOE8TyGSsM5G3K/asfn7g4y">
+  <link rel="stylesheet" href="../assets/book/book.css" integrity="sha384-rIuPKahhIDLq5mg7YQ3JCy02E+9NmPKf/59E5dEWcPkeerLaRqBoyOQhGSBNwMM6">
   <script type="importmap">{
  "integrity": {
   "../assets/book/chapter.mjs": "sha384-t76Nmb1H4JvzcvC2jkEk3NRYUoWZsxK19+vAypi83eT8rIB7lM+0ReBfLWw0v9b9",
+  "../assets/common/background.mjs": "sha384-dPap/NkLHlng3cumxWbjfICau8M6FUNV5mOxXK1gkP9MrDrPGhJF+5c4F+6DKzDP",
   "../assets/common/dom.mjs": "sha384-EHlUihYb+B6aZk+0CMTZADnruE1o5JePYC8DPUnZts3ALl7UMDFsNbGVwADWn6dN",
   "../assets/common/header.mjs": "sha384-M5B+q0CA+VnYZwCwQQmg2gmgOIXsOVGFU0vIgxdBLY5LESn/cfVzeGw5/e7R/+3y",
   "../assets/common/i18n.mjs": "sha384-1CnS5tm+8pnYnvJ1KKwysJeLKtbgHYMwupdlcUrN8LmSsivDR8A/nOGIDPTSSJDa",
   "../assets/common/markdown.mjs": "sha384-r9SKDH3PH7HgZTS6B1Io3v+wQ8o5BcFkuK4TKFCv1a7pGIBrbHvIokzI97ox2y2d",
   "../assets/common/math.mjs": "sha384-eGkZvrVlpVBo6PExTJjyX95ZPzBGubAgD0jlWkcBrHSIUMaU1RmiDGVizaI0A8Wh",
+  "../assets/common/mycelium.mjs": "sha384-7xvqCOWw7NT5mJb/GnSZrkMvyqugC3JWkWFa+hqGsK0Luh4gKppyFQjCw0N5u3OZ",
   "../assets/common/numbers.mjs": "sha384-/64gzXKNTfJGLgbZ6CEYHxAvMZjLgGuzu4Z11F2auITzcyFXi+Xd6HkpHlADGbyL",
   "../assets/common/offline.mjs": "sha384-2FSn7kQWOO2dgo/LyJ9A96BNdqjwO/uQ1C9Y5Gac1DOUHggVwalQHmQQZAzCya9M",
   "../assets/common/theme-button.mjs": "sha384-0OsJ5kkPmP+0LMUSM84gF9ajMRTSDzi0h4R6TgMiy/txtZwVPSDWzM1cAVS1PngX",
-  "../assets/figures/contagion/plot.mjs": "sha384-Xy02Lj+kKQxYXv9gl8bnhxXx5fhp0muK3SCwp9u1DLNAT56lYmjZ/yLGOyUCjroj",
-  "../assets/figures/daisies/memory.mjs": "sha384-if7B+usCnLMnZekkEjEG2Gw6vfJ24G5fKKZmeQ3iiAnuTy5rhuhHVdP6yW8VX/tJ",
+  "../assets/figures/daisies/memory.mjs": "sha384-V69qFh9cPsxRc8uRvJxkVL4qaE/KXeAdvIHhquXpHSuNA7nsOcIH49A62KDeTVdH",
   "../assets/figures/daisies/model.mjs": "sha384-KDcJ36zYDjv7EChWx12H6FP7Q2op/NApJKa0O6CXkf6PAbyoVHaBl3q8VzUDNRGp",
-  "../assets/figures/daisies/star.mjs": "sha384-GJSntUTlmxT8O7N2ZgFDsbgnZH9R7gS9HRIEaF/iAKauk6F1aIyq4WNiPIBLUNN2",
+  "../assets/figures/daisies/star.mjs": "sha384-/WBgaPudeQu834e+eF9kDO28zk6buMxJTu4MogxAGagjm2dLKcbDNezrQlzln236",
   "../assets/figures/engine/net.mjs": "sha384-v8H1m+fR/lVTEZZmBpeZ+uuiS1DXSs/Km2F8ms29/rezUmEUDaY+FSnwt3fSQ4qc",
   "../assets/figures/engine/player.mjs": "sha384-ZsdqqE1KcQAlFKYJkbi8Mh/A7J5ZVhLdikkt1ALJaK2abY6VbPl3F2CgZeCLxX1c",
+  "../assets/figures/engine/plot.mjs": "sha384-Djl553gqrpSHyeXM23wAkyvAIGf1L2rJ6WESsFyFL3HaMvA2IQR53ykCoatDbQWW",
   "../assets/figures/engine/scene.mjs": "sha384-WvnNqUmH0fJf0ZNZKT0TO69kSJhifhxuz7qXc9ppgzpaELUqPAo99WkuaBcGoRck",
   "../assets/figures/engine/sheet.mjs": "sha384-TRGzusE+mquMzGdSD/JDUBxjG5gZcx06GTevPDb6jUlfYGu2ezRHrqJ48pnOJp0L",
   "../assets/figures/engine/space.mjs": "sha384-sh21tSEw51FjCV6GjdRiXxin+Q4kY9gs+ieDHH2Rpp7oyXhw0cY517IBaORyXq7G",
   "../assets/figures/excess/model.mjs": "sha384-N6wclY4YOiGKP0qHCUdbwompT1Vdg7EvzYbo53TrZmKCR+QjO7Rvv6C3whWmqwg6",
-  "../assets/figures/index.mjs": "sha384-b7lv1efU4ocpfKpwInQFMH/uos2wHq7i97HmT3pIu2YLsaWNy8J89VDHr7f+GhYv",
+  "../assets/figures/index.mjs": "sha384-esRcnBTmNTmMPBjocx+YMS3MDE43lccge3qM+R3vwugCZxWiazCcxgff7zxON45O",
+  "../assets/figures/life/places.mjs": "sha384-YfLnpvQQQAuz5+qk4ENe+WR0vwVc6PNTmqnrIFSwEZbGtntZnBjoiW2YTdhPCrx6",
   "../assets/figures/place.mjs": "sha384-Utl06ZHkcNWu1fkJFySA8fblMJ4y688QnU6cN/1tRQ+vvBI+9FuRWcwLp6G23fdD",
   "../assets/figures/section/island.mjs": "sha384-d3qwZ7TM6tWB4iHmH/3bgs7ILx5nP/20FsTHEBvDJ7CoXuqP2d4El5kBwVTmKXmv",
   "../assets/figures/section/land.mjs": "sha384-ppOlI9+kZyxvPGa/Th6FCa13fhrf76RHGILXDkNNPvw/OXTQeGwhZc/tbiUdQmTf",
   "../assets/figures/section/loops.mjs": "sha384-ptMq9uORT1j+juo//gqI+Jx2dQORN7L1F/VRxbxxPTADtvocw60QBriU4+OROGIR",
-  "../assets/figures/thresholds/budget.mjs": "sha384-iGeRVckdM/ZDRHBmvJRFTOZ+JYmyO/wm4ipPJldW0I7X8tPftH6B0aic9UtLwG4k",
-  "../assets/figures/thresholds/chorus.mjs": "sha384-x01YVhdZI4G1fqw1B7+q+yHBY+Xu40X8SZKyikb+2sj1VHE/t+ayoTqHmr5fMVN1",
-  "../assets/figures/thresholds/escape.mjs": "sha384-WP3fzO3gqESNiiINdoxp+HdT9xT/damAUg9gg2MKBqDIr9RYjctxTvGNJ5KPB2fG",
+  "../assets/figures/thresholds/budget.mjs": "sha384-JAvPpH2wG3yX8vdubm+QOh6SQZxMvoVhyDwxPclgfHmjZupJ6TRJrPVVvPVEDL5E",
+  "../assets/figures/thresholds/chorus.mjs": "sha384-SuEyhC6u1v/IB+X+vFqDnAnGnagzsuKuxJh+bx3ZEnAc7wF6dvrAb/fwRnm+or3U",
+  "../assets/figures/thresholds/escape.mjs": "sha384-6CUFiUd3XFB3R+RT82qWVVJFGYbnLSGTFMcqtHQJNqcLRTsaeyv3lsLxLrnjoyfk",
   "../assets/figures/thresholds/family.mjs": "sha384-yuzYc5ecKz7KFPGewLaC2gkos4KwwZu/rVfrfsXPv2l8D2kJQJhCGdBzupBJMRBY",
   "../assets/figures/thresholds/model.mjs": "sha384-XI8iTdRVn1/ig5Ygg3TQNtUmn4US4v5bIZ3fzkoCbtt8CXkqMbq810l+mWaFjGoD",
-  "../assets/figures/thresholds/return.mjs": "sha384-0NhxtVQBP/g4g4/OHRNmymECbpssciEd1zr59ID+6BhkIhMa+ZOrrhi28ujw4XJh",
-  "../assets/figures/thresholds/rounds.mjs": "sha384-sHDaN3TOdDQMEw5Li1Y+VctCjq+sdbHl3iDbiL2hIVv1suyxhLbsBJ46D8DBOuyj",
-  "../assets/figures/thresholds/tuned.mjs": "sha384-c1hlu48+Ozk2pYFqCuqosae+snMJKLWqY/otZqvnQkdejOTjcfqNk8SpiHipJk3/",
-  "../assets/figures/thresholds/valley.mjs": "sha384-zjVobIIu2yfB5Is/zDveg5+cx3c8acJ7autzf+pp5URYONXzwc/H9fbAqRejHviJ",
-  "../assets/figures/thresholds/warning.mjs": "sha384-5LHXKBoce5XvEQjCarpIhLX708t0JQHwqtF4CIkyid+cx99ANt+wyCgcN3Fe/556",
+  "../assets/figures/thresholds/return.mjs": "sha384-+mfmjAfECD5njwVPP9Pc2UsafowVilpmvygc+KOuwhZ/ii3TZEZXrq0kjSUtOwV2",
+  "../assets/figures/thresholds/rounds.mjs": "sha384-z2f1Kq/DWzVLX56Sjz9PBWQJsWfrXNMNnwVb1Cl5P5zKHPSPvOJBtZHTlnvk0IVq",
+  "../assets/figures/thresholds/tuned.mjs": "sha384-5QkXclz3nDpJ0cqnDlnr2Y1GFWcQXo6teWgbHEGC14uQ9GxAz++cY8iyVRXaqrRX",
+  "../assets/figures/thresholds/valley.mjs": "sha384-QBkv7znrZp+rU2XpZ1eWF+kPGPvNR6ZIzQ5SBQTvnPqyWkrzTJC7icsuYb4Z26Jd",
+  "../assets/figures/thresholds/warning.mjs": "sha384-nPn60n5AyHrldbWckZyrdZOPgcZlFHCcoqQfyNoJoPp8ivmZaBcUdUVEBfw8r4yL",
   "../assets/machine/axes.mjs": "sha384-otGZbLifBXBRwAenxfhlskK56XRqTLmuHxifc7ctL0KVjcPPFlDAkXFvsX4WNsq+",
   "../assets/machine/columns.mjs": "sha384-HT7SuJuC0dW++qVYBtK5hwzhml2Vx0KnvPVO+95cbI3dG33r2GOzDeQbLngiOBRe",
   "../assets/machine/controls.mjs": "sha384-UNGHh3ibAEuHbPyA7n8lu8DtfV9tKjHTndXCeAtKbrnS56p6dQl3iOnUh8VpFoqL",
   "../assets/machine/curve.mjs": "sha384-SpE09SlEonWAZPqOiIbs+r8Yl62x4TJrZaZr6GFyXTMHAMQXorHp6mMpvKnd/DNf",
-  "../assets/machine/film.mjs": "sha384-0SXkJT0s4rDSCbYSCeBQha3uBDHjkrXwHG/WrWuQ+EduiSTJsL3C7OgpVVgZf530",
-  "../assets/machine/garden.mjs": "sha384-eI8icXc9qq2EkzodWaMJhN8+rFaE94wwHWok/SFylvrClo9EnznuVhDG+QgLS0RF",
-  "../assets/machine/lamps.mjs": "sha384-bzlbiZp/EtUtVo1iClpi6hJQUrDbWIZujXD5LGSI2hGwkCL0X+eqhZa5wYR+MEB5",
+  "../assets/machine/film.mjs": "sha384-Gi8VUVvWfHPQGyEMu5lSGT6+XYw6IaCIBFRXiryDkRZPnW9Vi+rYkz5G3UB/f/Pu",
+  "../assets/machine/garden.mjs": "sha384-i4nMYwriC3uBzja6AUdzpUWtR5Ewv39oj79A3wgD4W4djHucwFuH8QssewPCPsLS",
+  "../assets/machine/lamps.mjs": "sha384-0gegGQxdGsmN3rSksuSLS17JeSzZXY0mspUG++214SVd6qx8MeEBarQQdH5NkUv3",
   "../assets/machine/machine.mjs": "sha384-EMIuyKYO2Sfl1TbF/oCixrEY6vyMPjJn/DrEQ44aH919NG+MxgFpKuMWktGWcwI/",
   "../assets/machine/map.mjs": "sha384-N3h+QZD2SXhwp2Ti7JzfYXe1caaoZm1jrI71CSAvTe08azvnQyMFAkZ1NeRNADpz",
   "../assets/machine/needles.mjs": "sha384-/rYzqyjzZ7kEgdsc6wQPIfY/mRLMjS7uPMSP3XV2YTsMuMp8QTnbKCe76q62XMM8",
@@ -82,7 +85,7 @@
   "../assets/machine/story.mjs": "sha384-qDGuJgio4mq71VIH630Nj+9Bn2qWtVz12EQveZsJnFSi7+KjOHw6XsRvwyWQpLXq",
   "../assets/machine/strip.mjs": "sha384-MxM+tgAe6lzWgZokirJSPNyoVU9a0skBC0PE7tZ/25I1JflA9nMEIlgbQiG2HP6e",
   "../assets/machine/time.mjs": "sha384-t+ZX+suCfpcN7QSGddoc0TZmj9Ziezf1G908QH/RGpAVIDWF25L0QJwY9cvVyJFO",
-  "../assets/machine/worlds.mjs": "sha384-MMrIanWznpjlJGRxeMNy9+g8VcvvGJTmGk38Xzez/LtTpdtyOxPYhIjfwYDPvDUX",
+  "../assets/machine/worlds.mjs": "sha384-r3wbhcMIemGB35BmLyJbwijyYGvyMXjJTQmSAwgGdKOI9/riYqYPsC4VZ3OtldpC",
   "../assets/system/budget.mjs": "sha384-scujvmuIgc+K02oReL3ssFV+JlzAJAOvzNPGrS4M6ztW4VOnDOVnmWBdu7nVtUOk",
   "../assets/system/compile.mjs": "sha384-uXWDB7sYMmq3dQMirvMEL3zcEy8MaVqfQ4dw3LkgQJcP+RdGFCxf2juEiThdch+n",
   "../assets/system/demands.mjs": "sha384-ZuvZ9lEkAhmFZrbnrl/iuS+tzML1yP8SHtdTmjboac3vngCRBq0MigOx7N3NGia0",
@@ -114,7 +117,7 @@
  }
 }</script>
   <script type="module" src="../assets/book/chapter.mjs" integrity="sha384-t76Nmb1H4JvzcvC2jkEk3NRYUoWZsxK19+vAypi83eT8rIB7lM+0ReBfLWw0v9b9"></script>
-  <script defer src="../assets/common/background.js" data-parte="3" integrity="sha384-Aky4Rg0+b9MNiqi0mG3njRohRq60LjcNjrf4Y6u2PuuBOPB+MKWnOADa5b7dm5iX"></script>
+  <script type="module" src="../assets/common/background.mjs" data-part="3" integrity="sha384-dPap/NkLHlng3cumxWbjfICau8M6FUNV5mOxXK1gkP9MrDrPGhJF+5c4F+6DKzDP"></script>
 </head>
 <body>
   <a class="skip" href="#testo">Vai al testo</a>
@@ -437,7 +440,7 @@ show &quot;temperatura&quot; T;"><div class="line whole"><div class="note"><p>Du
 <div class="stage" tabindex="0"><svg class="scene" role="img" aria-label="Tre grafici affiancati della stessa forma: le macchine colpite secondo l’impegno della squadra, la temperatura della serra delle margherite secondo la luce della stella, la temperatura della Terra secondo la luce del Sole; in ciascuno l’andata e il ritorno seguono due vie" viewBox="-29 -54 623 316"><g><g class="axis"><path d="M0 0L0 150L170 150" pathLength="1"></path></g><g class="text "><text x="85" y="-16">schede sull’isola</text></g><g class="text quiet"><text x="85" y="174">impegno della squadra</text></g><g class="axis"><path d="M200 0L200 150L370 150" pathLength="1"></path></g><g class="text "><text x="285" y="-16">margherite</text></g><g class="text quiet"><text x="285" y="174">luce della stella</text></g><g class="axis"><path d="M400 0L400 150L570 150" pathLength="1"></path></g><g class="text "><text x="485" y="-16">Terra</text></g><g class="text quiet"><text x="485" y="174">luce del Sole</text></g><g class="curve blue"><path d="M0 0L2.8 0.9L5.7 1.9L8.5 2.8L11.3 3.8L14.2 4.8L17 5.8L19.8 6.8L22.7 7.8L25.5 8.8L28.3 9.9L31.2 10.9L34 12L36.8 13.1L39.7 14.2L42.5 15.3L45.3 16.5L48.2 17.7L51 18.9L53.8 20.1L56.7 21.3L59.5 22.6L62.3 23.9L65.2 25.2L68 26.5L70.8 27.9L73.7 29.4L76.5 30.8L79.3 32.3L82.2 33.9L85 35.5L87.8 37.1L90.7 38.8L93.5 40.6L96.3 42.5L99.2 44.5L102 46.5L104.8 48.7L107.7 51.1L110.5 53.6L113.3 56.4L116.2 59.5L119 63.2L121.8 67.6L124.7 74.3L127.5 150L130.3 150L133.2 150L136 150L138.8 150L141.7 150L144.5 150L147.3 150L150.2 150L153 150L155.8 150L158.7 150L161.5 150L164.3 150L167.2 150L170 150" pathLength="1" stroke-dasharray="1 2"></path></g><g class="curve amber"><path d="M170 150L167.2 150L164.3 150L161.5 150L158.7 150L155.8 150L153 150L150.2 150L147.3 150L144.5 150L141.7 150L138.8 150L136 150L133.2 150L130.3 150L127.5 150L124.7 150L121.8 150L119 150L116.2 150L113.3 150L110.5 150L107.7 150L104.8 150L102 150L99.2 150L96.3 150L93.5 150L90.7 150L87.8 150L85 150L82.2 150L79.3 150L76.5 150L73.7 150L70.8 150L68 150L65.2 150L62.3 150L59.5 150L56.7 150L53.8 150L51 150L48.2 150L45.3 150L42.5 150L39.7 14.2L36.8 13.1L34 12L31.2 10.9L28.3 9.9L25.5 8.8L22.7 7.8L19.8 6.8L17 5.8L14.2 4.8L11.3 3.8L8.5 2.8L5.7 1.9L2.8 0.9L0 0" pathLength="1" stroke-dasharray="1 2"></path></g><g class="curve blue"><path d="M200 148.3L201.9 145.7L203.9 143.2L205.8 140.7L207.7 138.3L209.7 135.9L211.6 133.5L213.5 131.1L215.5 128.6L217.4 87.3L219.3 85.6L221.3 84.5L223.2 84.1L225.1 84.3L227 84.6L229 84.9L230.9 85.3L232.8 85.7L234.8 86L236.7 86.4L238.6 86.7L240.6 87.1L242.5 87.4L244.4 87.7L246.4 88.1L248.3 88.4L250.2 88.7L252.2 88.9L254.1 89.2L256 89.5L258 89.8L259.9 90L261.8 90.2L263.8 90.5L265.7 90.7L267.6 90.9L269.5 91.2L271.5 91.4L273.4 91.6L275.3 91.8L277.3 92L279.2 92.2L281.1 92.3L283.1 92.5L285 92.7L286.9 92.8L288.9 93L290.8 93.1L292.7 93.3L294.7 93.4L296.6 93.5L298.5 93.7L300.5 93.8L302.4 93.9L304.3 93.9L306.3 94L308.2 94L310.1 94L312 93.9L314 93.8L315.9 93.5L317.8 93.2L319.8 92.8L321.7 92.2L323.6 91.6L325.6 90.8L327.5 90L329.4 89.2L331.4 88.2L333.3 87.2L335.2 86.1L337.2 85L339.1 83.8L341 82.4L343 80.9L344.9 79.1L346.8 76.8L348.8 14.5L350.7 13.2L352.6 12L354.5 10.8L356.5 9.5L358.4 8.3L360.3 7.1L362.3 5.9L364.2 4.7L366.1 3.5L368.1 2.3L370 1.1" pathLength="1" stroke-dasharray="1 2"></path></g><g class="curve amber"><path d="M370 1.1L368.1 2.3L366.1 3.5L364.2 4.7L362.3 5.9L360.3 7.1L358.4 8.3L356.5 9.5L354.5 10.8L352.6 12L350.7 13.2L348.8 14.5L346.8 15.8L344.9 17L343 18.3L341 19.6L339.1 20.9L337.2 22.2L335.2 23.5L333.3 24.8L331.4 26.1L329.4 27.5L327.5 28.8L325.6 30.2L323.6 31.5L321.7 32.9L319.8 34.3L317.8 35.7L315.9 37.1L314 38.5L312 39.9L310.1 41.3L308.2 42.7L306.3 44.2L304.3 45.7L302.4 47.1L300.5 48.7L298.5 50.7L296.6 93.5L294.7 93.4L292.7 93.3L290.8 93.1L288.9 93L286.9 92.8L285 92.7L283.1 92.5L281.1 92.3L279.2 92.2L277.3 92L275.3 91.8L273.4 91.6L271.5 91.4L269.5 91.2L267.6 90.9L265.7 90.7L263.8 90.5L261.8 90.2L259.9 90L258 89.8L256 89.5L254.1 89.2L252.2 88.9L250.2 88.7L248.3 88.4L246.4 88.1L244.4 87.7L242.5 87.4L240.6 87.1L238.6 86.7L236.7 86.4L234.8 86L232.8 85.7L230.9 85.3L229 84.9L227 84.6L225.1 84.3L223.2 84.1L221.3 84.5L219.3 85.6L217.4 87.3L215.5 89.3L213.5 91.6L211.6 94.1L209.7 96.9L207.7 100L205.8 103.8L203.9 109.9L201.9 145.7L200 148.3" pathLength="1" stroke-dasharray="1 2"></path></g><g class="curve blue"><path d="M570 8.1L567.2 8.9L564.3 9.6L561.5 10.4L558.7 11.1L555.8 11.9L553 12.6L550.2 13.4L547.3 14.2L544.5 14.9L541.7 15.7L538.8 16.5L536 17.3L533.2 18.1L530.3 18.9L527.5 19.7L524.7 20.5L521.8 21.3L519 22.1L516.2 22.9L513.3 23.8L510.5 24.6L507.7 25.4L504.8 26.3L502 27.1L499.2 28L496.3 28.9L493.5 29.7L490.7 30.6L487.8 31.5L485 32.4L482.2 33.3L479.3 34.2L476.5 35.2L473.7 36.1L470.8 37.1L468 38.1L465.2 39.1L462.3 40.1L459.5 41.1L456.7 42.2L453.8 43.3L451 44.4L448.2 45.6L445.3 46.9L442.5 48.2L439.7 49.6L436.8 51.3L434 53.3L431.2 56.6L428.3 130.5L425.5 131.3L422.7 132.1L419.8 132.9L417 133.8L414.2 134.6L411.3 135.4L408.5 136.3L405.7 137.1L402.8 138L400 138.8" pathLength="1" stroke-dasharray="1 2"></path></g><g class="curve amber"><path d="M400 138.8L402.8 138L405.7 137.1L408.5 136.3L411.3 135.4L414.2 134.6L417 133.8L419.8 132.9L422.7 132.1L425.5 131.3L428.3 130.5L431.2 129.7L434 128.9L436.8 128.1L439.7 127.3L442.5 126.6L445.3 125.8L448.2 125L451 124.2L453.8 123.5L456.7 122.7L459.5 121.9L462.3 121.2L465.2 120.4L468 119.7L470.8 118.9L473.7 118.2L476.5 117.4L479.3 116.7L482.2 116L485 115.2L487.8 114.5L490.7 113.7L493.5 113L496.3 112.3L499.2 111.5L502 110.8L504.8 110L507.7 109.3L510.5 108.5L513.3 107.8L516.2 107L519 106.2L521.8 105.4L524.7 104.6L527.5 103.8L530.3 102.9L533.2 102.1L536 101.2L538.8 100.2L541.7 99.2L544.5 98.1L547.3 96.8L550.2 95.3L553 92.7L555.8 11.9L558.7 11.1L561.5 10.4L564.3 9.6L567.2 8.9L570 8.1" pathLength="1" stroke-dasharray="1 2"></path></g></g><g></g><g><g class="key blue"><rect class="mark" x="0" y="198" width="14" height="14"></rect><text x="24" y="210">andata</text></g><g class="key amber"><rect class="mark" x="0" y="222" width="14" height="14"></rect><text x="24" y="234">ritorno</text></g></g></svg></div>
 <figcaption><b>Fig. 14.9</b> Tre sistemi di natura diversa. In ciascuno la via dell’andata non coincide con quella del ritorno.</figcaption>
 </figure>
-<div class="wide" tabindex="0"><table><thead><tr><th>Aspetto</th><th>Le schede sull’isola</th><th>La serra delle margherite</th><th>La Terra e il ghiaccio</th></tr></thead><tbody><tr><td>I due stati</td><td>Isola pulita, isola invasa</td><td>Giardino, deserto</td><td>Clima temperato, gelo</td></tr><tr><td>L’anello che aggrava</td><td>Ogni macchina colpita ne colpisce altre</td><td>Meno fiori, meno ombra per i fiori</td><td>Più ghiaccio, meno calore</td></tr><tr><td>L’anello che trattiene</td><td>Il lavoro della squadra</td><td>La concorrenza fra i colori</td><td>Il calore emesso</td></tr><tr><td>Che cosa sposta la soglia</td><td>Il numero degli uomini nella squadra</td><td>La luce della stella</td><td>La luce del Sole, i gas dell’aria</td></tr><tr><td>La via del ritorno</td><td>Una squadra molto più numerosa</td><td>Una stella molto più debole</td><td>Milioni di anni di vulcani</td></tr></tbody></table></div><p>Le tre colonne hanno in comune una forma matematica e poco altro. La forma consente di trasferire alcune previsioni, per esempio che il ritorno richiederà più dell’andata e che vicino alla soglia il sistema rallenterà. Non consente di trasferire i valori, né di concludere che la Terra sia malata come un’isola. Un’analogia di questo genere suggerisce che cosa cercare, e lascia da fare per intero il lavoro di trovarlo.</p><p>Per la domanda che percorre questa parte del libro il capitolo aggiunge un elemento. Una Terra che si è ghiacciata almeno due volte non è stata protetta da un regolatore degno di fiducia. È ritornata per una via che dipende dai vulcani, i quali non hanno alcun rapporto con la vita, e che la vita ha attraversato in qualche angolo rimasto liquido. Chi sostiene che la Terra sia omeostatica deve intendere una parola che comprenda anche questo. Occorre infine una precisazione. Le soglie di cui si discute oggi, quelle delle calotte della Groenlandia e dell’Antartide, delle foreste tropicali e delle correnti dell’Atlantico, sono diverse da quella di Budyko, riguardano un riscaldamento e sono molto più vicine. Hanno in comune con essa la figura.</p>
+<div class="wide" tabindex="0"><table><thead><tr><th>Aspetto</th><th>Le schede sull’isola</th><th>La serra delle margherite</th><th>La Terra e il ghiaccio</th></tr></thead><tbody><tr><td>I due stati</td><td>Isola pulita, isola invasa</td><td>Giardino, deserto</td><td>Clima temperato, gelo</td></tr><tr><td>L’anello che aggrava</td><td>Ogni macchina colpita ne colpisce altre</td><td>Meno fiori, meno ombra per i fiori</td><td>Più ghiaccio, meno calore</td></tr><tr><td>L’anello che trattiene</td><td>Il lavoro della squadra</td><td>La concorrenza fra i colori</td><td>Il calore emesso</td></tr><tr><td>Che cosa sposta la soglia</td><td>Il numero degli uomini nella squadra</td><td>La luce della stella</td><td>La luce del Sole, i gas dell’aria</td></tr><tr><td>La via del ritorno</td><td>Una squadra molto più numerosa</td><td>Una stella molto più debole</td><td>Milioni di anni di vulcani</td></tr></tbody></table></div><p>Le tre colonne hanno in comune una forma matematica e poco altro. La forma consente di trasferire alcune previsioni, per esempio che il ritorno richiederà più dell’andata e che vicino alla soglia il sistema rallenterà. Non consente di trasferire i valori, né di concludere che la Terra sia malata. Un’analogia di questo genere suggerisce che cosa cercare, e lascia da fare per intero il lavoro di trovarlo.</p><p>Per la domanda che percorre questa parte del libro il capitolo aggiunge un elemento. Una Terra che si è ghiacciata almeno due volte non è stata protetta da un regolatore degno di fiducia. È ritornata per una via che dipende dai vulcani, i quali non hanno alcun rapporto con la vita, e che la vita ha attraversato in qualche angolo rimasto liquido. Chi sostiene che la Terra sia omeostatica deve intendere una parola che comprenda anche questo. Occorre infine una precisazione. Le soglie di cui si discute oggi, quelle delle calotte della Groenlandia e dell’Antartide, delle foreste tropicali e delle correnti dell’Atlantico, sono diverse da quella di Budyko, riguardano un riscaldamento e sono molto più vicine. Hanno in comune con essa la figura.</p>
 </section>
 <section id="terra">
 <h2>Dall’isola alla Terra</h2>
@@ -456,7 +459,7 @@ show &quot;temperatura&quot; T;"><div class="line whole"><div class="note"><p>Du
 </section>
 <section id="porte">
 <h2>Le tre porte</h2>
-<p>Il trentottesimo giorno il cielo si aprì. Bryum era bianca fino al colmo, e il sole vi scivolava sopra senza entrare. Alnus aveva smesso di guardare il termometro e guardava la stufa, il cui fumo da dieci giorni non trovava più pietre da consumare. Il trentanovesimo giorno, verso mezzogiorno, una lastra di ghiaccio si staccò dal vetro, e un’ora dopo non ve n’era più. La sera dentro la serra faceva più caldo che nelle cucine.</p><p>Il quarantesimo giorno le porte furono aperte. In Hedera tutto era morto. In Bellis le margherite erano vive, e quasi tutte bianche. In Bryum i muschi erano anneriti, tranne una macchia verde larga come una mano, dietro la stufa. Lo scrivano Cyperus prese i tre registri e domandò quali dovesse portare in archivio. Il provveditore Ilex rispose che li avrebbe portati tutti e tre, e che da quel giorno si sarebbe fatto sempre così.</p><p>Poi ritornò nella propria stanza. La macchina aveva girato per quaranta giorni alla velocità consueta, le vasche erano al livello, le lampade dei sentieri si erano fermate, il Timo aveva scoperto due schede. Prese il registro delle cariche e lo aprì alla riga rimasta in bianco.</p>
+<p>Il trentottesimo giorno il cielo si aprì. Bryum era bianca fino al colmo, e il sole vi scivolava sopra senza entrare. Alnus aveva smesso di guardare il termometro e guardava la stufa, il cui gas da una settimana non trovava più pietre da consumare. Il trentanovesimo giorno, verso mezzogiorno, una lastra di ghiaccio si staccò dal vetro, e un’ora dopo non ve n’era più. La sera dentro la serra faceva più caldo che nelle cucine.</p><p>Il quarantesimo giorno le porte furono aperte. In Hedera tutto era morto. In Bellis le margherite erano vive, e quasi tutte bianche. In Bryum i muschi erano anneriti, tranne una macchia verde larga come una mano, dietro la stufa. Lo scrivano Cyperus prese i tre registri e domandò quali dovesse portare in archivio. Il provveditore Ilex rispose che li avrebbe portati tutti e tre, e che da quel giorno si sarebbe fatto sempre così.</p><p>Poi ritornò nella propria stanza. La macchina aveva girato per quaranta giorni alla velocità consueta, le vasche erano al livello, le lampade dei sentieri si erano fermate, il Timo aveva scoperto due schede. Prese il registro delle cariche e lo aprì alla riga rimasta in bianco.</p>
 </section>
 <section id="esercizi">
 <h2>Esercizi</h2>
@@ -515,7 +518,7 @@ show &quot;temperatura&quot; T;"><div class="line whole"><div class="note"><p>Du
 <h2>Per approfondire</h2>
 <ul><li>M. I. Budyko, <em>The Effect of Solar Radiation Variations on the Climate of the Earth</em>, «Tellus» 21 (1969), pp. 611-619; W. D. Sellers, <em>A Global Climatic Model Based on the Energy Balance of the Earth-Atmosphere System</em>, «Journal of Applied Meteorology» 8 (1969), pp. 392-400.</li><li>G. Nicolis, I. Prigogine, <em>La complessità. Esplorazioni nei nuovi campi della scienza</em>, Einaudi, Torino 1991, pp. 261-267. L’equazione del bilancio e l’effetto delle fluttuazioni.</li><li>P. F. Hoffman, A. J. Kaufman, G. P. Halverson, D. P. Schrag, <em>A Neoproterozoic Snowball Earth</em>, «Science» 281 (1998), pp. 1342-1346.</li><li>R. T. Pierrehumbert, <em>Climate Dynamics of a Hard Snowball Earth</em>, «Journal of Geophysical Research» 110 (2005), D01111.</li><li>R. Benzi, G. Parisi, A. Sutera, A. Vulpiani, <em>Stochastic Resonance in Climatic Change</em>, «Tellus» 34 (1982), pp. 10-16; C. Nicolis, <em>Stochastic Aspects of Climatic Transitions. Response to a Periodic Forcing</em>, ivi, pp. 1-9.</li><li>V. Dakos e altri, <em>Slowing Down as an Early Warning Signal for Abrupt Climate Change</em>, «Proceedings of the National Academy of Sciences» 105 (2008), pp. 14308-14312.</li><li>T. Tyrrell, <em>On Gaia</em>, Princeton University Press, Princeton 2013, capitolo 8.</li></ul>
 </section>
-<p class="onward"><span></span> Capitolo 15 · <a href="../regolatori/">Regolatori a confronto</a></p>
+<p class="onward">Capitolo 15 · <a href="../regolatori/">Regolatori a confronto</a></p>
       </article>
     </div>
   </main>

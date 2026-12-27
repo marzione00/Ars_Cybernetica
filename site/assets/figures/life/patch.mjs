@@ -3,20 +3,10 @@
 import { svg } from '../../common/dom.mjs';
 import { put } from '../../system/forms.mjs';
 import { Board } from '../../system/life.mjs';
+import { centre, extent, outline } from './places.mjs';
 
-const ROW = Math.sqrt(3) / 2;
-const one = value => Number(value.toFixed(1));
+const FULL = { square: 0.9, hexagon: 0.94 }; // how much of its room a place takes
 
-/** The outline of a place, from its centre, on a board whose places are `size` apart. */
-function outline(lattice, size) {
-  if (lattice === 'square') {
-    const r = one(size * 0.45);
-    return `m${-r} ${-r}h${2 * r}v${2 * r}h${-2 * r}z`;
-  }
-  const r = size * 0.47;
-  const [a, b] = [one(r * 1.1547), one(r * 0.57735)];
-  return `m0 ${-a}l${one(r)} ${b}v${a}l${one(-r)} ${b}l${one(-r)} ${-b}v${-a}z`;
-}
 export class Patch {
   /**
    * wide and high are the places that are seen, corner the point of the drawing where they begin; empty: false draws only
@@ -24,9 +14,8 @@ export class Patch {
    */
   constructor(scene, { lattice = 'square', wide, high, size, corner = [0, 0], empty = true }) {
     Object.assign(this, { lattice, wide, high, size, corner });
-    this.outline = outline(lattice, size);
-    const [width, height] =
-      lattice === 'square' ? [wide * size, high * size] : [(wide + 0.5) * size, (high * ROW + 0.3) * size];
+    this.outline = outline(lattice, size * FULL[lattice]);
+    const [width, height] = extent(lattice, wide, high).map(v => v * size);
     this.measures = [width, height];
     scene.room(corner, [corner[0] + width, corner[1] + height]);
     const part = (name, colour) => {
@@ -44,9 +33,7 @@ export class Patch {
   }
   centre([x, y]) {
     const { corner, size, lattice } = this;
-    const [across, down] =
-      lattice === 'square' ? [x + 0.5, y + 0.5] : [x + 0.5 + (((y % 2) + 2) % 2) / 2, 0.58 + y * ROW];
-    return [one(corner[0] + across * size), one(corner[1] + down * size)];
+    return centre(lattice, x, y).map((v, axis) => Number((corner[axis] + v * size).toFixed(1)));
   }
   path(places) {
     return places.map(place => `M${this.centre(place).join(' ')}${this.outline}`).join('');
@@ -64,6 +51,11 @@ export const living = (board, [left, top] = [0, 0]) =>
     .filter(i => board.cells[i])
     .map(i => [(i % board.wide) - left, Math.floor(i / board.wide) - top]);
 
+/** long: the generations that the moments of a figure reach; gives the one that is drawn at a point of a moment. */
+export const passing = long => (k, t) => {
+  const from = k ? long[k - 1] : 0;
+  return Math.round(from + (long[k] - from) * t);
+};
 /** at(t) gives the living places of a form at a generation; the point is where it stands, on a board so large. */
 export function follow(lattice, name, { side = 60, point, corner } = {}) {
   const board = put(new Board(lattice, side), name, point);

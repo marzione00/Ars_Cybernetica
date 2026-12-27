@@ -4,7 +4,7 @@ import { it } from '../../common/i18n.mjs';
 import { number, percent } from '../../common/numbers.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { mix } from '../engine/space.mjs';
-import { along, plot } from './plot.mjs';
+import { along, plot } from '../engine/plot.mjs';
 
 const RATIOS = [0.8, 0.8, 2, 5];
 /** The share that carries the card when the two rates are equal. */

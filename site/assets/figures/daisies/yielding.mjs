@@ -1,7 +1,7 @@
 // Daisies that adapt to the temperature as it is: they live longer, and regulate nothing.
 import { it } from '../../common/i18n.mjs';
 import { number, whole } from '../../common/numbers.mjs';
-import { along, plot } from '../contagion/plot.mjs';
+import { along, plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { bare, follow } from './model.mjs';
 

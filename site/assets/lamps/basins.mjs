@@ -1,5 +1,6 @@
 // The map of the states of a small network: every point is a state of all the lamps, and leads to another. In the end
 // every way enters a ring. The states that end in the same ring form a basin.
+import { colours, sharpen } from '../play/canvas.mjs';
 
 const ROOM = 5; // between two basins, in pixels
 const TURN = 2 * Math.PI;
@@ -83,20 +84,14 @@ export class Basins {
           centre[1] + scale * (y + r * far * Math.sin(angle)),
         ];
     });
-    const sharp = Math.min(2, devicePixelRatio || 1);
-    for (const one of [this.canvas, this.still]) {
-      one.width = Math.round(width * sharp);
-      one.height = Math.round(height * sharp);
-      one.getContext('2d').setTransform(sharp, 0, 0, sharp, 0, 0);
-    }
+    sharpen(width, height, this.canvas, this.still);
     Object.assign(this, { states, width, height });
     this.dress();
   }
   colour = basin => this.colours[basin % this.colours.length];
   dress() {
     if (!this.states) return;
-    const style = getComputedStyle(this.canvas);
-    const colour = name => style.getPropertyValue(name).trim();
+    const colour = colours(this.canvas);
     this.colours = [1, 2, 3, 4, 5, 6].map(i => colour(`--basin-${i}`));
     this.mark = colour('--mark-of-lamp');
     this.paint();

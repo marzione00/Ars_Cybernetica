@@ -1,10 +1,4 @@
 /* The laboratory of the game of life: the pavement, its commands, the rule, the forms. */
-.table-of-life {
-  display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(0, 2fr);
-  gap: 18px 26px;
-  margin-top: 18px;
-}
 .pavement-frame {
   padding: 10px;
   border: 1px solid var(--line-2);
@@ -45,37 +39,6 @@
   .finger {
     display: inline-flex;
   }
-}
-.numbers {
-  margin-top: 12px;
-  font-family: var(--mono);
-  color: var(--accent);
-}
-.said {
-  min-height: 3em;
-  margin-top: 4px;
-}
-.table-of-life .side {
-  display: grid;
-  align-content: start;
-  gap: 14px;
-  padding: 14px 18px;
-  border: 1px solid var(--line-2);
-  background: var(--surface);
-}
-.table-of-life .side h2 {
-  margin: 4px 0 0;
-  font-size: 1.15rem;
-}
-.told {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 18px 26px;
-  align-items: start;
-  margin-top: 8px;
-}
-.told table {
-  min-width: 0;
 }
 .rule {
   display: grid;
@@ -165,9 +128,6 @@
   font-weight: 400;
 }
 @media (max-width: 860px) {
-  .table-of-life {
-    grid-template-columns: minmax(0, 1fr);
-  }
   .forms {
     grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
   }

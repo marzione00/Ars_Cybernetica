@@ -1,7 +1,7 @@
 // How well a climate follows the rhythm, against the strength of the disorder: too little and too much are both bad.
 import { it } from '../../common/i18n.mjs';
 import { number, percent } from '../../common/numbers.mjs';
-import { plot } from '../contagion/plot.mjs';
+import { plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 
 /** Noise → the excess of the time spent on the side of the rhythm: means of four hundred periods. */

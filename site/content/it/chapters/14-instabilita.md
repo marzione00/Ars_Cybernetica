@@ -243,7 +243,7 @@ Tre sistemi di natura diversa. In ciascuno la via dell’andata non coincide con
 | Che cosa sposta la soglia | Il numero degli uomini nella squadra | La luce della stella | La luce del Sole, i gas dell’aria |
 | La via del ritorno | Una squadra molto più numerosa | Una stella molto più debole | Milioni di anni di vulcani |
 
-Le tre colonne hanno in comune una forma matematica e poco altro. La forma consente di trasferire alcune previsioni, per esempio che il ritorno richiederà più dell’andata e che vicino alla soglia il sistema rallenterà. Non consente di trasferire i valori, né di concludere che la Terra sia malata come un’isola. Un’analogia di questo genere suggerisce che cosa cercare, e lascia da fare per intero il lavoro di trovarlo.
+Le tre colonne hanno in comune una forma matematica e poco altro. La forma consente di trasferire alcune previsioni, per esempio che il ritorno richiederà più dell’andata e che vicino alla soglia il sistema rallenterà. Non consente di trasferire i valori, né di concludere che la Terra sia malata. Un’analogia di questo genere suggerisce che cosa cercare, e lascia da fare per intero il lavoro di trovarlo.
 
 Per la domanda che percorre questa parte del libro il capitolo aggiunge un elemento. Una Terra che si è ghiacciata almeno due volte non è stata protetta da un regolatore degno di fiducia. È ritornata per una via che dipende dai vulcani, i quali non hanno alcun rapporto con la vita, e che la vita ha attraversato in qualche angolo rimasto liquido. Chi sostiene che la Terra sia omeostatica deve intendere una parola che comprenda anche questo. Occorre infine una precisazione. Le soglie di cui si discute oggi, quelle delle calotte della Groenlandia e dell’Antartide, delle foreste tropicali e delle correnti dell’Atlantico, sono diverse da quella di Budyko, riguardano un riscaldamento e sono molto più vicine. Hanno in comune con essa la figura.
 
@@ -265,7 +265,7 @@ Vulcani, rocce, ghiaccio, microbi e margherite. La storia di un pianeta scelto d
 
 ## Le tre porte {#porte}
 
-Il trentottesimo giorno il cielo si aprì. Bryum era bianca fino al colmo, e il sole vi scivolava sopra senza entrare. Alnus aveva smesso di guardare il termometro e guardava la stufa, il cui fumo da dieci giorni non trovava più pietre da consumare. Il trentanovesimo giorno, verso mezzogiorno, una lastra di ghiaccio si staccò dal vetro, e un’ora dopo non ve n’era più. La sera dentro la serra faceva più caldo che nelle cucine.
+Il trentottesimo giorno il cielo si aprì. Bryum era bianca fino al colmo, e il sole vi scivolava sopra senza entrare. Alnus aveva smesso di guardare il termometro e guardava la stufa, il cui gas da una settimana non trovava più pietre da consumare. Il trentanovesimo giorno, verso mezzogiorno, una lastra di ghiaccio si staccò dal vetro, e un’ora dopo non ve n’era più. La sera dentro la serra faceva più caldo che nelle cucine.
 
 Il quarantesimo giorno le porte furono aperte. In Hedera tutto era morto. In Bellis le margherite erano vive, e quasi tutte bianche. In Bryum i muschi erano anneriti, tranne una macchia verde larga come una mano, dietro la stufa. Lo scrivano Cyperus prese i tre registri e domandò quali dovesse portare in archivio. Il provveditore Ilex rispose che li avrebbe portati tutti e tre, e che da quel giorno si sarebbe fatto sempre così.
 

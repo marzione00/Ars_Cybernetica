@@ -10,9 +10,8 @@ export function workshopPage() {
     `          <button type="button" role="tab" id="tab-${name}" aria-controls="panel-${name}" aria-selected="${first}"${first ? '' : ' tabindex="-1"'}>${text}</button>`;
   const panel = (name, first) =>
     `      <div id="panel-${name}" class="panel" role="tabpanel" aria-labelledby="tab-${name}" tabindex="0"${first ? '' : ' hidden'}></div>`;
-  // The chapters that are not ready are announced, and cannot be chosen.
   const option = one =>
-    `            <option value="${one.number}"${one.ready ? '' : ' disabled'}>${one.number} · ${escape(titleOf(one))}</option>`;
+    `            <option value="${one.number}">${one.number} · ${escape(titleOf(one))}</option>`;
   const choices = byPart((part, chapters) =>
     [
       `          <optgroup label="${escape(part.name)}">`,

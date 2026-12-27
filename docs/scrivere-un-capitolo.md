@@ -1,6 +1,6 @@
 # Scrivere un capitolo
 
-Registro, impianto e convenzioni sono nella [guida di stile](stile.md). Qui si trova il formato dei manoscritti, che stanno in `site/content/it/chapters/` e `site/content/en/chapters/`, con lo stesso nome nelle due lingue: due cifre, un trattino, il percorso della pagina (`04-proprio.md`).
+Registro, impianto e convenzioni sono nella [guida di stile](stile.md). Qui si trova il formato dei manoscritti, che stanno in `site/content/it/chapters/` e `site/content/en/chapters/`, con lo stesso nome nelle due lingue: due cifre, un trattino, il percorso della pagina (`05-proprio.md`).
 
 ## Intestazione
 
@@ -12,7 +12,7 @@ copertina: porto
 ---
 ```
 
-`copertina` è il nome di una figura. Titolo, parte, simbolo e domanda del capitolo stanno in `site/assets/book/chapters.mjs`; un capitolo entra nel sito quando la sua voce riceve `ready: true`.
+`copertina` è il nome di una figura. Titolo, parte, simbolo e domanda del capitolo stanno in `site/assets/book/chapters.mjs`.
 
 ## Sezioni e testo
 
@@ -39,7 +39,6 @@ Un esercizio comincia con `### Esercizio: Titolo {#nome}`, in inglese `### Exerc
 | `suggerimento` | uno o più, mostrati uno alla volta |
 | `risposta` | la soluzione ragionata di un esercizio da svolgere a mano |
 | `inizio`, `soluzione`, `sbagliata` | i programmi di un esercizio dell’officina; `sbagliata` è una risposta plausibile che la verifica deve respingere |
-| `regola vieta="…" richiede="…"` | un’espressione regolare da escludere o da pretendere, con il messaggio |
 
 La verifica confronta ciò che i due programmi calcolano: con `confronta=valori`, che è il caso ordinario, le medie dei valori mostrati su ventiquattro campioni; con `confronta=andamento` il corso degli stati.
 

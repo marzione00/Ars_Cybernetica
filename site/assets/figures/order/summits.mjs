@@ -1,7 +1,7 @@
 // How high a species climbs on a still landscape, against the number of links between its traits.
 import { it } from '../../common/i18n.mjs';
 import { number, whole } from '../../common/numbers.mjs';
-import { plot } from '../contagion/plot.mjs';
+import { plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { BOOK, SUMMITS } from './measured.mjs';
 

@@ -1,14 +1,14 @@
 // A gale that asks for more steam than the valve can give: the second wheel goes on counting, and must undo its count.
 import { it } from '../../common/i18n.mjs';
 import { number, whole } from '../../common/numbers.mjs';
-import { plot } from '../contagion/plot.mjs';
+import { plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
-import { WANTED, voyage } from './model.mjs';
+import { WANTED, course } from './model.mjs';
 
 const TIME = 160;
 const GALE = { K: 25, q: 5, wind: 5, to: 70, most: 120 };
-export const HEEDLESS = voyage(GALE, TIME);
-export const CAREFUL = voyage({ ...GALE, careful: true }, TIME);
+export const HEEDLESS = course(GALE, TIME);
+export const CAREFUL = course({ ...GALE, careful: true }, TIME);
 export const when = (list, time) => list.find(({ t }) => t >= time - 1e-9);
 
 export function figure() {

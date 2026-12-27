@@ -1,5 +1,17 @@
 # Cronologia
 
+Ogni voce chiama i capitoli con il numero che avevano allora. La 0.15.0 ne ha aggiunto uno prima delle definizioni di Gaia e la 0.16.0 uno alla fine della prima parte, e i successivi sono avanzati.
+
+## 0.16.1
+
+27 dicembre 2026. Revisione del libro, del codice e dei documenti, alla ricerca di incoerenze e di residui delle versioni precedenti.
+
+- Vicenda: i tubi delle prime due serre sono stati rifatti la notte prima dello sbarco di Ilex, e il secondo capitolo comincia cinque giorni dopo; le pietre di Bryum scendono dal Tifone, dove una frase le chiamava ancora zavorra; le date del gelo tornano; fra i registri dell’ultimo capitolo compare quello dei sassi.
+- Contenuto: il carbonio che passa ogni anno per i viventi è circa mille volte quello dei vulcani in entrambi i capitoli che ne parlano; il capitolo 1 annuncia i dieci capitoli che precedono le definizioni di Gaia; il capitolo 15 risponde alla domanda della riga in bianco e presenta per ciò che è la griglia dei dieci regolatori.
+- Fonti: corretti i numeri dei capitoli in due opere e nelle sezioni «Dall’isola alla Terra»; le mappe di Edelman, Kauffman, Nicolis e Prigogine dicono dove il libro usa ciascun modello, al posto delle figure che si progettava di disegnare.
+- Codice: i quattro laboratori hanno una parte comune in `play/`; gli esagoni si disegnano con una sola geometria; gli stili di ogni pagina sono separati da quelli della pagina di ingresso; lo sfondo è diviso in alveare e micelio. Tolti i capitoli in preparazione, le regole degli esercizi mai usate, le classi senza impiego e i nomi della vecchia ambientazione.
+- Prove: le funzioni ripetute sono raccolte in `tests/support/`, e il controllo sulle classi degli stili è più severo.
+
 ## 0.16.0
 
 27 dicembre 2026. Il gioco della vita e le lampade di Kauffman.
@@ -45,7 +57,6 @@
 - Corretta una regola di stile che riempiva l’area sotto le curve dei banchi; una prova nel browser la sorveglia.
 - Uso senza rete: in circa una visita su settanta un modulo si perdeva e figure e banchi restavano fermi. Il service worker risponde ora con i byte che ha verificato.
 
-
 ## 0.12.0
 
 26 dicembre 2026. Capitolo 12, «Le soglie del clima», in italiano e in inglese. Con esso la terza parte è completa.
@@ -53,14 +64,12 @@
 - Nove figure e la copertina, cinque banchi di prova, quattro esercizi.
 - Il bilancio del calore con il ghiaccio, il suo incontro con il termostato delle rocce e la risonanza stocastica, scritti nel linguaggio dell’officina senza aggiunte.
 
-
 ## 0.11.0
 
 26 dicembre 2026. Capitolo 11, «I cicli della Terra», in italiano e in inglese.
 
 - Nove figure e la copertina, quattro banchi di prova, quattro esercizi.
 - Il termostato delle rocce, l’anello delle nuvole e il ciclo dell’azoto marino, scritti nel linguaggio dell’officina senza aggiunte.
-
 
 ## 0.10.0
 
@@ -70,14 +79,12 @@
 - Il modello di Watson e Lovelock è scritto per intero nel linguaggio dell’officina, che non ha richiesto alcuna aggiunta.
 - Una prova delle figure controlla che nel primo momento ogni parola sia leggibile oppure nascosta.
 
-
 ## 0.9.0
 
 26 dicembre 2026. Capitolo 9, «Le definizioni di Gaia», in italiano e in inglese. Con esso comincia la terza parte.
 
 - Otto figure e la copertina, quattro banchi di prova, quattro esercizi.
 - Pianeti con retroazioni estratte a sorte nel linguaggio dell’officina (`worlds`, `lived`, `again`), con la vista «Pianeti». È una riduzione del modello di Tyrrell del 2020, e segue due volte la storia di ciascun pianeta per distinguere il meccanismo dalla fortuna.
-
 
 ## 0.8.0
 
@@ -87,7 +94,6 @@
 - Le reti booleane casuali di Kauffman nel linguaggio dell’officina (`lamps`, `still`, `cycle`, `touched`), con la vista «Lampade»: una riga per ogni rintocco, e l’effetto di una sola inversione.
 - La prova dei banchi nel browser sposta i cursori di più tacche, perché i risultati che contano eventi possono non cambiare alla prima.
 
-
 ## 0.7.0
 
 26 dicembre 2026. Capitolo 2, «Cercare senza conoscere», in italiano e in inglese.
@@ -96,14 +102,12 @@
 - L’omeostato di Ashby nel linguaggio dell’officina (`homeostat`, `jumps`, `calm`), con la vista «Unità»: scostamenti, limiti e cambiamenti dei collegamenti, ora per ora.
 - Le viste con molte grandezze affiancate condividono un solo modulo, `machine/columns.mjs`.
 
-
 ## 0.6.0
 
 26 dicembre 2026. Capitolo 1, «Correggere dopo l’errore», in italiano e in inglese.
 
 - Nove figure e la copertina, cinque banchi di prova, quattro esercizi. Il linguaggio dell’officina è rimasto quello della versione precedente.
 - `figures/engine/solve.mjs` integra le equazioni delle figure con il metodo dell’officina, e servirà ai capitoli sul clima.
-
 
 ## 0.5.1
 

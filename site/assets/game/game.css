@@ -1,31 +1,11 @@
 /* The page of the game: the island, the air, the choices of the reader, the four species. */
-.menu {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  color: var(--soft);
-}
-.menu select {
-  min-height: 42px;
-  padding: 6px 10px;
-  border: 1px solid var(--line-3);
-  background: var(--surface);
-  color: var(--ink);
-}
-.table-of-game {
-  display: grid;
+.desk.even {
   grid-template-columns: minmax(0, 11fr) minmax(0, 9fr);
-  gap: 18px 26px;
-  margin-top: 18px;
 }
-.board-frame,
-.side {
+.board-frame {
   padding: 14px;
   border: 1px solid var(--line-2);
   background: var(--deep);
-}
-.side {
-  background: var(--surface);
 }
 .board-of-game {
   display: block;
@@ -142,7 +122,6 @@
 .air-of-game {
   display: block;
   width: 100%;
-  margin-top: 8px;
 }
 .air-of-game text {
   font: 500 12px var(--mono);
@@ -187,11 +166,9 @@
 }
 .about {
   min-height: 3.2em;
-  margin: 10px 0;
   color: var(--soft);
 }
 .log {
-  margin-top: 12px;
   padding-left: 1.2em;
   font-size: 0.94rem;
   color: var(--soft);
@@ -234,7 +211,7 @@
   margin-top: 14px;
 }
 @media (max-width: 860px) {
-  .table-of-game {
+  .desk.even {
     grid-template-columns: minmax(0, 1fr);
   }
   .board-frame {

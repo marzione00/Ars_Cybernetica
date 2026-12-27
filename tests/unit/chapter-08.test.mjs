@@ -23,11 +23,10 @@ import { trust } from '../../site/assets/figures/excess/rarity.mjs';
 import { BALANCE } from '../../site/assets/figures/memory/measured.mjs';
 import { compile } from '../../site/assets/system/compile.mjs';
 import { run } from '../../site/assets/system/run.mjs';
+import { near } from '../support/numbers.mjs';
 import { quoted, rounded } from '../support/quoted.mjs';
 
 const { frames, shown, means, says } = quoted('08-autoimmunita.md');
-const near = (a, b, error, text = '') =>
-  assert.ok(Math.abs(a - b) <= error, `${text} ${a} ≠ ${b} ± ${error}`);
 const at = (list, t) => list.find(one => one.t >= t - 1e-9);
 
 test('il costo dell’errore e quello della scheda ostile', () => {

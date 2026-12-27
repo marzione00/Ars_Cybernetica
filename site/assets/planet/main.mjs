@@ -1,12 +1,11 @@
 // «Costruisci un pianeta»: the choices of the reader, the story that follows from them, the planets already built.
-import { $, button, el, still } from '../common/dom.mjs';
+import { button, el, still } from '../common/dom.mjs';
 import { it } from '../common/i18n.mjs';
-import { header } from '../common/header.mjs';
 import { number } from '../common/numbers.mjs';
-import { offline } from '../common/offline.mjs';
-import { plot } from '../figures/contagion/plot.mjs';
+import { plot } from '../figures/engine/plot.mjs';
 import { Sheet } from '../figures/engine/sheet.mjs';
 import { slider } from '../machine/controls.mjs';
+import { heads, lay } from '../play/page.mjs';
 import { Globe } from './globe.mjs';
 import { AGE, COLD, HOT, NOW, story } from './model.mjs';
 import { verdict } from './verdict.mjs';
@@ -150,12 +149,11 @@ function run() {
   frame = requestAnimationFrame(draw);
 }
 
-header();
-offline();
-$('planet').replaceChildren(
+lay(
+  'planet',
   el(
     'div',
-    { class: 'choices-of-planet' },
+    { class: 'side' },
     el(
       'div',
       { class: 'models', role: 'group', 'aria-label': it`Pianeti già pronti` },
@@ -187,17 +185,7 @@ $('planet').replaceChildren(
       'table',
       {},
       el('caption', {}, it`Gli ultimi pianeti costruiti`),
-      el(
-        'thead',
-        {},
-        el(
-          'tr',
-          {},
-          [it`vulcani`, it`rocce`, it`viventi`, it`accidenti`, it`miliardi di anni abitabili, su sei`].map(
-            text => el('th', { scope: 'col' }, text),
-          ),
-        ),
-      ),
+      heads([it`vulcani`, it`rocce`, it`viventi`, it`accidenti`, it`miliardi di anni abitabili, su sei`]),
       rows,
     ),
   ),

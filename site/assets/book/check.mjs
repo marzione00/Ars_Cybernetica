@@ -22,19 +22,10 @@ function values(program) {
     return { label, mean, error: spread / times };
   });
 }
-/** The message of the first rule of the exercise that the text does not respect. */
-function broken(text, rules) {
-  const code = text.replace(/\/\/[^\n]*|\/\*[\s\S]*?\*\//g, '');
-  const wrong = ({ refuse, demand }) =>
-    (refuse && new RegExp(refuse).test(code)) || (demand && !new RegExp(demand).test(code));
-  return rules.find(wrong)?.message;
-}
-export function check(text, { solution, compare: how, rules }) {
+export function check(text, { solution, compare: how }) {
   const right = compile(solution);
   try {
     const mine = compile(text); // first of all: it refuses a text without measure
-    const message = broken(text, rules);
-    if (message) return no(message);
     return how === 'andamento' ? course(mine, right) : compare(values(mine), values(right));
   } catch (error) {
     if (error.name !== 'ProgramError') throw error;

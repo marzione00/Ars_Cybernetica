@@ -1,11 +1,11 @@
 // The laboratory of the lamps of Kauffman: the wood, its commands, the rule of a lamp, the logbook, the patterns into which
 // the network settles, the map of its states.
-import { $, button, el, still } from '../common/dom.mjs';
+import { button, el, still } from '../common/dom.mjs';
 import { it } from '../common/i18n.mjs';
-import { header } from '../common/header.mjs';
 import { number, percent, whole } from '../common/numbers.mjs';
-import { offline } from '../common/offline.mjs';
 import { slider } from '../machine/controls.mjs';
+import { pointed } from '../play/canvas.mjs';
+import { attend, film, heads, lay, menu } from '../play/page.mjs';
 import { next } from '../system/lamps.mjs';
 import { generator } from '../system/random.mjs';
 import { Basins } from './basins.mjs';
@@ -118,19 +118,13 @@ function step() {
   write();
 }
 const passage = () => Math.min(500, 800 / state.speed);
-function turn(clock) {
+const animate = film(clock => {
   const lasts = 1000 / state.speed;
   if (state.playing && clock - state.last >= lasts) step();
   const share = still() ? 1 : Math.min(1, Math.max(0, (performance.now() - state.last) / passage()));
   wood.draw(state, share);
-  if (state.playing || share < 1) requestAnimationFrame(turn);
-  else state.waiting = false;
-}
-function animate() {
-  if (state.waiting) return;
-  state.waiting = true;
-  requestAnimationFrame(turn);
-}
+  return state.playing || share < 1;
+});
 function start() {
   state.playing = true;
   play.textContent = it`Ferma la campana`;
@@ -220,11 +214,11 @@ function study() {
     ),
   );
 }
+const room = () => Math.max(260, frame.clientWidth);
 function renew() {
   state.net = weave(state, state.seed);
   wood.chosen = Math.min(wood.chosen ?? 0, state.n - 1);
-  state.width = Math.max(260, frame.clientWidth);
-  wood.fit(state.net, state.width);
+  wood.fit(state.net, room());
   study();
   dusk();
 }
@@ -246,13 +240,8 @@ function turnOver(answer) {
 }
 
 // ---- The hand of the reader
-const spot = (view, { clientX, clientY }) => {
-  const box = view.canvas.getBoundingClientRect();
-  const scale = view.width / box.width;
-  return view.under((clientX - box.left) * scale, (clientY - box.top) * scale);
-};
 wood.canvas.addEventListener('click', event => {
-  const lamp = spot(wood, event);
+  const lamp = wood.under(...pointed(wood, event));
   if (lamp !== null) flip(lamp);
 });
 wood.canvas.addEventListener('keydown', event => {
@@ -267,56 +256,26 @@ wood.canvas.addEventListener('keydown', event => {
   event.preventDefault();
 });
 basins.canvas.addEventListener('click', event => {
-  const one = spot(basins, event);
+  const one = basins.under(...pointed(basins, event));
   if (one !== null) set(asState(one, state.n));
 });
 
 // ---- The page
-/** A menu: options as [value, text]. */
-function menu(label, name, options, read = value => value) {
-  const field = el(
-    'select',
-    {},
-    options.map(([value, text]) => el('option', { value, selected: state[name] === value }, text)),
-  );
-  field.addEventListener('change', () => {
-    state[name] = read(field.value);
-    renew();
-  });
-  return el('label', { class: 'menu' }, el('span', {}, label), field);
-}
+/** Changes a part of the state; the network is made again when it depends on it. */
+const take = name => value => {
+  state[name] = value;
+  if (name !== 'speed') renew();
+};
 const choice = (label, name, [min, max, step], show) =>
-  slider({
-    label,
-    min,
-    max,
-    step,
-    value: state[name],
-    show,
-    change: value => {
-      state[name] = value;
-      if (name !== 'speed') renew();
-    },
-  });
+  slider({ label, min, max, step, value: state[name], show, change: take(name) });
 const table = () =>
   el(
     'table',
     {},
     el('caption', {}, it`Le figure di questa rete`),
-    el(
-      'thead',
-      {},
-      el(
-        'tr',
-        {},
-        [it`figura`, it`rintocchi`, it`sere che vi conducono`].map(text => el('th', { scope: 'col' }, text)),
-        el('td'),
-      ),
-    ),
+    heads([it`figura`, it`rintocchi`, it`sere che vi conducono`, '']),
     rows,
   );
-header();
-offline();
 mapped.append(
   el('h2', {}, it`La mappa di tutti gli stati`),
   el(
@@ -326,26 +285,31 @@ mapped.append(
   ),
   el('div', { class: 'map-frame' }, basins.canvas),
 );
-$('lamps').replaceChildren(
+lay(
+  'lamps',
   el(
     'div',
     { class: 'tools' },
     menu(
       it`Lampade`,
-      'n',
       [6, 8, 10, 30, 60, 100].map(n => [n, whole(n)]),
-      Number,
+      value => take('n')(Number(value)),
+      state.n,
     ),
-    menu(it`Regole`, 'kind', [
-      ['random', it`a caso`],
-      ['nested', it`annidate`],
-    ]),
+    menu(
+      it`Regole`,
+      [
+        ['random', it`a caso`],
+        ['nested', it`annidate`],
+      ],
+      take('kind'),
+    ),
     button(it`Altra rete`, another),
     button(it`Altra sera`, dusk),
   ),
   el(
     'div',
-    { class: 'table-of-lamps' },
+    { class: 'desk' },
     el(
       'div',
       {},
@@ -384,13 +348,14 @@ $('lamps').replaceChildren(
   crowdOf(() => state.lit),
 );
 renew();
-new MutationObserver(() => {
-  for (const view of [wood, book, basins]) view.dress();
-  book.draw();
-  write();
-  animate();
-}).observe(document.documentElement, { attributeFilter: ['data-theme'] });
-addEventListener('resize', () => {
-  if (Math.abs(frame.clientWidth - state.width) > 60) renew();
+attend({
+  dress: () => {
+    for (const view of [wood, book, basins]) view.dress();
+    book.draw();
+    write();
+    animate();
+  },
+  room,
+  renew,
 });
 document.documentElement.dataset.ready = 'true';

@@ -1,7 +1,7 @@
 // The same planets begun again a hundred times: pure chance, pure mechanism, and a mixture of the two.
 import { it } from '../../common/i18n.mjs';
 import { percent } from '../../common/numbers.mjs';
-import { plot } from '../contagion/plot.mjs';
+import { plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { LASTING } from './measured.mjs';
 

@@ -1,7 +1,7 @@
 // What a stable apparatus costs: attempts at random, attempts upon copies, and a class where nearly everything holds.
 import { it } from '../../common/i18n.mjs';
 import { whole } from '../../common/numbers.mjs';
-import { plot } from '../contagion/plot.mjs';
+import { inTurn, plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { CHANCE, COPIES, SPARSE, UNITS } from './measured.mjs';
 
@@ -36,6 +36,5 @@ export function figure() {
     it`Si fanno dieci copie di un apparato, ciascuna con un collegamento cambiato, si conserva la migliore e si ricomincia. Fino a otto unità non vi è alcun vantaggio. A undici i tentativi sono circa quattrocento.`,
     it`Se ogni unità è collegata in media a una sola delle altre, più di quattro apparati su cinque sono stabili al primo tentativo, qualunque sia il numero delle unità.`,
   ];
-  const show = (k, t) => lines.forEach((part, i) => part.fade(i <= k ? 1 : 0).reveal(i === k ? t : 1));
-  return { scene, steps, show };
+  return { scene, steps, show: inTurn(lines) };
 }

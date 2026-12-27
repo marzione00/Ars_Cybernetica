@@ -313,7 +313,7 @@ Per la biosfera ne deriva una cautela. Una grandezza che ritorna al proprio valo
 
 ## Dall’isola alla Terra {#terra}
 
-In questo libro ogni capitolo porta sul pianeta il risultato appena ricavato. La ragione è un’ipotesi del 1972. Il chimico James Lovelock sostenne che la Terra e i suoi abitanti formino un solo sistema, capace di mantenere condizioni adatte alla vita, e gli diede il nome di Gaia, la dea greca della Terra. L’ipotesi è stata difesa e respinta con uguale energia. Per giudicarla occorre sapere che cosa può fare un regolatore, e a questo servono i primi nove capitoli.
+In questo libro ogni capitolo porta sul pianeta il risultato appena ricavato. La ragione è un’ipotesi del 1972. Il chimico James Lovelock sostenne che la Terra e i suoi abitanti formino un solo sistema, capace di mantenere condizioni adatte alla vita, e gli diede il nome di Gaia, la dea greca della Terra. L’ipotesi è stata difesa e respinta con uguale energia. Per giudicarla occorre sapere che cosa può fare un regolatore, e a questo servono i primi dieci capitoli.
 
 ```figura nome=isola_1
 Il primo anello dell’isola, la macchina, e ciò che vi corrisponde sulla Terra.
@@ -327,9 +327,9 @@ La Terra ha dunque una prima ruota. Se ne abbia anche una seconda, che sommi gli
 
 Ilex fu soddisfatto. La velocità si manteneva da sé perché qualcuno, in un’officina del continente, aveva calcolato il peso di due sfere, la rapidità di una ruota e la posizione di un fermo. Annotò nel registro che la macchina era governata da un progetto, e che il progettista non aveva mai messo piede sull’isola.
 
-Alnus non condivideva la sua tranquillità. La prima serra, chiamata Hedera per l’edera che ne copriva i vetri, aveva quattro vasche collegate da tubi, e ciascuna versava acqua alle altre secondo il proprio livello. I collegamenti erano stati montati in fretta, la notte prima dell’inaugurazione, da un operaio che non possedeva alcuno schema. Alcuni erano probabilmente invertiti. In un anello invertito ogni scarto si aggiunge al precedente, e una vasca avrebbe dovuto traboccare entro poche ore.
+Alnus non condivideva la sua tranquillità. La prima serra, chiamata Hedera per l’edera che ne copriva i vetri, aveva quattro vasche collegate da tubi, e ciascuna versava acqua alle altre secondo il proprio livello. I collegamenti erano stati rifatti in fretta, la notte prima dello sbarco di Ilex, da un operaio che non possedeva alcuno schema. Alcuni erano probabilmente invertiti. In un anello invertito ogni scarto si aggiunge al precedente, e una vasca avrebbe dovuto traboccare entro poche ore.
 
-Erano passati cinque anni, e nessuna vasca aveva traboccato. Alnus aveva trovato, sotto ciascuna, una cassetta con venticinque contatti e una lancetta che ogni tanto scattava da sola. Ilex volle sapere come un apparecchio potesse correggere un guasto del quale nessuno, neppure chi lo aveva costruito, conosceva la natura.
+Erano passati cinque giorni, e nessuna vasca aveva traboccato. Alnus aveva trovato, sotto ciascuna, una cassetta con venticinque contatti e una lancetta che ogni tanto scattava da sola. Ilex volle sapere come un apparecchio potesse correggere un guasto del quale nessuno, neppure chi lo aveva costruito, conosceva la natura.
 
 ## Esercizi {#esercizi}
 

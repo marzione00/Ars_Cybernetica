@@ -1,7 +1,7 @@
 // A weak rhythm and a disorder, each too weak to change the climate by itself, and the two together.
 import { it } from '../../common/i18n.mjs';
 import { whole } from '../../common/numbers.mjs';
-import { plot } from '../contagion/plot.mjs';
+import { plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 
 const [SIGNAL, NOISE, PERIOD, BY] = [0.25, 0.3, 100, 0.05];

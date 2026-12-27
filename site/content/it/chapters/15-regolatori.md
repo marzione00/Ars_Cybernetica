@@ -120,7 +120,7 @@ $$p_k \propto \binom{16}{k} \left( \sqrt{2} \right)^k$$
 
 ## Le difese e gli intrusi {#difese}
 
-Con le tre condizioni si può rileggere la storia che occupa la seconda parte del libro, quella delle schede e dell’ufficio di sanità. Ogni riga della tavola che segue è il riassunto di un capitolo.
+Con le tre condizioni si può rileggere la storia che occupa la seconda parte del libro, quella delle schede e dell’ufficio di sanità. La tavola che segue la mette accanto ai regolatori delle altre parti.
 
 ```figura nome=griglia
 Dieci regolatori e le tre condizioni. Una casella gialla indica che la condizione è soddisfatta perché qualcuno se ne incarica.
@@ -153,7 +153,7 @@ La parola è la stessa con cui Lovelock descriveva la salute della Terra. Nel pr
 
 L’ultima colonna riassume la terza parte del libro. La biosfera contiene regolatori prodotti dalla selezione, come i microbi che riportano l’azoto del mare in rapporto con il fosforo, e ciascuno di loro agisce per sé. Contiene regolatori che nessuno ha selezionato, come le rocce. Può essere stata favorita dalla durata, perché gli assetti instabili sono scomparsi e un osservatore non avrebbe potuto assistervi. Come insieme non possiede discendenti, e nessuna delle sue proprietà può essere stata affinata per il bene dell’insieme.
 
-Si può quindi rispondere alla domanda del titolo di questa parte. La Terra è governata in molti luoghi e in molti modi, e non è governata come una cosa sola. L’affermazione è più debole di quella di Lovelock e più forte di quella secondo cui la vita sarebbe un passeggero. Ha inoltre il vantaggio di potere essere smentita. La smentirebbe la scoperta di un anello che attraversi molte specie, che costi a ciascuna di esse, che giovi soltanto all’insieme, e che si sia mantenuto senza che vi sia stato un modo di escludere chi non contribuisce.
+Si può quindi rispondere, per la Terra, alla domanda che la riga in bianco poneva a Ilex. La Terra è governata in molti luoghi e in molti modi, e non è governata come una cosa sola. L’affermazione è più debole di quella di Lovelock e più forte di quella secondo cui la vita sarebbe un passeggero. Ha inoltre il vantaggio di potere essere smentita. La smentirebbe la scoperta di un anello che attraversi molte specie, che costi a ciascuna di esse, che giovi soltanto all’insieme, e che si sia mantenuto senza che vi sia stato un modo di escludere chi non contribuisce.
 
 ## Che cosa dovremmo vedere {#eta}
 
@@ -262,7 +262,7 @@ Nel 2018 Tim Lenton e il filosofo Bruno Latour hanno aggiunto un’ultima osserv
 
 La nave fu ormeggiata alle quattro del pomeriggio. I novecento abitanti erano scesi al porto per la posta, e non sapevano nulla delle schede, della brina e della riga. Alcuni si lamentarono delle verdure. L’ispettore restituì il registro delle cariche, e domandò se la riga dovesse restare com’era.
 
-Ilex aveva preparato la risposta durante la notte. Scrisse due parole, che l’ispettore lesse ad alta voce con qualche esitazione, *sine gubernatore*. Nella colonna delle osservazioni aggiunse un rinvio agli altri registri, uno per la macchina, uno per le vasche, uno per le lampade, quattro per gli uffici, uno per lo stagno e tre per le serre. Sotto annotò che negli ultimi due chilometri la nave aveva avuto un pilota.
+Ilex aveva preparato la risposta durante la notte. Scrisse due parole, che l’ispettore lesse ad alta voce con qualche esitazione, *sine gubernatore*. Nella colonna delle osservazioni aggiunse un rinvio agli altri registri, uno per la macchina, uno per le vasche, uno per le lampade, uno per i sassi, quattro per gli uffici, uno per lo stagno e tre per le serre. Sotto annotò che negli ultimi due chilometri la nave aveva avuto un pilota.
 
 Cyperus asciugò l’inchiostro e fece notare una cosa. I registri di tutto l’anno dimostravano che Themis era ancora abitata. Dalle isole dell’arcipelago rimaste deserte nessuno aveva mai portato il proprio.
 

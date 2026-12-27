@@ -13,14 +13,13 @@ MODEL = 'proprio/'  # the chapter whose sections and exercises are named here
 
 def entry(page, base):
     page.goto(base)
-    expect(page.locator('.choices > li')).to_have_count(15)
-    expect(page.locator('.choices > .ready')).to_have_count(len(CHAPTERS))
-    names = page.locator('.choices .ready h3 a').all_inner_texts()
+    expect(page.locator('.choices > li')).to_have_count(len(CHAPTERS))
+    names = page.locator('.choices h3 a').all_inner_texts()
     for name in names:
         page.goto(base)
         page.locator('.choices').get_by_role('link', name=name).click()
         expect(page.locator('h1')).to_have_text(name)
-    report('pagina di ingresso: quindici capitoli, quelli pronti si aprono')
+    report('pagina di ingresso: quindici capitoli, e ciascuno si apre')
     menu = page.locator('#chapters')
     title = menu.locator('summary')
     for name in names:
@@ -149,11 +148,10 @@ def workshop(page, base):
     assert typed.input_value().strip()
     typed.fill('show 7;')
     choice = page.locator('#chapter')
-    expect(choice.locator('option')).to_have_count(15)
-    ready_ones = choice.locator('option:not([disabled])')
-    expect(ready_ones).to_have_count(len(CHAPTERS))
+    options = choice.locator('option')
+    expect(options).to_have_count(len(CHAPTERS))
     page.click('#tab-examples')
-    for option in ready_ones.all():
+    for option in options.all():
         number, name = option.inner_text().split(' · ')
         choice.select_option(number)
         expect(page.locator('#panel-examples h2')).to_have_text(name)

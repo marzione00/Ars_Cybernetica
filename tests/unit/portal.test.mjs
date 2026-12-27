@@ -1,4 +1,4 @@
-// Which pages may show the laboratory inside themselves: only the author's site, at its two addresses.
+// Which pages may show the workshop inside themselves: only the author's site, at its two addresses.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { admitted } from '../../site/assets/common/portal.mjs';
@@ -26,13 +26,13 @@ function framed(origin, answer, { deeper = false } = {}) {
 const yes = origin => (self, parent) => self.say({ source: parent, origin, data: 'mdc:portal' });
 const portals = ['https://marzione00.github.io', 'https://www.mdctopologicalmanifolds.it'];
 
-test('a page of its own starts at once, without asking anybody', async () => {
+test('una pagina aperta da sola comincia subito, senza chiedere a nessuno', async () => {
   const self = {};
   self.top = self.self = self;
   assert.equal(await admitted(self), true);
 });
 
-test('the author’s site is admitted from both its addresses, and only they are asked', async () => {
+test('il sito dell’autore è ammesso da entrambi gli indirizzi, e si interrogano soltanto quelli', async () => {
   for (const origin of portals) {
     const { self, asked } = framed(origin, yes(origin));
     assert.equal(await admitted(self), true, origin);
@@ -43,7 +43,7 @@ test('the author’s site is admitted from both its addresses, and only they are
   }
 });
 
-test('any other page is refused, whatever it says', async t => {
+test('ogni altra pagina viene respinta, qualunque cosa risponda', async t => {
   t.mock.timers.enable({ apis: ['setTimeout'] });
   const cases = {
     silent: framed('https://esempio.invalid'),

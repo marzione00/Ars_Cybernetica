@@ -1,7 +1,7 @@
 // How many copies of a card pass in one day, for a card of the island and for a stranger, and what a threshold separates.
 import { it } from '../../common/i18n.mjs';
 import { percent } from '../../common/numbers.mjs';
-import { plot } from '../contagion/plot.mjs';
+import { plot } from '../engine/plot.mjs';
 import { mix } from '../engine/space.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { atLeast, poisson } from './balance.mjs';

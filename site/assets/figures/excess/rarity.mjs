@@ -2,7 +2,7 @@
 // hundred thousand events a day and a system that misses none.
 import { it } from '../../common/i18n.mjs';
 import { percent, whole } from '../../common/numbers.mjs';
-import { along, plot } from '../contagion/plot.mjs';
+import { along, plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 
 const [EVENTS, INTRUSIONS] = [1e5, 2];

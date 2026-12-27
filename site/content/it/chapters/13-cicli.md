@@ -1,6 +1,6 @@
 ---
 sottotitolo: Cronache di Themis · Bryum
-apertura: In Bryum, la terza serra, non cresceva un fiore, e la temperatura vi ritornava al proprio valore come una nave alla rotta. Impiegava giorni. Il meccanico Alnus non aveva mai visto un congegno tanto lento, né uno che nessuno avesse interesse a costruire.
+apertura: In Bryum, la terza serra, non cresceva un fiore, e la temperatura vi ritornava al proprio valore come l’acqua di una vasca al proprio livello. Impiegava giorni. Il meccanico Alnus non aveva mai visto un congegno tanto lento, né uno che nessuno avesse interesse a costruire.
 copertina: pietre
 ---
 
@@ -14,13 +14,13 @@ Restava una domanda che egli non pose. Perché mai le due quantità dovrebbero e
 
 ## Il giro del carbonio {#giro}
 
-La terza serra di Themis conteneva quanto occorreva per studiarla. La stufa versava anidride carbonica nell’aria chiusa. Le pietre scure della zavorra erano basalto, come quello di Ebelmen, frantumata finemente, e l’acqua che gocciolava dai vetri le teneva bagnate. La crosta bianca era calcare.
+La terza serra di Themis conteneva quanto occorreva per studiarla. La stufa versava anidride carbonica nell’aria chiusa. Le pietre scure scese dal Tifone erano basalto, come quello di Ebelmen, frantumato finemente, e l’acqua che gocciolava dai vetri le teneva bagnate. La crosta bianca era calcare.
 
 ```figura nome=giro
 Il cammino del carbonio sulla Terra. Un giro completo dura centinaia di milioni di anni.
 ```
 
-Sulla Terra il giro comprende i vulcani, l’aria, le rocce, i fiumi e il fondo del mare. Si lega a un’altra circolazione, molto più rapida, nella quale le piante prendono l’anidride carbonica dall’aria e la restituiscono quando muoiono e si decompongono. Quella circolazione è enorme e quasi in pareggio. Ogni anno passano fra l’aria e gli esseri viventi quantità di carbonio centinaia di volte maggiori di quelle dei vulcani. Per una storia di milioni di anni conta però soltanto ciò che entra ed esce dal circuito, e chi entra passa dai vulcani, chi esce dalle rocce.
+Sulla Terra il giro comprende i vulcani, l’aria, le rocce, i fiumi e il fondo del mare. Si lega a un’altra circolazione, molto più rapida, nella quale le piante prendono l’anidride carbonica dall’aria e la restituiscono quando muoiono e si decompongono. Quella circolazione è enorme e quasi in pareggio. Ogni anno passano fra l’aria e gli esseri viventi quantità di carbonio circa mille volte maggiori di quelle dei vulcani. Per una storia di milioni di anni conta però soltanto ciò che entra ed esce dal circuito, e chi entra passa dai vulcani, chi esce dalle rocce.
 
 La quantità di carbonio contenuta nell’aria e nel mare è pari a circa quattrocentomila anni di emissioni dei vulcani. Il capitolo 11 ne aveva tratto un motivo di inquietudine. Una riserva che si rinnova in così poco tempo può esaurirsi in altrettanto.
 

@@ -1,7 +1,7 @@
 // How a frozen planet can come out of the ice: the volcanoes go on, and nothing consumes what they give.
 import { it } from '../../common/i18n.mjs';
 import { whole } from '../../common/numbers.mjs';
-import { along, plot } from '../contagion/plot.mjs';
+import { along, plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { DOUBLING, FOLDS, LEAK, MELTING, balances, doublings, emitted } from './model.mjs';
 

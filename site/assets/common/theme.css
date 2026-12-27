@@ -390,8 +390,7 @@ textarea {
 }
 @media (prefers-reduced-motion: no-preference) {
   button,
-  .button,
-  .card {
+  .button {
     transition:
       background 0.15s,
       border-color 0.15s,

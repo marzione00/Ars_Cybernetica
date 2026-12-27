@@ -1,0 +1,107 @@
+/* What the pages of the laboratories have in common: the commands, the drawing beside its choices, what is written under
+   it. Each of them adds a style sheet of its own. */
+.play h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+.play h2 {
+  margin: 36px 0 8px;
+  font-size: 1.45rem;
+}
+.play p {
+  max-width: 78ch;
+}
+.play .lead,
+.play p + p,
+.play .wide {
+  margin-top: 12px;
+}
+.play .wide {
+  overflow-x: auto;
+}
+.play table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.95rem;
+}
+.play .wide table {
+  min-width: 540px;
+}
+.play caption {
+  padding: 0 0 6px;
+  text-align: left;
+  font: 600 1.05rem var(--title);
+  color: var(--bright);
+}
+.play th,
+.play td {
+  padding: 8px 14px 8px 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+.play thead th {
+  color: var(--accent);
+  font-weight: 600;
+}
+.play .tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+.menu {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--soft);
+}
+.menu select {
+  min-height: 42px;
+  padding: 6px 10px;
+  border: 1px solid var(--line-3);
+  background: var(--surface);
+  color: var(--ink);
+}
+/* The drawing and, beside it, the choices of the reader. */
+.desk {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 2fr);
+  gap: 18px 26px;
+  margin-top: 18px;
+}
+.side {
+  display: grid;
+  align-content: start;
+  gap: 14px;
+  padding: 14px 18px;
+  border: 1px solid var(--line-2);
+  background: var(--surface);
+}
+.side .tools {
+  margin-top: 0;
+}
+.side h2 {
+  margin: 4px 0 0;
+  font-size: 1.15rem;
+}
+.numbers {
+  margin-top: 12px;
+  font-family: var(--mono);
+  color: var(--accent);
+}
+.said {
+  min-height: 3em;
+  margin-top: 4px;
+}
+/* What a drawing has told until now: two columns, where there is room. */
+.told {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 18px 26px;
+  align-items: start;
+  margin-top: 8px;
+}
+@media (max-width: 860px) {
+  .desk {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

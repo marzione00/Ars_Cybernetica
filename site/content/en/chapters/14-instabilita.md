@@ -243,7 +243,7 @@ Three systems of a different nature. In each of them the way out does not coinci
 | What shifts the threshold | The number of men in the crew | The light of the star | The light of the Sun, the gases of the air |
 | The way back | A much larger crew | A much weaker star | Millions of years of volcanoes |
 
-The three columns have in common a mathematical form and little else. The form makes it possible to transfer some predictions, for example that the way back will require more than the way out and that near the threshold the system will slow down. It does not make it possible to transfer the values, nor to conclude that the Earth is ill like an island. An analogy of this kind suggests what to look for, and leaves the whole of the work of finding it to be done.
+The three columns have in common a mathematical form and little else. The form makes it possible to transfer some predictions, for example that the way back will require more than the way out and that near the threshold the system will slow down. It does not make it possible to transfer the values, nor to conclude that the Earth is ill. An analogy of this kind suggests what to look for, and leaves the whole of the work of finding it to be done.
 
 To the question that runs through this part of the book the chapter adds an element. An Earth that has frozen at least twice was not protected by a regulator worthy of trust. It returned by a way that depends on the volcanoes, which have no relation to life, and which life passed through in some corner that had remained liquid. Whoever maintains that the Earth is homeostatic must understand a word that comprises this as well. Finally one clarification is needed. The thresholds that are discussed today, those of the ice sheets of Greenland and of Antarctica, of the tropical forests and of the currents of the Atlantic, are different from that of Budyko, concern a warming and are much closer. They have the figure in common with it.
 
@@ -265,7 +265,7 @@ Volcanoes, rocks, ice, microbes and daisies. The story of a planet chosen by the
 
 ## The three doors {#porte}
 
-On the thirty-eighth day the sky cleared. Bryum was white to the ridge, and the sun slid over it without entering. Alnus had stopped looking at the thermometer and was watching the stove, whose smoke had for ten days found no stones left to consume it. On the thirty-ninth day, towards noon, a slab of ice came away from the pane, and an hour later there was none left. In the evening it was hotter inside the greenhouse than in the kitchens.
+On the thirty-eighth day the sky cleared. Bryum was white to the ridge, and the sun slid over it without entering. Alnus had stopped looking at the thermometer and was watching the stove, whose gas had for a week found no stones left to consume it. On the thirty-ninth day, towards noon, a slab of ice came away from the pane, and an hour later there was none left. In the evening it was hotter inside the greenhouse than in the kitchens.
 
 On the fortieth day the doors were opened. In Hedera everything was dead. In Bellis the daisies were alive, and almost all of them white. In Bryum the mosses were blackened, except for a green patch as wide as a hand, behind the stove. The clerk Cyperus took the three registers and asked which he was to carry to the archive. The steward Ilex replied that he would carry all three, and that from that day on it would always be done so.
 

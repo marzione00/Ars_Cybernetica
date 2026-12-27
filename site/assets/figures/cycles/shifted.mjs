@@ -1,7 +1,7 @@
 // What the living change in the thermostat of the rocks: the value that is kept, and nothing of the way it is kept.
 import { it } from '../../common/i18n.mjs';
 import { number, whole } from '../../common/numbers.mjs';
-import { along, plot } from '../contagion/plot.mjs';
+import { along, plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { LEFT, settled } from './model.mjs';
 

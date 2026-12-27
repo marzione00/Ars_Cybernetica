@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-pU4zpeSVl89zeMYnPC9YFUE3mlVWjCj03zZLakX2948='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-pQ/jWsrp+oqcOITw068fVrNMDDYXL/X5ReWYKlMaII4='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="author" content="Marzio De Corato">
@@ -19,40 +19,43 @@
   <script src="../assets/common/guard.js" integrity="sha384-6QuerTVsMJKXvNb6e+3UdRvF0+sxmsR5MUZ0dir5NWIRSVXd/u8xlvcEl/WrARDh"></script>
   <script src="../assets/common/theme.js" integrity="sha384-1nfH/WyuoRvaSjlDT1fGQgypmnRkNr7MwjqCb/nhmkMZWTzXLtPQAvfLN6Jr3dBW"></script>
   <link rel="stylesheet" href="../assets/common/fonts.css" integrity="sha384-lpte+PTY+Nt5Yv5vy5i+mTWIO5snPvXskX5ytbNUFxwbEVGTUvB8DbX6SncJs/L4">
-  <link rel="stylesheet" href="../assets/common/theme.css" integrity="sha384-WtPhbcqUaU/lu89uhE/PQNi6rMFxSdFcBqvbrplWeyzgdQDRqdxQRuBzFaQZS0jw">
+  <link rel="stylesheet" href="../assets/common/theme.css" integrity="sha384-QLmi460ZofPxg65exnrMLpJFRTKLkVEjkOB8aByQ3LNbIstoLCOD6sFJXYnA/z/m">
   <link rel="stylesheet" href="../assets/common/signature.css" integrity="sha384-eVQW0a0PpURYClAVqfo2vnTJ4Rohkxx1jbZPCjYKDqIjv5nzrV06/ueYa268gQHT">
-  <link rel="stylesheet" href="../assets/home/home.css" integrity="sha384-7iUVALEo9a5ftD4iuBV2ZA41Jtchq7uoZ+KxQZ7iCZwttLx4Kcjwnj8WO8hdzoGs">
-  <link rel="stylesheet" href="../assets/book/prose.css" integrity="sha384-SVpU32jbzAxZ/Gtt8R/cmvIxtofLpNrXbe6Hl0vJAYOMlyHnVjJu7mM0DWnRPoTn">
-  <link rel="stylesheet" href="../assets/figures/figures.css" integrity="sha384-jvs8g7qO9FYL69Y88WHIk7hRx+VTmkundWfgR+zEvyzEXzGc4K1GQPmQ/r1qhekD">
+  <link rel="stylesheet" href="../assets/common/page.css" integrity="sha384-hQkmZZMFdG6C5Xtyf/8PqYEk7Gwf29MGrgsrljv93eaDkuInSXQ/Sq2aklY7uUIf">
+  <link rel="stylesheet" href="../assets/book/prose.css" integrity="sha384-NkaDZpBSMsQ/TqYahEDZaorm1kigwOQY7tvGQ/9PSxnBr5g4OCpzFVk7c9m2gme3">
+  <link rel="stylesheet" href="../assets/figures/figures.css" integrity="sha384-Vt6T5RZehAmKB2X+55jtX1vaQdcxvx2HRsFBdp/C07PDcJ+3bafhTVtcGdQbJNZg">
   <link rel="stylesheet" href="../assets/machine/machine.css" integrity="sha384-I8GRU5ZPVbdmP46LJPYPUl8CiqTZMnEkOY14u4D6EUZ233eT0HI1jF/NEY1sTiwy">
-  <link rel="stylesheet" href="../assets/book/book.css" integrity="sha384-/OHFjBhxxPxXUx+yjRV5B63uJnQR/94Y35nC7gbe6LOE8TyGSsM5G3K/asfn7g4y">
+  <link rel="stylesheet" href="../assets/book/book.css" integrity="sha384-rIuPKahhIDLq5mg7YQ3JCy02E+9NmPKf/59E5dEWcPkeerLaRqBoyOQhGSBNwMM6">
   <script type="importmap">{
  "integrity": {
   "../assets/book/chapter.mjs": "sha384-t76Nmb1H4JvzcvC2jkEk3NRYUoWZsxK19+vAypi83eT8rIB7lM+0ReBfLWw0v9b9",
+  "../assets/common/background.mjs": "sha384-dPap/NkLHlng3cumxWbjfICau8M6FUNV5mOxXK1gkP9MrDrPGhJF+5c4F+6DKzDP",
   "../assets/common/dom.mjs": "sha384-EHlUihYb+B6aZk+0CMTZADnruE1o5JePYC8DPUnZts3ALl7UMDFsNbGVwADWn6dN",
   "../assets/common/header.mjs": "sha384-M5B+q0CA+VnYZwCwQQmg2gmgOIXsOVGFU0vIgxdBLY5LESn/cfVzeGw5/e7R/+3y",
   "../assets/common/i18n.mjs": "sha384-1CnS5tm+8pnYnvJ1KKwysJeLKtbgHYMwupdlcUrN8LmSsivDR8A/nOGIDPTSSJDa",
   "../assets/common/markdown.mjs": "sha384-r9SKDH3PH7HgZTS6B1Io3v+wQ8o5BcFkuK4TKFCv1a7pGIBrbHvIokzI97ox2y2d",
   "../assets/common/math.mjs": "sha384-eGkZvrVlpVBo6PExTJjyX95ZPzBGubAgD0jlWkcBrHSIUMaU1RmiDGVizaI0A8Wh",
+  "../assets/common/mycelium.mjs": "sha384-7xvqCOWw7NT5mJb/GnSZrkMvyqugC3JWkWFa+hqGsK0Luh4gKppyFQjCw0N5u3OZ",
   "../assets/common/numbers.mjs": "sha384-/64gzXKNTfJGLgbZ6CEYHxAvMZjLgGuzu4Z11F2auITzcyFXi+Xd6HkpHlADGbyL",
   "../assets/common/offline.mjs": "sha384-2FSn7kQWOO2dgo/LyJ9A96BNdqjwO/uQ1C9Y5Gac1DOUHggVwalQHmQQZAzCya9M",
   "../assets/common/theme-button.mjs": "sha384-0OsJ5kkPmP+0LMUSM84gF9ajMRTSDzi0h4R6TgMiy/txtZwVPSDWzM1cAVS1PngX",
-  "../assets/figures/contagion/plot.mjs": "sha384-Xy02Lj+kKQxYXv9gl8bnhxXx5fhp0muK3SCwp9u1DLNAT56lYmjZ/yLGOyUCjroj",
   "../assets/figures/engine/net.mjs": "sha384-v8H1m+fR/lVTEZZmBpeZ+uuiS1DXSs/Km2F8ms29/rezUmEUDaY+FSnwt3fSQ4qc",
   "../assets/figures/engine/player.mjs": "sha384-ZsdqqE1KcQAlFKYJkbi8Mh/A7J5ZVhLdikkt1ALJaK2abY6VbPl3F2CgZeCLxX1c",
+  "../assets/figures/engine/plot.mjs": "sha384-Djl553gqrpSHyeXM23wAkyvAIGf1L2rJ6WESsFyFL3HaMvA2IQR53ykCoatDbQWW",
   "../assets/figures/engine/scene.mjs": "sha384-WvnNqUmH0fJf0ZNZKT0TO69kSJhifhxuz7qXc9ppgzpaELUqPAo99WkuaBcGoRck",
   "../assets/figures/engine/sheet.mjs": "sha384-TRGzusE+mquMzGdSD/JDUBxjG5gZcx06GTevPDb6jUlfYGu2ezRHrqJ48pnOJp0L",
   "../assets/figures/engine/space.mjs": "sha384-sh21tSEw51FjCV6GjdRiXxin+Q4kY9gs+ieDHH2Rpp7oyXhw0cY517IBaORyXq7G",
   "../assets/figures/gaia/airs.mjs": "sha384-hWthWxVst05fA+BHnQ66RK1m/N4oVvwXFlez8RMAAkRVpgwXCOir9cpVNPIKhmrJ",
-  "../assets/figures/gaia/coins.mjs": "sha384-W++f+aTu19dyjGO/IUexDD0j2fAetWAgQ1XGpgSypR4IuFBn+KUEXsuHoclWrKV4",
-  "../assets/figures/gaia/fitting.mjs": "sha384-SBJsRauGdZnpIOVMC/j1VWdAYjfTGziZphfdb8EQWTO2QQfhZSUnHUD/bPgYuK+n",
+  "../assets/figures/gaia/coins.mjs": "sha384-1qRsy80DyavqT1O4+JnYd87bBdZZyqhAtK7mX+OXW4zegKRU4GZlKn4Q3oEVC8M0",
+  "../assets/figures/gaia/fitting.mjs": "sha384-wkcmT/f/jexCgOjGhT/ti5AwSBMh80Ki0aFmEzGKzFOjm8l1eBwrP8Qrm11re/wz",
   "../assets/figures/gaia/ladder.mjs": "sha384-PEt2lUT2N/cPDyq19CkwGsZuIVweug7Jxh+FwzYYwJI6IegPIJfkw0DRQWHl1r18",
   "../assets/figures/gaia/measured.mjs": "sha384-YH9h1aqLLoLJNcuYEimXoYINyImD8q7tcolf+3lQL/zwy8wMRqQQ9Fjvhc11slu0",
-  "../assets/figures/gaia/observers.mjs": "sha384-+gzI/Key+a60WJVCwqvdLU7HHI54esgus5tatFigRoSK/b4pwxtS/jEScEDSW5no",
-  "../assets/figures/gaia/repeats.mjs": "sha384-IhgEfJkjAD6Jph7Ou4A4M5c/HH1VdtaPbwvIJdlTrvUQqexrnDZi97MRDS7HGbxw",
-  "../assets/figures/gaia/semblance.mjs": "sha384-FuBtA0ur/GepVdmpf2z7IQULdSgBFgSIYzEsqbl5hAwpzFewOd82aCoCYbNIwD+P",
+  "../assets/figures/gaia/observers.mjs": "sha384-3ZVI57VXDVJqUG0ypV2ZrAb6qbjR8fAIKhfdCcCd8jJ05vIKVZLeHmb29e42J35E",
+  "../assets/figures/gaia/repeats.mjs": "sha384-QLE520QIOY7UHfh8LrkRm/oNb20acuhYpMF+r1gA98X57XGLcaXWhvxsHC+L+xGu",
+  "../assets/figures/gaia/semblance.mjs": "sha384-ahp9OV1nKhJFp+QTczPM6JmAsQVR0v4EU449lc+0eVAcGmWoEeM3Pd7jTwZT88Nn",
   "../assets/figures/gaia/sieve.mjs": "sha384-WdjV0YrGykloqD6Bqt1wh9vqn2CA2NexRY6SCLVVVgZDDJMjeS4NpFwjsGuSl5mL",
-  "../assets/figures/index.mjs": "sha384-b7lv1efU4ocpfKpwInQFMH/uos2wHq7i97HmT3pIu2YLsaWNy8J89VDHr7f+GhYv",
+  "../assets/figures/index.mjs": "sha384-esRcnBTmNTmMPBjocx+YMS3MDE43lccge3qM+R3vwugCZxWiazCcxgff7zxON45O",
+  "../assets/figures/life/places.mjs": "sha384-YfLnpvQQQAuz5+qk4ENe+WR0vwVc6PNTmqnrIFSwEZbGtntZnBjoiW2YTdhPCrx6",
   "../assets/figures/place.mjs": "sha384-Utl06ZHkcNWu1fkJFySA8fblMJ4y688QnU6cN/1tRQ+vvBI+9FuRWcwLp6G23fdD",
   "../assets/figures/section/island.mjs": "sha384-d3qwZ7TM6tWB4iHmH/3bgs7ILx5nP/20FsTHEBvDJ7CoXuqP2d4El5kBwVTmKXmv",
   "../assets/figures/section/land.mjs": "sha384-ppOlI9+kZyxvPGa/Th6FCa13fhrf76RHGILXDkNNPvw/OXTQeGwhZc/tbiUdQmTf",
@@ -61,9 +64,9 @@
   "../assets/machine/columns.mjs": "sha384-HT7SuJuC0dW++qVYBtK5hwzhml2Vx0KnvPVO+95cbI3dG33r2GOzDeQbLngiOBRe",
   "../assets/machine/controls.mjs": "sha384-UNGHh3ibAEuHbPyA7n8lu8DtfV9tKjHTndXCeAtKbrnS56p6dQl3iOnUh8VpFoqL",
   "../assets/machine/curve.mjs": "sha384-SpE09SlEonWAZPqOiIbs+r8Yl62x4TJrZaZr6GFyXTMHAMQXorHp6mMpvKnd/DNf",
-  "../assets/machine/film.mjs": "sha384-0SXkJT0s4rDSCbYSCeBQha3uBDHjkrXwHG/WrWuQ+EduiSTJsL3C7OgpVVgZf530",
-  "../assets/machine/garden.mjs": "sha384-eI8icXc9qq2EkzodWaMJhN8+rFaE94wwHWok/SFylvrClo9EnznuVhDG+QgLS0RF",
-  "../assets/machine/lamps.mjs": "sha384-bzlbiZp/EtUtVo1iClpi6hJQUrDbWIZujXD5LGSI2hGwkCL0X+eqhZa5wYR+MEB5",
+  "../assets/machine/film.mjs": "sha384-Gi8VUVvWfHPQGyEMu5lSGT6+XYw6IaCIBFRXiryDkRZPnW9Vi+rYkz5G3UB/f/Pu",
+  "../assets/machine/garden.mjs": "sha384-i4nMYwriC3uBzja6AUdzpUWtR5Ewv39oj79A3wgD4W4djHucwFuH8QssewPCPsLS",
+  "../assets/machine/lamps.mjs": "sha384-0gegGQxdGsmN3rSksuSLS17JeSzZXY0mspUG++214SVd6qx8MeEBarQQdH5NkUv3",
   "../assets/machine/machine.mjs": "sha384-EMIuyKYO2Sfl1TbF/oCixrEY6vyMPjJn/DrEQ44aH919NG+MxgFpKuMWktGWcwI/",
   "../assets/machine/map.mjs": "sha384-N3h+QZD2SXhwp2Ti7JzfYXe1caaoZm1jrI71CSAvTe08azvnQyMFAkZ1NeRNADpz",
   "../assets/machine/needles.mjs": "sha384-/rYzqyjzZ7kEgdsc6wQPIfY/mRLMjS7uPMSP3XV2YTsMuMp8QTnbKCe76q62XMM8",
@@ -77,7 +80,7 @@
   "../assets/machine/story.mjs": "sha384-qDGuJgio4mq71VIH630Nj+9Bn2qWtVz12EQveZsJnFSi7+KjOHw6XsRvwyWQpLXq",
   "../assets/machine/strip.mjs": "sha384-MxM+tgAe6lzWgZokirJSPNyoVU9a0skBC0PE7tZ/25I1JflA9nMEIlgbQiG2HP6e",
   "../assets/machine/time.mjs": "sha384-t+ZX+suCfpcN7QSGddoc0TZmj9Ziezf1G908QH/RGpAVIDWF25L0QJwY9cvVyJFO",
-  "../assets/machine/worlds.mjs": "sha384-MMrIanWznpjlJGRxeMNy9+g8VcvvGJTmGk38Xzez/LtTpdtyOxPYhIjfwYDPvDUX",
+  "../assets/machine/worlds.mjs": "sha384-r3wbhcMIemGB35BmLyJbwijyYGvyMXjJTQmSAwgGdKOI9/riYqYPsC4VZ3OtldpC",
   "../assets/system/budget.mjs": "sha384-scujvmuIgc+K02oReL3ssFV+JlzAJAOvzNPGrS4M6ztW4VOnDOVnmWBdu7nVtUOk",
   "../assets/system/compile.mjs": "sha384-uXWDB7sYMmq3dQMirvMEL3zcEy8MaVqfQ4dw3LkgQJcP+RdGFCxf2juEiThdch+n",
   "../assets/system/demands.mjs": "sha384-ZuvZ9lEkAhmFZrbnrl/iuS+tzML1yP8SHtdTmjboac3vngCRBq0MigOx7N3NGia0",
@@ -109,7 +112,7 @@
  }
 }</script>
   <script type="module" src="../assets/book/chapter.mjs" integrity="sha384-t76Nmb1H4JvzcvC2jkEk3NRYUoWZsxK19+vAypi83eT8rIB7lM+0ReBfLWw0v9b9"></script>
-  <script defer src="../assets/common/background.js" data-parte="3" integrity="sha384-Aky4Rg0+b9MNiqi0mG3njRohRq60LjcNjrf4Y6u2PuuBOPB+MKWnOADa5b7dm5iX"></script>
+  <script type="module" src="../assets/common/background.mjs" data-part="3" integrity="sha384-dPap/NkLHlng3cumxWbjfICau8M6FUNV5mOxXK1gkP9MrDrPGhJF+5c4F+6DKzDP"></script>
 </head>
 <body>
   <a class="skip" href="#testo">Vai al testo</a>
@@ -461,7 +464,7 @@ show &quot;riuscirebbero anche la seconda volta&quot; again(Z);"><div class="lin
 <h2>Per approfondire</h2>
 <ul><li>J. E. Lovelock, <em>A Physical Basis for Life Detection Experiments</em>, «Nature» 207 (1965), pp. 568-570.</li><li>J. E. Lovelock, <em>Gaia as Seen through the Atmosphere</em>, «Atmospheric Environment» 6 (1972), pp. 579-580; J. E. Lovelock, L. Margulis, <em>Atmospheric Homeostasis by and for the Biosphere: The Gaia Hypothesis</em>, «Tellus» 26 (1974), pp. 2-10.</li><li>J. W. Kirchner, <em>The Gaia Hypothesis: Can It Be Tested?</em>, «Reviews of Geophysics» 27 (1989), pp. 223-235.</li><li>R. A. Berner, K. Caldeira, <em>The Need for Mass Balance and Feedback in the Geochemical Carbon Cycle</em>, «Geology» 25 (1997), pp. 955-956.</li><li>T. Tyrrell, <em>On Gaia. A Critical Investigation of the Relationship between Life and Earth</em>, Princeton University Press, Princeton 2013, capitoli 1, 9 e 10.</li><li>T. Tyrrell, <em>Chance Played a Role in Determining Whether Earth Stayed Habitable</em>, «Communications Earth &amp; Environment» 1 (2020), 61.</li><li>W. F. Doolittle, <em>Natural Selection through Survival Alone, and the Possibility of Gaia</em>, «Biology &amp; Philosophy» 29 (2014), pp. 415-423.</li><li>T. M. Lenton e altri, <em>Selection for Gaia across Multiple Scales</em>, «Trends in Ecology &amp; Evolution» 33 (2018), pp. 633-645.</li><li>F. Jabr, <em>Una creatura chiamata Terra</em>, traduzione di T. Albanese, Aboca, Sansepolcro 2025, introduzione e nota dell’autore.</li></ul>
 </section>
-<p class="onward"><span></span> Capitolo 12 · <a href="../daisyworld/">Il mondo delle margherite</a></p>
+<p class="onward">Capitolo 12 · <a href="../daisyworld/">Il mondo delle margherite</a></p>
       </article>
     </div>
   </main>

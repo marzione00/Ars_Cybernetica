@@ -51,7 +51,7 @@ function about(url) {
   return known.get(url);
 }
 
-test('every import finds its module and the names it asks for', () => {
+test('ogni importazione trova il proprio modulo e i nomi che chiede', () => {
   for (const url of [...site, ...others])
     for (const [from, names] of about(url).imported) {
       if (!from.startsWith('.')) continue;
@@ -62,7 +62,7 @@ test('every import finds its module and the names it asks for', () => {
         if (name !== '*') assert.ok(about(found).exported.has(name), `${short(url)} → ${from}: ${name}`);
     }
 });
-test('every export is used by another module of the site or by a test', () => {
+test('ogni nome esportato serve a un altro modulo del sito o a una prova', () => {
   const used = new Set();
   for (const url of [...site, ...others])
     for (const [from, names] of about(url).imported)
@@ -77,9 +77,8 @@ test('every export is used by another module of the site or by a test', () => {
   );
   assert.deepEqual(left, []);
 });
-// common ← system ← figures ← machine ← book ← lab: what is shared knows nobody, and the calculations do not know the page
-// that shows them.
-test('the parts of the site depend on each other in one direction', () => {
+// What is shared knows nobody, and the calculations do not know the page that shows them.
+test('le parti del sito dipendono l’una dall’altra in una sola direzione', () => {
   const ORDER = [
     'common',
     'system',
@@ -87,6 +86,7 @@ test('the parts of the site depend on each other in one direction', () => {
     'machine',
     'book',
     'lab',
+    'play',
     'life',
     'lamps',
     'planet',

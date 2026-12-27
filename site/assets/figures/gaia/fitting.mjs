@@ -1,7 +1,7 @@
 // Why the environment always seems made for those who live in it: it is they who have moved towards it.
 import { it } from '../../common/i18n.mjs';
 import { whole } from '../../common/numbers.mjs';
-import { along, plot } from '../contagion/plot.mjs';
+import { along, plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 
 const [SPRING, SEA] = [78, 22]; // degrees of a hot spring, and of the water from which its bacteria came

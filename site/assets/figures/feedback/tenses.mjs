@@ -1,6 +1,6 @@
 // Three ways of looking at a deviation: what it is, what it has been, where it is going (Minorsky, 1922).
 import { it } from '../../common/i18n.mjs';
-import { along } from '../contagion/plot.mjs';
+import { along } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 
 const wave = t => 60 * Math.sin(t / 1.6) * Math.exp(-t / 14) + 26;

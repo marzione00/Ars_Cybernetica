@@ -128,7 +128,7 @@ La probabilità di non avere ancora trovato collegamenti stabili, dopo un dato n
 
 ## Il prezzo dei collegamenti {#otto}
 
-Bellis, la seconda serra, aveva otto vasche, e Alnus aveva notato che i suoi selettori scattavano ancora. La causa era ormai chiara. Una ricerca a caso riesce in poche ore con quattro vasche, e con otto può richiedere settimane. Con venti non finirebbe mai. Ashby aveva portato il ragionamento all’estremo. Se mille parti devono trovarsi contemporaneamente in ordine, ciascuna con una probabilità di un mezzo, i tentativi necessari sono due alla millesima, un numero di trecentodue cifre.
+Nella stessa notte erano stati rifatti anche i tubi di Bellis, la seconda serra, che di vasche ne aveva otto. Alnus aveva notato che i suoi selettori scattavano ancora. La causa era ormai chiara. Una ricerca a caso riesce in poche ore con quattro vasche, e con otto può richiedere settimane. Con venti non finirebbe mai. Ashby aveva portato il ragionamento all’estremo. Se mille parti devono trovarsi contemporaneamente in ordine, ciascuna con una probabilità di un mezzo, i tentativi necessari sono due alla millesima, un numero di trecentodue cifre.
 
 La medesima quantità di parti può essere messa in ordine molto più rapidamente se le parti sono in gran misura indipendenti. Chi apre una serratura a combinazione provando tutte le cifre insieme impiega un tempo enorme. Se la serratura lasciasse udire uno scatto per ogni cifra giusta, si potrebbe trovarle una alla volta. In una serra lo scatto corrisponde alla separazione. Un gruppo di vasche che ha raggiunto la quiete la conserva mentre l’altro cerca ancora.
 

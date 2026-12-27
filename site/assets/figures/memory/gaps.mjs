@@ -2,7 +2,7 @@
 // detectors that always stay the same.
 import { it } from '../../common/i18n.mjs';
 import { percent } from '../../common/numbers.mjs';
-import { plot } from '../contagion/plot.mjs';
+import { measured, plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { NEVER } from './measured.mjs';
 
@@ -24,11 +24,12 @@ export function figure() {
   for (const [list, colour] of [
     [NEVER.same, 'blue'],
     [NEVER.replaced, 'amber'],
-  ]) {
-    const points = list.map((share, i) => at([i + 1, share]));
-    scene.wire(points, 'curve ' + colour);
-    for (const point of points) scene.ring(point, 5, colour);
-  }
+  ])
+    measured(
+      scene,
+      list.map((share, i) => at([i + 1, share])),
+      colour,
+    );
   scene.key(
     [0, 330],
     [

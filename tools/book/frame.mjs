@@ -18,6 +18,7 @@ const POLICY =
 export const escape = text =>
   String(text).replace(/[&<>"]/g, one => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[one]);
 
+export const ROMAN = ['I', 'II', 'III', 'IV']; // the parts of the book
 /** What «write» makes of each part of the book with its chapters, one after the other. */
 export const byPart = write =>
   PARTS.map((part, i) =>
@@ -34,11 +35,9 @@ const folding = (id, name, inside, rows) => `      <details class="chapters" id=
 ${rows}
         </div>
       </details>`;
-/** The chapters; those that are not ready are announced without a link. */
 function chapterList(where, current) {
   const row = one => {
     const title = `<span>${one.number}</span> ${escape(titleOf(one))}`;
-    if (!one.ready) return `            <li>${title}</li>`;
     const here = one.path === current ? ' aria-current="page"' : '';
     return `            <li><a href="${where.home}${one.path}/"${here}>${title}</a></li>`;
   };
@@ -124,7 +123,10 @@ export function place(italian, english) {
 export const labLink = (where, query = '') => `${where.home}lab.html${query}`;
 export const creditsLink = where => where.home + both('crediti.html', 'credits.html');
 
-/** A page. part: the part of the book, from 0, for the background. styles and script are paths under assets/, without their extension; figures are the names of those it shows. */
+/**
+ * A page. part: the part of the book, from 0, for the background; styles and script: paths under assets/, without their
+ * extension; figures: the names of those it shows; bar: what stands at the foot of a narrow screen.
+ */
 export function page({
   where,
   title,
@@ -166,10 +168,10 @@ export function page({
   <script src="${assets}common/guard.js"></script>
   <script src="${assets}common/theme.js"></script>
 ${['common/fonts', 'common/theme', 'common/signature', ...styles].map(one => `  <link rel="stylesheet" href="${assets}${one}.css">`).join('\n')}
-  ${importMap(where.root, script, figures)}
+  ${importMap(where.root, background ? [script, 'common/background'] : [script], figures)}
   <script type="module" src="${assets}${script}.mjs"></script>${
     background
-      ? `\n  <script defer src="${assets}common/background.js" data-parte="${part + 1}"></script>`
+      ? `\n  <script type="module" src="${assets}common/background.mjs" data-part="${part + 1}"></script>`
       : ''
   }
 </head>

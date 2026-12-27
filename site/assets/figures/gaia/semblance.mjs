@@ -1,7 +1,7 @@
 // What an observer would measure on a planet that has lasted by chance: the temperature seems to be called back.
 import { it } from '../../common/i18n.mjs';
 import { number, whole } from '../../common/numbers.mjs';
-import { plot } from '../contagion/plot.mjs';
+import { plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { RETURN } from './measured.mjs';
 

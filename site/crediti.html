@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-YK7KxNi6wJjAsBVXbk2rKQCEMc42SBDI64tw1LyKYSY='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-TZdTkXIcuEL17PC/X+Z9jDFOU3Vk6i9gL7QYUdT5Chw='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="author" content="Marzio De Corato">
@@ -19,23 +19,26 @@
   <script src="assets/common/guard.js" integrity="sha384-6QuerTVsMJKXvNb6e+3UdRvF0+sxmsR5MUZ0dir5NWIRSVXd/u8xlvcEl/WrARDh"></script>
   <script src="assets/common/theme.js" integrity="sha384-1nfH/WyuoRvaSjlDT1fGQgypmnRkNr7MwjqCb/nhmkMZWTzXLtPQAvfLN6Jr3dBW"></script>
   <link rel="stylesheet" href="assets/common/fonts.css" integrity="sha384-lpte+PTY+Nt5Yv5vy5i+mTWIO5snPvXskX5ytbNUFxwbEVGTUvB8DbX6SncJs/L4">
-  <link rel="stylesheet" href="assets/common/theme.css" integrity="sha384-WtPhbcqUaU/lu89uhE/PQNi6rMFxSdFcBqvbrplWeyzgdQDRqdxQRuBzFaQZS0jw">
+  <link rel="stylesheet" href="assets/common/theme.css" integrity="sha384-QLmi460ZofPxg65exnrMLpJFRTKLkVEjkOB8aByQ3LNbIstoLCOD6sFJXYnA/z/m">
   <link rel="stylesheet" href="assets/common/signature.css" integrity="sha384-eVQW0a0PpURYClAVqfo2vnTJ4Rohkxx1jbZPCjYKDqIjv5nzrV06/ueYa268gQHT">
-  <link rel="stylesheet" href="assets/home/home.css" integrity="sha384-7iUVALEo9a5ftD4iuBV2ZA41Jtchq7uoZ+KxQZ7iCZwttLx4Kcjwnj8WO8hdzoGs">
+  <link rel="stylesheet" href="assets/common/page.css" integrity="sha384-hQkmZZMFdG6C5Xtyf/8PqYEk7Gwf29MGrgsrljv93eaDkuInSXQ/Sq2aklY7uUIf">
+  <link rel="stylesheet" href="assets/home/credits.css" integrity="sha384-IViSuXJNY6r2ZOvWYtMr8+GVK8npFsndp72DIXlAKKNrp+CNs4RAzI7BlzGC/PPQ">
   <script type="importmap">{
  "integrity": {
+  "./assets/common/background.mjs": "sha384-dPap/NkLHlng3cumxWbjfICau8M6FUNV5mOxXK1gkP9MrDrPGhJF+5c4F+6DKzDP",
   "./assets/common/dom.mjs": "sha384-EHlUihYb+B6aZk+0CMTZADnruE1o5JePYC8DPUnZts3ALl7UMDFsNbGVwADWn6dN",
   "./assets/common/header.mjs": "sha384-M5B+q0CA+VnYZwCwQQmg2gmgOIXsOVGFU0vIgxdBLY5LESn/cfVzeGw5/e7R/+3y",
   "./assets/common/i18n.mjs": "sha384-1CnS5tm+8pnYnvJ1KKwysJeLKtbgHYMwupdlcUrN8LmSsivDR8A/nOGIDPTSSJDa",
   "./assets/common/markdown.mjs": "sha384-r9SKDH3PH7HgZTS6B1Io3v+wQ8o5BcFkuK4TKFCv1a7pGIBrbHvIokzI97ox2y2d",
   "./assets/common/math.mjs": "sha384-eGkZvrVlpVBo6PExTJjyX95ZPzBGubAgD0jlWkcBrHSIUMaU1RmiDGVizaI0A8Wh",
+  "./assets/common/mycelium.mjs": "sha384-7xvqCOWw7NT5mJb/GnSZrkMvyqugC3JWkWFa+hqGsK0Luh4gKppyFQjCw0N5u3OZ",
   "./assets/common/offline.mjs": "sha384-2FSn7kQWOO2dgo/LyJ9A96BNdqjwO/uQ1C9Y5Gac1DOUHggVwalQHmQQZAzCya9M",
   "./assets/common/theme-button.mjs": "sha384-0OsJ5kkPmP+0LMUSM84gF9ajMRTSDzi0h4R6TgMiy/txtZwVPSDWzM1cAVS1PngX",
   "./assets/common/theme-page.mjs": "sha384-TlgLg5fn8ZsvQ3L8AwCewodffKdzavjAQGpvUrJ+/liB4GFUShOyE6S6KUbWc4Wq"
  }
 }</script>
   <script type="module" src="assets/common/theme-page.mjs" integrity="sha384-TlgLg5fn8ZsvQ3L8AwCewodffKdzavjAQGpvUrJ+/liB4GFUShOyE6S6KUbWc4Wq"></script>
-  <script defer src="assets/common/background.js" data-parte="2" integrity="sha384-Aky4Rg0+b9MNiqi0mG3njRohRq60LjcNjrf4Y6u2PuuBOPB+MKWnOADa5b7dm5iX"></script>
+  <script type="module" src="assets/common/background.mjs" data-part="2" integrity="sha384-dPap/NkLHlng3cumxWbjfICau8M6FUNV5mOxXK1gkP9MrDrPGhJF+5c4F+6DKzDP"></script>
 </head>
 <body>
   <a class="skip" href="#testo">Vai al testo</a>
@@ -169,7 +172,7 @@ CC BY-NC-SA 4.0</pre>
       <li>S. A. Kauffman, <cite>The Origins of Order</cite>, Oxford University Press, 1993.</li>
       <li>G. Nicolis, I. Prigogine, <cite>La complessità</cite>, Einaudi, 1991.</li>
       <li>T. Tyrrell, <cite>On Gaia</cite>, Princeton University Press, 2013.</li>
-      <li>F. Jabr, <cite>Una creatura chiamata Terra</cite>, traduzione di Becoming Earth, 2024.</li>
+      <li>F. Jabr, <cite>Una creatura chiamata Terra</cite>, Aboca, 2025.</li>
     </ul>
     <p>L’isola di Themis, i suoi abitanti e i suoi registri sono invenzioni di questo libro. I nomi, le date e le misure delle parti storiche provengono dalle fonti citate.</p>
     <h2 id="calcolo">Che cosa calcola</h2>
@@ -184,7 +187,7 @@ CC BY-NC-SA 4.0</pre>
     </ul>
     <h2 id="garanzie">Garanzie e versione</h2>
     <p>Il materiale è fornito senza garanzie, nei limiti previsti dalla licenza.</p>
-    <p>versione 0.16.0</p>
+    <p>versione 0.16.1</p>
   </main>
   <footer class="signature">
     <div>

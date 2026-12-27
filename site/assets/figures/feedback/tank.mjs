@@ -1,12 +1,12 @@
 // The second wheel: it turns as long as there is a deviation, and stops where the deviation is zero.
 import { it } from '../../common/i18n.mjs';
 import { number, whole } from '../../common/numbers.mjs';
-import { plot } from '../contagion/plot.mjs';
+import { plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
-import { WANTED, voyage } from './model.mjs';
+import { WANTED, course } from './model.mjs';
 
 const [TIME, K, Q] = [50, 25, 3];
-export const COURSE = voyage({ K, q: Q }, TIME);
+export const COURSE = course({ K, q: Q }, TIME);
 const MOMENTS = [10, 14, 22, 50];
 const when = time => COURSE.find(({ t }) => t >= time - 1e-9);
 

@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-zNSvgzxuckMnI/cqMnPWMoKkIbQ71C2tKxGmHaSe6bw='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-+eVnOKXGDK9SKmoaxD4HkasWIs/WuHj+USIQdXTonLM='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="author" content="Marzio De Corato">
@@ -19,43 +19,46 @@
   <script src="../assets/common/guard.js" integrity="sha384-6QuerTVsMJKXvNb6e+3UdRvF0+sxmsR5MUZ0dir5NWIRSVXd/u8xlvcEl/WrARDh"></script>
   <script src="../assets/common/theme.js" integrity="sha384-1nfH/WyuoRvaSjlDT1fGQgypmnRkNr7MwjqCb/nhmkMZWTzXLtPQAvfLN6Jr3dBW"></script>
   <link rel="stylesheet" href="../assets/common/fonts.css" integrity="sha384-lpte+PTY+Nt5Yv5vy5i+mTWIO5snPvXskX5ytbNUFxwbEVGTUvB8DbX6SncJs/L4">
-  <link rel="stylesheet" href="../assets/common/theme.css" integrity="sha384-WtPhbcqUaU/lu89uhE/PQNi6rMFxSdFcBqvbrplWeyzgdQDRqdxQRuBzFaQZS0jw">
+  <link rel="stylesheet" href="../assets/common/theme.css" integrity="sha384-QLmi460ZofPxg65exnrMLpJFRTKLkVEjkOB8aByQ3LNbIstoLCOD6sFJXYnA/z/m">
   <link rel="stylesheet" href="../assets/common/signature.css" integrity="sha384-eVQW0a0PpURYClAVqfo2vnTJ4Rohkxx1jbZPCjYKDqIjv5nzrV06/ueYa268gQHT">
-  <link rel="stylesheet" href="../assets/home/home.css" integrity="sha384-7iUVALEo9a5ftD4iuBV2ZA41Jtchq7uoZ+KxQZ7iCZwttLx4Kcjwnj8WO8hdzoGs">
-  <link rel="stylesheet" href="../assets/book/prose.css" integrity="sha384-SVpU32jbzAxZ/Gtt8R/cmvIxtofLpNrXbe6Hl0vJAYOMlyHnVjJu7mM0DWnRPoTn">
-  <link rel="stylesheet" href="../assets/figures/figures.css" integrity="sha384-jvs8g7qO9FYL69Y88WHIk7hRx+VTmkundWfgR+zEvyzEXzGc4K1GQPmQ/r1qhekD">
+  <link rel="stylesheet" href="../assets/common/page.css" integrity="sha384-hQkmZZMFdG6C5Xtyf/8PqYEk7Gwf29MGrgsrljv93eaDkuInSXQ/Sq2aklY7uUIf">
+  <link rel="stylesheet" href="../assets/book/prose.css" integrity="sha384-NkaDZpBSMsQ/TqYahEDZaorm1kigwOQY7tvGQ/9PSxnBr5g4OCpzFVk7c9m2gme3">
+  <link rel="stylesheet" href="../assets/figures/figures.css" integrity="sha384-Vt6T5RZehAmKB2X+55jtX1vaQdcxvx2HRsFBdp/C07PDcJ+3bafhTVtcGdQbJNZg">
   <link rel="stylesheet" href="../assets/machine/machine.css" integrity="sha384-I8GRU5ZPVbdmP46LJPYPUl8CiqTZMnEkOY14u4D6EUZ233eT0HI1jF/NEY1sTiwy">
-  <link rel="stylesheet" href="../assets/book/book.css" integrity="sha384-/OHFjBhxxPxXUx+yjRV5B63uJnQR/94Y35nC7gbe6LOE8TyGSsM5G3K/asfn7g4y">
+  <link rel="stylesheet" href="../assets/book/book.css" integrity="sha384-rIuPKahhIDLq5mg7YQ3JCy02E+9NmPKf/59E5dEWcPkeerLaRqBoyOQhGSBNwMM6">
   <script type="importmap">{
  "integrity": {
   "../assets/book/chapter.mjs": "sha384-t76Nmb1H4JvzcvC2jkEk3NRYUoWZsxK19+vAypi83eT8rIB7lM+0ReBfLWw0v9b9",
+  "../assets/common/background.mjs": "sha384-dPap/NkLHlng3cumxWbjfICau8M6FUNV5mOxXK1gkP9MrDrPGhJF+5c4F+6DKzDP",
   "../assets/common/dom.mjs": "sha384-EHlUihYb+B6aZk+0CMTZADnruE1o5JePYC8DPUnZts3ALl7UMDFsNbGVwADWn6dN",
   "../assets/common/header.mjs": "sha384-M5B+q0CA+VnYZwCwQQmg2gmgOIXsOVGFU0vIgxdBLY5LESn/cfVzeGw5/e7R/+3y",
   "../assets/common/i18n.mjs": "sha384-1CnS5tm+8pnYnvJ1KKwysJeLKtbgHYMwupdlcUrN8LmSsivDR8A/nOGIDPTSSJDa",
   "../assets/common/markdown.mjs": "sha384-r9SKDH3PH7HgZTS6B1Io3v+wQ8o5BcFkuK4TKFCv1a7pGIBrbHvIokzI97ox2y2d",
   "../assets/common/math.mjs": "sha384-eGkZvrVlpVBo6PExTJjyX95ZPzBGubAgD0jlWkcBrHSIUMaU1RmiDGVizaI0A8Wh",
+  "../assets/common/mycelium.mjs": "sha384-7xvqCOWw7NT5mJb/GnSZrkMvyqugC3JWkWFa+hqGsK0Luh4gKppyFQjCw0N5u3OZ",
   "../assets/common/numbers.mjs": "sha384-/64gzXKNTfJGLgbZ6CEYHxAvMZjLgGuzu4Z11F2auITzcyFXi+Xd6HkpHlADGbyL",
   "../assets/common/offline.mjs": "sha384-2FSn7kQWOO2dgo/LyJ9A96BNdqjwO/uQ1C9Y5Gac1DOUHggVwalQHmQQZAzCya9M",
   "../assets/common/theme-button.mjs": "sha384-0OsJ5kkPmP+0LMUSM84gF9ajMRTSDzi0h4R6TgMiy/txtZwVPSDWzM1cAVS1PngX",
-  "../assets/figures/contagion/plot.mjs": "sha384-Xy02Lj+kKQxYXv9gl8bnhxXx5fhp0muK3SCwp9u1DLNAT56lYmjZ/yLGOyUCjroj",
   "../assets/figures/engine/net.mjs": "sha384-v8H1m+fR/lVTEZZmBpeZ+uuiS1DXSs/Km2F8ms29/rezUmEUDaY+FSnwt3fSQ4qc",
   "../assets/figures/engine/player.mjs": "sha384-ZsdqqE1KcQAlFKYJkbi8Mh/A7J5ZVhLdikkt1ALJaK2abY6VbPl3F2CgZeCLxX1c",
+  "../assets/figures/engine/plot.mjs": "sha384-Djl553gqrpSHyeXM23wAkyvAIGf1L2rJ6WESsFyFL3HaMvA2IQR53ykCoatDbQWW",
   "../assets/figures/engine/scene.mjs": "sha384-WvnNqUmH0fJf0ZNZKT0TO69kSJhifhxuz7qXc9ppgzpaELUqPAo99WkuaBcGoRck",
   "../assets/figures/engine/sheet.mjs": "sha384-TRGzusE+mquMzGdSD/JDUBxjG5gZcx06GTevPDb6jUlfYGu2ezRHrqJ48pnOJp0L",
   "../assets/figures/engine/solve.mjs": "sha384-Cja0qHq9JbepdEDknCL0EoWdKj3rwXwBdgFzoaspsD2pa09NzVU9KtPHEqZz7649",
   "../assets/figures/engine/space.mjs": "sha384-sh21tSEw51FjCV6GjdRiXxin+Q4kY9gs+ieDHH2Rpp7oyXhw0cY517IBaORyXq7G",
-  "../assets/figures/index.mjs": "sha384-b7lv1efU4ocpfKpwInQFMH/uos2wHq7i97HmT3pIu2YLsaWNy8J89VDHr7f+GhYv",
-  "../assets/figures/order/bias.mjs": "sha384-2V0JhjTdkOwr64M+SLTgFKswS8t9EFgiC6NfxGnX+tubzpyIORNaN54sPwFhGrK3",
-  "../assets/figures/order/branches.mjs": "sha384-ABpPtSOavznRVW2zGnYRM3cAEDq9ALTC8hpo2/F6IQ0La1juPx/TQaAex2mAN2ZC",
+  "../assets/figures/index.mjs": "sha384-esRcnBTmNTmMPBjocx+YMS3MDE43lccge3qM+R3vwugCZxWiazCcxgff7zxON45O",
+  "../assets/figures/life/places.mjs": "sha384-YfLnpvQQQAuz5+qk4ENe+WR0vwVc6PNTmqnrIFSwEZbGtntZnBjoiW2YTdhPCrx6",
+  "../assets/figures/order/bias.mjs": "sha384-GYRRlYiTkqiGtF5kDt+4jqguJRnJbXZsicnHKRTUztq3peqxRItKyjQGjUeOk4ju",
+  "../assets/figures/order/branches.mjs": "sha384-2IifB4saSHH7+Pho9Ucs8tIXN27/nrvmR/bNImtAAbdKT60s26l6Vl16bXEFrmK9",
   "../assets/figures/order/cells.mjs": "sha384-5/sPGX5hvTm6uDIvghJdopdjXb5TtEVcCFqauiMsaIatc8AjNcuOPK088kpBL3Td",
   "../assets/figures/order/freeze.mjs": "sha384-tckNRX7R5uWkPrn/g6nKy/io94QcSV6xQxHc0zuKWPAGAnKBQ3n6pQxcz/Iwy27D",
-  "../assets/figures/order/map.mjs": "sha384-vAPxk9dvE0YrPmGQUg5VBSiRUYiYVt7tXpdudgyUIl29T3NPJ1pyqyTYmB8SPtc5",
+  "../assets/figures/order/map.mjs": "sha384-qE06cIFsOwA23pNldImlh+JDWmZ5lbu4ui0gZIstJUHX15eqJmf+HdLpUF8jJ5Eu",
   "../assets/figures/order/measured.mjs": "sha384-RvhQ4lNXxeCNijGnPX0cEkFAAAyUFeUrmVyfHb+4NsE1ugqrUHgCYJOL8/1pZHl9",
   "../assets/figures/order/model.mjs": "sha384-Je4vXGqDsq0EPTv8UZJ9coi37f6tgZj5meVlgWwYgVi0Xq93x1GCqr+adCmpul/M",
   "../assets/figures/order/rules.mjs": "sha384-V2iJOkKLnLuYASS0g9Q7mAdRflmLVVxXfYls9q2XEVHBgekcVMiR9ie88kfe3Djx",
-  "../assets/figures/order/spread.mjs": "sha384-1UvRBHnMdXTwkMVkK+HCUjqR79NLFFhV3n9Fz/O4npgPNoAmvIB+iY0nsh+tue8B",
+  "../assets/figures/order/spread.mjs": "sha384-WZoKK8QYl/imtdLTpWaEbKjMGj8Us6kqFhov4c9Erush8FV7PgoZIgb07fhaLkfe",
   "../assets/figures/order/states.mjs": "sha384-ZEVimrBjiOlwnBDj4kb/AR4TUiLXwlkBOsL3AmEnnzYmG0tpH876HRz1FShrU0jb",
-  "../assets/figures/order/summits.mjs": "sha384-LkLvJoiX+a45Q1U+SdXNesd345NeQKMxUZr9K9U71omEbv8QtJQoR7mpTHmQ3cB3",
+  "../assets/figures/order/summits.mjs": "sha384-j6tdrMC87DeRZ2OL7Sje4Q7PotDtpyZGjqAuYpjQOnHZn7sgesl1UJxB9fcj3kOY",
   "../assets/figures/place.mjs": "sha384-Utl06ZHkcNWu1fkJFySA8fblMJ4y688QnU6cN/1tRQ+vvBI+9FuRWcwLp6G23fdD",
   "../assets/figures/section/island.mjs": "sha384-d3qwZ7TM6tWB4iHmH/3bgs7ILx5nP/20FsTHEBvDJ7CoXuqP2d4El5kBwVTmKXmv",
   "../assets/figures/section/land.mjs": "sha384-ppOlI9+kZyxvPGa/Th6FCa13fhrf76RHGILXDkNNPvw/OXTQeGwhZc/tbiUdQmTf",
@@ -64,9 +67,9 @@
   "../assets/machine/columns.mjs": "sha384-HT7SuJuC0dW++qVYBtK5hwzhml2Vx0KnvPVO+95cbI3dG33r2GOzDeQbLngiOBRe",
   "../assets/machine/controls.mjs": "sha384-UNGHh3ibAEuHbPyA7n8lu8DtfV9tKjHTndXCeAtKbrnS56p6dQl3iOnUh8VpFoqL",
   "../assets/machine/curve.mjs": "sha384-SpE09SlEonWAZPqOiIbs+r8Yl62x4TJrZaZr6GFyXTMHAMQXorHp6mMpvKnd/DNf",
-  "../assets/machine/film.mjs": "sha384-0SXkJT0s4rDSCbYSCeBQha3uBDHjkrXwHG/WrWuQ+EduiSTJsL3C7OgpVVgZf530",
-  "../assets/machine/garden.mjs": "sha384-eI8icXc9qq2EkzodWaMJhN8+rFaE94wwHWok/SFylvrClo9EnznuVhDG+QgLS0RF",
-  "../assets/machine/lamps.mjs": "sha384-bzlbiZp/EtUtVo1iClpi6hJQUrDbWIZujXD5LGSI2hGwkCL0X+eqhZa5wYR+MEB5",
+  "../assets/machine/film.mjs": "sha384-Gi8VUVvWfHPQGyEMu5lSGT6+XYw6IaCIBFRXiryDkRZPnW9Vi+rYkz5G3UB/f/Pu",
+  "../assets/machine/garden.mjs": "sha384-i4nMYwriC3uBzja6AUdzpUWtR5Ewv39oj79A3wgD4W4djHucwFuH8QssewPCPsLS",
+  "../assets/machine/lamps.mjs": "sha384-0gegGQxdGsmN3rSksuSLS17JeSzZXY0mspUG++214SVd6qx8MeEBarQQdH5NkUv3",
   "../assets/machine/machine.mjs": "sha384-EMIuyKYO2Sfl1TbF/oCixrEY6vyMPjJn/DrEQ44aH919NG+MxgFpKuMWktGWcwI/",
   "../assets/machine/map.mjs": "sha384-N3h+QZD2SXhwp2Ti7JzfYXe1caaoZm1jrI71CSAvTe08azvnQyMFAkZ1NeRNADpz",
   "../assets/machine/needles.mjs": "sha384-/rYzqyjzZ7kEgdsc6wQPIfY/mRLMjS7uPMSP3XV2YTsMuMp8QTnbKCe76q62XMM8",
@@ -80,7 +83,7 @@
   "../assets/machine/story.mjs": "sha384-qDGuJgio4mq71VIH630Nj+9Bn2qWtVz12EQveZsJnFSi7+KjOHw6XsRvwyWQpLXq",
   "../assets/machine/strip.mjs": "sha384-MxM+tgAe6lzWgZokirJSPNyoVU9a0skBC0PE7tZ/25I1JflA9nMEIlgbQiG2HP6e",
   "../assets/machine/time.mjs": "sha384-t+ZX+suCfpcN7QSGddoc0TZmj9Ziezf1G908QH/RGpAVIDWF25L0QJwY9cvVyJFO",
-  "../assets/machine/worlds.mjs": "sha384-MMrIanWznpjlJGRxeMNy9+g8VcvvGJTmGk38Xzez/LtTpdtyOxPYhIjfwYDPvDUX",
+  "../assets/machine/worlds.mjs": "sha384-r3wbhcMIemGB35BmLyJbwijyYGvyMXjJTQmSAwgGdKOI9/riYqYPsC4VZ3OtldpC",
   "../assets/system/budget.mjs": "sha384-scujvmuIgc+K02oReL3ssFV+JlzAJAOvzNPGrS4M6ztW4VOnDOVnmWBdu7nVtUOk",
   "../assets/system/compile.mjs": "sha384-uXWDB7sYMmq3dQMirvMEL3zcEy8MaVqfQ4dw3LkgQJcP+RdGFCxf2juEiThdch+n",
   "../assets/system/demands.mjs": "sha384-ZuvZ9lEkAhmFZrbnrl/iuS+tzML1yP8SHtdTmjboac3vngCRBq0MigOx7N3NGia0",
@@ -112,7 +115,7 @@
  }
 }</script>
   <script type="module" src="../assets/book/chapter.mjs" integrity="sha384-t76Nmb1H4JvzcvC2jkEk3NRYUoWZsxK19+vAypi83eT8rIB7lM+0ReBfLWw0v9b9"></script>
-  <script defer src="../assets/common/background.js" data-parte="1" integrity="sha384-Aky4Rg0+b9MNiqi0mG3njRohRq60LjcNjrf4Y6u2PuuBOPB+MKWnOADa5b7dm5iX"></script>
+  <script type="module" src="../assets/common/background.mjs" data-part="1" integrity="sha384-dPap/NkLHlng3cumxWbjfICau8M6FUNV5mOxXK1gkP9MrDrPGhJF+5c4F+6DKzDP"></script>
 </head>
 <body>
   <a class="skip" href="#testo">Vai al testo</a>
@@ -470,7 +473,7 @@ show &quot;altezza raggiunta&quot; fitness(R, 1);"><div class="line whole"><div 
 <h2>Per approfondire</h2>
 <ul><li>S. A. Kauffman, <em>Metabolic Stability and Epigenesis in Randomly Constructed Genetic Nets</em>, «Journal of Theoretical Biology» 22 (1969), pp. 437-467.</li><li>S. A. Kauffman, <em>The Origins of Order. Self-Organization and Selection in Evolution</em>, Oxford University Press, New York 1993, capitolo 2 per i limiti della selezione e capitolo 5 per le reti.</li><li>B. Derrida, Y. Pomeau, <em>Random Networks of Automata: A Simple Annealed Approximation</em>, «Europhysics Letters» 1 (1986), pp. 45-49.</li><li>B. Samuelsson, C. Troein, <em>Superpolynomial Growth in the Number of Attractors in Kauffman Networks</em>, «Physical Review Letters» 90 (2003), 098701.</li><li>S. E. Harris, B. K. Sawhill, A. Wuensche, S. Kauffman, <em>A Model of Transcriptional Regulatory Networks Based on Biases in the Observed Regulation Rules</em>, «Complexity» 7 (2002), pp. 23-40.</li><li>S. Kauffman, C. Peterson, B. Samuelsson, C. Troein, <em>Random Boolean Network Models and the Yeast Transcriptional Network</em>, «Proceedings of the National Academy of Sciences» 100 (2003), pp. 14796-14799, e <em>Genetic Networks with Canalyzing Boolean Rules Are Always Stable</em>, ivi 101 (2004), pp. 17102-17107.</li><li>G. Nicolis, I. Prigogine, <em>La complessità. Esplorazioni nei nuovi campi della scienza</em>, Einaudi, Torino 1991, capitolo 1. Le celle di Bénard e le strutture dissipative.</li><li>M. J. Block, <em>Surface Tension as the Cause of Bénard Cells and Surface Deformation in a Liquid Film</em>, «Nature» 178 (1956), pp. 650-651.</li></ul>
 </section>
-<p class="onward"><span></span> Capitolo 4 · <a href="../vita/">Il gioco della vita</a></p>
+<p class="onward">Capitolo 4 · <a href="../vita/">Il gioco della vita</a></p>
       </article>
     </div>
   </main>

@@ -120,7 +120,7 @@ It is the distribution of sixteen loaded coins, each of which gives heads with p
 
 ## The defences and the intruders {#difese}
 
-With the three conditions one can read again the story that occupies the second part of the book, that of the cards and of the health office. Each row of the table that follows is the summary of a chapter.
+With the three conditions one can read again the story that occupies the second part of the book, that of the cards and of the health office. The table that follows sets it beside the regulators of the other parts.
 
 ```figura nome=griglia
 Ten regulators and the three conditions. A yellow box indicates that the condition is satisfied because someone takes charge of it.
@@ -153,7 +153,7 @@ The word is the same with which Lovelock described the health of the Earth. In t
 
 The last column sums up the third part of the book. The biosphere contains regulators produced by selection, such as the microbes that bring the nitrogen of the sea back into proportion with phosphorus, and each of them acts for itself. It contains regulators that nobody has selected, such as the rocks. It may have been favoured by duration, because the unstable arrangements have disappeared and no observer could have witnessed them. As a whole it has no descendants, and none of its properties can have been refined for the good of the whole.
 
-One can thus answer the question of the title of this part. The Earth is governed in many places and in many ways, and it is not governed as a single thing. The statement is weaker than Lovelock’s and stronger than the one according to which life is a passenger. It also has the advantage that it can be refuted. It would be refuted by the discovery of a loop that runs through many species, that costs each of them something, that benefits the whole alone, and that has been maintained without any way of excluding those who do not contribute.
+One can thus answer, for the Earth, the question that the blank row put to Ilex. The Earth is governed in many places and in many ways, and it is not governed as a single thing. The statement is weaker than Lovelock’s and stronger than the one according to which life is a passenger. It also has the advantage that it can be refuted. It would be refuted by the discovery of a loop that runs through many species, that costs each of them something, that benefits the whole alone, and that has been maintained without any way of excluding those who do not contribute.
 
 ## What we ought to see {#eta}
 
@@ -262,7 +262,7 @@ In 2018 Tim Lenton and the philosopher Bruno Latour added a last observation. Un
 
 The ship was moored at four in the afternoon. The nine hundred inhabitants had come down to the harbour for the mail, and knew nothing of the cards, of the frost and of the line. Some complained of the vegetables. The inspector returned the register of offices, and asked whether the line was to stay as it was.
 
-Ilex had prepared his answer during the night. He wrote two words, which the inspector read aloud with some hesitation, *sine gubernatore*. In the column for remarks he added a reference to the other registers, one for the engine, one for the tanks, one for the lamps, four for the offices, one for the pond and three for the greenhouses. Below it he noted that over the last two kilometres the ship had had a pilot.
+Ilex had prepared his answer during the night. He wrote two words, which the inspector read aloud with some hesitation, *sine gubernatore*. In the column for remarks he added a reference to the other registers, one for the engine, one for the tanks, one for the lamps, one for the stones, four for the offices, one for the pond and three for the greenhouses. Below it he noted that over the last two kilometres the ship had had a pilot.
 
 Cyperus blotted the ink and pointed something out. The registers of the whole year proved that Themis was still inhabited. From the islands of the archipelago that had been left deserted nobody had ever brought one.
 

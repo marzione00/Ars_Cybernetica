@@ -1,7 +1,7 @@
 // The last mile: two tugs turn a heavy ship, for a pilot who does not know her weight and for one who does.
 import { it } from '../../common/i18n.mjs';
 import { whole } from '../../common/numbers.mjs';
-import { plot } from '../contagion/plot.mjs';
+import { inTurn, plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 
 const BY = 0.01;
@@ -46,6 +46,5 @@ export function figure() {
     it`Tiene conto anche di quanto la nave sta girando, e la immagina quattro volte più leggera di com’è. Le oscillazioni si riducono, e dopo mezz’ora non sono ancora finite.`,
     it`La conosce, e corregge l’angolo che la nave avrà fra otto minuti. Il regolatore contiene una copia di ciò che regola.`,
   ];
-  const show = (k, t) => lines.forEach((part, i) => part.fade(i <= k ? 1 : 0).reveal(i === k ? t : 1));
-  return { scene, steps, show };
+  return { scene, steps, show: inTurn(lines) };
 }

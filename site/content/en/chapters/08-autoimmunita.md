@@ -349,7 +349,7 @@ Cyperus handed him a card that had arrived that morning. It was the one from the
 
 ## Exercises {#esercizi}
 
-### Exercise: Another island {#altra_nave}
+### Exercise: Another island {#altra_isola}
 
 An island has three hundred machines. A card grows there at the rate $g = 0.2$ per day, and the crew reaches half of its greatest work when thirty machines are struck. Calculate how many machines per day the crew must be able to clean to prevent an isolated card from spreading, and how many to free the island when the card has already spread. With a crew of twelve machines per day find the threshold and the state in which the card is maintained.
 

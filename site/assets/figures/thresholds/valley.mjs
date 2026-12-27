@@ -1,7 +1,7 @@
 // The two climates as two valleys with a ridge between them, and one of them that fills up while the light fades.
 import { it } from '../../common/i18n.mjs';
 import { percent, whole } from '../../common/numbers.mjs';
-import { plot } from '../contagion/plot.mjs';
+import { plot } from '../engine/plot.mjs';
 import { mix } from '../engine/space.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { balances, rate } from './model.mjs';

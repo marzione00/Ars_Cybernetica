@@ -3,7 +3,7 @@
 import { button, el } from '../common/dom.mjs';
 import { it } from '../common/i18n.mjs';
 import { number, percent, whole } from '../common/numbers.mjs';
-import { plot } from '../figures/contagion/plot.mjs';
+import { plot } from '../figures/engine/plot.mjs';
 import { Sheet } from '../figures/engine/sheet.mjs';
 import { crowd } from './net.mjs';
 

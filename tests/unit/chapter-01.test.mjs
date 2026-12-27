@@ -4,15 +4,14 @@ import assert from 'node:assert/strict';
 import { MOMENTS } from '../../site/assets/figures/feedback/balls.mjs';
 import { COURSE as BACTERIUM } from '../../site/assets/figures/feedback/bacterium.mjs';
 import { RUNS } from '../../site/assets/figures/feedback/hunting.mjs';
-import { WANTED, offset, strongest, voyage } from '../../site/assets/figures/feedback/model.mjs';
+import { WANTED, course, offset, strongest } from '../../site/assets/figures/feedback/model.mjs';
 import { CAREFUL, HEEDLESS, when } from '../../site/assets/figures/feedback/stop.mjs';
 import { COURSE as TANK } from '../../site/assets/figures/feedback/tank.mjs';
+import { near } from '../support/numbers.mjs';
 import { quoted, rounded } from '../support/quoted.mjs';
 
 const { frames, shown, says } = quoted('01-retroazione.md');
-const near = (a, b, error, text = '') =>
-  assert.ok(Math.abs(a - b) <= error, `${text} ${a} ≠ ${b} ± ${error}`);
-const course = (name, params, state = 'v') =>
+const speeds = (name, params, state = 'v') =>
   frames(name, params).map(({ t, values }) => ({ t, x: values.get(state) }));
 
 test('lo scarto che rimane', () => {
@@ -26,7 +25,7 @@ test('lo scarto che rimane', () => {
   }
   assert.equal(rounded(MOMENTS[2].speed, 1), 15.4);
   // Before it settles the speed goes below its final value, and with a strength of 100 above it too.
-  const strong = course('vento', { K: 100 }).filter(({ t }) => t > 15);
+  const strong = speeds('vento', { K: 100 }).filter(({ t }) => t > 15);
   assert.ok(Math.max(...strong.map(({ x }) => x)) > 16 - offset(100) + 0.01);
   says('si ferma a 15,4', 'da 0,6 a 0,33 giri', 'da 0,18 a 0,09', 'scesa a tredici');
 });
@@ -35,7 +34,7 @@ test('la seconda ruota annulla lo scarto e misura il vento', () => {
   near(speed, WANTED, 1e-6);
   near(added, 18.75, 1e-6);
   assert.ok(
-    course('seconda_ruota')
+    speeds('seconda_ruota')
       .filter(({ t }) => t > 45)
       .every(({ x }) => Math.abs(x - 16) < 0.01),
   );
@@ -48,7 +47,7 @@ test('la caccia e il suo confine', () => {
     [21.9, 4.4],
   );
   const spread = (params, from, to) => {
-    const list = course('seconda_ruota', params)
+    const list = speeds('seconda_ruota', params)
       .filter(({ t }) => t >= from && t <= to)
       .map(({ x }) => x);
     return [Math.min(...list), Math.max(...list)];
@@ -67,14 +66,14 @@ test('la caccia e il suo confine', () => {
 test('la burrasca', () => {
   assert.ok((16 + 5) / 0.16 > 130);
   near(0.16 * 120 - 5, 14.2, 1e-9);
-  const speed = course('burrasca');
+  const speed = speeds('burrasca');
   near(Math.max(...speed.map(({ x }) => x)), 19.2, 0.05);
   const above = speed.filter(({ x }) => x > 17).map(({ t }) => t);
   near(above.at(-1) - 70, 41, 1);
-  const asked = course('burrasca', {}, 'w').find(({ t }) => t >= 70).x;
+  const asked = speeds('burrasca', {}, 'w').find(({ t }) => t >= 70).x;
   assert.ok(asked > 500 && asked < 560);
-  assert.ok(Math.max(...course('burrasca', { f: 1 }).map(({ x }) => x)) < 16.5);
-  const both = [0, 1].map(f => course('burrasca', { M: 140, f }).map(({ x }) => x));
+  assert.ok(Math.max(...speeds('burrasca', { f: 1 }).map(({ x }) => x)) < 16.5);
+  const both = [0, 1].map(f => speeds('burrasca', { M: 140, f }).map(({ x }) => x));
   near(Math.max(...both[0]), Math.max(...both[1]), 0.001);
   near(when(HEEDLESS, 69).v, 14.2, 0.01);
   near(when(HEEDLESS, 69).w, 526, 1);
@@ -96,5 +95,5 @@ test('gli esercizi a mano', () => {
   );
   // The same condition gives the limit of the engine of the chapter.
   near(((5 + 2) * (1 + 4)) / (5 * 2 * 0.16), strongest(25), 1e-9);
-  assert.ok(voyage({ K: 25, q: 22 }, 300).at(-1).t === 300);
+  assert.ok(course({ K: 25, q: 22 }, 300).at(-1).t === 300);
 });

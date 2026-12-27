@@ -2,10 +2,11 @@
 import { it } from '../../common/i18n.mjs';
 import { whole } from '../../common/numbers.mjs';
 import { Sheet } from '../engine/sheet.mjs';
-import { Patch, follow } from './patch.mjs';
+import { Patch, follow, passing } from './patch.mjs';
 
 const [WIDE, HIGH, SIZE] = [64, 36, 10];
 const LONG = [0, 30, 60, 180];
+const generation = passing(LONG);
 
 export function figure() {
   const scene = new Sheet(
@@ -21,8 +22,7 @@ export function figure() {
     it`Dopo ${whole(LONG[3])} generazioni gli alianti partiti sono sei, tutti alla stessa distanza, e i primi sono già usciti dal disegno. Su un reticolo senza confini la fila si allungherebbe per sempre.`,
   ];
   const show = (k, t) => {
-    const from = k ? LONG[k - 1] : 0;
-    const now = Math.round(from + (LONG[k] - from) * t);
+    const now = generation(k, t);
     patch.fill(at(now), 'blue');
     count.write(it`generazione ${whole(now)} · caselle occupate ${whole(at(now).length)}`);
   };

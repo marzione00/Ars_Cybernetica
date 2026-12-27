@@ -17,11 +17,10 @@ import {
 } from '../../site/assets/figures/cycles/model.mjs';
 import { COST, NEEDED, settle } from '../../site/assets/figures/cycles/nitrogen.mjs';
 import { COURSE } from '../../site/assets/figures/cycles/slow.mjs';
+import { near } from '../support/numbers.mjs';
 import { quoted, rounded } from '../support/quoted.mjs';
 
 const { shown, says } = quoted('13-cicli.md');
-const near = (a, b, error, text = '') =>
-  assert.ok(Math.abs(a - b) <= error, `${text} ${a} ≠ ${b} ± ${error}`);
 
 test('lo scarto che il termostato lascia', () => {
   assert.deepEqual([rounded(LEFT, 3), rounded(PER_FOLD, 2)], [0.487, 7.03]);

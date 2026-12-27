@@ -32,3 +32,11 @@ export const along = (from, to, f, parts = 80) =>
     const x = from + ((to - from) * i) / parts;
     return [x, f(x)];
   });
+/** A measured curve: a line, and a ring at each of the values that were measured. */
+export const measured = (scene, points, colour) => [
+  scene.wire(points, `curve ${colour}`),
+  ...points.map(point => scene.ring(point, 5, colour)),
+];
+/** Shows some lines one after the other, one at each moment of the figure. */
+export const inTurn = lines => (k, t) =>
+  lines.forEach((line, i) => line.fade(i <= k ? 1 : 0).reveal(i === k ? t : 1));

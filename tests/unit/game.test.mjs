@@ -1,7 +1,7 @@
 // The game «Coabitanti»: its rules, the players without a reader, and the results that chapter 15 quotes.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { LASTED } from '../../site/assets/figures/helm/matches.mjs';
+import { LASTED } from '../../site/assets/figures/comparison/matches.mjs';
 import { choose, match } from '../../site/assets/game/rivals.mjs';
 import {
   GASES,

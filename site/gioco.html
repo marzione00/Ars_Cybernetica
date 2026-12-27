@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-Ic7fkGizpD2TGk3K6i4es2A7MuEhdH8ri9A/pgCTLS8='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-+crHHNp5XpTHOOhLgyCPS3hYKZ9hvAFw+mcwdYTCukU='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="author" content="Marzio De Corato">
@@ -19,33 +19,36 @@
   <script src="assets/common/guard.js" integrity="sha384-6QuerTVsMJKXvNb6e+3UdRvF0+sxmsR5MUZ0dir5NWIRSVXd/u8xlvcEl/WrARDh"></script>
   <script src="assets/common/theme.js" integrity="sha384-1nfH/WyuoRvaSjlDT1fGQgypmnRkNr7MwjqCb/nhmkMZWTzXLtPQAvfLN6Jr3dBW"></script>
   <link rel="stylesheet" href="assets/common/fonts.css" integrity="sha384-lpte+PTY+Nt5Yv5vy5i+mTWIO5snPvXskX5ytbNUFxwbEVGTUvB8DbX6SncJs/L4">
-  <link rel="stylesheet" href="assets/common/theme.css" integrity="sha384-WtPhbcqUaU/lu89uhE/PQNi6rMFxSdFcBqvbrplWeyzgdQDRqdxQRuBzFaQZS0jw">
+  <link rel="stylesheet" href="assets/common/theme.css" integrity="sha384-QLmi460ZofPxg65exnrMLpJFRTKLkVEjkOB8aByQ3LNbIstoLCOD6sFJXYnA/z/m">
   <link rel="stylesheet" href="assets/common/signature.css" integrity="sha384-eVQW0a0PpURYClAVqfo2vnTJ4Rohkxx1jbZPCjYKDqIjv5nzrV06/ueYa268gQHT">
-  <link rel="stylesheet" href="assets/home/home.css" integrity="sha384-7iUVALEo9a5ftD4iuBV2ZA41Jtchq7uoZ+KxQZ7iCZwttLx4Kcjwnj8WO8hdzoGs">
-  <link rel="stylesheet" href="assets/planet/planet.css" integrity="sha384-8RUwtyOo+spCfO1ClLDJW+eohfzpOT2UgQHa2th+n5rlhwORGDJZZ/iukEbjuXnH">
-  <link rel="stylesheet" href="assets/game/game.css" integrity="sha384-SZoc/VmxNCTswSStfBtnKUD324+1tdpdzelvUxp9fwZ2kVDlg0JVdp2iUoFKCJhl">
+  <link rel="stylesheet" href="assets/common/page.css" integrity="sha384-hQkmZZMFdG6C5Xtyf/8PqYEk7Gwf29MGrgsrljv93eaDkuInSXQ/Sq2aklY7uUIf">
+  <link rel="stylesheet" href="assets/play/play.css" integrity="sha384-L7sgJCDcOElQeTWltuHam7HxKQtnQFJIYGF8J20GsvebC3wVxuuKhLJ43vp20yN/">
+  <link rel="stylesheet" href="assets/game/game.css" integrity="sha384-ImPO5A1voWdBh/Bd4IDca0H7TCcW8HQUkubir//ETMLLPWaih9vKzkiZmujTCJ9v">
   <script type="importmap">{
  "integrity": {
+  "./assets/common/background.mjs": "sha384-dPap/NkLHlng3cumxWbjfICau8M6FUNV5mOxXK1gkP9MrDrPGhJF+5c4F+6DKzDP",
   "./assets/common/dom.mjs": "sha384-EHlUihYb+B6aZk+0CMTZADnruE1o5JePYC8DPUnZts3ALl7UMDFsNbGVwADWn6dN",
   "./assets/common/header.mjs": "sha384-M5B+q0CA+VnYZwCwQQmg2gmgOIXsOVGFU0vIgxdBLY5LESn/cfVzeGw5/e7R/+3y",
   "./assets/common/i18n.mjs": "sha384-1CnS5tm+8pnYnvJ1KKwysJeLKtbgHYMwupdlcUrN8LmSsivDR8A/nOGIDPTSSJDa",
   "./assets/common/markdown.mjs": "sha384-r9SKDH3PH7HgZTS6B1Io3v+wQ8o5BcFkuK4TKFCv1a7pGIBrbHvIokzI97ox2y2d",
   "./assets/common/math.mjs": "sha384-eGkZvrVlpVBo6PExTJjyX95ZPzBGubAgD0jlWkcBrHSIUMaU1RmiDGVizaI0A8Wh",
+  "./assets/common/mycelium.mjs": "sha384-7xvqCOWw7NT5mJb/GnSZrkMvyqugC3JWkWFa+hqGsK0Luh4gKppyFQjCw0N5u3OZ",
   "./assets/common/numbers.mjs": "sha384-/64gzXKNTfJGLgbZ6CEYHxAvMZjLgGuzu4Z11F2auITzcyFXi+Xd6HkpHlADGbyL",
   "./assets/common/offline.mjs": "sha384-2FSn7kQWOO2dgo/LyJ9A96BNdqjwO/uQ1C9Y5Gac1DOUHggVwalQHmQQZAzCya9M",
   "./assets/common/theme-button.mjs": "sha384-0OsJ5kkPmP+0LMUSM84gF9ajMRTSDzi0h4R6TgMiy/txtZwVPSDWzM1cAVS1PngX",
   "./assets/game/air.mjs": "sha384-Cbkxmp9v1fXQ3j6JXw2SfU2hMjxcW413EPio4JYz7XKcV/CI5IiFRCGlNttGGpxv",
   "./assets/game/board.mjs": "sha384-E/oBvyjLAtskAQ3eJD6+zvr+7LkrqPiwrYAsrp0UEDqRwPTwwtjBECR21e3naf67",
-  "./assets/game/main.mjs": "sha384-qn19psZtyMX3aWxHDWCXn5k//m8e/Amm4i9jHJqPOWYNEPmS8Nwxc4r3xkoHkowK",
+  "./assets/game/main.mjs": "sha384-NwdKHpETmTItiDxyW6AL5U3/o7NRtYbvyJI8g41yQbb/vDqX8bGeHWzZKvcRhbKS",
   "./assets/game/rivals.mjs": "sha384-br2+ekrrn4ukfOHuy3FqGkmBPn2ukX4EA3AgEwWQgTL7coggxgQM9mF0Qjrsxz9x",
   "./assets/game/rules.mjs": "sha384-+D6YSdTfne/URsnU64XJaARQVX5vi4jTseRvBSeAu9z4vFVKT3ba6SCJ9vxzviJy",
   "./assets/game/trials.mjs": "sha384-3XkBvHHH02cmDPAmFU0gUgpPXYJOyTQkHY1qsA+kwacxbZVdhFf8Oy1WzhUHpjGA",
   "./assets/game/words.mjs": "sha384-qfOqOgaeMoYdkY+RgwXHLlmPi7hbCj6Qs+My6CX2H2Chw7oksTdgSCpBZVx1KjQG",
+  "./assets/play/page.mjs": "sha384-Xcn/hfTWqImoaj3sXg4a47KNGacEXfKVeMNkoXRcVVBFrvB1UrJXgxO1olWijjlf",
   "./assets/system/random.mjs": "sha384-YUrNUgVTTv1ZvGsFFX5LwoV9oWAwPVb1t/iL2MiH5OE0fqM6VhqgK1FMD76nvKKm"
  }
 }</script>
-  <script type="module" src="assets/game/main.mjs" integrity="sha384-qn19psZtyMX3aWxHDWCXn5k//m8e/Amm4i9jHJqPOWYNEPmS8Nwxc4r3xkoHkowK"></script>
-  <script defer src="assets/common/background.js" data-parte="3" integrity="sha384-Aky4Rg0+b9MNiqi0mG3njRohRq60LjcNjrf4Y6u2PuuBOPB+MKWnOADa5b7dm5iX"></script>
+  <script type="module" src="assets/game/main.mjs" integrity="sha384-NwdKHpETmTItiDxyW6AL5U3/o7NRtYbvyJI8g41yQbb/vDqX8bGeHWzZKvcRhbKS"></script>
+  <script type="module" src="assets/common/background.mjs" data-part="3" integrity="sha384-dPap/NkLHlng3cumxWbjfICau8M6FUNV5mOxXK1gkP9MrDrPGhJF+5c4F+6DKzDP"></script>
 </head>
 <body>
   <a class="skip" href="#testo">Vai al testo</a>
@@ -104,7 +107,7 @@
     <a class="tongue" id="tongue" href="en/game.html" hreflang="en" lang="en" title="English">EN</a>
     <button type="button" id="theme" class="quiet">Tema chiaro</button>
   </header>
-  <main class="play" id="testo">
+  <main class="page play" id="testo">
     <h1>Coabitanti</h1>
     <p class="lead">Quattro specie si contendono gli esagoni di un’isola, e ciascuna si nutre di ciò che un’altra abbandona. Il lettore ne governa una. Vince chi raccoglie più punti in quattordici turni, purché alla fine l’isola sia ancora abitabile. Se gela o si scalda troppo perdono tutti.</p>
     <div id="game"><p>La parte animata richiede JavaScript.</p></div>

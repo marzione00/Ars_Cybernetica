@@ -1,7 +1,7 @@
 // What could be seen on many planets: the risk of being lost, by age, if all is luck and if some planets hold better.
 import { it } from '../../common/i18n.mjs';
 import { percent, whole } from '../../common/numbers.mjs';
-import { plot } from '../contagion/plot.mjs';
+import { inTurn, plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { HABITABLE, LOST } from './measured.mjs';
 
@@ -39,6 +39,5 @@ export function figure() {
     it`Pianeti nei quali decide soltanto la sorte. Dopo i primi tempi se ne perde sempre la stessa parte, e un pianeta vecchio corre lo stesso rischio di uno giovane.`,
     it`Pianeti con anelli diversi. I peggiori scompaiono per primi, e quelli che rimangono sono i più stabili. Dopo tre miliardi di anni i superstiti sono il ${percent(HABITABLE.mixed[2], 0)} in entrambi i casi, e soltanto le età li distinguono.`,
   ];
-  const show = (k, t) => lines.forEach((part, i) => part.fade(i <= k ? 1 : 0).reveal(i === k ? t : 1));
-  return { scene, steps, show };
+  return { scene, steps, show: inTurn(lines) };
 }

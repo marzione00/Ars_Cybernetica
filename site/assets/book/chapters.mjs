@@ -1,5 +1,5 @@
-// The fifteen chapters, in the order of the book, and the four parts that hold them. A chapter that is not ready is
-// announced on the first page, without a link. Its text is in content/<language>/chapters/<number>-<path>.md.
+// The fifteen chapters, in the order of the book, and the four parts that hold them. The text of a chapter is in
+// content/<language>/chapters/<number>-<path>.md.
 import { it } from '../common/i18n.mjs';
 
 export const PARTS = [
@@ -21,7 +21,6 @@ export const CHAPTERS = [
   {
     number: 1,
     path: 'retroazione',
-    ready: true,
     part: 0,
     symbol: 'regolatore',
     title: [it`Correggere`, it`dopo l’errore`],
@@ -31,7 +30,6 @@ export const CHAPTERS = [
   {
     number: 2,
     path: 'omeostato',
-    ready: true,
     part: 0,
     symbol: 'omeostato',
     title: [it`Cercare`, it`senza conoscere`],
@@ -46,12 +44,10 @@ export const CHAPTERS = [
     title: [it`L’ordine`, it`senza selezione`],
     use: it`Quanta regolarità si ottiene in cambio di nulla?`,
     about: it`Le reti booleane casuali e i paesaggi NK di Kauffman, le strutture dissipative di Prigogine.`,
-    ready: true,
   },
   {
     number: 4,
     path: 'vita',
-    ready: true,
     part: 0,
     symbol: 'aliante',
     title: [it`Il gioco`, it`della vita`],
@@ -63,7 +59,6 @@ export const CHAPTERS = [
     path: 'proprio',
     part: 1,
     symbol: 'scudo',
-    ready: true,
     title: [it`Proprio`, it`ed estraneo`],
     use: it`Come si riconosce un virus che nessuno ha mai visto?`,
     about: it`Dalla selezione clonale di Burnet alla selezione negativa di Forrest, con un registro di sessanta schede da proteggere e quattrocento rilevatori che ignorano che cosa stanno cercando.`,
@@ -71,7 +66,6 @@ export const CHAPTERS = [
   {
     number: 6,
     path: 'contagio',
-    ready: true,
     part: 1,
     symbol: 'contagio',
     title: [it`La soglia`, it`del contagio`],
@@ -81,7 +75,6 @@ export const CHAPTERS = [
   {
     number: 7,
     path: 'artificiale',
-    ready: true,
     part: 1,
     symbol: 'rilevatore',
     title: [it`Un’immunità`, it`costruita`],
@@ -91,7 +84,6 @@ export const CHAPTERS = [
   {
     number: 8,
     path: 'autoimmunita',
-    ready: true,
     part: 1,
     symbol: 'errore',
     title: [it`La difesa`, it`che ferisce`],
@@ -101,7 +93,6 @@ export const CHAPTERS = [
   {
     number: 9,
     path: 'coevoluzione',
-    ready: true,
     part: 1,
     symbol: 'corsa',
     title: [it`Correre`, it`per restare fermi`],
@@ -111,7 +102,6 @@ export const CHAPTERS = [
   {
     number: 10,
     path: 'simbiosi',
-    ready: true,
     part: 2,
     symbol: 'cellula',
     title: [it`La vita`, it`in comune`],
@@ -126,7 +116,6 @@ export const CHAPTERS = [
     title: [it`Le definizioni`, it`di Gaia`],
     use: it`Che cosa afferma, esattamente, l’ipotesi di Lovelock?`,
     about: it`Le formulazioni dell’ipotesi, dalla più debole alla più forte, e le conseguenze che permettono di metterle alla prova.`,
-    ready: true,
   },
   {
     number: 12,
@@ -136,7 +125,6 @@ export const CHAPTERS = [
     title: [it`Il mondo`, it`delle margherite`],
     use: it`Può un pianeta regolare la temperatura senza volerlo?`,
     about: it`Il modello di Watson e Lovelock, con due specie di fiori e una stella che si scalda, e le ipotesi dalle quali dipende il suo successo.`,
-    ready: true,
   },
   {
     number: 13,
@@ -146,7 +134,6 @@ export const CHAPTERS = [
     title: [it`I cicli`, it`della Terra`],
     use: it`Dove passa la retroazione in un pianeta vero?`,
     about: it`Il carbonio, le rocce, le nubi e il fitoplancton, con i segni e i tempi dei rispettivi anelli.`,
-    ready: true,
   },
   {
     number: 14,
@@ -156,7 +143,6 @@ export const CHAPTERS = [
     title: [it`Le soglie`, it`del clima`],
     use: it`Quando una regolazione smette di regolare?`,
     about: it`Gli stati multipli del clima, la Terra ghiacciata, l’isteresi e le transizioni che non si percorrono a ritroso.`,
-    ready: true,
   },
   {
     number: 15,
@@ -166,7 +152,6 @@ export const CHAPTERS = [
     title: [it`Regolatori`, it`a confronto`],
     use: it`Chi governa un’isola senza governatore?`,
     about: it`Le tre origini della regolazione, che sono la selezione, il progetto e l’ordine spontaneo, applicate alla macchina, all’organismo e alla biosfera.`,
-    ready: true,
   },
 ];
 export const titleOf = ({ title }) => title.join(' ');

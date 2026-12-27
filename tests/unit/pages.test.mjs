@@ -6,11 +6,13 @@ import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { parse } from 'acorn';
+import { full } from 'acorn-walk';
 import { ROOT, SITE, read } from '../support/files.mjs';
 import { written } from '../../tools/version.mjs';
 import { CHAPTERS } from '../../site/assets/book/chapters.mjs';
 
-const ready = CHAPTERS.filter(one => one.ready).map(({ path }) => path + '/index.html');
+const chapters = CHAPTERS.map(({ path }) => path + '/index.html');
 const PAIRS = [
   ['index.html', 'en/index.html'],
   ['lab.html', 'en/lab.html'],
@@ -19,7 +21,7 @@ const PAIRS = [
   ['pianeta.html', 'en/planet.html'],
   ['gioco.html', 'en/game.html'],
   ['crediti.html', 'en/credits.html'],
-  ...ready.map(name => [name, 'en/' + name]),
+  ...chapters.map(name => [name, 'en/' + name]),
 ];
 const PAGES = PAIRS.flat().sort();
 const inEnglish = page => page.startsWith('en/');
@@ -107,7 +109,8 @@ test('ogni modulo che una pagina carica ha la propria impronta', () => {
       for (const { from, names, dynamic } of importsOf(url))
         if (!dynamic || names.some(name => figures.has(name))) follow(new URL(from, url).href);
     };
-    follow(new URL(/<script type="module" src="([^"]+)"/.exec(html)[1], folder).href);
+    for (const [, address] of html.matchAll(/<script type="module" src="([^"]+)"/g))
+      follow(new URL(address, folder).href);
     assert.deepEqual([...sealed.keys()].sort(), [...needed].sort(), page);
     for (const [url, print] of sealed)
       assert.equal(
@@ -121,17 +124,25 @@ test('ogni modulo che una pagina carica ha la propria impronta', () => {
   }
 });
 test('ogni classe dei fogli di stile serve a qualcosa', () => {
-  const code = [
-    ...all.filter(name => /\.m?js$/.test(name)).map(read),
-    ...['frame', 'home', 'chapter', 'workshop', 'credits'].map(name => read(`tools/book/${name}.mjs`)),
-  ].join('\n');
-  const words = new Set(code.match(/[A-Za-z][\w-]*/g));
+  // The words of the strings and of the templates; what is only in a comment, or the name of a variable, does not count.
+  const words = new Set();
+  const learn = text => (text.match(/[A-Za-z][\w-]*/g) ?? []).forEach(word => words.add(word));
+  const sources = [
+    ...all.filter(name => /\.m?js$/.test(name) && !name.endsWith('texts-en.mjs')),
+    ...readdirSync(new URL('tools/book/', ROOT)).map(name => 'tools/book/' + name),
+  ];
+  for (const name of sources)
+    full(parse(read(name), { ecmaVersion: 'latest', sourceType: 'module' }), node => {
+      if (node.type === 'Literal' && typeof node.value === 'string') learn(node.value);
+      if (node.type === 'TemplateElement') learn(node.value.raw);
+    });
+  const made = one => /^(?:k|basin)-/.test(one); // from the kind of a word, in book/colours.mjs, and from a number
   for (const name of all.filter(name => name.endsWith('.css')))
     for (const [, selector] of read(name)
       .replace(/\/\*[\s\S]*?\*\//g, '')
       .matchAll(/([^{}]+)\{/g))
       for (const [, one] of selector.matchAll(/[.#]([a-zA-Z][\w-]*)/g))
-        assert.ok(words.has(one) || /^k-/.test(one), `${name}: ${one}`); // k-…: the colours of the words, made in book/colours.mjs
+        assert.ok(words.has(one) || made(one), `${name}: ${one}`);
 });
 test('nessun dato riservato e nessun indirizzo inatteso nel codice', () => {
   const secret =
@@ -209,7 +220,7 @@ test('le pagine sono quelle ricavate dai manoscritti', () => {
   assert.equal(status, 0, stderr + ' node tools/pages.mjs');
 });
 test('un capitolo si legge per intero senza JavaScript', () => {
-  for (const name of ready)
+  for (const name of chapters)
     for (const page of [name, 'en/' + name]) {
       const html = read(page);
       const ids = [...html.matchAll(/\sid="([^"]+)"/g)].map(([, id]) => id);
