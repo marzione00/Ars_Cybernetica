@@ -1,6 +1,6 @@
 # Collaudo manuale
 
-Le prove automatiche usano Chromium. Prima di dare il sito a una classe conviene ripetere sui dispositivi veri i passi seguenti e annotare data, dispositivo, sistema, browser ed esito. Una verifica che manca resta segnata come mancante.
+Le prove automatiche usano Chromium e Firefox. Prima di dare il sito a una classe conviene ripetere sui dispositivi veri i passi seguenti e annotare data, dispositivo, sistema, browser ed esito. Una verifica che manca resta segnata come mancante.
 
 ## Sul sito pubblicato
 
@@ -21,3 +21,20 @@ Le prove automatiche usano Chromium. Prima di dare il sito a una classe conviene
 | Telefono Android e iPhone | una parte alla volta, larghezza delle figure, comandi raggiungibili con il pollice |
 | Lettore di schermo (VoiceOver, NVDA) | frase di ogni passo annunciata, tabelle dei risultati, schede |
 | Proiettore | leggibilità dei due temi dal fondo dell’aula, ingrandimento al 200% |
+
+## Dieci minuti con Safari e un telefono
+
+Da ripetere su un iPhone, o su un Mac con Safari, e su un telefono Android. Si annota il primo passo che non dà l’esito atteso, con una schermata.
+
+| Passo | Esito atteso |
+|---|---|
+| 1. Aprire <https://marzione00.github.io/Ars_Cybernetica/> | Tredici capitoli, ciascuno con la propria copertina; nessuno scorrimento laterale |
+| 2. Aprire «Capitoli» e scegliere il 10 | Il menu sta nello schermo e si chiude quando si sceglie |
+| 3. Nella prima figura premere «Passo» fino in fondo, poi «Avvia» in quella successiva | La frase cambia a ogni passo e il disegno resta nella cornice |
+| 4. Nel banco «Il suolo della seconda serra» trascinare il cursore verso destra | Curva e numeri cambiano; la pagina non scorre insieme al dito |
+| 5. Aprire il riquadro «La temperatura di due varietà che convivono» | Le formule sono leggibili, con frazioni e indici al loro posto |
+| 6. Toccare «EN» | La stessa sezione in inglese |
+| 7. Aprire l’officina, premere «Esegui» sul primo esempio, poi modificare un numero nell’editor | Il risultato compare; la tastiera non copre la riga che si scrive |
+| 8. Ruotare il telefono e tornare in verticale | La pagina si dispone di nuovo, senza parti tagliate |
+| 9. Attivare la modalità aereo e aprire il capitolo 12 | Il capitolo si apre con le sue figure |
+| 10. Aprire il libro dal sito personale | Si apre nella finestra del sito, e «Torna al sito» la chiude |

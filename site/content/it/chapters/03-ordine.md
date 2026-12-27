@@ -214,7 +214,7 @@ Kauffman aveva trovato nella propria rete un secondo dono. Una rete ha di solito
 
 L’accordo si è rivelato in gran parte illusorio. I geni umani che producono proteine sono circa ventimila. Nel 2003 Björn Samuelsson e Carl Troein dimostrarono inoltre che nelle reti con due collegamenti il numero dei cicli cresce più rapidamente di qualunque potenza di $N$. Le simulazioni ne avevano trovati pochi perché partivano da pochi stati iniziali, e i cicli rari sfuggivano. La radice quadrata era una proprietà del campionamento.
 
-La vicenda contiene un avvertimento che questo libro ha già incontrato e che ritornerà per la Terra. Un modello semplice può riprodurre un numero osservato per ragioni che non hanno rapporto con il fenomeno. Il resto dell’edificio è rimasto in piedi. La soglia di Derrida è stata verificata, la regione immobile esiste, e la prevalenza delle regole canalizzanti è stata trovata nei dati. Ciò che si ottiene in cambio di nulla è un comportamento tipico, e il comportamento tipico va calcolato con la stessa cura con cui si calcolerebbe un effetto della selezione.
+La vicenda contiene un avvertimento che ritornerà per la Terra. Un modello semplice può riprodurre un numero osservato per ragioni che non hanno rapporto con il fenomeno. Il resto dell’edificio è rimasto in piedi. La soglia di Derrida è stata verificata, la regione immobile esiste, e la prevalenza delle regole canalizzanti è stata trovata nei dati. Ciò che si ottiene in cambio di nulla è un comportamento tipico, e il comportamento tipico va calcolato con la stessa cura con cui si calcolerebbe un effetto della selezione.
 
 ## Quattro forme di ordine {#paragone}
 
@@ -234,7 +234,7 @@ Per la biosfera la conseguenza è precisa. Un pianeta con molti organismi, molte
 
 Il comandante scrisse sul registro tre righe, una per la macchina, una per le vasche e una per le lampade. Accanto a ciascuna annotò la causa. Un progetto, una ricerca, il comportamento ordinario di una moltitudine. Gli parve che con queste tre si potesse spiegare tutto ciò che a bordo si manteneva da sé.
 
-La mattina seguente la pompa della terza serra versò acqua per due ore nel mezzo della notte. Lo fece anche la notte successiva, alla stessa ora. Non era un guasto, perché la pompa funzionava benissimo. Qualcuno, o qualcosa, le aveva dato un orario diverso. Il comandante cercò nelle tre righe una spiegazione. Un nuovo ordine era comparso, serviva a chi lo aveva portato, e la nave avrebbe dovuto riconoscerlo prima di poterlo correggere. L’ufficio di sanità possedeva un elenco delle schede proibite, e quella scheda non vi figurava.
+La notte seguente la pompa della terza serra versò acqua per due ore. Lo fece anche la notte successiva, alla stessa ora. Non era un guasto, perché la pompa funzionava benissimo. Qualcuno, o qualcosa, le aveva dato un orario diverso. Il comandante cercò nelle tre righe una spiegazione. Un nuovo ordine era comparso, serviva a chi lo aveva portato, e la nave avrebbe dovuto riconoscerlo prima di poterlo correggere. L’ufficio di sanità possedeva un elenco delle schede vietate, e quella scheda non vi figurava.
 
 ## Esercizi {#esercizi}
 

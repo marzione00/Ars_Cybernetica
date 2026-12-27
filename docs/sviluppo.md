@@ -24,6 +24,7 @@ Le ultime due righe servono per le prove nel browser e per controllare il codice
 | `npm test` | soltanto prove unitarie e impronte |
 | `python3 tools/check.py --browser` | anche le prove in Chromium |
 | `python3 tools/check.py --browser book offline` | soltanto le prove indicate |
+| `python3 tests/browser/firefox.py` | le prove in Firefox, con `pip install selenium` e geckodriver; `FIREFOX` e `GECKODRIVER` indicano gli eseguibili |
 
 `npm run refresh` chiama tre strumenti, che si possono usare anche da soli: `tools/translations.mjs` ordina `texts-en.mjs` ed elenca le traduzioni mancanti; `tools/pages.mjs` scrive le pagine delle due lingue; `tools/verify_release.py --refresh` riscrive impronte, attributi `integrity`, mappa delle importazioni e politica che la ammette. Serve dopo **ogni** modifica a `site/`: senza, il browser rifiuta i file cambiati. `python3 tools/symbols.py` ridisegna i simboli dei capitoli.
 

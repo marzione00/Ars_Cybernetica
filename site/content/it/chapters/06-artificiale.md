@@ -20,7 +20,7 @@ La stessa difficoltà si presenta a chi costruisce una difesa artificiale. Un si
 
 ## Il registro delle schede trovate {#registro_trovate}
 
-La risposta dello scrivano al comandante fu la più naturale. Bastava riaprire l’elenco delle schede vietate, fermo da mesi a undici righe, e aggiungervi ogni scheda che venisse scoperta. L’elenco non sarebbe mai stato aggiornato in modo da dimenticare qualcosa. La sesta scheda, se vi fosse stata iscritta la prima volta, non sarebbe passata.
+La risposta dello scrivano al comandante fu la più naturale. Bastava riaprire l’elenco delle schede vietate, fermo da mesi a undici righe, e aggiungervi ogni scheda che venisse scoperta. L’elenco poteva soltanto allungarsi, e non avrebbe dimenticato nulla. La sesta scheda, se vi fosse stata iscritta la prima volta, non sarebbe passata.
 
 La dottoressa ne riconobbe il vantaggio e fece due obiezioni. Una riga dell’elenco riconosce una sola scheda. Il rilevatore che aveva scoperto la prima ne riconosceva invece molte altre, tutte quelle che avevano in comune con esso otto posizioni contigue, e fra queste buona parte delle versioni che se ne potevano ottenere cambiando qualche foro. Era preferibile conservare il rilevatore. La seconda obiezione riguardava il luogo. Dopo l’incidente delle duecentottantaquattro copie si sapeva che le schede passavano da una macchina all’altra senza attraversare l’ufficio, e un unico ufficio non poteva vederle.
 
@@ -272,7 +272,7 @@ La curva è ripida a sinistra e quasi piatta a destra. Partendo da zero falsi al
 
 La memoria sposta l’intera curva verso l’alto, e in questo consiste il suo contributo. Vi è tuttavia un’eccezione nell’angolo inferiore, dove le due curve si incrociano. Una memoria si accontenta di una copia qualunque sia la soglia imposta agli altri rilevatori, e i suoi falsi allarmi non possono essere eliminati aumentandola. Un ufficio che non sopportasse più di un falso allarme ogni due settimane farebbe meglio a rinunciare a ricordare.
 
-La parola equilibrio indica qui una situazione diversa da quella dei due capitoli precedenti. Nessuna forza riporta l’ufficio nel punto scelto. Chi lo ha progettato ve lo ha collocato, e se la nave comincia a cambiare più in fretta il punto si sposta senza che alcun allarme lo segnali.
+La parola equilibrio indica qui una situazione diversa da quella del capitolo precedente. Nessuna forza riporta l’ufficio nel punto scelto. Chi lo ha progettato ve lo ha collocato, e se la nave comincia a cambiare più in fretta il punto si sposta senza che alcun allarme lo segnali.
 
 ## LISYS alla prova {#verifica}
 

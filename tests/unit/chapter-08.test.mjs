@@ -29,7 +29,7 @@ test('la curva dei mammiferi', () => {
   near(left(6), GENERA / 4, 0.02 * GENERA);
   assert.ok(left(END) > 1);
   assert.deepEqual(INFECTED, [0.55, 0.65, 0.57]);
-  says('1585 generi', 'il 65% degli ospiti', 'il 55%', 'il 57%', '99,8%');
+  says('1.585 generi', 'il 65% degli ospiti', 'il 55%', 'il 57%', '99,8%');
 });
 test('le versioni della scheda', () => {
   assert.deepEqual(

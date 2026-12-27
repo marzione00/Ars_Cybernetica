@@ -6,11 +6,11 @@ copertina: corridoi
 
 ## A student of medicine and a box of cards {#schede}
 
-Towards the middle of the nineteen-sixties biology had discovered that genes command one another. In Paris François Jacob and Jacques Monod had shown that in the bacterium of the gut a gene can produce a substance that keeps another switched off, and that a sugar can remove it. One could therefore imagine a cell as a multitude of switches, each on or off according to the state of some of the others. A man possesses thousands of these switches, and nobody had any idea of how they were connected.
+Towards the middle of the nineteen-sixties biology had discovered that genes command one another. In Paris François Jacob and Jacques Monod had shown that in the bacterium of the gut a gene can produce a substance that keeps another switched off, and that a sugar can remove it. One could therefore imagine a cell as a multitude of switches, each on or off according to the state of some of the others. A human being possesses thousands of these switches, and nobody had any idea of how they were connected.
 
 Stuart Kauffman was studying medicine in San Francisco, and he asked himself a question that his teachers thought peculiar. He asked how precise those connections had to be for the cell to behave in an orderly way. The ordinary answer was that they had to be extremely precise, and that selection had perfected them one by one. He tried connecting them at random. To every gene he assigned two other genes, drawn by lot, and any rule whatever for responding to their state. Then he had the cards punched and entrusted the network to a computer.
 
-One might have foreseen complete disorder. The network entered instead almost at once into a short cycle, and repeated it without variation. He tried other networks, built with other draws, and the result was the same. In 1969 he published it in the *Journal of Theoretical Biology*, in an article of thirty pages on the stability of genetic networks built at random. He maintained that a part of the order of living beings might not have been produced by selection, for the reason that it was already present when selection began.
+One might have foreseen complete disorder. Instead the network almost at once entered a short cycle, and repeated it without variation. He tried other networks, built with other draws, and the result was the same. In 1969 he published it in the *Journal of Theoretical Biology*, in an article of thirty pages on the stability of genetic networks built at random. He maintained that a part of the order of living beings might not have been produced by selection, for the reason that it was already present when selection began.
 
 ## A hundred lamps {#corridoi}
 
@@ -48,12 +48,12 @@ If every state led to another chosen at random among them all, the cycle would h
 
 $$\frac{1}{2} \cdot 2^{N/2}$$
 
-with $N$ lamps. For $N = 100$ this gives $2^{49} \approx 5.6 \cdot 10^{14}$ strokes. At two strokes an hour they are thirty-two billion years, more than twice the age of the universe. A network in which every boy watched all the lamps would behave in this way. If he watches two the typical cycle is five strokes long.
+with $N$ lamps. For $N = 100$ this gives $2^{49} \approx 5.6 \cdot 10^{14}$ strokes. At two strokes an hour this makes thirty-two billion years, more than twice the age of the universe. A network in which every boy watched all the lamps would behave in this way. If he watches two the typical cycle is five strokes long.
 ```
 
 ## Why they stop {#gelo}
 
-The clerk of the health office, who was fond of lists, proposed to write down all the possible rules. Whoever watches two lamps can see them in four states, and answers each of these in two ways. The rules are sixteen.
+The clerk of the health office, who was fond of lists, proposed to write down all the possible rules. Whoever watches two lamps can see them in four states, and answers each of these in two ways. There are sixteen rules.
 
 ```figura nome=regole
 The sixteen rules for a boy who watches two lamps. The four squares are the answers to the four states.
@@ -79,7 +79,7 @@ With $K = 2$ one obtains $f' = \frac{1}{8}(1-f)^2 + f(1-f) + f^2$, and starting 
 
 ## A lamp lit by mistake {#errore}
 
-On the sixth evening a ship’s boy fell asleep, and his lamp stayed lit when it should have been out. The captain wished to know how many others would be altered by it. The question resembles the one that the doctor used to ask about diseases, and it is treated in the same way. One imagines two identical ships, which differ by a single lamp, and at every stroke one counts how many are different.
+On the sixth evening a ship’s boy fell asleep, and his lamp stayed lit when it should have been out. The captain wished to know how many others would be altered by it. The question resembles the one that the doctor asked about diseases, and it is treated in the same way. One imagines two identical ships, which differ by a single lamp, and at every stroke one counts how many are different.
 
 In 1986 Bernard Derrida and Yves Pomeau found a simple calculation. They supposed that at every stroke the boys exchanged places and rules. No real network behaves like this, and in a very large network the assumption leads to the right result, because two distinct histories almost always meet different lamps.
 
@@ -210,11 +210,11 @@ Hence his conclusion, which is one of the most debated theses of the book. When 
 
 ## What a gift is worth {#limiti}
 
-Kauffman had found a second gift in his network. A network usually has several different cycles, and which of them is reached depends on the initial state. He proposed that each cycle corresponded to a type of cell. A cell of the liver and one of the skin have the same genes and keep some different ones switched on, like two cycles of the same network. In his simulations the number of cycles grew roughly as the square root of the number of genes. For man a hundred thousand genes were then estimated, whose root is 316, and about two hundred and fifty types of cell were counted. Yeast and bacteria seemed to lie on the same line.
+Kauffman had found a second gift in his network. A network usually has several different cycles, and which of them is reached depends on the initial state. He proposed that each cycle corresponded to a type of cell. A cell of the liver and one of the skin have the same genes and keep some different ones switched on, like two cycles of the same network. In his simulations the number of cycles grew roughly as the square root of the number of genes. The human genome was then thought to hold a hundred thousand genes, whose square root is 316, and about two hundred and fifty types of cell were counted. Yeast and bacteria seemed to lie on the same line.
 
 The agreement has proved to be largely illusory. The human genes that produce proteins are about twenty thousand. In 2003 Björn Samuelsson and Carl Troein proved moreover that in networks with two connections the number of cycles grows more rapidly than any power of $N$. The simulations had found few of them because they started from few initial states, and the rare cycles escaped. The square root was a property of the sampling.
 
-The episode contains a warning that this book has already met and that will return for the Earth. A simple model can reproduce an observed number for reasons that have no relation to the phenomenon. The rest of the building has remained standing. Derrida’s threshold has been verified, the motionless region exists, and the prevalence of canalizing rules has been found in the data. What is obtained in exchange for nothing is a typical behaviour, and typical behaviour must be calculated with the same care with which one would calculate an effect of selection.
+The episode contains a warning that will return for the Earth. A simple model can reproduce an observed number for reasons that have no relation to the phenomenon. The rest of the building has remained standing. Derrida’s threshold has been verified, the motionless region exists, and the prevalence of canalizing rules has been found in the data. What is obtained in exchange for nothing is a typical behaviour, and typical behaviour must be calculated with the same care with which one would calculate an effect of selection.
 
 ## Four forms of order {#paragone}
 
@@ -234,7 +234,7 @@ For the biosphere the consequence is precise. A planet with many organisms, many
 
 The captain wrote three lines in the logbook, one for the engine, one for the tanks and one for the lamps. Beside each he noted the cause. A design, a search, the ordinary behaviour of a multitude. It seemed to him that with these three one could explain everything on board that maintained itself.
 
-The next morning the pump of the third greenhouse was found to have poured water for two hours in the middle of the night. It did so the following night too, at the same hour. It was no breakdown, since the pump worked perfectly. Somebody, or something, had given it a different timetable. The captain looked for an explanation in the three lines. A new order had appeared, it served whoever had brought it, and the ship would have to recognize it before being able to correct it. The health office possessed a list of the forbidden cards, and that card did not appear on it.
+The following night the pump of the third greenhouse poured water for two hours. It did so the night after too, at the same hour. It was no breakdown, since the pump worked perfectly. Somebody, or something, had given it a different timetable. The captain looked for an explanation in the three lines. A new order had appeared, it served whoever had brought it, and the ship would have to recognise it before being able to correct it. The health office possessed a list of banned cards, and that card did not appear on it.
 
 ## Exercises {#esercizi}
 
@@ -267,7 +267,7 @@ A state that leads to itself is a cycle of length one.
 ```
 
 ```risposta
-One has 000 → 000, 001 → 000, 010 → 101, 011 → 101, 100 → 011, 101 → 011, 110 → 111, 111 → 111. The cycles are three. Two have length one, 000 and 111, and the third alternates 101 and 011. If C is lit in the dark corridor one obtains 001, which at the next stroke returns to 000. The mistake has been absorbed. If A is lit one obtains 100, which leads to the alternating cycle, and the corridor will never be dark again. The same network corrects one disturbance and preserves another as a memory. It is the difference that Kauffman had in mind when he compared the cycles to the types of cell.
+One has 000 → 000, 001 → 000, 010 → 101, 011 → 101, 100 → 011, 101 → 011, 110 → 111, 111 → 111. There are three cycles. Two have length one, 000 and 111, and the third alternates 101 and 011. If C is lit in the dark corridor one obtains 001, which at the next stroke returns to 000. The mistake has been absorbed. If A is lit one obtains 100, which leads to the alternating cycle, and the corridor will never be dark again. The same network corrects one disturbance and preserves another as a memory. It is the difference that Kauffman had in mind when he compared the cycles to the types of cell.
 ```
 
 ### Exercise: Corridors too attentive {#troppo_attenti}

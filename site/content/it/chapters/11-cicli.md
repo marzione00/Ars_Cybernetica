@@ -144,7 +144,7 @@ show "anidride carbonica" P;
 show "differenza da una vita dieci volte più debole" 7.03 * log(10 * B);
 ```
 
-Nella formula l’azione dei viventi compare accanto a quella dei vulcani, dentro il logaritmo. Essa sposta la temperatura e lascia intatto il coefficiente dell’effetto del Sole. Le rette della figura sono parallele. In altre parole, la vita ha cambiato il *valore* che il termostato mantiene, e non ha cambiato la *precisione* con cui lo mantiene. Chi confrontasse una Terra viva e una spenta troverebbe la prima molto più fresca, e la troverebbe ugualmente sensibile ai disturbi. Dei due significati che la parola regolazione tende a confondere, uno soltanto è presente.
+Nella formula l’azione dei viventi compare accanto a quella dei vulcani, dentro il logaritmo. Essa sposta la temperatura e lascia intatto il coefficiente dell’effetto del Sole. Le rette della figura sono parallele. La vita ha dunque cambiato il *valore* che il termostato mantiene, e non ha cambiato la *precisione* con cui lo mantiene. Chi confrontasse una Terra viva e una spenta troverebbe la prima molto più fresca, e la troverebbe ugualmente sensibile ai disturbi. Dei due significati che la parola regolazione tende a confondere, uno soltanto è presente.
 
 Il raffreddamento fu utile ad alcuni e dannoso ad altri. Quando, circa trecentottanta milioni di anni fa, comparvero le prime foreste, le loro radici attaccarono il suolo in profondità. L’anidride carbonica diminuì, e con ogni probabilità ciò contribuì a una lunga epoca glaciale. Gli alberi avevano guadagnato potassio.
 
@@ -181,7 +181,7 @@ show "temperatura" T;
 
 Dal lato freddo le piante rafforzano il termostato. Un riscaldamento le favorisce, esse consumano altra roccia e la correzione è più energica di quella che le rocce compirebbero da sole. Dal lato caldo l’effetto si rovescia, e un riscaldamento che le danneggi indebolisce la correzione fino a mutarla nel suo contrario. Con vulcani molto attivi la Terra può trovarsi in due stati. In uno è verde e ha ventisette gradi. Nell’altro è quasi nuda e ne ha quarantatré. La figura del banco segna con un cerchio vuoto il punto che li separa.
 
-È la terza volta che il libro incontra due stati stabili e una soglia fra di essi, dopo l’organismo infiammato e il giardino delle margherite. Il prossimo capitolo li cercherà nel clima della Terra, dove uno dei due è già stato visitato.
+È la terza volta che il libro incontra due stati stabili e una soglia fra di essi, dopo la nave invasa dalla scheda e il giardino delle margherite. Il prossimo capitolo li cercherà nel clima della Terra, dove uno dei due è già stato visitato.
 
 ## Le nuvole del plancton {#nuvole}
 

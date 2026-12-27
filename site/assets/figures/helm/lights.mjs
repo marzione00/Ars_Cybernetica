@@ -12,7 +12,7 @@ export const GROUPS = [
   [
     [it`elenco delle firme`, 'hand', 'own', 'hand'],
     [it`rilevatori a caso`, 'own', 'own', 'none'],
-    [it`ufficio con memoria`, 'own', 'hand', 'own'],
+    [it`ufficio con memoria`, 'own', 'hand', 'none'],
     [it`virus informatico`, 'hand', 'own', 'own'],
   ],
   [

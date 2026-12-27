@@ -62,7 +62,7 @@ test('la caccia e il suo confine', () => {
   assert.ok(width({ K: 0, q: 5 }, 80, 120) > width({ K: 0, q: 5 }, 20, 60));
   assert.equal(Math.round((2 * Math.PI) / Math.sqrt(5 / 10)), 9);
   assert.equal(RUNS.length, 3);
-  says('sotto gli otto nodi e supera i venticinque', 'circa nove minuti', '\\approx 21{,}9');
+  says('fra meno di otto nodi e più di venticinque', 'circa nove minuti', '\\approx 21{,}9');
 });
 test('la burrasca', () => {
   assert.ok((16 + 5) / 0.16 > 130);

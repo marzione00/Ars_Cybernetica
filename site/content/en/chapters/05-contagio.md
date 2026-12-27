@@ -22,7 +22,7 @@ Almost all viruses, then, died out without anybody fighting them in particular, 
 
 ## The captain’s question {#domanda}
 
-The machines of the *Amphitrite* that obeyed a card were four hundred. Each of them exchanged cards with a few others, four on average, according to habits that nobody had established. A pump lent its card to the one beside it, an oven received it from the storeroom, the lower deck sent a copy to the upper one. When a harmful card turned up among the others, the punch made copies of it as of any other, and the ship’s boys delivered them.
+Four hundred machines on the *Amphitrite* obeyed a card. Each of them exchanged cards with a few others, four on average, according to habits that nobody had established. A pump lent its card to the one beside it, an oven received it from the storeroom, the lower deck sent a copy to the upper one. When a harmful card turned up among the others, the punch made copies of it as of any other, and the ship’s boys delivered them.
 
 To answer the captain the doctor needed two numbers. The first was the time that passes before a machine that has been struck is found out. From the reports of the previous months it came to four days on average, with large differences from case to case. The second was the frequency of the deliveries. Along each link a copy passed about once every four days.
 

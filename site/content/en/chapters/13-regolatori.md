@@ -1,6 +1,6 @@
 ---
 sottotitolo: Chronicles of the Amphitrite · The line left blank
-apertura: The captain opened the crew roll at the line of the helmsman, dipped his pen and realised that he did not know what to write. During the crossing he had found many things that governed themselves, and none of them was the one he was looking for.
+apertura: The captain opened the crew list at the line of the helmsman, dipped his pen and realised that he did not know what to write. During the voyage he had found many things that governed themselves, and none of them was the one he was looking for.
 copertina: ruolo
 ---
 
@@ -14,9 +14,9 @@ The twelve preceding chapters have examined regulators of every kind, one at a t
 
 ## Three names for one line {#riga}
 
-The captain sent for the mechanic, the doctor and the clerk, and showed them the line. Within two days the coast would appear. At every arrival the crew roll was handed to the harbour pilot, and an empty line would have called for an explanation.
+The captain sent for the mechanic, the doctor and the clerk, and showed them the line. Within two days the coast would appear, and with it the last port of the voyage. At the earlier ports of call the ship had stayed at anchor outside, and nobody had asked questions. This time the crew list would be handed to the pilot, and an empty line would have called for an explanation.
 
-The mechanic proposed to write there the name of the shipyard. The speed had stayed at sixteen knots because someone had calculated the weight of two balls, and whoever designs a machine governs it even from afar. The doctor objected that no shipyard had foreseen the card of the third greenhouse. The office had discovered it because it possessed a hundred detectors taken at random, and because the useful ones had been kept. She proposed to write that the ship was governed by her own trials. The clerk recalled the lamps. Nobody had designed them and nobody had tried them, and they had stopped on the fourth night.
+The mechanic proposed to write there the name of the shipyard. The speed had stayed at sixteen knots because someone had calculated the weight of two balls, and whoever designs a machine governs it even from afar. The doctor objected that no shipyard had foreseen the cards of the ports. The office discovered them because it possessed four hundred detectors taken at random, and because the useful ones were kept. She proposed to write that the ship was governed by her own trials. The clerk recalled the lamps. Nobody had designed them and nobody had tried them, and in four days they had stopped.
 
 The captain observed that each of them was right about a part of the ship. He asked how one could know, in front of something that governs itself, to which of the three cases it belonged.
 
@@ -75,7 +75,7 @@ These are the three origins that were being discussed on board. Design spends kn
 
 ## The three conditions {#condizioni}
 
-The word selection is used broadly, and for the case of the biosphere precision is necessary. Gerald Edelman had received the Nobel Prize in 1972 for the structure of antibodies, and devoted the following years to asking what the immune response, the evolution of species and, according to his hypothesis, the brain had in common. He drew three conditions from it. There must be a source of variety that does not depend on what will be encountered. There must be a repeated encounter with an independent environment. There must finally be a way of multiplying, by preference, the variants that have done best in the encounter.
+The word selection is used broadly, and for the case of the biosphere precision is necessary. Gerald Edelman had received the Nobel Prize in 1972 for the structure of antibodies, and devoted the following years to asking what the immune response, the evolution of species and, according to his hypothesis, the brain had in common. From this he drew the three conditions that chapter 4 has already recalled. There must be a source of variety that does not depend on what will be encountered. There must be a repeated encounter with an independent environment. There must finally be a way of multiplying, by preference, the variants that have done best in the encounter.
 
 One can take away one condition at a time and observe what remains.
 
@@ -126,7 +126,7 @@ With the three conditions one can read again the story that occupies the second 
 Ten regulators and the three conditions. A yellow box indicates that the condition is satisfied because someone takes charge of it.
 ```
 
-The list of signatures is a design. An analyst studies the captured virus, writes the stretch that recognises it and distributes it. The only part that takes place by itself is the comparison with the files. The detectors taken at random possess variety and encounter, and when a useful one dies no trace of it remains. The office with memory adds the copies, and asks a person to confirm that the card discovered was really harmful. The lymphocytes ask nothing of anyone. When programmers gave their own systems the name of immune systems, the name described an intention, and as the yellow boxes turn blue the intention is realised. Each step has a price. Chapter 7 showed what a defence can do when it multiplies its own responses by itself and mistakes its target.
+The list of signatures is a design. An analyst studies the captured virus, writes the stretch that recognises it and distributes it. The only part that takes place by itself is the comparison with the files. The detectors taken at random possess variety and encounter, and when a useful one dies no trace of it remains. The office with memory keeps the detector that has succeeded and withdraws it from replacement. It draws no descendants from it, and asks a person to confirm that the card discovered was really harmful. The lymphocytes multiply, and ask nothing of anyone. When programmers gave their own systems the name of immune systems, the name described an intention, which the table allows us to measure box by box. Filling them all would have a price. Chapter 7 showed what a defence can do when it multiplies its own responses by itself and mistakes its target.
 
 The computer virus occupies a symmetrical row. It multiplies without help and meets an environment that eliminates it or spares it. It lacks variety. An ordinary program in which one instruction is changed at random almost always ceases to work, and as far as is known no virus has become something new thanks to its own errors of copying. The variants that pursue one another in chapter 8 were written by someone. The race between attack and defence is a coevolution in which, on both sides, one box is occupied by a person.
 
@@ -163,17 +163,17 @@ A single planet does not allow luck to be told from stability. Chapter 9 showed 
 The part of the planets still habitable that is lost in three hundred million years, according to age. A hundred thousand planets calculated for each hypothesis.
 ```
 
-The two populations are chosen so that after three thousand million years the same part of them is left, seven in a hundred. If only luck counts, the risk of an elderly planet is equal to that of a young one. If some planets possess better loops than others the risk diminishes with age, because the worst have already disappeared. It is selection by duration alone made visible. Demographers know this effect, and know that it can deceive. The risk of each planet has remained what it was. The list of those present has changed.
+The two populations are chosen so that after three billion years the same part of them is left, seven in a hundred. If only luck counts, the risk of an elderly planet is equal to that of a young one. If some planets possess better loops than others the risk diminishes with age, because the worst have already disappeared. It is selection by duration alone made visible. Demographers know this effect, and know that it can deceive. The risk of each planet has remained what it was. The list of those present has changed.
 
 ```banco nome=censimento titolo="How many planets are needed" vista=curve
 // Two censuses of habitable planets, and how far their difference exceeds the error of sampling.
 
 // The habitable planets observed at each age.
 param "planets observed at each age" n = 100 in 20..1000;
-// The part that remains habitable between the first and the second thousand million years.
-param "survivors of the second thousand million years" p = 0.48 in 0.1..0.9;
+// The part that remains habitable between the first and the second billion years.
+param "survivors of the second billion years" p = 0.48 in 0.1..0.9;
 // The part that remains habitable between the second and the third.
-param "survivors of the third thousand million years" q = 0.61 in 0.1..0.9;
+param "survivors of the third billion years" q = 0.61 in 0.1..0.9;
 // The error of the difference between two shares.
 let e = sqrt((p * (1 - p) + q * (1 - q)) / n);
 // Above two errors chance becomes an unlikely explanation, above three a very unlikely one.
@@ -184,7 +184,7 @@ The values of the program are those of the second population. A hundred planets 
 
 ## The pilot {#pilota}
 
-The coast appeared on the forty-second day. The harbour pilot came on board from a boat, asked for the crew roll and enquired who was at the helm. The captain told him the truth. The pilot reflected and answered that the thing was unusual, and that up to that point it did not seem to him worrying. The open sea forgives. The entrance of the harbour was forty metres wide, between two reefs, and no device on board had ever met it. He had two tugs made fast.
+The coast appeared two days after the opening of the greenhouses. The harbour pilot came on board from a boat, asked for the crew list and enquired who was at the helm. The captain told him the truth. The pilot reflected and answered that the thing was unusual, and that up to that point it did not seem to him worrying. The open sea forgives. The entrance of the harbour was forty metres wide, between two reefs, and no device on board had ever met it. He had two tugs made fast.
 
 ```figura nome=pilota
 The angle of the ship from the route, for three ways of giving orders to the tugs.
@@ -232,11 +232,11 @@ This circumstance has a consequence that the reader will already have drawn. Hum
 
 ## The line {#fine}
 
-The ship was moored at four in the afternoon. The nine hundred passengers went ashore knowing nothing of the cards, of the frost and of the helm, and some complained of the vegetables. The pilot returned the crew roll, and asked whether the line was to stay as it was.
+The ship was moored at four in the afternoon. The nine hundred passengers went ashore knowing nothing of the cards, of the frost and of the helm, and some complained of the vegetables. The pilot returned the crew list, and asked whether the line was to stay as it was.
 
-The captain had prepared his answer during the night. He wrote two words, which the pilot read aloud with some hesitation, *sine gubernatore*. In the column for remarks he added a reference to the registers, one for the machine, one for the tanks, one for the lamps, three for the office and three for the greenhouses. Below it he noted that the last two kilometres had been covered with a pilot.
+The captain had prepared his answer during the night. He wrote two words, which the pilot read aloud with some hesitation, *sine gubernatore*. In the column for remarks he added a reference to the registers, one for the machine, one for the tanks, one for the lamps, four for the offices and three for the greenhouses. Below it he noted that the last two kilometres had been covered with a pilot.
 
-The clerk blotted the ink and pointed something out. Forty-two days of registers proved that the ship had arrived. None of the ships that had not arrived had ever handed in theirs.
+The clerk blotted the ink and pointed something out. The registers of the whole voyage proved that the ship had arrived. None of the ships that had not arrived had ever handed in theirs.
 
 The captain asked him to write that down as well.
 
@@ -244,7 +244,7 @@ The captain asked him to write that down as well.
 
 ### Exercise: A patient planet {#paziente}
 
-A planet passes from one arrangement to another. One in fifty is lasting and remains for a thousand million years, all the others last a million years each. Calculate how many arrangements follow one another on average before a lasting one is found, what part of the time the planet spends in lasting arrangements, and what changes in the second cycle compared with the first. Say in what respect the process differs from the selection of the lymphocytes.
+A planet passes from one arrangement to another. One in fifty is lasting and remains for a billion years, all the others last a million years each. Calculate how many arrangements follow one another on average before a lasting one is found, what part of the time the planet spends in lasting arrangements, and what changes in the second cycle compared with the first. Say in what respect the process differs from the selection of the lymphocytes.
 
 ```suggerimento
 If each arrangement is lasting with probability $p$, the first lasting one comes on average after $1/p$ attempts, including the last.
@@ -260,7 +260,7 @@ Fifty arrangements are needed on average, that is, forty-nine failures that occu
 
 ### Exercise: Three censuses {#censimenti}
 
-In two regions of the galaxy many planets have formed, a thousand for each age considered. In the first there are still habitable 475 of those one thousand million years old, 187 of those of two, 73 of those of three. In the second the numbers are 248, 120 and 73. Calculate for each region the part of the planets that outlives the second thousand million years and the part that outlives the third. Say in which region the planets differ in stability, and whether one can conclude from it that life regulates them.
+In two regions of the galaxy many planets have formed, a thousand for each age considered. In the first there are still habitable 475 of those one billion years old, 187 of those of two, 73 of those of three. In the second the numbers are 248, 120 and 73. Calculate for each region the part of the planets that outlives the second billion years and the part that outlives the third. Say in which region the planets differ in stability, and whether one can conclude from it that life regulates them.
 
 ```suggerimento
 Divide each number by the preceding one.

@@ -1,6 +1,6 @@
 ---
 sottotitolo: Chronicles of the Amphitrite · The cruising speed
-apertura: On the evening of departure the logbook recorded sixteen knots. It still recorded them three days later, although the sea had changed twice and nobody, when questioned by the captain, remembered having touched the valve of the steam.
+apertura: On the evening of departure the logbook recorded sixteen knots. It still recorded them three days later, although the sea had changed twice and nobody, when questioned by the captain, remembered having touched the steam valve.
 copertina: macchina
 ---
 
@@ -8,10 +8,10 @@ copertina: macchina
 
 On 28 May 1788 Matthew Boulton wrote to his partner James Watt that he had seen in London, at the Albion Mill, a contrivance that kept the stones of a mill at the right distance. When the stones turn faster they tend to move apart, and the flour comes out coarse. The contrivance made use of the very speed that created the defect. Two weights hung from a rotating shaft spread out as the speed grew, and by spreading out they brought the stones together again.
 
-Watt had at that time a similar difficulty. His engines drove looms, hammers and rolling mills, and whenever a workman engaged or released a tool the common shaft slowed down or ran faster. Somebody had to stand at the steam valve and correct it by eye. In November of the same year the firm drew a device in which the weights, as they rose, closed the valve. At the beginning of 1789 it was at work, and four years later the competitors were copying it.
+Watt had a similar difficulty at the time. His engines drove looms, hammers and rolling mills, and whenever a workman engaged or released a tool the common shaft slowed down or ran faster. Somebody had to stand at the steam valve and correct it by eye. In November of the same year the firm drew a device in which the weights, as they rose, closed the valve. At the beginning of 1789 it was at work, and four years later competitors were copying it.
 
 ```figura nome=sfere
-Watt’s governor. The balls turn with the engine, and their height settles how much steam passes through the pipe.
+Watt’s governor. The balls turn with the engine, and their height determines how much steam passes through the pipe.
 ```
 
 The contrivance contains neither an image of the engine nor a forecast of what will happen. It reacts to a difference that has already occurred. The reaction travels along a loop, since the valve alters the speed, the speed lifts the balls and the balls move the valve. A variation that completes the circuit returns to its starting point with the opposite sign. For this reason the loop is called negative feedback, where the adjective describes a sign and says nothing of merit.
@@ -20,11 +20,11 @@ It is estimated that around 1868 some seventy-five thousand governors of this ki
 
 ## A ship without a helmsman {#anfitrite}
 
-The *Amphitrite* had been at sea for three days. She carried nine hundred passengers, three greenhouses that were to feed them during the crossing and a carefully compiled roll of the crew, in which a single line had been left blank. It was that of the helmsman. The captain had noticed it on the first evening. He had looked for the helm, first on the bridge and then in the drawings of the ship, and had not found it.
+The *Amphitrite* had been at sea for three days. She carried nine hundred passengers, three greenhouses that were to feed them during the crossing and a carefully compiled crew list, in which a single line had been left blank. It was that of the helmsman. The captain had noticed it on the first evening. He had looked for the helm, first on the bridge and then in the drawings of the ship, and had not found it.
 
 The ship kept her course all the same. He decided to begin with a more modest fact, which could be measured. Every hour a ship’s boy heaved the log and wrote down the speed, and in seventy-two entries in a row the figure was sixteen. During the second night a head wind had risen, during the third it had dropped. The captain sent for the mechanic and asked him who, in those hours, had governed the engine.
 
-The mechanic took him to the room of the flywheel and showed him a shaft with two brass balls. He explained that a certain quantity of steam was needed to keep the ordinary speed, and that for convenience he called it a hundred. With the head wind more would have been needed. A wind like that of the second night took three knots from the ship, and with the valve fixed the speed would have gone down to thirteen. The balls, by sinking, had opened the valve.
+The mechanic took him to the flywheel room and showed him a shaft with two brass balls. He explained that a certain quantity of steam was needed to keep the ordinary speed, and that for convenience he called it a hundred. With the head wind more would have been needed. A wind like that of the second night took three knots from the ship, and with the valve fixed the speed would have gone down to thirteen. The balls, by sinking, had opened the valve.
 
 ```banco nome=vento titolo="The wind of the second night" vista=time
 // The speed of the ship when a head wind rises, with a governor that is more or less strong.
@@ -66,7 +66,7 @@ Let $e = 16 - v$ be the deviation, $g$ the number of knots obtained from each pa
 
 $$v = g \, s - h$$
 
-where $h$ are the knots taken by the wind. Without wind $g \cdot 100 = 16$. By substitution one obtains $16 - e = 16 + g K e - h$, and therefore
+where $h$ is the number of knots taken by the wind. Without wind $g \cdot 100 = 16$. By substitution one obtains $16 - e = 16 + g K e - h$, and therefore
 
 $$e = \frac{h}{1 + g K}$$
 
@@ -92,7 +92,7 @@ show "deviation, in knots" h / (1 + G);
 show "steam" 100 + K * h / (1 + G);
 ```
 
-The curve goes down rapidly at first and then almost lies flat. Passing from 25 to 50 the deviation decreases from 0.6 to 0.33 knots, passing from 100 to 200 it decreases from 0.18 to 0.09. To strengthen the governor has moreover a price that the calculation does not show and that the previous bench lets one see. With a strength of 100 the speed no longer approaches its value in a single movement. It goes beyond it, turns back, goes beyond it again.
+The curve goes down rapidly at first and then almost lies flat. Passing from 25 to 50 the deviation decreases from 0.6 to 0.33 knots, passing from 100 to 200 it decreases from 0.18 to 0.09. Strengthening the governor also has a price, which the calculation does not show and the previous bench makes visible. With a strength of 100 the speed no longer approaches its value in a single movement. It goes beyond it, turns back, goes beyond it again.
 
 Maxwell separated the two cases with two words. He called *moderators* the devices like that of Watt, which reduce a deviation, and reserved the name of *governors* for those that cancel it whatever the load, within the limits of the engine. According to this distinction the most famous of governors is not a governor.
 
@@ -110,7 +110,7 @@ If the boiler loses a tenth of its effectiveness, the ship without a governor lo
 
 ## The second wheel {#memoria}
 
-The mechanic called first wheel the one that carried the balls. The second contrivance was a toothed wheel, smaller than the flywheel and almost hidden behind the boiler. It turned one way when the ship was too slow and the other way when she was too fast, and the more quickly the greater the deviation. By moving it opened or closed the same valve. When the speed was right the wheel stood still, wherever it happened to be.
+The mechanic called the one that carried the balls the first wheel. The second contrivance was a toothed wheel, smaller than the flywheel and almost hidden behind the boiler. It turned one way when the ship was too slow and the other way when she was too fast, and the more quickly the greater the deviation. By moving it opened or closed the same valve. When the speed was right the wheel stood still, wherever it happened to be.
 
 The last condition sets it apart from the balls. At sixteen knots the balls have a single possible height, and the valve a single opening. The wheel can stop in any position, and keep the valve as open as is necessary even if the deviation has disappeared. The position that it has reached is the sum of all the past deviations, each multiplied by its duration.
 
@@ -175,7 +175,7 @@ show "steam added by the second wheel" w;
 show "accumulated deviation, in knots per minute" a;
 ```
 
-With a speed of 5 the ship returns to sixteen knots in little more than half an hour, and the second figure shows the 18.75 parts of steam that were predicted. The last one measures how far the ship has strayed in all from the speed wanted. With 15 she finds it again after long oscillations. With 25 the oscillations grow, and towards the end of the second hour the speed goes below eight knots and exceeds twenty-five. The “Phases” view shows the same story as a spiral that closes or opens.
+With a speed of 5 the ship returns to sixteen knots in little more than half an hour, and the second figure shows the 18.75 parts of steam that were predicted. The last figure measures how far the ship has strayed in all from the speed wanted. With 15 she finds it again after long oscillations. With 25 the oscillations grow, and towards the end of the second hour the speed swings between less than eight knots and more than twenty-five. The “Phases” view shows the same story as a spiral that closes or opens.
 
 When the strength of the first wheel is reduced to zero the limit becomes much lower. The second by itself tolerates a speed of barely 4.4. The two have different tasks. The second cancels the deviation and tends to make the ship oscillate, the first lets a deviation remain and damps the oscillations.
 
@@ -209,11 +209,11 @@ Maxwell obtained the condition for the third degree and declared that he had not
 The two settings as the coordinates of a plane. The straight line is the limit calculated in the box.
 ```
 
-Maxwell listed four ways in which an engine can behave after a disturbance. The departure always grows, always decreases, oscillates with a growing amplitude, oscillates with a decreasing one. Only the second and the fourth suit a governor. The list contains an observation that will be of use throughout the book. A loop with the right sign can be unstable, if the delay is long and the correction is energetic. To know the sign of a feedback is not enough to know what it will do.
+Maxwell listed four ways in which an engine can behave after a disturbance. The departure always grows, always decreases, oscillates with a growing amplitude, oscillates with a decreasing one. Only the second and the fourth suit a governor. The list contains an observation that will be of use throughout the book. A loop with the right sign can be unstable, if the delay is long and the correction is energetic. Knowing the sign of a feedback is not enough to know what it will do.
 
 ## The valve fully open {#burrasca}
 
-On the fifth day a gale took five knots from the ship for a whole hour. To keep sixteen more than a hundred and thirty parts of steam would have been needed, and the boiler gave a hundred and twenty. The ship went on at a little more than fourteen knots, with the valve fully open. So far the logbook contained nothing strange. When the wind dropped the speed rose to nineteen, and for forty minutes it stayed above seventeen, while the passengers wondered what the hurry was about.
+On the fifth day a gale took five knots from the ship for a whole hour. Keeping sixteen would have taken more than a hundred and thirty parts of steam, and the boiler gave a hundred and twenty. The ship went on at a little more than fourteen knots, with the valve fully open. So far the logbook contained nothing strange. When the wind dropped the speed rose to nineteen, and for forty minutes it stayed above seventeen, while the passengers wondered what the hurry was about.
 
 ```figura nome=burrasca
 The speed during the gale and afterwards, with a second wheel that always turns and with one that stops when the valve cannot open any further.
@@ -248,26 +248,26 @@ run 160;
 show "steam requested by the second wheel" w;
 ```
 
-When the greatest steam is brought to 140 the gale can be countered, and the difference between the two wheels disappears. The defect concerns therefore the extreme cases. A governor that has worked for years may reveal it only once, on the day when it is asked for more than it can give.
+When the maximum steam is raised to 140 the gale can be countered, and the difference between the two wheels disappears. The defect therefore concerns the extreme cases. A governor that has worked for years may reveal it only once, on the day when it is asked for more than it can give.
 
 ## The lesson of the helmsmen {#timonieri}
 
-The correction of the course sets the same problem as that of the speed, and makes it harder. A ship has a great inertia, and when her bow comes back towards the direction wanted it goes past it. In 1922 Nicolas Minorsky, a Russian engineer who had emigrated to the United States, published the first theoretical analysis of the automatic steering of a ship. He observed that an expert helmsman does more than look at how far the bow is off course. He looks at the speed with which it returns, and straightens the helm in advance. He also takes account of a drift that persists, and makes up for it with a slight permanent inclination.
+Correcting the course poses the same problem as correcting the speed, and makes it harder. A ship has a great inertia, and when her bow comes back towards the direction wanted it goes past it. In 1922 Nicolas Minorsky, a Russian engineer who had emigrated to the United States, published the first theoretical analysis of the automatic steering of a ship. He observed that an expert helmsman does more than look at how far the bow is off course. He looks at the speed with which it returns, and straightens the helm in advance. He also takes account of a drift that persists, and makes up for it with a slight permanent inclination.
 
 ```figura nome=tempi
 Three ways of reading the same deviation. The dashed line is what follows, which no governor knows.
 ```
 
-The governor that Minorsky proposed adds the three actions, proportional to the present deviation, to the sum of the past ones and to the rate at which the deviation is changing. With a few adjustments it is the one found today in most industrial plants. The captain, to whom the mechanic told the story, remarked that they had begun by studying a helmsman and ended by doing without him.
+The governor that Minorsky proposed adds together three actions, one proportional to the present deviation, one to the sum of the past ones and one to the rate at which the deviation is changing. With a few adjustments it is the one found today in most industrial plants. The captain, to whom the mechanic told the story, remarked that they had begun by studying a helmsman and ended by doing without him.
 
 ## A bacterium and a manager of copies {#altrove}
 
 The bacterium *Escherichia coli* swims by alternating straight stretches with tumbles that turn it at random. When the food increases the tumbles become rarer, and the bacterium goes on in the favourable direction. The signal that governs them is the activity of certain receptors. If the food grows and then stays high, the activity goes down and in a few minutes returns to its previous value. The return is exact. Without it the bacterium, once it had reached a rich place, would have used up its ability to notice that another is richer still.
 
-In 2000 Tau-Mu Yi, John Doyle and their colleagues showed that an exact return, maintained although the quantities of the proteins vary a great deal from one cell to another, requires a second wheel. The bacterium has one. One enzyme adds small chemical groups to the receptors at a constant rate, another removes them only from the active receptors. The number of the groups added grows as long as the activity is lower than the ordinary one, decreases when it is higher, and stays still when the two are equal.
+In 2000 Tau-Mu Yi, John Doyle and their colleagues showed that an exact return, maintained although the quantities of the proteins vary a great deal from one cell to another, requires a second wheel. The bacterium has one. One enzyme adds small chemical groups to the receptors at a constant rate, another removes them only from the active receptors. The number of groups added grows as long as the activity is lower than the ordinary one, decreases when it is higher, and stays still when the two are equal.
 
 ```figura nome=batterio
-The activity of the receptors of a bacterium and the number of the methyl groups, when the food increases at the fifth minute. The times are those of the model.
+The activity of the receptors of a bacterium and the number of methyl groups, when the food increases at the fifth minute. The times are those of the model.
 ```
 
 ```banco nome=batterio titolo="An exact return" vista=time
@@ -293,9 +293,9 @@ show "final activity" a;
 show "groups added" m;
 ```
 
-The final activity is always the ratio between the two speeds, and moving the first slider does not change it. The precision of the return comes from the structure of the loop. The numbers settle only its duration and its value.
+The final activity is always the ratio between the two speeds, and moving the first slider does not change it. The precision of the return comes from the structure of the loop. The numbers determine only its duration and its value.
 
-The same scheme governs many services on the network. A distributed program is run in several copies, and a manager decides their number so that each works, for example, at half its capacity. That of the Kubernetes system does the reckoning every fifteen seconds. It multiplies the present number of copies by the ratio between the load measured and the load desired, and rounds up. Since it starts from the present number, the manager keeps the result of all the previous corrections, like the second wheel. It inherits its defect as well. A new copy takes some time to start, and in the meantime the load still appears excessive. The designers have remedied this with a tolerance of ten per cent, within which the manager does not act, and with a wait of five minutes before the copies are reduced.
+The same scheme governs many services on the network. A distributed program is run in several copies, and a manager decides their number so that each works, for example, at half its capacity. That of the Kubernetes system makes the calculation every fifteen seconds. It multiplies the present number of copies by the ratio between the load measured and the load desired, and rounds up. Since it starts from the present number, the manager keeps the result of all the previous corrections, like the second wheel. It inherits its defect as well. A new copy takes some time to start, and in the meantime the load still appears excessive. The designers have remedied this with a tolerance of ten per cent, within which the manager does not act, and with a wait of five minutes before the copies are reduced.
 
 ## Three governors {#paragone}
 
@@ -313,7 +313,7 @@ A caution follows for the biosphere. A quantity that returns to its value after 
 
 ## The pipes of the first greenhouse {#tubi}
 
-The captain was satisfied. The speed kept itself because somebody, in the shipyard, had calculated the weight of two balls, the speed of a wheel and the position of a stop. He wrote in the logbook that the engine was governed by a design, and that the designer had stayed ashore.
+The captain was satisfied. The speed maintained itself because somebody, in the shipyard, had calculated the weight of two balls, the speed of a wheel and the position of a stop. He wrote in the logbook that the engine was governed by a design, and that the designer had stayed ashore.
 
 The mechanic did not share his peace of mind. The greenhouses had four tanks, connected by pipes, and each poured water into the others according to its own level. The connections had been fitted in haste on the last night before departure by a workman who possessed no plan. Some were probably reversed. In a reversed loop every deviation is added to the one before, and a tank should have overflowed within a few hours.
 

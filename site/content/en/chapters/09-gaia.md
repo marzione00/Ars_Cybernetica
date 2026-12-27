@@ -8,7 +8,7 @@ copertina: serre
 
 In 1965 an English chemist by the name of James Lovelock worked for some weeks of the year in the Californian laboratory from which NASA directed its probes. He was known for having invented a detector able to find minute quantities of foreign substances in the air. He had been asked for an opinion on the instruments that were to look for life on Mars. The biologists of the group were designing devices that would gather a little soil and observe whether anything grew in it. Lovelock objected that such an instrument would have found only a life like ours, and only at the point where the probe had come down.
 
-He was asked what he proposed. He replied that he would look for an order which chemistry by itself is unable to maintain. A planet without life, left to itself for thousands of millions of years, arrives at a state in which the substances of the air have finished reacting. Organisms take from the air what they need and pour their waste into it, and a planet that harbours them must have an air in which something does not add up. To notice this a telescope is enough.
+He was asked what he proposed. He replied that he would look for an order which chemistry by itself is unable to maintain. A planet without life, left to itself for billions of years, arrives at a state in which the substances of the air have finished reacting. Organisms take from the air what they need and pour their waste into it, and a planet that harbours them must have an air in which something does not add up. To notice this a telescope is enough.
 
 In September of the same year the measurements made by a French observatory in the Pyrenees reached the laboratory. The air of Mars was made almost entirely of carbon dioxide. It contained nothing that still had to react. Lovelock concluded that the planet was dead, which did not gladden those who had to justify the expedition. He then thought of the air of the Earth, and noticed that the question had been turned upside down. Its state was so improbable that something had to be maintaining it.
 
@@ -41,7 +41,7 @@ show "methane after a century" M;
 show "level of equilibrium" 0.19 * a * T;
 ```
 
-The ratio between the quantity contained in a reservoir and the quantity that passes through it in a year is called the residence time. In the air there are about $3.7 \cdot 10^{19}$ moles of oxygen, and every year respiration and the other oxidations consume $8.4 \cdot 10^{15}$ of them. The quotient is 4,400 years. In a history of thousands of millions of years it is an instant. The oxygen that we breathe has therefore been renewed innumerable times, and its quantity is the outcome of a balance, which in principle might have been upset.
+The ratio between the quantity contained in a reservoir and the quantity that passes through it in a year is called the residence time. In the air there are about $3.7 \cdot 10^{19}$ moles of oxygen, and every year respiration and the other oxidations consume $8.4 \cdot 10^{15}$ of them. The quotient is 4,400 years. In a history of billions of years it is an instant. The oxygen that we breathe has therefore been renewed innumerable times, and its quantity is the outcome of a balance, which in principle might have been upset.
 
 ```calcolo titolo="How long a reservoir lasts"
 Let $M$ be the quantity contained in a reservoir, $F$ the quantity that enters in a year and $k$ the fraction that leaves. One has
@@ -57,7 +57,7 @@ That life has produced this air is nowadays beyond dispute. Lovelock’s asserti
 
 ## Five hypotheses with the same name {#cinque}
 
-The name appeared in a short note of 1972. In 1974 Lovelock published with the microbiologist Lynn Margulis the articles that made a scientific hypothesis of it, and in 1979 a book for everybody. The public received it with enthusiasm and the biologists with irritation. A part of the dispute arose from the fact that it was not always clear what was to be discussed. In certain pages life *influences* the environment, in others it *stabilizes* it, in others again it maintains it in *optimal* conditions.
+The name appeared in a short note of 1972. In 1974 Lovelock published with the microbiologist Lynn Margulis the articles that made a scientific hypothesis of it, and in 1979 a book for everybody. The public received it with enthusiasm and the biologists with irritation. A part of the dispute arose from the fact that it was not always clear what was to be discussed. In certain pages life *influences* the environment, in others it *stabilises* it, in others again it maintains it in *optimal* conditions.
 
 In 1988, during the first large conference devoted to the hypothesis, the geophysicist James Kirchner put the matter in order. He distinguished five assertions that all bore the same name, and arranged them from the most modest to the boldest.
 
@@ -71,7 +71,7 @@ Lovelock corrected himself on two points. In the reprint of 1987 he acknowledged
 
 ## Three clues and what they are worth {#indizi}
 
-Toby Tyrrell, an oceanographer of Southampton, has devoted a book to examining the clues that Lovelock had presented. He has reduced them to three. The environment is very well suited to those who live in it. The air and the sea are in large measure the work of life. Conditions have remained stable for thousands of millions of years.
+Toby Tyrrell, an oceanographer of Southampton, has devoted a book to examining the clues that Lovelock had presented. He has reduced them to three. The environment is very well suited to those who live in it. The air and the sea are in large measure the work of life. Conditions have remained stable for billions of years.
 
 The second clue holds, and has already been discussed. The first contains an inversion. In hot springs there live bacteria that grow well at seventy-eight degrees and die in tepid water. In the ice there live others that a spring afternoon would kill. Each of them may declare that its own environment fits it to perfection. The correspondence has been produced by selection, which has altered the organisms while the spring remained as it was.
 
@@ -81,7 +81,7 @@ A bacterium and its spring. The curve shows at what temperatures it grows well, 
 
 A puddle that could reason would find it marvellous how exactly the hole contains it. The observation belongs to the writer Douglas Adams, and it holds for every environment inhabited by beings that adapt. The clue could carry weight only if the Earth offered better conditions than those to which selection has had to resign itself. Tyrrell finds the contrary. During the ice ages, which have occupied the greater part of the last few million years, vegetation was poorer. In much of the sea growth is limited by the lack of usable nitrogen, under an air that is four fifths nitrogen.
 
-The third clue is true in one sense and false in another. The rocks show that for more than three thousand million years there has been liquid water somewhere on the surface, and in this sense the Earth has remained habitable. The same rocks show that at least twice the ice reached the neighbourhood of the equator, and that carbon dioxide has varied many times over. A distinction is needed between a constant temperature and a temperature that has never gone beyond the limits. The engine of chapter 1 supplies the first. The history of the Earth offers an example of the second, and the question becomes whether a regulator is necessary to obtain it.
+The third clue is true in one sense and false in another. The rocks show that for more than three billion years there has been liquid water somewhere on the surface, and in this sense the Earth has remained habitable. The same rocks show that at least twice the ice reached the neighbourhood of the equator, and that carbon dioxide has varied many times over. A distinction is needed between a constant temperature and a temperature that has never gone beyond the limits. The engine of chapter 1 supplies the first. The history of the Earth offers an example of the second, and the question becomes whether a regulator is necessary to obtain it.
 
 ## The register of the greenhouses {#registro}
 
@@ -89,7 +89,7 @@ On the *Amphitrite* the three greenhouses had been sealed for two days, and the 
 
 The doctor asked where the registers were kept during a storm. The clerk replied that every register stayed in its own greenhouse, hanging beside the door, so that the conditions might be noted in it before the closing. At the reopening it was carried to the archive. She then asked what was done with a greenhouse in which everything had died. The clerk consulted the regulations. In that case, to avoid contagion, the contents of the greenhouse were to be thrown into the sea. The list included the soil, the plants, the tools and the papers.
 
-The archive could therefore not contain the register of a failure. The eleven greenhouses that had succeeded were perhaps eleven in eleven, perhaps eleven in a thousand. Chapter 7 had shown an error of the same kind, when the health office judged its own work by the alarms that it had given. Here the defect is more serious, since the archive bears no sign of being incomplete.
+The archive could therefore not contain the register of a failure. The eleven greenhouses that had succeeded were perhaps eleven in eleven, perhaps eleven in a thousand. The defect was all the more serious because the archive bore no sign of being incomplete.
 
 ## Six coins {#monete}
 
@@ -116,13 +116,13 @@ show "occasions" n;
 show "probability of being still habitable" p;
 ```
 
-In ten million years the occasions are six, and the probability of coming through them is one in sixty-four. In a hundred million it becomes one in six million million million. Berner and Caldeira deduce from this that luck has had no part in it. A mechanism must have intervened every time that the carbon was decreasing too much.
+In ten million years the occasions are six, and the probability of coming through them is one in sixty-four. In a hundred million it becomes one in six billion billion. Berner and Caldeira deduce from this that luck has had no part in it. A mechanism must have intervened every time that the carbon was decreasing too much.
 
 The reasoning proves one thing with certainty. A planet governed by chance alone, with probabilities of that size, would not have lasted. It proves less than it seems to if it is used to establish the quality of the mechanism. Between a coin tossed each time and an infallible thermostat there are all the intermediate degrees, and the argument excludes only the first extreme. It overlooks, besides, who is carrying out the calculation.
 
 ## Who can ask the question {#osservatore}
 
-To ask why a planet has remained habitable somebody is needed who can reason. On the Earth his appearance required more than three thousand million years of evolution without interruptions. A planet that became sterile after a thousand million years has nobody to ask the question. Every observer, wherever he may be, therefore discovers that his own planet has been habitable for a long time, whatever the probability that this should happen. Andrew Watson, whom we shall find again in the next chapter as a collaborator of Lovelock, was among the first to apply this consideration to Gaia. It bears the name of weak anthropic principle, and that of observer selection effect describes it better.
+To ask why a planet has remained habitable somebody is needed who can reason. On the Earth his appearance required more than three billion years of evolution without interruptions. A planet that became sterile after a billion years has nobody to ask the question. Every observer, wherever he may be, therefore discovers that his own planet has been habitable for a long time, whatever the probability that this should happen. Andrew Watson, whom we shall find again in the next chapter as a collaborator of Lovelock, was among the first to apply this consideration to Gaia. It bears the name of weak anthropic principle, and that of observer selection effect describes it better.
 
 ```figura nome=osservatori
 Sixty planets whose temperature varies at random, without any mechanism. In mint those that have remained habitable to the end.
@@ -138,12 +138,12 @@ A geologist who dug on one of these planets would find for every warming the coo
 
 ## A hundred thousand planets {#pianeti}
 
-It remained to be measured how much mechanism and luck were worth when they act together. In 2020 Tyrrell did so in the way that chapter 3 had suggested for Kauffman’s networks. He built a set of planets at random. He formed a hundred thousand of them. To each he assigned feedbacks drawn by lot, which at certain temperatures warmed it and at others cooled it. He then subjected them to accidents of every size for three thousand million years, and repeated the history of each a hundred times, with the same feedbacks and different accidents.
+It remained to be measured how much mechanism and luck were worth when they act together. In 2020 Tyrrell did so in the way that chapter 3 had suggested for Kauffman’s networks. He built a set of planets at random. He formed a hundred thousand of them. To each he assigned feedbacks drawn by lot, which at certain temperatures warmed it and at others cooled it. He then subjected them to accidents of every size for three billion years, and repeated the history of each a hundred times, with the same feedbacks and different accidents.
 
 The following bench contains a reduced version of that experiment. Every planet has eight reference temperatures, and at each of them a random push. The history is gone through twice. The first is the one that is drawn. The second serves to answer a question that no inhabitant could put to his own history, namely what would have happened on beginning again.
 
 ```banco nome=pianeti titolo="Planets at random" vista=worlds
-// A hundred planets with feedbacks drawn by lot, followed for three thousand million years.
+// A hundred planets with feedbacks drawn by lot, followed for three billion years.
 
 // How strong the feedbacks are, in degrees for every hundred million years.
 param "strength of the feedbacks" q = 20 in 0..40;
@@ -214,7 +214,7 @@ $$\frac{x - 1}{1000 - 1}$$
 and the median becomes 500. Whoever observes meets arrangements that typically last sixteen times longer than the typical one. None of them has been improved. What has changed is the way in which they are counted.
 ```
 
-The reader will recognize the homeostat. Chapter 2 had listed what is needed by a search by trial, that is a limit, something that jumps when it is exceeded, a source of alternatives and the possibility of failing several times. On the Earth the alternatives are supplied by evolution, which never ceases to introduce organisms with new effects. The jump is the extinction of a part of them. The last requirement is the most delicate. A failure must be serious enough to change the arrangement, and not so serious as to extinguish every form of life. The extreme glaciations seem to have had this measure, and nothing guaranteed that they would.
+The reader will recognise the homeostat. Chapter 2 had listed what is needed by a search by trial, that is a limit, something that jumps when it is exceeded, a source of alternatives and the possibility of failing several times. On the Earth the alternatives are supplied by evolution, which never ceases to introduce organisms with new effects. The jump is the extinction of a part of them. The last requirement is the most delicate. A failure must be serious enough to change the arrangement, and not so serious as to extinguish every form of life. The extreme glaciations seem to have had this measure, and nothing guaranteed that they would.
 
 ## Three hypotheses before the facts {#paragone}
 
@@ -224,7 +224,7 @@ The reader will recognize the homeostat. Chapter 2 had listed what is needed by 
 | Organisms do well where they live | Expected | Expected | Expected |
 | Some biological novelties have caused catastrophes | Contrary | Expected | To be explained |
 | The climate has varied greatly | Expected | Expected | To be explained |
-| The Earth has been habitable for more than three thousand million years | With much luck, or with a geological thermostat | With a share of luck | Expected |
+| The Earth has been habitable for more than three billion years | With much luck, or with a geological thermostat | With a share of luck | Expected |
 
 The second row distinguishes nothing, although it is the one most often quoted. The first eliminates the hypothesis according to which life would be a passenger. The last favours the third hypothesis, and favours it less after the observer has been taken into account. Tyrrell draws from this a verdict contrary to Gaia in the homeostatic form, and favourable to a coevolution without a guaranteed outcome. Others, among them Lenton, hold that regulation is real in some cycles and that the problem is to explain its origin. The writer Ferris Jabr, who has gathered many examples of the action of life on the planet, prefers to speak of the Earth as a living being, and understands the word in a wider sense than that of the biologists.
 
@@ -232,7 +232,7 @@ This book will not decide the question with a definition. Chapter 3 had shown th
 
 ## Two colours in the second greenhouse {#fiori}
 
-The captain removed the eleven registers from the table. He asked the mechanic to forget the past storms and to tell him, for any greenhouse whatever, what loop might have restrained its temperature. Little could be seen through the panes. The sun was stronger than it had been in living memory, and in the first greenhouse the leaves were beginning to droop.
+The captain removed the eleven registers from the table. He asked the mechanic to forget the past storms and to tell him, for any greenhouse whatever, what loop might have restrained its temperature. Little could be seen through the panes. The ship had entered the eye of the storm, where the sky was clear. The sun was stronger than it had been in living memory, and in the first greenhouse the leaves were beginning to droop.
 
 In the second the temperature was almost that of the day of the closing. The mechanic watched for a long time. The ground was covered with daisies, and there were two varieties of them. The dark ones, which before the storm had been the more numerous, were reduced to a patch in the coolest corner. The white ones occupied all the rest. Nobody had sown anything, and the flowers could not have known that the greenhouse would grow warmer.
 
@@ -240,10 +240,10 @@ In the second the temperature was almost that of the day of the closing. The mec
 
 ### Exercise: An imperfect thermostat {#imperfetto}
 
-A planet possesses a thermostat that works ninety-nine times in a hundred. An occasion for failure presents itself every 1.6 million years. Calculate the probability that the planet remains habitable for a hundred million years and for three thousand million. Then determine how many times in ten thousand the thermostat might fail for the probability of lasting three thousand million years to be one half.
+A planet possesses a thermostat that works ninety-nine times in a hundred. An occasion for failure presents itself every 1.6 million years. Calculate the probability that the planet remains habitable for a hundred million years and for three billion. Then determine how many times in ten thousand the thermostat might fail for the probability of lasting three billion years to be one half.
 
 ```suggerimento
-The occasions are 62.5 in a hundred million years and 1,875 in three thousand million.
+The occasions are 62.5 in a hundred million years and 1,875 in three billion.
 ```
 
 ```suggerimento
@@ -251,7 +251,7 @@ If the probability of failing on one occasion is $q$, one must have $(1 - q)^{18
 ```
 
 ```risposta
-For a hundred million years one obtains $0.99^{62.5} \approx 0.53$. For three thousand million $0.99^{1875} \approx 6.5 \cdot 10^{-9}$, that is less than one in a hundred million. For the probability to be one half one needs $q = 1 - 2^{-1/1875} \approx 3.7 \cdot 10^{-4}$, about four failures in every ten thousand occasions. A thermostat that would appear excellent to whoever observed it for a hundred million years would be wholly insufficient for the entire history of life. The calculation supposes that the occasions are independent and all alike, and that a failure is irreparable.
+For a hundred million years one obtains $0.99^{62.5} \approx 0.53$. For three billion $0.99^{1875} \approx 6.5 \cdot 10^{-9}$, that is less than one in a hundred million. For the probability to be one half one needs $q = 1 - 2^{-1/1875} \approx 3.7 \cdot 10^{-4}$, about four failures in every ten thousand occasions. A thermostat that would appear excellent to whoever observed it for a hundred million years would be wholly insufficient for the entire history of life. The calculation supposes that the occasions are independent and all alike, and that a failure is irreparable.
 ```
 
 ### Exercise: Four assertions {#quattro_affermazioni}
@@ -267,7 +267,7 @@ A sentence that contains a purpose requires a proof about the purpose, different
 ```
 
 ```risposta
-The first is influential. It would be refuted by a measurement of the vapour emitted by the trees that turned out to be negligible compared with that coming from the sea. The second is homeostatic, since it describes a loop that opposes the change. It would be refuted by a warm period in which the removal had decreased. The third is teleological. The emission and the clouds can be measured, and would prove only the effect. For the purpose one would have to show that the substance has been selected for that effect, and that the advantage returns to those who produce it more than to the neighbours who do not. The fourth is optimizing, and it would be refuted by a warmer or a colder age in which life had been more abundant and more varied.
+The first is influential. It would be refuted by a measurement of the vapour emitted by the trees that turned out to be negligible compared with that coming from the sea. The second is homeostatic, since it describes a loop that opposes the change. It would be refuted by a warm period in which the removal had decreased. The third is teleological. The emission and the clouds can be measured, and would prove only the effect. For the purpose one would have to show that the substance has been selected for that effect, and that the advantage returns to those who produce it more than to the neighbours who do not. The fourth is optimising, and it would be refuted by a warmer or a colder age in which life had been more abundant and more varied.
 ```
 
 ### Exercise: Trusting to chance {#alla_sorte}

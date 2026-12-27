@@ -28,7 +28,7 @@ An organism finds itself in the same condition, and escapes from it in another w
 
 ## The health office of the Amphitrite {#ufficio}
 
-The *Amphitrite* had sailed with three greenhouses, nine hundred passengers and a crew list on which the line for the helmsman had been left blank. Among the documents on board nobody had ever found a plan showing the position of the helm. The ship kept her course all the same, and the officers had fallen into the habit of not mentioning the matter in front of the passengers.
+On the crew list of the *Amphitrite* the line for the helmsman was still blank. Among the documents on board nobody had found a plan showing the position of the helm. The ship kept her course all the same, and the officers had fallen into the habit of not mentioning the matter in front of the passengers.
 
 The machines of the greenhouses obeyed cardboard cards. Each card had sixteen positions, which could be either punched or whole, and the arrangement of the holes set the timetable of a pump, the opening of a shutter or the temperature of a tank. New ones were bought at every port of call. On arrival they went through the health office, where the clerk compared them with the list of banned cards, eleven lines long and handed on from port to port.
 

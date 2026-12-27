@@ -142,7 +142,7 @@ show "suolo coperto alla fine" w + b;
 show "temperatura alla fine" T;
 ```
 
-Scambiando i due cursori la stella parte forte e si indebolisce. Il percorso di ritorno è diverso da quello di andata. I fiori che erano scomparsi a una luce di circa 1,55 ricompaiono soltanto quando essa è scesa a 1,2. Il lettore che ricorda la figura del capitolo 7 riconoscerà la stessa forma. Là erano due stati di un organismo, la quiete e l’infiammazione, separati da due soglie diverse. Qui sono un giardino e un deserto.
+Scambiando i due cursori la stella parte forte e si indebolisce. Il percorso di ritorno è diverso da quello di andata. I fiori che erano scomparsi a una luce di circa 1,55 ricompaiono soltanto quando essa è scesa a 1,2. Il lettore che ricorda la figura del capitolo 7 riconoscerà la stessa forma. Là erano due stati della nave, libera dalla scheda oppure invasa, separati da due soglie diverse. Qui sono un giardino e un deserto.
 
 ```figura nome=deserto
 Andata e ritorno. Fra le due soglie la stessa stella può illuminare una serra fiorita o una serra vuota.
@@ -260,7 +260,7 @@ Se $c$ è positivo le bianche possono convivere con i grigi soltanto dove questi
 
 La prima riga è quella che conta per l’ipotesi di Gaia. Un regolatore ha bisogno di un riferimento, e chi afferma che la Terra si regola deve dire dove esso sia scritto. Nella parabola è scritto nei fiori, ripetuto milioni di volte, e la serra non ne contiene una copia. Una regolazione senza regolatore è dunque possibile, e non viola alcuna legge della biologia.
 
-Quanto alla Terra, la parabola non prova che ciò accada. Il suo autore non lo pretendeva. Sulla Terra il colore della vegetazione ha un effetto misurabile sul clima, e non sempre del segno che si vorrebbe. I boschi scuri del nord coprono la neve chiara e scaldano la propria regione. La temperatura dell’intero pianeta dipende in misura maggiore dai gas dell’aria, per i quali la condizione del modello non è soddisfatta. Chi cerca un termostato dovrà studiare l’anidride carbonica, e domandarsi se possa esistere un anello nel quale nessuno guadagni a chiuderlo.
+Quanto alla Terra, la parabola non prova che ciò accada. Il suo autore non lo pretendeva. Sulla Terra il colore della vegetazione ha un effetto misurabile sul clima, e non sempre del segno che si vorrebbe. I boschi scuri del nord coprono la neve chiara e scaldano la propria regione. La temperatura dell’intero pianeta dipende in misura maggiore dai gas dell’aria, per i quali la condizione del modello non è soddisfatta. Chi cerca un termostato dovrà studiare l’anidride carbonica, e domandarsi se possa esistere un anello che nessuno guadagni a chiudere.
 
 ## La terza serra {#terza}
 

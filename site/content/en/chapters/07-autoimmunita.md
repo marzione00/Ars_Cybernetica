@@ -22,17 +22,17 @@ The duration remained to be explained. A defence that makes a mistake should cor
 
 On that Wednesday, at two in the afternoon British time, the company McAfee distributed to its customers the daily list of signatures, number 5958. One of the signatures, meant for a virus called Wecorl, also matched a legitimate component of Windows XP, the file svchost.exe, without which the system cannot work. The antivirus put it in quarantine. The computers lost their connection to the network, shut down and restarted without end. A third of the hospitals of Rhode Island postponed the operations that were not urgent and accepted only trauma cases in the emergency rooms. The number of machines struck was never established, and the estimates went from thousands to hundreds of thousands.
 
-The correction was ready within a few hours. It had to be applied by hand, however, one machine at a time, because the mistake had cut the road along which it could have arrived.
+The repair was ready within a few hours. It had to be applied by hand, however, one machine at a time, because the mistake had cut the road along which it could have arrived.
 
 On 19 July 2024 the story was repeated in another form. A configuration file distributed by the company CrowdStrike contained a rule that examined twenty-one values, while the surveillance program received twenty of them. The reading of the twenty-first brought the whole system to a stop. The faulty file was distributed from 4:09 to 5:27, universal time, and in seventy-eight minutes it reached eight and a half million machines. In this case nothing had been taken for a virus. A defence had failed by itself, and had dragged down with it what it was watching over. Five days later 97% of the sensors were working again.
 
-Between the two episodes there is a third case, a stranger one. In August 2003 a program called Welchia spread from one computer to another by exploiting the same flaw that the Blaster worm had used a week earlier. Once inside, it deleted Blaster, if it found it, and tried to install Microsoft’s correction. Somebody had built an antibody able to reproduce itself. Its requests saturated for three days the network of the United States Navy, used by about a hundred thousand people.
+Between the two episodes there is a third case, a stranger one. In August 2003 a program called Welchia spread from one computer to another by exploiting the same flaw that the Blaster worm had used a week earlier. Once inside, it deleted Blaster, if it found it, and tried to install Microsoft’s patch. Somebody had built an antibody able to reproduce itself. Its requests saturated for three days the network of the United States Navy, used by about a hundred thousand people.
 
 The three cases have a feature in common. A virus has to spread one machine at a time, and finds protected machines along the way. A defence is already installed everywhere, has the widest permissions and receives its orders at the same instant. When it is wrong, no epidemic threshold holds it back.
 
 ## Eleven days later {#mattina}
 
-The machines of the kitchens stopped during the night were twenty-four. The doctor, woken at dawn, recognised the mistake, had the detector that had made it removed from duty and ordered the machines to be restarted. Each machine had to be checked before it started again, and the check took a day on average. By every forecast all of them would have been working within a few days. Eleven days later fifty-two were found stopped, and few of these were those of the first day.
+The machines of the kitchens stopped during the night were twenty-four. The doctor, woken at dawn, recognised the mistake, had the detector that had made it removed from duty and ordered the machines to be restarted. Each machine had to be checked before it started again, and the check took a day on average. By every forecast all of them would have been working within a few days. Eleven days later fifty-two were found stopped, and few of these had been stopped on the first day.
 
 The clerk reconstructed what had happened from the delivery sheets. A cold room that was stopped no longer received cards and delivered none. The machines that depended on it were set with spare cards, which had never passed in front of the detectors. When two of these were met on the same day, the office raised the alarm and stopped another machine. No harmful card was on board, and each alarm was the correct consequence of an earlier alarm.
 
@@ -205,7 +205,7 @@ $$T < \frac{2 H}{A} = \frac{40}{60} \text{ of a day}$$
 that is, when a check lasts less than sixteen hours.
 ```
 
-The slider of the check indicates the remedy. When it is taken to half a day the fifty-two stopped machines go back to zero in less than five days, without any need to find out which alarm caused which other. In 2010 the length of a check had become very great, since every computer had to be reached by a person. A mistake that damages the road of the correction acts precisely on the quantity on which recovery depends.
+The slider of the check indicates the remedy. When it is taken to half a day the fifty-two stopped machines go back to zero in less than five days, without any need to find out which alarm caused which other. In 2010 the length of a check had become very great, since every computer had to be reached by a person. A mistake that damages the road by which the repair must arrive acts precisely on the quantity on which recovery depends.
 
 ```figura nome=scintilla
 How long a mistake must last for the alarms to be maintained after it has been corrected, with checks of one day.

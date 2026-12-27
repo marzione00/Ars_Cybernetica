@@ -6,8 +6,15 @@ type: software
 authors:
   - family-names: De Corato
     given-names: Marzio
-version: 0.13.0
-date-released: 2026-12-26
+version: 0.14.0
+date-released: 2026-12-27
 license: CC-BY-NC-SA-4.0
 url: https://marzione00.github.io/Ars_Cybernetica/
 repository-code: https://github.com/marzione00/Ars_Cybernetica
+keywords:
+  - cybernetics
+  - immune system
+  - computer viruses
+  - Gaia hypothesis
+  - complex systems
+  - teaching

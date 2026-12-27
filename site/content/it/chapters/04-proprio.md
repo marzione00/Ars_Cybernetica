@@ -28,7 +28,7 @@ Un organismo si trova nella medesima condizione, e se ne libera in altro modo. I
 
 ## L’ufficio di sanità dell’Anfitrite {#ufficio}
 
-L’*Anfitrite* era salpata con tre serre, novecento passeggeri e un ruolo di equipaggio nel quale la riga del timoniere era rimasta in bianco. Fra i documenti di bordo nessuno aveva mai trovato una pianta che indicasse la posizione del timone. La nave teneva la rotta ugualmente, e gli ufficiali avevano preso l’abitudine di non parlarne in presenza dei passeggeri.
+Nel ruolo di equipaggio dell’*Anfitrite* la riga del timoniere era ancora in bianco. Fra i documenti di bordo nessuno aveva trovato una pianta che indicasse la posizione del timone. La nave teneva la rotta ugualmente, e gli ufficiali avevano preso l’abitudine di non parlarne in presenza dei passeggeri.
 
 Le macchine delle serre obbedivano a schede di cartone. Ciascuna scheda aveva sedici posizioni, che potevano essere forate oppure intere, e la disposizione dei fori stabiliva l’orario di una pompa, l’apertura di uno sportello o la temperatura di una vasca. A ogni scalo se ne acquistavano di nuove. All’arrivo passavano per l’ufficio di sanità, dove lo scrivano le confrontava con l’elenco delle schede vietate, lungo undici righe e trasmesso di porto in porto.
 

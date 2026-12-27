@@ -39,7 +39,7 @@ run 100;
 show "temperature after a century" T;
 ```
 
-With the present light there are three equilibria. At fifteen degrees lies the climate that we know, at forty below zero a frozen Earth. The third, at eight degrees below zero, is unstable, and the reader can make sure of this by starting from −7 and from −9. In both cases the temperature moves away from it, towards two different worlds. Grégoire Nicolis and Ilya Prigogine placed this equation beside the one that describes an infection, a few pages apart, and it was no accident. Chapter 7 used the other.
+With the present light there are three equilibria. At fifteen degrees lies the climate that we know, at forty below zero a frozen Earth. The third, at eight degrees below zero, is unstable, and the reader can make sure of this by starting from −7 and from −9. In both cases the temperature moves away from it, towards two different worlds. Grégoire Nicolis and Ilya Prigogine placed this equation beside the one that describes the immune response against a tumour, a few pages apart, and it was no accident. Chapter 7 used the other.
 
 ```calcolo titolo="The coefficient that decides"
 Near an equilibrium a deviation $u$ of the temperature changes with a speed proportional to itself,
@@ -239,9 +239,9 @@ Three systems of a different nature. In each of them the way out does not coinci
 | --- | --- | --- | --- |
 | The two states | Clean ship, invaded ship | Garden, desert | Temperate climate, frost |
 | The loop that aggravates | Every machine struck strikes others | Fewer flowers, less shade for the flowers | More ice, less heat |
-| The loop that restrains | The work of the ship’s boys | The competition between the colours | The heat emitted |
-| What shifts the threshold | The number of the ship’s boys | The light of the star | The light of the Sun, the gases of the air |
-| The way back | Many more ship’s boys | A much weaker star | Millions of years of volcanoes |
+| The loop that restrains | The work of the crew | The competition between the colours | The heat emitted |
+| What shifts the threshold | The number of men in the crew | The light of the star | The light of the Sun, the gases of the air |
+| The way back | A much larger crew | A much weaker star | Millions of years of volcanoes |
 
 The three columns have in common a mathematical form and little else. The form makes it possible to transfer some predictions, for example that the way back will require more than the way out and that near the threshold the system will slow down. It does not make it possible to transfer the values, nor to conclude that the Earth is ill like a ship. An analogy of this kind suggests what to look for, and leaves the whole of the work of finding it to be done.
 
@@ -249,11 +249,11 @@ To the question that runs through this part of the book the chapter adds an elem
 
 ## The three doors {#porte}
 
-On the thirty-eighth day the sky opened. The third greenhouse was white to the ridge, and the sun slid over it without entering. The mechanic had stopped looking at the thermometer and was watching the stove, whose smoke for ten days had found no more stones to be consumed by. On the thirty-ninth day, towards noon, a slab of ice came away from the pane, and an hour later there was none left. In the evening it was hotter inside the greenhouse than in the kitchens.
+On the thirty-eighth day the sky cleared. The third greenhouse was white to the ridge, and the sun slid over it without entering. The mechanic had stopped looking at the thermometer and was watching the stove, whose smoke had for ten days found no stones left to consume it. On the thirty-ninth day, towards noon, a slab of ice came away from the pane, and an hour later there was none left. In the evening it was hotter inside the greenhouse than in the kitchens.
 
 On the fortieth day the doors were opened. In the first greenhouse everything was dead. In the second the daisies were alive, and almost all of them white. In the third the mosses were blackened, except for a green patch as wide as a hand, behind the stove. The clerk took the three registers and asked which he was to carry to the archive. The captain replied that he would carry all three, and that from that day on it would always be done so.
 
-Then he returned to his cabin. The ship had crossed the storm at her usual speed, the tanks were at their level, the lamps of the corridors had stopped, the office had discovered two cards. He took the crew roll and opened it at the line that had been left blank.
+Then he returned to his cabin. The ship had crossed the storm at her usual speed, the tanks were at their level, the lamps of the corridors had stopped, the office had discovered two cards. He took the crew list and opened it at the line that had been left blank.
 
 ## Exercises {#esercizi}
 
@@ -270,7 +270,7 @@ The temperature is proportional to the fourth root of the light, and $0.89^{1/4}
 ```
 
 ```risposta
-The first member is 238 watts for each square metre, and one obtains $T^4 = 6.89 \cdot 10^9$, that is $T = 288$ kelvins, fifteen degrees. With eleven per cent less light the temperature is $288 \cdot 0.971 = 279.8$ kelvins, that is a little less than seven degrees. The decrease is eight degrees, against the sixty-one of the Earth with the ice. The first planet responds in proportion to the disturbance and returns when it ceases. In the second the greater part of the variation is produced by the loop of the ice, and remains even when the disturbance has ceased.
+The left-hand side is 238 watts for each square metre, and one obtains $T^4 = 6.89 \cdot 10^9$, that is $T = 288$ kelvins, fifteen degrees. With eleven per cent less light the temperature is $288 \cdot 0.971 = 279.8$ kelvins, that is a little less than seven degrees. The decrease is eight degrees, against the sixty-one of the Earth with the ice. The first planet responds in proportion to the disturbance and returns when it ceases. In the second the greater part of the variation is produced by the loop of the ice, and remains even when the disturbance has ceased.
 ```
 
 ### Exercise: Reading a return {#leggere}

@@ -1,5 +1,16 @@
 # Cronologia
 
+## 0.14.0
+
+27 dicembre 2026. Rilettura integrale del libro nelle due lingue, in vista della versione 1.0.0.
+
+- Corretti alcuni rinvii fra capitoli e alcune incoerenze della vicenda: gli stati della nave nel capitolo 7 ricordati come malattia di un organismo, i registri del capitolo 13, la durata del viaggio, il cielo sereno durante la tempesta.
+- Corretto il quadro della risposta immunitaria nel capitolo 12, che riguarda un tumore.
+- Nella figura delle dieci difese l’ufficio con memoria non ha più la casella della moltiplicazione: conserva i rilevatori riusciti e non ne ricava altri.
+- Inglese: frasi ricalcate sull’italiano riscritte, termini resi uniformi, grandi numeri in «billion».
+- Prove in Firefox, con un difetto corretto: la guida dei cursori era bianca sulle pagine scure.
+- Protocollo manuale: un elenco di dieci passi per Safari e telefoni.
+
 ## 0.13.0
 
 26 dicembre 2026. Capitolo 13, «Regolatori a confronto», in italiano e in inglese. Con esso il libro è completo.

@@ -242,7 +242,7 @@ Per la biosfera la ricerca per tentativi appare a prima vista una spiegazione pr
 
 Il comandante aveva ormai due spiegazioni. La velocità si manteneva perché qualcuno l’aveva progettata, e i livelli delle vasche perché un congegno li aveva cercati. Restavano le lampade.
 
-Nei corridoi della nave ve n’erano cento, ciascuna affidata a un mozzo. Nessun ordine di servizio stabiliva quando accenderle. Ogni mozzo ne guardava due altre, scelte secondo il proprio capriccio, e a ogni rintocco della campana accendeva o spegneva la propria secondo una regola che si era inventato la prima sera. Il comandante si attendeva un lampeggiare senza capo né coda. Il quarto giorno, risalendo dalla sala macchine, si accorse che quasi tutte le lampade erano ferme, e che le poche rimanenti ripetevano sempre la stessa breve figura.
+Nei corridoi della nave ve n’erano cento, ciascuna affidata a un mozzo. Nessun ordine di servizio stabiliva quando accenderle. Ogni mozzo ne guardava due altre, scelte secondo il proprio capriccio, e a ogni rintocco della campana accendeva o spegneva la propria secondo una regola che si era inventato la prima sera. Il comandante si era atteso un lampeggiare senza capo né coda. Il quarto giorno, risalendo dalla sala macchine, si era accorto che quasi tutte le lampade erano ferme, e che le poche rimanenti ripetevano sempre la stessa breve figura.
 
 Domandò al meccanico dove si trovasse, in quel caso, la cassetta con i contatti. Il meccanico aveva cercato e non ve n’era alcuna. Nessun limite era stato stabilito, nessun mozzo aveva mai cambiato la propria regola. L’ordine era presente e nessuno lo aveva cercato.
 

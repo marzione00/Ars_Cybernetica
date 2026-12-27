@@ -400,13 +400,13 @@ export default {
     'In the measurements two links have not held. In a warmer sea the plankton may decrease, and the grains come in great part from other sources. A loop is worth as much as its weakest link.',
   // figures/cycles/faint.mjs
   'La temperatura della Terra dagli ultimi quattro miliardi di anni a oggi, secondo il calcolo: con l’anidride carbonica attuale sarebbe stata sotto zero fino a tre miliardi di anni fa, con l’azione delle rocce rimane fra sei e quindici gradi':
-    'The temperature of the Earth from four thousand million years ago to today, according to the calculation: with the present carbon dioxide it would have been below zero until three thousand million years ago, with the action of the rocks it remains between six and fifteen degrees',
-  'miliardi di anni': 'thousands of millions of years',
+    'The temperature of the Earth from four billion years ago to today, according to the calculation: with the present carbon dioxide it would have been below zero until three billion years ago, with the action of the rocks it remains between six and fifteen degrees',
+  'miliardi di anni': 'billions of years',
   'temperatura, in gradi': 'temperature, in degrees',
   'con l’anidride carbonica di oggi': 'with the carbon dioxide of today',
   'con l’azione delle rocce': 'with the action of the rocks',
   'Quattro miliardi di anni fa il Sole dava il {0} di luce in meno. Con l’aria di oggi il mare sarebbe stato in gran parte gelato, e le rocce mostrano che era liquido.':
-    'Four thousand million years ago the Sun gave {0} less light. With the air of today the sea would have been in great part frozen, and the rocks show that it was liquid.',
+    'Four billion years ago the Sun gave {0} less light. With the air of today the sea would have been in great part frozen, and the rocks show that it was liquid.',
   'Con il freddo le rocce consumano poco, e l’anidride carbonica si accumula. In questo calcolo arriva a {0} volte quella attuale, e la temperatura a {1} gradi.':
     'In the cold the rocks consume little, and the carbon dioxide accumulates. In this calculation it reaches {0} times the present one, and the temperature {1} degrees.',
   // figures/cycles/hump.mjs
@@ -752,7 +752,7 @@ export default {
     'When the first is strengthened the point comes back into the stable region.',
   // figures/feedback/engine.mjs
   'Il ponte di macchina dell’Anfitrite: la caldaia, il volano, il regolatore con due sfere che comanda la valvola del vapore, e il ruolo dell’equipaggio con una riga in bianco':
-    'The engine deck of the Amphitrite: the boiler, the flywheel, the governor with two balls that commands the steam valve, and the roll of the crew with a blank line',
+    'The engine deck of the Amphitrite: the boiler, the flywheel, the governor with two balls that commands the steam valve, and the crew list with a blank line',
   caldaia: 'boiler',
   regolatore: 'governor',
   volano: 'flywheel',
@@ -852,7 +852,7 @@ export default {
   'In dieci milioni di anni le occasioni sono sei, e la probabilità di superarle tutte è una su {0}.':
     'In ten million years the occasions are six, and the probability of coming through all of them is one in {0}.',
   'In cento milioni di anni è circa una su sei miliardi di miliardi. La vita dura da tre miliardi di anni.':
-    'In a hundred million years it is about one in six million million million. Life has lasted for three thousand million years.',
+    'In a hundred million years it is about one in six billion billion. Life has lasted for three billion years.',
   // figures/gaia/fitting.mjs
   'Il rendimento di un batterio secondo la temperatura: la curva parte centrata su ventidue gradi e si sposta fino a settantotto, la temperatura della sorgente in cui vive, che nel frattempo non è cambiata':
     'The growth of a bacterium against the temperature: the curve starts centred on twenty-two degrees and moves to seventy-eight, the temperature of the spring in which it lives, which in the meantime has not changed',
@@ -882,20 +882,20 @@ export default {
   teleologica: 'teleological',
   'L’ambiente è mantenuto dalla vita allo scopo di conservarsi. Occorre indicare che cosa rappresenti lo scopo, e dove.':
     'The environment is maintained by life for the purpose of its own preservation. One must indicate what represents the purpose, and where.',
-  ottimizzante: 'optimizing',
+  ottimizzante: 'optimising',
   'L’ambiente è il migliore possibile per gli organismi che lo abitano. Basta una condizione migliorabile per respingerla.':
     'The environment is the best possible for the organisms that live in it. A single condition that could be improved is enough to reject it.',
   'Cinque gradini che salgono da sinistra a destra, uno per ciascuna versione dell’ipotesi: influente, coevolutiva, omeostatica, teleologica, ottimizzante':
-    'Five steps that rise from left to right, one for each version of the hypothesis: influential, coevolutionary, homeostatic, teleological, optimizing',
+    'Five steps that rise from left to right, one for each version of the hypothesis: influential, coevolutionary, homeostatic, teleological, optimising',
   'quanto l’ipotesi afferma, e quanto può essere smentita':
     'how much the hypothesis asserts, and how much can be refuted',
   // figures/gaia/observers.mjs
   'Le temperature di sessanta pianeti per tre miliardi di anni: quasi tutte escono dall’intervallo abitabile e si interrompono, e soltanto poche arrivano fino alla fine':
-    'The temperatures of sixty planets for three thousand million years: almost all leave the habitable range and are interrupted, and only a few reach the end',
+    'The temperatures of sixty planets for three billion years: almost all leave the habitable range and are interrupted, and only a few reach the end',
   'Sessanta pianeti nascono abitabili. Nessuno possiede un meccanismo che ne regoli la temperatura, la quale varia a caso.':
     'Sixty planets are born habitable. None possesses a mechanism that regulates its temperature, which varies at random.',
   'Uno dopo l’altro escono dall’intervallo, e vengono perduti. Dopo tre miliardi di anni ne restano {0}.':
-    'One after another they leave the range, and are lost. After three thousand million years {0} of them remain.',
+    'One after another they leave the range, and are lost. After three billion years {0} of them remain.',
   'Chi si domanda perché il proprio pianeta sia rimasto abitabile vive su uno di questi. Degli altri non conosce la storia, e nessuno gliela può raccontare.':
     'Whoever asks why his own planet has remained habitable lives on one of these. He does not know the history of the others, and nobody can tell it to him.',
   // figures/gaia/repeats.mjs
@@ -917,7 +917,7 @@ export default {
   'variazione media nei cento milioni di anni seguenti':
     'average change in the following hundred million years',
   'Si prendono i pianeti senza alcuna retroazione che sono rimasti abitabili per tre miliardi di anni, e se ne esamina la storia.':
-    'The planets without any feedback that have remained habitable for three thousand million years are taken, and their history is examined.',
+    'The planets without any feedback that have remained habitable for three billion years are taken, and their history is examined.',
   'Quando la temperatura era fra 50 e 60 gradi, nei cento milioni di anni seguenti è diminuita in media di {0} gradi. Quando era sotto zero è aumentata di {1}.':
     'When the temperature was between 50 and 60 degrees, in the following hundred million years it decreased on average by {0} degrees. When it was below zero it increased by {1}.',
   'Sembra un termostato. È l’effetto della scelta. Quelli la cui temperatura, vicina al limite, ha continuato nella stessa direzione non sono fra i pianeti esaminati.':
@@ -943,7 +943,7 @@ export default {
   'Pianeti nei quali decide soltanto la sorte. Dopo i primi tempi se ne perde sempre la stessa parte, e un pianeta vecchio corre lo stesso rischio di uno giovane.':
     'Planets in which luck alone decides. After the earliest times the same part of them is always lost, and an old planet runs the same risk as a young one.',
   'Pianeti con anelli diversi. I peggiori scompaiono per primi, e quelli che rimangono sono i più stabili. Dopo tre miliardi di anni i superstiti sono il {0} in entrambi i casi, e soltanto le età li distinguono.':
-    'Planets with different loops. The worst disappear first, and those that remain are the most stable. After three thousand million years the survivors are {0} in both cases, and only the ages tell them apart.',
+    'Planets with different loops. The worst disappear first, and those that remain are the most stable. After three billion years the survivors are {0} in both cases, and only the ages tell them apart.',
   // figures/helm/conditions.mjs
   'Quante posizioni su sedici corrispondono alla scheda, in media, nel corso di quattrocento turni: con le tre condizioni la corrispondenza sale, cade quando la scheda cambia e risale; senza varietà si ferma prima, senza incontro resta a otto, senza moltiplicazione si ferma poco sopra nove':
     'How many positions out of sixteen match the card, on average, in the course of four hundred rounds: with the three conditions the match rises, falls when the card changes and rises again; without variety it stops earlier, without encounter it stays at eight, without multiplication it stops a little above nine',
@@ -990,7 +990,7 @@ export default {
   'La conosce, e corregge l’angolo che la nave avrà fra otto minuti. Il regolatore contiene una copia di ciò che regola.':
     'He knows her, and corrects the angle that the ship will have in eight minutes. The regulator contains a copy of what it regulates.',
   // figures/helm/lights.mjs
-  'regolatore a sfere': 'governor with balls',
+  'regolatore a sfere': 'flyball governor',
   'vasche e contatti': 'tanks and contacts',
   'elenco delle firme': 'list of signatures',
   'rilevatori a caso': 'detectors at random',
@@ -1017,7 +1017,7 @@ export default {
     'The rocks satisfy none of them, and regulate all the same. The biosphere satisfies two, and lacks the third, because it has no descendants.',
   // figures/helm/roll.mjs
   'Il ponte dell’Anfitrite con il ruolo di equipaggio aperto: tutte le righe sono scritte tranne una, e intorno stanno il regolatore a sfere, una vasca, una fila di lampade e una piccola serra':
-    'The deck of the Amphitrite with the crew roll open: all the lines are written except one, and around it stand the governor with balls, a tank, a row of lamps and a small greenhouse',
+    'The deck of the Amphitrite with the crew list open: all the lines are written except one, and around it stand the flyball governor, a tank, a row of lamps and a small greenhouse',
   'un progetto': 'a design',
   'una ricerca': 'a search',
   'una moltitudine': 'a multitude',
@@ -1569,7 +1569,7 @@ export default {
   'Se il Sole si indebolisce la Terra si raffredda poco alla volta. Con il {0} di luce in meno il ghiaccio oltrepassa la soglia, e in pochi decenni copre ogni cosa.':
     'If the Sun grows weaker the Earth cools little by little. With {0} less light the ice goes beyond the threshold, and in a few decades covers everything.',
   'Restituendo la luce perduta il ghiaccio rimane. Per scioglierlo occorrerebbe il {0} di luce in più di oggi, che il Sole non raggiungerà prima di due miliardi di anni.':
-    'If the light that has been lost is restored the ice remains. To melt it {0} more light than today would be needed, which the Sun will not reach for another two thousand million years.',
+    'If the light that has been lost is restored the ice remains. To melt it {0} more light than today would be needed, which the Sun will not reach for another two billion years.',
   // figures/thresholds/rounds.mjs
   'La temperatura per cento milioni di anni con un Sole più debole: con vulcani come quelli di oggi si assesta a quindici gradi, con vulcani poco attivi oscilla fra meno quarantotto e più ventuno in cicli di decine di milioni di anni':
     'The temperature for a hundred million years with a weaker Sun: with volcanoes like those of today it settles at fifteen degrees, with volcanoes that are not very active it oscillates between minus forty-eight and plus twenty-one in cycles of tens of millions of years',
@@ -1772,7 +1772,7 @@ export default {
   ' La figura non si è ancora ripetuta.': ' The pattern has not repeated yet.',
   ' Dal rintocco {0} la figura si ripete ogni {1}.': ' From stroke {0} the pattern repeats every {1}.',
   '{0} è la storia di {1} pianeti per tre miliardi di anni: ne sono rimasti abitabili {2}.':
-    '{0} is the history of {1} planets for three thousand million years: {2} of them have remained habitable.',
+    '{0} is the history of {1} planets for three billion years: {2} of them have remained habitable.',
   '{0} vale {1}.': '{0} is {1}.',
   'Il programma è letto e nessuna istruzione è ancora stata eseguita.':
     'The program has been read and no instruction has been carried out yet.',
@@ -2007,7 +2007,7 @@ export default {
   'Il carattere «{0}» non fa parte del linguaggio.': 'The character “{0}” is not part of the language.',
   // system/world-functions.mjs
   'la storia di n pianeti per tre miliardi di anni: ciascuno ha retroazioni casuali di forza q e riceve accidenti di grandezza d, mentre r è una regolazione comune a tutti; chi esce dall’intervallo fra −10 e 60 gradi è perduto':
-    'the history of n planets for three thousand million years: each has random feedbacks of strength q and receives accidents of size d, while r is a regulation common to all; whoever leaves the range between −10 and 60 degrees is lost',
+    'the history of n planets for three billion years: each has random feedbacks of strength q and receives accidents of size d, while r is a regulation common to all; whoever leaves the range between −10 and 60 degrees is lost',
   'Il numero di pianeti': 'The number of planets',
   'La forza delle retroazioni': 'The strength of the feedbacks',
   'La grandezza degli accidenti': 'The size of the accidents',

@@ -89,7 +89,7 @@ Sull’*Anfitrite* le tre serre erano state sigillate da due giorni, e la nave r
 
 La dottoressa domandò dove fossero conservati i registri durante una tempesta. Lo scrivano rispose che ogni registro restava nella propria serra, appeso accanto alla porta, perché vi si annotassero le condizioni prima della chiusura. Alla riapertura veniva portato in archivio. Ella domandò allora che cosa si facesse di una serra nella quale tutto fosse morto. Lo scrivano consultò il regolamento. In quel caso, per evitare il contagio, il contenuto della serra andava gettato in mare. L’elenco comprendeva il terreno, le piante, gli attrezzi e le carte.
 
-L’archivio non poteva dunque contenere il registro di un fallimento. Le undici serre riuscite erano forse undici su undici, forse undici su mille. Il capitolo 7 aveva mostrato un errore dello stesso genere, quando l’ufficio di sanità giudicava il proprio operato dagli allarmi che aveva dato. Qui il difetto è più grave, poiché l’archivio non reca alcun segno di essere incompleto.
+L’archivio non poteva dunque contenere il registro di un fallimento. Le undici serre riuscite erano forse undici su undici, forse undici su mille. Il difetto era tanto più grave in quanto l’archivio non recava alcun segno di essere incompleto.
 
 ## Sei monete {#monete}
 
@@ -232,7 +232,7 @@ Questo libro non deciderà la questione con una definizione. Il capitolo 3 aveva
 
 ## Due colori nella seconda serra {#fiori}
 
-Il comandante tolse gli undici registri dal tavolo. Chiese al meccanico di dimenticare le tempeste passate e di dirgli, per una serra qualunque, quale anello avrebbe potuto trattenerne la temperatura. Attraverso i vetri si vedeva poco. Il sole era più forte di quanto fosse stato a memoria d’uomo, e nella prima serra le foglie cominciavano a piegarsi.
+Il comandante tolse gli undici registri dal tavolo. Chiese al meccanico di dimenticare le tempeste passate e di dirgli, per una serra qualunque, quale anello avrebbe potuto trattenerne la temperatura. Attraverso i vetri si vedeva poco. La nave era entrata nell’occhio della tempesta, dove il cielo era sereno. Il sole era più forte di quanto fosse stato a memoria d’uomo, e nella prima serra le foglie cominciavano a piegarsi.
 
 Nella seconda la temperatura era quasi quella del giorno della chiusura. Il meccanico guardò a lungo. Il terreno era coperto di margherite, e ve n’erano di due varietà. Quelle scure, che prima della tempesta erano le più numerose, si erano ridotte a una macchia nell’angolo più fresco. Le bianche occupavano tutto il resto. Nessuno aveva seminato nulla, e i fiori non potevano avere saputo che la serra si sarebbe scaldata.
 

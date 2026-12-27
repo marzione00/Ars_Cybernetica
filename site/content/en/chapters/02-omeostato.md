@@ -57,7 +57,7 @@ Ashby called a system of this kind ultrastable. Ordinary stability consists in r
 The same tanks between the ninetieth and the hundred and fortieth hour. At the hundredth the pipes that leave the first are reversed.
 ```
 
-For seven hours nothing changed. The levels were close to the ordinary, and a small deviation takes some time to become visible. Then two tanks moved away together, a level went beyond the limit and the selectors began to jump again. After seven changes the greenhouse was quiet. The pipes of the first tank were still reversed. Some other connection, equally arbitrary, now made up for the reversal, and whoever had opened the boxes in order to find out which would have found only numbers drawn by lot.
+For seven hours nothing changed. The levels were close to the ordinary, and a small deviation takes some time to become visible. Then two tanks moved away together, a level went beyond the limit and the selectors began to jump again. After seven changes the greenhouse was quiet. The pipes of the first tank were still reversed. Some other connection, equally arbitrary, now made up for the reversal, and anyone who opened the boxes to find out which would have found only numbers drawn by lot.
 
 The mechanic then put the pipes back in their original position, and discovered a limit that the previous test had concealed. The solution of the first hours was lost. The selectors keep no trace of the positions that they have left, and a greenhouse that returns to conditions already met may have to begin the search again as if it had never known them. An organism that alternated two environments every day by this means alone would spend its life searching. Ashby recognised this, and devoted the following years to more complicated apparatuses, in which the solutions that had been found could accumulate. The homeostat adapts and does not learn, and the difference between the two things will occupy the second part of the book, where the health office will have to decide which detectors to keep.
 
@@ -106,7 +106,7 @@ show "product of the connections" a * b;
 show "final deviation of the first" x;
 ```
 
-With three or more tanks the loops multiply, and a calculation by hand becomes laborious. One can proceed by samples, building many greenhouses at random and counting the stable ones. With four tanks and a strength of 2 there are forty in a hundred. With six there are eleven, with eight a little more than one.
+With three or more tanks the loops multiply, and a calculation by hand becomes laborious. One can proceed by samples, building many greenhouses at random and counting the stable ones. With four tanks and a strength of 2, forty in a hundred are stable. With six, eleven are, and with eight a little more than one.
 
 ```figura nome=numero
 The share of stable greenhouses among ten thousand built at random, according to the number of tanks and the strength of the connections.
@@ -117,7 +117,7 @@ Let $p$ be the probability that an attempt succeeds. The probability that more t
 
 $$\sum_{k=0}^{\infty} (1 - p)^k = \frac{1}{p}$$
 
-With four tanks $p = 0.404$ and one waits 2.5 attempts, with eight $p = 0.013$ and one waits 77.
+With four tanks $p = 0.404$ and the wait is 2.5 attempts, with eight $p = 0.013$ and the wait is 77.
 
 The estimate concerns a search in which every attempt replaces all the connections. In the greenhouse only the selectors of the tanks beyond the limit jump, and an attempt may keep a part of what was already suitable, or an error that has not yet shown itself. The number of jumps observed is therefore different, while the trend as the tanks increase is the same.
 ```
@@ -214,7 +214,7 @@ show "different temperatures, at least" 2 ^ e;
 show "variety that remains, in bits" e;
 ```
 
-The law explains a peculiarity of the homeostat. The twenty-five positions of every selector seemed a waste, since only one of them was needed. Each is however an answer to a different fault. A selector with two positions could have put right few mistakes of fitting. The combinations of four selectors are hundreds of thousands, and their variety covers that of the faults that a tired workman can commit in one night. Chance produces the answers without knowing which questions they will serve, and the limit selects among them.
+The law explains a peculiarity of the homeostat. The twenty-five positions of every selector seemed a waste, since only one of them was needed. Each, however, is an answer to a different fault. A selector with two positions could have put right few mistakes of fitting. The combinations of four selectors are hundreds of thousands, and their variety covers that of the faults that a tired workman can commit in one night. Chance produces the answers without knowing which questions they will serve, and the limit selects among them.
 
 From the law there also follows a condition that does not concern number. A governor must receive information about the disturbance or about its effects. With a thousand positions of the shutters, a blindfolded boy would obtain as many different temperatures as there are conditions of the weather.
 
@@ -240,9 +240,9 @@ For the biosphere the search by trial seems at first sight a promising explanati
 
 ## The lamps of the corridors {#lampade}
 
-The captain now had two explanations. The speed was kept because somebody had designed it, and the levels of the tanks because a contrivance had searched for them. There remained the lamps.
+The captain now had two explanations. The speed was maintained because somebody had designed it so, and the levels of the tanks because a contrivance had searched for them. The lamps remained.
 
-In the corridors of the ship there were a hundred, each entrusted to a boy. No standing order laid down when they were to be lit. Every boy watched two others, chosen according to his own fancy, and at every stroke of the bell he lit or put out his own according to a rule that he had invented on the first evening. The captain expected a flickering without head or tail. On the fourth day, coming up from the engine room, he noticed that almost all the lamps were still, and that the few remaining ones kept repeating the same short figure.
+In the corridors of the ship there were a hundred, each entrusted to a boy. No standing order laid down when they were to be lit. Every boy watched two others, chosen according to his own fancy, and at every stroke of the bell he lit or put out his own according to a rule that he had invented on the first evening. The captain had expected a flickering without rhyme or reason. On the fourth day, coming up from the engine room, he had noticed that almost all the lamps were still, and that the few remaining ones kept repeating the same short figure.
 
 He asked the mechanic where, in that case, the box with the contacts was. The mechanic had looked, and there was none. No limit had been set, no boy had ever changed his rule. The order was there and nobody had searched for it.
 

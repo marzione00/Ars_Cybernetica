@@ -20,9 +20,9 @@ The same difficulty meets whoever builds an artificial defence. A system that re
 
 ## The register of the cards that are found {#registro_trovate}
 
-The clerk’s answer to the captain was the most natural one. It was enough to reopen the list of forbidden cards, which had stood at eleven rows for months, and to add to it every card that was discovered. The list would never have been updated in such a way as to forget something. If the sixth card had been entered in it the first time, it would not have got through.
+The clerk’s answer to the captain was the most natural one. It was enough to reopen the list of banned cards, which had stood at eleven lines for months, and to add to it every card that was discovered. The list could only grow longer, and would have forgotten nothing. If the sixth card had been entered in it the first time, it would not have got through.
 
-The doctor acknowledged the advantage and raised two objections. A row of the list recognises a single card. The detector that had discovered the first one recognised many others, all those that had eight contiguous positions in common with it, and among them a good part of the versions that could be obtained by changing a few holes. It was better to keep the detector. The second objection concerned the place. After the incident of the two hundred and eighty-four copies it was known that cards passed from one machine to another without going through the office, and a single office could not see them.
+The doctor acknowledged the advantage and raised two objections. A line of the list recognises a single card. The detector that had discovered the first one recognised many others, all those that had eight contiguous positions in common with it, and among them a good part of the versions that could be obtained by changing a few holes. It was better to keep the detector. The second objection concerned the place. After the incident of the two hundred and eighty-four copies it was known that cards passed from one machine to another without going through the office, and a single office could not see them.
 
 It was therefore decided to divide it into four, one for each deck and one in the engine room. Each had a hundred places. Every morning the ship’s boys passed in front of the hundred detectors the copies that they were going to deliver that day in their part of the ship, and if one was recognised the alarm, following the delivery sheets, held for the other three as well. It remained to be settled who was to occupy the hundred places, and for how long.
 
@@ -89,7 +89,7 @@ A longer trial then seems always advisable, provided that the office has enough 
 
 A detector that has passed the trial and has given no false alarms shows no defect. The mechanic, who would have kept a pump in that condition running until the end of the voyage, asked for what reason it should be replaced after two weeks.
 
-The reason concerns the cards that the office lets through. A hundred detectors with a threshold of eight positions recognise about two thirds of the foreign cards, and one third escapes. If the detectors stay the same, it is always the same ones that escape. A card that has got through once will get through every time, and whoever put it into circulation, having discovered this, can use it at will. With this argument Hofmeyr and Forrest justify the limited duration of their detectors. A defence that changes has as many gaps as a fixed one, and nobody can know where they will be tomorrow.
+The reason concerns the cards that the office lets through. A hundred detectors with a threshold of eight positions recognise about two thirds of the foreign cards, and one third escapes. If the detectors stay the same, it is always the same ones that escape. A card that has got through once will get through every time, and whoever put it into circulation, having discovered this, can use it at will. With this argument Hofmeyr and Forrest justify the limited duration of their detectors. A defence that changes has as many holes as a fixed one, and nobody can know where they will be tomorrow.
 
 ```banco nome=ricambio titolo="Twenty cards that come back" vista=office
 // Twenty foreign cards arrive several times in front of detectors that are replaced.
@@ -121,20 +121,20 @@ The share of cards still unknown after one, two, three arrivals. At first the tu
 ```avanzato titolo="Why the fall is not faster"
 After the first arrival 35.5% of the cards remain unknown. If at each return the card found an entirely new office, and if all the cards were equally recognisable, after the second the square of it would remain, that is, 12.6%. What is observed is 23.8%.
 
-Between one arrival and the next twenty days pass on average, and one detector in four is still in its place, since $e^{-20/14} \approx 0.24$. There is then a cause that time does not remove. A foreign card similar to many cards of the ship can be recognised only by a few detectors, since almost all the suitable ones are discarded during the trial. The easy cards are discovered at the first or at the second arrival, and among those that remain the difficult ones are more and more numerous. At the limit stand the gaps of chapter 4, which no admissible detector recognises.
+Between one arrival and the next twenty days pass on average, and one detector in four is still in its place, since $e^{-20/14} \approx 0.24$. There is then a cause that time does not remove. A foreign card similar to many cards of the ship can be recognised only by a few detectors, since almost all the suitable ones are discarded during the trial. The easy cards are discovered at the first or at the second arrival, and among those that remain the difficult ones are more and more numerous. At the limit stand the holes of chapter 4, which no admissible detector recognises.
 ```
 
-The gaps do not depend on the turnover, because they derive from the register. That of the ship admits 258 of them, four for every thousand foreign cards, and admits them for all four offices. Hofmeyr and Forrest remedied this by having each computer read the connections in its own way, with the positions shuffled in a different order.
+The holes do not depend on the turnover, because they derive from the register. That of the ship admits 258 of them, four for every thousand foreign cards, and admits them for all four offices. Hofmeyr and Forrest remedied this by having each computer read the connections in its own way, with the positions shuffled in a different order.
 
 ```avanzato titolo="Four offices, four ways of reading"
-Suppose that each office reads the sixteen positions in an order fixed at random, the same for the cards and for the detectors. Eight positions that are contiguous for one office are scattered for another. The register is the same, and the blocks of eight positions that are obtained from it are different, so that each office has gaps of its own.
+Suppose that each office reads the sixteen positions in an order fixed at random, the same for the cards and for the detectors. Eight positions that are contiguous for one office are scattered for another. The register is the same, and the blocks of eight positions that are obtained from it are different, so that each office has holes of its own.
 
-When all the 65,536 strings are examined, the register of the ship has 258 gaps in the natural order. The cards that are gaps for all four offices, in four orders chosen at random, are two. Repeating the calculation on thirty registers, the gaps of one office are 253 on average, and those common to four offices are sixteen in all, one for every two registers. In the article of 2000 the diversity of the readings improves up to three times the recognition of the strings most similar to the self. In the study of 2005, on different data, the same device did not produce a measurable improvement.
+When all the 65,536 strings are examined, the register of the ship has 258 holes in the natural order. The cards that are holes for all four offices, in four orders chosen at random, are two. Repeating the calculation on thirty registers, the holes of one office are 253 on average, and those common to four offices are sixteen in all, one for every two registers. In the article of 2000 the diversity of the readings improves up to three times the recognition of the strings most similar to the self. In the study of 2005, on different data, the same device did not produce a measurable improvement.
 ```
 
 ## A card that passes every day {#abitudine}
 
-The clerk, who kept count of the arrivals, noticed an exception. A card of unknown origin passed almost every morning through the office of the lower deck, and had never been flagged. It belonged to a ventilator bought at the last port of call, and the mechanic confirmed that he had never entered it in the register.
+The clerk, who kept count of the arrivals, noticed an exception. A card of unknown origin passed almost every morning through the office of the lower deck, and had never been flagged. It belonged to a fan bought at the last port of call, and the mechanic confirmed that he had never entered it in the register.
 
 The turnover explains what had happened. A detector able to recognise it would have had to spend four days on trial without meeting it. A card that passes every day eliminates all the detectors that concern it before they go on duty, exactly as the cards of the ship do. The trial cannot distinguish what belongs to the ship from what is frequent.
 
@@ -142,7 +142,7 @@ The turnover explains what had happened. A detector able to recognise it would h
 The discovery of a foreign card depends on how often it comes back. On the horizontal axis each mark is worth twice the one before.
 ```
 
-A card that comes back every two months is discovered in 65% of its arrivals. If it comes back every two days the share falls to 22%, if it comes back every day to 5%. For a new ventilator this behaviour is desirable, since the office adjusts to a change that nobody has reported to it. For a harmful card it is a breach. Whoever wished to introduce one could let it go round for a long time before it begins to act, and the office would learn to tolerate it.
+A card that comes back every two months is discovered in 65% of its arrivals. If it comes back every two days the share falls to 22%, if it comes back every day to 5%. For a new fan this behaviour is desirable, since the office adjusts to a change that nobody has reported to it. For a harmful card it is a breach. Whoever wished to introduce one could let it go round for a long time before it begins to act, and the office would learn to tolerate it.
 
 The organism faces the same ambiguity, and chapter 4 gave an example of it with the mice of Billingham, Brent and Medawar, which as adults accepted the tissue that they had met before birth. The upper curve of the figure shows what changes when the office keeps some of the detectors that have been successful. To understand it one must first settle what a success is.
 
@@ -240,7 +240,7 @@ Beyond twenty places nothing more happens. When the slider is taken to fifty the
 
 ## A ship that changes {#cambiamento}
 
-If this were how things stood it would be best to keep everything that has been successful, and the turnover would only have the task of filling the empty places. The second slider of the experiment introduces the circumstance that prevents it. The mechanic was constantly replacing some card, and a detector that had been kept had never seen the new ones. It had passed its trial with the cards of that time.
+If this were how things stood it would be best to keep everything that has been successful, and the turnover would only have the task of filling the empty places. The second slider of the bench introduces the circumstance that prevents it. The mechanic was constantly replacing some card, and a detector that had been kept had never seen the new ones. It had passed its trial with the cards of that time.
 
 When the share of cards replaced every day is taken to one in a hundred, the returns discovered fall from 91 to 75%. With five in a hundred they are 62%, as in an office without memory. At the same time the places occupied are reduced to seven and then to two. Nobody has decided to empty them. A memory raises the alarm at the first copy, and it is enough for the ship to adopt a card that resembles it for the alarm to be false, for the check to disprove it and for the detector to be lost.
 
@@ -272,7 +272,7 @@ The curve is steep on the left and almost flat on the right. Starting from zero 
 
 The memory shifts the whole curve upwards, and its contribution consists in this. There is however an exception in the lower corner, where the two curves cross. A memory is content with one copy whatever threshold is imposed on the other detectors, and its false alarms cannot be eliminated by raising it. An office that could not bear more than one false alarm every two weeks would do better to give up remembering.
 
-The word balance indicates here a situation different from that of the two previous chapters. No force brings the office back to the point that has been chosen. Whoever designed it has placed it there, and if the ship begins to change faster the point moves without any alarm to report it.
+The word balance refers here to a situation different from that of the previous chapter. No force brings the office back to the point that has been chosen. Whoever designed it has placed it there, and if the ship begins to change faster the point moves without any alarm to report it.
 
 ## LISYS put to the test {#verifica}
 
@@ -329,7 +329,7 @@ The share $T / (T + V)$ depends only on the ratio between $T$ and $V$.
 ```
 
 ```risposta
-In 2005 the share is $20 / 34 \approx 59\%$, against $4 / 18 \approx 22\%$ in 2000. More than half of the detectors watch over nothing. To go back to 22% the ratio between duty and trial must again be $14/4 = 3.5$, that is, $V = 70$ days. The office would have more detectors on duty, and in each place it would replace one every ninety days instead of every thirty-four. A gap would stay open almost three times as long.
+In 2005 the share is $20 / 34 \approx 59\%$, against $4 / 18 \approx 22\%$ in 2000. More than half of the detectors watch over nothing. To go back to 22% the ratio between duty and trial must again be $14/4 = 3.5$, that is, $V = 70$ days. The office would have more detectors on duty, and in each place it would replace one every ninety days instead of every thirty-four. A hole would stay open almost three times as long.
 ```
 
 ### Exercise: A useful memory {#ricordo_utile}

@@ -39,7 +39,7 @@ run 100;
 show "temperatura dopo un secolo" T;
 ```
 
-Con la luce attuale gli equilibri sono tre. A quindici gradi si trova il clima che conosciamo, a quaranta sotto zero una Terra ghiacciata. Il terzo, a otto gradi sotto zero, è instabile, e il lettore può accertarsene partendo da −7 e da −9. In entrambi i casi la temperatura se ne allontana, verso due mondi diversi. Grégoire Nicolis e Ilya Prigogine posero questa equazione accanto a quella che descrive un’infezione, a poche pagine di distanza, e non era un caso. Il capitolo 7 usava l’altra.
+Con la luce attuale gli equilibri sono tre. A quindici gradi si trova il clima che conosciamo, a quaranta sotto zero una Terra ghiacciata. Il terzo, a otto gradi sotto zero, è instabile, e il lettore può accertarsene partendo da −7 e da −9. In entrambi i casi la temperatura se ne allontana, verso due mondi diversi. Grégoire Nicolis e Ilya Prigogine posero questa equazione accanto a quella che descrive la risposta immunitaria contro un tumore, a poche pagine di distanza, e non era un caso. Il capitolo 7 usava l’altra.
 
 ```calcolo titolo="Il coefficiente che decide"
 Vicino a un equilibrio uno scarto $u$ della temperatura cambia con velocità proporzionale a sé stesso,
@@ -239,9 +239,9 @@ Tre sistemi di natura diversa. In ciascuno la via dell’andata non coincide con
 | --- | --- | --- | --- |
 | I due stati | Nave pulita, nave invasa | Giardino, deserto | Clima temperato, gelo |
 | L’anello che aggrava | Ogni macchina colpita ne colpisce altre | Meno fiori, meno ombra per i fiori | Più ghiaccio, meno calore |
-| L’anello che trattiene | Il lavoro dei mozzi | La concorrenza fra i colori | Il calore emesso |
-| Che cosa sposta la soglia | Il numero dei mozzi | La luce della stella | La luce del Sole, i gas dell’aria |
-| La via del ritorno | Molti più mozzi | Una stella molto più debole | Milioni di anni di vulcani |
+| L’anello che trattiene | Il lavoro della squadra | La concorrenza fra i colori | Il calore emesso |
+| Che cosa sposta la soglia | Il numero degli uomini nella squadra | La luce della stella | La luce del Sole, i gas dell’aria |
+| La via del ritorno | Una squadra molto più numerosa | Una stella molto più debole | Milioni di anni di vulcani |
 
 Le tre colonne hanno in comune una forma matematica e poco altro. La forma consente di trasferire alcune previsioni, per esempio che il ritorno richiederà più dell’andata e che vicino alla soglia il sistema rallenterà. Non consente di trasferire i valori, né di concludere che la Terra sia malata come una nave. Un’analogia di questo genere suggerisce che cosa cercare, e lascia da fare per intero il lavoro di trovarlo.
 

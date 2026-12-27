@@ -1,6 +1,6 @@
 # Rapporto di collaudo
 
-Versione 0.13.0, 26 dicembre 2026, Chromium su Linux, comando `python3 tools/check.py --style --browser`.
+Versione 0.14.0, 27 dicembre 2026, su Linux: Chromium con il comando `python3 tools/check.py --style --browser`, Firefox 162 con `python3 tests/browser/firefox.py`.
 
 | Prova | Esito |
 |---|---|
@@ -13,10 +13,11 @@ Versione 0.13.0, 26 dicembre 2026, Chromium su Linux, comando `python3 tools/che
 | `accessibility` | axe-core, 35 situazioni per due larghezze e due temi, nessuna violazione; uso con la tastiera |
 | `attacks` | testi, collegamenti, programmi e cornici ostili, avvio nella finestra del sito dell’autore; 69 moduli dell’officina alterati uno alla volta e mai eseguiti |
 | `offline` | uso senza rete, copie alterate, passaggio di versione |
+| `firefox` | 32 pagine senza errori, 115 figure e 57 banchi in ciascuna lingua, officina ed esercizio, schermo stretto, uso senza rete |
 
 ## Che cosa non è stato verificato
 
-- Firefox, Safari e dispositivi fisici: i passi sono nel [protocollo manuale](protocollo.md). Vale anche per l’impronta dei moduli importati, provata soltanto in Chromium.
+- Safari e dispositivi fisici: i passi sono nel [protocollo manuale](protocollo.md). I moduli alterati uno alla volta sono stati provati soltanto in Chromium.
 - La sicurezza del sito non è stata esaminata da persone diverse da chi lo ha scritto.
 - Lettori di schermo reali.
 - Gli articoli di Kephart e White del 1991 e del 1993, consultati soltanto nei riassunti e attraverso i resoconti successivi degli stessi autori.

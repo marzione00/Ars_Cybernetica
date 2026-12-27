@@ -10,17 +10,17 @@ In 1845 a French mining engineer, Jacques-Joseph Ebelmen, wished to know what ha
 
 The air contains so little of it that the rocks should have exhausted it long ago. Ebelmen looked for what restored it, and pointed to the volcanoes. If the two quantities were not equal, he added, the composition of the air must have changed in the course of the ages. The article appeared in the annals of the mines and was forgotten for more than a century. Among those who did not know it were almost all the people who later rediscovered, one piece at a time, the same conclusions.
 
-There remained a question that he did not ask. Why ever should the two quantities be equal?
+There remained a question that he did not ask. Why should the two quantities ever be equal?
 
-## The round of the carbon {#giro}
+## The carbon cycle {#giro}
 
 The third greenhouse of the *Amphitrite* contained what was needed to study it. The stove poured carbon dioxide into the enclosed air. The dark stones of the ballast were basalt, like that of Ebelmen, finely crushed, and the water that dripped from the panes kept them wet. The white crust was limestone.
 
 ```figura nome=giro
-The journey of the carbon on the Earth. A complete round lasts hundreds of millions of years.
+The journey of the carbon on the Earth. A complete cycle lasts hundreds of millions of years.
 ```
 
-On the Earth the round comprises the volcanoes, the air, the rocks, the rivers and the bottom of the sea. It is linked with another circulation, much more rapid, in which the plants take carbon dioxide from the air and restore it when they die and decompose. That circulation is enormous and almost balanced. Every year there pass between the air and living beings quantities of carbon hundreds of times greater than those of the volcanoes. For a history of millions of years however only what enters and leaves the circuit counts, and what enters passes through the volcanoes, what leaves through the rocks.
+On the Earth the cycle comprises the volcanoes, the air, the rocks, the rivers and the bottom of the sea. It is linked with another circulation, much more rapid, in which the plants take carbon dioxide from the air and restore it when they die and decompose. That circulation is enormous and almost balanced. Every year there pass between the air and living beings quantities of carbon hundreds of times greater than those of the volcanoes. For a history of millions of years, however, only what enters and leaves the circuit counts, and what enters passes through the volcanoes, what leaves through the rocks.
 
 The quantity of carbon contained in the air and in the sea is equal to about four hundred thousand years of emissions of the volcanoes. Chapter 9 had drawn from this a reason for disquiet. A reservoir that is renewed in so short a time can be exhausted in as much.
 
@@ -57,9 +57,9 @@ show "temperature" T;
 show "carbon dioxide" P;
 ```
 
-Let the first two sliders be left in their places and the third be changed. Whatever the initial quantity, after five million years the temperature is fifteen degrees. If the activity of the volcanoes is doubled one obtains almost twenty degrees. A Sun that warmed by ten degrees more leaves five of them. The thermostat reduces the disturbances and does not cancel them.
+Leave the first two sliders where they are and change the third. Whatever the initial quantity, after five million years the temperature is fifteen degrees. If the activity of the volcanoes is doubled one obtains almost twenty degrees. A Sun that warmed by ten degrees more leaves five of them. The thermostat reduces the disturbances and does not cancel them.
 
-The reader has already met a residual deviation of this type, in the governor with balls of chapter 1. There a second element, a wheel that summed the deviations over time, eliminated it entirely. The Earth too possesses an element that sums, and it is the reservoir of carbon, which accumulates the difference between what enters and what leaves. The reason why a deviation remains is found in the fact that the rocks respond to two things together.
+The reader has already met a residual deviation of this type, in the flyball governor of chapter 1. There a second element, a wheel that summed the deviations over time, eliminated it entirely. The Earth too possesses an element that sums, and it is the reservoir of carbon, which accumulates the difference between what enters and what leaves. The reason why a deviation remains is found in the fact that the rocks respond to two things together.
 
 ```calcolo titolo="The deviation that the thermostat leaves"
 Let $p = \ln P$ be the logarithm of the carbon dioxide compared with the reference value. The temperature is $T = 15 + F + 4.33 \, p$, since three degrees for every doubling are $3/\ln 2 = 4.33$ degrees for every unit of $p$. At equilibrium the rocks consume what the volcanoes pour in. Taking the logarithm,
@@ -85,10 +85,10 @@ which is nil for $n = 0$ and is 0.487 for $n = 0.3$.
 
 ## A fainter Sun {#sole}
 
-A star like the Sun becomes brighter as it ages. Four thousand million years ago the Earth received a quarter less light. With the air of today much of the sea would have been frozen. The sediments of that age were laid down by liquid water, and the riddle bears the name of the paradox of the faint Sun.
+A star like the Sun becomes brighter as it ages. Four billion years ago the Earth received a quarter less light. With the air of today much of the sea would have been frozen. The sediments of that age were laid down by liquid water, and the puzzle is known as the paradox of the faint young Sun.
 
 ```figura nome=sole
-The temperature calculated for the last four thousand million years. The calculation takes account only of the light, of the carbon dioxide and of the rocks.
+The temperature calculated for the last four billion years. The calculation takes account only of the light, of the carbon dioxide and of the rocks.
 ```
 
 The thermostat of the rocks offers a solution. On a cold Earth the consumption slows down, the volcanoes go on with their work and the gas accumulates until the temperature rises again. As the Sun grows the gas decreases. It was one of the phenomena that Lovelock brought in support of Gaia, and in the calculation life does not appear. Other causes have certainly contributed. A gas like methane, produced by the first microbes, may have warmed the young Earth more than carbon dioxide did, and the question is open.
@@ -101,7 +101,7 @@ The captain asked the mechanic how much time was needed. In the greenhouse the s
 The temperature after a sudden doubling of the carbon dioxide, when nothing disturbs it any longer.
 ```
 
-A thermostat of this slowness can do nothing against what happens in a century. Man pours into the air today about a hundred times more carbon dioxide than the volcanoes, and the rocks will take hundreds of thousands of years to eliminate its last traces. The fact that the Earth regulates itself, in that sense, offers those who live on it the same consolation that a ship close to the rocks derives from the tides.
+A thermostat of this slowness can do nothing against what happens in a century. Humanity today pours into the air about a hundred times more carbon dioxide than the volcanoes do, and the rocks will take hundreds of thousands of years to eliminate its last traces. The fact that the Earth regulates itself, in that sense, offers those who live on it the same consolation that a ship close to the rocks derives from the tides.
 
 ```figura nome=rapidita
 The loops of the climate according to the time in which they act. Every mark on the axis is worth a hundred times the one before.
@@ -144,7 +144,7 @@ show "carbon dioxide" P;
 show "difference from a life ten times weaker" 7.03 * log(10 * B);
 ```
 
-In the formula the action of the living appears beside that of the volcanoes, inside the logarithm. It shifts the temperature and leaves the coefficient of the effect of the Sun untouched. The straight lines of the figure are parallel. In other words, life has changed the *value* that the thermostat maintains, and has not changed the *precision* with which it maintains it. Whoever compared a living Earth with an extinguished one would find the first much cooler, and would find it equally sensitive to disturbances. Of the two meanings that the word regulation tends to confuse, only one is present.
+In the formula the action of the living appears beside that of the volcanoes, inside the logarithm. It shifts the temperature and leaves the coefficient of the effect of the Sun untouched. The straight lines of the figure are parallel. Life has therefore changed the *value* that the thermostat maintains, and has not changed the *precision* with which it maintains it. Whoever compared a living Earth with an extinguished one would find the first much cooler, and would find it equally sensitive to disturbances. Of the two meanings that the word regulation tends to confuse, only one is present.
 
 The cooling was useful to some and harmful to others. When, about three hundred and eighty million years ago, the first forests appeared, their roots attacked the ground in depth. The carbon dioxide decreased, and in all probability this contributed to a long glacial age. The trees had gained potassium.
 
@@ -179,9 +179,9 @@ run 40;
 show "temperature" T;
 ```
 
-On the cold side the plants strengthen the thermostat. A warming favours them, they consume more rock and the correction is more energetic than the one that the rocks would carry out by themselves. On the warm side the effect is reversed, and a warming that harms them weakens the correction until it turns it into its contrary. With very active volcanoes the Earth may find itself in two states. In one it is green and has twenty-seven degrees. In the other it is almost bare and has forty-three. The figure of the bench marks with an empty circle the point that separates them.
+On the cold side the plants strengthen the thermostat. A warming favours them, they consume more rock and the correction is more energetic than the one that the rocks would carry out by themselves. On the warm side the effect is reversed, and a warming that harms them weakens the correction until it turns it into its contrary. With very active volcanoes the Earth may find itself in two states. In one it is green, at twenty-seven degrees. In the other it is almost bare, at forty-three. The figure of the bench marks with an empty circle the point that separates them.
 
-It is the third time that the book meets two stable states and a threshold between them, after the inflamed organism and the garden of the daisies. The next chapter will look for them in the climate of the Earth, where one of the two has already been visited.
+It is the third time that the book meets two stable states and a threshold between them, after the ship overrun by the card and the garden of the daisies. The next chapter will look for them in the climate of the Earth, where one of the two has already been visited.
 
 ## The clouds of the plankton {#nuvole}
 
@@ -234,7 +234,7 @@ show "atoms of nitrogen for each atom of phosphorus" R;
 show "microbes that take nitrogen from the air" x;
 ```
 
-To take nitrogen from the air costs much energy, and those who do so grow more slowly than the others. When dissolved nitrogen abounds these microbes lose the race. When it is scarce the ordinary plankton slows down, they prevail, and in dying they leave in the water what they have gathered. Let the reader multiply the destruction by ten. The proportion changes by a few tenths, and the microbes become ten times more numerous.
+To take nitrogen from the air costs much energy, and those who do so grow more slowly than the others. When dissolved nitrogen abounds these microbes lose the race. When it is scarce the ordinary plankton slows down, they prevail, and in dying they leave in the water what they have gathered. Multiply the destruction by ten. The proportion changes by a few tenths, and the microbes become ten times more numerous.
 
 It is the mechanism of the daisies. Two species live together only when they grow equally fast, and this fixes the proportion, at a little less than sixteen. The part that is missing is the cost. Chapter 10 had shown that a loop of this type requires a condition, that the common benefit be a by-product of the private benefit. Here the condition is satisfied. Whoever takes nitrogen from the air keeps it for himself as long as he lives, and competition rewards him precisely when the others are short of it.
 
@@ -250,13 +250,13 @@ It is the mechanism of the daisies. Two species live together only when they gro
 
 The third row answers the question with which the preceding chapter closed. A loop that nobody gains by closing can exist. The thermostat of the rocks proves it, and needs no advantage because it needs no living being. Where instead the loop passes through the behaviour of organisms, the one that stands the test is the one in which each acts for himself.
 
-The Earth thus appears regulated in part and in different ways. Some proportions of the sea are governed by life. The temperature is restrained, over extremely long times, by a chemical reaction that life has made faster without making it more precise. Over the times in which the history of living beings unfolds, which are much shorter, no recognized thermostat protects the climate. Whoever used a single word for the three cases would say something true of one, something doubtful of another and something false of the third.
+The Earth thus appears regulated in part and in different ways. Some proportions of the sea are governed by life. The temperature is restrained, over extremely long times, by a chemical reaction that life has made faster without making it more precise. Over the times in which the history of living beings unfolds, which are much shorter, no recognised thermostat protects the climate. Whoever used a single word for the three cases would say something true of one, something doubtful of another and something false of the third.
 
 ## The ice on the panes {#ghiaccio}
 
 On the twenty-eighth day the wind went round to the north. A cloud of ash, which had set out from some island, covered the sky, and the sun became a pale disc. In the third greenhouse the temperature began to fall. The mechanic calculated that the stones would slow down and that the stove, in a week, would bring the warmth back to its value. The forecast was correct.
 
-On the thirtieth day frost appeared on the panes of the greenhouse. It was a white strip, along the lower edge, and the little light that reached it was sent back towards the sea. The next day the strip was wider. The greenhouse was cooling because it was white, and was becoming whiter because it was cooling. The mechanic did his calculation again and realized that he had forgotten something. The stove needed a week, and the ice needed half of one.
+On the thirtieth day frost appeared on the panes of the greenhouse. It was a white strip, along the lower edge, and the little light that reached it was sent back towards the sea. The next day the strip was wider. The greenhouse was cooling because it was white, and was becoming whiter because it was cooling. The mechanic did his calculation again and realised that he had forgotten something. The stove needed a week, and the ice needed half of one.
 
 ## Exercises {#esercizi}
 

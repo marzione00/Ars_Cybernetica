@@ -1,6 +1,6 @@
 ---
 sottotitolo: Cronache dell’Anfitrite · La riga rimasta in bianco
-apertura: Il comandante aprì il ruolo di equipaggio alla riga del timoniere, intinse la penna e si accorse di non sapere che cosa scrivere. Durante la traversata aveva trovato molte cose che si governavano da sé, e nessuna era quella che cercava.
+apertura: Il comandante aprì il ruolo di equipaggio alla riga del timoniere, intinse la penna e si accorse di non sapere che cosa scrivere. Durante il viaggio aveva trovato molte cose che si governavano da sé, e nessuna era quella che cercava.
 copertina: ruolo
 ---
 
@@ -14,9 +14,9 @@ I dodici capitoli precedenti hanno esaminato regolatori di ogni genere, uno per 
 
 ## Tre nomi per una riga {#riga}
 
-Il comandante fece chiamare il meccanico, la dottoressa e lo scrivano, e mostrò loro la riga. Entro due giorni sarebbe comparsa la costa. A ogni arrivo il ruolo di equipaggio veniva consegnato al pilota del porto, e una riga vuota avrebbe richiesto una spiegazione.
+Il comandante fece chiamare il meccanico, la dottoressa e lo scrivano, e mostrò loro la riga. Entro due giorni sarebbe comparsa la costa, e con essa l’ultimo porto del viaggio. Negli scali precedenti la nave era rimasta in rada, e nessuno aveva fatto domande. Questa volta il ruolo di equipaggio sarebbe stato consegnato al pilota, e una riga vuota avrebbe richiesto una spiegazione.
 
-Il meccanico propose di scrivervi il nome del cantiere. La velocità era rimasta a sedici nodi perché qualcuno aveva calcolato il peso di due sfere, e chi ha progettato la macchina la governa anche da lontano. La dottoressa obiettò che nessun cantiere aveva previsto la scheda della terza serra. L’ufficio l’aveva scoperta perché possedeva cento rilevatori presi a caso, e perché quelli utili erano stati conservati. Propose di scrivere che la nave era governata dalle proprie prove. Lo scrivano ricordò le lampade. Nessuno le aveva progettate e nessuno le aveva provate, e si erano fermate la quarta notte.
+Il meccanico propose di scrivervi il nome del cantiere. La velocità era rimasta a sedici nodi perché qualcuno aveva calcolato il peso di due sfere, e chi ha progettato la macchina la governa anche da lontano. La dottoressa obiettò che nessun cantiere aveva previsto le schede dei porti. L’ufficio le scopriva perché possedeva quattrocento rilevatori presi a caso, e perché quelli utili venivano conservati. Propose di scrivere che la nave era governata dalle proprie prove. Lo scrivano ricordò le lampade. Nessuno le aveva progettate e nessuno le aveva provate, e in quattro giorni si erano fermate.
 
 Il comandante osservò che ciascuno aveva ragione su una parte della nave. Domandò come si potesse sapere, davanti a qualcosa che si governa da sé, a quale dei tre casi appartenesse.
 
@@ -75,7 +75,7 @@ Sono le tre origini di cui si discuteva a bordo. Il progetto spende conoscenza. 
 
 ## Le tre condizioni {#condizioni}
 
-La parola selezione viene usata con larghezza, e per il caso della biosfera la precisione è necessaria. Gerald Edelman aveva ricevuto nel 1972 il premio Nobel per la struttura degli anticorpi, e dedicò gli anni successivi a chiedersi che cosa avessero in comune la risposta immunitaria, l’evoluzione delle specie e, secondo la sua ipotesi, il cervello. Ne ricavò tre condizioni. Vi deve essere una fonte di varietà che non dipenda da ciò che si incontrerà. Vi deve essere un incontro ripetuto con un ambiente indipendente. Vi deve essere infine un modo di moltiplicare, di preferenza, le varianti che nell’incontro sono riuscite meglio.
+La parola selezione viene usata con larghezza, e per il caso della biosfera la precisione è necessaria. Gerald Edelman aveva ricevuto nel 1972 il premio Nobel per la struttura degli anticorpi, e dedicò gli anni successivi a chiedersi che cosa avessero in comune la risposta immunitaria, l’evoluzione delle specie e, secondo la sua ipotesi, il cervello. Ne ricavò le tre condizioni che il capitolo 4 ha già ricordato. Vi deve essere una fonte di varietà che non dipenda da ciò che si incontrerà. Vi deve essere un incontro ripetuto con un ambiente indipendente. Vi deve essere infine un modo di moltiplicare, di preferenza, le varianti che nell’incontro sono riuscite meglio.
 
 Si può togliere una condizione per volta e osservare che cosa resta.
 
@@ -126,7 +126,7 @@ Con le tre condizioni si può rileggere la storia che occupa la seconda parte de
 Dieci regolatori e le tre condizioni. Una casella gialla indica che la condizione è soddisfatta perché qualcuno se ne incarica.
 ```
 
-L’elenco delle firme è un progetto. Un analista studia il virus catturato, scrive il tratto che lo riconosce e lo distribuisce. La sola parte che avviene da sé è il confronto con i file. I rilevatori presi a caso possiedono varietà e incontro, e quando ne muore uno utile non resta traccia di lui. L’ufficio con memoria aggiunge le copie, e chiede a una persona di confermare che la scheda scoperta fosse davvero dannosa. I linfociti non chiedono nulla a nessuno. Quando i programmatori hanno dato ai propri sistemi il nome di immunitari, il nome descriveva un’intenzione, e a mano a mano che le caselle gialle diventano azzurre l’intenzione si realizza. Ciascun passaggio ha un prezzo. Il capitolo 7 ha mostrato che cosa può fare una difesa che moltiplica da sola le proprie risposte e sbaglia bersaglio.
+L’elenco delle firme è un progetto. Un analista studia il virus catturato, scrive il tratto che lo riconosce e lo distribuisce. La sola parte che avviene da sé è il confronto con i file. I rilevatori presi a caso possiedono varietà e incontro, e quando ne muore uno utile non resta traccia di lui. L’ufficio con memoria conserva il rilevatore riuscito e lo sottrae al ricambio. Non ne ricava discendenti, e chiede a una persona di confermare che la scheda scoperta fosse davvero dannosa. I linfociti si moltiplicano, e non chiedono nulla a nessuno. Quando i programmatori hanno dato ai propri sistemi il nome di immunitari, il nome descriveva un’intenzione, che la tavola permette di misurare casella per casella. Riempirle tutte avrebbe un prezzo. Il capitolo 7 ha mostrato che cosa può fare una difesa che moltiplica da sola le proprie risposte e sbaglia bersaglio.
 
 Il virus informatico occupa una riga simmetrica. Si moltiplica senza aiuto e incontra un ambiente che lo elimina o lo risparmia. Gli manca la varietà. Un programma ordinario al quale si cambi un’istruzione a caso quasi sempre smette di funzionare, e per quanto si sa nessun virus è diventato qualcosa di nuovo grazie ai propri errori di copia. Le varianti che si inseguono nel capitolo 8 sono state scritte da qualcuno. La corsa fra attacco e difesa è una coevoluzione nella quale, da entrambe le parti, una casella è occupata da una persona.
 
@@ -184,7 +184,7 @@ I valori del programma sono quelli della seconda popolazione. Cento pianeti per 
 
 ## Il pilota {#pilota}
 
-La costa comparve il quarantaduesimo giorno. Il pilota del porto salì a bordo da una barca, chiese il ruolo di equipaggio e domandò chi fosse al timone. Il comandante gli disse la verità. Il pilota rifletté e rispose che la cosa era insolita, e che fino a quel punto non gli sembrava preoccupante. Il mare aperto perdona. L’ingresso del porto era largo quaranta metri, fra due scogliere, e nessun congegno di bordo lo aveva mai incontrato. Fece agganciare due rimorchiatori.
+La costa comparve due giorni dopo l’apertura delle serre. Il pilota del porto salì a bordo da una barca, chiese il ruolo di equipaggio e domandò chi fosse al timone. Il comandante gli disse la verità. Il pilota rifletté e rispose che la cosa era insolita, e che fino a quel punto non gli sembrava preoccupante. Il mare aperto perdona. L’ingresso del porto era largo quaranta metri, fra due scogliere, e nessun congegno di bordo lo aveva mai incontrato. Fece agganciare due rimorchiatori.
 
 ```figura nome=pilota
 L’angolo della nave rispetto alla rotta, per tre modi di dare ordini ai rimorchiatori.
@@ -234,9 +234,9 @@ Questa circostanza ha una conseguenza che il lettore avrà già tratta. Gli esse
 
 La nave fu ormeggiata alle quattro del pomeriggio. I novecento passeggeri scesero senza sapere nulla delle schede, della brina e del timone, e alcuni si lamentarono delle verdure. Il pilota restituì il ruolo di equipaggio, e domandò se la riga dovesse restare com’era.
 
-Il comandante aveva preparato la risposta durante la notte. Scrisse due parole, che il pilota lesse ad alta voce con qualche esitazione, *sine gubernatore*. Nella colonna delle osservazioni aggiunse un rinvio ai registri, uno per la macchina, uno per le vasche, uno per le lampade, tre per l’ufficio e tre per le serre. Sotto annotò che gli ultimi due chilometri erano stati percorsi con un pilota.
+Il comandante aveva preparato la risposta durante la notte. Scrisse due parole, che il pilota lesse ad alta voce con qualche esitazione, *sine gubernatore*. Nella colonna delle osservazioni aggiunse un rinvio ai registri, uno per la macchina, uno per le vasche, uno per le lampade, quattro per gli uffici e tre per le serre. Sotto annotò che gli ultimi due chilometri erano stati percorsi con un pilota.
 
-Lo scrivano asciugò l’inchiostro e fece notare una cosa. Quarantadue giorni di registri dimostravano che la nave era arrivata. Nessuna delle navi che non erano arrivate aveva mai consegnato i propri.
+Lo scrivano asciugò l’inchiostro e fece notare una cosa. I registri di tutto il viaggio dimostravano che la nave era arrivata. Nessuna delle navi che non erano arrivate aveva mai consegnato i propri.
 
 Il comandante gli chiese di scrivere anche questo.
 

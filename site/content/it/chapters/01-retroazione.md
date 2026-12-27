@@ -175,7 +175,7 @@ show "vapore aggiunto dalla seconda ruota" w;
 show "scarto accumulato, in nodi per minuto" a;
 ```
 
-Con una rapidità di 5 la nave ritorna a sedici nodi in poco più di mezz’ora, e la seconda cifra mostra le 18,75 parti di vapore previste. L’ultima misura quanto la nave si è allontanata in tutto dalla velocità voluta. Con 15 la ritrova dopo avere oscillato a lungo. Con 25 le oscillazioni crescono, e verso la fine della seconda ora la velocità scende sotto gli otto nodi e supera i venticinque. La vista «Fasi» mostra la medesima vicenda come una spirale che si chiude o che si apre.
+Con una rapidità di 5 la nave ritorna a sedici nodi in poco più di mezz’ora, e la seconda cifra mostra le 18,75 parti di vapore previste. L’ultima misura quanto la nave si è allontanata in tutto dalla velocità voluta. Con 15 la ritrova dopo avere oscillato a lungo. Con 25 le oscillazioni crescono, e verso la fine della seconda ora la velocità oscilla fra meno di otto nodi e più di venticinque. La vista «Fasi» mostra la medesima vicenda come una spirale che si chiude o che si apre.
 
 Riducendo a zero la forza della prima ruota il limite diventa molto più basso. La seconda da sola tollera una rapidità di 4,4 appena. Le due hanno compiti diversi. La seconda annulla lo scarto e tende a far oscillare la nave, la prima lascia sussistere uno scarto e smorza le oscillazioni.
 

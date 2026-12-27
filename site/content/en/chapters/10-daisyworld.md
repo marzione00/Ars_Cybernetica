@@ -57,7 +57,7 @@ show "temperature of the white ones" W;
 show "temperature of the dark ones" B;
 ```
 
-With the ordinary light the greenhouse settles at about twenty-two degrees, five less than it would have without flowers. Let the reader move the slider. At 0.8 the dark ones prevail and the temperature is twenty-four and a half degrees, against the ten of a bare ground. At 1.2 the white ones prevail and the temperature is twenty degrees, against the forty-one of a bare ground. The star has become one and a half times brighter, and the greenhouse has cooled by four degrees.
+With the ordinary light the greenhouse settles at about twenty-two degrees, five less than it would have without flowers. The reader should move the slider. At 0.8 the dark ones prevail and the temperature is twenty-four and a half degrees, against the ten of a bare ground. At 1.2 the white ones prevail and the temperature is twenty degrees, against the forty-one of a bare ground. The star has become one and a half times brighter, and the greenhouse has cooled by four degrees.
 
 The last two rows contain the explanation, for whoever observes them while the slider is moving. The temperature of the greenhouse changes. That of the white patches always remains close to 17.5 degrees, that of the dark ones to 27.5.
 
@@ -101,7 +101,7 @@ What each variety does when the temperature moves away from the preferred one. �
 
 A greenhouse of dark flowers alone, under a weak star, is unstable. A cooling reduces them, the ground grows lighter and the cooling goes on. A greenhouse of white flowers alone is unstable under a strong star. The two varieties together restrain each other like the reins of a horse, each of which can only pull. When they live together the white ones are too cold and the dark ones too warm, which for both is the side of the arch on which their effect corrects.
 
-The comparison reveals a difference. The governor with balls leaves a residual deviation. When the load increases the speed settles a little below the one desired, and the deviation has the same sign as the disturbance. The daisies correct *more* than is necessary. To a greater light there corresponds a lower temperature. No designer would have chosen this behaviour, and nobody has chosen it. It is what happens when the quantity that is regulated is other than the temperature of the greenhouse. The flowers maintain their own.
+The comparison reveals a difference. The flyball governor leaves a residual deviation. When the load increases the speed settles a little below the one desired, and the deviation has the same sign as the disturbance. The daisies correct *more* than is necessary. To a greater light there corresponds a lower temperature. No designer would have chosen this behaviour, and nobody has chosen it. It is what happens when the quantity that is regulated is other than the temperature of the greenhouse. The flowers maintain their own.
 
 ## The star that fades {#deserto}
 
@@ -142,7 +142,7 @@ show "ground covered at the end" w + b;
 show "temperature at the end" T;
 ```
 
-If the two sliders are exchanged the star starts strong and grows weaker. The way back is different from the way out. The flowers that had disappeared at a light of about 1.55 reappear only when it has fallen to 1.2. The reader who remembers the figure of chapter 7 will recognize the same form. There they were two states of an organism, rest and inflammation, separated by two different thresholds. Here they are a garden and a desert.
+If the two sliders are exchanged the star starts strong and grows weaker. The way back is different from the way out. The flowers that had disappeared at a light of about 1.55 reappear only when it has fallen to 1.2. The reader who remembers the figure of chapter 7 will recognise the same form. There they were two states of the ship, free of the card or overrun by it, separated by two different thresholds. Here they are a garden and a desert.
 
 ```figura nome=deserto
 Out and back. Between the two thresholds the same star can shine on a greenhouse in flower or on an empty one.
@@ -150,9 +150,9 @@ Out and back. Between the two thresholds the same star can shine on a greenhouse
 
 From this there follows a warning about the use of the word regulation. The greenhouse maintains its own temperature within a few degrees, and whoever observed it in the central stretch might believe that it always will. Near the limit nothing announces the end, apart from a slight increase in the temperature. A regulated system hides the effort that sustains it, and its collapse appears sudden to whoever watches only the quantity that is regulated. Anyone who had counted the dark flowers would have noticed that there were none left.
 
-## The ventilator {#ventilatore}
+## The fan {#ventilatore}
 
-A ship’s boy proposed an improvement. In the greenhouse there were a ventilator and a cord to work it from the outside. The corner of the dark flowers was sultry, the white patches were cold, and it would have been enough to stir the air for all the plants to enjoy the same temperature, that is the average one, which was almost perfect. The mechanic took the cord out of his hand.
+A ship’s boy proposed an improvement. In the greenhouse there were a fan and a cord to work it from the outside. The corner of the dark flowers was sultry, the white patches were cold, and it would have been enough to stir the air for all the plants to enjoy the same temperature, that is the average one, which was almost perfect. The mechanic took the cord out of his hand.
 
 ```figura nome=vicino
 The temperature of the greenhouse in three worlds, which differ only in the effect of a flower on itself.
@@ -191,7 +191,7 @@ show "ground covered" w + b;
 
 A modest effect is sufficient. With five degrees instead of twenty the greenhouse is still regulated, and more exactly, although in a narrower range of light. With an effect of contrary sign the opposite happens. If a white flower warmed its own place while cooling the greenhouse, too much heat would favour the dark ones, which warm the greenhouse still further. The same competition, with the same selfish flowers, would push the planet to the edge of the tolerable and keep it there.
 
-The parable therefore answers the objection of the biologists, and the answer has a condition. It shows that a planetary regulation can arise among organisms that care only for themselves. It shows this when what benefits the individual also benefits the whole, and in the same direction. Tyrrell has insisted on this point. For the colour of a plant the condition is reasonable, since a shadow and a reflection remain in the place where they are formed. For a gas it is not. The carbon dioxide that a tree removes from the air is mixed in a few weeks with that of an entire hemisphere, and the tree breathes the same air as its competitors. In the atmosphere the ventilator is always on.
+The parable therefore answers the objection of the biologists, and the answer has a condition. It shows that a planetary regulation can arise among organisms that care only for themselves. It shows this when what benefits the individual also benefits the whole, and in the same direction. Tyrrell has insisted on this point. For the colour of a plant the condition is reasonable, since a shadow and a reflection remain in the place where they are formed. For a gas it is not. The carbon dioxide that a tree removes from the air is mixed in a few weeks with that of an entire hemisphere, and the tree breathes the same air as its competitors. In the atmosphere the fan is always on.
 
 ## To adapt or to regulate {#adattarsi}
 
@@ -245,12 +245,12 @@ A third objection concerns the opportunists. To produce a pigment costs somethin
 
 If $c = 0$ the grey ones have the temperature of the average patch. They live together with the white ones when the two temperatures are equally far from 22.5, and since the difference is now five degrees one has $T_w = 20$ and $T_g = 25$. The temperature of the greenhouse remains confined, within a still narrower range. With the light 1.2 the calculation gives 22.9 degrees.
 
-If $c$ is positive the white ones can live together with the grey ones only where these grow less well, that is where it is warmer. With $c = 0.1$ the greenhouse settles at 26.3 degrees, with $c = 0.2$ at 29.5. The regulation withstands the opportunists and becomes less exact, the less so the more it costs to contribute to it. The reason is once again that of the ventilator. The white flower receives a part of the benefit that the grey ones do not receive.
+If $c$ is positive the white ones can live together with the grey ones only where these grow less well, that is where it is warmer. With $c = 0.1$ the greenhouse settles at 26.3 degrees, with $c = 0.2$ at 29.5. The regulation withstands the opportunists and becomes less exact, the less so the more it costs to contribute to it. The reason is once again that of the fan. The white flower receives a part of the benefit that the grey ones do not receive.
 ```
 
 ## What an invented world teaches {#paragone}
 
-| Aspect | The governor with balls | The homeostat | The greenhouse of the daisies |
+| Aspect | The flyball governor | The homeostat | The greenhouse of the daisies |
 | --- | --- | --- | --- |
 | Where the reference value is found | In the position of the balls | In the limit of the selector | In the temperature that every flower prefers |
 | Who measures the deviation | The balls | The float | Nobody, every flower grows according to its own warmth |
@@ -302,7 +302,7 @@ What changes is the sign of the first passage. Below the preferred temperature a
 Below the preferred temperature an increase in temperature increases the covered ground, and this increases the temperature. The signs are both positive, and the loop aggravates every variation. Above the preferred temperature an increase reduces the covered ground, and this lowers the temperature. One sign is negative, and the loop corrects. Under a weak star the greenhouse may be deserted and cold, and remain so because it is too cold for anything to be born. It may also be in flower and warm, since the flowers maintain the heat that they need. Between the two states the loop that aggravates makes every intermediate condition unstable. The second state exists as long as the effect of the flowers is enough to keep the temperature on the side where the loop corrects.
 ```
 
-### Exercise: Turning on the ventilator {#accendere}
+### Exercise: Turning on the fan {#accendere}
 
 Change the program so that the air of the greenhouse is stirred, and so that every flower has the average temperature. The rest must remain unchanged.
 

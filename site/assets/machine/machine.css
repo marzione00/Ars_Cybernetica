@@ -37,6 +37,28 @@
   background: transparent;
   border: 0;
 }
+/* Firefox draws a white track on dark pages when the accent is light: its parts are drawn here. */
+@supports selector(::-moz-range-track) {
+  input[type='range'] {
+    appearance: none;
+    background: transparent;
+  }
+  ::-moz-range-track,
+  ::-moz-range-progress {
+    height: 5px;
+    background: var(--edge);
+  }
+  ::-moz-range-progress {
+    background: var(--accent);
+  }
+  ::-moz-range-thumb {
+    width: 15px;
+    height: 15px;
+    border: 0;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+}
 .chain {
   list-style: none;
   display: flex;
