@@ -1,6 +1,6 @@
 # Rapporto di collaudo
 
-Versione 0.18.0, 27 dicembre 2026, su Linux: Chromium con il comando `python3 tools/check.py --style --browser`, Firefox 162 con `python3 tests/browser/firefox.py`.
+Versione 0.18.1, 27 dicembre 2026, su Linux: Chromium con il comando `python3 tools/check.py --style --browser`, Firefox 162 con `python3 tests/browser/firefox.py`.
 
 | Prova | Esito |
 |---|---|
@@ -18,6 +18,8 @@ Versione 0.18.0, 27 dicembre 2026, su Linux: Chromium con il comando `python3 to
 | `attacks` | testi, collegamenti, programmi e cornici ostili, avvio nella finestra del sito dell’autore; 73 moduli dell’officina alterati uno alla volta e mai eseguiti |
 | `offline` | uso senza rete, copie alterate, passaggio di versione |
 | `firefox` | 48 pagine senza errori, 150 figure e 64 banchi in ciascuna lingua, officina ed esercizio, schermo stretto, uso senza rete |
+
+La 0.18.1 cambia una riga nel disegno delle nubi: le prove unitarie, `cohabitants`, `labs`, `play` e `offline` sono state ripetute, le altre sono quelle della 0.18.0.
 
 Il disegno in rilievo è stato provato soltanto su macchine senza scheda grafica, dove un programma la imita. La velocità su un computer e su un telefono veri resta da misurare.
 

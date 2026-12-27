@@ -30,6 +30,7 @@ out vec4 color;
 void main() {
   float body = fbm(spot * 1.6 + chance * 31.0 + time * 0.02);
   float solid = smoothstep(1.0, 0.1, length(spot) + (body - 0.45) * 1.1) * 0.38 * amount;
+  solid *= smoothstep(1.0, 0.65, length(spot));   // nothing reaches the border of the patch
   float side = clamp(0.5 + 0.5 * dot(normalize(vec3(spot, 0.4)), normalize(vec3(-sun.x, sun.y + 0.3, 0.2))), 0.0, 1.0);
   vec3 seen = (0.5 + 0.8 * body) * (skyColor * 1.5 + sunColor * side * 0.45);
   color = vec4(distant(seen, at), solid);

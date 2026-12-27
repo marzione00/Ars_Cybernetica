@@ -2,6 +2,10 @@
 
 Ogni voce chiama i capitoli con il numero che avevano allora. La 0.15.0 ne ha aggiunto uno prima delle definizioni di Gaia e la 0.16.0 uno alla fine della prima parte, e i successivi sono avanzati.
 
+## 0.18.1
+
+27 dicembre 2026. Le nubi di «Coabitanti» non mostrano più il bordo diritto del foglio sul quale sono disegnate.
+
 ## 0.18.0
 
 27 dicembre 2026. «Coabitanti» rifatto, la seconda unità a tutto schermo.
