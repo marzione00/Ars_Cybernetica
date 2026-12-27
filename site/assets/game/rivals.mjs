@@ -7,7 +7,8 @@ import { colonies, lives, total, vigour, warmth } from './rules.mjs';
 const MIDDLE = 20; // degrees
 const FUTURE = 3; // colonies that a full vigour is worth
 const LOOKED = 4; // places that are compared before choosing the ground to be changed
-export const CARES = { selfish: 0, prudent: 1 };
+/** How much each player minds the common temperature. A person passes from here only to restrain a species. */
+const CARES = { selfish: 0, prudent: 1, person: 0 };
 
 /** What a situation is worth for a species: its colonies at the end of the turn, how it will live then, and the climate. */
 function worth(match, species, care) {
@@ -54,9 +55,10 @@ function best(match, species, action, care) {
   }
   return found;
 }
-/** What a species decides: the action to be booked, or what an action is applied to. */
-export function choose(session, care = 0) {
+/** What a species that plays by itself decides: the action to be booked, or what an action is applied to. */
+export function choose(session) {
   const { kind, species, action } = session.now;
+  const care = CARES[session.players[species]];
   if (kind === 'act') return best(session.match, species, action, care).to;
   // It imagines having already done what it has booked.
   const before = session
@@ -68,4 +70,9 @@ export function choose(session, care = 0) {
     if (found.value > value || choice === null) [choice, value] = [one, found.value];
   }
   return choice;
+}
+/** Carries out what comes now, when no person is needed: a species decides, or the island breathes. */
+export function proceed(session) {
+  if (session.now.kind === 'breath') session.breathe();
+  else session.decide(choose(session));
 }

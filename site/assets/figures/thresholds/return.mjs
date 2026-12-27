@@ -34,7 +34,7 @@ export function figure() {
     ],
   );
   const steps = [
-    it`Se il Sole si indebolisce la Terra si raffredda poco alla volta. Con il ${percent(1 - FOLDS.warm[1], 0)} di luce in meno il ghiaccio oltrepassa la soglia, e in pochi decenni copre ogni cosa.`,
+    it`Se il Sole si indebolisce la Terra si raffredda poco alla volta. Con l’${percent(1 - FOLDS.warm[1], 0)} di luce in meno il ghiaccio oltrepassa la soglia, e in pochi decenni copre ogni cosa.`,
     it`Restituendo la luce perduta il ghiaccio rimane. Per scioglierlo occorrerebbe il ${percent(FOLDS.cold[1] - 1, 0)} di luce in più di oggi, che il Sole non raggiungerà prima di due miliardi di anni.`,
   ];
   const show = (k, t) => {

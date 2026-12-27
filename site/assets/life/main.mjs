@@ -2,11 +2,11 @@
 // one, the time of the board, the hand of the reader, the rule, who lives there, the challenges.
 import { $, button, el, still } from '../common/dom.mjs';
 import { it } from '../common/i18n.mjs';
-import { recall, remember } from '../common/memory.mjs';
 import { percent, whole } from '../common/numbers.mjs';
 import { slider } from '../machine/controls.mjs';
 import { drawer } from '../play/drawer.mjs';
 import { attend, fill, film, inSight, lay, menu } from '../play/page.mjs';
+import { drawings, preferred, shownIn, views } from '../play/scene.mjs';
 import { handle } from '../relief/camera.mjs';
 import { FORMS, centred, covered, shape, straight } from '../system/forms.mjs';
 import { LATTICES } from '../system/life.mjs';
@@ -25,7 +25,6 @@ import { Trail } from './trail.mjs';
 const PASSAGE = 170; // milliseconds in which a column rises
 const BLOW = 0.02;
 const FOLLOWED = 2e5; // places: on a wider board what is about to change is not marked
-const DRAWN = 'disegno';
 
 const state = {
   ...{ lattice: 'hexagon', size: 'small', share: 0.4, speed: 7, seed: 4 },
@@ -92,7 +91,7 @@ const animate = film(now => {
   const passage = Math.min(PASSAGE, lasts * 0.8);
   const progress = still() ? 1 : Math.min(1, Math.max(0, (performance.now() - state.last) / passage));
   const moves = view.draw(progress, still() ? 0 : now / 1000);
-  return inSight(scene) && (moves || state.playing || progress < 1 || (view.alive && !still()));
+  return inSight(scene) && (moves || state.playing || progress < 1 || (!view.flat && !still()));
 });
 function start() {
   if (!course.living) sow();
@@ -216,7 +215,7 @@ function press(place) {
 /** A line of stones drawn with one movement: where the reader has asked for it, and with the mouse on the flat view. */
 function stroke(event, first) {
   const free = !trail.task && !hand.points && !hand.picking;
-  if (first && !(free && (state.drawing || (!view.alive && event.pointerType === 'mouse')))) return false;
+  if (first && !(free && (state.drawing || (view.flat && event.pointerType === 'mouse')))) return false;
   const { board } = course;
   const place = view.under(event);
   if (place === null) return true;
@@ -254,7 +253,7 @@ function key(event) {
 
 // ---- The view
 /** The canvas and its hands; in relief where the browser can, or where the reader asks for it. */
-function look(wanted, forced = false) {
+function look(kind, forced = false) {
   const canvas = el('canvas', {
     class: 'board',
     tabindex: '0',
@@ -264,9 +263,10 @@ function look(wanted, forced = false) {
   scene.querySelector('.board')?.remove();
   scene.prepend(canvas);
   try {
-    view = wanted === 'flat' ? new Tiles(canvas) : new Relief(canvas, forced);
+    view = kind === 'flat' ? new Tiles(canvas) : new Relief(canvas, forced);
   } catch {
-    return look('flat');
+    look('flat');
+    return;
   }
   handle(canvas, view.camera, { tap: event => press(view.under(event)), stroke, hover, changed: animate });
   canvas.addEventListener('keydown', key);
@@ -274,14 +274,8 @@ function look(wanted, forced = false) {
     state.cursor = view.cursor = null;
     animate();
   });
-  scene.classList.toggle('flat', !view.alive);
-  return view.alive ? 'relief' : 'flat';
-}
-/** The reader prefers one of the two views. */
-function prefer(kind) {
-  remember(DRAWN, kind);
-  drawing.querySelector('select').value = look(kind, true);
-  renew();
+  scene.classList.toggle('flat', Boolean(view.flat));
+  shownIn(drawing, view);
 }
 const near = button(it`Da vicino`, () => approach(!view.near));
 function approach(close, at = null) {
@@ -289,15 +283,6 @@ function approach(close, at = null) {
   near.textContent = close ? it`Isola intera` : it`Da vicino`;
   animate();
 }
-const zoom = (label, sign, by) =>
-  button(
-    sign,
-    () => {
-      view.camera.approach(by);
-      animate();
-    },
-    { 'aria-label': label, class: 'zoom' },
-  );
 
 // ---- The challenges
 const trail = new Trail({
@@ -375,15 +360,10 @@ const sizes = choice(it`Isola`, 'size', [
   ['medium', it`media`],
   ['large', it`grande`],
 ]);
-const drawing = menu(
-  it`Disegno`,
-  [
-    ['relief', it`in rilievo`],
-    ['flat', it`piano`],
-  ],
-  prefer,
-  'relief',
-);
+const drawing = drawings(kind => {
+  look(kind, true);
+  renew();
+});
 const flag = (label, name, changed) => {
   const one = button(
     label,
@@ -427,13 +407,10 @@ const tools = drawer(scene, PANELS);
 scene.querySelector('.titles').append(ruleText, count);
 lay(
   'life-parts',
-  el(
-    'div',
-    { class: 'views', role: 'group', 'aria-label': it`Vista` },
-    near,
-    zoom(it`Avvicina`, '+', 0.8),
-    zoom(it`Allontana`, '−', 1.25),
-  ),
+  views(near, by => {
+    view.camera.approach(by);
+    animate();
+  }),
   tools.node,
   el(
     'div',
@@ -455,8 +432,8 @@ lay(
   ),
 );
 fill(scene);
-const wanted = recall(DRAWN);
-drawing.querySelector('select').value = look(wanted === 'flat' ? 'flat' : 'relief', wanted === 'relief');
+const { kind, forced } = preferred();
+look(kind, forced);
 tools.open('forms');
 scene.classList.add('closed');
 if (!arrived()) renew();
@@ -465,7 +442,7 @@ attend({
     view.dress();
     animate();
   },
-  room: () => (view.alive ? 0 : scene.clientWidth),
+  room: () => (view.flat ? scene.clientWidth : 0),
   renew,
 });
 for (const event of ['resize', 'scroll']) addEventListener(event, animate, { passive: true });

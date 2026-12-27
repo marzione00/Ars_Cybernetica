@@ -28,14 +28,6 @@
 .titles .rule-text {
   color: var(--soft);
 }
-.titles .numbers {
-  margin-top: 0;
-  color: var(--accent-2);
-  font-size: clamp(0.8rem, 3.4vw, 0.92rem);
-}
-:root[data-theme='chiaro'] .titles .numbers {
-  color: var(--accent);
-}
 .scene.drawing .board {
   cursor: crosshair;
 }
@@ -70,9 +62,6 @@
 /* The hand of the reader. */
 .about {
   min-height: 3em;
-  font-size: 0.92rem;
-  line-height: 1.45;
-  color: var(--soft);
 }
 .hand > button {
   width: 100%;
@@ -110,13 +99,7 @@
 
 /* The pavement and its rule. */
 .choices {
-  display: grid;
-  gap: 8px;
   margin-bottom: 14px;
-}
-.choices .menu {
-  display: grid;
-  grid-template-columns: 1fr 1.4fr;
 }
 .rule {
   display: grid;
@@ -145,27 +128,11 @@
   color: var(--second);
   font-weight: 600;
 }
-.drawer table {
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 0.95rem;
-}
 .drawer caption {
   padding-bottom: 6px;
   text-align: left;
   font: 600 1.05rem var(--title);
   color: var(--bright);
-}
-.drawer :is(th, td) {
-  padding: 6px 0;
-  border-bottom: 1px solid var(--line);
-  text-align: left;
-}
-.drawer :is(td, thead th:not(:first-child)) {
-  text-align: right;
-}
-.drawer tbody th {
-  font-weight: 400;
 }
 
 /* The challenges. */

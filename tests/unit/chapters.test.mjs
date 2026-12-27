@@ -91,8 +91,8 @@ for (const file of FILES) {
   test(`${file}: le figure esistono e le formule si leggono`, () => {
     for (const chapter of [here, there]) {
       for (const { name, text } of blocksOf(chapter, 'figure')) {
-        assert.ok(NAMES.includes(name), name);
-        assert.ok(text.length > 40, name);
+        assert.ok(NAMES.includes(name), `${name}: manca in figures/index.mjs`);
+        assert.ok(text.length > 40, `${name}: la didascalia è troppo breve`);
       }
       assert.ok(NAMES.includes(chapter.copertina));
     }
@@ -132,6 +132,28 @@ test('ogni figura è disegnata in ciascuno dei suoi momenti', async () => {
         show(k, t);
         assert.doesNotMatch(scene.node.toString(), /NaN|undefined|Infinity/, `${name} ${k}`);
       }
+  }
+});
+test('nelle didascalie i numeri calcolati sono scritti come nel testo', async () => {
+  const { prepare } = await import('../../tools/dom.mjs');
+  prepare('it');
+  const elided = '(8|8\\d|11|1)(,\\d+)?%'; // l’8%, l’11%, l’82,7%
+  for (const name of NAMES) {
+    const { steps = [] } = await drawn(name);
+    for (const told of steps) {
+      assert.doesNotMatch(told, /(^|[\s(])-\d/, `${name}: il segno meno si scrive «−»`);
+      assert.doesNotMatch(
+        told,
+        new RegExp(`\\b(il|del|al|nel|dal|sul) ${elided}`),
+        `${name}: manca l’elisione`,
+      );
+      assert.doesNotMatch(told, new RegExp(`l’(?!${elided})\\d`), `${name}: l’elisione è di troppo`);
+      assert.doesNotMatch(
+        told,
+        /(?<![\d.,])(?![01]+\b|1[5-9]|20)\d{4}(?![\d,])/,
+        `${name}: le migliaia vogliono il punto`,
+      );
+    }
   }
 });
 

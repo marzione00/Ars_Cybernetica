@@ -48,14 +48,6 @@
   stroke-width: 2.4;
   stroke-linecap: round;
 }
-.titles .numbers {
-  margin-top: 4px;
-  color: var(--accent-2);
-  font-size: clamp(0.82rem, 3.4vw, 0.95rem);
-}
-:root[data-theme='chiaro'] .titles .numbers {
-  color: var(--accent);
-}
 .place-card {
   width: max-content;
   max-width: 300px;
@@ -137,12 +129,6 @@
 .dock > :is(.choices-of-turn, .track) {
   grid-column: 1 / -1;
 }
-.dock:has(.track) .said {
-  width: fit-content;
-  padding: 7px 12px;
-  background: var(--glass);
-  text-shadow: none;
-}
 
 /* The panels. */
 .drawer h2 {
@@ -151,19 +137,6 @@
 }
 .drawer h2:first-child {
   margin-top: 0;
-}
-.drawer .about {
-  font-size: 0.92rem;
-  line-height: 1.45;
-  color: var(--soft);
-}
-.drawer .choices {
-  display: grid;
-  gap: 6px;
-}
-.drawer .menu {
-  display: grid;
-  grid-template-columns: 1fr 1.4fr;
 }
 .toggle {
   display: flex;
@@ -177,21 +150,7 @@
   accent-color: var(--accent);
 }
 .drawer table {
-  width: 100%;
   margin-top: 8px;
-  border-collapse: collapse;
-  font-size: 0.95rem;
-}
-.drawer :is(th, td) {
-  padding: 6px 0;
-  border-bottom: 1px solid var(--line);
-  text-align: left;
-}
-.drawer :is(td, thead th:not(:first-child)) {
-  text-align: right;
-}
-.drawer tbody th {
-  font-weight: 400;
 }
 .species {
   margin: 10px 0 0;

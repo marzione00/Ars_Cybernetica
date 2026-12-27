@@ -189,7 +189,7 @@ show "parassita, in percento" 100 * p;
 
 Con l’aiuto restano tutti e tre, sebbene da soli abbiano rapidità diverse. Portandolo a zero ne rimane uno.
 
-Questo libro ha già incontrato un iperciclo, senza chiamarlo così. Un virus dei batteri il cui messaggio è scritto in RNA fa costruire alla cellula invasa una macchina che copia quell’RNA e nessun altro. Il messaggio procura la macchina, la macchina moltiplica il messaggio. Nel 1991 Eigen e tre colleghi descrissero in questi termini l’intero corso dell’infezione.
+Un iperciclo semplicissimo si trova in natura, nei virus dei batteri il cui messaggio è scritto in RNA. Un virus di questo genere fa costruire alla cellula invasa una macchina che copia quell’RNA e nessun altro. Il messaggio procura la macchina, la macchina moltiplica il messaggio. Nel 1991 Eigen e tre colleghi descrissero in questi termini l’intero corso dell’infezione.
 
 La debolezza dell’anello fu indicata da John Maynard Smith nel 1979. Chi aiuta il seguente non ne ricava alcun vantaggio. Un messaggio che riceva un aiuto maggiore e non ne dia ad alcuno si moltiplica a spese degli altri. Nel banco basta portare a 1,5 l’aiuto al parassita. Il terzo messaggio scompare, il secondo e il primo si riducono a pochi centesimi, e la ricetta divisa fra loro è perduta.
 
@@ -229,7 +229,7 @@ Se una parte del corpo discende da batteri, come mai le difese non la attaccano?
 Che cosa accade quando i mitocondri escono dalla cellula che li ospitava.
 ```
 
-Nel 2010 Qin Zhang, Carl Hauser e i loro colleghi cercavano la ragione di un fatto noto ai chirurghi. Chi subisce una ferita grave può ammalarsi come se avesse un’infezione diffusa, senza che nel sangue si trovino batteri. Scoprirono che le cellule rotte vi riversano frammenti di mitocondri, e che le sentinelle li riconoscono con gli stessi strumenti che usano per i batteri. L’articolo li chiama *enemies within*, nemici interni. La selezione clonale del capitolo 5 aveva insegnato alle difese a tollerare ciò che incontrano di continuo. Ciò che non incontrano mai resta estraneo, anche se è in casa da prima che esistessero gli animali.
+Nel 2010 Qin Zhang, Carl Hauser e i loro colleghi cercavano la ragione di un fatto noto ai chirurghi. Chi subisce una ferita grave può ammalarsi come se avesse un’infezione diffusa, senza che nel sangue si trovino batteri. Scoprirono che le cellule rotte vi riversano frammenti di mitocondri, e che le sentinelle li riconoscono con gli stessi strumenti che usano per i batteri. L’articolo li chiama *enemies within*, nemici interni. La selezione negativa del capitolo 5 aveva insegnato alle difese a tollerare ciò che incontrano di continuo. Ciò che non incontrano mai resta estraneo, anche se è in casa da prima che esistessero gli animali.
 
 Vi sono poi gli inquilini che non sono mai diventati parte di noi. Si è ripetuto a lungo che i batteri del corpo siano dieci volte più numerosi delle cellule umane. Ron Sender, Shai Fuchs e Ron Milo rifecero il conto nel 2016, e trovarono circa trentottomila miliardi di batteri contro trentamila miliardi di cellule umane. I due numeri sono dello stesso ordine. Il sistema immunitario passa gran parte del proprio tempo a decidere quali lasciare in pace.
 

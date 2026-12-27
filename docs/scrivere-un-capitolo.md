@@ -7,7 +7,7 @@ Registro, impianto e convenzioni sono nella [guida di stile](stile.md). Qui si t
 ```
 ---
 sottotitolo: Cronache di Themis · Il Timo
-apertura: Quando la pompa della terza serra cominciò a versare acqua nelle ore sbagliate, …
+apertura: Quando la pompa di Bryum, la terza serra, cominciò a versare acqua nelle ore sbagliate, …
 copertina: porto
 ---
 ```

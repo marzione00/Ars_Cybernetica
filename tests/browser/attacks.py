@@ -95,7 +95,7 @@ def programs(context, base):
     # Before the person presses the button nothing has been calculated.
     expect(page.locator('.machine .status')).to_have_text('Il programma non è ancora stato eseguito.')
     expect(page.locator('#told')).to_have_text(
-        'Questo programma proviene da un collegamento. Leggilo, poi premi Esegui.'
+        'Questo programma proviene da un collegamento. Conviene leggerlo prima di premere Esegui.'
     )
     assert not page.locator('.machine .results, .machine .view > *').count()
     page.click('#run')

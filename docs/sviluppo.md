@@ -21,7 +21,8 @@ Le ultime due righe servono per le prove nel browser e per controllare il codice
 | `npm run format` | mette in ordine JavaScript, CSS e Python |
 | `npm run refresh` | riscrive ciò che si ricava da altro: traduzioni in ordine, pagine, impronte |
 | `npm run check` | controlla forma, regole, prove unitarie e impronte: è ciò che fa GitHub a ogni proposta |
-| `npm test` | soltanto prove unitarie e impronte |
+| `npm test` | soltanto prove unitarie e impronte, qualche minuto |
+| `node --test tests/unit/life.test.mjs` | una sola prova, mentre si lavora |
 | `python3 tools/check.py --browser` | anche le prove in Chromium |
 | `python3 tools/check.py --browser book offline` | soltanto le prove indicate |
 | `python3 tests/browser/firefox.py` | le prove in Firefox, con `pip install selenium` e geckodriver; `FIREFOX` e `GECKODRIVER` indicano gli eseguibili |
@@ -32,7 +33,7 @@ Le ultime due righe servono per le prove nel browser e per controllare il codice
 
 **Una frase di un capitolo.** Si corregge nei due manoscritti, poi `npm run refresh`: [Scrivere un capitolo](scrivere-un-capitolo.md).
 
-**Una frase del codice.** Si scrive in italiano, segnata con `` it`…` ``; `${…}` indica un valore. In `texts-en.mjs` la chiave è il testo italiano, con `{0}`, `{1}` al posto dei valori.
+**Una frase del codice.** Si scrive in italiano, segnata con `` it`…` ``; `${…}` indica un valore. La traduzione si aggiunge in `common/texts-en.mjs`, in un punto qualunque: la chiave è il testo italiano, con `{0}`, `{1}` al posto dei valori. `npm run refresh` si ferma e le elenca finché ne manca una, poi le mette in ordine.
 
 **Una pagina.** I modelli sono in `tools/book/`. Le pagine non contengono script né stili nel testo: la politica di sicurezza li rifiuta.
 
@@ -40,13 +41,15 @@ Le ultime due righe servono per le prove nel browser e per controllare il codice
 
 **Una vista.** Un file in `machine/` con una funzione che riceve il passo e la macchina e restituisce `{ node, update }`: `update(quota)` disegna il movimento, da 0 a 1. Va collegata in `VIEWS` di `machine/machine.mjs`.
 
-**Una figura.** Un file nella cartella del suo capitolo, in `figures/`, che esporta `figure()` e restituisce `{ scene, steps, show }`. `Scene` disegna in isometria, `Sheet` in piano. `show(k, t)` dispone la scena nel momento `k` mentre `t` va da 0 a 1 e dipende soltanto dai suoi argomenti. Una riga in `figures/index.mjs` le dà il nome. Una figura senza momenti restituisce soltanto `scene`.
+**Una figura.** Un file nella cartella del suo capitolo, in `figures/`, che esporta `figure()` e restituisce `{ scene, steps, show }`; `steps` è un elenco di frasi, una per momento. `Scene` disegna in isometria, `Sheet` in piano. `show(k, t)` dispone la scena nel momento `k` mentre `t` va da 0 a 1 e dipende soltanto dai suoi argomenti. Una riga in `figures/index.mjs` le dà il nome con cui la chiamano i manoscritti. Una figura senza momenti restituisce soltanto `scene`: `figures/immunity/cost.mjs` è un buon modello.
 
 **Un capitolo.** Una voce in `book/chapters.mjs` e i due manoscritti. Pagine, menu, officina, impronte e prove lo trovano da soli; i numeri citati nella prosa vanno raccolti in una prova del capitolo, come `tests/unit/chapter-06.test.mjs`.
 
-**Un laboratorio.** Una voce in `LABS` di `tools/book/frame.mjs`, la pagina in `tools/book/labs.mjs`, o con `scenePage()` di `unit.mjs` se riempie la finestra, una cartella di `site/assets/` con `main.mjs` e un foglio di stile che portano il nome del laboratorio. Ciò che serve anche agli altri sta in `play/`.
+**Un laboratorio.** Una voce in `LABS` di `tools/book/frame.mjs`, la pagina in `tools/book/labs.mjs`, o con `scenePage()` di `unit.mjs` se riempie la finestra, una cartella di `site/assets/` con `main.mjs` e un foglio di stile che portano il nome del laboratorio. La cartella va aggiunta all’ordine di `tests/unit/modules.test.mjs` e alla tabella di [Struttura](struttura.md), le due pagine all’elenco `PAIRS` di `tests/unit/pages.test.mjs`. Ciò che serve anche agli altri laboratori sta in `play/`.
 
-**Una scena in rilievo.** Un’isola è un elenco di altezze, colori e luci, un posto dopo l’altro, che `lay()` di `relief/stage.mjs` passa alla scheda grafica; `show()` le passa ciò che cambia. Dove il browser imita la scheda con un programma, il disegno in rilievo si apre soltanto a richiesta, e la pagina ne ha sempre uno piano. `tools/atlas.mjs` ricalcola l’atlante delle regole in un quarto d’ora, `tools/periods.c` cerca figure per il museo.
+**Una scena in rilievo.** Un’isola è un elenco di altezze, colori e luci, un posto dopo l’altro, che `lay()` di `relief/stage.mjs` passa alla scheda grafica; `show()` le passa ciò che cambia. Dove il browser imita la scheda con un programma, il disegno in rilievo si apre soltanto a richiesta, e la pagina ne ha sempre uno piano. Le due pagine che ne hanno una condividono `play/scene.mjs` e `play/scene.css`.
+
+**L’atlante e il museo.** `node tools/atlas.mjs` ricalcola le 8.192 regole in un quarto d’ora. `tools/periods.c` cerca figure per il museo, e `tools/periods.mjs` controlla quelle trovate e le scrive in `life/periods.mjs`: i comandi sono in testa ai due file.
 
 ## Convenzioni
 
@@ -73,12 +76,11 @@ Le ultime due righe servono per le prove nel browser e per controllare il codice
 | `unit/notes` | un commento per ogni istruzione |
 | `unit/i18n`, `unit/pages`, `unit/modules` | traduzioni, politica delle pagine, collegamenti, classi degli stili, dipendenze |
 | `unit/portal` | le pagine che possono mostrare l’officina in una finestra |
-| `browser/book` | i capitoli e l’officina usati come fa chi legge, anche sul telefono e senza JavaScript |
+| `browser/book` | la pagina di ingresso, i capitoli e l’officina usati come fa chi legge, anche sul telefono e senza JavaScript |
 | `browser/figures` | ogni figura percorsa per intero nelle due lingue, dentro la propria cornice |
 | `browser/cohabitants` | «Coabitanti»: la partita guidata con la tastiera, partite intere con una e con quattro persone, quella ripresa, le copie guaste, il disegno in rilievo |
-| `browser/play` | l’isola della pagina di ingresso e il pianeta da costruire |
-| `browser/ludus` | Ludus Vitae: sassi e figure con la tastiera e con il mouse, il tempo nei due sensi, l’indirizzo da condividere, le dodici sfide risolte, l’atlante, il museo, il disegno in rilievo |
-| `browser/labs` | le lampade di Kauffman, con la tastiera, il mouse e il dito |
+| `browser/ludus` | Ludus Vitae: sassi e figure con la tastiera e con il mouse, il tempo nei due sensi, l’indirizzo da condividere, le dodici sfide risolte, l’atlante, il museo, il disegno in rilievo, il dito |
+| `browser/labs` | le lampade di Kauffman, con la tastiera, il mouse e il dito; il pianeta da costruire e le sue storie |
 | `browser/english` | nessuna parola italiana nelle pagine inglesi |
 | `browser/accessibility` | regole di axe-core nei due temi e a due larghezze, uso con la tastiera |
 | `browser/attacks` | testi e programmi ostili, cornici, ogni modulo dell’officina modificato |

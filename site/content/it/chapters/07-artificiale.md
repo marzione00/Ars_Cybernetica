@@ -24,7 +24,7 @@ La risposta dello scrivano Cyperus a Ilex fu la più naturale. Bastava riaprire 
 
 La dottoressa Silene ne riconobbe il vantaggio e fece due obiezioni. Una riga dell’elenco riconosce una sola scheda. Il rilevatore che aveva scoperto la prima ne riconosceva invece molte altre, tutte quelle che avevano in comune con esso otto posizioni contigue, e fra queste buona parte delle versioni che se ne potevano ottenere cambiando qualche foro. Era preferibile conservare il rilevatore. La seconda obiezione riguardava il luogo. Dopo l’incidente delle duecentottantaquattro copie si sapeva che le schede passavano da una macchina all’altra senza attraversare l’ufficio, e un unico ufficio non poteva vederle.
 
-Si decise perciò di dividerlo in quattro, uno per ciascuna terrazza e uno nella sala della macchina. Ognuno ebbe cento posti. Ogni mattina gli apprendisti facevano passare davanti ai cento rilevatori le copie che avrebbero consegnato in giornata nella loro parte dell’isola, e se una veniva riconosciuta l’allarme, percorrendo i fogli delle consegne, valeva anche per le altre tre. Restava da stabilire chi occupasse i cento posti, e per quanto tempo.
+Si decise perciò di dividerlo in quattro, uno per ciascuna terrazza e uno nella sala della macchina. Ognuno ebbe cento posti e la soglia di otto posizioni, alla quale tornò anche la seconda terrazza. Ogni mattina gli apprendisti facevano passare davanti ai cento rilevatori le copie che avrebbero consegnato in giornata nella loro parte dell’isola, e se una veniva riconosciuta l’allarme, percorrendo i fogli delle consegne, valeva anche per le altre tre. Restava da stabilire chi occupasse i cento posti, e per quanto tempo.
 
 ## Cinquanta calcolatori {#lisys}
 

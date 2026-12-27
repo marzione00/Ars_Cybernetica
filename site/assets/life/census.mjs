@@ -3,6 +3,7 @@ import { FORMS, mirrored, placed, put, straight, turned } from '../system/forms.
 import { Board } from '../system/life.mjs';
 
 const SIDE = 40; // of the board on which a form is followed for a whole period
+const LARGEST = 60; // living places: a larger group is not looked up among the forms
 
 /** Every turn and every reflection of a point: eight on squares, twelve on hexagons. */
 function looksOf(lattice, point) {
@@ -32,10 +33,11 @@ const known = new Map();
 function looks(lattice) {
   if (known.has(lattice)) return known.get(lattice);
   const list = new Map();
-  for (const [name, { period }] of Object.entries(FORMS[lattice])) {
-    if (!period || placed(lattice, name).length > 60 || name === 'gun') continue;
+  for (const [name, { period, late = 0 }] of Object.entries(FORMS[lattice])) {
+    // The gun does not stay: what it emits would fill the board.
+    if (!period || placed(lattice, name).length > LARGEST || name === 'gun') continue;
     const board = put(new Board(lattice, SIDE), name);
-    if (name === 'decathlon') for (let i = 0; i < 9; i++) board.step();
+    for (let i = 0; i < late; i++) board.step();
     for (let i = 0; i < period; i++) {
       list.set(sign(lattice, livingOf(board)), name);
       board.step();
@@ -78,7 +80,7 @@ export function census(board) {
   const list = looks(lattice);
   const count = new Map();
   const nameOf = group =>
-    group.length > 60 ? null : (list.get(sign(lattice, together(board, group))) ?? null);
+    group.length > LARGEST ? null : (list.get(sign(lattice, together(board, group))) ?? null);
   const add = name => count.set(name, (count.get(name) ?? 0) + 1);
   const alive = [...board.cells.keys()].filter(i => board.cells[i]);
   for (const group of groups(board, alive, true)) {

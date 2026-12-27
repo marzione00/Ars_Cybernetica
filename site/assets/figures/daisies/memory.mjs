@@ -1,10 +1,10 @@
 // The same planet with a star that brightens and with one that fades: between two lights it depends on the past.
 import { it } from '../../common/i18n.mjs';
-import { number, whole } from '../../common/numbers.mjs';
-import { along, plot } from '../engine/plot.mjs';
+import { number } from '../../common/numbers.mjs';
+import { along } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { bare, sweep } from './model.mjs';
-import { LIGHTS } from './star.mjs';
+import { LIGHTS, axes } from './star.mjs';
 
 const DEAD = 0.05; // of the ground
 const covered = ({ state }) => state[0] + state[1] > DEAD;
@@ -17,14 +17,7 @@ export function figure() {
   const scene = new Sheet(
     it`La temperatura del pianeta con i fiori, mentre la stella si accende e mentre si spegne: i fiori scomparsi a una luce di un virgola sei ritornano soltanto quando essa è scesa a un virgola due`,
   );
-  const at = plot(
-    scene,
-    { x: [0.6, 1.7, it`luce della stella`], y: [-10, 70, it`temperatura del pianeta, in gradi`] },
-    {
-      x: [0.6, 0.8, 1, 1.2, 1.4, 1.6].map(v => [v, number(v, 1)]),
-      y: [-10, 0, 20, 40, 60].map(v => [v, whole(v)]),
-    },
-  );
+  const at = axes(scene);
   scene.wire(along(0.6, 1.7, bare).map(at), 'track dashed');
   const draw = (list, hue) =>
     scene.wire(

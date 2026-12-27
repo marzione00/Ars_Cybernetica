@@ -24,7 +24,7 @@ The clerk Cyperus’s answer to Ilex was the most natural one. It was enough to 
 
 The doctor Silene acknowledged the advantage and raised two objections. A line of the list recognises a single card. The detector that had discovered the first one recognised many others, all those that had eight contiguous positions in common with it, and among them a good part of the versions that could be obtained by changing a few holes. It was better to keep the detector. The second objection concerned the place. After the incident of the two hundred and eighty-four copies it was known that cards passed from one machine to another without going through the office, and a single office could not see them.
 
-It was therefore decided to divide it into four, one for each terrace and one in the engine room. Each had a hundred places. Every morning the apprentices passed in front of the hundred detectors the copies that they were going to deliver that day in their part of the island, and if one was recognised the alarm, following the delivery sheets, held for the other three as well. It remained to be settled who was to occupy the hundred places, and for how long.
+It was therefore decided to divide it into four, one for each terrace and one in the engine room. Each had a hundred places and the threshold of eight positions, to which the second terrace returned as well. Every morning the apprentices passed in front of the hundred detectors the copies that they were going to deliver that day in their part of the island, and if one was recognised the alarm, following the delivery sheets, held for the other three as well. It remained to be settled who was to occupy the hundred places, and for how long.
 
 ## Fifty computers {#lisys}
 

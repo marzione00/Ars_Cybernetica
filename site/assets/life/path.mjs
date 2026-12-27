@@ -15,7 +15,7 @@ const TOWARDS = [
 /**
  * lattice; stones: how many the reader may lay one by one; hand: the form that can be laid instead, and once; given: what
  * is already there, { form or points, at, turns }; goal: what must happen; lit: the places that a figure must reach;
- * solved: an answer, for the tests and for whoever gives up, { stones } or { at, turns }.
+ * solved: an answer, with which the tests check that the challenge can be won, { stones } or { at, turns }.
  * Places are told in the coordinates that turn, from the middle of the pavement.
  */
 export const PATH = [
@@ -28,6 +28,27 @@ export const PATH = [
     stones: 6,
     goal: { cycle: 3 },
     solved: { stones: '1,0 0,1 -1,1 -1,0 0,-1 1,-1' },
+  },
+  {
+    id: 'twelve',
+    lattice: 'hexagon',
+    stones: 5,
+    goal: { cycle: 12 },
+    solved: { stones: '0,1 0,3 1,0 2,-2 3,-1' },
+  },
+  {
+    id: 'long',
+    lattice: 'hexagon',
+    stones: 4,
+    goal: { lasts: 17 },
+    solved: { stones: '-3,0 -3,1 -1,2 0,1' },
+  },
+  {
+    id: 'five',
+    lattice: 'square',
+    stones: 5,
+    goal: { lasts: 200 },
+    solved: { stones: '1,0 2,0 0,1 1,1 1,2' },
   },
   {
     id: 'missing',
@@ -69,27 +90,6 @@ export const PATH = [
     lit: TOWARDS,
     goal: { gate: true },
     solved: { at: [0, -12], turns: 1 },
-  },
-  {
-    id: 'twelve',
-    lattice: 'hexagon',
-    stones: 5,
-    goal: { cycle: 12 },
-    solved: { stones: '0,1 0,3 1,0 2,-2 3,-1' },
-  },
-  {
-    id: 'long',
-    lattice: 'hexagon',
-    stones: 4,
-    goal: { lasts: 17 },
-    solved: { stones: '-3,0 -3,1 -1,2 0,1' },
-  },
-  {
-    id: 'five',
-    lattice: 'square',
-    stones: 5,
-    goal: { lasts: 200 },
-    solved: { stones: '1,0 2,0 0,1 1,1 1,2' },
   },
 ];
 const PATIENCE = 600; // generations after which a challenge that nothing decides is lost

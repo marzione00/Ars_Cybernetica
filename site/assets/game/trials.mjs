@@ -1,6 +1,6 @@
 // Matches without a reader, to see how often the island is still habitable at the end. The question is that of the book:
 // whether a regulation can arise among players who mind only themselves.
-import { CARES, choose } from './rivals.mjs';
+import { proceed } from './rivals.mjs';
 import { SPECIES } from './rules.mjs';
 import { Session } from './session.mjs';
 
@@ -13,11 +13,7 @@ export const cast = (...prudent) =>
 /** A whole match without a reader. */
 export function played(options) {
   const session = new Session(options);
-  while (session.now) {
-    const { kind, species } = session.now;
-    if (kind === 'breath') session.breathe();
-    else session.decide(choose(session, CARES[session.players[species]]));
-  }
+  while (session.now) proceed(session);
   return session;
 }
 /** The islands that last among many, the mean score of each species, and how often each has more points than the others

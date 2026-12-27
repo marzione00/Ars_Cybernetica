@@ -54,7 +54,7 @@ function trafficOf(name, { passing: { own, copies, renewal, visits } }) {
   const told = [
     it`${name} è il passaggio di ${whole(own.length)} schede dell’isola, ciascuna in ${number(copies, 2)} copie al giorno in media.`,
   ];
-  if (renewal) told.push(it`Ogni giorno ne viene sostituito il ${percent(renewal, 2)}.`);
+  if (renewal) told.push(it`Quota sostituita ogni giorno: ${percent(renewal, 2)}.`);
   const rate = visits.reduce((sum, one) => sum + one.rate, 0);
   if (rate) told.push(it`Le schede estranee sono ${number(rate, 2)} al giorno.`);
   return told.join(' ');

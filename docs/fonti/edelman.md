@@ -2,7 +2,7 @@
 
 Gerald M. Edelman, *Darwinismo neurale. La teoria della selezione dei gruppi neuronali*, prefazione di Giulio Tononi, traduzione e cura di Silvio Ferraresi, Einaudi, Torino 1995. Edizione originale: Basic Books, New York 1987. Le pagine citate sono quelle stampate; nel PDF la pagina corrispondente si ottiene aggiungendo 36 fino a p. 218 e 40 da p. 219 in poi.
 
-La colonna «Dove serve» indica i capitoli di Ars Cybernetica.
+Nelle tabelle la colonna «Dove serve» indica i capitoli ai quali l’argomento è utile, per chi volesse ampliarli; quelli che lo usano sono nella sezione 6.
 
 ## 1. Funzione in Ars Cybernetica
 

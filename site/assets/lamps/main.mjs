@@ -331,7 +331,7 @@ lay(
     el(
       'div',
       { class: 'side' },
-      choice(it`Lampade osservate da ciascuno`, 'K', [0, 6, 1], whole),
+      choice(it`Lampade osservate da ciascuna`, 'K', [0, 6, 1], whole),
       choice(it`Frequenza della risposta «accesa»`, 'lit', [0.5, 0.95, 0.05], value => number(value, 2)),
       choice(it`Rintocchi al secondo`, 'speed', [1, 12, 1], whole),
       el('h2', {}, it`La regola di una lampada`),

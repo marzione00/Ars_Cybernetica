@@ -1,6 +1,6 @@
 // What is left of the deviation, against the strength of the governor.
 import { it } from '../../common/i18n.mjs';
-import { number, percent, whole } from '../../common/numbers.mjs';
+import { number, whole } from '../../common/numbers.mjs';
 import { along, plot } from '../engine/plot.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 import { mix } from '../engine/space.mjs';
@@ -24,7 +24,7 @@ export function figure() {
     it`Senza regolatore la macchina perde tutti i ${WIND} giri che il vento le toglie.`,
     ...PLACES.slice(1).map((K, i) =>
       i
-        ? it`Con una forza di ${K} lo scarto è di ${number(offset(K), 2)} giri, il ${percent(offset(K) / WIND)} di quello iniziale.`
+        ? it`Con una forza di ${K} lo scarto è di ${number(offset(K), 2)} giri, ${number((100 * offset(K)) / WIND, 0)} centesimi di quello iniziale.`
         : it`Bastano ${K} parti di vapore per giro perché lo scarto scenda a ${number(offset(K), 1)}.`,
     ),
   ];

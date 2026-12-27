@@ -1,25 +1,21 @@
 // The pages of the laboratories. Their moving parts are filled in the browser, by the main.mjs of their folder; here is the
 // text around them, which can be read without them.
 import { both } from '../../site/assets/common/i18n.mjs';
-import { CHAPTERS } from '../../site/assets/book/chapters.mjs';
-import { LABS, NAME, page, place } from './frame.mjs';
+import { NAME, page, place } from './frame.mjs';
+import { SILENT, chapterOf, labOf } from './unit.mjs';
 
 /**
  * The page of a laboratory. name: that of LABS; lead: the first paragraph; text: given a function that writes the link to
  * a chapter, the sections that follow the moving part; part: the part of the book it belongs to, from 0.
  */
 function laboratory({ name, lead, text, description, styles = [], part }) {
-  const { files, title } = LABS.find(one => one.name === name);
+  const { files, title } = labOf(name);
   const where = place(...files);
-  const chapter = path => {
-    const { number } = CHAPTERS.find(one => one.path === path);
-    return `<a href="${where.home}${path}/">${both('capitolo', 'chapter')} ${number}</a>`;
-  };
   const main = `  <main class="page play" id="testo">
     <h1>${title}</h1>
     <p class="lead">${lead}</p>
-    <div id="${name}"><p>${both('La parte animata richiede JavaScript.', 'The animated part requires JavaScript.')}</p></div>
-${text(chapter)}
+    <div id="${name}"><p>${SILENT}</p></div>
+${text(chapterOf(where))}
   </main>`;
   return [
     where.file,
@@ -50,8 +46,8 @@ const lampsPage = () =>
     ),
     text: of => `    <h2>${both('Che cosa si può cercare', 'What one can look for')}</h2>
     <p>${both(
-      `Con due lampade osservate da ciascuno quasi tutto si ferma, e il resto ripete una breve figura. Il registro mostra a sinistra la regione immobile, e a destra le poche colonne che continuano a cambiare. Si porti il cursore a tre, poi a quattro. La figura si allunga fino a perdersi, e un solo errore raggiunge mezza isola. Il ${of('ordine')} spiega perché la soglia si trovi proprio a due, e come si sposti quando gli apprendisti preferiscono una delle due risposte.`,
-      `When each watches two lamps almost everything comes to rest, and the remainder repeats a short pattern. The logbook shows the still region on the left, and on the right the few columns that go on changing. Move the slider to three, then to four. The pattern grows longer until it is lost, and a single error reaches half the island. ${of('ordine').replace('>chapter', '>Chapter')} explains why the threshold lies exactly at two, and how it shifts when the apprentices prefer one of the two answers.`,
+      `Con due lampade osservate da ciascuna quasi tutto si ferma, e il resto ripete una breve figura. Il registro mostra a sinistra la regione immobile, e a destra le poche colonne che continuano a cambiare. Si porti il cursore a tre, poi a quattro. La figura si allunga fino a perdersi, e un solo errore raggiunge mezza isola. Il ${of('ordine')} spiega perché la soglia si trovi proprio a due, e come si sposti quando gli apprendisti preferiscono una delle due risposte.`,
+      `When each watches two lamps almost everything comes to rest, and the remainder repeats a short pattern. The logbook shows the still region on the left, and on the right the few columns that go on changing. Move the slider to three, then to four. The pattern grows longer until it is lost, and a single error reaches half the island. ${of('ordine', true)} explains why the threshold lies exactly at two, and how it shifts when the apprentices prefer one of the two answers.`,
     )}</p>
     <p>${both(
       'Con regole annidate un apprendista interroga le lampade in ordine, e la prima che si trova in un certo stato decide per tutte. Il bosco resta tranquillo anche quando ciascuno ne osserva sei. Le regole ricavate dagli esperimenti sui geni sono in gran parte di questo tipo.',

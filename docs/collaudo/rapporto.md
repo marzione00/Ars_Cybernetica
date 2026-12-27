@@ -1,25 +1,24 @@
 # Rapporto di collaudo
 
-Versione 0.18.1, 27 dicembre 2026, su Linux: Chromium con il comando `python3 tools/check.py --style --browser`, Firefox 162 con `python3 tests/browser/firefox.py`.
+Versione 0.18.2, 27 dicembre 2026, su Linux: Chromium con il comando `python3 tools/check.py --style --browser`, Firefox 162 con `python3 tests/browser/firefox.py`.
 
 | Prova | Esito |
 |---|---|
 | Forma e regole del codice (Prettier, ESLint, Ruff) | superata |
-| Prove unitarie | 257 superate, fra le quali 10.000 programmi e 20.000 testi composti a caso, e 4.000 partite di «Coabitanti» senza lettore |
-| Impronte SHA-256 di 450 file, SRI di 3.606 risorse e moduli | coerenti |
-| `book` | ingresso, menu dei capitoli e dei laboratori, 64 banchi, livelli di lettura, officina, esercizi, telefono a 360 e 390 pixel, stampa in PDF, lettura senza JavaScript |
+| Prove unitarie | 258 superate, fra le quali 10.000 programmi e 20.000 testi composti a caso, e 4.000 partite di «Coabitanti» senza lettore |
+| Impronte SHA-256 di 452 file, SRI di 3.612 risorse e moduli | coerenti |
+| `book` | ingresso con l’isola che si accende, menu dei capitoli e dei laboratori, 64 banchi, livelli di lettura, officina, esercizi, telefono a 360 e 390 pixel, stampa in PDF, lettura senza JavaScript |
 | `figures` | 150 figure e 450 momenti in ciascuna lingua, dentro la propria cornice, più le quindici copertine |
 | `cohabitants` | «Coabitanti»: la partita guidata con la sola tastiera, partite intere con una e con quattro persone, la mossa annullata, la partita ripresa e sei copie guaste, cento isole senza lettore, il disegno in rilievo di notte e di giorno, il telefono |
-| `play` | l’isola della pagina di ingresso, sei pianeti e le loro storie |
-| `ludus` | Ludus Vitae: sassi e figure con la tastiera e con il mouse, il tempo che torna indietro, l’indirizzo da condividere, anche guasto, le dodici sfide risolte, l’atlante e il museo, il disegno in rilievo su esagoni e quadrati, con l’isola piccola e con quella di un milione di colonne, di notte e di giorno |
-| `labs` | le lampade di Kauffman, con un errore, una regola riscritta, la mappa degli stati, 480 reti |
+| `ludus` | Ludus Vitae: sassi e figure con la tastiera e con il mouse, il tempo che torna indietro, l’indirizzo da condividere, anche guasto, le dodici sfide risolte, l’atlante e il museo, il disegno in rilievo su esagoni e quadrati, con l’isola piccola e con quella di un milione di colonne, di notte e di giorno, e il telefono |
+| `labs` | le lampade di Kauffman, con un errore, una regola riscritta, la mappa degli stati, 480 reti; «Costruisci un pianeta», con sei esempi e le loro storie |
 | `english` | nessuna parola italiana in pagine, figure, banchi, errori |
 | `accessibility` | axe-core, 58 situazioni per due larghezze e due temi, nessuna violazione; uso con la tastiera |
 | `attacks` | testi, collegamenti, programmi e cornici ostili, avvio nella finestra del sito dell’autore; 73 moduli dell’officina alterati uno alla volta e mai eseguiti |
 | `offline` | uso senza rete, copie alterate, passaggio di versione |
 | `firefox` | 48 pagine senza errori, 150 figure e 64 banchi in ciascuna lingua, officina ed esercizio, schermo stretto, uso senza rete |
 
-La 0.18.1 cambia una riga nel disegno delle nubi: le prove unitarie, `cohabitants`, `labs`, `play` e `offline` sono state ripetute, le altre sono quelle della 0.18.0.
+Il riordino del codice aveva introdotto un difetto nella partita guidata, dove una specie che si moderava saltava la scelta seguente. La prova `cohabitants` lo ha rivelato, il difetto è stato corretto, e una prova unitaria lo controlla. Nel giro completo il browser si è poi bloccato una volta durante `figures`. Le prove sono state allora eseguite una per una, e sono tutte superate.
 
 Il disegno in rilievo è stato provato soltanto su macchine senza scheda grafica, dove un programma la imita. La velocità su un computer e su un telefono veri resta da misurare.
 

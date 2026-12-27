@@ -53,7 +53,7 @@ export const PLAYER_NAMES = { person: it`una persona`, selfish: it`egoista`, pru
 const nameOf = species => PEOPLE[species].name;
 
 /** The actions in the order of the track: their name, what they do, what the reader is asked, what is told afterwards. */
-export const ACTIONS = {
+export const ACTION_WORDS = {
   rest: {
     label: it`Moderarsi`,
     about: it`per un turno mangia un terzo, e resta com’è`,
@@ -99,7 +99,8 @@ export const ACTIONS = {
         : it`${nameOf(species)} fonda ${whole(to.length)} colonie.`,
   },
 };
-export const lostAction = (species, action) => it`${nameOf(species)} rinuncia a «${ACTIONS[action].label}».`;
+export const lostAction = (species, action) =>
+  it`${nameOf(species)} rinuncia a «${ACTION_WORDS[action].label}».`;
 export const ERUPTIONS = {
   gas: it`Il Tifone emette gas, e l’aria si scalda.`,
   ash: it`La cenere del Tifone copre il Sole per un turno.`,

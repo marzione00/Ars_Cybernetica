@@ -41,7 +41,7 @@ I nomi sono quelli di piante mediterranee. Alla prima comparsa in un capitolo il
 7. La domanda che apre il capitolo successivo.
 8. Quattro esercizi, due da svolgere a mano e due nell’officina, e le letture.
 
-Un capitolo comprende da 3.500 a 6.000 parole e una decina di figure.
+Un capitolo comprende da 3.300 a 5.500 parole, esercizi compresi, e una decina di figure.
 
 ## Tre livelli di lettura
 

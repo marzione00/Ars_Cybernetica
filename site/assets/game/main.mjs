@@ -2,10 +2,10 @@
 // themselves; the board, the track, the air and the story are drawn from the same match.
 import { $, button, el, still } from '../common/dom.mjs';
 import { it } from '../common/i18n.mjs';
-import { recall, remember } from '../common/memory.mjs';
 import { number, whole } from '../common/numbers.mjs';
 import { drawer } from '../play/drawer.mjs';
 import { attend, fill, lay } from '../play/page.mjs';
+import { NARROW, preferred, shownIn, views } from '../play/scene.mjs';
 import { Air, foreseen } from './air.mjs';
 import { Flat, described } from './flat.mjs';
 import { GUIDE, SEED as GUIDED } from './guide.mjs';
@@ -13,19 +13,17 @@ import { EACH, SEEDS, SHIFT, targets } from './moves.mjs';
 import { People } from './people.mjs';
 import { Place } from './place.mjs';
 import { Relief } from './relief.mjs';
-import { CARES, choose } from './rivals.mjs';
+import { choose, proceed } from './rivals.mjs';
 import { NEAR, SPECIES, TURNS, colonies, warmth } from './rules.mjs';
 import { keep, resumed } from './saved.mjs';
 import { Session } from './session.mjs';
 import { Setup } from './setup.mjs';
 import { Story, last, ranking } from './story.mjs';
 import { Track } from './track.mjs';
-import { ACTIONS, ENDINGS, PEOPLE } from './words.mjs';
+import { ACTION_WORDS, ENDINGS, PEOPLE } from './words.mjs';
 
 const PAUSES = { book: 260, act: 1200, breath: 700 }; // milliseconds before what a species decides by itself
 const EXHALED = 900; // milliseconds from the breath of the colonies to what follows from it
-const DRAWN = 'disegno';
-const NARROW = 760; // pixels: the panels begin closed
 const PLACED = ['till', 'contend', 'spread']; // the actions that are applied to a territory
 
 const scene = $('game');
@@ -108,7 +106,7 @@ function next() {
   draw(state.told, state.seeds);
   Object.assign(state, { told: [], seeds: [] });
   if (now.kind === 'breath') return later(breathe, PAUSES.breath);
-  return later(() => act(choose(session, CARES[session.players[now.species]])), PAUSES[now.kind]);
+  return later(() => act(choose(session)), PAUSES[now.kind]);
 }
 /** Carries out a decision, of a person or of a species that chooses by itself. */
 function act(choice) {
@@ -148,11 +146,7 @@ function breathe() {
 function hurry() {
   clearTimeout(state.timer);
   const { session } = state;
-  while (session.now && asked() === null) {
-    const { kind, species } = session.now;
-    if (kind === 'breath') session.breathe();
-    else session.decide(choose(session, CARES[session.players[species]]));
-  }
+  while (session.now && asked() === null) proceed(session);
   keep(session);
   next();
 }
@@ -203,7 +197,7 @@ function ask() {
     const which = session.booked(species).length + 1;
     said.textContent = text ?? it`${name} prenota un’azione, ${whole(which)} di ${whole(EACH)}.`;
   } else {
-    const { ask: question, none } = ACTIONS[action];
+    const { ask: question, none } = ACTION_WORDS[action];
     const free = targets(session.match, species, action);
     if (PLACED.includes(action)) state.offered = choice === undefined ? free : [choice].flat();
     said.textContent = text ?? `${name}. ${free.length ? question : none}`;
@@ -267,10 +261,9 @@ function look(kind, forced = false) {
   scene.querySelector('.board')?.remove();
   scene.prepend(view.node);
   scene.classList.toggle('flat', Boolean(view.flat));
-  setup.drawing.querySelector('select').value = view.flat ? 'flat' : 'relief';
+  shownIn(setup.drawing, view);
 }
 function prefer(kind) {
-  remember(DRAWN, kind);
   look(kind, true);
   draw();
   overview(false);
@@ -293,24 +286,19 @@ const tools = drawer(scene, [
   ['story', it`Storia`, story.node],
   ['setup', it`Partita`, setup.node],
 ]);
-const zoom = (label, sign, by) =>
-  button(sign, () => view.approach(by), { 'aria-label': label, class: 'zoom' });
 scene.querySelector('.titles').append(count, place.node);
 lay(
   'game-parts',
-  el(
-    'div',
-    { class: 'views', role: 'group', 'aria-label': it`Vista` },
+  views(
     button(it`Isola intera`, () => overview()),
-    zoom(it`Avvicina`, '+', 0.8),
-    zoom(it`Allontana`, '−', 1.25),
+    by => view.approach(by),
   ),
   tools.node,
   el('div', { class: 'dock' }, said, el('div', { class: 'keys' }, jump, undo), choices, track.node),
 );
 fill(scene);
-const wanted = recall(DRAWN);
-look(wanted === 'flat' ? 'flat' : 'relief', wanted === 'relief');
+const { kind, forced } = preferred();
+look(kind, forced);
 tools.open('air');
 if (innerWidth <= NARROW) scene.classList.add('closed');
 begin(resumed() ?? new Session({ ...setup.options, seed: chance() }));

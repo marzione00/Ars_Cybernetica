@@ -12,13 +12,13 @@ Nel testo riconosciuto del volume i nomi «Gaia» e «Lovelock» non compaiono. 
 
 ## 2. Mappa per capitolo
 
-La colonna «Dove serve» indica i capitoli di Ars Cybernetica. Priorità: **A** fonte portante, **B** sostegno a un capitolo, **C** approfondimento o esclusione.
+La colonna «Dove serve» indica i capitoli ai quali l’argomento è utile, per chi volesse ampliarli; quelli che lo usano sono nella sezione 6. Priorità: **A** fonte portante, **B** sostegno a un capitolo, **C** approfondimento o esclusione.
 
 | Cap. | Pagine | Contenuto | Dove serve | Priorità |
 |---|---|---|---|---|
 | 1 | 3-26 | Sintesi neodarwiniana e suoi limiti; programma genetico come rete parallela (p. 12) | 3 | C |
 | 2 | 33-67 | Paesaggi di fitness, modello NK | 7, 9 | A |
-| 3 | 69-120 | Flusso di popolazioni sui paesaggi, soglia d’errore, ricombinazione | 6, 9 | B |
+| 3 | 69-120 | Flusso di popolazioni sui paesaggi, soglia d’errore, ricombinazione | 3, 9, 10 | B |
 | 4 | 121-172 | Maturazione della risposta immunitaria, spazio delle forme, repertorio anticorpale | 5, 7 | A |
 | 5 | 173-235 | Attrattori, reti booleane, Ashby, margine del caos | 2, 3 | A |
 | 6 | 237-281 | Coevoluzione, Regina Rossa, valanghe di estinzioni, Tierra | 9, 15 | A |
@@ -36,12 +36,12 @@ La colonna «Dove serve» indica i capitoli di Ars Cybernetica. Priorità: **A**
 | Pagine | Passo | Uso |
 |---|---|---|
 | 209-211 | L’omeostato di Ashby è letto come cammino adattativo nello spazio dei parametri; i «muri di costanza» di Ashby anticipano le componenti congelate | Cerniera fra i capitoli 2 e 3 |
-| 193, tab. 5.1 | Stabilità omeostatica alta per K = 2, bassa per connettività elevate | Figura principale del capitolo 3 |
+| 193, tab. 5.1 | Stabilità omeostatica alta per K = 2, bassa per connettività elevate | Capitolo 3 |
 | 298 | L’omeostasi come proprietà attesa dei sistemi in cui ogni variabile dipende da poche altre | Tesi del capitolo 3, ripresa nel 15 |
 | 123-142 | Selezione clonale e ipermutazione descritte con il modello NK; limiti dichiarati alle pp. 141-142 | Capitolo 7 |
 | 146 | Spazio delle forme di Perelson e Oster: quanti anticorpi occorrono per coprirlo | Capitoli 5 e 7; coincide con il par. 5.5 di *Bio-Inspired AI* |
 | 171-172 | Repertorio umano dell’ordine di 10^8 anticorpi | Capitolo 5 |
-| 95-100 | Soglia d’errore: oltre un certo tasso di mutazione la selezione perde l’informazione; i virus a RNA vivono in prossimità della soglia | Capitolo 6 |
+| 95-100 | Soglia d’errore: oltre un certo tasso di mutazione la selezione perde l’informazione; i virus a RNA vivono in prossimità della soglia | Capitoli 3 e 10 |
 | 334-335 | Rete idiotipica di Jerne, con anelli di retroazione positiva e memoria | Capitolo 7 |
 | 464-465 | Necessità di una teoria statistica delle reti immunitarie | Capitolo 7 |
 | 242 | Regina Rossa e strategie evolutivamente stabili | Capitolo 9 |
@@ -92,9 +92,13 @@ Condizione messa alla prova (p. 279): la coevoluzione riesce quando l’accoppia
 
 | Modello | Capitolo | Figure e banchi |
 |---|---|---|
+| L’omeostato come cammino fra i valori dei parametri (pp. 209-211) | 2 | nelle letture |
 | Reti booleane casuali | 3 | `gelo`, `diffusione`, `differenza`, `preferenze`; il laboratorio «Le lampade di Kauffman» riprende anche i cicli e i bacini, e i tipi di cellula del capitolo 12 |
 | Modello NK | 3 | `cime` |
+| Spazio delle forme (cap. 4) | 5 | `forme` |
 | Paesaggi accoppiati, NKC | 9 | `terreno`, `legami`, `corse`, `altezza`, `arresto` |
+| Ipercicli e soglia d’errore (capp. 3 e 9) | 10 | `iperciclo`, `spirali` |
+| L’ordine come materia della selezione | 15 | nel testo |
 
 Tierra è raccontata nel capitolo 15 senza essere simulata. Le valanghe di estinzioni sono rimaste fuori da Ars Cybernetica. Le figure sono calcolate dai modelli, e nessuna illustrazione del volume è stata riprodotta.
 

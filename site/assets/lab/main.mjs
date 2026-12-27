@@ -126,7 +126,7 @@ async function start() {
   if (shared) {
     // What comes from outside is read by the person before it is run.
     machine.wait(it`Il programma non è ancora stato eseguito.`);
-    say(it`Questo programma proviene da un collegamento. Leggilo, poi premi Esegui.`);
+    say(it`Questo programma proviene da un collegamento. Conviene leggerlo prima di premere Esegui.`);
     area('code');
   } else read({ view: wanted.view });
   const exercise = asked('esercizio', 'exercise');

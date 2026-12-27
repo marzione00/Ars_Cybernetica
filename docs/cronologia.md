@@ -2,6 +2,20 @@
 
 Ogni voce chiama i capitoli con il numero che avevano allora. La 0.15.0 ne ha aggiunto uno prima delle definizioni di Gaia e la 0.16.0 uno alla fine della prima parte, e i successivi sono avanzati.
 
+## 0.18.2
+
+27 dicembre 2026. Rilettura del codice e di tutti i testi, nelle due lingue, alla ricerca di incoerenze e stratificazioni.
+
+- Capitolo 7: i quattro uffici hanno tutti la soglia di otto posizioni, e una frase dice che la seconda terrazza ha abbandonato quella di nove adottata nel capitolo 5.
+- Capitolo 8: Welchia, del 2003, non è più collocata fra due episodi successivi, né fra le difese che agiscono ovunque nello stesso istante.
+- Capitolo 10: a insegnare la tolleranza è la selezione negativa, dove si leggeva «clonale»; l’iperciclo dei virus a RNA è presentato come un esempio nuovo, qual è.
+- Capitoli 12, 13, 14 e 15: quattro frasi ambigue, una delle quali in inglese diceva il contrario.
+- Figure: le didascalie, rilette con i numeri calcolati al loro posto, scrivono le migliaia con il punto come i capitoli, il segno meno intero e gli articoli concordati («l’11%»); nel paesaggio del capitolo 9 la specie conclude un poco più in basso di dove era arrivata, mentre si leggeva alla stessa altezza. Una prova nuova controlla la scrittura dei numeri.
+- Ludus Vitae: le dodici sfide si concludono davvero con la porta logica, e le figure degli esagoni si misurano in generazioni, come quelle dei quadrati.
+- Crediti: l’elenco di ciò che resta nel browser comprende le figure, le sfide e la partita in corso.
+- Codice: le due unità a tutto schermo condividono `play/scene.mjs` e i propri stili; ciò che sta sull’isola di «Coabitanti» è separato dal suo disegno; la tavola delle specie viene dalle regole del gioco. `tools/periods.c` è riscritto in forma leggibile, e `tools/periods.mjs` ne porta i risultati nel museo.
+- Prove e documenti: `browser/play` è distribuita fra `book` e `labs`; le istruzioni di [Sviluppo](sviluppo.md) sono state seguite su una copia pulita aggiungendo una funzione, una figura e un laboratorio, e completate dove non bastavano; la tabella delle fonti dice quali capitoli usano davvero ciascun libro.
+
 ## 0.18.1
 
 27 dicembre 2026. Le nubi di «Coabitanti» non mostrano più il bordo diritto del foglio sul quale sono disegnate.

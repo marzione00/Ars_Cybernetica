@@ -26,9 +26,9 @@ La correzione fu pronta in poche ore. La si doveva però applicare a mano, una m
 
 Il 19 luglio 2024 la storia si ripeté in altra forma. Un file di configurazione distribuito dalla società CrowdStrike conteneva una regola che esaminava ventuno valori, mentre il programma di sorveglianza ne riceveva venti. La lettura del ventunesimo provocava l’arresto dell’intero sistema. Il file difettoso fu distribuito dalle 4:09 alle 5:27, ora universale, e in settantotto minuti raggiunse otto milioni e mezzo di macchine. In questo caso nulla era stato scambiato per un virus. Una difesa era venuta meno da sola, e aveva trascinato con sé ciò che sorvegliava. A distanza di cinque giorni il 97% dei sensori era di nuovo in funzione.
 
-Fra i due episodi vi è un terzo caso, più singolare. Nell’agosto del 2003 un programma chiamato Welchia si propagò da un calcolatore all’altro sfruttando lo stesso difetto del quale si era servito, una settimana prima, il verme Blaster. Una volta entrato cancellava Blaster, se lo trovava, e cercava di installare la correzione di Microsoft. Qualcuno aveva costruito un anticorpo capace di riprodursi. Le sue richieste saturarono per tre giorni la rete della Marina degli Stati Uniti, usata da circa centomila persone.
+Un terzo caso, più antico e più singolare, risale all’agosto del 2003. Un programma chiamato Welchia si propagò da un calcolatore all’altro sfruttando lo stesso difetto del quale si era servito, una settimana prima, il verme Blaster. Una volta entrato cancellava Blaster, se lo trovava, e cercava di installare la correzione di Microsoft. Qualcuno aveva costruito un anticorpo capace di riprodursi. Le sue richieste saturarono per tre giorni la rete della Marina degli Stati Uniti, usata da circa centomila persone.
 
-I tre casi hanno un tratto comune. Un virus deve diffondersi una macchina alla volta, e trova lungo la strada macchine protette. Una difesa è già installata ovunque, dispone dei permessi più ampi e riceve gli ordini nello stesso istante. Quando sbaglia, nessuna soglia epidemica la trattiene.
+Nei primi due casi la difesa aveva un vantaggio su qualunque virus. Un virus deve diffondersi una macchina alla volta, e trova lungo la strada macchine protette. Una difesa è già installata ovunque, dispone dei permessi più ampi e riceve gli ordini nello stesso istante. Quando sbaglia, nessuna soglia epidemica la trattiene. Welchia dovette invece propagarsi come il verme che inseguiva, e il danno venne dalla sua stessa rapidità.
 
 ## Undici giorni dopo {#mattina}
 
@@ -266,7 +266,7 @@ Il freno elimina lo stato acceso quando $g$ supera il massimo del secondo membro
 
 ## Distribuire un poco per volta {#scaglioni}
 
-Il freno interviene quando l’errore è già avvenuto. Una seconda regola ne limita l’ampiezza in anticipo. Nei tre casi descritti all’inizio la difesa agiva su tutte le macchine nello stesso momento, e il danno era già completo quando qualcuno se ne accorse. Se la medesima correzione fosse stata distribuita a gruppi, l’errore si sarebbe manifestato nei primi, e gli altri non l’avrebbero ricevuta.
+Il freno interviene quando l’errore è già avvenuto. Una seconda regola ne limita l’ampiezza in anticipo. Nei due aggiornamenti descritti all’inizio la difesa agiva su tutte le macchine nello stesso momento, e il danno era già completo quando qualcuno se ne accorse. Se la medesima correzione fosse stata distribuita a gruppi, l’errore si sarebbe manifestato nei primi, e gli altri non l’avrebbero ricevuta.
 
 ```figura nome=minuti
 Il file del 19 luglio 2024 rimase in distribuzione settantotto minuti. Le barre indicano la quota di macchine che avrebbe raggiunto con una distribuzione uniforme più lenta.

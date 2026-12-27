@@ -20,7 +20,7 @@ La terza serra di Themis conteneva quanto occorreva per studiarla. La stufa vers
 Il cammino del carbonio sulla Terra. Un giro completo dura centinaia di milioni di anni.
 ```
 
-Sulla Terra il giro comprende i vulcani, l’aria, le rocce, i fiumi e il fondo del mare. Si lega a un’altra circolazione, molto più rapida, nella quale le piante prendono l’anidride carbonica dall’aria e la restituiscono quando muoiono e si decompongono. Quella circolazione è enorme e quasi in pareggio. Ogni anno passano fra l’aria e gli esseri viventi quantità di carbonio circa mille volte maggiori di quelle dei vulcani. Per una storia di milioni di anni conta però soltanto ciò che entra ed esce dal circuito, e chi entra passa dai vulcani, chi esce dalle rocce.
+Sulla Terra il giro comprende i vulcani, l’aria, le rocce, i fiumi e il fondo del mare. Si lega a un’altra circolazione, molto più rapida, nella quale le piante prendono l’anidride carbonica dall’aria e la restituiscono quando muoiono e si decompongono. Quella circolazione è enorme e quasi in pareggio. Ogni anno passano fra l’aria e gli esseri viventi quantità di carbonio circa mille volte maggiori di quelle dei vulcani. Per una storia di milioni di anni conta però soltanto ciò che entra ed esce dal circuito. L’entrata passa dai vulcani, l’uscita dalle rocce.
 
 La quantità di carbonio contenuta nell’aria e nel mare è pari a circa quattrocentomila anni di emissioni dei vulcani. Il capitolo 11 ne aveva tratto un motivo di inquietudine. Una riserva che si rinnova in così poco tempo può esaurirsi in altrettanto.
 

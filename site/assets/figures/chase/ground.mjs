@@ -38,8 +38,8 @@ export function figure() {
     it`A ogni passo prova una combinazione vicina e vi rimane se è più alta. Raggiunge una cima, a ${h[1]}, dove nessun passo la farebbe più salire.`,
     it`L’altra specie cambia un carattere. La prima non si è mossa, e tuttavia il suo adattamento scende a ${h[2]}, perché il terreno sotto di lei è diverso.`,
     it`La salita ricomincia da una posizione che prima era la migliore, e termina su un’altra cima, a ${h[3]}.`,
-    it`L’altra specie cambia di nuovo. L’adattamento torna a ${h[4]}.`,
-    it`Dopo tre salite la specie si trova a ${h[5]}, quanto alla fine della prima. Il lavoro compiuto è servito a compensare i movimenti dell’altra.`,
+    it`L’altra specie cambia ancora. L’adattamento scende di nuovo, a ${h[4]}.`,
+    it`Dopo tre salite la specie si trova a ${h[5]}, un poco più in basso che alla fine della prima. Il lavoro compiuto è servito a compensare i movimenti dell’altra.`,
   ];
   const show = (k, t) => {
     const { from, to, way } = MOMENTS[k];

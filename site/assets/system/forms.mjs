@@ -2,7 +2,7 @@
 // collections of its players: b an empty place, o a living one, $ the end of a row, with the number of times before each.
 // On hexagons it is a list of places by their two coordinates, along the rows and along one of the slanting lines; of a
 // form with six equal parts only one part is written.
-// period: after how many generations it repeats; gone: the places by which it has moved meanwhile; rule: the one it needs,
+// period: after how many generations it repeats; late: how many pass before it begins to; gone: the places by which it has moved meanwhile; rule: the one it needs,
 // if it is not that of its board; copies: after how many generations there are two of it.
 
 export const FORMS = {

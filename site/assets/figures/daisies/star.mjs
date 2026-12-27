@@ -7,11 +7,9 @@ import { bare, sweep } from './model.mjs';
 
 export const LIGHTS = along(0.6, 1.7, light => light, 88).map(([light]) => light);
 
-export function figure() {
-  const scene = new Sheet(
-    it`La temperatura contro la luce della stella: senza fiori sale di continuo da meno nove a sessantanove gradi, con i fiori rimane fra venticinque e venti in un largo intervallo e scende mentre la luce cresce`,
-  );
-  const at = plot(
+/** The temperature against the light: it gives the point of the drawing for [light, degrees]. */
+export const axes = scene =>
+  plot(
     scene,
     { x: [0.6, 1.7, it`luce della stella`], y: [-10, 70, it`temperatura del pianeta, in gradi`] },
     {
@@ -19,6 +17,11 @@ export function figure() {
       y: [-10, 0, 20, 40, 60].map(v => [v, whole(v)]),
     },
   );
+export function figure() {
+  const scene = new Sheet(
+    it`La temperatura contro la luce della stella: senza fiori sale di continuo da meno nove a sessantanove gradi, con i fiori rimane fra venticinque e venti in un largo intervallo e scende mentre la luce cresce`,
+  );
+  const at = axes(scene);
   const without = scene.wire(along(0.6, 1.7, bare).map(at), 'curve red');
   const course = sweep(LIGHTS);
   const alive = scene.wire(

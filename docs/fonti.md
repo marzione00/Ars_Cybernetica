@@ -1,15 +1,15 @@
 # Registro delle fonti
 
-I libri forniti come riferimento non sono nella repository. Per tre di essi una mappa indica, pagina per pagina, dove si trova ciascun argomento e quale capitolo lo usa. Le mappe riassumono con parole proprie e servono a ritrovare i passi sull’originale.
+I libri forniti come riferimento non sono nella repository. Per tre di essi una mappa indica, pagina per pagina, dove si trova ciascun argomento e a quale capitolo è utile. Le mappe riassumono con parole proprie e servono a ritrovare i passi sull’originale. La tabella dice quali capitoli usano davvero ciascuna opera.
 
-| Opera | Dove serve | Mappa |
+| Opera | Capitoli che la usano | Mappa |
 |---|---|---|
-| G. M. Edelman, *Darwinismo neurale*, Einaudi, 1995 | capitoli 2, 5, 7, 15 | [edelman.md](fonti/edelman.md) |
-| S. A. Kauffman, *The Origins of Order*, Oxford University Press, 1993 | capitoli 3, 4, 5, 9, 10 | [kauffman.md](fonti/kauffman.md) |
-| G. Nicolis, I. Prigogine, *La complessità*, Einaudi, 1991 | capitoli 3, 8, 14 | [nicolis-prigogine.md](fonti/nicolis-prigogine.md) |
-| D. Floreano, C. Mattiussi, *Bio-Inspired Artificial Intelligence*, MIT Press, 2008 | capitoli 1, 5, 7 | nelle tabelle dei capitoli |
-| T. Tyrrell, *On Gaia*, Princeton University Press, 2013 | capitoli 11–15 | nelle tabelle dei capitoli |
-| F. Jabr, *Una creatura chiamata Terra*, Aboca, 2025 | capitoli 10, 11, 13 | nelle tabelle dei capitoli |
+| G. M. Edelman, *Darwinismo neurale*, Einaudi, 1995 | 5, 15 | [edelman.md](fonti/edelman.md) |
+| S. A. Kauffman, *The Origins of Order*, Oxford University Press, 1993 | 2, 3, 5, 9, 10, 15 | [kauffman.md](fonti/kauffman.md) |
+| G. Nicolis, I. Prigogine, *La complessità*, Einaudi, 1991 | 3, 8, 14, 15 | [nicolis-prigogine.md](fonti/nicolis-prigogine.md) |
+| D. Floreano, C. Mattiussi, *Bio-Inspired Artificial Intelligence*, MIT Press, 2008 | 2, 5, 7 | nelle tabelle dei capitoli |
+| T. Tyrrell, *On Gaia*, Princeton University Press, 2013 | da 11 a 15 | nelle tabelle dei capitoli |
+| F. Jabr, *Una creatura chiamata Terra*, Aboca, 2025 | 11, 13 | nelle tabelle dei capitoli |
 
 ## Fonti consultate per il capitolo 1
 

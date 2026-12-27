@@ -26,9 +26,9 @@ The repair was ready within a few hours. It had to be applied by hand, however, 
 
 On 19 July 2024 the story was repeated in another form. A configuration file distributed by the company CrowdStrike contained a rule that examined twenty-one values, while the surveillance program received twenty of them. The reading of the twenty-first brought the whole system to a stop. The faulty file was distributed from 4:09 to 5:27, universal time, and in seventy-eight minutes it reached eight and a half million machines. In this case nothing had been taken for a virus. A defence had failed by itself, and had dragged down with it what it was watching over. Five days later 97% of the sensors were working again.
 
-Between the two episodes there is a third case, a stranger one. In August 2003 a program called Welchia spread from one computer to another by exploiting the same flaw that the Blaster worm had used a week earlier. Once inside, it deleted Blaster, if it found it, and tried to install Microsoft’s patch. Somebody had built an antibody able to reproduce itself. Its requests saturated for three days the network of the United States Navy, used by about a hundred thousand people.
+A third case, older and stranger, goes back to August 2003. A program called Welchia spread from one computer to another by exploiting the same flaw that the Blaster worm had used a week earlier. Once inside, it deleted Blaster, if it found it, and tried to install Microsoft’s patch. Somebody had built an antibody able to reproduce itself. Its requests saturated for three days the network of the United States Navy, used by about a hundred thousand people.
 
-The three cases have a feature in common. A virus has to spread one machine at a time, and finds protected machines along the way. A defence is already installed everywhere, has the widest permissions and receives its orders at the same instant. When it is wrong, no epidemic threshold holds it back.
+In the first two cases the defence had an advantage over any virus. A virus has to spread one machine at a time, and finds protected machines along the way. A defence is already installed everywhere, has the widest permissions and receives its orders at the same instant. When it is wrong, no epidemic threshold holds it back. Welchia had instead to spread like the worm that it was pursuing, and the damage came from its very speed.
 
 ## Eleven days later {#mattina}
 
@@ -266,7 +266,7 @@ The brake removes the state that stays lit when $g$ exceeds the maximum of the r
 
 ## Giving out a little at a time {#scaglioni}
 
-The brake comes in when the mistake has already been made. A second rule limits its size in advance. In the three cases described at the beginning the defence acted on all the machines at the same moment, and the damage was already complete when somebody noticed. If the same correction had been given out in groups, the mistake would have shown itself in the first ones, and the others would not have received it.
+The brake comes in when the mistake has already been made. A second rule limits its size in advance. In the two updates described at the beginning the defence acted on all the machines at the same moment, and the damage was already complete when somebody noticed. If the same correction had been given out in groups, the mistake would have shown itself in the first ones, and the others would not have received it.
 
 ```figura nome=minuti
 The file of 19 July 2024 was handed out for seventy-eight minutes. The bars show the share of machines that it would have reached with a slower, uniform distribution.

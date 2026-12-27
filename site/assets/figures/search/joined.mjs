@@ -33,7 +33,7 @@ export function figure() {
   const steps = [
     it`Con quattro unità ogni collegamento in più toglie un poco di stabilità. Quando sono presenti tutti ne rimane il ${percent(JOINED[4][10])}.`,
     it`Con otto la discesa è più rapida, e a metà dei collegamenti la stabilità è già rara.`,
-    it`Con dodici vi è quasi una soglia. Al dieci per cento dei collegamenti sono stabili ${percent(JOINED[12][1])} degli apparecchi, al trenta per cento il ${percent(JOINED[12][3])}.`,
+    it`Con dodici vi è quasi una soglia. Al dieci per cento dei collegamenti è stabile il ${percent(JOINED[12][1])} degli apparecchi, al trenta per cento il ${percent(JOINED[12][3])}.`,
   ];
   const show = (k, t) => lines.forEach((line, i) => line.fade(i < k ? 1 : i === k ? (k ? t : 1) : 0));
   return { scene, steps, show };

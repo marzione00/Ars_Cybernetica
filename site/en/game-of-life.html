@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-h8b15mcywoM3NHv6Wk5/0ycJCyBBebRedDH5VHXL8tM='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-6nXb/ry9Fx3fqZdbIUHqcxv3jx8SyOhu5fAAUpGj1YQ='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="author" content="Marzio De Corato">
@@ -24,8 +24,8 @@
   <link rel="stylesheet" href="../assets/common/page.css" integrity="sha384-hQkmZZMFdG6C5Xtyf/8PqYEk7Gwf29MGrgsrljv93eaDkuInSXQ/Sq2aklY7uUIf">
   <link rel="stylesheet" href="../assets/machine/machine.css" integrity="sha384-I8GRU5ZPVbdmP46LJPYPUl8CiqTZMnEkOY14u4D6EUZ233eT0HI1jF/NEY1sTiwy">
   <link rel="stylesheet" href="../assets/play/play.css" integrity="sha384-L7sgJCDcOElQeTWltuHam7HxKQtnQFJIYGF8J20GsvebC3wVxuuKhLJ43vp20yN/">
-  <link rel="stylesheet" href="../assets/play/scene.css" integrity="sha384-mxWWO19wnazi3loJtzKa+B+n4stK7A1yygne2BW13Zs7WOQmfVJiqa/GhVJuNwpL">
-  <link rel="stylesheet" href="../assets/life/life.css" integrity="sha384-u+3lOofs4C68gD/62TKH66KmJmGoW3Wws5jFQ2Bc+tOKQ+hMVcS0YR52OgqQSj8M">
+  <link rel="stylesheet" href="../assets/play/scene.css" integrity="sha384-oEfI/K8aemD9RMLzalVMErQdQoYI/vLuysqVF2MfeohYQAzPrnK1YSJ+khB0jNae">
+  <link rel="stylesheet" href="../assets/life/life.css" integrity="sha384-ieqQfer/XfAVGcDBz7RRquNEkQ4PuPlqqeQLyeX1XqBbij70rH8N2BT5QzOSkbLp">
   <script type="importmap">{
  "integrity": {
   "../assets/common/dom.mjs": "sha384-EHlUihYb+B6aZk+0CMTZADnruE1o5JePYC8DPUnZts3ALl7UMDFsNbGVwADWn6dN",
@@ -34,30 +34,31 @@
   "../assets/common/markdown.mjs": "sha384-r9SKDH3PH7HgZTS6B1Io3v+wQ8o5BcFkuK4TKFCv1a7pGIBrbHvIokzI97ox2y2d",
   "../assets/common/math.mjs": "sha384-eGkZvrVlpVBo6PExTJjyX95ZPzBGubAgD0jlWkcBrHSIUMaU1RmiDGVizaI0A8Wh",
   "../assets/common/memory.mjs": "sha384-ypvmNyOYWsibEOOrxBObByGf5r9Y1QOzwB2biy/mgnb6EL4OUb3HK2B8uaLZ3B8S",
-  "../assets/common/numbers.mjs": "sha384-/64gzXKNTfJGLgbZ6CEYHxAvMZjLgGuzu4Z11F2auITzcyFXi+Xd6HkpHlADGbyL",
+  "../assets/common/numbers.mjs": "sha384-S4vA85XTlvzhA8f+8i+J4cBa3na2W9hZC+9foTmBasSVBWeLCExrsBz21eXU+Iao",
   "../assets/common/offline.mjs": "sha384-2FSn7kQWOO2dgo/LyJ9A96BNdqjwO/uQ1C9Y5Gac1DOUHggVwalQHmQQZAzCya9M",
   "../assets/common/theme-button.mjs": "sha384-0OsJ5kkPmP+0LMUSM84gF9ajMRTSDzi0h4R6TgMiy/txtZwVPSDWzM1cAVS1PngX",
   "../assets/figures/life/places.mjs": "sha384-YfLnpvQQQAuz5+qk4ENe+WR0vwVc6PNTmqnrIFSwEZbGtntZnBjoiW2YTdhPCrx6",
   "../assets/life/address.mjs": "sha384-CguZa7Q5j4JeZHj2gAGM/Vi03SQQSTHjbq+1+BdRHXnDu94fmJgxiFwaotnAXO8z",
-  "../assets/life/census.mjs": "sha384-TPEgWmfYmLP1Mb4PrxxK8kndNAPXmqexVAxmEuV7BrgKwHMAO4Gujd1lS30QOyv1",
+  "../assets/life/census.mjs": "sha384-CwNprAU5Gj9dbg5uDTiCdsmoGBJUTVC6dMtQTKst4yQRy3zXkRmSfcNLSt5VtpAU",
   "../assets/life/collection.mjs": "sha384-2sL7B4UjP7YgZfYUb1S4ZHLpO16OGLGoVu7Zneo0U0MrdryME/rZ8bml/+U6OlHX",
   "../assets/life/course.mjs": "sha384-DkdutjhRYYbydYELz/WSm++zHAsND4oqS8CP+MIwP2QSh0Vv1UR5wm8BK4ynEAph",
-  "../assets/life/hand.mjs": "sha384-tMQ/R7KTkIXSyR/q5ufxzHVL5fbTvzf/FOyUrgbHMNRm4sj2OHfGyQi06oPJ+wfC",
+  "../assets/life/hand.mjs": "sha384-nn2lY0PB4HQrkCqfM5TqBYZYIhkKfNjb2sFqE21pTz/ToukErHI449L/IkHolgnp",
   "../assets/life/island.mjs": "sha384-abda2Pq6b0ivDGCTkeHeWCQcNjPJsW3tH1Mc7BRNVEg+qUlOCTL8cFu5xdY2Alvr",
-  "../assets/life/main.mjs": "sha384-/AUgXpd60/FTMv8R12F0+yUXBZWJzxUf5pStxzUBFCsaEW7Zs+zkua9o+37yc1xK",
-  "../assets/life/path.mjs": "sha384-Wf5BIAPWSugXY+emxaIMRYFtxtsp24aXf3a/c3lwFfVGp5dckd9akP+4eBl1UNte",
+  "../assets/life/main.mjs": "sha384-MqO31Xy5pMmo5wSky9YrhphCAkg4T/S91MX5ocGTy+gvWTG6equlckFwTUlwDX6C",
+  "../assets/life/path.mjs": "sha384-rgA+I4ZjvpA0DRIJDf9ua+Tm0ZzJxMr7WiTWASu3Zqim9EquavapllhZdBfGTTA4",
   "../assets/life/people.mjs": "sha384-nMoUwkKnum958OoPB/xdEqIZW/4kW7+tSblCAxxoCxG+MGFMQqENVkPu0l/09FrS",
   "../assets/life/picture.mjs": "sha384-zXYvYv5cnlS1fz2+GGVpZPZPMWyAI9D0MMs0mHfSB4UAomfKzexfs+wtn5ZaYE4P",
-  "../assets/life/relief.mjs": "sha384-QiaAUofdAzq+DoMhuxeeZBq/2xTdEfRZWaHBecqi3q1DVO/rDDKgSzIh0eD2Qn9M",
+  "../assets/life/relief.mjs": "sha384-y8PmlOtQkVzpbO1tZdVkKRSRkNAfGX09Dvonxm/9QnrDbaDlca0UD43whhCnMhDV",
   "../assets/life/rule.mjs": "sha384-w5hjpNdAOQHXGlUMTJAO9+4g6RVf4BEkWKbx+fYNV/7HXhBBNFSQFH18nCE1PxXz",
-  "../assets/life/tiles.mjs": "sha384-DPUT6+JFXgijhoM5jh/IYPMVqZfzG+FcNCSuwEh82ZRWOi6PxmOk97jp+oq8tk+z",
+  "../assets/life/tiles.mjs": "sha384-u2RRIha+HfxgYBV+sJAr3/3Pu1CcehseOijaMFIH3UhYjqFX9YWKBhDrwXLUDfcU",
   "../assets/life/timeline.mjs": "sha384-ZjYWCgkBGzGKaAr+kyo1jQWMkYxvTMf/dNpV2vllUdkYgVXJ32WeuSb1cbiHpJtc",
   "../assets/life/trail.mjs": "sha384-TGeQzE/BjBcAgM6dkck+TehfEF6R+I+RrB2t9XCHgqeGZZV83xWicuSpbvmgfjCC",
-  "../assets/life/words.mjs": "sha384-3PiaNuUTVLbcp+pnU8/RUiP7JaOjakQmfbmFMg/hsNJMa3J3y0MPPYh+x+SzZEAw",
+  "../assets/life/words.mjs": "sha384-mRlJfg6CJ2ZjsssiWdFy0MENwtuxi/oE63OLLLsM5kh6zM3I7VQhBRAVoGgN4IGP",
   "../assets/machine/controls.mjs": "sha384-UNGHh3ibAEuHbPyA7n8lu8DtfV9tKjHTndXCeAtKbrnS56p6dQl3iOnUh8VpFoqL",
   "../assets/play/canvas.mjs": "sha384-JnKDpLfqkhgzo8Koe29OiLRyHNhtbiBxfSl63EhI0CISxmN3Sq9Hg0nQLGuvQ9El",
   "../assets/play/drawer.mjs": "sha384-sTy/BKJlBBvHzaf8DfS/em7UgqL6DPdsTMoKxTI08EjBDm0KpIQzVFZ4wl8qGcRD",
   "../assets/play/page.mjs": "sha384-kEvJkhLGUifOszDgzcZyW/G5/SMm22HcTu6Dsms7NViIWBYr5bR3zEjbWadXjaxs",
+  "../assets/play/scene.mjs": "sha384-Dl/NVPem3hfwn/YQ+7Rwb8/E8YGxX8GgTUJfaSCaJ8QI+pXCUHGpZmUQuUJ7c2xk",
   "../assets/relief/camera.mjs": "sha384-DekcTfGOfa42Q/AidJ+zVzS0WjVceot+nHBc90lT5IE7iztgN0mtGV1fSgZxoQ77",
   "../assets/relief/finish.mjs": "sha384-oP3N++wcWV6q/j1Ch/CJjlJWuxuMOV3c8pKwdTm3FsJzH3+Q42h99MsrgDLB+2J6",
   "../assets/relief/gl.mjs": "sha384-fjK39rwTegZSThE1t0TLdrYv701xDNVfLZT8N7G8i8UGyJx9Ary7EUnEB1uoLd8q",
@@ -67,14 +68,14 @@
   "../assets/relief/smoke.mjs": "sha384-/2kzhsj+vBiD5UwrMf7mcb4o12oi6r4CeiqiduVfBLHOxODi1WmAoKmBITlGjvMe",
   "../assets/relief/space.mjs": "sha384-Nn1RPVIf3aCoR/7yclS+OZs4xG3dEMM9ETLErTiMYU4CVSpwU64eUCrPrMkW8pLR",
   "../assets/relief/stage.mjs": "sha384-Xe1QOrHJ5X6MiADVSa+THJAJl8p2JlVKT8IejCQXRTlDu0RKJ0CTo5QVwOHalRBF",
-  "../assets/system/forms.mjs": "sha384-HiMWn0lCjHmEuYOZdKFqKO7ovzKb7r/2UTqBXt383WiC3CXr8HiKIinZI7zb4V5O",
+  "../assets/system/forms.mjs": "sha384-Su3j6PmBYQdtaR71o796ppmepAwqzdUW81GlcokdoBQveNHVsFQY5GUgvQmHwrYl",
   "../assets/system/life.mjs": "sha384-xs51TjWniP+TqmiegO8NFbS2TbInQ8pFJ+d+GlSUAAZE/tMKVnhO50Tbj100vdf6",
   "../assets/system/noise.mjs": "sha384-5Jq0/tBvIwMqZVBJl+KlvTYtHmQOTgOnIhrbXse7VrD8gzi9XfswFq7TtuAfqBs7",
   "../assets/system/random.mjs": "sha384-YUrNUgVTTv1ZvGsFFX5LwoV9oWAwPVb1t/iL2MiH5OE0fqM6VhqgK1FMD76nvKKm",
   "../assets/system/values.mjs": "sha384-U6IBM+5WsZAvVVAS5N366bBvh4NjoAl+ClRk7X0mPKV+iH2biUWg8QJyMbfNvzTT"
  }
 }</script>
-  <script type="module" src="../assets/life/main.mjs" integrity="sha384-/AUgXpd60/FTMv8R12F0+yUXBZWJzxUf5pStxzUBFCsaEW7Zs+zkua9o+37yc1xK"></script>
+  <script type="module" src="../assets/life/main.mjs" integrity="sha384-MqO31Xy5pMmo5wSky9YrhphCAkg4T/S91MX5ocGTy+gvWTG6equlckFwTUlwDX6C"></script>
 </head>
 <body>
   <a class="skip" href="#testo">Skip to the text</a>

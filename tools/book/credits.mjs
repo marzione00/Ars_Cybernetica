@@ -106,8 +106,8 @@ ${h2('calcolo')}
     )}</p>
 ${h2('dati')}
     <p>${both(
-      'Il sito non raccoglie dati e non usa cookie. Nel browser restano la scelta del tema, il livello di lettura e una copia dei file del sito, che ne permette l’uso senza rete.',
-      'The site collects no data and uses no cookies. The browser keeps the choice of the theme, the reading level and a copy of the files of the site, which allows its use without a network.',
+      'Il sito non raccoglie dati e non usa cookie. Nel browser restano la scelta del tema, il livello di lettura, le figure conservate e le sfide risolte in Ludus Vitae, la partita in corso di Coabitanti e una copia dei file del sito, che ne permette l’uso senza rete.',
+      'The site collects no data and uses no cookies. The browser keeps the choice of the theme, the reading level, the figures kept and the challenges solved in Ludus Vitae, the match in progress of Cohabitants and a copy of the files of the site, which allows its use without a network.',
     )}</p>
 ${h2('ripresi')}
     <ul>

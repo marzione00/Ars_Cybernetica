@@ -127,17 +127,17 @@ export default {
     'The other species changes a trait. The first has not moved, and yet its fitness goes down to {0}, because the ground under it is different.',
   'La salita ricomincia da una posizione che prima era la migliore, e termina su un’altra cima, a {0}.':
     'The climb begins again from a position that was the best before, and ends on another peak, at {0}.',
-  'L’altra specie cambia di nuovo. L’adattamento torna a {0}.':
-    'The other species changes again. The fitness goes back to {0}.',
-  'Dopo tre salite la specie si trova a {0}, quanto alla fine della prima. Il lavoro compiuto è servito a compensare i movimenti dell’altra.':
-    'After three climbs the species stands at {0}, about where it was at the end of the first. The work done has served to make up for the movements of the other.',
+  'L’altra specie cambia ancora. L’adattamento scende di nuovo, a {0}.':
+    'The other species changes once more. The fitness goes down again, to {0}.',
+  'Dopo tre salite la specie si trova a {0}, un poco più in basso che alla fine della prima. Il lavoro compiuto è servito a compensare i movimenti dell’altra.':
+    'After three climbs the species stands at {0}, a little lower than at the end of the first. The work done has served to make up for the movements of the other.',
   // figures/chase/halt.mjs
   'La quota delle coppie di specie ancora in corsa: con C uguale a uno quasi tutte si fermano entro cinquecento generazioni, con C uguale a otto quelle con K uguale a due non si fermano mai':
     'The share of pairs of species still running: with C equal to one almost all stop within five hundred generations, with C equal to eight those with K equal to two never stop',
   generazioni: 'generations',
   'coppie ancora in corsa': 'pairs still running',
   'K = {0}': 'K = {0}',
-  'Ogni carattere risente di un solo carattere dell’altra specie. Quasi tutte le coppie si fermano entro mille generazioni, e tanto prima quanto maggiore è K. Dopo duecento generazioni è ancora in corsa il {0} di quelle con K = 16 e il {1} di quelle con K = 2.':
+  'Ogni carattere risente di un solo carattere dell’altra specie. Quasi tutte le coppie si fermano entro mille generazioni, e tanto prima quanto maggiore è K. Dopo duecento generazioni è ancora in corsa il {0} di quelle con K = 16 e l’{1} di quelle con K = 2.':
     'Every trait is affected by a single trait of the other species. Almost all the pairs stop within a thousand generations, and the sooner the greater K is. After two hundred generations {0} of those with K = 16 and {1} of those with K = 2 are still running.',
   'Ogni carattere risente di otto caratteri dell’altra. Con K = 2 nessuna delle mille coppie si è fermata, con K = 16 lo ha fatto la maggior parte.':
     'Every trait is affected by eight traits of the other. With K = 2 none of the thousand pairs has stopped, with K = 16 most of them have.',
@@ -211,7 +211,7 @@ export default {
     'After {0} days one is back at the starting point. The share of the cards that pass has oscillated up to {1}, and on average it has been one half.',
   'schede che passano: {0}': 'cards that pass: {0}',
   // figures/chase/pair.mjs
-  'Due paesaggi affiancati, fatti di colonne di altezza diversa; su ciascuno una specie sta su una cima, e due frecce indicano che ogni passo dell’una sposta il terreno dell’altra':
+  'Due paesaggi affiancati, fatti di colonne di altezza diversa; su ciascuno una specie sta su una cima, e due archi indicano che ogni passo dell’una sposta il terreno dell’altra':
     'Two landscapes side by side, made of columns of different heights; on each a species stands on a peak, and two arcs show that every step of the one moves the ground of the other',
   'chi scrive le schede': 'the writer of the cards',
   'chi le esamina': 'those who examine them',
@@ -663,7 +663,6 @@ export default {
   // figures/daisies/memory.mjs
   'La temperatura del pianeta con i fiori, mentre la stella si accende e mentre si spegne: i fiori scomparsi a una luce di un virgola sei ritornano soltanto quando essa è scesa a un virgola due':
     'The temperature of the planet with the flowers, while the star brightens and while it fades: the flowers that vanished at a light of one point six return only when it has fallen to one point two',
-  'temperatura del pianeta, in gradi': 'temperature of the planet, in degrees',
   'la stella si accende': 'the star brightens',
   'la stella si spegne': 'the star fades',
   'Mentre la stella si accende i fiori resistono fino a una luce di {0}, poi scompaiono in un tempo breve.':
@@ -673,6 +672,7 @@ export default {
   // figures/daisies/nearby.mjs
   'La temperatura del pianeta contro la luce in tre casi: regolata quando ogni fiore raffredda o scalda soprattutto sé stesso, identica a quella di un pianeta nudo quando l’effetto è uguale per tutti, spinta verso gli estremi quando l’effetto locale ha il segno opposto':
     'The temperature of the planet against the light in three cases: regulated when every flower cools or warms itself most of all, identical to that of a bare planet when the effect is the same for all, pushed towards the extremes when the local effect has the opposite sign',
+  'temperatura del pianeta, in gradi': 'temperature of the planet, in degrees',
   'il fiore bianco è più fresco del pianeta': 'the white flower is cooler than the planet',
   'tutti i fiori hanno la stessa temperatura': 'all the flowers have the same temperature',
   'il fiore bianco è più caldo del pianeta': 'the white flower is warmer than the planet',
@@ -910,8 +910,8 @@ export default {
   'scarto che rimane, in giri': 'deviation that remains, in turns',
   'Senza regolatore la macchina perde tutti i {0} giri che il vento le toglie.':
     'Without a governor the engine loses all the {0} turns that the wind takes from it.',
-  'Con una forza di {0} lo scarto è di {1} giri, il {2} di quello iniziale.':
-    'With a strength of {0} the deviation is {1} turns, {2} of the initial one.',
+  'Con una forza di {0} lo scarto è di {1} giri, {2} centesimi di quello iniziale.':
+    'With a strength of {0} the deviation is {1} turns, {2} hundredths of the initial one.',
   'Bastano {0} parti di vapore per giro perché lo scarto scenda a {1}.':
     '{0} parts of steam for each turn are enough for the deviation to go down to {1}.',
   'scarto: {0} giri': 'deviation: {0} turns',
@@ -1611,7 +1611,7 @@ export default {
     'With four units every further connection takes away a little stability. When all are present {0} of it is left.',
   'Con otto la discesa è più rapida, e a metà dei collegamenti la stabilità è già rara.':
     'With eight the descent is quicker, and at half of the connections stability is already rare.',
-  'Con dodici vi è quasi una soglia. Al dieci per cento dei collegamenti sono stabili {0} degli apparecchi, al trenta per cento il {1}.':
+  'Con dodici vi è quasi una soglia. Al dieci per cento dei collegamenti è stabile il {0} degli apparecchi, al trenta per cento il {1}.':
     'With twelve there is almost a threshold. At ten per cent of the connections {0} of the apparatuses are stable, at thirty per cent {1}.',
   // figures/search/jumps.mjs
   'I livelli di quattro vasche nelle prime dieci ore: alcuni raggiungono il limite, i selettori scattano, e dopo pochi tentativi tutti ritornano verso lo zero':
@@ -1950,7 +1950,7 @@ export default {
   'luce del Sole, uno è quella attuale': 'light of the Sun, one is the present one',
   'la luce diminuisce': 'the light decreases',
   'la luce aumenta': 'the light increases',
-  'Se il Sole si indebolisce la Terra si raffredda poco alla volta. Con il {0} di luce in meno il ghiaccio oltrepassa la soglia, e in pochi decenni copre ogni cosa.':
+  'Se il Sole si indebolisce la Terra si raffredda poco alla volta. Con l’{0} di luce in meno il ghiaccio oltrepassa la soglia, e in pochi decenni copre ogni cosa.':
     'If the Sun grows weaker the Earth cools little by little. With {0} less light the ice goes beyond the threshold, and in a few decades covers everything.',
   'Restituendo la luce perduta il ghiaccio rimane. Per scioglierlo occorrerebbe il {0} di luce in più di oggi, che il Sole non raggiungerà prima di due miliardi di anni.':
     'If the light that has been lost is restored the ice remains. To melt it {0} more light than today would be needed, which the Sun will not reach for another two billion years.',
@@ -2042,10 +2042,7 @@ export default {
   Specie: 'Species',
   Storia: 'Story',
   Partita: 'Match',
-  Vista: 'View',
   'Isola intera': 'Whole island',
-  Avvicina: 'Approach',
-  Allontana: 'Move away',
   // game/people.mjs
   'in {0}': 'in {0}',
   'Preferisce {0}°. Colonie {1}, territori {2}': 'It prefers {0}°. Colonies {1}, territories {2}',
@@ -2060,13 +2057,10 @@ export default {
   'Non c’è più posto.': 'There is no more room.',
   // game/relief.mjs
   'L’isola. Le frecce spostano il segno da un territorio all’altro, Invio lo sceglie, le frecce con Maiuscole girano la vista':
-    'The island. The arrows move the sign from a territory to another, Enter chooses it, the arrows with Shift turn the view',
+    'The island. The arrows move the mark from one territory to another, Enter chooses it, the arrows with Shift turn the view',
   // game/setup.mjs
   'le nubi raffreddano': 'clouds cool',
   'i virus colpiscono chi è fitto': 'viruses strike whoever is dense',
-  Disegno: 'Drawing',
-  'in rilievo': 'in relief',
-  piano: 'flat',
   'Nuova isola': 'New island',
   'Partita guidata': 'Guided match',
   'Chi governa': 'Who governs',
@@ -2168,14 +2162,14 @@ export default {
   capitolo: 'chapter',
   'Il testo non è disponibile.': 'The text is not available.',
   'Il programma non è ancora stato eseguito.': 'The program has not been run yet.',
-  'Questo programma proviene da un collegamento. Leggilo, poi premi Esegui.':
-    'This program comes from a link. Read it, then press Run.',
+  'Questo programma proviene da un collegamento. Conviene leggerlo prima di premere Esegui.':
+    'This program comes from a link. It is best read before pressing Run.',
   'Apri l’officina in una scheda propria.': 'Open the workshop in a tab of its own.',
   'L’officina non si apre dentro un’altra pagina.': 'The workshop does not open inside another page.',
   // lab/sharing.mjs
   'sistema.txt': 'system.txt',
-  'Il programma è troppo lungo per un collegamento: scarica il file.':
-    'The program is too long for a link: download the file.',
+  'Il programma è troppo lungo per un collegamento. Si può scaricare il file.':
+    'The program is too long for a link. The file can be downloaded instead.',
   'Collegamento copiato: apre questo programma.': 'Link copied: it opens this program.',
   'Il collegamento è nella barra degli indirizzi.': 'The link is in the address bar.',
   // lab/shelf.mjs
@@ -2191,11 +2185,10 @@ export default {
   // lamps/crowd.mjs
   'Per ogni numero di lampade osservate, la quota di lampade ferme e la quota di errori che si diffondono; una linea verticale segna la soglia':
     'For every number of lamps watched, the share of lamps at rest and the share of errors that spread; a vertical line marks the threshold',
-  'lampade osservate da ciascuno': 'lamps watched by each',
   quota: 'share',
   'errori che si diffondono': 'errors that spread',
-  '{0} reti di cento lampade per ogni valore, con una risposta accesa {1} delle volte. Secondo il calcolo la soglia si trova a {2} lampade osservate.':
-    '{0} networks of a hundred lamps for each value, with a lighted answer {1} of the time. According to the calculation the threshold lies at {2} lamps watched.',
+  '{0} reti di cento lampade per ogni valore, nelle quali la risposta «accesa» ha frequenza {1}. Secondo il calcolo la soglia si trova a {2} lampade osservate.':
+    '{0} networks of a hundred lamps for each value, in which the answer “lit” has frequency {1}. According to the calculation the threshold lies at {2} lamps watched.',
   'Reti con {0} lampade osservate…': 'Networks with {0} lamps watched…',
   'Molte reti': 'Many networks',
   'Una rete sola può essere fortunata. Per sapere che cosa sia ordinario se ne costruiscono molte a caso, si lascia che si calmino, e in ciascuna si inverte una lampada.':
@@ -2248,7 +2241,7 @@ export default {
   Comandi: 'Commands',
   'Un rintocco': 'One stroke',
   'Un errore a caso': 'An error at random',
-  'Lampade osservate da ciascuno': 'Lamps watched by each',
+  'Lampade osservate da ciascuna': 'Lamps watched by each',
   'Frequenza della risposta «accesa»': 'Frequency of the answer “lit”',
   'Rintocchi al secondo': 'Strokes per second',
   'La regola di una lampada': 'The rule of a lamp',
@@ -2289,11 +2282,11 @@ export default {
   'Posti occupati': 'Places occupied',
   'Sei luoghi da visitare': 'Six places to visit',
   // life/hand.mjs
+  Conserva: 'Keep',
+  'Posa la mano': 'Put it down',
   'La figura in mano': 'The shape in the hand',
   Gira: 'Turn',
   Rifletti: 'Reflect',
-  Conserva: 'Keep',
-  'Posa la mano': 'Put it down',
   'Prendi una figura dal selciato': 'Take a shape from the pavement',
   'La mia raccolta': 'My collection',
   'Si tocchi una figura sul selciato: entra nella mano con tutti i sassi che la toccano.':
@@ -2413,21 +2406,22 @@ export default {
     'Gosper’s gun sends out a glider every thirty generations.',
   'Con un’altra regola, nella quale una casella si riempie anche accanto a sei vicine, si raddoppia ogni dodici generazioni.':
     'Under another rule, in which a square also fills beside six others, it doubles every twelve generations.',
-  'Due sassi vicini, che a ogni onda si mettono di traverso. È la figura più comune.':
-    'Two neighbouring stones, which turn crosswise at every wave. It is the commonest shape.',
-  'Tre sassi distanti che ruotano di mezzo giro a ogni onda.':
-    'Three separate stones that make half a turn at every wave.',
-  'Tre sassi che diventano quattro, e ritornano ogni quattro onde.':
-    'Three stones that become four, and come back every four waves.',
-  'Sei sassi intorno a una colonna vuota, che ogni tre onde ritornano.':
-    'Six stones around an empty column, which come back every three waves.',
-  'Dieci sassi che ogni cinque onde si ritrovano una colonna più in là.':
-    'Ten stones that every five waves stand one column further on.',
-  'Dodici sassi in cerchio, che crescono fino a sessantasei e ritornano dodici ogni quindici onde.':
-    'Twelve stones in a circle, which grow to sixty-six and are twelve again every fifteen waves.',
-  'Ventiquattro sassi, con un periodo di dodici onde.': 'Twenty-four stones, with a period of twelve waves.',
-  'Un disegno con la simmetria di un cristallo di neve. Cambia aspetto a ogni onda e la conserva, se il selciato è abbastanza grande.':
-    'A design with the symmetry of a snow crystal. It changes its looks at every wave and keeps the symmetry, if the pavement is large enough.',
+  'Due sassi vicini, che a ogni generazione si mettono di traverso. È la figura più comune.':
+    'Two neighbouring stones, which turn crosswise at every generation. It is the commonest shape.',
+  'Tre sassi distanti che ruotano di mezzo giro a ogni generazione.':
+    'Three separate stones that make half a turn at every generation.',
+  'Tre sassi che diventano quattro, e ritornano ogni quattro generazioni.':
+    'Three stones that become four, and come back every four generations.',
+  'Sei sassi intorno a una colonna vuota, che ogni tre generazioni ritornano.':
+    'Six stones around an empty column, which come back every three generations.',
+  'Dieci sassi che ogni cinque generazioni si ritrovano una colonna più in là.':
+    'Ten stones that every five generations stand one column further on.',
+  'Dodici sassi in cerchio, che crescono fino a sessantasei e ritornano dodici ogni quindici generazioni.':
+    'Twelve stones in a circle, which grow to sixty-six and are twelve again every fifteen generations.',
+  'Ventiquattro sassi, con un periodo di dodici generazioni.':
+    'Twenty-four stones, with a period of twelve generations.',
+  'Un disegno con la simmetria di un cristallo di neve. Cambia aspetto a ogni generazione e la conserva, se il selciato è abbastanza grande.':
+    'A design with the symmetry of a snow crystal. It changes its looks at every generation and keeps the symmetry, if the pavement is large enough.',
   Restare: 'Staying',
   'Sui quadrati, con quattro sassi, ottenere una figura che non cambi più.':
     'On squares, with four stones, obtain a shape that no longer changes.',
@@ -2455,6 +2449,26 @@ export default {
   'Si lasci un posto vuoto nel mezzo.': 'Leave an empty place in the middle.',
   'È l’anello. Con non più di sei sassi, in un cerchio di sette posti, tre è l’unico periodo dispari possibile.':
     'It is the ring. With no more than six stones, in a circle seven places wide, three is the only odd period possible.',
+  'Dodici tempi': 'Twelve beats',
+  'Con cinque sassi ottenere una figura che ritorni ogni dodici generazioni.':
+    'With five stones obtain a shape that comes back every twelve generations.',
+  'Due sassi si toccano, e gli altri tre stanno a due passi, in modo da formare un arco.':
+    'Two stones touch, and the other three lie two steps apart, so as to form an arc.',
+  'Fra i 435.897 modi di posare cinque sassi in un cerchio di sette posti, 648 danno questo periodo.':
+    'Of the 435,897 ways of laying five stones in a circle seven places wide, 648 give this period.',
+  'Vita lunga': 'A long life',
+  'Con quattro sassi, far durare il cambiamento almeno {0} generazioni.':
+    'With four stones, make the change last at least {0} generations.',
+  'Due coppie di sassi, a tre passi l’una dall’altra.': 'Two pairs of stones, three steps apart.',
+  'In un cerchio di sette posti nessun altro inizio con quattro sassi dura di più.':
+    'In a circle seven places wide no other beginning with four stones lasts longer.',
+  'Cinque sassi, molto rumore': 'Five stones, much noise',
+  'Sui quadrati, con cinque sassi, far durare il cambiamento almeno {0} generazioni.':
+    'On squares, with five stones, make the change last at least {0} generations.',
+  'Tre sassi in colonna, uno accanto a quello di mezzo, uno accanto a quello in cima, dall’altra parte.':
+    'Three stones in a column, one beside the middle one, one beside the top one, on the other side.',
+  'È il pentomino che Conway seguì a mano. Su un reticolo senza confini si calma dopo 1.103 generazioni.':
+    'It is the pentomino that Conway followed by hand. On a boundless board it calms down after 1,103 generations.',
   'Il sasso che manca': 'The missing stone',
   'A questa figura manca un sasso. Con quello giusto si mette in cammino.':
     'This shape lacks a stone. With the right one it sets off.',
@@ -2490,26 +2504,6 @@ export default {
     'The second glider can come from the side, and must meet the first within thirty generations.',
   'Se A è l’aliante che c’era e B il secondo, i posti accesi rispondono «A e non B». Con molte porte come questa si compone qualunque calcolo.':
     'If A is the glider that was there and B the second one, the lit places answer “A and not B”. With many gates like this any calculation can be composed.',
-  'Dodici tempi': 'Twelve beats',
-  'Con cinque sassi ottenere una figura che ritorni ogni dodici generazioni.':
-    'With five stones obtain a shape that comes back every twelve generations.',
-  'Due sassi si toccano, e gli altri tre stanno a due passi, in modo da formare un arco.':
-    'Two stones touch, and the other three lie two steps apart, so as to form an arc.',
-  'Fra i 435.897 modi di posare cinque sassi in un cerchio di sette posti, 648 danno questo periodo.':
-    'Of the 435,897 ways of laying five stones in a circle seven places wide, 648 give this period.',
-  'Vita lunga': 'A long life',
-  'Con quattro sassi, far durare il cambiamento almeno {0} generazioni.':
-    'With four stones, make the change last at least {0} generations.',
-  'Due coppie di sassi, a tre passi l’una dall’altra.': 'Two pairs of stones, three steps apart.',
-  'In un cerchio di sette posti nessun altro inizio con quattro sassi dura di più.':
-    'In a circle seven places wide no other beginning with four stones lasts longer.',
-  'Cinque sassi, molto rumore': 'Five stones, much noise',
-  'Sui quadrati, con cinque sassi, far durare il cambiamento almeno {0} generazioni.':
-    'On squares, with five stones, make the change last at least {0} generations.',
-  'Tre sassi in colonna, uno accanto a quello di mezzo, uno accanto a quello in cima, dall’altra parte.':
-    'Three stones in a column, one beside the middle one, one beside the top one, on the other side.',
-  'È il pentomino che Conway seguì a mano. Su un reticolo senza confini si calma dopo 1.103 generazioni.':
-    'It is the pentomino that Conway followed by hand. On a boundless board it calms down after 1,103 generations.',
   // machine/curve.mjs
   '{0} al variare di {1}': '{0} as {1} changes',
   'Ogni punto è la media di {0} campioni. La linea verticale indica il valore scelto con il cursore.':
@@ -2631,7 +2625,7 @@ export default {
   'I posti per la memoria sono {0}.': 'The places for memory are {0}.',
   '{0} è il passaggio di {1} schede dell’isola, ciascuna in {2} copie al giorno in media.':
     '{0} is the passage of {1} cards of the island, each in {2} copies a day on average.',
-  'Ogni giorno ne viene sostituito il {0}.': 'Every day {0} of them are replaced.',
+  'Quota sostituita ogni giorno: {0}.': 'Share replaced every day: {0}.',
   'Le schede estranee sono {0} al giorno.': 'The foreign cards are {0} a day.',
   '{0} è il servizio dell’ufficio per {1} giorni: delle {2} schede estranee arrivate ne sono state scoperte {3}, e i falsi allarmi sono stati {4}.':
     '{0} is the service of the office for {1} days: of the {2} foreign cards that arrived {3} were discovered, and the false alarms were {4}.',
@@ -2724,6 +2718,13 @@ export default {
   'Abitabile per {0} miliardi di anni su {1}.': 'Habitable for {0} billion years out of {1}.',
   // play/drawer.mjs
   Strumenti: 'Tools',
+  // play/scene.mjs
+  Disegno: 'Drawing',
+  'in rilievo': 'in relief',
+  piano: 'flat',
+  Vista: 'View',
+  Avvicina: 'Approach',
+  Allontana: 'Move away',
   // system/budget.mjs
   'Il programma richiede troppi calcoli.': 'The program asks for too much work.',
   // system/compile.mjs

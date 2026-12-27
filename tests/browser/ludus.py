@@ -278,6 +278,35 @@ def relief(base):
     )
 
 
+def moving(base):
+    """Without the preference for less motion the columns rise, and time goes on by itself until it is stopped."""
+    with chromium() as context:
+        page = watched(context, base)
+        ready(page, base + PAGE)
+        press(page, 'Avvia')
+        page.wait_for_timeout(1500)
+        press(page, 'Ferma')
+        held = numbers(page)
+        assert held[0] >= 3
+        page.wait_for_timeout(600)
+        assert numbers(page) == held
+        assert not page.wrong, page.wrong
+    report('il corso si avvia e si ferma')
+
+
+def finger(base):
+    """On a phone a touch lays a stone."""
+    with chromium(viewport={'width': 390, 'height': 800}, has_touch=True, is_mobile=True) as context:
+        page = watched(context, base)
+        ready(page, base + PAGE)
+        press(page, 'Svuota')
+        for left in (1, 0):
+            page.locator('.board').tap(position={'x': 200, 'y': 320})
+            assert numbers(page)[1] == left
+        assert not page.wrong, page.wrong
+    report('telefono: un tocco posa un sasso, un altro lo toglie')
+
+
 def main():
     with serve() as base:
         with chromium(reduced_motion='reduce') as context:
@@ -291,6 +320,8 @@ def main():
             rooms(page, base)
             assert not page.wrong, page.wrong
         relief(base)
+        moving(base)
+        finger(base)
     print('SUPERATA: ludus')
 
 

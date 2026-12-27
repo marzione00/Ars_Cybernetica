@@ -1,62 +1,204 @@
-// Oscillators of the hexagonal game of life B2/S35, looked for in random soups with and without symmetry. Axial coordinates.
+/* Looks for the figures of the pavement that come back equal to themselves, under the rule of the chapter: a stone is born
+   beside two and stays beside three or five. It fills small regions at random, mostly with a symmetry, waits until the
+   board repeats itself, separates the figures that remain and prints the smallest that it has found for each period.
+
+     gcc -O3 -march=native -o /tmp/periods tools/periods.c
+     /tmp/periods 1 3600 > /tmp/found-1.txt        a seed, and for how many seconds it searches
+     node tools/periods.mjs /tmp/found-*.txt       checks what has been found and writes site/assets/life/periods.mjs
+
+   Each line is: period, number of stones, and the places of the stones as q,r in the coordinates that turn. */
 #include <stdint.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 #include <time.h>
-typedef unsigned __int128 row;
-#define N 128
-static uint64_t seed;
-static uint64_t rnd(void){uint64_t z=(seed+=0x9e3779b97f4a7c15ULL);z=(z^(z>>30))*0xbf58476d1ce4e5b9ULL;z=(z^(z>>27))*0x94d049bb133111ebULL;return z^(z>>31);}
-static unsigned B=4,S=40; // masks
-static void step(const row*a,row*b){
-  static const row EDGE=((row)7)|((row)7<<125);
-  for(int y=0;y<N;y++){
-    if(y<3||y>=N-3){b[y]=0;continue;}
-    row u=a[y-1],d=a[y+1],c=a[y];
-    if(!(u|d|c)){b[y]=0;continue;}
-    row n0=c<<1,n1=c>>1,n2=u,n3=d,n4=u>>1,n5=d<<1; // (x-1),(x+1),(y-1),(y+1),(x+1,y-1),(x-1,y+1)
-    row s1=n0^n1^n2,c1=(n0&n1)|(n2&(n0^n1)),s2=n3^n4^n5,c2=(n3&n4)|(n5&(n3^n4));
-    row b0=s1^s2,k=s1&s2,b1=c1^c2^k,b2=(c1&c2)|(k&(c1^c2)),out=0;
-    for(int i=1;i<7;i++){unsigned w=((B>>i)&1)|(((S>>i)&1)<<1);if(!w)continue;
-      row is=((i&1)?b0:~b0)&((i&2)?b1:~b1)&((i&4)?b2:~b2);out|=is&((w&1?~c:0)|(w&2?c:0));}
-    b[y]=out&~EDGE;
-  }
+
+#define SIDE 128      /* places in a row of the board, and rows */
+#define MIDDLE 64     /* the place of the board where the coordinates are 0,0 */
+#define BORDER 3      /* rows and columns that always stay empty */
+#define CLEAR 8       /* a figure closer than this to the border may have been spoilt by it */
+#define PATIENCE 4000 /* generations after which a board that does not repeat itself is abandoned */
+#define LONGEST 3000  /* the longest cycle that is examined */
+
+typedef unsigned __int128 Row; /* one bit for each place */
+typedef Row Board[SIDE];
+typedef struct {
+    int x, y;
+} Place;
+
+/* ---- Chance: splitmix64 */
+static uint64_t state;
+static uint64_t drawn(void) {
+    uint64_t z = (state += 0x9e3779b97f4a7c15ULL);
+    z = (z ^ (z >> 30)) * 0xbf58476d1ce4e5b9ULL;
+    z = (z ^ (z >> 27)) * 0x94d049bb133111ebULL;
+    return z ^ (z >> 31);
 }
-static int pop(const row*a){int s=0;for(int y=0;y<N;y++)s+=__builtin_popcountll((uint64_t)a[y])+__builtin_popcountll((uint64_t)(a[y]>>64));return s;}
-static inline int get(const row*a,int x,int y){return (int)((a[y]>>x)&1);}
-static void put(row*a,int q,int r){a[r+64]|=(row)1<<(q+64);}
-static int best[4096];
-int main(int argc,char**argv){
-  seed=argc>1?strtoull(argv[1],0,10):1; double lasts=argc>2?atof(argv[2]):60; time_t t0=time(0); long tries=0;
-  static row a[N],b[N],m[N],all[N];
-  while(difftime(time(0),t0)<lasts){
-    tries++;
-    int kind=rnd()%8, R=3+rnd()%11; double dens=0.12+0.5*((rnd()>>11)*0x1p-53);
-    memset(a,0,sizeof a);
-    for(int q=-R;q<=R;q++)for(int r=-R;r<=R;r++){ if(abs(q+r)>R)continue; if((rnd()>>11)*0x1p-53>=dens*(kind==0?1:kind==3?0.3:kind==7?0.2:0.4))continue;
-      int turns=kind==0||kind==4?1:kind==1||kind==5?2:kind==2||kind==6?3:6; int mir=kind>=4;
-      int x=q,y=r; for(int k=0;k<6;k++){ if(k%(6/turns)==0){put(a,x,y); if(mir)put(a,y,x);} int nx=-y,ny=x+y;x=nx;y=ny; } }
-    memcpy(m,a,sizeof a); int t=0,power=1,lam=0,found=0;
-    while(t<4000){step(a,b);memcpy(a,b,sizeof a);t++;lam++;if(!memcmp(a,m,sizeof a)){found=1;break;}if(lam==power){memcpy(m,a,sizeof a);power*=2;lam=0;}}
-    if(!found||!pop(a))continue;
-    // the whole that is ever alive in a cycle
-    int L=lam; if(L>3000)continue; memset(all,0,sizeof all);
-    static row st[3001][N]; memcpy(st[0],a,sizeof a);
-    for(int i=0;i<L;i++){for(int y=0;y<N;y++)all[y]|=st[i][y];step(st[i],st[i+1]);}
-    static unsigned char seen[N][N]; memset(seen,0,sizeof seen);
-    static int px[N*N],py[N*N];
-    for(int y=0;y<N;y++)for(int x=0;x<N;x++)if(get(all,x,y)&&!seen[y][x]){
-      int n=0,h=0,edge=0; px[n]=x;py[n++]=y;seen[y][x]=1;
-      while(h<n){int cx=px[h],cy=py[h++]; if(cx<8||cy<8||cx>119||cy>119)edge=1;
-        for(int dy=-2;dy<=2;dy++)for(int dx=-2;dx<=2;dx++){if(abs(dx+dy)>2)continue;int X=cx+dx,Y=cy+dy;if(X<0||Y<0||X>=N||Y>=N||seen[Y][X]||!get(all,X,Y))continue;seen[Y][X]=1;px[n]=X;py[n++]=Y;}}
-      if(edge)continue;
-      int p; for(p=1;p<=L;p++){if(L%p)continue;int same=1;for(int i=0;i<n&&same;i++)if(get(st[0],px[i],py[i])!=get(st[p],px[i],py[i]))same=0;if(same)break;}
-      if(p>4000)continue;
-      int least=1<<30,at=0; for(int i=0;i<p;i++){int c=0;for(int k=0;k<n;k++)c+=get(st[i],px[k],py[k]);if(c<least){least=c;at=i;}}
-      if(!best[p]||least<best[p]){best[p]=least; printf("%d %d %d ",p,least,kind); int x0=1<<30,y0=1<<30;for(int k=0;k<n;k++)if(get(st[at],px[k],py[k])){if(px[k]<x0)x0=px[k];if(py[k]<y0)y0=py[k];}
-        for(int k=0;k<n;k++)if(get(st[at],px[k],py[k]))printf("%d,%d ",px[k]-x0,py[k]-y0);printf("\n");fflush(stdout);}
+static double share(void) { return (double)(drawn() >> 11) * 0x1p-53; }
+
+/* ---- The board. The neighbours of x,y are x-1,y  x+1,y  x,y-1  x,y+1  x+1,y-1  x-1,y+1 */
+static int alive(const Board board, int x, int y) { return (int)((board[y] >> x) & 1); }
+
+/* A generation. The six neighbours of a whole row are added together, as numbers of three binary digits. */
+static void step(const Board board, Board next) {
+    static const Row MARGIN = ((Row)7) | ((Row)7 << (SIDE - BORDER));
+    for (int y = 0; y < SIDE; y++) {
+        const int inside = y >= BORDER && y < SIDE - BORDER;
+        if (!inside || !(board[y - 1] | board[y] | board[y + 1])) {
+            next[y] = 0;
+            continue;
+        }
+        const Row here = board[y], above = board[y - 1], below = board[y + 1];
+        const Row a = here << 1, b = here >> 1, c = above, d = below, e = above >> 1, f = below << 1;
+        const Row sum1 = a ^ b ^ c, carry1 = (a & b) | (c & (a ^ b));
+        const Row sum2 = d ^ e ^ f, carry2 = (d & e) | (f & (d ^ e));
+        const Row ones = sum1 ^ sum2, carry = sum1 & sum2;
+        const Row twos = carry1 ^ carry2 ^ carry;
+        const Row fours = (carry1 & carry2) | (carry & (carry1 ^ carry2));
+        const Row two = ~ones & twos & ~fours, three = ones & twos & ~fours, five = ones & ~twos & fours;
+        next[y] = ((~here & two) | (here & (three | five))) & ~MARGIN;
     }
-  }
-  fprintf(stderr,"prove %ld\n",tries);
+}
+static int empty(const Board board) {
+    for (int y = 0; y < SIDE; y++)
+        if (board[y]) return 0;
+    return 1;
+}
+
+/* ---- The beginning: a region filled at random, with one of eight symmetries */
+static void lay(Board board, int q, int r) { board[r + MIDDLE] |= (Row)1 << (q + MIDDLE); }
+static void sow(Board board) {
+    static const int TURNS[] = {1, 2, 3, 6}; /* equal looks in a whole turn */
+    static const double THIN[] = {1, 0.4, 0.4, 0.3, 0.4, 0.4, 0.4, 0.2}; /* the more the looks, the fewer the stones */
+    const int kind = (int)(drawn() % 8);
+    const int radius = 3 + (int)(drawn() % 11);
+    const double density = (0.12 + 0.5 * share()) * THIN[kind];
+    const int turns = TURNS[kind % 4], mirrored = kind >= 4;
+    memset(board, 0, sizeof(Board));
+    for (int q = -radius; q <= radius; q++)
+        for (int r = -radius; r <= radius; r++) {
+            if (abs(q + r) > radius || share() >= density) continue;
+            int x = q, y = r;
+            for (int sixth = 0; sixth < 6; sixth++) {
+                if (sixth % (6 / turns) == 0) {
+                    lay(board, x, y);
+                    if (mirrored) lay(board, y, x);
+                }
+                const int turned = x + y;
+                x = -y;
+                y = turned;
+            }
+        }
+}
+/* Follows a board until a state comes back, and gives the length of the cycle, or 0. Brent's method: the board is compared
+   with a state that is kept for twice as long each time. */
+static int settle(Board board) {
+    Board kept, next;
+    memcpy(kept, board, sizeof(Board));
+    int length = 0, wait = 1;
+    for (int t = 0; t < PATIENCE; t++) {
+        step(board, next);
+        memcpy(board, next, sizeof(Board));
+        length++;
+        if (!memcmp(board, kept, sizeof(Board))) return length <= LONGEST ? length : 0;
+        if (length == wait) {
+            memcpy(kept, board, sizeof(Board));
+            wait *= 2;
+            length = 0;
+        }
+    }
+    return 0;
+}
+
+/* ---- The figures of a cycle */
+static Board cycle[LONGEST + 1];   /* the states, one after the other */
+static Place figure[SIDE * SIDE];  /* the places that a figure ever occupies */
+static unsigned char seen[SIDE][SIDE];
+
+/* Gathers in figure what belongs together with a place: two places do, also when they only share a neighbour. It gives how
+   many they are, or 0 if they come too close to the border. */
+static int gather(const Board ever, Place first) {
+    int many = 0, spoilt = 0;
+    figure[many++] = first;
+    seen[first.y][first.x] = 1;
+    for (int i = 0; i < many; i++) {
+        const Place one = figure[i];
+        if (one.x < CLEAR || one.y < CLEAR || one.x >= SIDE - CLEAR || one.y >= SIDE - CLEAR) spoilt = 1;
+        for (int dy = -2; dy <= 2; dy++)
+            for (int dx = -2; dx <= 2; dx++) {
+                const int x = one.x + dx, y = one.y + dy;
+                if (abs(dx + dy) > 2 || x < 0 || y < 0 || x >= SIDE || y >= SIDE) continue;
+                if (seen[y][x] || !alive(ever, x, y)) continue;
+                seen[y][x] = 1;
+                figure[many++] = (Place){x, y};
+            }
+    }
+    return spoilt ? 0 : many;
+}
+/* The period of the figure itself, which divides that of the whole board. */
+static int periodOf(int many, int length) {
+    for (int period = 1; period < length; period++) {
+        if (length % period) continue;
+        int same = 1;
+        for (int i = 0; i < many && same; i++)
+            same = alive(cycle[0], figure[i].x, figure[i].y) == alive(cycle[period], figure[i].x, figure[i].y);
+        if (same) return period;
+    }
+    return length;
+}
+static int stones(int many, int moment) {
+    int count = 0;
+    for (int i = 0; i < many; i++) count += alive(cycle[moment], figure[i].x, figure[i].y);
+    return count;
+}
+static void print(int many, int period, int moment, int least) {
+    printf("%d %d", period, least);
+    for (int i = 0; i < many; i++)
+        if (alive(cycle[moment], figure[i].x, figure[i].y))
+            printf(" %d,%d", figure[i].x - MIDDLE, figure[i].y - MIDDLE);
+    printf("\n");
+    fflush(stdout);
+}
+/* Looks at each figure of a cycle, and prints it if it is the smallest known for its period. */
+static void examine(const Board board, int length) {
+    static int smallest[LONGEST + 1]; /* stones, for each period; 0: none found */
+    Board ever = {0};
+    memcpy(cycle[0], board, sizeof(Board));
+    for (int t = 0; t < length; t++) {
+        for (int y = 0; y < SIDE; y++) ever[y] |= cycle[t][y];
+        step(cycle[t], cycle[t + 1]);
+    }
+    memset(seen, 0, sizeof seen);
+    for (int y = 0; y < SIDE; y++)
+        for (int x = 0; x < SIDE; x++) {
+            if (seen[y][x] || !alive(ever, x, y)) continue;
+            const int many = gather(ever, (Place){x, y});
+            if (!many) continue;
+            const int period = periodOf(many, length);
+            int moment = 0;
+            for (int t = 1; t < period; t++)
+                if (stones(many, t) < stones(many, moment)) moment = t;
+            const int least = stones(many, moment);
+            if (smallest[period] && least >= smallest[period]) continue;
+            smallest[period] = least;
+            print(many, period, moment, least);
+        }
+}
+int main(int argc, char **argv) {
+    if (argc != 3) {
+        fprintf(stderr, "usage: periods SEED SECONDS\n");
+        return 1;
+    }
+    state = strtoull(argv[1], NULL, 10);
+    const double lasts = atof(argv[2]);
+    const time_t start = time(NULL);
+    long boards = 0;
+    for (; difftime(time(NULL), start) < lasts; boards++) {
+        Board board;
+        sow(board);
+        const int length = settle(board);
+        if (length && !empty(board)) examine(board, length);
+    }
+    fprintf(stderr, "%ld boards\n", boards);
+    return 0;
 }

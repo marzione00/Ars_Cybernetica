@@ -44,7 +44,12 @@
   margin-left: -8px;
   padding: 1px 8px;
   background: var(--glass);
+  color: var(--accent-2);
+  font-size: clamp(0.8rem, 3.4vw, 0.94rem);
   text-shadow: none;
+}
+:root[data-theme='chiaro'] .scene .titles .numbers {
+  color: var(--accent);
 }
 .drawer {
   position: absolute;
@@ -89,6 +94,35 @@
   gap: 6px;
   margin: 10px 0;
 }
+.drawer .about {
+  font-size: 0.92rem;
+  line-height: 1.45;
+  color: var(--soft);
+}
+.drawer .choices {
+  display: grid;
+  gap: 8px;
+}
+.drawer .menu {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+}
+.drawer table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+.drawer :is(th, td) {
+  padding: 6px 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+.drawer :is(td, thead th:not(:first-child)) {
+  text-align: right;
+}
+.drawer tbody th {
+  font-weight: 400;
+}
 .dock {
   position: absolute;
   z-index: 2;
@@ -110,13 +144,15 @@
   pointer-events: auto;
 }
 .scene .said {
+  width: fit-content;
+  max-width: 70ch;
   min-height: 1.6em;
   margin: 0;
-  max-width: 70ch;
   color: var(--bright);
-  text-shadow:
-    0 0 3px var(--bg),
-    0 1px 12px var(--bg);
+}
+.scene .said:not(:empty) {
+  padding: 5px 12px;
+  background: var(--glass);
 }
 .scene button:not(.primary, .tabs button) {
   background: var(--glass);

@@ -44,6 +44,23 @@ FILLED = """bench => [...bench.querySelectorAll('.plot .curve')]
     .filter(line => getComputedStyle(line).fill !== 'none').map(line => line.getAttribute('class'))"""
 
 
+def island(base):
+    """The section of the island on the first page, which moves where the reader does not prefer less motion."""
+    with chromium() as context:
+        page = watched(context, base)
+        page.goto(base)
+        page.locator('.isle h2').scroll_into_view_if_needed()
+        figure = page.locator('.isle .figure')
+        # The loops begin to light up by themselves, and stop when they are told.
+        expect(figure.locator('.count')).to_have_text('2 / 15', timeout=15000)
+        figure.get_by_role('button', name='Pausa').click()
+        held = figure.locator('.count').inner_text()
+        page.wait_for_timeout(5000)
+        expect(figure.locator('.count')).to_have_text(held)
+        assert not page.wrong, page.wrong
+    report('pagina di ingresso: gli anelli dell’isola si accendono, e si fermano a richiesta')
+
+
 def chapter(page, base):
     for path in CHAPTERS:
         ready(page, base + path + '/')
@@ -258,6 +275,7 @@ def main():
             for part in (entry, chapter, reading, workshop, exercises, paper):
                 part(page, base)
                 assert not page.wrong, (part.__name__, page.wrong)
+        island(base)
         phone(base)
         plain(base)
     print('SUPERATA: book')

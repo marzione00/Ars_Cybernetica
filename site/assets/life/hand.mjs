@@ -15,14 +15,14 @@ export class Hand {
     this.list = el('ul', { class: 'forms' });
     this.own = el('ul', { class: 'forms' });
     this.about = el('p', { class: 'about' });
-    const act = (text, does) => button(text, does);
+    // What is not offered with a figure that a challenge has put in the hand.
+    this.loose = [button(it`Conserva`, () => this.keep()), button(it`Posa la mano`, () => this.take(null))];
     this.tools = el(
       'div',
       { class: 'tools', role: 'group', 'aria-label': it`La figura in mano` },
-      act(it`Gira`, () => this.change(points => points.map(point => turned(this.lattice, point)))),
-      act(it`Rifletti`, () => this.change(points => points.map(mirrored))),
-      act(it`Conserva`, () => this.keep()),
-      act(it`Posa la mano`, () => this.take(null)),
+      button(it`Gira`, () => this.change(points => points.map(point => turned(this.lattice, point)))),
+      button(it`Rifletti`, () => this.change(points => points.map(mirrored))),
+      this.loose,
     );
     this.pick = button(it`Prendi una figura dal selciato`, () => this.choose(!this.picking), {
       'aria-pressed': 'false',
@@ -85,7 +85,6 @@ export class Hand {
   show() {
     const { lattice, points, name, picking, fixed } = this;
     this.tools.hidden = !points;
-    this.tools.children[2].hidden = this.tools.children[3].hidden = fixed;
     this.pick.setAttribute('aria-pressed', String(picking));
     this.about.textContent = picking
       ? it`Si tocchi una figura sul selciato: entra nella mano con tutti i sassi che la toccano.`
@@ -96,7 +95,7 @@ export class Hand {
           : it`Con la mano vuota ogni tocco posa un sasso, o lo toglie.`;
     const own = this.kept.filter(one => one.lattice === lattice);
     const names = Object.keys(FORMS[lattice]).filter(one => GALLERY[lattice][one]);
-    for (const one of [this.list, this.pick]) one.hidden = fixed;
+    for (const one of [...this.loose, this.list, this.pick]) one.hidden = fixed;
     this.title.hidden = this.own.hidden = fixed || !own.length;
     this.list.replaceChildren(...names.map(one => this.card(shape(lattice, one), NAMES[lattice][one], one)));
     this.own.replaceChildren(

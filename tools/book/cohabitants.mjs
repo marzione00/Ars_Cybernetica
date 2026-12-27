@@ -1,17 +1,11 @@
 // The page of «Coabitanti»: the island, which fills the window, and under it the rules and the question of the game.
 import { both } from '../../site/assets/common/i18n.mjs';
+import { SPECIES } from '../../site/assets/game/rules.mjs';
+import { GAS_NAMES, GROUND_NAMES, PEOPLE } from '../../site/assets/game/words.mjs';
 import { scenePage, sections } from './unit.mjs';
 
 const cite = text => text.replace(/\*([^*]+)\*/g, '<cite>$1</cite>');
-/** The six species: name, what it takes, what it leaves, its ground, its effect. */
-const SPECIES = [
-  ['Viridia', ['carbonio', 'carbon'], ['ossigeno', 'oxygen'], ['laguna', 'lagoon'], ['raffredda', 'cools']],
-  ['Anhela', ['ossigeno', 'oxygen'], ['carbonio', 'carbon'], ['prato', 'meadow'], ['scalda', 'warms']],
-  ['Fermenta', ['carbonio', 'carbon'], ['metano', 'methane'], ['fango', 'mud'], ['scalda', 'warms']],
-  ['Messoria', ['metano', 'methane'], ['carbonio', 'carbon'], ['pietre', 'stones'], ['raffredda', 'cools']],
-  ['Textoria', ['carbonio', 'carbon'], ['sali', 'salts'], ['pietre', 'stones'], ['raffredda', 'cools']],
-  ['Nubilia', ['sali', 'salts'], ['nubi', 'clouds'], ['laguna', 'lagoon'], ['raffredda', 'cools']],
-];
+/** The six species, as the rules of the game describe them. */
 const table = () => {
   const heads = [
     ['Specie', 'Species'],
@@ -20,10 +14,11 @@ const table = () => {
     ['il suo terreno', 'its ground'],
     ['effetto', 'effect'],
   ];
-  const rows = SPECIES.map(
-    ([name, ...cells]) =>
-      `<tr><th scope="row">${name}</th>${cells.map(cell => `<td>${both(...cell)}</td>`).join('')}</tr>`,
-  );
+  const rows = SPECIES.map(({ eats, gives, ground }, species) => {
+    const { name, effect } = PEOPLE[species];
+    const cells = [GAS_NAMES[eats], GAS_NAMES[gives], GROUND_NAMES[ground].toLowerCase(), effect];
+    return `<tr><th scope="row">${name}</th>${cells.map(cell => `<td>${cell}</td>`).join('')}</tr>`;
+  });
   return `
       <div class="wide" tabindex="0"><table>
         <thead><tr>${heads.map(head => `<th scope="col">${both(...head)}</th>`).join('')}</tr></thead>

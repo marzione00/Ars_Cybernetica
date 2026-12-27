@@ -1,5 +1,6 @@
 // The board of the game of life seen in relief: a living place is a column that rises and shines. It offers the page the
 // same things as the flat drawing of tiles.mjs, for the browsers that can.
+import { NARROW } from '../play/scene.mjs';
 import { Camera } from '../relief/camera.mjs';
 import { SHAPES } from '../relief/ground.mjs';
 import { rgb, skyOf } from '../relief/light.mjs';
@@ -10,7 +11,6 @@ import { island } from './island.mjs';
 
 const FAR = { target: [-6, 3, -8], away: 122, yaw: 0.46, pitch: 0.34 };
 const NEAR = { target: [6, 2, 20], away: 34, yaw: 0.3, pitch: 0.66 };
-const NARROW = 760; // pixels
 const FADING = 0.72; // what remains of a trace after a generation
 const CHANGING = 255; // the mark of what is about to change
 const TONES = { young: [0.66, 1, 0.78], grown: rgb('#6cf5a6'), old: rgb('#4f9dff'), ember: rgb('#f2b648') };
@@ -23,7 +23,6 @@ const THROWN = Uint8Array.from({ length: 256 * 3 }, (_, i) => {
 });
 
 export class Relief {
-  alive = true; // the sea and the smoke move also when time is still
   /** forced: also where the browser warns that it will be slow. */
   constructor(canvas, forced) {
     this.canvas = canvas;

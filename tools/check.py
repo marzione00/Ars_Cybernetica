@@ -22,7 +22,6 @@ SUITES = [
     'labs',
     'ludus',
     'cohabitants',
-    'play',
     'english',
     'accessibility',
     'attacks',

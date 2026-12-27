@@ -47,14 +47,14 @@ export const GALLERY = {
     replicator: it`Con un’altra regola, nella quale una casella si riempie anche accanto a sei vicine, si raddoppia ogni dodici generazioni.`,
   },
   hexagon: {
-    pair: it`Due sassi vicini, che a ogni onda si mettono di traverso. È la figura più comune.`,
-    triangle: it`Tre sassi distanti che ruotano di mezzo giro a ogni onda.`,
-    top: it`Tre sassi che diventano quattro, e ritornano ogni quattro onde.`,
-    ring: it`Sei sassi intorno a una colonna vuota, che ogni tre onde ritornano.`,
-    glider: it`Dieci sassi che ogni cinque onde si ritrovano una colonna più in là.`,
-    rose: it`Dodici sassi in cerchio, che crescono fino a sessantasei e ritornano dodici ogni quindici onde.`,
-    crown: it`Ventiquattro sassi, con un periodo di dodici onde.`,
-    snowflake: it`Un disegno con la simmetria di un cristallo di neve. Cambia aspetto a ogni onda e la conserva, se il selciato è abbastanza grande.`,
+    pair: it`Due sassi vicini, che a ogni generazione si mettono di traverso. È la figura più comune.`,
+    triangle: it`Tre sassi distanti che ruotano di mezzo giro a ogni generazione.`,
+    top: it`Tre sassi che diventano quattro, e ritornano ogni quattro generazioni.`,
+    ring: it`Sei sassi intorno a una colonna vuota, che ogni tre generazioni ritornano.`,
+    glider: it`Dieci sassi che ogni cinque generazioni si ritrovano una colonna più in là.`,
+    rose: it`Dodici sassi in cerchio, che crescono fino a sessantasei e ritornano dodici ogni quindici generazioni.`,
+    crown: it`Ventiquattro sassi, con un periodo di dodici generazioni.`,
+    snowflake: it`Un disegno con la simmetria di un cristallo di neve. Cambia aspetto a ogni generazione e la conserva, se il selciato è abbastanza grande.`,
   },
 };
 
@@ -83,6 +83,24 @@ export const TASKS = {
     text: it`Con non più di sei sassi ottenere una figura che ritorni ogni tre generazioni.`,
     hint: it`Si lasci un posto vuoto nel mezzo.`,
     done: it`È l’anello. Con non più di sei sassi, in un cerchio di sette posti, tre è l’unico periodo dispari possibile.`,
+  },
+  twelve: {
+    title: it`Dodici tempi`,
+    text: it`Con cinque sassi ottenere una figura che ritorni ogni dodici generazioni.`,
+    hint: it`Due sassi si toccano, e gli altri tre stanno a due passi, in modo da formare un arco.`,
+    done: it`Fra i 435.897 modi di posare cinque sassi in un cerchio di sette posti, 648 danno questo periodo.`,
+  },
+  long: {
+    title: it`Vita lunga`,
+    text: it`Con quattro sassi, far durare il cambiamento almeno ${17} generazioni.`,
+    hint: it`Due coppie di sassi, a tre passi l’una dall’altra.`,
+    done: it`In un cerchio di sette posti nessun altro inizio con quattro sassi dura di più.`,
+  },
+  five: {
+    title: it`Cinque sassi, molto rumore`,
+    text: it`Sui quadrati, con cinque sassi, far durare il cambiamento almeno ${200} generazioni.`,
+    hint: it`Tre sassi in colonna, uno accanto a quello di mezzo, uno accanto a quello in cima, dall’altra parte.`,
+    done: it`È il pentomino che Conway seguì a mano. Su un reticolo senza confini si calma dopo 1.103 generazioni.`,
   },
   missing: {
     title: it`Il sasso che manca`,
@@ -113,23 +131,5 @@ export const TASKS = {
     text: it`Lasciato solo, l’aliante attraversa i posti accesi. Se ne posi un altro che lo fermi prima, senza lasciare nulla.`,
     hint: it`Il secondo aliante può arrivare di lato, e deve incontrare il primo entro trenta generazioni.`,
     done: it`Se A è l’aliante che c’era e B il secondo, i posti accesi rispondono «A e non B». Con molte porte come questa si compone qualunque calcolo.`,
-  },
-  twelve: {
-    title: it`Dodici tempi`,
-    text: it`Con cinque sassi ottenere una figura che ritorni ogni dodici generazioni.`,
-    hint: it`Due sassi si toccano, e gli altri tre stanno a due passi, in modo da formare un arco.`,
-    done: it`Fra i 435.897 modi di posare cinque sassi in un cerchio di sette posti, 648 danno questo periodo.`,
-  },
-  long: {
-    title: it`Vita lunga`,
-    text: it`Con quattro sassi, far durare il cambiamento almeno ${17} generazioni.`,
-    hint: it`Due coppie di sassi, a tre passi l’una dall’altra.`,
-    done: it`In un cerchio di sette posti nessun altro inizio con quattro sassi dura di più.`,
-  },
-  five: {
-    title: it`Cinque sassi, molto rumore`,
-    text: it`Sui quadrati, con cinque sassi, far durare il cambiamento almeno ${200} generazioni.`,
-    hint: it`Tre sassi in colonna, uno accanto a quello di mezzo, uno accanto a quello in cima, dall’altra parte.`,
-    done: it`È il pentomino che Conway seguì a mano. Su un reticolo senza confini si calma dopo 1.103 generazioni.`,
   },
 };

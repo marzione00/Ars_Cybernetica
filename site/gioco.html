@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-OmduX+PpQuWx2aR1LA9CrI4NojBAFtYsAOacru4vYXo='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-25/I05Vie0VcmhqtM6dxTmEmS33IPtBtVSoxe6SnejM='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="author" content="Marzio De Corato">
@@ -23,8 +23,8 @@
   <link rel="stylesheet" href="assets/common/signature.css" integrity="sha384-eVQW0a0PpURYClAVqfo2vnTJ4Rohkxx1jbZPCjYKDqIjv5nzrV06/ueYa268gQHT">
   <link rel="stylesheet" href="assets/common/page.css" integrity="sha384-hQkmZZMFdG6C5Xtyf/8PqYEk7Gwf29MGrgsrljv93eaDkuInSXQ/Sq2aklY7uUIf">
   <link rel="stylesheet" href="assets/play/play.css" integrity="sha384-L7sgJCDcOElQeTWltuHam7HxKQtnQFJIYGF8J20GsvebC3wVxuuKhLJ43vp20yN/">
-  <link rel="stylesheet" href="assets/play/scene.css" integrity="sha384-mxWWO19wnazi3loJtzKa+B+n4stK7A1yygne2BW13Zs7WOQmfVJiqa/GhVJuNwpL">
-  <link rel="stylesheet" href="assets/game/game.css" integrity="sha384-YwYFiwAUtSxVbAcs+zht7evikNDMAMC0L00zZ0T9c5K69sxy4a3Vtw7y5Bir1Gki">
+  <link rel="stylesheet" href="assets/play/scene.css" integrity="sha384-oEfI/K8aemD9RMLzalVMErQdQoYI/vLuysqVF2MfeohYQAzPrnK1YSJ+khB0jNae">
+  <link rel="stylesheet" href="assets/game/game.css" integrity="sha384-1mwid0qFajxI8RMVz89CkEWoyG8fZQGe/3lKZf0UY7xRpUnMecix8um/aAAfw9MJ">
   <script type="importmap">{
  "integrity": {
   "./assets/common/dom.mjs": "sha384-EHlUihYb+B6aZk+0CMTZADnruE1o5JePYC8DPUnZts3ALl7UMDFsNbGVwADWn6dN",
@@ -33,7 +33,7 @@
   "./assets/common/markdown.mjs": "sha384-r9SKDH3PH7HgZTS6B1Io3v+wQ8o5BcFkuK4TKFCv1a7pGIBrbHvIokzI97ox2y2d",
   "./assets/common/math.mjs": "sha384-eGkZvrVlpVBo6PExTJjyX95ZPzBGubAgD0jlWkcBrHSIUMaU1RmiDGVizaI0A8Wh",
   "./assets/common/memory.mjs": "sha384-ypvmNyOYWsibEOOrxBObByGf5r9Y1QOzwB2biy/mgnb6EL4OUb3HK2B8uaLZ3B8S",
-  "./assets/common/numbers.mjs": "sha384-/64gzXKNTfJGLgbZ6CEYHxAvMZjLgGuzu4Z11F2auITzcyFXi+Xd6HkpHlADGbyL",
+  "./assets/common/numbers.mjs": "sha384-S4vA85XTlvzhA8f+8i+J4cBa3na2W9hZC+9foTmBasSVBWeLCExrsBz21eXU+Iao",
   "./assets/common/offline.mjs": "sha384-2FSn7kQWOO2dgo/LyJ9A96BNdqjwO/uQ1C9Y5Gac1DOUHggVwalQHmQQZAzCya9M",
   "./assets/common/theme-button.mjs": "sha384-0OsJ5kkPmP+0LMUSM84gF9ajMRTSDzi0h4R6TgMiy/txtZwVPSDWzM1cAVS1PngX",
   "./assets/game/air.mjs": "sha384-fWwByIeqLC+3TgB4Fncs4DVlI2wh3fcIG1LNUHeUnyV28K4+5mwWnkdMH+ve/QX3",
@@ -43,23 +43,25 @@
   "./assets/game/guide.mjs": "sha384-4JtUJvmXuiQvbcxBdTPiMLig0xzqB3ITSQpZ/VLYG52dXBywXHPvXofVQFnsaaPV",
   "./assets/game/icons.mjs": "sha384-w1XUzNsxqTkqp3vtNjidhavn7nVHU2d2bXDcVqd5gh4Fu0wvHtMWqnUhxjY9VSMt",
   "./assets/game/land.mjs": "sha384-6rt80ppzcTnWIGLpUK8jvtRgF6Lw/6Iu6N7zdIgdaTornmUtwJJ3jvTYVrlo2ttX",
-  "./assets/game/main.mjs": "sha384-pn1IxthgVGgoV+5gjHNsqPOKNpJSRsDiKW0Pmdu5POdKPbzzTrtDY9IWtEfnoPKx",
+  "./assets/game/main.mjs": "sha384-Of4KvdagrWc7HI7Fpdmcm4pvpM/mzJl1S9xXBT7dJnbvjKnG+XfVF5NNqhjRPS2B",
   "./assets/game/moves.mjs": "sha384-gbBwbw4G/9vrlbz4eN97H1JZpWMf8OhmreOaYp5ZBCjmxOszVVnKPlGmaEm5r0lw",
   "./assets/game/people.mjs": "sha384-KdLzP/Nn6gZ8cHw7SXLNlPV5e4lcZrZghFru6Z6ye3E81wv3sY17npxXPtySUnHG",
   "./assets/game/place.mjs": "sha384-aDYIrzJb18rRkLQsqY/XC0OB89N8MFOyy+Y+S/dKberlRlkuMG+6SiB80rA3bJO/",
-  "./assets/game/relief.mjs": "sha384-NV8h17mc4RreAS/Sl6rJSoUOxxYnZspahzY6BYlONNBpxDks+jEM4smzEFoNRA6n",
-  "./assets/game/rivals.mjs": "sha384-bxfwgFhJ9oZOYApsGM6edgc1fa+uThZIy2F/PqdmcQoK0vznCkDhVVcqHNBZqfeF",
+  "./assets/game/relief.mjs": "sha384-gC82myycj6A+AL6URxAHvS3TMMHDQA9LudqUa3GrW1ymEp5A9myLmZ4nMzpr2HTg",
+  "./assets/game/rivals.mjs": "sha384-IuZYfdCxEaeDRd60X4kmN62D/Niavd8HZCx8QP092B/YiV4xPd1Ov1q7GMrpS/9S",
   "./assets/game/rules.mjs": "sha384-l2RJZZW7tKWMCO2M7DpmLazYxnLW2hRQVXdsPe6YqM3sD0h1lQOeqdlCQg5LES7p",
   "./assets/game/saved.mjs": "sha384-FNtHdxfjdSJu6QSxK9Dsrv8Tg2g8zKgaTJjUn3p4AUnvGARZs0h82d9AQQBWZ88j",
+  "./assets/game/scenery.mjs": "sha384-q7aq2gYYZT8WheJ4AMgjLBgAWzx8IRwLvFsQ7W1Li6x0A5OgC4PMa6iInw6y7bAx",
   "./assets/game/session.mjs": "sha384-uzzki1aicB1b8vUFaN0j9uCzyO+HiKFKm5kEBnLLzEtClcTVzwjO9prYVTemyzMn",
   "./assets/game/settlers.mjs": "sha384-D0p+Vo9YLCD7gNCYBr3xv32TC9v/9rxPiUklGxwUfJcv99CALPBUXabhxh91lHxk",
-  "./assets/game/setup.mjs": "sha384-ecq6Q9HJuzx3m3wkX8OsUCzB2piDeytqmh6YpiEmp8spQvQPfqB+GnyEe1QY6cj8",
-  "./assets/game/story.mjs": "sha384-Lw3F+y0rAHjjWuI7o8Bz/6rtiUi9kpoBCuM5XKWUYUw5SXJ2aimdPDpziEv0lHff",
-  "./assets/game/track.mjs": "sha384-gx4Kmymws5hXtyK8e52jKXjtdUDletfWca2S/Li/0Keuu1Yyfdcv3rJ1e8U19fJY",
-  "./assets/game/trials.mjs": "sha384-jSK4Xan4W7hJyMyTeQnRxzIr1emn6wCTUGvskB5q0FaMSsszT6LH5bvase/wC2C+",
-  "./assets/game/words.mjs": "sha384-c4wS1pKP1EvJIHcqqw69qsJaI0TDgyRaUd/7GI9yiLGzb74ORdyWPnOJBLh7qyPW",
+  "./assets/game/setup.mjs": "sha384-ipZwOJTbVwqSUPAjMbFi0WNAodqGqTLXG7lddB45DYb7tLoQytDtg1sxEXW/MYBO",
+  "./assets/game/story.mjs": "sha384-ZI70aLPiDk8nphS4zhGKrtUboGCeOGWwZVmBf6CJtdtF3dAgd+AkSPX1kdKYompc",
+  "./assets/game/track.mjs": "sha384-brYD94SQ3YGhX3y8oKhthXy+5gl+qrboGAFkUjS6eR4+7KqsTiPIDa6NNvTe2qvk",
+  "./assets/game/trials.mjs": "sha384-QieDtTS9R+CJnN/sxHfXYlKQHw1ovIb94Wmc3ken30f9Wie8J0KWtojf/9CMq+cw",
+  "./assets/game/words.mjs": "sha384-E/kDLi1N1QKZUiP2jOFCekfypJsjNdoviWaPZ3RvGmxbSAG0IREufEh9RY0NoDdc",
   "./assets/play/drawer.mjs": "sha384-sTy/BKJlBBvHzaf8DfS/em7UgqL6DPdsTMoKxTI08EjBDm0KpIQzVFZ4wl8qGcRD",
   "./assets/play/page.mjs": "sha384-kEvJkhLGUifOszDgzcZyW/G5/SMm22HcTu6Dsms7NViIWBYr5bR3zEjbWadXjaxs",
+  "./assets/play/scene.mjs": "sha384-Dl/NVPem3hfwn/YQ+7Rwb8/E8YGxX8GgTUJfaSCaJ8QI+pXCUHGpZmUQuUJ7c2xk",
   "./assets/relief/bodies.mjs": "sha384-kYOIPY6pWshEWpdBCaEwn917poIJI012FmTt66G14xE/e3jRQkw9u52xNRCGD/hc",
   "./assets/relief/camera.mjs": "sha384-DekcTfGOfa42Q/AidJ+zVzS0WjVceot+nHBc90lT5IE7iztgN0mtGV1fSgZxoQ77",
   "./assets/relief/clouds.mjs": "sha384-dnVKlO/5b+JDjI2COjaP0O41rOSOGmY3MBJFPzI/1C4D7hQOXhcvSfehNMoQy6QG",
@@ -76,7 +78,7 @@
   "./assets/system/random.mjs": "sha384-YUrNUgVTTv1ZvGsFFX5LwoV9oWAwPVb1t/iL2MiH5OE0fqM6VhqgK1FMD76nvKKm"
  }
 }</script>
-  <script type="module" src="assets/game/main.mjs" integrity="sha384-pn1IxthgVGgoV+5gjHNsqPOKNpJSRsDiKW0Pmdu5POdKPbzzTrtDY9IWtEfnoPKx"></script>
+  <script type="module" src="assets/game/main.mjs" integrity="sha384-Of4KvdagrWc7HI7Fpdmcm4pvpM/mzJl1S9xXBT7dJnbvjKnG+XfVF5NNqhjRPS2B"></script>
 </head>
 <body>
   <a class="skip" href="#testo">Vai al testo</a>
@@ -154,7 +156,7 @@
     <p>Il carbonio e il metano scaldano l’aria, e la stella cresce di un grado e quattro decimi a ogni turno. Il Tifone emette sempre un poco di carbonio, e ogni tanto una quantità maggiore, oppure cenere che oscura il Sole per un turno.</p>
       <div class="wide" tabindex="0"><table>
         <thead><tr><th scope="col">Specie</th><th scope="col">prende</th><th scope="col">lascia</th><th scope="col">il suo terreno</th><th scope="col">effetto</th></tr></thead>
-        <tbody><tr><th scope="row">Viridia</th><td>carbonio</td><td>ossigeno</td><td>laguna</td><td>raffredda</td></tr><tr><th scope="row">Anhela</th><td>ossigeno</td><td>carbonio</td><td>prato</td><td>scalda</td></tr><tr><th scope="row">Fermenta</th><td>carbonio</td><td>metano</td><td>fango</td><td>scalda</td></tr><tr><th scope="row">Messoria</th><td>metano</td><td>carbonio</td><td>pietre</td><td>raffredda</td></tr><tr><th scope="row">Textoria</th><td>carbonio</td><td>sali</td><td>pietre</td><td>raffredda</td></tr><tr><th scope="row">Nubilia</th><td>sali</td><td>nubi</td><td>laguna</td><td>raffredda</td></tr></tbody>
+        <tbody><tr><th scope="row">Viridia</th><td>carbonio</td><td>ossigeno</td><td>laguna</td><td>raffredda</td></tr><tr><th scope="row">Anhela</th><td>ossigeno</td><td>carbonio</td><td>prato</td><td>scalda</td></tr><tr><th scope="row">Fermenta</th><td>carbonio</td><td>metano</td><td>fango</td><td>scalda</td></tr><tr><th scope="row">Messoria</th><td>metano</td><td>carbonio</td><td>pietre</td><td>raffredda</td></tr><tr><th scope="row">Textoria</th><td>carbonio</td><td>sali</td><td>pietre</td><td>raffredda</td></tr><tr><th scope="row">Nubilia</th><td>sali</td><td>nubi</td><td>laguna</td><td>raffredda, se le nubi contano</td></tr></tbody>
       </table></div>
       <h2>La domanda</h2>
     <p>Il gioco mette alla prova la domanda del libro. Nessuno governa l’isola, e ognuno cerca il proprio vantaggio. Può accadere che la temperatura si regoli ugualmente? Accade spesso quando ogni specie sta peggio al crescere del proprio effetto, che è la condizione delle margherite del <a href="./daisyworld/">capitolo 12</a>. Accade di rado quando ciascuna prospera nel clima che produce. Il <a href="./regolatori/">capitolo 15</a> discute i risultati di molte partite giocate senza lettori, che si possono ripetere dal pannello «Partita».</p>

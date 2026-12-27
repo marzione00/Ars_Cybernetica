@@ -245,7 +245,7 @@ A third objection concerns the opportunists. To produce a pigment costs somethin
 
 If $c = 0$ the grey ones have the temperature of the average patch. They live together with the white ones when the two temperatures are equally far from 22.5, and since the difference is now five degrees one has $T_w = 20$ and $T_g = 25$. The temperature of the greenhouse remains confined, within a still narrower range. With the light 1.2 the calculation gives 22.9 degrees.
 
-If $c$ is positive the white ones can live together with the grey ones only where these grow less well, that is where it is warmer. With $c = 0.1$ the greenhouse settles at 26.3 degrees, with $c = 0.2$ at 29.5. The regulation withstands the opportunists and becomes less exact, the less so the more it costs to contribute to it. The reason is once again that of the fan. The white flower receives a part of the benefit that the grey ones do not receive.
+If $c$ is positive the white ones can live together with the grey ones only where these grow less well, that is where it is warmer. With $c = 0.1$ the greenhouse settles at 26.3 degrees, with $c = 0.2$ at 29.5. The regulation withstands the opportunists and becomes less exact, and suffers the more, the more it costs to contribute to it. The reason is once again that of the fan. The white flower receives a part of the benefit that the grey ones do not receive.
 ```
 
 ## What an invented world teaches {#paragone}

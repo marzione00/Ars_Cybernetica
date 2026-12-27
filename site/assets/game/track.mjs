@@ -4,12 +4,12 @@ import { it } from '../common/i18n.mjs';
 import { whole } from '../common/numbers.mjs';
 import { icon } from './icons.mjs';
 import { TRACK } from './moves.mjs';
-import { ACTIONS, PEOPLE } from './words.mjs';
+import { ACTION_WORDS, PEOPLE } from './words.mjs';
 
 export class Track {
   /** book(action): the reader chooses an action. */
   constructor(book) {
-    this.cards = Object.entries(ACTIONS).map(([action, { label, about }]) => {
+    this.cards = Object.entries(ACTION_WORDS).map(([action, { label, about }]) => {
       const slots = el('span', { class: 'slots' });
       const left = el('span', { class: 'sr-only' });
       const card = el(

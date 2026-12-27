@@ -2,7 +2,7 @@
 
 Grégoire Nicolis e Ilya Prigogine, *La complessità. Esplorazioni nei nuovi campi della scienza*, traduzione di M. Andreatta e M. S. De Francesco, Einaudi, Torino 1991. Titolo originale: *Exploring Complexity*. Le pagine citate sono quelle stampate; nel PDF la pagina corrispondente si ottiene aggiungendo 15.
 
-La colonna «Dove serve» indica i capitoli di Ars Cybernetica.
+Nelle tabelle la colonna «Dove serve» indica i capitoli ai quali l’argomento è utile, per chi volesse ampliarli; quelli che lo usano sono nella sezione 6.
 
 ## 1. Funzione in Ars Cybernetica
 
@@ -89,6 +89,7 @@ Il libro non fornisce valori numerici per la figura 6.5. Con parametri scelti pe
 | Risposta immunitaria con saturazione, isteresi | 8 | `squadra`, `valli`, `ritorno` |
 | Bilancio di energia della Terra | 14 | `calore`, `valle`, `andata`, `famiglia` |
 | Risonanza stocastica | 14 | `coro`, `accordo` |
+| La complessità fra due modi di perderla (p. 196) | 15 | nel testo |
 
 Le formiche e il tasso di errore nella ricerca sono rimasti fuori da Ars Cybernetica.
 

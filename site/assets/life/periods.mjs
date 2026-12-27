@@ -1,6 +1,6 @@
 // The figures of the pavement that come back equal to themselves: for each period the smallest that has been found, by a
-// program that filled small regions at random and waited (tools/periods.c). A figure is written as in system/forms.mjs, in
-// the coordinates that turn.
+// program that filled small regions at random and waited: tools/periods.c, and tools/periods.mjs, which writes this file.
+// A figure is written as in system/forms.mjs, in the coordinates that turn.
 export const PERIODS = {
   2: 'o$o',
   3: 'b2o$obo$2o',

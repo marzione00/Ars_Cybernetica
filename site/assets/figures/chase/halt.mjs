@@ -34,7 +34,7 @@ export function figure() {
   );
   const told = scene.text(at([1000, 1.05]), 'C = 1', 'end quiet');
   const steps = [
-    it`Ogni carattere risente di un solo carattere dell’altra specie. Quasi tutte le coppie si fermano entro mille generazioni, e tanto prima quanto maggiore è K. Dopo duecento generazioni è ancora in corsa il ${percent(RUNNING[1][16][2])} di quelle con K = 16 e il ${percent(RUNNING[1][2][2])} di quelle con K = 2.`,
+    it`Ogni carattere risente di un solo carattere dell’altra specie. Quasi tutte le coppie si fermano entro mille generazioni, e tanto prima quanto maggiore è K. Dopo duecento generazioni è ancora in corsa il ${percent(RUNNING[1][16][2])} di quelle con K = 16 e l’${percent(RUNNING[1][2][2])} di quelle con K = 2.`,
     it`Ogni carattere risente di otto caratteri dell’altra. Con K = 2 nessuna delle mille coppie si è fermata, con K = 16 lo ha fatto la maggior parte.`,
   ];
   const show = (k, t) => {

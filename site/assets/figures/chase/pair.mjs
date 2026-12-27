@@ -27,7 +27,7 @@ function land(scene, [x0, y0], landscape, colour) {
 }
 export function figure() {
   const scene = new Scene(
-    it`Due paesaggi affiancati, fatti di colonne di altezza diversa; su ciascuno una specie sta su una cima, e due frecce indicano che ogni passo dell’una sposta il terreno dell’altra`,
+    it`Due paesaggi affiancati, fatti di colonne di altezza diversa; su ciascuno una specie sta su una cima, e due archi indicano che ogni passo dell’una sposta il terreno dell’altra`,
   );
   const wide = SIDE * STEP;
   scene.box([-14, -14, -8], [wide + 26, wide + 26, 8], 'board');

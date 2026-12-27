@@ -17,7 +17,7 @@ export function crowdOf(lit) {
   const at = plot(
     scene,
     {
-      x: [0, MOST, it`lampade osservate da ciascuno`],
+      x: [0, MOST, it`lampade osservate da ciascuna`],
       y: [0, 1, it`quota`],
       width: 520,
       height: 240,
@@ -52,7 +52,7 @@ export function crowdOf(lit) {
     const next = K => {
       if (ask !== asked) return;
       if (K > MOST) {
-        said.textContent = it`${whole(NETWORKS)} reti di cento lampade per ogni valore, con una risposta accesa ${percent(p, 0)} delle volte. Secondo il calcolo la soglia si trova a ${number(threshold, 1)} lampade osservate.`;
+        said.textContent = it`${whole(NETWORKS)} reti di cento lampade per ogni valore, nelle quali la risposta «accesa» ha frequenza ${percent(p, 0)}. Secondo il calcolo la soglia si trova a ${number(threshold, 1)} lampade osservate.`;
         return;
       }
       for (const now of crowd({ K, lit: p }, NETWORKS)) results[K - 1] = now;

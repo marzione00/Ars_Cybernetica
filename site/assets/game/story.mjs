@@ -3,7 +3,7 @@ import { el, svg } from '../common/dom.mjs';
 import { it } from '../common/i18n.mjs';
 import { number, whole } from '../common/numbers.mjs';
 import { COLDEST, HOTTEST, SPECIES, TURNS, warmth } from './rules.mjs';
-import { ACTIONS, ENDINGS, ERUPTIONS, PEOPLE, epidemic, lostAction } from './words.mjs';
+import { ACTION_WORDS, ENDINGS, ERUPTIONS, PEOPLE, epidemic, lostAction } from './words.mjs';
 
 const [WIDE, HIGH, LEFT, FOOT] = [290, 84, 26, 16];
 const x = turn => LEFT + ((WIDE - LEFT - 6) * turn) / TURNS;
@@ -61,7 +61,9 @@ export class Story {
 function told(event) {
   const { kind, species, action, to, match, eruption } = event;
   if (kind === 'act')
-    return [[to === null ? lostAction(species, action) : ACTIONS[action].done(species, to, match), null]];
+    return [
+      [to === null ? lostAction(species, action) : ACTION_WORDS[action].done(species, to, match), null],
+    ];
   const { turn, sick } = match;
   return [
     ...(eruption ? [[ERUPTIONS[eruption], null]] : []),

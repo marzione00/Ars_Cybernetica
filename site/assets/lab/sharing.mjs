@@ -20,7 +20,7 @@ function download(text) {
 async function share(text, say) {
   const hash = encodeURIComponent(text);
   if (hash.length >= MAX_LINK) {
-    say(it`Il programma è troppo lungo per un collegamento: scarica il file.`);
+    say(it`Il programma è troppo lungo per un collegamento. Si può scaricare il file.`);
     return;
   }
   try {

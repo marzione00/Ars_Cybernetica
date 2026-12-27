@@ -245,7 +245,7 @@ Una terza obiezione riguarda gli opportunisti. Produrre un pigmento costa qualco
 
 Se $c = 0$ i grigi hanno la temperatura della macchia media. Convivono con le bianche quando le due temperature sono ugualmente lontane da 22,5, e poiché la differenza è adesso di cinque gradi si ha $T_w = 20$ e $T_g = 25$. La temperatura della serra resta confinata, in un intervallo ancora più stretto. Con la luce 1,2 il calcolo dà 22,9 gradi.
 
-Se $c$ è positivo le bianche possono convivere con i grigi soltanto dove questi crescono peggio, cioè dove fa più caldo. Con $c = 0{,}1$ la serra si assesta a 26,3 gradi, con $c = 0{,}2$ a 29,5. La regolazione resiste agli opportunisti e diventa meno esatta, tanto meno quanto più costa contribuirvi. La ragione è ancora quella del ventilatore. Il fiore bianco riceve una parte del beneficio che i grigi non ricevono.
+Se $c$ è positivo le bianche possono convivere con i grigi soltanto dove questi crescono peggio, cioè dove fa più caldo. Con $c = 0{,}1$ la serra si assesta a 26,3 gradi, con $c = 0{,}2$ a 29,5. La regolazione resiste agli opportunisti e diventa meno esatta, e ne risente tanto più quanto più costa contribuirvi. La ragione è ancora quella del ventilatore. Il fiore bianco riceve una parte del beneficio che i grigi non ricevono.
 ```
 
 ## Che cosa insegna un mondo inventato {#paragone}

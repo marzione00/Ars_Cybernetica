@@ -1,10 +1,10 @@
-# Ars Cybernetica 0.18.1
+# Ars Cybernetica 0.18.2
 
 *Regolazione, immunità e teoria di Gaia* · *sine gubernatore*
 
 **Sito: <https://marzione00.github.io/Ars_Cybernetica/>** · **In English: <https://marzione00.github.io/Ars_Cybernetica/en/>**
 
-Libro online sui sistemi che si regolano, con un’officina per costruirli. La prima parte tratta delle macchine che correggono un errore e dell’ordine che si forma da sé, la seconda dei sistemi immunitari e dei virus informatici, la terza della biosfera e della teoria di Gaia, la quarta le confronta. Ogni capitolo muove da un problema storico documentato, lo ritrova a Themis, un’isola vulcanica che nessuno governa, e porta sulla Terra il risultato. Il sito è in italiano e in inglese.
+Libro online sui sistemi che si regolano, con un’officina per costruirli. La prima parte tratta delle macchine che correggono un errore e dell’ordine che si forma da sé, la seconda dei sistemi immunitari e dei virus informatici, la terza della biosfera e della teoria di Gaia, la quarta mette a confronto i regolatori incontrati. Ogni capitolo muove da un problema storico documentato, lo ritrova a Themis, un’isola vulcanica che nessuno governa, e porta sulla Terra il risultato. Il sito è in italiano e in inglese.
 
 *Ars Cybernetica is an online book on systems that regulate themselves: control machines, immune systems and computer viruses, the biosphere and Gaia theory. It comes with a workshop in which every experiment is a program of a few lines. Text, programs and pages are available in Italian and in English. The documents of the project are in Italian.*
 

@@ -189,7 +189,7 @@ show "parasite, per cent" 100 * p;
 
 With the help all three remain, although by themselves they have different speeds. When it is brought to zero one is left.
 
-This book has already met a hypercycle, without calling it so. A virus of bacteria whose message is written in RNA makes the invaded cell build a machine that copies that RNA and no other. The message procures the machine, the machine multiplies the message. In 1991 Eigen and three colleagues described in these terms the whole course of the infection.
+A very simple hypercycle is found in nature, in the viruses of bacteria whose message is written in RNA. A virus of this kind makes the invaded cell build a machine that copies that RNA and no other. The message procures the machine, the machine multiplies the message. In 1991 Eigen and three colleagues described in these terms the whole course of the infection.
 
 The weakness of the ring was pointed out by John Maynard Smith in 1979. Whoever helps the next derives no advantage from it. A message that receives greater help and gives none to anybody multiplies at the expense of the others. In the bench it is enough to bring the help to the parasite to 1.5. The third message disappears, the second and the first are reduced to a few hundredths, and the recipe divided among them is lost.
 
@@ -229,7 +229,7 @@ If a part of the body descends from bacteria, why do the defences not attack it?
 What happens when mitochondria leave the cell that housed them.
 ```
 
-In 2010 Qin Zhang, Carl Hauser and their colleagues were looking for the reason of a fact known to surgeons. Whoever suffers a serious wound may fall ill as if from a widespread infection, without any bacteria being found in the blood. They discovered that the broken cells pour fragments of mitochondria into it, and that the sentinels recognise these with the same instruments that they use for bacteria. The article calls them *enemies within*. The clonal selection of chapter 5 had taught the defences to tolerate what they meet continually. What they never meet remains foreign, even if it has been in the house since before there were animals.
+In 2010 Qin Zhang, Carl Hauser and their colleagues were looking for the reason of a fact known to surgeons. Whoever suffers a serious wound may fall ill as if from a widespread infection, without any bacteria being found in the blood. They discovered that the broken cells pour fragments of mitochondria into it, and that the sentinels recognise these with the same instruments that they use for bacteria. The article calls them *enemies within*. The negative selection of chapter 5 had taught the defences to tolerate what they meet continually. What they never meet remains foreign, even if it has been in the house since before there were animals.
 
 Then there are the lodgers that have never become part of us. It was long repeated that the bacteria of the body are ten times more numerous than human cells. Ron Sender, Shai Fuchs and Ron Milo did the count again in 2016, and found about thirty-eight trillion bacteria against thirty trillion human cells. The two numbers are of the same order. The immune system spends a large part of its time deciding which ones to leave in peace.
 

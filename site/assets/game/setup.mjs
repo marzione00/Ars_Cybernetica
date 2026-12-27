@@ -4,6 +4,7 @@ import { button, el } from '../common/dom.mjs';
 import { it } from '../common/i18n.mjs';
 import { number, percent, whole } from '../common/numbers.mjs';
 import { heads, menu } from '../play/page.mjs';
+import { drawings } from '../play/scene.mjs';
 import { SPECIES } from './rules.mjs';
 import { PLAYERS } from './session.mjs';
 import { trials } from './trials.mjs';
@@ -29,14 +30,7 @@ export class Setup {
     const [clouds, cloudy] = toggle(it`le nubi raffreddano`, true);
     const [viruses, ill] = toggle(it`i virus colpiscono chi è fitto`, true);
     Object.assign(this, { clouds, viruses });
-    this.drawing = menu(
-      it`Disegno`,
-      [
-        ['relief', it`in rilievo`],
-        ['flat', it`piano`],
-      ],
-      prefer,
-    );
+    this.drawing = drawings(prefer);
     this.rows = el('tbody');
     this.told = el('p', { class: 'about', role: 'status' });
     this.node = el(

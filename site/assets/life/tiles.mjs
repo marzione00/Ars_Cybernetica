@@ -1,5 +1,6 @@
-// The board of the laboratory, drawn on a canvas as a pavement seen from a little above: a living place is a column that
-// rises, and its colour tells for how long it has been alive. What has just died leaves a trace that fades.
+// The flat view of a board, on a canvas: a pavement seen from a little above, where a living place is a column that rises,
+// and its colour tells for how long it has been alive. What has just died leaves a trace that fades. It stands in for
+// relief.mjs where the card is missing.
 import { centre, corners, extent } from '../figures/life/places.mjs';
 import { colours, pointed, sharpen } from '../play/canvas.mjs';
 import { Board } from '../system/life.mjs';
@@ -25,6 +26,7 @@ const SIDES = {
 const STILL = { turn() {}, approach() {}, shift() {} };
 
 export class Tiles {
+  flat = true;
   camera = STILL;
   constructor(canvas) {
     this.canvas = canvas;

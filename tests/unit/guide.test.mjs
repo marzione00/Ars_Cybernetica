@@ -14,8 +14,10 @@ test('la partita guidata si gioca come è scritta', () => {
     const { kind, species, action } = session.now;
     if (kind === 'breath') session.breathe();
     else if (species) session.decide(choose(session));
-    else if (action === 'rest') session.decide(true);
-    else {
+    else if (action === 'rest') {
+      assert.equal(choose(session), true, 'chi si modera non deve scegliere altro');
+      session.decide(true);
+    } else {
       const { choice } = steps[seen.length];
       assert.ok(session.accepts(choice), `passo ${seen.length + 1}`);
       seen.push(session.match);
