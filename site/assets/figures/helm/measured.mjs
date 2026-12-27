@@ -1,4 +1,4 @@
-// What the figures of chapter 14 show after long calculations; tests/unit/chapter-14.test.mjs repeats them.
+// What the figures of chapter 15 show after long calculations; tests/unit/chapter-15.test.mjs repeats them.
 
 /** Mean attempts before an apparatus with so many units, each joined to all the others, is stable. */
 export const UNITS = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11];

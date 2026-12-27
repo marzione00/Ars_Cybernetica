@@ -13,19 +13,19 @@ MODEL = 'proprio/'  # the chapter whose sections and exercises are named here
 
 def entry(page, base):
     page.goto(base)
-    expect(page.locator('.choices > li')).to_have_count(14)
+    expect(page.locator('.choices > li')).to_have_count(15)
     expect(page.locator('.choices > .ready')).to_have_count(len(CHAPTERS))
     names = page.locator('.choices .ready h3 a').all_inner_texts()
     for name in names:
         page.goto(base)
         page.locator('.choices').get_by_role('link', name=name).click()
         expect(page.locator('h1')).to_have_text(name)
-    report('pagina di ingresso: quattordici capitoli, quelli pronti si aprono')
+    report('pagina di ingresso: quindici capitoli, quelli pronti si aprono')
     menu = page.locator('#chapters')
     title = menu.locator('summary')
     for name in names:
         page.goto(base + 'crediti.html')
-        expect(menu.locator('li')).to_have_count(14)
+        expect(menu.locator('li')).to_have_count(15)
         expect(menu.locator('a')).to_have_count(len(CHAPTERS))
         title.click()
         menu.get_by_role('link', name=name).click()
@@ -149,7 +149,7 @@ def workshop(page, base):
     assert typed.input_value().strip()
     typed.fill('show 7;')
     choice = page.locator('#chapter')
-    expect(choice.locator('option')).to_have_count(14)
+    expect(choice.locator('option')).to_have_count(15)
     ready_ones = choice.locator('option:not([disabled])')
     expect(ready_ones).to_have_count(len(CHAPTERS))
     page.click('#tab-examples')
@@ -170,7 +170,7 @@ def workshop(page, base):
 def exercises(page, base):
     count = 0
     for name in ('impazienti', 'stagione'):
-        ready(page, f'{base}lab.html?capitolo=4&esercizio={name}')
+        ready(page, f'{base}lab.html?capitolo=5&esercizio={name}')
         card = page.locator('#' + name)
         page.click('#check')
         expect(card.locator('.failed')).to_be_visible()
@@ -192,6 +192,8 @@ def phone(base):
                 '',
                 'crediti.html',
                 'lab.html',
+                'gioco-della-vita.html',
+                'lampade.html',
                 'pianeta.html',
                 'gioco.html',
                 *(path + '/' for path in CHAPTERS),
@@ -203,12 +205,13 @@ def phone(base):
                     walk(page)
                 wide = page.evaluate('document.documentElement.scrollWidth - innerWidth')
                 assert wide <= 0, (address, wide)
-                page.click('#chapters summary')
-                panel = page.locator('#chapters > div')
-                expect(panel).to_be_in_viewport(ratio=0.9)
-                box = panel.bounding_box()
-                assert box['x'] >= 0 and box['x'] + box['width'] <= width, (address, box)
-                page.keyboard.press('Escape')
+                for menu in ('#chapters', '#labs'):
+                    page.click(menu + ' summary')
+                    panel = page.locator(menu + ' > div')
+                    expect(panel).to_be_in_viewport(ratio=0.9)
+                    box = panel.bounding_box()
+                    assert box['x'] >= 0 and box['x'] + box['width'] <= width, (address, box)
+                    page.keyboard.press('Escape')
             ready(page, base + 'lab.html')
             for area in ('code', 'result', 'study'):
                 page.click(f'.areas-bar [data-area={area}]')

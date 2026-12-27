@@ -1,4 +1,4 @@
-// The long calculations behind the figures of chapter 14: a search that goes on from copies, and detectors that meet a card.
+// The long calculations behind the figures of chapter 15: a search that goes on from copies, and detectors that meet a card.
 
 const product = (a, b) =>
   a.map(row => b[0].map((_, j) => row.reduce((sum, value, k) => sum + value * b[k][j], 0)));

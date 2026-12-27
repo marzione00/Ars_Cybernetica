@@ -179,6 +179,15 @@ function works(scene) {
     'blue',
   );
 }
+/** The pavement of basalt, on the shore under the volcano: columns of different heights, a white stone on some. */
+function basalt(scene) {
+  const tops = [184, 190, 187, 196, 202, 199, 210, 206, 216];
+  tops.forEach((top, i) => {
+    const x = 574 + 8 * i;
+    scene.cell([x, top], [8, SEA + 2 - top], '');
+    if (i % 3 === 1) scene.ring([x + 4, top - 3], 2.5, 'intruder');
+  });
+}
 /** The threads of the mycelium, which branch under the terraces. */
 function mycelium(scene) {
   const knots = [
@@ -222,6 +231,7 @@ export function land(scene) {
   mycelium(scene);
   sea(scene);
   volcano(scene);
+  basalt(scene);
   greenhouses(scene);
   works(scene);
 }

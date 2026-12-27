@@ -8,6 +8,7 @@ A sinistra si trovano gli esempi, gli esercizi e questa guida, al centro il prog
 - **Corsa**: l’adattamento di ciascuna specie, generazione per generazione. Una colonna più accesa indica una specie che è cambiata da poco, la linea tratteggiata il valore di una combinazione a caso.
 - **Unità**: gli scostamenti delle unità di un omeostato, con i limiti e i momenti in cui una di esse ha cambiato i propri collegamenti.
 - **Lampade**: una riga per ogni rintocco e una colonna per ogni lampada di una rete casuale, con le lampade che risultano diverse se una viene invertita.
+- **Reticolo**: i posti occupati nel gioco della vita, su quadrati o su esagoni, e sotto la loro quota generazione per generazione. La linea tratteggiata segna il momento in cui una parte dei posti viene invertita.
 - **Pianeti**: la temperatura di ciascun pianeta con retroazioni casuali, finché è perduto oppure fino alla fine.
 - **Tempo**: l’andamento degli stati.
 - **Fasi**: la velocità in funzione del valore, quando lo stato è uno solo, con gli equilibri stabili e instabili. Con due stati la traiettoria e il campo delle direzioni.

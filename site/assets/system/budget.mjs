@@ -14,6 +14,7 @@ export const COST = {
   word: 4, // a word of an equation, worked out once
   link: 60, // a link that is made, or along which a card may pass
   trait: 1.5, // what a trait contributes to the fitness, for each species on which it depends
+  place: 0.5, // a place of the game of life, for a generation
   search: 6e5, // the search of the holes among 65,536 strings
 };
 

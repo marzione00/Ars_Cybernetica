@@ -140,6 +140,29 @@
   stroke-width: 0.7;
 }
 
+/* The places of a board, and a white stone on a column of basalt */
+.solid.ground .top {
+  fill: var(--f-left);
+  fill-opacity: 0.55;
+  stroke: none;
+}
+.solid.stone .top {
+  fill: var(--bright);
+  stroke: none;
+}
+.solid.stone .left {
+  fill: var(--muted);
+  stroke: none;
+}
+:root[data-theme='chiaro'] .solid.stone .top {
+  fill: #ffffff;
+  stroke: #6b4a12;
+  stroke-width: 1.4;
+}
+:root[data-theme='chiaro'] .solid.stone .left {
+  fill: #a8762a;
+}
+
 /* Outlines and cells of the flat figures */
 .round circle {
   fill: var(--hue, transparent);

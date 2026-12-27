@@ -1,0 +1,170 @@
+/* The laboratory of the lamps of Kauffman. The colours of the drawings are read by their modules. */
+#lamps {
+  --glow-of-lamp: #5fe9d0;
+  --glass-of-lamp: #14231f;
+  --rim-of-lamp: #3f6f62;
+  --post-of-lamp: #2a3d35;
+  --glance-of-lamp: #7fb8a5;
+  --wrong-of-lamp: #ff6b5a;
+  --calm-of-lamp: #3d8fb8;
+  --mark-of-lamp: #f2b648;
+  --ink-of-lamp: var(--soft);
+  --basin-1: #6cf5a6;
+  --basin-2: #63b8e8;
+  --basin-3: #c79bf0;
+  --basin-4: #ff9d8a;
+  --basin-5: #b5e35a;
+  --basin-6: #e6d9b8;
+}
+:root[data-theme='chiaro'] #lamps {
+  --glow-of-lamp: #1fb39a;
+  --glass-of-lamp: #dfe9e4;
+  --rim-of-lamp: #5b8072;
+  --post-of-lamp: #a9bdb2;
+  --glance-of-lamp: #3f7d68;
+  --wrong-of-lamp: #c43a28;
+  --calm-of-lamp: #2f7fa8;
+  --mark-of-lamp: #925600;
+  --basin-1: #226741;
+  --basin-2: #1f6a99;
+  --basin-3: #7a45ad;
+  --basin-4: #b0452f;
+  --basin-5: #5d7a00;
+  --basin-6: #6b6047;
+}
+.table-of-lamps {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 2fr);
+  gap: 18px 26px;
+  margin-top: 18px;
+}
+.wood-frame,
+.map-frame {
+  border: 1px solid var(--line-2);
+  background: radial-gradient(ellipse at 50% 45%, var(--raised), var(--deep) 78%);
+}
+.wood,
+.logbook,
+.map-of-states {
+  display: block;
+  width: 100%;
+}
+.wood,
+.map-of-states {
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.wood:focus-visible {
+  outline: 2px solid var(--second);
+  outline-offset: 3px;
+}
+.table-of-lamps .side {
+  display: grid;
+  align-content: start;
+  gap: 14px;
+  padding: 14px 18px;
+  border: 1px solid var(--line-2);
+  background: var(--surface);
+}
+.table-of-lamps .side h2 {
+  margin: 4px 0 0;
+  font-size: 1.15rem;
+}
+.logbook {
+  border: 1px solid var(--line);
+  background: var(--deep);
+}
+#lamps .told {
+  margin-top: 26px;
+}
+#lamps .told h2 {
+  margin: 0 0 6px;
+  font: 600 1.05rem var(--title);
+  color: var(--bright);
+}
+#lamps .told td button {
+  min-height: 34px;
+  padding: 2px 12px;
+}
+.about-patterns {
+  margin-top: 10px;
+  color: var(--soft);
+}
+.swatch {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-right: 8px;
+}
+.basin-1 {
+  background: var(--basin-1);
+}
+.basin-2 {
+  background: var(--basin-2);
+}
+.basin-3 {
+  background: var(--basin-3);
+}
+.basin-4 {
+  background: var(--basin-4);
+}
+.basin-5 {
+  background: var(--basin-5);
+}
+.basin-6 {
+  background: var(--basin-6);
+}
+/* The rule: a column for every state of the lamps watched, small bulbs above and the answer below. */
+.cases {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(46px, 1fr));
+  gap: 5px;
+  max-height: 260px;
+  margin: 10px 0;
+  overflow-y: auto;
+}
+.cases .case {
+  display: grid;
+  gap: 6px;
+  place-items: center;
+  min-height: 48px;
+  padding: 6px 3px;
+  border-color: var(--line-3);
+}
+.cases .present {
+  border-color: var(--second);
+  background: var(--second-bg);
+}
+.seen {
+  display: flex;
+  gap: 2px;
+  min-height: 7px;
+}
+.bulb {
+  display: block;
+  width: 7px;
+  height: 7px;
+  border: 1px solid var(--muted);
+  border-radius: 50%;
+}
+.bulb.answer {
+  width: 16px;
+  height: 16px;
+}
+.bulb.lighted {
+  border-color: var(--glow-of-lamp);
+  background: var(--glow-of-lamp);
+}
+.map-frame {
+  margin-top: 12px;
+}
+.crowd .stage {
+  max-width: 760px;
+  margin-top: 12px;
+  overflow-x: auto;
+}
+@media (max-width: 860px) {
+  .table-of-lamps {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-xC+4NMxRaFK5ie6cjg34fv7nNVZyo9W8Jyj788a5AYQ='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="author" content="Marzio De Corato">
+  <meta name="theme-color" content="#090b0a">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="Il gioco della vita di Conway, su esagoni e su quadrati: si disegna, si cambia la regola, si contano le figure che restano.">
+  <title>Il gioco della vita · Ars Cybernetica</title>
+  <link rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+  <link rel="alternate" hreflang="it" href="gioco-della-vita.html">
+  <link rel="alternate" hreflang="en" href="en/game-of-life.html">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="assets/images/mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/images/icon-192.png">
+  <script src="assets/common/guard.js" integrity="sha384-6QuerTVsMJKXvNb6e+3UdRvF0+sxmsR5MUZ0dir5NWIRSVXd/u8xlvcEl/WrARDh"></script>
+  <script src="assets/common/theme.js" integrity="sha384-1nfH/WyuoRvaSjlDT1fGQgypmnRkNr7MwjqCb/nhmkMZWTzXLtPQAvfLN6Jr3dBW"></script>
+  <link rel="stylesheet" href="assets/common/fonts.css" integrity="sha384-lpte+PTY+Nt5Yv5vy5i+mTWIO5snPvXskX5ytbNUFxwbEVGTUvB8DbX6SncJs/L4">
+  <link rel="stylesheet" href="assets/common/theme.css" integrity="sha384-WtPhbcqUaU/lu89uhE/PQNi6rMFxSdFcBqvbrplWeyzgdQDRqdxQRuBzFaQZS0jw">
+  <link rel="stylesheet" href="assets/common/signature.css" integrity="sha384-eVQW0a0PpURYClAVqfo2vnTJ4Rohkxx1jbZPCjYKDqIjv5nzrV06/ueYa268gQHT">
+  <link rel="stylesheet" href="assets/home/home.css" integrity="sha384-7iUVALEo9a5ftD4iuBV2ZA41Jtchq7uoZ+KxQZ7iCZwttLx4Kcjwnj8WO8hdzoGs">
+  <link rel="stylesheet" href="assets/figures/figures.css" integrity="sha384-jvs8g7qO9FYL69Y88WHIk7hRx+VTmkundWfgR+zEvyzEXzGc4K1GQPmQ/r1qhekD">
+  <link rel="stylesheet" href="assets/machine/machine.css" integrity="sha384-I8GRU5ZPVbdmP46LJPYPUl8CiqTZMnEkOY14u4D6EUZ233eT0HI1jF/NEY1sTiwy">
+  <link rel="stylesheet" href="assets/planet/planet.css" integrity="sha384-8RUwtyOo+spCfO1ClLDJW+eohfzpOT2UgQHa2th+n5rlhwORGDJZZ/iukEbjuXnH">
+  <link rel="stylesheet" href="assets/game/game.css" integrity="sha384-SZoc/VmxNCTswSStfBtnKUD324+1tdpdzelvUxp9fwZ2kVDlg0JVdp2iUoFKCJhl">
+  <link rel="stylesheet" href="assets/life/life.css" integrity="sha384-sFAc8n9OruetCTtpmBWSFkrh+YV4OqP4HJCEI7wkwGQ97vZghCOpJBw58UQEDNOJ">
+  <script type="importmap">{
+ "integrity": {
+  "./assets/common/dom.mjs": "sha384-EHlUihYb+B6aZk+0CMTZADnruE1o5JePYC8DPUnZts3ALl7UMDFsNbGVwADWn6dN",
+  "./assets/common/header.mjs": "sha384-M5B+q0CA+VnYZwCwQQmg2gmgOIXsOVGFU0vIgxdBLY5LESn/cfVzeGw5/e7R/+3y",
+  "./assets/common/i18n.mjs": "sha384-1CnS5tm+8pnYnvJ1KKwysJeLKtbgHYMwupdlcUrN8LmSsivDR8A/nOGIDPTSSJDa",
+  "./assets/common/markdown.mjs": "sha384-r9SKDH3PH7HgZTS6B1Io3v+wQ8o5BcFkuK4TKFCv1a7pGIBrbHvIokzI97ox2y2d",
+  "./assets/common/math.mjs": "sha384-eGkZvrVlpVBo6PExTJjyX95ZPzBGubAgD0jlWkcBrHSIUMaU1RmiDGVizaI0A8Wh",
+  "./assets/common/numbers.mjs": "sha384-/64gzXKNTfJGLgbZ6CEYHxAvMZjLgGuzu4Z11F2auITzcyFXi+Xd6HkpHlADGbyL",
+  "./assets/common/offline.mjs": "sha384-2FSn7kQWOO2dgo/LyJ9A96BNdqjwO/uQ1C9Y5Gac1DOUHggVwalQHmQQZAzCya9M",
+  "./assets/common/theme-button.mjs": "sha384-0OsJ5kkPmP+0LMUSM84gF9ajMRTSDzi0h4R6TgMiy/txtZwVPSDWzM1cAVS1PngX",
+  "./assets/figures/engine/scene.mjs": "sha384-WvnNqUmH0fJf0ZNZKT0TO69kSJhifhxuz7qXc9ppgzpaELUqPAo99WkuaBcGoRck",
+  "./assets/figures/engine/sheet.mjs": "sha384-TRGzusE+mquMzGdSD/JDUBxjG5gZcx06GTevPDb6jUlfYGu2ezRHrqJ48pnOJp0L",
+  "./assets/figures/engine/space.mjs": "sha384-sh21tSEw51FjCV6GjdRiXxin+Q4kY9gs+ieDHH2Rpp7oyXhw0cY517IBaORyXq7G",
+  "./assets/figures/life/patch.mjs": "sha384-DREJW9SDbbSroD87y06O5eZ3aPdj/xRnbxbPcggm7ZCT4Co4cyHEMMLQiaMzVner",
+  "./assets/life/census.mjs": "sha384-yLY4GmK1xQH0xw5D3kBKXMYxGPSQAlXVKqO4fziTw+9YCA203Kezo4RrAXlwFevc",
+  "./assets/life/main.mjs": "sha384-m1H5QFQ0KJejtI4QTEB0zJTBvTK+aKR+47noL5on6GabC//uy0LPoGF2UX1Dc6F8",
+  "./assets/life/record.mjs": "sha384-lMcV1srh86o74HlbVrYgMOxSwO3ZlrjNn1vp8lzz5qXEAwvZYDoIZ4zAtJI8izfo",
+  "./assets/life/tiles.mjs": "sha384-Rb4eKCt/AY1daEfT+mqMCWkzj8DGfqP8474eJcy6Eec0RDU26A3Vfb7V2HAvIMwY",
+  "./assets/life/words.mjs": "sha384-9WpsjNsoIdh1kcbHScUbTIv/+JgmRXT5RJmDhIG3wWYuhR1YoVJNodib/+rnaR6e",
+  "./assets/machine/controls.mjs": "sha384-UNGHh3ibAEuHbPyA7n8lu8DtfV9tKjHTndXCeAtKbrnS56p6dQl3iOnUh8VpFoqL",
+  "./assets/system/forms.mjs": "sha384-MAHLHJaFU8LXgi6XiizClPfq/oGZeSTEqZ8A7s6ER9YU7wbJT7VGDLyK7PYFdYij",
+  "./assets/system/life.mjs": "sha384-GwHaDe4PpoQ9Dn9l7KTmi5VXOPOx7O2krJLkrgtq0Q+EEjHN8cZLpqZnwgbvnVSP",
+  "./assets/system/random.mjs": "sha384-YUrNUgVTTv1ZvGsFFX5LwoV9oWAwPVb1t/iL2MiH5OE0fqM6VhqgK1FMD76nvKKm",
+  "./assets/system/values.mjs": "sha384-U6IBM+5WsZAvVVAS5N366bBvh4NjoAl+ClRk7X0mPKV+iH2biUWg8QJyMbfNvzTT"
+ }
+}</script>
+  <script type="module" src="assets/life/main.mjs" integrity="sha384-m1H5QFQ0KJejtI4QTEB0zJTBvTK+aKR+47noL5on6GabC//uy0LPoGF2UX1Dc6F8"></script>
+  <script defer src="assets/common/background.js" data-parte="1" integrity="sha384-Aky4Rg0+b9MNiqi0mG3njRohRq60LjcNjrf4Y6u2PuuBOPB+MKWnOADa5b7dm5iX"></script>
+</head>
+<body>
+  <a class="skip" href="#testo">Vai al testo</a>
+  <header class="top">
+    <a class="brand" href="./">
+      <img src="assets/images/mark.svg" width="32" height="32" alt="">
+      <span>Ars <strong>Cybernetica</strong></span>
+    </a>
+    <nav class="modules" aria-label="Pagine">
+      <details class="chapters" id="chapters">
+        <summary>Capitoli</summary>
+        <div>
+          <p>Regolazione</p>
+          <ul>
+            <li><a href="./retroazione/"><span>1</span> Correggere dopo l’errore</a></li>
+            <li><a href="./omeostato/"><span>2</span> Cercare senza conoscere</a></li>
+            <li><a href="./ordine/"><span>3</span> L’ordine senza selezione</a></li>
+            <li><a href="./vita/"><span>4</span> Il gioco della vita</a></li>
+          </ul>
+          <p>Immunità</p>
+          <ul>
+            <li><a href="./proprio/"><span>5</span> Proprio ed estraneo</a></li>
+            <li><a href="./contagio/"><span>6</span> La soglia del contagio</a></li>
+            <li><a href="./artificiale/"><span>7</span> Un’immunità costruita</a></li>
+            <li><a href="./autoimmunita/"><span>8</span> La difesa che ferisce</a></li>
+            <li><a href="./coevoluzione/"><span>9</span> Correre per restare fermi</a></li>
+          </ul>
+          <p>Gaia</p>
+          <ul>
+            <li><a href="./simbiosi/"><span>10</span> La vita in comune</a></li>
+            <li><a href="./gaia/"><span>11</span> Le definizioni di Gaia</a></li>
+            <li><a href="./daisyworld/"><span>12</span> Il mondo delle margherite</a></li>
+            <li><a href="./cicli/"><span>13</span> I cicli della Terra</a></li>
+            <li><a href="./instabilita/"><span>14</span> Le soglie del clima</a></li>
+          </ul>
+          <p>Confronto</p>
+          <ul>
+            <li><a href="./regolatori/"><span>15</span> Regolatori a confronto</a></li>
+          </ul>
+        </div>
+      </details>
+      <a href="./lab.html">Officina</a>
+      <details class="chapters" id="labs">
+        <summary class="inside">Laboratori</summary>
+        <div>
+          <ul>
+            <li><a href="./gioco-della-vita.html" aria-current="page">Il gioco della vita</a></li>
+            <li><a href="./lampade.html">Le lampade di Kauffman</a></li>
+            <li><a href="./pianeta.html">Costruisci un pianeta</a></li>
+            <li><a href="./gioco.html">Coabitanti</a></li>
+          </ul>
+        </div>
+      </details>
+      <a href="./crediti.html">Crediti</a>
+    </nav>
+    <a class="tongue" id="tongue" href="en/game-of-life.html" hreflang="en" lang="en" title="English">EN</a>
+    <button type="button" id="theme" class="quiet">Tema chiaro</button>
+  </header>
+  <main class="play" id="testo">
+    <h1>Il gioco della vita</h1>
+    <p class="lead">Le colonne di basalto di Themis, con i loro sassi bianchi. Ogni posto guarda soltanto quelli che lo toccano, e tutti cambiano nello stesso istante. Il colore di una colonna dice da quanto tempo è occupata, dal bianco delle più giovani all’azzurro delle più vecchie. Dove un sasso è stato appena tolto resta per poco una traccia.</p>
+    <div id="life"><p>La parte animata richiede JavaScript.</p></div>
+    <h2>Che cosa si può cercare</h2>
+    <p>Si riempia il reticolo a caso e si attenda che si calmi. La quota finale è quasi sempre la stessa, da qualunque inizio si parta, e nella tavola ritornano le stesse poche figure. Si colpisca poi il reticolo con il comando apposito. Il numero ritorna, e le figure sono altre. È l’esperimento centrale del <a href="./vita/">capitolo 4</a>, e la domanda è se quel numero meriti il nome di regolazione.</p>
+    <p>Si posi un aliante, e mentre cammina gli si aggiunga o gli si tolga un sasso. La figura si disfa, e nulla la ripara. Si confronti il risultato con l’omeostato del <a href="./omeostato/">capitolo 2</a>, che a un guasto reagisce cercando un altro assetto. Durare e regolarsi sono due capacità distinte.</p>
+    <h2>Cambiare la regola</h2>
+    <p>I pulsanti numerati stabiliscono accanto a quanti vicini un posto si riempie, e accanto a quanti resta occupato. Quasi tutte le regole sono di due specie. Nelle une il reticolo si ferma o si svuota in poche mosse, nelle altre un disordine uniforme non cessa mai. Quelle capaci di produrre figure che si spostano stanno sul confine, e sono rare.</p>
+    <p>Sui quadrati si provi il replicatore. La sua regola riempie una casella anche accanto a sei vicine, e una figura di dodici caselle ne produce un’altra uguale ogni dodici generazioni. La copia non contiene alcuna descrizione, e somiglia a quella di una fiamma più che a quella di una cellula. Il <a href="./vita/">capitolo 4</a> espone la differenza, che è dovuta a von Neumann, e il <a href="./proprio/">capitolo 5</a> incontra i programmi che la sfruttano.</p>
+    <h2>Che cosa manca</h2>
+    <p>Il reticolo si richiude su sé stesso, e ciò che esce da un lato rientra dall’altro. Un aliante ritorna dunque al punto di partenza, e un cannone finisce per colpirsi da solo. La materia non si conserva, perché un sasso nasce e scompare senza provenire da alcun luogo, e nessuna figura consuma qualcosa per durare. Manca infine la selezione. Le figure più comuni sono quelle che nascono più facilmente e che nessuno urta, e non discendono l’una dall’altra.</p>
+  </main>
+  <footer class="signature">
+    <div>
+      <p><strong>Marzio De Corato</strong> · Licenza <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.it">CC BY-NC-SA 4.0</a></p>
+      <nav aria-label="Informazioni sul sito">
+        <a href="./crediti.html">Licenza e crediti</a>
+        <a href="https://github.com/marzione00/Ars_Cybernetica">Codice del sito</a>
+      </nav>
+    </div>
+  </footer>
+  <noscript>
+    <p class="notice">Il testo si legge anche senza JavaScript, che serve per le figure animate, i banchi di prova e l’officina.</p>
+  </noscript>
+</body>
+</html>

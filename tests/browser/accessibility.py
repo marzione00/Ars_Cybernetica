@@ -10,6 +10,10 @@ PLACES = [
     ('crediti.html', None),
     ('en/', None),
     ('en/credits.html', None),
+    ('gioco-della-vita.html', '.forms button:first-child'),
+    ('en/game-of-life.html', None),
+    ('lampade.html', '.crowd button'),
+    ('en/lamps.html', None),
     ('pianeta.html', '.models button:last-child'),
     ('en/planet.html', None),
     ('gioco.html', '.actions button:first-child'),
@@ -17,14 +21,25 @@ PLACES = [
     *((path + '/', None) for path in CHAPTERS),
     *((f'en/{path}/', None) for path in CHAPTERS),
     ('', '#chapters summary'),
+    ('', '#labs summary'),
     ('lab.html', None),
     ('lab.html', '#tab-guide'),
-    ('lab.html?capitolo=4&esercizio=stagione', '#check'),
+    ('lab.html?capitolo=5&esercizio=stagione', '#check'),
     ("lab.html#state x = 1; state y = 0; x' = -y; y' = x; run 9; show x;", None),
 ]
 
 # The pages whose parts are made in the browser say when they are ready, like the chapters.
-WORKING = ('lab.html', 'pianeta.html', 'planet.html', 'gioco.html', 'game.html')
+WORKING = (
+    'lab.html',
+    'gioco-della-vita.html',
+    'game-of-life.html',
+    'lampade.html',
+    'lamps.html',
+    'pianeta.html',
+    'planet.html',
+    'gioco.html',
+    'game.html',
+)
 
 
 def judge(page, where):

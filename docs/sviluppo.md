@@ -42,7 +42,7 @@ Le ultime due righe servono per le prove nel browser e per controllare il codice
 
 **Una figura.** Un file nella cartella della sua parte, in `figures/`, che esporta `figure()` e restituisce `{ scene, steps, show }`. `Scene` disegna in isometria, `Sheet` in piano. `show(k, t)` dispone la scena nel momento `k` mentre `t` va da 0 a 1 e dipende soltanto dai suoi argomenti. Una riga in `figures/index.mjs` le dà il nome. Una figura senza momenti restituisce soltanto `scene`.
 
-**Un capitolo.** La voce è già in `book/chapters.mjs`: si aggiungono i due manoscritti e `ready: true`. Pagine, menu, officina, impronte e prove lo trovano da soli; i numeri citati nella prosa vanno raccolti in una prova del capitolo, come `tests/unit/chapter-05.test.mjs`.
+**Un capitolo.** La voce è già in `book/chapters.mjs`: si aggiungono i due manoscritti e `ready: true`. Pagine, menu, officina, impronte e prove lo trovano da soli; i numeri citati nella prosa vanno raccolti in una prova del capitolo, come `tests/unit/chapter-06.test.mjs`.
 
 ## Convenzioni
 
@@ -60,7 +60,8 @@ Le ultime due righe servono per le prove nel browser e per controllare il codice
 | `unit/system` | il linguaggio e i calcoli, confrontati con i risultati pubblicati, con la teoria e con procedimenti più lenti |
 | `unit/robustness` | programmi ostili o composti a caso, numeri estremi, limiti di calcolo, testi casuali di Markdown |
 | `unit/network` | reti e contagi, confrontati con la teoria |
-| `unit/chapter-04`, `unit/chapter-05` | i numeri citati nella prosa di ciascun capitolo |
+| `unit/chapter-05`, `unit/chapter-06` | i numeri citati nella prosa di ciascun capitolo |
+| `unit/life`, `unit/lamps` | il censimento delle figure e la memoria degli stati; i bacini, le regole e gli errori delle reti di lampade |
 | `unit/game`, `unit/planet` | le regole di «Coabitanti», le partite senza lettore, il modello di «Costruisci un pianeta» |
 | `unit/chapters` | programmi, esercizi, corrispondenza fra le due lingue, figure in ogni momento |
 | `unit/notes` | un commento per ogni istruzione |
@@ -68,6 +69,7 @@ Le ultime due righe servono per le prove nel browser e per controllare il codice
 | `browser/book` | un capitolo e l’officina usati come fa chi legge, anche sul telefono e senza JavaScript |
 | `browser/figures` | ogni figura percorsa per intero nelle due lingue, dentro la propria cornice |
 | `browser/play` | l’isola della pagina di ingresso, il pianeta da costruire e una partita intera di «Coabitanti» |
+| `browser/labs` | il gioco della vita e le lampade di Kauffman, con la tastiera, il mouse e il dito |
 | `browser/english` | nessuna parola italiana nelle pagine inglesi |
 | `browser/accessibility` | regole di axe-core nei due temi e a due larghezze, uso con la tastiera |
 | `browser/attacks` | testi e programmi ostili, cornici, ogni modulo dell’officina modificato |

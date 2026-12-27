@@ -34,6 +34,25 @@ def main():
             page.get_by_role('button', name='Adapt').click()
             page.get_by_role('button', name='End the turn').click()
             read(page, 'game')
+        page.goto(base + 'en/game-of-life.html')
+        for lattice in ('squares', 'hexagons'):
+            page.get_by_role('combobox', name='Places').select_option(label=lattice)
+            for card in page.locator('.forms button').all():
+                card.click()
+                read(page, 'life')
+            page.get_by_role('button', name='Stop').click()
+            for name in ('Strike', 'Empty', 'One step', 'Fill at random', 'Restore the rule of the chapter'):
+                page.get_by_role('button', name=name, exact=True).click()
+                read(page, 'life')
+        page.goto(base + 'en/lamps.html')
+        for number in ('10', '30', '100'):
+            page.get_by_role('combobox', name='Lamps').select_option(label=number)
+            for name in ('One stroke', 'An error at random', 'One stroke', 'Another evening'):
+                page.get_by_role('button', name=name, exact=True).click()
+                read(page, 'lamps')
+        page.get_by_role('button', name='Build 480').click()
+        page.wait_for_timeout(4000)
+        read(page, 'lamps')
         page.goto(base)
         expect(page.locator('#english')).to_be_visible()
         report('pagine: testo in inglese, e quella italiana indica la versione inglese')
@@ -59,7 +78,7 @@ def main():
                         command.click()
                         read(page, path)
         report('capitoli: testo, figure e banchi in inglese')
-        ready(page, base + 'en/lab.html?chapter=4&exercise=stagione')
+        ready(page, base + 'en/lab.html?chapter=5&exercise=stagione')
         page.click('#check')
         read(page, 'exercise')
         for name in ('Hint', 'Show the solution'):

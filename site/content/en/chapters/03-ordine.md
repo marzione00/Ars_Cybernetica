@@ -99,13 +99,17 @@ and the solution between zero and one is $d = (3 - \sqrt{5})/2 \approx 0.382$.
 The share of lamps that differ after a stroke, against the share before it. Where the curve meets the diagonal the difference no longer changes.
 ```
 
-The coefficient $K/2$ has a meaning that the reader will meet again in chapter 5. It is the average number of lamps that an altered lamp alters in its turn, and the threshold is one, as for a contagion. With two lamps watched the island lies exactly on the threshold. The mistake of one apprentice dies out eighty-eight times in a hundred, and in the remaining cases it alters few lamps. With three watched it spreads in more than half of the cases, and when it spreads the paths of the two islands have almost nothing left in common.
+The coefficient $K/2$ has a meaning that the reader will meet again in chapter 6. It is the average number of lamps that an altered lamp alters in its turn, and the threshold is one, as for a contagion. With two lamps watched the island lies exactly on the threshold. The mistake of one apprentice dies out eighty-eight times in a hundred, and in the remaining cases it alters few lamps. With three watched it spreads in more than half of the cases, and when it spreads the paths of the two islands have almost nothing left in common.
 
 ```figura nome=diffusione
 The lamps altered by the mistake of a single apprentice, in four hundred networks of four hundred lamps for every value of K.
 ```
 
 This can be verified in the preceding bench, by moving the first slider. With no lamp watched, or with one, the paths are almost dead, and no pattern appears in them. With three the share that is still falls to a few lamps, and the pattern does not repeat within the time of the observation. With four the drawing looks like snow. Between rigidity and disorder there is a narrow band, in which a network preserves a structure and still possesses something that changes.
+
+```laboratorio nome=lamps
+The wood with its lamps lit, to be touched one by one. For small networks the map of all the states can be seen, divided into its basins.
+```
 
 ## The preference of the apprentices {#preferenza}
 
@@ -181,7 +185,7 @@ The pan and the paths differ on one essential point. The apprentices follow fixe
 
 Silene was not wholly convinced. She granted that the lamps stopped by themselves, and observed that many things on the island had been improved with patience, one attempt after another. If selection is able to preserve every improvement, it might clear spontaneous order out of the way when it is useless and replace it with something better.
 
-Kauffman examined the matter with a second model, in which the fitness of an organism is the mean of the contributions of $N$ traits, and the contribution of each depends on itself and on $K$ others. Chapter 8 will use it for two species that pursue each other. Here the species is alone. It tries one change at a time, keeps it if it is advantageous, and comes to a halt when no single change improves it.
+Kauffman examined the matter with a second model, in which the fitness of an organism is the mean of the contributions of $N$ traits, and the contribution of each depends on itself and on $K$ others. Chapter 9 will use it for two species that pursue each other. Here the species is alone. It tries one change at a time, keeps it if it is advantageous, and comes to a halt when no single change improves it.
 
 ```banco nome=altezza titolo="A species alone" vista=curve
 // A species climbs on a landscape that nobody else moves.
@@ -204,7 +208,7 @@ A combination taken at random is worth one half on average. Without links the sp
 The average height of the summits reached by a species, according to the links between its traits. One half is the value of a combination taken at random.
 ```
 
-If every trait depends on all the others the situation grows worse as their number increases. The height of the summits reached falls towards one half, and a very complicated species ends up, after the whole of its history, a little above a combination drawn by lot. Kauffman speaks of a complexity catastrophe. To this a second limit is added. Every generation introduces copying errors, and beyond a certain quantity of information selection can no longer eliminate them as rapidly as they are produced. Manfred Eigen calculated it in 1971, and chapter 9 will show how some short messages can get round it by helping one another in a circle. In both cases the organism possesses the typical properties of the set from which it comes, and selection is not enough to take it away from them.
+If every trait depends on all the others the situation grows worse as their number increases. The height of the summits reached falls towards one half, and a very complicated species ends up, after the whole of its history, a little above a combination drawn by lot. Kauffman speaks of a complexity catastrophe. To this a second limit is added. Every generation introduces copying errors, and beyond a certain quantity of information selection can no longer eliminate them as rapidly as they are produced. Manfred Eigen calculated it in 1971, and chapter 10 will show how some short messages can get round it by helping one another in a circle. In both cases the organism possesses the typical properties of the set from which it comes, and selection is not enough to take it away from them.
 
 Hence his conclusion, which is one of the most debated theses of the book. When an ordered trait is found in almost all living beings there are two explanations. Selection may have produced it, or it may have been unable to avoid it. To distinguish them one needs to know what order would be found in any case, and to know that one must build a set of systems at random and measure it.
 
@@ -228,7 +232,7 @@ The episode contains a warning that will return for the Earth. A simple model ca
 
 The second row separates the first two cases from the others. The lamps return to their own pattern after almost every mistake, and one might say that they maintain it. There is however no measurement of how far they have moved away from it, and no action directed at reducing the distance. An observer who knew only the behaviour might attribute to the paths a regulator that they do not have. Stability is a clue to regulation, and does not constitute a proof of it.
 
-For the biosphere the consequence is precise. A planet with many organisms, many substances and many relations has a typical behaviour, which may include a considerable stability. Before concluding that life regulates the Earth one needs to know what a similar planet would do, with relations assigned at random. Chapter 10 will build many of these planets and will count how many remain habitable. It should also be remembered that the real relations have not been drawn by lot, and that a random set is a term of comparison and nothing more.
+For the biosphere the consequence is precise. A planet with many organisms, many substances and many relations has a typical behaviour, which may include a considerable stability. Before concluding that life regulates the Earth one needs to know what a similar planet would do, with relations assigned at random. Chapter 11 will build many of these planets and will count how many remain habitable. It should also be remembered that the real relations have not been drawn by lot, and that a random set is a term of comparison and nothing more.
 
 ## From the island to the Earth {#terra}
 
@@ -240,11 +244,11 @@ The third loop of the island, the lamps, and what answers to it on the Earth.
 
 Whoever wished to credit Gaia with the order of the Earth would first have to subtract this part. A planet without inhabitants would equally have regular winds, currents, seasons and clouds arranged in bands. It would also have regions that never move and regions that change, like the paths of the wood. The contribution of life begins from what is left when spontaneous order has been taken out of the account. How great it is cannot be guessed, and one must calculate what the Earth would do without its inhabitants.
 
-## A timetable in the third greenhouse {#pompa}
+## The apprentices’ pockets {#tasche}
 
-Ilex wrote three lines in the logbook, one for the engine, one for the tanks and one for the lamps. Beside each he noted the cause. A design, a search, the ordinary behaviour of a multitude. It seemed to him that with these three one could explain everything on the island that maintained itself.
+Ilex wrote three lines in the logbook, one for the engine, one for the tanks and one for the lamps. Beside each he noted the cause. A design, a search, the ordinary behaviour of a multitude. He left the next line blank, like the governor’s.
 
-The following night the pump of the third greenhouse, Bryum, poured water for two hours. It did so the night after too, at the same hour. It was no breakdown, since the pump worked perfectly. Somebody, or something, had given it a different timetable. Ilex looked for an explanation in the three lines. A new order had appeared, it served whoever had brought it, and the island would have to recognise it before being able to correct it. The health office possessed a list of banned cards, and that card did not appear on it.
+The following morning he met the apprentices who had finished their shift. Instead of going to bed they were heading down to the eastern shore, on the side of the volcano, and they walked with difficulty because their pockets were full of white stones. He asked what they did with them. One of them answered that the stones stayed where they were, and that it was the shapes that walked. Ilex followed them.
 
 ## Exercises {#esercizi}
 

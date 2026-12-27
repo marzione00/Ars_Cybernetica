@@ -287,7 +287,7 @@ textarea {
   border-color: var(--accent);
   font-weight: 600;
 }
-/* The list of the chapters opens under the header, over the page. */
+/* The lists of the chapters and of the laboratories open under the header, over the page. */
 .chapters summary {
   gap: 7px;
   cursor: pointer;
@@ -319,6 +319,13 @@ textarea {
   background: var(--deep);
   border: 1px solid var(--line-3);
   scrollbar-color: var(--line-2) transparent;
+}
+/* The laboratories open under their own name, where there is room. */
+@media (min-width: 640px) {
+  #labs > div {
+    left: auto;
+    width: 300px;
+  }
 }
 .chapters p {
   margin: 12px 0 2px;

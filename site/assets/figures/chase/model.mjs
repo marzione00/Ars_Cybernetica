@@ -1,4 +1,4 @@
-// The models of chapter 8 that can be worked out without a simulation: the height at which two species keep each other,
+// The models of chapter 9 that can be worked out without a simulation: the height at which two species keep each other,
 // the chase between offices and cards, the versions of a card.
 import { mostVersions } from '../../system/versions.mjs';
 

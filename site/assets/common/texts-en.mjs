@@ -37,6 +37,12 @@ export default {
   'Quanta regolarità si ottiene in cambio di nulla?': 'How much regularity comes for free?',
   'Le reti booleane casuali e i paesaggi NK di Kauffman, le strutture dissipative di Prigogine.':
     'Kauffman’s random Boolean networks and NK landscapes, Prigogine’s dissipative structures.',
+  'Il gioco': 'The game',
+  'della vita': 'of life',
+  'Che cosa si conserva quando non si conserva nessuna parte?':
+    'What is preserved when no part is preserved?',
+  'Il gioco di Conway, sui quadrati e sulle colonne esagonali di basalto. Vi si incontrano forme che camminano, un numero che ritorna dopo ogni disturbo, e la macchina di von Neumann che costruisce sé stessa.':
+    'Conway’s game, on squares and on six-sided columns of basalt. Here are shapes that walk, a number that comes back after every disturbance, and von Neumann’s machine that builds itself.',
   Proprio: 'Self',
   'ed estraneo': 'and nonself',
   'Come si riconosce un virus che nessuno ha mai visto?':
@@ -1193,6 +1199,150 @@ export default {
     'In the trace to be examined the fourth call is open, where normal use has mmap.',
   'Le coppie mai osservate sono {0} su {1}, il {2}. È bastato cambiare una sola chiamata.':
     'The pairs never observed are {0} out of {1}, that is {2}. Changing a single call was enough.',
+  // figures/life/ash.mjs
+  'La parte dei posti occupati alla fine secondo quella iniziale: per i quadrati una linea piana vicino al tre per cento, fra il quindici e il settanta per cento iniziale; per gli esagoni una linea piana sotto il due per cento, dal quindici al novanta':
+    'The share of places occupied at the end against the share at the start: for squares a flat line close to three per cent, between fifteen and seventy per cent at the start; for hexagons a flat line below two per cent, from fifteen to ninety',
+  'posti occupati all’inizio': 'places occupied at the start',
+  'posti occupati alla fine': 'places occupied at the end',
+  'quadrati, regola di Conway': 'squares, Conway’s rule',
+  'esagoni, regola di Bays': 'hexagons, Bays’s rule',
+  'Sui quadrati il numero finale non dipende da quello iniziale, purché all’inizio sia occupato fra il quindici e il settanta per cento dei posti. Alla fine ne restano circa tre su cento. Con troppo pochi o con troppi non resta quasi nulla.':
+    'On squares the final number does not depend on the one at the start, provided that between fifteen and seventy per cent of the places are occupied at the beginning. About three in every hundred remain. With too few or too many almost nothing is left.',
+  'Sugli esagoni il valore è più basso, circa l’1,8%, e la parte piana è più larga. Nessuna delle due regole contiene il numero che ne risulta.':
+    'On hexagons the value is lower, about 1.8%, and the flat part is wider. Neither rule contains the number that comes out of it.',
+  // figures/life/basalt.mjs
+  'Un selciato di colonne di basalto a sei lati, di altezza un poco diversa; su trenta di esse, disposte a corona, è posata una pietra bianca':
+    'A pavement of six-sided columns of basalt, of slightly different heights; on thirty of them, arranged in a crown, lies a white stone',
+  // figures/life/blow.mjs
+  'A sinistra un reticolo con poche forme sparse, a destra la curva dei posti occupati nel tempo: scende verso il tre per cento, sale di colpo quando una parte dei posti viene invertita, e ridiscende allo stesso valore':
+    'On the left a board with a few scattered shapes, on the right the curve of occupied places over time: it falls towards three per cent, jumps when a share of the places is inverted, and falls back to the same value',
+  'posti occupati': 'occupied places',
+  'Un reticolo riempito a caso per quattro decimi. Quasi tutto scompare nelle prime generazioni.':
+    'A board filled at random for four tenths. Almost everything vanishes in the first generations.',
+  'Dopo circa {0} generazioni restano poche forme, ferme oppure pulsanti. I posti occupati sono il {1}.':
+    'After about {0} generations a few shapes remain, still or beating. The occupied places are {1}.',
+  'Due posti su cento vengono invertiti in un solo istante. Le forme colpite si disfano, e il disordine si propaga alle vicine.':
+    'Two places in every hundred are inverted in a single instant. The shapes that are hit fall apart, and the disorder spreads to those nearby.',
+  'Alla fine gli occupati sono di nuovo pochi, il {0}. In giallo quelli che lo erano anche prima del disturbo.':
+    'At the end the occupied places are few again, {0}. In yellow those that were occupied before the disturbance as well.',
+  // figures/life/chance.mjs
+  'La quota occupata alla generazione seguente in funzione di quella attuale, se i vicini fossero indipendenti: una curva a campana che attraversa la diagonale due volte, al 19 e al 37 per cento; un punto molto più in basso segna il valore osservato, il 3 per cento':
+    'The share occupied in the next generation against the present one, if the neighbours were independent: a bell-shaped curve that crosses the diagonal twice, at 19 and at 37 per cent; a point much lower down marks the observed value, 3 per cent',
+  'caselle occupate': 'occupied squares',
+  'caselle occupate dopo una generazione': 'squares occupied after one generation',
+  'ciò che si osserva': 'what is observed',
+  'La linea tratteggiata indica una quota che non cambia. La curva la attraversa due volte, al 19 e al 37 per cento.':
+    'The dashed line marks a share that does not change. The curve crosses it twice, at 19 and at 37 per cent.',
+  'Partendo dal 24 per cento la quota sale a gradini, e si ferma al {0}.':
+    'Starting from 24 per cent the share climbs in steps, and stops at {0}.',
+  'Partendo dal 17 per cento, sotto il primo incrocio, i vicini sono troppo pochi. La quota scende, e il reticolo si vuota.':
+    'Starting from 17 per cent, below the first crossing, neighbours are too few. The share falls, and the board empties.',
+  'Nella partita vera la quota finisce intorno al 3 per cento. I vicini non sono indipendenti, e il calcolo non lo sa.':
+    'In the real game the share ends at around 3 per cent. The neighbours are not independent, and the calculation does not know it.',
+  // figures/life/copy.mjs
+  costruttore: 'constructor',
+  copiatore: 'copier',
+  direzione: 'control',
+  descrizione: 'description',
+  'Una macchina di quattro parti, costruttore, copiatore, direzione e descrizione, ne produce una uguale: il costruttore legge la descrizione e fabbrica le prime tre parti, il copiatore ricopia la descrizione senza interpretarla':
+    'A machine of four parts, constructor, copier, control and description, makes another equal to itself: the constructor reads the description and builds the first three parts, the copier copies the description without interpreting it',
+  'la macchina': 'the engine',
+  'la copia': 'the copy',
+  'La macchina contiene la propria descrizione, scritta in un ordine che il costruttore sa eseguire.':
+    'The machine contains its own description, written as an order that the constructor is able to carry out.',
+  'La direzione consegna la descrizione al costruttore. Questi la interpreta, e fabbrica un costruttore, un copiatore e una direzione. Alla copia manca ancora la descrizione, e senza di essa non potrebbe riprodursi.':
+    'The control hands the description to the constructor. This one interprets it, and builds a constructor, a copier and a control. The copy still lacks the description, and without it could not reproduce.',
+  'La direzione consegna allora la stessa descrizione al copiatore, che la ricopia senza leggerne il significato. Ora la copia è completa, e può fare altrettanto.':
+    'The control then hands the same description to the copier, which copies it without reading its meaning. Now the copy is complete, and can do likewise.',
+  // figures/life/counts.mjs
+  'Quattro caselle, ciascuna con le otto che la circondano, prima e dopo: con un vicino muore, con tre resta, con cinque muore; una casella vuota con tre vicini si riempie':
+    'Four squares, each with the eight that surround it, before and after: with one neighbour it dies, with three it stays, with five it dies; an empty square with three neighbours fills',
+  sola: 'alone',
+  'in compagnia': 'in company',
+  soffocata: 'smothered',
+  nascita: 'birth',
+  'vicini: {0}': 'neighbours: {0}',
+  'Ogni casella guarda le otto che la toccano, di lato e di spigolo, e conta quelle occupate. Qui si osserva soltanto la casella al centro.':
+    'Every square looks at the eight that touch it, by side and by corner, and counts those that are occupied. Here only the square in the middle is observed.',
+  'Una casella occupata con meno di due vicini si svuota, e così una con più di tre. Con due o con tre resta occupata.':
+    'An occupied square with fewer than two neighbours empties, and so does one with more than three. With two or three it stays occupied.',
+  'Una casella vuota con esattamente tre vicini si riempie. Tutte le caselle cambiano nello stesso istante, e la regola non dice altro.':
+    'An empty square with exactly three neighbours fills. All the squares change at the same instant, and the rule says nothing else.',
+  // figures/life/fauna.mjs
+  'Quattro riquadri: il blocco, che non cambia; il lampeggiatore, che si ripete ogni due generazioni; il pulsar, che si ripete ogni tre; l’aliante, che ogni quattro ritorna uguale una casella più in là':
+    'Four panels: the block, which does not change; the blinker, which repeats every two generations; the pulsar, which repeats every three; the glider, which every four is the same again one square further on',
+  blocco: 'block',
+  lampeggiatore: 'blinker',
+  pulsar: 'pulsar',
+  aliante: 'glider',
+  'Quattro forme che si incontrano spesso. Nessuna è scritta nella regola, che parla soltanto di vicini.':
+    'Four shapes that turn up often. None is written in the rule, which speaks only of neighbours.',
+  'Dopo una generazione il blocco è rimasto com’era e il lampeggiatore si è girato. Le altre due hanno cambiato aspetto.':
+    'After one generation the block is as it was and the blinker has turned. The other two have changed their looks.',
+  'Dopo otto generazioni il lampeggiatore ha compiuto quattro giri. L’aliante ne ha compiuti due, e si trova due caselle più in basso e più a destra.':
+    'After eight generations the blinker has completed four rounds. The glider has completed two, and stands two squares lower and two to the right.',
+  'Dopo ventiquattro generazioni il pulsar si è ripetuto otto volte. L’aliante ha percorso sei caselle in diagonale, e nessuna delle caselle di partenza ne fa più parte.':
+    'After twenty-four generations the pulsar has repeated eight times. The glider has travelled six squares along the diagonal, and none of the starting squares belongs to it any longer.',
+  'generazione {0}': 'generation {0}',
+  // figures/life/gate.mjs
+  'Un aliante scende da sinistra verso l’uscita in basso a destra; se da destra ne arriva un altro i due si incontrano, scompaiono, e dall’uscita non passa nulla':
+    'A glider comes down from the left towards the exit at the bottom right; if another arrives from the right the two meet, vanish, and nothing passes through the exit',
+  uscita: 'exit',
+  'Si stabilisce che un aliante in arrivo significa «uno» e la sua assenza «zero». Da A arriva un aliante, da B nulla.':
+    'Let an arriving glider mean “one” and its absence “zero”. From A comes a glider, from B nothing.',
+  'L’aliante di A attraversa il riquadro e raggiunge l’uscita. Con A uguale a uno e B uguale a zero esce uno.':
+    'The glider from A crosses the panel and reaches the exit. With A equal to one and B equal to zero, one comes out.',
+  'Ora ne arrivano due. Le tracce segnano il cammino percorso, e si dirigono verso lo stesso punto.':
+    'Now two of them arrive. The traces mark the path they have covered, and head for the same point.',
+  'Dopo {0} generazioni ne restano soltanto le tracce, e dall’uscita non passa niente. Il riquadro calcola «A e non B». Con molte di queste porte si compone qualunque calcolo.':
+    'After {0} generations only the traces are left, and nothing passes through the exit. The panel calculates “A and not B”. With many of these gates any calculation can be put together.',
+  // figures/life/gun.mjs
+  'Il cannone di Gosper su un reticolo quadrato: due gruppi di caselle si muovono avanti e indietro, e ogni trenta generazioni ne esce un aliante che si allontana in diagonale':
+    'Gosper’s gun on a square board: two groups of squares move back and forth, and every thirty generations a glider comes out of them and moves away along the diagonal',
+  'La figura che Gosper inviò a Gardner nel novembre del 1970. Occupa 36 caselle.':
+    'The pattern that Gosper sent to Gardner in November 1970. It occupies 36 squares.',
+  'Dopo trenta generazioni ritorna uguale, e in basso è comparso un aliante. Le caselle occupate sono 41.':
+    'After thirty generations it is the same again, and a glider has appeared below. The occupied squares are 41.',
+  'Dopo sessanta gli alianti sono due. A ogni giro se ne aggiunge uno, e il primo non torna indietro.':
+    'After sixty there are two gliders. One is added at every round, and the first does not come back.',
+  'Dopo {0} generazioni gli alianti partiti sono sei, tutti alla stessa distanza, e i primi sono già usciti dal disegno. Su un reticolo senza confini la fila si allungherebbe per sempre.':
+    'After {0} generations six gliders have left, all at the same distance, and the first ones are already out of the drawing. On a board without edges the train would grow longer for ever.',
+  'generazione {0} · caselle occupate {1}': 'generation {0} · occupied squares {1}',
+  // figures/life/hexes.mjs
+  'Quattro riquadri di esagoni: la coppia, che si gira a ogni generazione; l’anello, che si ripete ogni tre; la rosa, ogni quindici; l’aliante, che ogni cinque ritorna uguale un posto più in là':
+    'Four panels of hexagons: the pair, which turns at every generation; the ring, which repeats every three; the rose, every fifteen; the glider, which every five is the same again one place further on',
+  coppia: 'pair',
+  anello: 'ring',
+  rosa: 'rose',
+  'Quattro forme sugli esagoni. La coppia da sola è quasi i tre quarti di ciò che resta alla fine di una partita cominciata a caso.':
+    'Four shapes on hexagons. The pair alone makes up almost three quarters of what is left at the end of a game begun at random.',
+  'Dopo una generazione sono cambiate tutte. Con questa regola nulla può restare fermo.':
+    'After one generation all of them have changed. Under this rule nothing can stand still.',
+  'Dopo quindici la rosa è ritornata a dodici posti. Nel frattempo ne aveva occupati fino a sessantasei.':
+    'After fifteen the rose is back to twelve places. In the meantime it had occupied up to sixty-six.',
+  'Dopo quarantacinque la rosa ha compiuto tre giri, e l’aliante si è spostato di nove posti.':
+    'After forty-five the rose has completed three rounds, and the glider has moved by nine places.',
+  // figures/life/still.mjs
+  'Un gruppo di esagoni; nella riga più alta si considera il primo da sinistra, che per restare deve avere accanto un compagno a destra, ma allora l’esagono vuoto sopra i due ha due vicini e si riempie':
+    'A group of hexagons; in the highest row the first from the left is considered, which to stay must have a companion on its right, but then the empty hexagon above the two has two neighbours and fills',
+  'Si supponga che una forma stia ferma. Nella sua riga più alta si prende il posto più a sinistra, P. Sopra di lui e alla sua sinistra non vi è nessuno, e gli restano tre soli vicini possibili.':
+    'Suppose that a shape stands still. In its highest row take the leftmost place, P. Above it and on its left there is nobody, and only three possible neighbours are left to it.',
+  'Per restare occupato P deve averne tre, oppure cinque. Li ha dunque tutti e tre, e fra essi quello alla sua destra, D.':
+    'To stay occupied P must have three of them, or five. It therefore has all three, and among them the one on its right, D.',
+  'Il posto vuoto V tocca sia P sia D, e nessun altro, perché le righe superiori sono deserte. Ha due vicini esatti, e alla generazione seguente si riempie. La forma non era ferma.':
+    'The empty place V touches both P and D, and nobody else, because the rows above are deserted. It has exactly two neighbours, and in the next generation it fills. The shape was not standing still.',
+  // figures/life/wound.mjs
+  'Un aliante e le caselle che lo circondano, colorate secondo ciò che accade se una sola di esse viene invertita: in alcune la figura scompare, nelle altre diventa un’altra cosa':
+    'A glider and the squares around it, coloured according to what happens if a single one of them is inverted: for some the shape vanishes, for the others it becomes something else',
+  'l’aliante': 'the glider',
+  'toccata qui, la figura scompare': 'touched here, the shape vanishes',
+  'toccata qui, diventa altro': 'touched here, it becomes something else',
+  'Un aliante intatto. Ogni quattro generazioni si ritrova una casella più in basso e più a destra.':
+    'An intact glider. Every four generations it is one square lower and one square further to the right.',
+  'Si inverte una casella, fra quelle che occupa e quelle che lo toccano, e si aspettano {0} generazioni. In {1} casi su {2} non resta nulla.':
+    'One square is inverted, among those that it occupies and those that touch it, and {0} generations go by. In {1} cases out of {2} nothing is left.',
+  'Negli altri {0} restano forme diverse. In nessun caso l’aliante riprende il cammino. La sua figura si conserva finché nulla la tocca, e non si ripara.':
+    'In the other {0} different shapes remain. In no case does the glider resume its journey. Its shape is preserved as long as nothing touches it, and it does not repair itself.',
   // figures/memory/cycle.mjs
   'Il ciclo di un rilevatore: fabbricato a caso, messo in prova, in servizio, in allarme, conservato come memoria oppure sostituito':
     'The cycle of a detector: made at random, put on trial, on duty, raising the alarm, kept as memory or replaced',
@@ -1537,10 +1687,9 @@ export default {
   // figures/section/island.mjs
   'Lo spaccato dell’isola di Themis, con il porto, le terrazze, le serre, il vulcano e ciò che si trova sotto terra; un anello segna {0}, e un globo ricorda ciò che vi corrisponde sulla Terra: {1}':
     'The section of the island of Themis, with the harbour, the terraces, the greenhouses, the volcano and what lies under the ground; a loop marks {0}, and a globe recalls what answers to it on the Earth: {1}',
-  'Lo spaccato dell’isola di Themis; quattordici anelli, uno per capitolo, si accendono uno dopo l’altro sulla macchina, sulle serre, sulle lampade, sull’ufficio di sanità, sullo stagno, sul vulcano':
-    'The section of the island of Themis; fourteen loops, one for each chapter, light up one after another on the engine, on the greenhouses, on the lamps, on the health office, on the pond, on the volcano',
+  'Lo spaccato dell’isola di Themis; quindici anelli, uno per capitolo, si accendono uno dopo l’altro sulla macchina, sulle serre, sulle lampade, sull’ufficio di sanità, sullo stagno, sul vulcano':
+    'The section of the island of Themis; fifteen loops, one for each chapter, light up one after another on the engine, on the greenhouses, on the lamps, on the health office, on the pond, on the volcano',
   // figures/section/loops.mjs
-  'la macchina': 'the engine',
   'il calore emesso': 'the heat emitted',
   'Le sfere della macchina aprono e chiudono la valvola del vapore. Il vapore viene dalle fumarole, e l’acqua sale fino alle serre.':
     'The balls of the engine open and close the steam valve. The steam comes from the fumaroles, and the water rises to the greenhouses.',
@@ -1558,6 +1707,12 @@ export default {
     'Along the paths the lamps stop by themselves, because each of them follows two.',
   'L’aria e il mantello della Terra si dispongono in grandi celle, come l’olio nella padella. Nessuno le ha scelte, e nessun vivente le ha prodotte.':
     'The air and the mantle of the Earth arrange themselves in large cells, like the oil in the pan. Nobody has chosen them, and no living being has produced them.',
+  'il selciato': 'the pavement',
+  'le forme che passano': 'the shapes that pass',
+  'Sulle colonne di basalto gli apprendisti posano e tolgono sassi bianchi, secondo una regola che guarda soltanto i vicini. Alcune figure attraversano il selciato, e nessun sasso si sposta con loro.':
+    'On the columns of basalt the apprentices lay and remove white stones, following a rule that looks only at the neighbours. Some shapes cross the pavement, and no stone moves with them.',
+  'Un ciclone e un organismo durano allo stesso modo. La materia li attraversa, e la forma prosegue.':
+    'A cyclone and an organism last in the same way. Matter passes through them, and the shape goes on.',
   'il Timo': 'the Thymus',
   'il confine del proprio': 'the border of the self',
   'Accanto al porto, nell’ufficio di sanità, i rilevatori vengono messi alla prova contro le schede dell’isola.':
@@ -1778,10 +1933,10 @@ export default {
   margherite: 'daisies',
   'luce del Sole': 'light of the Sun',
   andata: 'way out',
-  'Nel capitolo 7 le schede dannose, una volta diffuse, richiedevano per essere eliminate un impegno molto maggiore di quello che le avrebbe tenute lontane.':
-    'In chapter 7 the harmful cards, once they had spread, required for their elimination a much greater effort than the one that would have kept them away.',
-  'Nel capitolo 11 i fiori resistevano a una stella più forte di quella sotto la quale sarebbero potuti rinascere.':
-    'In chapter 11 the flowers held out against a star stronger than the one under which they could have been born again.',
+  'Nel capitolo 8 le schede dannose, una volta diffuse, richiedevano per essere eliminate un impegno molto maggiore di quello che le avrebbe tenute lontane.':
+    'In chapter 8 the harmful cards, once they had spread, required for their elimination a much greater effort than the one that would have kept them away.',
+  'Nel capitolo 12 i fiori resistevano a una stella più forte di quella sotto la quale sarebbero potuti rinascere.':
+    'In chapter 12 the flowers held out against a star stronger than the one under which they could have been born again.',
   'La Terra si comporta allo stesso modo. In tutti e tre i casi un anello che aggrava è compreso fra due che correggono, e la storia decide fra due stati possibili.':
     'The Earth behaves in the same way. In all three cases a loop that aggravates is enclosed between two that correct, and history decides between two possible states.',
   // figures/thresholds/panes.mjs
@@ -1943,6 +2098,176 @@ export default {
   'Nascondi la soluzione': 'Hide the solution',
   Comincia: 'Begin',
   Verifica: 'Check',
+  // lamps/crowd.mjs
+  'Per ogni numero di lampade osservate, la quota di lampade ferme e la quota di errori che si diffondono; una linea verticale segna la soglia':
+    'For every number of lamps watched, the share of lamps at rest and the share of errors that spread; a vertical line marks the threshold',
+  'lampade osservate da ciascuno': 'lamps watched by each',
+  quota: 'share',
+  'errori che si diffondono': 'errors that spread',
+  '{0} reti di cento lampade per ogni valore, con una risposta accesa {1} delle volte. Secondo il calcolo la soglia si trova a {2} lampade osservate.':
+    '{0} networks of a hundred lamps for each value, with a lighted answer {1} of the time. According to the calculation the threshold lies at {2} lamps watched.',
+  'Reti con {0} lampade osservate…': 'Networks with {0} lamps watched…',
+  'Molte reti': 'Many networks',
+  'Una rete sola può essere fortunata. Per sapere che cosa sia ordinario se ne costruiscono molte a caso, si lascia che si calmino, e in ciascuna si inverte una lampada.':
+    'A single network may be a lucky one. To know what is ordinary many are built at random, they are left to calm down, and in each of them one lamp is inverted.',
+  'Costruisci {0} reti': 'Build {0} networks',
+  // lamps/main.mjs
+  'Il bosco. Le frecce scelgono una lampada, la barra spaziatrice la accende o la spegne':
+    'The wood. The arrows choose a lamp, the space bar lights it or puts it out',
+  'Il registro: una riga per ogni rintocco, una colonna per ogni lampada':
+    'The logbook: a row for every stroke, a column for every lamp',
+  'La mappa degli stati della rete, divisi secondo la figura alla quale conducono':
+    'The map of the states of the network, divided according to the pattern to which they lead',
+  'Suona la campana': 'Ring the bell',
+  ' · lampade alterate {0}': ' · lamps altered {0}',
+  'rintocco {0} · accese {1} su {2}{3}': 'stroke {0} · lit {1} out of {2}{3}',
+  'In {0} rintocchi nessuno stato è ritornato. La rete non trova una figura.':
+    'In {0} strokes no state has returned. The network finds no pattern.',
+  'La rete cerca la propria figura.': 'The network is looking for its own pattern.',
+  'Nessuna lampada cambia più.': 'No lamp changes any more.',
+  'La figura si ripete ogni {0} rintocchi. Le lampade ferme sono {1} su {2}.':
+    'The pattern repeats every {0} strokes. The lamps at rest are {1} out of {2}.',
+  'L’errore si è spento. Le due storie sono di nuovo la stessa.':
+    'The error has died out. The two stories are the same again.',
+  'L’errore si propaga. In rosso le lampade che sarebbero in un altro stato.':
+    'The error is spreading. In red the lamps that would be in another state.',
+  'La rete è tornata alla stessa figura, in anticipo o in ritardo sulla storia che avrebbe avuto.':
+    'The network has gone back to the same pattern, ahead of or behind the story that it would have had.',
+  'La rete è passata a un’altra figura, e non ritorna alla precedente.':
+    'The network has passed to another pattern, and does not go back to the one before.',
+  'Ferma la campana': 'Stop the bell',
+  'I {0} stati della rete sono stati seguiti tutti. Le figure sono {1}.':
+    'All the {0} states of the network have been followed. The patterns are {1}.',
+  'Cento sere cominciate a caso, e in nessuna la rete ha trovato una figura entro quattrocento rintocchi.':
+    'A hundred evenings begun at random, and in none has the network found a pattern within four hundred strokes.',
+  'In cento sere cominciate a caso si sono incontrate {0} figure diverse. Altre, più rare, possono essere sfuggite.':
+    'In a hundred evenings begun at random {0} different patterns have been met. Others, rarer, may have escaped.',
+  Guardala: 'Watch it',
+  'Guardala: figura {0}': 'Watch it: pattern {0}',
+  'Le figure di questa rete': 'The patterns of this network',
+  figura: 'shape',
+  rintocchi: 'strokes',
+  'sere che vi conducono': 'evenings that lead to it',
+  'La mappa di tutti gli stati': 'The map of all the states',
+  'Ogni punto è uno stato dell’intero bosco, e una linea lo unisce a quello che lo segue. Tutte le vie entrano in un anello. Gli stati dello stesso colore finiscono nella stessa figura, e formano il suo bacino. Il segno chiaro indica dove si trova ora la rete, e il cammino che le resta. Si tocchi un punto per cominciare da lì.':
+    'Every point is a state of the whole wood, and a line joins it to the one that follows. All the ways enter a ring. States of the same colour end in the same pattern, and form its basin. The bright mark shows where the network is now, and the way that is left to it. Touch a point to begin from there.',
+  Lampade: 'Lamps',
+  Regole: 'Rules',
+  annidate: 'nested',
+  'Altra rete': 'Another network',
+  'Altra sera': 'Another evening',
+  Comandi: 'Commands',
+  'Un rintocco': 'One stroke',
+  'Un errore a caso': 'An error at random',
+  'Lampade osservate da ciascuno': 'Lamps watched by each',
+  'Frequenza della risposta «accesa»': 'Frequency of the answer “lit”',
+  'Rintocchi al secondo': 'Strokes per second',
+  'La regola di una lampada': 'The rule of a lamp',
+  'Il registro': 'The logbook',
+  // lamps/rule.mjs
+  'Risponde sempre nello stesso modo, e la lampada è ferma.':
+    'It always answers in the same way, and the lamp is at rest.',
+  'Una delle lampade osservate può decidere da sola la risposta.':
+    'One of the lamps watched can decide the answer alone.',
+  'Per rispondere occorre guardarle tutte.': 'To answer one must look at all of them.',
+  '{0} accesa': '{0} lit',
+  '{0} spenta': '{0} unlit',
+  accesa: 'lit',
+  spenta: 'unlit',
+  'La lampada {0} osserva: {1}.': 'Lamp {0} watches: {1}.',
+  'La lampada {0} non osserva nessuno.': 'Lamp {0} watches nobody.',
+  'Le risposte della regola': 'The answers of the rule',
+  // life/main.mjs
+  'Il reticolo. Le frecce spostano il segno, la barra spaziatrice posa un sasso o lo toglie':
+    'The board. The arrows move the mark, the space bar lays a stone or removes it',
+  'generazione {0} · posti occupati {1} · {2}': 'generation {0} · occupied places {1} · {2}',
+  'altre figure': 'other shapes',
+  'Dopo {0} generazioni il reticolo è vuoto.': 'After {0} generations the board is empty.',
+  'Dalla generazione {0} nulla cambia più.': 'From generation {0} nothing changes any more.',
+  'Dalla generazione {0} la figura si ripete ogni {1}.': 'From generation {0} the pattern repeats every {1}.',
+  Ferma: 'Stop',
+  'Posti riempiti a caso, {0}.': 'Places filled at random, {0}.',
+  'Il reticolo è vuoto. Si tocchi un posto per riempirlo.': 'The board is empty. Touch a place to fill it.',
+  'Due posti su cento sono stati invertiti.': 'Two places in every hundred have been inverted.',
+  'Nasce accanto a': 'Fills beside',
+  'Resta accanto a': 'Stays beside',
+  'La regola è cambiata.': 'The rule has changed.',
+  'Disegna con il dito': 'Draw with a finger',
+  Posti: 'Places',
+  esagoni: 'hexagons',
+  quadrati: 'squares',
+  Grandezza: 'Size',
+  grandi: 'large',
+  medi: 'medium',
+  piccoli: 'small',
+  'Un passo': 'One step',
+  'Riempi a caso': 'Fill at random',
+  Colpisci: 'Strike',
+  Svuota: 'Empty',
+  'Chi abita il reticolo': 'Who lives on the board',
+  quante: 'how many',
+  'Generazioni al secondo': 'Generations per second',
+  'Quota da riempire a caso': 'Share to fill at random',
+  'La regola': 'The rule',
+  'Riporta la regola del capitolo': 'Restore the rule of the chapter',
+  'La regola è di nuovo quella del capitolo.': 'The rule is again that of the chapter.',
+  'Figure da posare': 'Shapes to lay down',
+  // life/record.mjs
+  'le ceneri': 'the ash',
+  'La quota dei posti occupati nelle ultime generazioni; una linea tratteggiata indica quella che resta di solito':
+    'The share of places occupied in the latest generations; a dashed line marks the one that usually remains',
+  'quota dei posti occupati': 'share of occupied places',
+  // life/words.mjs
+  alveare: 'beehive',
+  barca: 'boat',
+  nave: 'ship',
+  pagnotta: 'loaf',
+  stagno: 'pond',
+  rospo: 'toad',
+  pentadecathlon: 'pentadecathlon',
+  astronave: 'spaceship',
+  'pentomino R': 'R-pentomino',
+  ghianda: 'acorn',
+  replicatore: 'replicator',
+  cannone: 'gun',
+  triangolo: 'triangle',
+  trifoglio: 'clover',
+  trottola: 'spinning top',
+  corona: 'crown',
+  fiocco: 'snowflake',
+  'Tre caselle in fila, che a ogni generazione si mettono di traverso.':
+    'Three squares in a row, which turn crosswise at every generation.',
+  'Quarantotto caselle che si ripetono ogni tre generazioni. Nasce da sé in molte partite.':
+    'Forty-eight squares that repeat every three generations. It arises by itself in many games.',
+  'Dieci caselle in fila diventano una figura di periodo quindici.':
+    'Ten squares in a row become a pattern of period fifteen.',
+  'Ogni quattro generazioni è uguale, una casella più in basso e una più a destra.':
+    'Every four generations it is the same, one square lower and one further to the right.',
+  'Avanza di due caselle ogni quattro generazioni, metà della velocità massima.':
+    'It advances by two squares every four generations, half the greatest speed.',
+  'Cinque caselle. Su un reticolo senza confini si calmano dopo 1.103 generazioni.':
+    'Five squares. On a board without edges they calm down after 1,103 generations.',
+  'Sette caselle. Su un reticolo senza confini l’agitazione dura 5.206 generazioni.':
+    'Seven squares. On a board without edges the turmoil lasts 5,206 generations.',
+  'Il cannone di Gosper emette un aliante ogni trenta generazioni.':
+    'Gosper’s gun sends out a glider every thirty generations.',
+  'Con un’altra regola, nella quale una casella si riempie anche accanto a sei vicine, si raddoppia ogni dodici generazioni.':
+    'Under another rule, in which a square also fills beside six others, it doubles every twelve generations.',
+  'Due sassi vicini, che a ogni onda si mettono di traverso. È la figura più comune.':
+    'Two neighbouring stones, which turn crosswise at every wave. It is the commonest shape.',
+  'Tre sassi distanti che ruotano di mezzo giro a ogni onda.':
+    'Three separate stones that make half a turn at every wave.',
+  'Tre sassi che diventano quattro, e ritornano ogni quattro onde.':
+    'Three stones that become four, and come back every four waves.',
+  'Sei sassi intorno a una colonna vuota, che ogni tre onde ritornano.':
+    'Six stones around an empty column, which come back every three waves.',
+  'Dieci sassi che ogni cinque onde si ritrovano una colonna più in là.':
+    'Ten stones that every five waves stand one column further on.',
+  'Dodici sassi in cerchio, che crescono fino a sessantasei e ritornano dodici ogni quindici onde.':
+    'Twelve stones in a circle, which grow to sixty-six and are twelve again every fifteen waves.',
+  'Ventiquattro sassi, con un periodo di dodici onde.': 'Twenty-four stones, with a period of twelve waves.',
+  'Un disegno con la simmetria di un cristallo di neve. Cambia aspetto a ogni onda e la conserva, se il selciato è abbastanza grande.':
+    'A design with the symmetry of a snow crystal. It changes its looks at every wave and keeps the symmetry, if the pavement is large enough.',
   // machine/curve.mjs
   '{0} al variare di {1}': '{0} as {1} changes',
   'Ogni punto è la media di {0} campioni. La linea verticale indica il valore scelto con il cursore.':
@@ -1954,8 +2279,11 @@ export default {
   'Calcolo in corso.': 'Computing.',
   // machine/film.mjs
   giorno: 'day',
+  // machine/garden.mjs
+  'posti occupati, uno per generazione': 'occupied places, one for each generation',
+  'Nessun posto è ancora stato occupato.': 'No place has been occupied yet.',
+  generazione: 'generation',
   // machine/lamps.mjs
-  accesa: 'lit',
   'diversa, se una lampada è stata toccata': 'different, if one lamp has been touched',
   'Nessuna lampada è ancora stata accesa.': 'No lamp has been lit yet.',
   rintocco: 'stroke',
@@ -1965,8 +2293,8 @@ export default {
   Ufficio: 'Office',
   Corsa: 'Race',
   Unità: 'Units',
-  Lampade: 'Lamps',
   Pianeti: 'Planets',
+  Reticolo: 'Board',
   Tempo: 'Time',
   Fasi: 'Phases',
   Anello: 'Loop',
@@ -2020,7 +2348,6 @@ export default {
   'Adattamento di ciascuna specie, generazione per generazione':
     'Fitness of every species, generation by generation',
   'Nessuna corsa è ancora cominciata.': 'No race has begun yet.',
-  generazione: 'generation',
   // machine/repertoire.mjs
   'una stringa di {0} bit': 'one string of {0} bits',
   '{0} stringhe di {1} bit': '{0} strings of {1} bits',
@@ -2079,6 +2406,10 @@ export default {
   ' Dal rintocco {0} la figura si ripete ogni {1}.': ' From stroke {0} the pattern repeats every {1}.',
   '{0} è la storia di {1} pianeti per tre miliardi di anni: ne sono rimasti abitabili {2}.':
     '{0} is the history of {1} planets for three billion years: {2} of them have remained habitable.',
+  '{0} è il corso di un reticolo di {1} posti per {2} generazioni: alla fine gli occupati sono {3}.':
+    '{0} is the course of a board of {1} places for {2} generations: at the end the occupied ones are {3}.',
+  ' Dalla generazione {0} la figura si ripete ogni {1}.':
+    ' From generation {0} the pattern repeats every {1}.',
   '{0} vale {1}.': '{0} is {1}.',
   'Il programma è letto e nessuna istruzione è ancora stata eseguita.':
     'The program has been read and no instruction has been carried out yet.',
@@ -2215,6 +2546,22 @@ export default {
     'after how many strokes the pattern of the lamps repeats; 0 if it has not repeated yet',
   'quota delle lampade che alla fine sono in uno stato diverso se a metà del tempo se ne inverte una':
     'share of the lamps that are in a different state at the end if one is inverted halfway through',
+  // system/life-functions.mjs
+  'Il numero di righe': 'The number of rows',
+  'La metà del numero di righe': 'Half the number of rows',
+  'La parte dei posti occupati': 'The share of occupied places',
+  'Il numero di generazioni': 'The number of generations',
+  'La parte dei posti invertiti': 'The share of inverted places',
+  'il corso, per t generazioni, del gioco della vita su n righe di quadrati, occupati all’inizio con probabilità p; a metà del tempo una parte w dei posti viene invertita':
+    'the course, for t generations, of the game of life on n rows of squares, occupied at the start with probability p; halfway through a share w of the places is inverted',
+  'lo stesso su esagoni, con la regola di Bays: un posto nasce accanto a due occupati e resta accanto a tre o a cinque; le righe sono in numero pari':
+    'the same on hexagons, under Bays’s rule: a place is born beside two occupied ones and stays beside three or five; the rows are even in number',
+  'quota dei posti occupati alla generazione t': 'share of places occupied at generation t',
+  'La generazione': 'The generation',
+  'da quale generazione la figura comincia a ripetersi; 0 se non si è ancora ripetuta':
+    'from which generation the pattern begins to repeat; 0 if it has not yet repeated',
+  'quota dei posti occupati prima che una parte venisse invertita, e occupati di nuovo alla fine':
+    'share of the places occupied before some were inverted, and occupied again at the end',
   // system/network-functions.mjs
   'Il numero di macchine': 'The number of machines',
   'Il numero di macchine colpite all’inizio': 'The number of machines struck at the beginning',
@@ -2298,7 +2645,6 @@ export default {
   'Le specie di una corsa hanno lo stesso numero di caratteri.':
     'The species of a race have the same number of traits.',
   'Il numero di caratteri altrui': 'The number of traits of the others',
-  'Il numero di generazioni': 'The number of generations',
   'l’adattamento medio del primo o del secondo gruppo di specie, nell’ultimo terzo della corsa':
     'the mean fitness of the first or of the second group of species, in the last third of the race',
   'Il gruppo': 'The group',

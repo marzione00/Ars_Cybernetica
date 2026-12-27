@@ -24,10 +24,11 @@ Una sezione comincia con `## Titolo {#nome}`; i nomi sono uguali nelle due lingu
 |---|---|
 | ` ```figura nome=stampo ` | la didascalia; la figura è una di `site/assets/figures/index.mjs` e riceve il numero dalla posizione |
 | ` ```banco nome=lacune titolo="…" vista=strings ` | un programma, che nella pagina diventa un esperimento con i suoi cursori |
+| ` ```laboratorio nome=life ` | un rimando a una delle pagine interattive elencate in `tools/book/frame.mjs`; il testo dice che cosa vi si può fare |
 | ` ```calcolo titolo="…" ` | testo aperto dal livello matematico |
 | ` ```avanzato titolo="…" ` | testo aperto dal livello avanzato |
 
-Le viste sono `strings`, `map`, `office`, `race`, `needles`, `lamps`, `worlds`, `time`, `phase`, `loop` e `curve`. Un programma comincia con un commento che dice a che cosa serve, seguito da una riga vuota, e ha un commento sopra ogni istruzione. Un commento è una frase compiuta. I parametri portano fra virgolette il nome che si legge accanto al cursore.
+Le viste sono `strings`, `map`, `office`, `race`, `needles`, `lamps`, `garden`, `worlds`, `time`, `phase`, `loop` e `curve`. Un programma comincia con un commento che dice a che cosa serve, seguito da una riga vuota, e ha un commento sopra ogni istruzione. Un commento è una frase compiuta. I parametri portano fra virgolette il nome che si legge accanto al cursore.
 
 ## Esercizi
 
@@ -44,7 +45,7 @@ La verifica confronta ciò che i due programmi calcolano: con `confronta=valori`
 
 ## Numeri citati
 
-Ogni numero della prosa che proviene da un banco va aggiunto alla prova del capitolo, per esempio `tests/unit/chapter-06.test.mjs`, accanto al calcolo che lo produce. Quando una figura richiede centinaia di simulazioni, i valori si conservano in un modulo (`figures/memory/measured.mjs`) e la prova le ripete. Se il programma cambia, la prova indica quale frase correggere.
+Ogni numero della prosa che proviene da un banco va aggiunto alla prova del capitolo, per esempio `tests/unit/chapter-07.test.mjs`, accanto al calcolo che lo produce. Quando una figura richiede centinaia di simulazioni, i valori si conservano in un modulo (`figures/memory/measured.mjs`) e la prova le ripete. Se il programma cambia, la prova indica quale frase correggere.
 
 ## Alla fine
 

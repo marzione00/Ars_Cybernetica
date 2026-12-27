@@ -7,6 +7,7 @@ import { smooth } from '../figures/engine/space.mjs';
 import { Strings } from '../system/values.mjs';
 import { run, summary } from '../system/run.mjs';
 import { curve } from './curve.mjs';
+import { garden, isGarden } from './garden.mjs';
 import { isLamps, lamps } from './lamps.mjs';
 import { isNetwork, map } from './map.mjs';
 import { isService, office } from './office.mjs';
@@ -30,6 +31,7 @@ const VIEWS = {
   needles: { name: it`Unità`, draw: needles },
   lamps: { name: it`Lampade`, draw: lamps },
   worlds: { name: it`Pianeti`, draw: worlds },
+  garden: { name: it`Reticolo`, draw: garden },
   time: { name: it`Tempo`, draw: time },
   phase: { name: it`Fasi`, draw: phase },
   loop: { name: it`Anello`, draw: ring },
@@ -105,6 +107,7 @@ export class Machine {
       needles: some(isSearch),
       lamps: some(isLamps),
       worlds: some(isWorlds),
+      garden: some(isGarden),
       time: moving,
       phase: moving,
       loop: moving,

@@ -1,4 +1,4 @@
-// What a thousand races of two species with 24 traits give for each pair of values; tests/unit/chapter-08.test.mjs works
+// What a thousand races of two species with 24 traits give for each pair of values; tests/unit/chapter-09.test.mjs works
 // some of them out again. BOOK is what Kauffman read in his own, over two hundred races (The Origins of Order, figure 6.4).
 
 /** The mean fitness of the pairs that are still running after 250 generations, in the last 83: K → [C, fitness]. */

@@ -171,7 +171,7 @@ def workshop(driver, base):
             tab.click()
             until(driver, "!!document.querySelector('.machine .view svg, .machine .view table')")
     clean(driver, 'officina')
-    ready(driver, base + 'lab.html?capitolo=4&esercizio=impazienti')
+    ready(driver, base + 'lab.html?capitolo=5&esercizio=impazienti')
     driver.find_element(By.ID, 'check').click()
     until(driver, "!!document.querySelector('#impazienti .failed')")
     press(driver, '#impazienti', 'Mostra la soluzione')
@@ -189,7 +189,8 @@ def workshop(driver, base):
 
 def narrow(base):
     with firefox(width=500, height=800) as driver:
-        for address in ('', 'lab.html', 'pianeta.html', 'gioco.html', *(path + '/' for path in CHAPTERS)):
+        labs = ('lab.html', 'gioco-della-vita.html', 'lampade.html', 'pianeta.html', 'gioco.html')
+        for address in ('', *labs, *(path + '/' for path in CHAPTERS)):
             driver.get(base + address)
             time.sleep(0.4)
             if address.endswith('/'):
@@ -207,7 +208,7 @@ def alone():
             driver.get(base)
             driver.execute_async_script('navigator.serviceWorker.ready.then(() => arguments[0]())')
             until(driver, 'navigator.serviceWorker.controller !== null')
-        for address in ('', *(path + '/' for path in CHAPTERS), 'lab.html', 'gioco.html', 'en/regolatori/'):
+        for address in ('', *(path + '/' for path in CHAPTERS), 'lab.html', 'lampade.html', 'en/regolatori/'):
             driver.get(base + address)
             if address.endswith('/'):
                 until(driver, "document.documentElement.dataset.ready === 'true'")

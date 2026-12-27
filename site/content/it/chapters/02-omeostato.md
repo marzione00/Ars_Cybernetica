@@ -236,7 +236,7 @@ Una regola simile permise negli anni Settanta di far comunicare molti calcolator
 
 L’ultima riga impedisce di considerare l’omeostato un sistema che si regola da sé in ogni senso. I collegamenti li trova per tentativi. Il limite, l’orologio, il selettore e la regola secondo cui si scatta quando il limite è superato sono stati progettati. Ashby ne era consapevole, e distingueva le variabili essenziali di un organismo, come la temperatura del sangue o la quantità di zucchero, da tutte le altre. Un animale può modificare il proprio comportamento a caso quando ha fame, a condizione che qualcosa abbia già stabilito che la fame va evitata.
 
-Per la biosfera la ricerca per tentativi appare a prima vista una spiegazione promettente. Un pianeta che cambiasse stato ogni volta che le condizioni diventano estreme, e che conservasse quelle tollerabili, finirebbe per trovarsi in uno stato durevole. Il paragone richiede però che gli elementi siano tutti presenti. Occorre un limite, qualcosa che scatti quando il limite è superato, una sorgente di alternative e, soprattutto, la possibilità di fallire più volte senza scomparire. Una serra che trabocca si può asciugare. Il capitolo 10 chiederà quali di questi elementi la Terra possieda.
+Per la biosfera la ricerca per tentativi appare a prima vista una spiegazione promettente. Un pianeta che cambiasse stato ogni volta che le condizioni diventano estreme, e che conservasse quelle tollerabili, finirebbe per trovarsi in uno stato durevole. Il paragone richiede però che gli elementi siano tutti presenti. Occorre un limite, qualcosa che scatti quando il limite è superato, una sorgente di alternative e, soprattutto, la possibilità di fallire più volte senza scomparire. Una serra che trabocca si può asciugare. Il capitolo 11 chiederà quali di questi elementi la Terra possieda.
 
 ## Dall’isola alla Terra {#terra}
 
@@ -246,7 +246,7 @@ Le vasche di Hedera trovano l’equilibrio perché un selettore scatta quando il
 Il secondo anello dell’isola, le vasche di Hedera, e ciò che vi corrisponde sulla Terra.
 ```
 
-La somiglianza ha un limite, che i conti di questo capitolo permettono di misurare. L’omeostato di Ashby faceva una prova ogni poche ore, e ne aveva a disposizione quante ne voleva. Le grandi crisi della Terra si contano sulle dita. Con così pochi tentativi una ricerca a caso riesce soltanto se gli assetti stabili sono frequenti, oppure se il problema è diviso in parti quasi indipendenti, come le vasche separate in gruppi. Il capitolo 10 riprenderà la questione con il nome di selezione sequenziale.
+La somiglianza ha un limite, che i conti di questo capitolo permettono di misurare. L’omeostato di Ashby faceva una prova ogni poche ore, e ne aveva a disposizione quante ne voleva. Le grandi crisi della Terra si contano sulle dita. Con così pochi tentativi una ricerca a caso riesce soltanto se gli assetti stabili sono frequenti, oppure se il problema è diviso in parti quasi indipendenti, come le vasche separate in gruppi. Il capitolo 11 riprenderà la questione con il nome di selezione sequenziale.
 
 ## Le lampade dei sentieri {#lampade}
 

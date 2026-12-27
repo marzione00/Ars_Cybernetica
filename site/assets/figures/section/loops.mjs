@@ -28,6 +28,14 @@ export const LOOPS = [
     there: it`L’aria e il mantello della Terra si dispongono in grandi celle, come l’olio nella padella. Nessuno le ha scelte, e nessun vivente le ha prodotte.`,
   },
   {
+    place: [604, 200],
+    wide: [38, 20],
+    island: it`il selciato`,
+    earth: it`le forme che passano`,
+    here: it`Sulle colonne di basalto gli apprendisti posano e tolgono sassi bianchi, secondo una regola che guarda soltanto i vicini. Alcune figure attraversano il selciato, e nessun sasso si sposta con loro.`,
+    there: it`Un ciclone e un organismo durano allo stesso modo. La materia li attraversa, e la forma prosegue.`,
+  },
+  {
     place: [128, 190],
     wide: [34, 20],
     island: it`il Timo`,

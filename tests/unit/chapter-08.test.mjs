@@ -1,167 +1,155 @@
-// The numbers quoted in chapter 8, «Correre per restare fermi».
+// The numbers quoted in chapter 8, «La difesa che ferisce».
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { HEIGHTS as GROUND } from '../../site/assets/figures/chase/ground.mjs';
-import { TOUCHED } from '../../site/assets/figures/chase/links.mjs';
-import { BOOK, HEIGHTS, RUNNING } from '../../site/assets/figures/chase/measured.mjs';
-import { HARMFUL, chase, height, passing, turn, versionsOf } from '../../site/assets/figures/chase/model.mjs';
-import { DAYS } from '../../site/assets/figures/chase/orbit.mjs';
-import { INFECTED } from '../../site/assets/figures/chase/pond.mjs';
-import { CARDS, FIFTH } from '../../site/assets/figures/chase/rewritten.mjs';
-import { RACES } from '../../site/assets/figures/chase/runs.mjs';
-import { END, GENERA, LIFE, left } from '../../site/assets/figures/chase/survival.mjs';
-import { climb } from '../../site/assets/figures/chase/terrain.mjs';
-import { MARKS } from '../../site/assets/figures/chase/windows.mjs';
-import { generator } from '../../site/assets/system/random.mjs';
-import { race } from '../../site/assets/system/race.mjs';
-import { contiguous, matchProbability } from '../../site/assets/system/strings.mjs';
+import { COURSES } from '../../site/assets/figures/excess/brake.mjs';
+import { MINUTES, reached } from '../../site/assets/figures/excess/minutes.mjs';
+import {
+  BEST,
+  CURE,
+  PREVENT,
+  SLOWEST,
+  alarms,
+  byDefect,
+  byWaiting,
+  cleaned,
+  height,
+  kindled,
+  levels,
+  longest,
+  spread,
+  stops,
+} from '../../site/assets/figures/excess/model.mjs';
+import { trust } from '../../site/assets/figures/excess/rarity.mjs';
+import { BALANCE } from '../../site/assets/figures/memory/measured.mjs';
+import { compile } from '../../site/assets/system/compile.mjs';
+import { run } from '../../site/assets/system/run.mjs';
 import { quoted, rounded } from '../support/quoted.mjs';
 
-const { shown, means, says } = quoted('08-coevoluzione.md');
+const { frames, shown, means, says } = quoted('08-autoimmunita.md');
 const near = (a, b, error, text = '') =>
   assert.ok(Math.abs(a - b) <= error, `${text} ${a} ≠ ${b} ± ${error}`);
-const mean = list => list.reduce((sum, v) => sum + v, 0) / list.length;
+const at = (list, t) => list.find(one => one.t >= t - 1e-9);
 
-test('la curva dei mammiferi', () => {
-  // Newman and Palmer (1999): 1585 genera, with a time constant of 4.41 ± 0.08 million years.
-  assert.deepEqual([GENERA, LIFE], [1585, 4.41]);
-  near(left(3), GENERA / 2, 0.02 * GENERA);
-  near(left(6), GENERA / 4, 0.02 * GENERA);
-  assert.ok(left(END) > 1);
-  assert.deepEqual(INFECTED, [0.55, 0.65, 0.57]);
-  says('1.585 generi', 'il 65% degli ospiti', 'il 55%', 'il 57%', '99,8%');
+test('il costo dell’errore e quello della scheda ostile', () => {
+  const [stopped, lost] = shown('innesco');
+  assert.deepEqual([rounded(stopped), rounded(lost)], [52, 528]);
+  // Chapter 6: thirteen machines on average with the alarm, each one found within four days on average.
+  const { means: before } = quoted('06-contagio.md');
+  const struck = before('allarme')[0].mean * 400;
+  assert.equal(rounded(struck), 13);
+  assert.equal(rounded(struck) * 4, 52);
+  const [mistakes, share] = BALANCE.mindful[2];
+  const found = 0.3 * share;
+  const p = found / (found + mistakes);
+  assert.deepEqual([rounded(found, 3), mistakes, rounded(p, 2)], [0.213, 0.37, 0.37]);
+  assert.equal(rounded((1 - p) / p, 1), 1.7);
+  says('perdite', '528', '0{,}213 / 0{,}583');
 });
-test('le versioni della scheda', () => {
+test('gli allarmi fondati di Axelsson', () => {
   assert.deepEqual(
-    [6, 7, 8, 9, 10].map(r => shown('versioni', { r })[0]),
-    [1, 2, 4, 8, 16],
+    [1e-5, 1e-3].map(rate => rounded(trust(rate), 2)),
+    [0.67, 0.02],
   );
-  assert.deepEqual(
-    MARKS.map(marks => versionsOf(marks)),
-    [256, 32, 4],
-  );
-  assert.deepEqual(
-    MARKS.slice(1).map(marks => [...marks].filter(mark => mark === '1').length),
-    [10, 10],
-  );
-  assert.equal(CARDS.length, 4);
-  for (const a of CARDS) for (const b of CARDS) assert.ok(a === b || !contiguous(a, b, 16, 8));
-  assert.ok(!CARDS.includes(FIFTH.card) && contiguous(FIFTH.card, CARDS[FIFTH.by], 16, 8));
-  // Two holes moved by one position, one on each side of the harmful part, are enough to escape a memory.
-  const moved = 0b0011000000110000;
-  assert.equal(moved & ~parseInt(HARMFUL, 2), 0);
-  assert.ok(!contiguous(CARDS[0], CARDS[0] ^ moved, 16, 8));
-  assert.equal(rounded(1 / matchProbability(16, 6)), 11);
-  says('sono quattro', '1.024 scritture', 'salirebbero a trentadue', 'diventano sedici', 'su undici');
+  assert.equal(rounded(trust(1e-5, 0.7), 2), 0.58);
 });
-test('l’inseguimento', () => {
-  assert.equal(rounded(DAYS), 140);
-  const course = chase();
-  const round = course.filter(({ t }) => t <= turn(course));
-  const share = round.map(({ h, p }) => passing(h, p));
-  near(mean(share), 0.5, 1e-4);
-  near(Math.min(...share), 0.4, 0.001);
-  near(Math.max(...share), 0.6, 0.001);
-  for (const params of [{}, { a: 0.2 }, { b: 0.2 }]) near(shown('inseguimento', params)[0], 0.5, 0.004);
-  assert.equal(rounded((4 * Math.PI) / 0.1), 126);
-  near(turn(chase({ a: 0.1, b: 0.1, h: 0.52, p: 0.5 })), 126, 0.5);
-  // The offices of a quarter of a turn before are deceived more often than those of a quarter after.
-  const small = chase({ a: 0.1, b: 0.1, h: 0.6, p: 0.5 });
-  const quarter = Math.round(turn(small) / 4 / 0.05);
-  const against = shift =>
-    mean(small.slice(quarter, 5 * quarter).map(({ p }, i) => passing(small[i + quarter + shift].h, p)));
-  assert.ok(against(-quarter) > 0.5 && against(quarter) < 0.5);
-  near(against(0), 0.5, 1e-3);
-  assert.equal(passing(0.8, 1), 0.8);
-  says('dura 140 giorni', '40% e il 60%', '126 giorni');
+test('la squadra: le due soglie e gli equilibri', () => {
+  assert.equal(PREVENT, 10);
+  near(CURE, 30.25, 1e-9);
+  assert.deepEqual(levels(20).map(Math.round), [52, 308]);
+  assert.deepEqual(levels(31), []);
+  for (const p of [12, 20, 30]) for (const x of levels(p)) near(spread(x), cleaned(x, p), 1e-9, String(p));
+  assert.equal(rounded(shown('risposta')[0]), 308);
+  assert.ok(shown('risposta', { n: 50 })[0] < 0.5);
+  assert.ok(shown('risposta', { p: 9, n: 1 })[0] > 300 && shown('risposta', { p: 11, n: 1 })[0] < 0.5);
+  assert.equal(rounded(levels(30)[1]), 200);
+  // The landscape goes down as the state moves: its slope is the rate with the sign changed.
+  for (const x of [20, 100, 250, 380])
+    near((height(x + 0.01, 25) - height(x - 0.01, 25)) / 0.02, cleaned(x, 25) - spread(x), 1e-4);
+  says('$p > 30{,}25$', 'sale a 308', 'si trova a 52');
 });
-test('i paesaggi della figura', () => {
-  assert.ok(climb([4, 4], 0).length > 1);
-  assert.ok(GROUND[2] < GROUND[1] && GROUND[4] < GROUND[3]);
-  near(GROUND[5], GROUND[1], 0.04);
-  assert.deepEqual(TOUCHED, [0, 3]);
+test('la strada del ritorno', () => {
+  const list = frames('andata').map(({ t, values }) => ({ t, p: values.get('p'), x: values.get('x') }));
+  const there = at(list, 200);
+  const back = at(list, 600);
+  near(there.p, 20, 0.01);
+  near(back.p, 20, 0.01);
+  assert.equal(rounded(there.x), 313);
+  assert.ok(back.x < 1);
+  const down = list.findIndex(({ x }) => x < 20);
+  const up = list.findIndex(({ x }, i) => i > down && x > 200);
+  assert.deepEqual([rounded(list[down].p), rounded(list[up].p)], [37, 6]);
+  says('313 all’andata', 'avviene a trentasette');
 });
-test('due specie, secondo quanto ciascuna pesa sull’altra', () => {
-  const [weak, middle, strong] = [1, 8, 20].map(C => means('coppia', { C }, 400).map(one => one.mean));
-  assert.ok(weak[2] > 0.5 && middle[2] < 0.05 && strong[2] < 0.01);
-  near((weak[0] + weak[1]) / 2, 0.685, 0.005);
+test('gli allarmi che si alimentano da soli', () => {
   assert.deepEqual(
-    [middle, strong].map(([a, b]) => rounded((a + b) / 2, 2)),
-    [0.6, 0.54],
+    kindled(1).map(v => rounded(v, 1)),
+    [7.6, 52.4],
   );
-  assert.deepEqual(
-    RACES.map(({ stopped }) => stopped !== null),
-    [true, false, false],
-  );
-  says('si avvicina a 0,69', 'la media è 0,60', 'scende a 0,54');
+  for (const y of kindled(1)) near(alarms(y), y, 1e-9);
+  assert.equal(rounded(SLOWEST * 24), 16);
+  assert.deepEqual(kindled(SLOWEST - 0.01), []);
+  assert.ok(shown('innesco', { h: 7 })[0] < 1 && shown('innesco', { h: 8 })[0] > 20);
+  assert.ok(at(stops({ first: 24 }), 7).y > 51);
+  assert.ok(at(stops({ first: 52.4, T: 0.5 }), 5).y < 1);
+  near(longest(3), 4.4, 0.1);
+  assert.ok(longest(20) * 24 < 10 && longest(20) * 24 > 9);
+  // Below the maximum of y − a y² / (1 + y²) a constant push never kindles the alarms.
+  let most = 0;
+  for (let y = 0; y < 20; y += 0.001) most = Math.max(most, y - alarms(y));
+  assert.equal(rounded(most, 1), 1.7);
+  assert.equal(longest(1.7), Infinity);
+  says('si trova a 7,6', 'meno di sedici ore', 'Al di sotto di 1,7');
 });
-test('la formula, le simulazioni e i valori di Kauffman', () => {
-  const rough = (K, C) => 0.5 + (Math.sqrt(2 / Math.PI) * Math.sqrt((K + 1) / 6)) / C;
-  assert.equal(rounded(Math.sqrt(2 / Math.PI / 6), 2), 0.33);
-  assert.deepEqual([rounded(rough(2, 20), 3), rounded(rough(8, 20), 3)], [0.528, 0.549]);
+test('il freno', () => {
+  const last = params => shown('freno', params)[0];
   assert.deepEqual(
-    [4, 8, 16].map(S => rounded(0.5 + height(10, 2, S), 3)),
-    [0.62, 0.562, 0.532],
+    [last({ g: 0 }), last({ g: 0.02 }), last({ g: 0, s: 40 }), last({ s: 40 })].map(v => rounded(v)),
+    [52, 24, 98, 35],
   );
-  for (const [K, list] of Object.entries(HEIGHTS))
-    for (const [C, value] of list) if (C >= 8) near(value, 0.5 + height(Number(K), C), 0.006, `${K} ${C}`);
-  const at = (table, K, C) => table[K].find(one => one[0] === C)[1];
-  const excess = [2, 8, 16].flatMap(K => [8, 20].map(C => at(BOOK, K, C) - at(HEIGHTS, K, C)));
-  near(mean(excess), 0.02, 0.003);
-  says('si ottiene 0,528', 'dà 0,522', '0,549 e 0,539', '$F = 0{,}620$', 'di circa due centesimi');
-});
-test('le tabelle delle figure si ottengono di nuovo', () => {
-  const run = (K, C, generations, seed) => race({ N: 24, links: [K, K], C }, generations, generator(seed));
-  for (const [K, C] of [
-    [2, 20],
-    [8, 8],
-    [16, 12],
-  ]) {
-    const list = [];
-    for (let seed = 1; seed <= 1000; seed++) {
-      const { fitness, stopped } = run(K, C, 250, seed);
-      if (stopped === null) list.push(mean(fitness.slice(-83).flat()));
-    }
-    assert.equal(rounded(mean(list), 3), HEIGHTS[K].find(one => one[0] === C)[1], `${K} ${C}`);
+  const list = frames('freno').map(({ t, values }) => ({ t, y: values.get('y') }));
+  const top = list.reduce((a, b) => (b.y > a.y ? b : a));
+  assert.ok(top.t > 1 && top.t < 2 && Math.floor(top.y) === 33, `${top.t} ${top.y}`);
+  assert.ok(at(list, 14).y < 1);
+  let [strength, place] = [0, 0];
+  for (let y = 1; y < 100; y += 0.01) {
+    const value = 60 / (400 + y ** 2) - 1 / y;
+    if (value > strength) [strength, place] = [value, y];
   }
-  for (const [K, C] of [
-    [16, 1],
-    [16, 8],
-  ]) {
-    const last = Array.from({ length: 1000 }, (_, i) => run(K, C, 1000, i + 1).stopped ?? Infinity);
-    const share = Array.from({ length: 11 }, (_, i) => last.filter(t => t > 100 * i).length / 1000);
-    assert.deepEqual(share, RUNNING[C][K], `${K} ${C}`);
-  }
+  assert.deepEqual([rounded(strength, 3), rounded(place, 1)], [0.029, 14.7]);
+  // The figure uses a simpler method of calculation: it must tell the same story.
+  assert.deepEqual(
+    COURSES.map(({ list: course }) => rounded(course.at(-1).y)),
+    [52, 24, 0],
+  );
+  says('salgono a 33', 'si trova a 0,029', '98 macchine');
 });
-test('specie diverse, e più di due', () => {
-  const [uneven, even] = [{}, { H: 2 }].map(params => means('disuguali', params, 1000).map(one => one.mean));
+test('la distribuzione a gruppi', () => {
+  assert.equal(MINUTES, 5 * 60 + 27 - (4 * 60 + 9));
   assert.deepEqual(
-    uneven.map(v => rounded(v, 3)),
-    [0.53, 0.541],
+    [1, 6, 24, 168].map(hours => rounded(100 * reached(hours), 1)),
+    [100, 21.7, 5.4, 0.8],
   );
+  near(BEST, 5, 1e-9);
+  const total = W => shown('scaglioni', { W })[2];
   assert.deepEqual(
-    even.map(v => rounded(v, 3)),
-    [0.522, 0.522],
+    [1, 5, 20].map(W => rounded(total(W), 1)),
+    [2.1, 0.8, 1.7],
   );
-  assert.deepEqual(
-    [2, 4, 8].map(s => rounded(means('folla', { s }, 30)[0].mean, 2)),
-    [0.62, 0.56, 0.53],
-  );
-  says('è 0,522', 'sale a 0,541', 'fino a 0,530', 'adattamento medio è 0,62');
+  for (const W of [1, 5, 20]) near(total(W), byDefect(W) + byWaiting(W), 1e-9);
+  assert.equal(rounded(total(10) / total(5), 2), 1.25);
+  assert.equal(rounded(total(2.5) / total(5), 2), 1.25);
+  assert.equal(rounded(Math.sqrt((2 * 0.02 * 0.25) / 0.04), 1), 0.5);
+  says('2,1 macchine', 'è di 1,7', 'con 0,8 macchine', 'di un quarto soltanto');
 });
-test('gli esercizi a mano e le proporzioni', () => {
-  const long = '11111110000111111111';
-  assert.deepEqual(
-    [6, 10, 4].map(r => versionsOf(long, r)),
-    [4, 64, 1],
-  );
-  near(matchProbability(20, 4), 0.48, 0.005);
-  const x = (0.33 * Math.sqrt(6)) / 12;
-  assert.deepEqual(
-    [rounded(0.5 + x, 3), rounded(0.5 * x, 3), rounded(0.5 + x / 2, 3)],
-    [0.567, 0.034, 0.534],
-  );
-  // Ten thousand files at 450,000 a day.
-  assert.equal(rounded((10000 / 450000) * 24 * 60), 32);
-  says('circa 0,567', '\\approx 0{,}034', 'circa 0,534');
+test('gli esercizi a mano', () => {
+  const roots = [-1, 1].map(sign => (30 * (0.9 + sign * Math.sqrt(0.41))) / 0.2);
+  assert.deepEqual(roots.map(Math.round), [39, 231]);
+  assert.equal(rounded(3.025 * 6, 1), 18.2);
+  const last = first => {
+    const text = `state y = ${first}; y' = 48 * y^2 / (144 + y^2) - y; run 60; show y;`;
+    return run(compile(text)).shown[0].value;
+  };
+  assert.ok(last(3) < 0.1);
+  assert.equal(rounded(last(4), 1), 44.8);
+  assert.equal(means('risposta')[0].least, means('risposta')[0].most);
 });

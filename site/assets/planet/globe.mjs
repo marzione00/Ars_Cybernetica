@@ -83,7 +83,7 @@ export class Globe {
     this.air.style.strokeWidth = `${(1 + 1.3 * doublings).toFixed(1)}px`;
     this.air.setAttribute('r', (R + 1 + 0.65 * doublings).toFixed(1));
     this.moss.style.opacity = moss ? 1 : 0;
-    // Pale daisies where it is warm, dark ones where it is cold, as in chapter 11.
+    // Pale daisies where it is warm, dark ones where it is cold, as in chapter 12.
     const pale = 0.5 + 0.5 * Math.tanh((warmth - 22) / 8);
     this.flowers.forEach((one, i) => {
       one.setAttribute('class', (i * 0.618) % 1 < pale ? 'flower pale' : 'flower dark');

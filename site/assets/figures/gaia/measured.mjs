@@ -1,4 +1,4 @@
-// What the simulations give, for the figures of chapter 10; tests/unit/chapter-10.test.mjs works part of it out again.
+// What the simulations give, for the figures of chapter 11; tests/unit/chapter-11.test.mjs works part of it out again.
 
 /**
  * Planets followed a hundred times each: the share that lasts none, from 1 to 10 times, from 11 to 20 and so on. In both

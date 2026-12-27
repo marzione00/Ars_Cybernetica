@@ -1,4 +1,4 @@
-// Species that adapt on landscapes that are coupled: the NKC model of Kauffman (The Origins of Order, chapter 6).
+// Species that adapt on landscapes that are coupled: the NKC model of Kauffman (The Origins of Order, chapter 7).
 //
 // A species has N traits, each of which is 0 or 1. What a trait contributes to the fitness depends on the trait itself,
 // on K others of the same species and on C traits of each of the other species, in a way that is fixed at random once

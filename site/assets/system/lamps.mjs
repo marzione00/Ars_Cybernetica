@@ -4,7 +4,7 @@
 import { Lamps } from './values.mjs';
 
 /** The lamps of a network at the next stroke: watched[i] are the lamps that i watches, rules[i] its answers. */
-const next = (now, { watched, rules }) =>
+export const next = (now, { watched, rules }) =>
   Uint8Array.from(now, (_, i) => rules[i][watched[i].reduce((sum, j) => 2 * sum + now[j], 0)]);
 /** Who watches whom, and what each lamp answers to every state of those that it watches. */
 export function network({ n, K, lit }, random) {

@@ -53,7 +53,7 @@ function chapter(number) {
   const [x, y] = loop.place;
   const names = [
     scene.text(
-      [Math.min(600, Math.max(90, x)), y + loop.wide[1] + (number === 14 ? -8 : 17)],
+      [Math.min(600, Math.max(90, x)), y + loop.wide[1] + (number === 15 ? -8 : 17)],
       loop.island,
       'strong',
     ),
@@ -73,7 +73,7 @@ function chapter(number) {
 /** The figure of the first page: every chapter adds its loop. */
 function whole() {
   const scene = new Sheet(
-    it`Lo spaccato dell’isola di Themis; quattordici anelli, uno per capitolo, si accendono uno dopo l’altro sulla macchina, sulle serre, sulle lampade, sull’ufficio di sanità, sullo stagno, sul vulcano`,
+    it`Lo spaccato dell’isola di Themis; quindici anelli, uno per capitolo, si accendono uno dopo l’altro sulla macchina, sulle serre, sulle lampade, sull’ufficio di sanità, sullo stagno, sul vulcano`,
   );
   land(scene);
   const rings = LOOPS.map(one => ringed(scene, one, 'faint'));
@@ -93,7 +93,7 @@ function whole() {
   return { scene, steps, show };
 }
 
-/** isola_4 is the figure of the fourth chapter, isola the one of the first page. */
+/** isola_5 is the figure of the fifth chapter, isola the one of the first page. */
 export const figure = name => {
   const number = Number(name.split('_')[1]);
   return number ? chapter(number) : whole();

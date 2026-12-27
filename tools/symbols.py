@@ -253,6 +253,56 @@ def coabitanti():
     return s
 
 
+def aliante():
+    # The glider of the game of life: nine squares, five of them raised.
+    s = Scene(centre=(32, 33))
+    raised = {(1, 0), (2, 1), (0, 2), (1, 2), (2, 2)}
+    for y in range(3):
+        for x in range(3):
+            high = (x, y) in raised
+            s.box(
+                -21 + 14.5 * x,
+                -21 + 14.5 * y,
+                0,
+                12.5,
+                12.5,
+                8 if high else 2,
+                top=HIGH if high else LOW,
+            )
+    return s
+
+
+def selciato():
+    # Columns of basalt with six sides, a white stone on three of them.
+    s = Scene(centre=(32, 34))
+    r = 9.4
+    spots = [(0, -1), (1, -1), (-1, 0), (0, 0), (1, 0), (-1, 1), (0, 1)]
+    for i, (q, k) in enumerate(spots):
+        x, y, z = 1.05 * r * sqrt(3) * (q + k / 2), 1.05 * r * 1.5 * k, 4 + 3 * (i * 5 % 4)
+        rim = [(x + r * cos(pi * (2 * j + 1) / 6), y + r * sin(pi * (2 * j + 1) / 6)) for j in range(6)]
+        for (a, b), fill in (((5, 0), LOW), ((0, 1), DARK), ((1, 2), DARK)):
+            s.path([(*rim[a], z), (*rim[b], z), (*rim[b], -6), (*rim[a], -6)], fill=fill)
+        s.path([(*p, z) for p in rim], fill=MID if i % 3 else LOW)
+        if i in (1, 3, 5):
+            s.ball(x, y, z + 2, 3.8, fill=LIT)
+    return s
+
+
+def lampade():
+    # Five lamps in a ring, each one looking at the next; three of them are lit.
+    s = Scene(centre=(32, 33))
+    spots = [(20 * cos(2 * pi * i / 5 + 0.16), 20 * sin(2 * pi * i / 5 + 0.16)) for i in range(5)]
+    for i, (x, y) in enumerate(spots):
+        u, v = spots[(i + 1) % 5]
+        s.arrow(
+            (x + 0.24 * (u - x), y + 0.24 * (v - y), 0), (x + 0.74 * (u - x), y + 0.74 * (v - y), 0), size=3
+        )
+    for i, (x, y) in sorted(enumerate(spots), key=lambda one: sum(one[1])):
+        s.line((x, y, 0), (x, y, 9))
+        s.ball(x, y, 13, 4.6, fill=AMBER if i in (0, 2, 3) else DARK)
+    return s
+
+
 NAMES = [
     'regolatore',
     'omeostato',
@@ -269,6 +319,9 @@ NAMES = [
     'soglia',
     'bilancia',
     'coabitanti',
+    'aliante',
+    'selciato',
+    'lampade',
 ]
 
 

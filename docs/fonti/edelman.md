@@ -20,31 +20,31 @@ Priorità: **A** fonte portante, **B** sostegno a una lezione, **C** approfondim
 
 | Capitolo | Pagine | Contenuto | Moduli | Priorità |
 |---|---|---|---|---|
-| Prefazione di Tononi | da XXI | Istruzionismo e selezionismo, dagli anticorpi al cervello | 4 | A |
-| 1 | 5-27 | Requisiti delle teorie selettive, confronto fra le selezioni | 4, 6, 14 | A |
-| 2 | 28-49 | Categorizzazione, critica dei modelli a elaborazione d'informazione | 4 | B |
-| 3 | 50-80 | Degenerazione, Darwin I, rientro | 4, 6 | A |
+| Prefazione di Tononi | da XXI | Istruzionismo e selezionismo, dagli anticorpi al cervello | 5 | A |
+| 1 | 5-27 | Requisiti delle teorie selettive, confronto fra le selezioni | 5, 7, 15 | A |
+| 2 | 28-49 | Categorizzazione, critica dei modelli a elaborazione d'informazione | 5 | B |
+| 3 | 50-80 | Degenerazione, Darwin I, rientro | 5, 7 | A |
 | 4 | 83-120 | Molecole di adesione cellulare e repertorio primario | nessuno | C |
-| 5 | 121-161 | Mappe neurali e competizione | 8 | C |
+| 5 | 121-161 | Mappe neurali e competizione | 9 | C |
 | 6 | 162-203 | Evoluzione dei sistemi distribuiti | nessuno | C |
-| 7 | 204-236 | Regole sinaptiche, repertorio secondario | 6 | C |
+| 7 | 204-236 | Regole sinaptiche, repertorio secondario | 7 | C |
 | 8 | 239-274 | Azione e percezione | 2 | C |
-| 9 | 275-309 | Categorizzazione e memoria | 6 | B |
-| 10 | 310-330 | Darwin II, reti selettive e automi percettivi | 6 | B |
+| 9 | 275-309 | Categorizzazione e memoria | 7 | B |
+| 10 | 310-330 | Darwin II, reti selettive e automi percettivi | 7 | B |
 | 11 | 331-354 | Selezione, apprendimento, comportamento; nota su Ashby (p. 346) | 2 | B |
-| 12 | 357-374 | Riassunto e previsioni | 14 | B |
+| 12 | 357-374 | Riassunto e previsioni | 15 | B |
 
 ## 3. Passi cardine
 
 | Pagine | Passo | Uso |
 |---|---|---|
-| XXI-XXII | Pauling riteneva che l'antigene plasmasse l'anticorpo; Burnet propose che lo selezionasse da un repertorio già esistente | Apertura del modulo 4 |
-| 12, 22 | I tre requisiti di un sistema selettivo | Moduli 4 e 14 |
-| 22-23 | Il sistema immunitario soddisfa i tre requisiti | Modulo 4 |
-| 55-58 | Ampiezza del repertorio, specificità, degenerazione distinta dalla ridondanza | Moduli 4 e 6 |
-| 58-64 | Darwin I: struttura, tabelle 2 e 3, limiti | Moduli 4 e 6 |
+| XXI-XXII | Pauling riteneva che l'antigene plasmasse l'anticorpo; Burnet propose che lo selezionasse da un repertorio già esistente | Apertura del modulo 5 |
+| 12, 22 | I tre requisiti di un sistema selettivo | Moduli 5 e 15 |
+| 22-23 | Il sistema immunitario soddisfa i tre requisiti | Modulo 5 |
+| 55-58 | Ampiezza del repertorio, specificità, degenerazione distinta dalla ridondanza | Moduli 5 e 7 |
+| 58-64 | Darwin I: struttura, tabelle 2 e 3, limiti | Moduli 5 e 7 |
 | 69 | Il rientro è incompatibile con un sistema a elaborazione d'informazione dotato di flussi specifici | Modulo 2 |
-| 359 | Istruzione e selezione poste come tesi alternative | Modulo 14 |
+| 359 | Istruzione e selezione poste come tesi alternative | Modulo 15 |
 
 ## 4. I tre requisiti come criterio di confronto
 
@@ -75,10 +75,10 @@ Con la stessa soglia, un repertorio di 1.000 stringhe riconosce il 5,9% degli st
 
 | Figura | Modulo | Che cosa mostra |
 |---|---|---|
-| Pauling e Burnet | 4 | Lo stampo che si adatta all'antigene accanto al repertorio da cui l'antigene sceglie |
-| Repertorio e soglia | 4 | La copertura cresce con il numero degli elementi e cala con la severità della soglia |
-| Darwin I in azione | 6 | Accoppiamento, replicazione, riconoscimento di stimoli affini |
-| Tabella dei requisiti | 14 | Ogni sistema acceso o spento sui tre requisiti |
+| Pauling e Burnet | 5 | Lo stampo che si adatta all'antigene accanto al repertorio da cui l'antigene sceglie |
+| Repertorio e soglia | 5 | La copertura cresce con il numero degli elementi e cala con la severità della soglia |
+| Darwin I in azione | 7 | Accoppiamento, replicazione, riconoscimento di stimoli affini |
+| Tabella dei requisiti | 15 | Ogni sistema acceso o spento sui tre requisiti |
 
 Darwin I può entrare nel laboratorio con lo stesso ambiente della selezione negativa, poiché entrambi operano su stringhe di bit. Il primo riconosce ciò che somiglia a uno stimolo già incontrato, la seconda ciò che differisce dal proprio.
 

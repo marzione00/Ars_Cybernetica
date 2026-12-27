@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-AkOROrIWVFBYfEzWJ0I1CzNJUthxx7jOXaVRp1tNdNU='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="author" content="Marzio De Corato">
+  <meta name="theme-color" content="#090b0a">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="Conway’s game of life, on hexagons and on squares: draw, change the rule, count the shapes that remain.">
+  <title>The game of life · Ars Cybernetica</title>
+  <link rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+  <link rel="alternate" hreflang="it" href="../gioco-della-vita.html">
+  <link rel="alternate" hreflang="en" href="game-of-life.html">
+  <link rel="manifest" href="../en/manifest.webmanifest">
+  <link rel="icon" href="../assets/images/mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/images/icon-192.png">
+  <script src="../assets/common/guard.js" integrity="sha384-6QuerTVsMJKXvNb6e+3UdRvF0+sxmsR5MUZ0dir5NWIRSVXd/u8xlvcEl/WrARDh"></script>
+  <script src="../assets/common/theme.js" integrity="sha384-1nfH/WyuoRvaSjlDT1fGQgypmnRkNr7MwjqCb/nhmkMZWTzXLtPQAvfLN6Jr3dBW"></script>
+  <link rel="stylesheet" href="../assets/common/fonts.css" integrity="sha384-lpte+PTY+Nt5Yv5vy5i+mTWIO5snPvXskX5ytbNUFxwbEVGTUvB8DbX6SncJs/L4">
+  <link rel="stylesheet" href="../assets/common/theme.css" integrity="sha384-WtPhbcqUaU/lu89uhE/PQNi6rMFxSdFcBqvbrplWeyzgdQDRqdxQRuBzFaQZS0jw">
+  <link rel="stylesheet" href="../assets/common/signature.css" integrity="sha384-eVQW0a0PpURYClAVqfo2vnTJ4Rohkxx1jbZPCjYKDqIjv5nzrV06/ueYa268gQHT">
+  <link rel="stylesheet" href="../assets/home/home.css" integrity="sha384-7iUVALEo9a5ftD4iuBV2ZA41Jtchq7uoZ+KxQZ7iCZwttLx4Kcjwnj8WO8hdzoGs">
+  <link rel="stylesheet" href="../assets/figures/figures.css" integrity="sha384-jvs8g7qO9FYL69Y88WHIk7hRx+VTmkundWfgR+zEvyzEXzGc4K1GQPmQ/r1qhekD">
+  <link rel="stylesheet" href="../assets/machine/machine.css" integrity="sha384-I8GRU5ZPVbdmP46LJPYPUl8CiqTZMnEkOY14u4D6EUZ233eT0HI1jF/NEY1sTiwy">
+  <link rel="stylesheet" href="../assets/planet/planet.css" integrity="sha384-8RUwtyOo+spCfO1ClLDJW+eohfzpOT2UgQHa2th+n5rlhwORGDJZZ/iukEbjuXnH">
+  <link rel="stylesheet" href="../assets/game/game.css" integrity="sha384-SZoc/VmxNCTswSStfBtnKUD324+1tdpdzelvUxp9fwZ2kVDlg0JVdp2iUoFKCJhl">
+  <link rel="stylesheet" href="../assets/life/life.css" integrity="sha384-sFAc8n9OruetCTtpmBWSFkrh+YV4OqP4HJCEI7wkwGQ97vZghCOpJBw58UQEDNOJ">
+  <script type="importmap">{
+ "integrity": {
+  "../assets/common/dom.mjs": "sha384-EHlUihYb+B6aZk+0CMTZADnruE1o5JePYC8DPUnZts3ALl7UMDFsNbGVwADWn6dN",
+  "../assets/common/header.mjs": "sha384-M5B+q0CA+VnYZwCwQQmg2gmgOIXsOVGFU0vIgxdBLY5LESn/cfVzeGw5/e7R/+3y",
+  "../assets/common/i18n.mjs": "sha384-1CnS5tm+8pnYnvJ1KKwysJeLKtbgHYMwupdlcUrN8LmSsivDR8A/nOGIDPTSSJDa",
+  "../assets/common/markdown.mjs": "sha384-r9SKDH3PH7HgZTS6B1Io3v+wQ8o5BcFkuK4TKFCv1a7pGIBrbHvIokzI97ox2y2d",
+  "../assets/common/math.mjs": "sha384-eGkZvrVlpVBo6PExTJjyX95ZPzBGubAgD0jlWkcBrHSIUMaU1RmiDGVizaI0A8Wh",
+  "../assets/common/numbers.mjs": "sha384-/64gzXKNTfJGLgbZ6CEYHxAvMZjLgGuzu4Z11F2auITzcyFXi+Xd6HkpHlADGbyL",
+  "../assets/common/offline.mjs": "sha384-2FSn7kQWOO2dgo/LyJ9A96BNdqjwO/uQ1C9Y5Gac1DOUHggVwalQHmQQZAzCya9M",
+  "../assets/common/theme-button.mjs": "sha384-0OsJ5kkPmP+0LMUSM84gF9ajMRTSDzi0h4R6TgMiy/txtZwVPSDWzM1cAVS1PngX",
+  "../assets/figures/engine/scene.mjs": "sha384-WvnNqUmH0fJf0ZNZKT0TO69kSJhifhxuz7qXc9ppgzpaELUqPAo99WkuaBcGoRck",
+  "../assets/figures/engine/sheet.mjs": "sha384-TRGzusE+mquMzGdSD/JDUBxjG5gZcx06GTevPDb6jUlfYGu2ezRHrqJ48pnOJp0L",
+  "../assets/figures/engine/space.mjs": "sha384-sh21tSEw51FjCV6GjdRiXxin+Q4kY9gs+ieDHH2Rpp7oyXhw0cY517IBaORyXq7G",
+  "../assets/figures/life/patch.mjs": "sha384-DREJW9SDbbSroD87y06O5eZ3aPdj/xRnbxbPcggm7ZCT4Co4cyHEMMLQiaMzVner",
+  "../assets/life/census.mjs": "sha384-yLY4GmK1xQH0xw5D3kBKXMYxGPSQAlXVKqO4fziTw+9YCA203Kezo4RrAXlwFevc",
+  "../assets/life/main.mjs": "sha384-m1H5QFQ0KJejtI4QTEB0zJTBvTK+aKR+47noL5on6GabC//uy0LPoGF2UX1Dc6F8",
+  "../assets/life/record.mjs": "sha384-lMcV1srh86o74HlbVrYgMOxSwO3ZlrjNn1vp8lzz5qXEAwvZYDoIZ4zAtJI8izfo",
+  "../assets/life/tiles.mjs": "sha384-Rb4eKCt/AY1daEfT+mqMCWkzj8DGfqP8474eJcy6Eec0RDU26A3Vfb7V2HAvIMwY",
+  "../assets/life/words.mjs": "sha384-9WpsjNsoIdh1kcbHScUbTIv/+JgmRXT5RJmDhIG3wWYuhR1YoVJNodib/+rnaR6e",
+  "../assets/machine/controls.mjs": "sha384-UNGHh3ibAEuHbPyA7n8lu8DtfV9tKjHTndXCeAtKbrnS56p6dQl3iOnUh8VpFoqL",
+  "../assets/system/forms.mjs": "sha384-MAHLHJaFU8LXgi6XiizClPfq/oGZeSTEqZ8A7s6ER9YU7wbJT7VGDLyK7PYFdYij",
+  "../assets/system/life.mjs": "sha384-GwHaDe4PpoQ9Dn9l7KTmi5VXOPOx7O2krJLkrgtq0Q+EEjHN8cZLpqZnwgbvnVSP",
+  "../assets/system/random.mjs": "sha384-YUrNUgVTTv1ZvGsFFX5LwoV9oWAwPVb1t/iL2MiH5OE0fqM6VhqgK1FMD76nvKKm",
+  "../assets/system/values.mjs": "sha384-U6IBM+5WsZAvVVAS5N366bBvh4NjoAl+ClRk7X0mPKV+iH2biUWg8QJyMbfNvzTT"
+ }
+}</script>
+  <script type="module" src="../assets/life/main.mjs" integrity="sha384-m1H5QFQ0KJejtI4QTEB0zJTBvTK+aKR+47noL5on6GabC//uy0LPoGF2UX1Dc6F8"></script>
+  <script defer src="../assets/common/background.js" data-parte="1" integrity="sha384-Aky4Rg0+b9MNiqi0mG3njRohRq60LjcNjrf4Y6u2PuuBOPB+MKWnOADa5b7dm5iX"></script>
+</head>
+<body>
+  <a class="skip" href="#testo">Skip to the text</a>
+  <header class="top">
+    <a class="brand" href="../en/">
+      <img src="../assets/images/mark.svg" width="32" height="32" alt="">
+      <span>Ars <strong>Cybernetica</strong></span>
+    </a>
+    <nav class="modules" aria-label="Pages">
+      <details class="chapters" id="chapters">
+        <summary>Chapters</summary>
+        <div>
+          <p>Regulation</p>
+          <ul>
+            <li><a href="../en/retroazione/"><span>1</span> Correcting after the error</a></li>
+            <li><a href="../en/omeostato/"><span>2</span> Searching without knowing</a></li>
+            <li><a href="../en/ordine/"><span>3</span> Order without selection</a></li>
+            <li><a href="../en/vita/"><span>4</span> The game of life</a></li>
+          </ul>
+          <p>Immunity</p>
+          <ul>
+            <li><a href="../en/proprio/"><span>5</span> Self and nonself</a></li>
+            <li><a href="../en/contagio/"><span>6</span> The threshold of contagion</a></li>
+            <li><a href="../en/artificiale/"><span>7</span> An immunity that is built</a></li>
+            <li><a href="../en/autoimmunita/"><span>8</span> The defence that wounds</a></li>
+            <li><a href="../en/coevoluzione/"><span>9</span> Running to stay in place</a></li>
+          </ul>
+          <p>Gaia</p>
+          <ul>
+            <li><a href="../en/simbiosi/"><span>10</span> Living together</a></li>
+            <li><a href="../en/gaia/"><span>11</span> The definitions of Gaia</a></li>
+            <li><a href="../en/daisyworld/"><span>12</span> The world of daisies</a></li>
+            <li><a href="../en/cicli/"><span>13</span> The cycles of the Earth</a></li>
+            <li><a href="../en/instabilita/"><span>14</span> The thresholds of climate</a></li>
+          </ul>
+          <p>Comparison</p>
+          <ul>
+            <li><a href="../en/regolatori/"><span>15</span> Regulators compared</a></li>
+          </ul>
+        </div>
+      </details>
+      <a href="../en/lab.html">Workshop</a>
+      <details class="chapters" id="labs">
+        <summary class="inside">Laboratories</summary>
+        <div>
+          <ul>
+            <li><a href="../en/game-of-life.html" aria-current="page">The game of life</a></li>
+            <li><a href="../en/lamps.html">Kauffman’s lamps</a></li>
+            <li><a href="../en/planet.html">Build a planet</a></li>
+            <li><a href="../en/game.html">Cohabitants</a></li>
+          </ul>
+        </div>
+      </details>
+      <a href="../en/credits.html">Credits</a>
+    </nav>
+    <a class="tongue" id="tongue" href="../gioco-della-vita.html" hreflang="it" lang="it" title="Italiano">IT</a>
+    <button type="button" id="theme" class="quiet">Light theme</button>
+  </header>
+  <main class="play" id="testo">
+    <h1>The game of life</h1>
+    <p class="lead">The basalt columns of Themis, with their white stones. Each place looks only at those that touch it, and all of them change at the same instant. The colour of a column tells for how long it has been occupied, from the white of the youngest to the blue of the oldest. Where a stone has just been removed a trace lingers for a while.</p>
+    <div id="life"><p>The animated part requires JavaScript.</p></div>
+    <h2>What one can look for</h2>
+    <p>Fill the board at random and wait for it to calm down. The final share is nearly always the same, whatever the beginning, and the same few shapes come back in the table. Then strike the board with the command provided for it. The number returns, and the shapes are different ones. This is the central experiment of <a href="../en/vita/">chapter 4</a>, and the question is whether that number deserves the name of regulation.</p>
+    <p>Lay down a glider, and while it walks add or remove a stone. The shape falls apart, and nothing repairs it. Compare the result with the homeostat of <a href="../en/omeostato/">chapter 2</a>, which reacts to a fault by looking for another arrangement. Lasting and regulating oneself are two distinct abilities.</p>
+    <h2>Changing the rule</h2>
+    <p>The numbered buttons settle beside how many neighbours a place fills, and beside how many it stays occupied. Almost all rules are of two kinds. With some the board stops or empties in a few moves, with others a uniform disorder never ends. Those able to produce shapes that travel lie on the border, and are rare.</p>
+    <p>On squares try the replicator. Its rule fills a square beside six neighbours as well, and a shape of twelve squares produces another equal to itself every twelve generations. The copy contains no description, and resembles that of a flame more than that of a cell. <a href="../en/vita/">Chapter 4</a> sets out the difference, which is due to von Neumann, and <a href="../en/proprio/">chapter 5</a> meets the programs that exploit it.</p>
+    <h2>What is missing</h2>
+    <p>The board closes on itself, and what leaves by one side comes back by the other. A glider therefore returns to its starting point, and a gun ends up hitting itself. Matter is not conserved, because a stone is born and vanishes without coming from anywhere, and no shape consumes anything in order to last. Selection is missing too. The commonest shapes are those that arise most easily and that nothing runs into, and they do not descend from one another.</p>
+  </main>
+  <footer class="signature">
+    <div>
+      <p><strong>Marzio De Corato</strong> · Licence <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en">CC BY-NC-SA 4.0</a></p>
+      <nav aria-label="About the site">
+        <a href="../en/credits.html">Licence and credits</a>
+        <a href="https://github.com/marzione00/Ars_Cybernetica">Source code</a>
+      </nav>
+    </div>
+  </footer>
+  <noscript>
+    <p class="notice">The text can be read without JavaScript, which is needed for the animated figures, the benches and the workshop.</p>
+  </noscript>
+</body>
+</html>

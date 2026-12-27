@@ -660,6 +660,40 @@ svg.lamps {
   background: var(--second);
 }
 
+/* The game of life: the board and, below, how many places are alive. */
+svg.garden {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.garden .ground {
+  fill: var(--field);
+  stroke: var(--line);
+}
+.garden .lit {
+  fill: var(--accent);
+}
+.garden .axis {
+  fill: none;
+  stroke: var(--line-3);
+}
+.garden .course {
+  fill: none;
+  stroke: var(--f-teal, var(--second));
+  stroke-width: 1.8;
+}
+.garden .cursor {
+  fill: var(--second);
+}
+.garden .middle {
+  stroke: var(--second);
+  stroke-dasharray: 5 3;
+}
+.garden .note {
+  font: 12px var(--mono);
+  fill: var(--muted);
+}
+
 /* Planets with random feedbacks: those that are lost stay in the background. */
 .plot.worlds .lost {
   stroke: var(--muted);

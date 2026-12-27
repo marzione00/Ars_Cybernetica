@@ -3,6 +3,7 @@ import { it } from '../common/i18n.mjs';
 import { number, percent, whole } from '../common/numbers.mjs';
 import { degree } from '../system/network.mjs';
 import {
+  Garden,
   Lamps,
   Network,
   Office,
@@ -78,6 +79,12 @@ function lampsOf(name, { amount, rows, cycle, entered }) {
 }
 const worldsOf = (name, { amount, lived }) =>
   it`${name} è la storia di ${whole(amount)} pianeti per tre miliardi di anni: ne sono rimasti abitabili ${whole(lived.filter(Boolean).length)}.`;
+function gardenOf(name, { amount, n, frames, cycle, entered }) {
+  const told = it`${name} è il corso di un reticolo di ${whole(n * n)} posti per ${whole(frames.length - 1)} generazioni: alla fine gli occupati sono ${whole(amount)}.`;
+  return cycle === null
+    ? told + it` La figura non si è ancora ripetuta.`
+    : told + it` Dalla generazione ${whole(entered)} la figura si ripete ogni ${whole(cycle)}.`;
+}
 const TOLD = [
   [Strings, setOf],
   [Network, networkOf],
@@ -90,6 +97,7 @@ const TOLD = [
   [Search, searchOf],
   [Lamps, lampsOf],
   [Worlds, worldsOf],
+  [Garden, gardenOf],
 ];
 /** What an instruction has put under a name. */
 function made(name, value) {

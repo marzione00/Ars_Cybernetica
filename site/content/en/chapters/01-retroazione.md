@@ -313,7 +313,7 @@ A caution follows for the biosphere. A quantity that returns to its value after 
 
 ## From the island to the Earth {#terra}
 
-In this book every chapter carries to the planet the result that it has just obtained. The reason is a hypothesis of 1972. The chemist James Lovelock maintained that the Earth and its inhabitants form a single system, able to keep conditions suited to life, and gave it the name of Gaia, the Greek goddess of the Earth. The hypothesis has been defended and rejected with equal energy. To judge it one must know what a regulator can do, and this is the purpose of the first eight chapters.
+In this book every chapter carries to the planet the result that it has just obtained. The reason is a hypothesis of 1972. The chemist James Lovelock maintained that the Earth and its inhabitants form a single system, able to keep conditions suited to life, and gave it the name of Gaia, the Greek goddess of the Earth. The hypothesis has been defended and rejected with equal energy. To judge it one must know what a regulator can do, and this is the purpose of the first nine chapters.
 
 ```figura nome=isola_1
 The first loop of the island, the engine, and what answers to it on the Earth.
@@ -321,7 +321,7 @@ The first loop of the island, the engine, and what answers to it on the Earth.
 
 A regulator like that of Watt the Earth certainly possesses, and life has no part in it. A warmer body emits more heat. For every degree of warming the planet sends back to space about 3.3 more watts for each square metre. This is the strength $K$ of the regulator. A doubling of carbon dioxide retains about four watts for each square metre, which take the place of the wind. The deviation that remains would be $4/3.3 \approx 1.2$ degrees. Other loops, which the third part will deal with, bring it to about three.
 
-The Earth thus has a first wheel. Whether it has a second one too, which sums the deviations over time and cancels them, is a question on the scale of a billion years, and the stones of chapter 12 will answer it.
+The Earth thus has a first wheel. Whether it has a second one too, which sums the deviations over time and cancels them, is a question on the scale of a billion years, and the stones of chapter 13 will answer it.
 
 ## The pipes of the first greenhouse {#tubi}
 

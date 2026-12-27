@@ -65,9 +65,9 @@ def links(context, base):
     for value in HOSTILE:
         for where in (
             'capitolo={}',
-            'capitolo=4&banco={}',
-            'capitolo=4&esercizio={}',
-            'capitolo=4#{}',
+            'capitolo=5&banco={}',
+            'capitolo=5&esercizio={}',
+            'capitolo=5#{}',
         ):
             page = context.new_page()
             page.on('dialog', lambda dialog: (_ for _ in ()).throw(AssertionError('finestra')))

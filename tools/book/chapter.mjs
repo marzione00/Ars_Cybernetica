@@ -10,6 +10,7 @@ import { drawn } from '../../site/assets/figures/index.mjs';
 import { grid, reasons } from '../../site/assets/machine/repertoire.mjs';
 import { chart, states } from '../../site/assets/machine/map.mjs';
 import { atEnd as lampsOf, isLamps } from '../../site/assets/machine/lamps.mjs';
+import { atEnd as gardenOf, isGarden } from '../../site/assets/machine/garden.mjs';
 import { atEnd as worldsOf, isWorlds } from '../../site/assets/machine/worlds.mjs';
 import { atEnd as searchOf, isSearch } from '../../site/assets/machine/needles.mjs';
 import { atEnd as serviceOf, isService } from '../../site/assets/machine/office.mjs';
@@ -18,7 +19,7 @@ import { legend, curves } from '../../site/assets/machine/time.mjs';
 import { table } from '../../site/assets/machine/results.mjs';
 import { compile } from '../../site/assets/system/compile.mjs';
 import { run } from '../../site/assets/system/run.mjs';
-import { NAME, escape, labLink, page, place } from './frame.mjs';
+import { LABS, NAME, escape, labAddress, labLink, page, place } from './frame.mjs';
 
 const CONTENT = new URL(`../../site/content/${LANG}/chapters/`, import.meta.url);
 export const manuscript = ({ number, path }) =>
@@ -74,6 +75,7 @@ function pictureOf(result, duration) {
     if (isSearch(value)) return searchOf(value);
     if (isLamps(value)) return lampsOf(value);
     if (isWorlds(value)) return worldsOf(value);
+    if (isGarden(value)) return gardenOf(value);
     return isRace(value) ? raceOf(value) : mapOf(value);
   }
   return test ? stringsOf(test) : '';
@@ -94,7 +96,7 @@ function outcome(text) {
 const PARTS_IN_ROMAN = ['I', 'II', 'III', 'IV'];
 
 /** The blocks of a section as markup, each kind with its own writer; the figures are numbered as they come. */
-function writers(number, lab) {
+function writers(number, lab, where) {
   let figures = 0;
   return {
     text: ({ text }) => prose(text),
@@ -104,6 +106,15 @@ function writers(number, lab) {
 <div class="stage" tabindex="0">${await drawing(name)}</div>
 <figcaption><b>Fig. ${place}</b> ${inline(text)}</figcaption>
 </figure>`;
+    },
+    lab({ name, text }) {
+      const one = LABS.find(lab => lab.name === name);
+      return `<section class="to-lab">
+<svg class="symbol" width="58" height="58" aria-hidden="true"><use href="${where.root}assets/images/symbols.svg#${one.symbol}"/></svg>
+<div><p class="eyebrow">${both('Laboratorio', 'Laboratory')}</p>
+<h3><a href="${labAddress(where, one)}">${one.title}</a></h3>
+<p>${inline(text)}</p></div>
+</section>`;
     },
     detail: ({
       depth,
@@ -139,13 +150,13 @@ async function sectionMarkup({ id, title, blocks }, write) {
 ${inside.join('\n')}
 </section>`;
 }
-const opening = ({ number, part, title }, book, cover, labAddress) => `    <header class="opening">
+const opening = ({ number, part, title }, book, cover, workshop) => `    <header class="opening">
       <div>
         <p class="eyebrow">${both('Parte', 'Part')} ${PARTS_IN_ROMAN[part]} · ${escape(PARTS[part].name)} / ${both('Capitolo', 'Chapter')} ${number}</p>
         <h1>${escape(title[0])} <em>${escape(title[1])}</em></h1>
         <p class="ask">${inline(book.sottotitolo)}</p>
         <p class="lead">${inline(book.apertura)}</p>
-        <p class="tools"><a class="button primary" href="#testo">${both('Inizia a leggere', 'Start reading')}</a> <a class="button" href="${labAddress}">${both('Vai all’officina', 'Go to the workshop')}</a></p>
+        <p class="tools"><a class="button primary" href="#testo">${both('Inizia a leggere', 'Start reading')}</a> <a class="button" href="${workshop}">${both('Vai all’officina', 'Go to the workshop')}</a></p>
       </div>
       <div class="cover">${cover}</div>
     </header>`;
@@ -180,13 +191,13 @@ export async function chapterPage(chapter) {
   const { number, path } = chapter;
   const where = place(`${path}/index.html`, `${path}/index.html`);
   const book = manuscript(chapter);
-  const labAddress = labLink(where, `?${both('capitolo', 'chapter')}=${number}`);
-  const write = writers(number, query => `${labAddress}&amp;${query}`);
+  const workshop = labLink(where, `?${both('capitolo', 'chapter')}=${number}`);
+  const write = writers(number, query => `${workshop}&amp;${query}`, where);
   const sections = [];
   for (const section of book.sections) sections.push(await sectionMarkup(section, write));
   const main = `  <div id="progress" aria-hidden="true"></div>
   <main class="page book">
-${opening(chapter, book, await drawing(book.copertina), labAddress)}
+${opening(chapter, book, await drawing(book.copertina), workshop)}
     <div class="columns">
 ${aside(book)}
       <article class="prose" id="testo">

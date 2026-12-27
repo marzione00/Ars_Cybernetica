@@ -13,7 +13,7 @@ def island(page, base):
     page.locator('.isle h2').scroll_into_view_if_needed()
     figure = page.locator('.isle .figure')
     # The loops begin to light up by themselves, and stop when they are told.
-    expect(figure.locator('.count')).to_have_text('2 / 14', timeout=15000)
+    expect(figure.locator('.count')).to_have_text('2 / 15', timeout=15000)
     figure.get_by_role('button', name='Pausa').click()
     held = figure.locator('.count').inner_text()
     page.wait_for_timeout(5000)

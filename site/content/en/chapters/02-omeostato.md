@@ -236,7 +236,7 @@ A similar rule made it possible, in the nineteen-seventies, for many computers t
 
 The last row prevents one from considering the homeostat a system that regulates itself in every sense. It finds the connections by trial. The limit, the clock, the selector and the rule by which one jumps when the limit is exceeded were designed. Ashby was aware of this, and distinguished the essential variables of an organism, such as the temperature of the blood or the quantity of sugar, from all the others. An animal can change its behaviour at random when it is hungry, on condition that something has already established that hunger is to be avoided.
 
-For the biosphere the search by trial seems at first sight a promising explanation. A planet that changed its state whenever conditions became extreme, and that kept the tolerable ones, would end up in a lasting state. The comparison requires however that the elements should all be present. One needs a limit, something that jumps when the limit is exceeded, a source of alternatives and, above all, the possibility of failing several times without disappearing. A greenhouse that overflows can be dried. Chapter 10 will ask which of these elements the Earth possesses.
+For the biosphere the search by trial seems at first sight a promising explanation. A planet that changed its state whenever conditions became extreme, and that kept the tolerable ones, would end up in a lasting state. The comparison requires however that the elements should all be present. One needs a limit, something that jumps when the limit is exceeded, a source of alternatives and, above all, the possibility of failing several times without disappearing. A greenhouse that overflows can be dried. Chapter 11 will ask which of these elements the Earth possesses.
 
 ## From the island to the Earth {#terra}
 
@@ -246,7 +246,7 @@ The tanks of Hedera find their equilibrium because a selector jumps when the lev
 The second loop of the island, the tanks of Hedera, and what answers to it on the Earth.
 ```
 
-The resemblance has a limit, which the calculations of this chapter allow us to measure. Ashby’s homeostat made an attempt every few hours, and had as many of them at its disposal as it wished. The great crises of the Earth can be counted on one’s fingers. With so few attempts a search at random succeeds only if stable arrangements are frequent, or if the problem is divided into almost independent parts, like the tanks separated into groups. Chapter 10 will take up the question again under the name of sequential selection.
+The resemblance has a limit, which the calculations of this chapter allow us to measure. Ashby’s homeostat made an attempt every few hours, and had as many of them at its disposal as it wished. The great crises of the Earth can be counted on one’s fingers. With so few attempts a search at random succeeds only if stable arrangements are frequent, or if the problem is divided into almost independent parts, like the tanks separated into groups. Chapter 11 will take up the question again under the name of sequential selection.
 
 ## The lamps of the paths {#lampade}
 

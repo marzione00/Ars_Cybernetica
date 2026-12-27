@@ -80,7 +80,19 @@ test('every export is used by another module of the site or by a test', () => {
 // common ← system ← figures ← machine ← book ← lab: what is shared knows nobody, and the calculations do not know the page
 // that shows them.
 test('the parts of the site depend on each other in one direction', () => {
-  const ORDER = ['common', 'system', 'figures', 'machine', 'book', 'lab', 'planet', 'game', 'home'];
+  const ORDER = [
+    'common',
+    'system',
+    'figures',
+    'machine',
+    'book',
+    'lab',
+    'life',
+    'lamps',
+    'planet',
+    'game',
+    'home',
+  ];
   for (const url of site)
     for (const [from] of about(url).imported) {
       if (!from.startsWith('.')) continue;

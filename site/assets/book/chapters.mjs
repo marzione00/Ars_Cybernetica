@@ -1,4 +1,4 @@
-// The fourteen chapters, in the order of the book, and the four parts that hold them. A chapter that is not ready is
+// The fifteen chapters, in the order of the book, and the four parts that hold them. A chapter that is not ready is
 // announced on the first page, without a link. Its text is in content/<language>/chapters/<number>-<path>.md.
 import { it } from '../common/i18n.mjs';
 
@@ -50,6 +50,16 @@ export const CHAPTERS = [
   },
   {
     number: 4,
+    path: 'vita',
+    ready: true,
+    part: 0,
+    symbol: 'aliante',
+    title: [it`Il gioco`, it`della vita`],
+    use: it`Che cosa si conserva quando non si conserva nessuna parte?`,
+    about: it`Il gioco di Conway, sui quadrati e sulle colonne esagonali di basalto. Vi si incontrano forme che camminano, un numero che ritorna dopo ogni disturbo, e la macchina di von Neumann che costruisce sé stessa.`,
+  },
+  {
+    number: 5,
     path: 'proprio',
     part: 1,
     symbol: 'scudo',
@@ -59,7 +69,7 @@ export const CHAPTERS = [
     about: it`Dalla selezione clonale di Burnet alla selezione negativa di Forrest, con un registro di sessanta schede da proteggere e quattrocento rilevatori che ignorano che cosa stanno cercando.`,
   },
   {
-    number: 5,
+    number: 6,
     path: 'contagio',
     ready: true,
     part: 1,
@@ -69,7 +79,7 @@ export const CHAPTERS = [
     about: it`L’epidemia su una rete di macchine, la soglia di diffusione e il segnale di arresto proposto da Kephart.`,
   },
   {
-    number: 6,
+    number: 7,
     path: 'artificiale',
     ready: true,
     part: 1,
@@ -79,7 +89,7 @@ export const CHAPTERS = [
     about: it`L’architettura di ARTIS e LISYS: rilevatori che maturano, ricordano, invecchiano e vengono sostituiti.`,
   },
   {
-    number: 7,
+    number: 8,
     path: 'autoimmunita',
     ready: true,
     part: 1,
@@ -89,7 +99,7 @@ export const CHAPTERS = [
     about: it`La bistabilità della risposta immunitaria nel modello di Prigogine, l’autoimmunità e i blocchi provocati dalle difese informatiche.`,
   },
   {
-    number: 8,
+    number: 9,
     path: 'coevoluzione',
     ready: true,
     part: 1,
@@ -99,7 +109,7 @@ export const CHAPTERS = [
     about: it`La coevoluzione fra parassita e ospite sui paesaggi accoppiati di Kauffman, e la variazione dei virus informatici.`,
   },
   {
-    number: 9,
+    number: 10,
     path: 'simbiosi',
     ready: true,
     part: 2,
@@ -109,7 +119,7 @@ export const CHAPTERS = [
     about: it`Lynn Margulis e la cellula nata da una convivenza fra batteri, le amebe di Jeon, gli ipercicli di Eigen e i loro parassiti, e la domanda sui gas dalla quale cominciò la collaborazione con Lovelock.`,
   },
   {
-    number: 10,
+    number: 11,
     path: 'gaia',
     part: 2,
     symbol: 'pianeta',
@@ -119,7 +129,7 @@ export const CHAPTERS = [
     ready: true,
   },
   {
-    number: 11,
+    number: 12,
     path: 'daisyworld',
     part: 2,
     symbol: 'margherite',
@@ -129,7 +139,7 @@ export const CHAPTERS = [
     ready: true,
   },
   {
-    number: 12,
+    number: 13,
     path: 'cicli',
     part: 2,
     symbol: 'cicli',
@@ -139,7 +149,7 @@ export const CHAPTERS = [
     ready: true,
   },
   {
-    number: 13,
+    number: 14,
     path: 'instabilita',
     part: 2,
     symbol: 'soglia',
@@ -149,7 +159,7 @@ export const CHAPTERS = [
     ready: true,
   },
   {
-    number: 14,
+    number: 15,
     path: 'regolatori',
     part: 3,
     symbol: 'bilancia',

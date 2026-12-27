@@ -1,119 +1,88 @@
-// The numbers quoted in chapter 13, «Le soglie del clima».
+// The numbers quoted in chapter 13, «I cicli della Terra».
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { CASES, course, jumps } from '../../site/assets/figures/thresholds/chorus.mjs';
-import { AFTER, NEEDED } from '../../site/assets/figures/thresholds/escape.mjs';
+import { PLANTS, STRONG, consumed, help, meetings } from '../../site/assets/figures/cycles/hump.mjs';
 import {
-  CAPACITY,
-  FOLDS,
-  MELTING,
-  albedo,
-  balances,
-  slowness,
-} from '../../site/assets/figures/thresholds/model.mjs';
-import { DOWN, UP } from '../../site/assets/figures/thresholds/return.mjs';
-import { LEVELS, rounds } from '../../site/assets/figures/thresholds/rounds.mjs';
-import { FOLLOWED } from '../../site/assets/figures/thresholds/tuned.mjs';
-import { ground } from '../../site/assets/figures/thresholds/valley.mjs';
-import { memory } from '../../site/assets/figures/thresholds/warning.mjs';
-import { generator } from '../../site/assets/system/random.mjs';
+  DOUBLING,
+  LEFT,
+  NOW,
+  PER_FOLD,
+  SLOWNESS,
+  balance,
+  degrees,
+  dimmed,
+  settled,
+  sun,
+  weathering,
+} from '../../site/assets/figures/cycles/model.mjs';
+import { COST, NEEDED, settle } from '../../site/assets/figures/cycles/nitrogen.mjs';
+import { COURSE } from '../../site/assets/figures/cycles/slow.mjs';
 import { quoted, rounded } from '../support/quoted.mjs';
 
-const { frames, shown, says } = quoted('13-instabilita.md');
+const { shown, says } = quoted('13-cicli.md');
 const near = (a, b, error, text = '') =>
   assert.ok(Math.abs(a - b) <= error, `${text} ${a} ≠ ${b} ± ${error}`);
 
-test('i tre equilibri', () => {
+test('lo scarto che il termostato lascia', () => {
+  assert.deepEqual([rounded(LEFT, 3), rounded(PER_FOLD, 2)], [0.487, 7.03]);
+  assert.equal(rounded(DOUBLING / Math.LN2, 2), 4.33);
+  assert.equal(rounded(DOUBLING / Math.LN2 / 13.7, 3), 0.316);
+  near(shown('rocce')[0], 15, 0.05);
+  near(shown('rocce', { c: 0.5 })[0], 15, 0.05);
+  assert.equal(rounded(shown('rocce', { V: 2 })[0], 1), 19.9);
+  assert.equal(rounded(shown('rocce', { F: 10 })[0], 1), 19.9);
+  for (const what of [{ volcanoes: 3 }, { star: -8 }, { life: 0.2, star: 4 }])
+    near(weathering(settled(what), balance(what), what.life), what.volcanoes ?? 1, 1e-9);
+  says('0{,}487 \\, F + 7{,}03 \\, \\ln V', 'vale 0,487 per');
+});
+test('il Sole debole e la lentezza', () => {
+  near(1 - sun(4), 0.26, 0.005);
+  assert.ok(NOW + dimmed(sun(4)) < -3 && NOW + dimmed(sun(3)) > 0);
+  near(settled({ star: dimmed(sun(4)) }), 6, 0.2);
+  near(balance({ star: dimmed(sun(4)) }), 9, 0.4);
+  assert.equal(COURSE[0][1], degrees(2));
+  near(COURSE.find(([, warmth]) => warmth < 16.5)[0], 0.7, 0.05);
+  assert.ok(COURSE.at(-1)[1] < 15.1);
+  assert.equal(rounded(SLOWNESS * Math.LN2, 2), 0.45);
+});
+test('l’azione dei viventi', () => {
   assert.deepEqual(
-    balances().map(({ degrees }) => rounded(degrees)),
-    [-40, -8, 15],
+    [0.1, 0.01].map(life => rounded(settled({ life }) - NOW)),
+    [16, 32],
   );
+  near(shown('muschi')[0], settled({ life: 0.1 }), 0.1);
+  near(shown('muschi', { B: 1 })[2], 16.2, 0.1);
+  const slope = life => settled({ star: 5, life }) - settled({ life });
+  near(slope(0.01), slope(1), 1e-9);
+});
+test('il termostato con due posizioni', () => {
+  const all = meetings(STRONG);
   assert.deepEqual(
-    balances().map(({ stable }) => stable),
+    all.map(({ stable }) => stable),
     [true, false, true],
   );
-  near(shown('bilancio', { a: -7 })[0], 14.6, 0.1);
-  near(shown('bilancio', { a: -9 })[0], -39.8, 0.1);
-  // The loop of the ice against that of the heat emitted, at the middle temperature.
-  const slope = (albedo(-8.01) - albedo(-7.99)) / 0.02;
-  assert.equal(rounded(slope, 3), 0.02);
-  const cooling = kelvins => 4 * 0.61 * 5.67e-8 * kelvins ** 3;
+  assert.deepEqual([rounded(all[0].warmth), rounded(all[2].warmth)], [27, 43]);
+  near(shown('piante')[0], all[0].warmth, 0.05);
+  near(shown('piante', { a: 50 })[0], all[2].warmth, 0.05);
+  assert.equal(meetings(1).length, 1);
+  assert.equal(rounded(help(NOW), 2), 8.64);
+  near(consumed(NOW), 1, 1e-9);
+  assert.deepEqual(PLANTS, { best: 22, reach: 18 });
+  says('ha ventisette gradi', 'ne ha quarantatré');
+});
+test('l’azoto del mare', () => {
   assert.deepEqual(
-    [288, 265].map(kelvins => rounded(cooling(kelvins), 1)),
-    [3.3, 2.6],
+    [0, 0.2, 0.4].map(cost => rounded(NEEDED * (1 - cost), 1)),
+    [16, 12.8, 9.6],
   );
-  assert.equal(CAPACITY, 10);
-});
-test('l’andata e il ritorno', () => {
-  assert.equal(rounded(1 - FOLDS.warm[1], 2), 0.11);
-  assert.equal(rounded(FOLDS.cold[1], 2), 1.25);
-  assert.ok(shown('andata')[0] < -50);
-  assert.ok(shown('andata', { a: 0.8, z: 1.2, c: -40 })[0] < -25);
-  assert.ok(shown('andata', { a: 0.8, z: 1.35, c: -40 })[0] > 30);
-  assert.ok(DOWN[0][1] > 30 && UP[0][1] < -50);
-  // The temperate valley is there with the light of today, and gone with twelve per cent less.
-  const rising = list =>
-    list.filter(([d]) => d > -5 && d < 10).some(([, v], i, all) => i && v < all[i - 1][1]);
-  assert.ok(rising(ground(1)) && !rising(ground(0.885)));
-});
-test('l’uscita dal ghiaccio', () => {
-  assert.equal(rounded(NEEDED, 1), 7.6);
-  near(2 ** NEEDED, 190, 5);
-  near(AFTER, 32, 1);
-  assert.ok(MELTING[0] < -20 && MELTING[0] > -22);
-  says('sette raddoppi e mezzo, cioè circa centonovanta volte');
-});
-test('il termostato che non trova riposo', () => {
-  const crossings = list => list.filter(([, d], i) => i && d > -8 !== list[i - 1][1] > -8).length;
-  const [calm, restless] = LEVELS.map(volcanoes => crossings(rounds(volcanoes)));
-  assert.equal(calm, 0);
-  assert.ok(restless >= 4);
-  const degrees = frames('ghiacci').map(({ values }) => values.get('T'));
-  assert.ok(Math.min(...degrees) < -40 && Math.max(...degrees) > 15);
-  near(shown('ghiacci', { V: 1 })[0], 15, 0.5);
-});
-test('il ritmo e il disordine', () => {
-  assert.deepEqual(
-    CASES.map(([signal, noise]) => jumps(course(signal, noise)) >= 8),
-    [false, false, true],
-  );
-  const states = (params = {}) => frames('coro', params).map(({ values }) => values.get('x'));
-  assert.ok(Math.min(...states()) < -0.9 && Math.min(...states({ d: 0 })) > 0.5);
-  assert.ok(Math.min(...states({ s: 0 })) > 0);
-  // The agreement with a wholly random disorder: thirty periods for each intensity, the figure rests on four hundred.
-  const random = generator(3);
-  const normal = () => Math.sqrt(-2 * Math.log(1 - random.share())) * Math.cos(2 * Math.PI * random.share());
-  for (const [noise, share] of FOLLOWED.filter(([v]) => [0.2, 0.6, 1].includes(v))) {
-    let [x, sum] = [1, 0];
-    const [by, steps] = [0.02, 150000];
-    for (let i = 0; i < steps; i++) {
-      const push = Math.cos((2 * Math.PI * i * by) / 100);
-      x += by * (x - x ** 3 + 0.25 * push) + noise * Math.sqrt(by) * normal();
-      sum += Math.sign(x) * Math.sign(push);
-    }
-    near(sum / steps, share, 0.15, `disordine ${noise}`);
-  }
-});
-test('il rallentamento prima del salto', () => {
-  assert.equal(rounded(memory(1), 1), 3.3);
-  near(memory(0.9), 8, 0.3);
-  assert.ok(memory(FOLDS.warm[1] + 0.0002) > 25);
-  const [now, close] = [{}, { L: 0.892 }].map(params => Math.abs(shown('ritorno', params)[0]));
-  assert.ok(now < 0.02 && close > 1);
-  near(balances({ light: 0.9 }).at(-1).degrees, 14.6 - 10, 0.5);
-  assert.ok(slowness(14.6, 1) > 0);
+  const [few, many] = [0.02, 0.2].map(d => shown('mare', { d }));
+  assert.ok(Math.abs(few[0] - many[0]) < 0.6);
+  near(many[1] / few[1], 10, 0.5);
+  near(settle(0.2).ratio, NEEDED * (1 - COST), 0.1);
+  near(shown('mare', { c: 0.4 })[0], 9.6, 0.2);
 });
 test('gli esercizi a mano', () => {
-  const kelvins = light => (((1361 / 4) * light * 0.7) / (0.61 * 5.67e-8)) ** 0.25;
-  assert.deepEqual([rounded(kelvins(1)), rounded(kelvins(0.89), 1)], [288, 279.8]);
-  near(balances({ light: 0.89 })[0].degrees, -46, 0.7);
-  for (const [years, values] of [
-    [3.32, [1.48, 1.1, 0.81]],
-    [8.58, [1.78, 1.58, 1.41]],
-  ])
-    values.forEach((value, i) => near(2 * Math.exp(-(i + 1) / years), value, 0.01));
-  assert.deepEqual(
-    [0.74, 0.89].map(ratio => rounded(-1 / Math.log(ratio), 1)),
-    [3.3, 8.6],
-  );
+  assert.equal(rounded(settled({ volcanoes: 0.5 }), 1), 10.1);
+  assert.equal(rounded(settled({ star: 10 }), 1), 19.9);
+  near(Math.exp((-LEFT * 10) / PER_FOLD), 0.5, 0.001);
 });

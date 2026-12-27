@@ -1,5 +1,5 @@
 // What the simulations of the office give, on hundreds of repetitions that would keep a page waiting. The tests repeat
-// them and compare (tests/unit/chapter-06.test.mjs). When nothing else is said the office has 100 detectors with r = 8,
+// them and compare (tests/unit/chapter-07.test.mjs). When nothing else is said the office has 100 detectors with r = 8,
 // 4 days of trial and 14 on duty; the island has 60 cards, each one in half a copy a day; a stranger comes in 5 copies.
 
 /** Days of trial, share on trial, false alarms in a day. */

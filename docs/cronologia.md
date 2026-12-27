@@ -1,5 +1,15 @@
 # Cronologia
 
+## 0.16.0
+
+27 dicembre 2026. Il gioco della vita e le lampade di Kauffman.
+
+- Capitolo 4, «Il gioco della vita»: il gioco di Conway e la regola di Bays sulle colonne di basalto di Themis, le forme che camminano, la quota che ritorna dopo ogni colpo, il cannone di Gosper, la macchina di von Neumann che costruisce sé stessa. Undici figure e la copertina, tre banchi di prova, quattro esercizi. I capitoli successivi avanzano di un numero, e il libro ne ha quindici.
+- Nell’officina le funzioni `life`, `hexlife`, `alive`, `quiet` e `same`, con la vista «Reticolo».
+- Laboratorio «Il gioco della vita»: un selciato isometrico di esagoni o di quadrati da disegnare con il mouse, con il dito o con la tastiera; la regola che si cambia, le figure da posare, il censimento di chi rimane.
+- Laboratorio «Le lampade di Kauffman»: una rete da accendere lampada per lampada, le regole da riscrivere, il registro, le figure, la mappa di tutti gli stati con i suoi bacini, la soglia misurata su molte reti.
+- I quattro laboratori sono riuniti in un menu dell’intestazione, e i capitoli vi rimandano nel punto in cui servono.
+
 ## 0.15.0
 
 27 dicembre 2026. Il libro cambia ambientazione, acquista un capitolo e si avvicina alla teoria di Gaia.

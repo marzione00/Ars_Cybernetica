@@ -84,7 +84,7 @@ test('un testo senza misura si ferma con un messaggio', () => {
 });
 test('ogni funzione ha un esempio che si può eseguire', () => {
   const needed =
-    'let S = strings(60, 16); let T = strings(9, 16); let X = strings(9, 16); let D = mature(50, S, 8); let x = 2; let y = 3; let G = grid(40); let E = outbreak(G, 1, 1, 1); let U = office(20, 8, 2, 5); let P = visits(traffic(S, 0.5), X, 1, 5); let W = serve(U, P, 20); let M = set("1100001111111111"); let A = species(1, 24, 8); let B = species(2, 24, 3); let R = race(A, B, 2, 30); let H = homeostat(4, 2, 1, 60); let L = lamps(30, 2, 0.5, 60); let Z = worlds(40, 20, 15, 0);';
+    'let S = strings(60, 16); let T = strings(9, 16); let X = strings(9, 16); let D = mature(50, S, 8); let x = 2; let y = 3; let G = grid(40); let E = outbreak(G, 1, 1, 1); let U = office(20, 8, 2, 5); let P = visits(traffic(S, 0.5), X, 1, 5); let W = serve(U, P, 20); let M = set("1100001111111111"); let A = species(1, 24, 8); let B = species(2, 24, 3); let R = race(A, B, 2, 30); let H = homeostat(4, 2, 1, 60); let L = lamps(30, 2, 0.5, 60); let Z = worlds(40, 20, 15, 0); let V = life(20, 0.4, 200, 0.02);';
   for (const [name, { example, does }] of Object.entries(FUNCTIONS)) {
     assert.ok(does.length > 3 && example.startsWith(name + '('), name);
     const text = example.replace(', 27)', ', 9)');

@@ -1,155 +1,184 @@
-// The numbers quoted in chapter 7, «La difesa che ferisce».
+// The numbers quoted in chapter 7, «Un’immunità costruita», and the measures that its figures draw.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { COURSES } from '../../site/assets/figures/excess/brake.mjs';
-import { MINUTES, reached } from '../../site/assets/figures/excess/minutes.mjs';
-import {
-  BEST,
-  CURE,
-  PREVENT,
-  SLOWEST,
-  alarms,
-  byDefect,
-  byWaiting,
-  cleaned,
-  height,
-  kindled,
-  levels,
-  longest,
-  spread,
-  stops,
-} from '../../site/assets/figures/excess/model.mjs';
-import { trust } from '../../site/assets/figures/excess/rarity.mjs';
-import { BALANCE } from '../../site/assets/figures/memory/measured.mjs';
-import { compile } from '../../site/assets/system/compile.mjs';
-import { run } from '../../site/assets/system/run.mjs';
+import { atLeast, steady } from '../../site/assets/figures/memory/balance.mjs';
+import { ATTACKS } from '../../site/assets/figures/memory/incidents.mjs';
+import { othersReplaced, story } from '../../site/assets/figures/memory/lives.mjs';
+import { BALANCE, HABIT, NEVER, RECALL, TRIALS } from '../../site/assets/figures/memory/measured.mjs';
+import { passes } from '../../site/assets/figures/memory/patience.mjs';
+import { generator } from '../../site/assets/system/random.mjs';
+import { holes, randomStrings, recognisable } from '../../site/assets/system/strings.mjs';
+import { measure } from '../support/office.mjs';
 import { quoted, rounded } from '../support/quoted.mjs';
 
-const { frames, shown, means, says } = quoted('07-autoimmunita.md');
+const { shown, means, says } = quoted('07-artificiale.md');
+const mean = (name, params, times = 120) => means(name, params, times).map(one => one.mean);
 const near = (a, b, error, text = '') =>
   assert.ok(Math.abs(a - b) <= error, `${text} ${a} ≠ ${b} ± ${error}`);
-const at = (list, t) => list.find(one => one.t >= t - 1e-9);
+const P = 5 / 256;
 
-test('il costo dell’errore e quello della scheda ostile', () => {
-  const [stopped, lost] = shown('innesco');
-  assert.deepEqual([rounded(stopped), rounded(lost)], [52, 528]);
-  // Chapter 5: thirteen machines on average with the alarm, each one found within four days on average.
-  const { means: before } = quoted('05-contagio.md');
-  const struck = before('allarme')[0].mean * 400;
-  assert.equal(rounded(struck), 13);
-  assert.equal(rounded(struck) * 4, 52);
-  const [mistakes, share] = BALANCE.mindful[2];
-  const found = 0.3 * share;
-  const p = found / (found + mistakes);
-  assert.deepEqual([rounded(found, 3), mistakes, rounded(p, 2)], [0.213, 0.37, 0.37]);
-  assert.equal(rounded((1 - p) / p, 1), 1.7);
-  says('perdite', '528', '0{,}213 / 0{,}583');
+test('i giorni di prova', () => {
+  assert.equal(rounded(shown('ufficio')[1], 2), 0.71);
+  near(mean('ufficio')[1], 0.7, 0.03);
+  near(mean('ufficio', { T: 1 })[1], 5, 0.1);
+  near(mean('ufficio', { T: 10 })[1], 1 / 40, 0.006);
+  near(mean('ufficio')[0], 0.36, 0.01);
+  assert.ok(mean('ufficio', { T: 10 })[0] > 0.5);
+  const { mistakes, passed } = steady();
+  assert.deepEqual([rounded(mistakes, 2), rounded(passed, 2)], [0.69, 0.36]);
+  assert.deepEqual([rounded(60 * P, 2), rounded(60 * P * Math.exp(-2), 2)], [1.17, 0.16]);
+  assert.equal(rounded(4 / 18, 2), 0.22);
+  // 5.2 detectors a day, of which 13% give a false alarm.
+  assert.equal(rounded(5.2 * 0.133, 2), 0.69);
+  assert.ok(1 / passed < 3 && 1 / passed > 2.5);
+  says('0,71 falsi allarmi', 'il 36% del totale', '1{,}17', '0{,}16', 'è 0,69 falsi', 'media 0,70');
 });
-test('gli allarmi fondati di Axelsson', () => {
-  assert.deepEqual(
-    [1e-5, 1e-3].map(rate => rounded(trust(rate), 2)),
-    [0.67, 0.02],
-  );
-  assert.equal(rounded(trust(1e-5, 0.7), 2), 0.58);
+test('il ricambio', () => {
+  const [short, long] = [mean('ricambio'), mean('ricambio', { V: 400 })];
+  near(short[0], 0.61, 0.025);
+  near(short[1], 0.99, 0.01);
+  near(long[0], 0.74, 0.025);
+  near(long[1], 0.86, 0.02);
+  assert.equal(rounded(NEVER.replaced[0] ** 2, 3), 0.126);
+  assert.equal(rounded(Math.exp(-20 / 14), 2), 0.24);
+  says('dal 61 al 74%', 'dal 99 all’86%', 'il 35,5% delle schede', 'il 12,6%', 'il 23,8%');
 });
-test('la squadra: le due soglie e gli equilibri', () => {
-  assert.equal(PREVENT, 10);
-  near(CURE, 30.25, 1e-9);
-  assert.deepEqual(levels(20).map(Math.round), [52, 308]);
-  assert.deepEqual(levels(31), []);
-  for (const p of [12, 20, 30]) for (const x of levels(p)) near(spread(x), cleaned(x, p), 1e-9, String(p));
-  assert.equal(rounded(shown('risposta')[0]), 308);
-  assert.ok(shown('risposta', { n: 50 })[0] < 0.5);
-  assert.ok(shown('risposta', { p: 9, n: 1 })[0] > 300 && shown('risposta', { p: 11, n: 1 })[0] < 0.5);
-  assert.equal(rounded(levels(30)[1]), 200);
-  // The landscape goes down as the state moves: its slope is the rate with the sign changed.
-  for (const x of [20, 100, 250, 380])
-    near((height(x + 0.01, 25) - height(x - 0.01, 25)) / 0.02, cleaned(x, 25) - spread(x), 1e-4);
-  says('$p > 30{,}25$', 'sale a 308', 'si trova a 52');
-});
-test('la strada del ritorno', () => {
-  const list = frames('andata').map(({ t, values }) => ({ t, p: values.get('p'), x: values.get('x') }));
-  const there = at(list, 200);
-  const back = at(list, 600);
-  near(there.p, 20, 0.01);
-  near(back.p, 20, 0.01);
-  assert.equal(rounded(there.x), 313);
-  assert.ok(back.x < 1);
-  const down = list.findIndex(({ x }) => x < 20);
-  const up = list.findIndex(({ x }, i) => i > down && x > 200);
-  assert.deepEqual([rounded(list[down].p), rounded(list[up].p)], [37, 6]);
-  says('313 all’andata', 'avviene a trentasette');
-});
-test('gli allarmi che si alimentano da soli', () => {
-  assert.deepEqual(
-    kindled(1).map(v => rounded(v, 1)),
-    [7.6, 52.4],
-  );
-  for (const y of kindled(1)) near(alarms(y), y, 1e-9);
-  assert.equal(rounded(SLOWEST * 24), 16);
-  assert.deepEqual(kindled(SLOWEST - 0.01), []);
-  assert.ok(shown('innesco', { h: 7 })[0] < 1 && shown('innesco', { h: 8 })[0] > 20);
-  assert.ok(at(stops({ first: 24 }), 7).y > 51);
-  assert.ok(at(stops({ first: 52.4, T: 0.5 }), 5).y < 1);
-  near(longest(3), 4.4, 0.1);
-  assert.ok(longest(20) * 24 < 10 && longest(20) * 24 > 9);
-  // Below the maximum of y − a y² / (1 + y²) a constant push never kindles the alarms.
-  let most = 0;
-  for (let y = 0; y < 20; y += 0.001) most = Math.max(most, y - alarms(y));
-  assert.equal(rounded(most, 1), 1.7);
-  assert.equal(longest(1.7), Infinity);
-  says('si trova a 7,6', 'meno di sedici ore', 'Al di sotto di 1,7');
-});
-test('il freno', () => {
-  const last = params => shown('freno', params)[0];
-  assert.deepEqual(
-    [last({ g: 0 }), last({ g: 0.02 }), last({ g: 0, s: 40 }), last({ s: 40 })].map(v => rounded(v)),
-    [52, 24, 98, 35],
-  );
-  const list = frames('freno').map(({ t, values }) => ({ t, y: values.get('y') }));
-  const top = list.reduce((a, b) => (b.y > a.y ? b : a));
-  assert.ok(top.t > 1 && top.t < 2 && Math.floor(top.y) === 33, `${top.t} ${top.y}`);
-  assert.ok(at(list, 14).y < 1);
-  let [strength, place] = [0, 0];
-  for (let y = 1; y < 100; y += 0.01) {
-    const value = 60 / (400 + y ** 2) - 1 / y;
-    if (value > strength) [strength, place] = [value, y];
+test('le lacune dei quattro uffici', () => {
+  const counts = [];
+  for (let seed = 1; seed <= 30; seed++) {
+    const random = generator(seed);
+    const own = randomStrings(60, 16, random);
+    // The order in which each office reads the places; the first one reads them as they are.
+    const orders = Array.from({ length: 4 }, (_, office) => {
+      const order = [...Array(16).keys()];
+      for (let i = office ? 15 : 0; i > 0; i--) {
+        const j = random.below(i + 1);
+        [order[i], order[j]] = [order[j], order[i]];
+      }
+      return item => order.reduce((value, from, to) => value | (((item >>> from) & 1) << to), 0) >>> 0;
+    });
+    const seen = orders.map(read => recognisable(own.map(read), 16, 8));
+    const first = holes(own, 16, 8);
+    counts.push([first.length, first.filter(item => seen.every((can, k) => !can(orders[k](item)))).length]);
   }
-  assert.deepEqual([rounded(strength, 3), rounded(place, 1)], [0.029, 14.7]);
-  // The figure uses a simpler method of calculation: it must tell the same story.
-  assert.deepEqual(
-    COURSES.map(({ list: course }) => rounded(course.at(-1).y)),
-    [52, 24, 0],
+  assert.deepEqual(counts[0], [258, 2]);
+  assert.equal(rounded(counts.reduce((sum, [one]) => sum + one, 0) / 30), 253);
+  assert.equal(
+    counts.reduce((sum, [, all]) => sum + all, 0),
+    16,
   );
-  says('salgono a 33', 'si trova a 0,029', '98 macchine');
+  says('258 lacune', 'in media 253', 'in tutto sedici');
 });
-test('la distribuzione a gruppi', () => {
-  assert.equal(MINUTES, 5 * 60 + 27 - (4 * 60 + 9));
-  assert.deepEqual(
-    [1, 6, 24, 168].map(hours => rounded(100 * reached(hours), 1)),
-    [100, 21.7, 5.4, 0.8],
-  );
-  near(BEST, 5, 1e-9);
-  const total = W => shown('scaglioni', { W })[2];
-  assert.deepEqual(
-    [1, 5, 20].map(W => rounded(total(W), 1)),
-    [2.1, 0.8, 1.7],
-  );
-  for (const W of [1, 5, 20]) near(total(W), byDefect(W) + byWaiting(W), 1e-9);
-  assert.equal(rounded(total(10) / total(5), 2), 1.25);
-  assert.equal(rounded(total(2.5) / total(5), 2), 1.25);
-  assert.equal(rounded(Math.sqrt((2 * 0.02 * 0.25) / 0.04), 1), 0.5);
-  says('2,1 macchine', 'è di 1,7', 'con 0,8 macchine', 'di un quarto soltanto');
+test('la soglia', () => {
+  const [one, three, six] = [1, 3, 6].map(k => mean('soglia', { k }, 200));
+  near(one[0], 0.69, 0.03);
+  near(three[0], 0.14, 0.015);
+  assert.ok(six[0] < 0.005);
+  near(one[1], 0.67, 0.02);
+  near(three[1], 0.63, 0.02);
+  near(six[1], 0.29, 0.02);
+  near(mean('soglia', { m: 2 })[1], 0.22, 0.02);
+  assert.ok(mean('soglia', { m: 1 })[1] < 0.04);
+  assert.equal(rounded(passes.own(1), 2), 0.39);
+  near(14 * atLeast(1, 0.5), 5.5, 0.05);
+  says('da 0,69 a 0,14', 'dal 67 al 63%', 'al 29%', 'nel 22% dei casi', 'il 39% dei giorni');
 });
-test('gli esercizi a mano', () => {
-  const roots = [-1, 1].map(sign => (30 * (0.9 + sign * Math.sqrt(0.41))) / 0.2);
-  assert.deepEqual(roots.map(Math.round), [39, 231]);
-  assert.equal(rounded(3.025 * 6, 1), 18.2);
-  const last = first => {
-    const text = `state y = ${first}; y' = 48 * y^2 / (144 + y^2) - y; run 60; show y;`;
-    return run(compile(text)).shown[0].value;
-  };
-  assert.ok(last(3) < 0.1);
-  assert.equal(rounded(last(4), 1), 44.8);
-  assert.equal(means('risposta')[0].least, means('risposta')[0].most);
+test('la memoria, e l’isola che cambia', () => {
+  const at = params => mean('memoria', params, 200);
+  const [none, ten, twenty, fifty] = [0, 10, 20, 50].map(m => at({ m }));
+  near(none[0], 0.6, 0.02);
+  near(twenty[0], 0.91, 0.02);
+  assert.ok(ten[0] - none[0] > 3 * (twenty[0] - ten[0]));
+  near(none[1], 0.63, 0.025);
+  near(twenty[1], 0.7, 0.025);
+  near(fifty[2], 0.17, 0.01);
+  assert.ok(Math.abs(fifty[0] - twenty[0]) < 0.01);
+  const [slow, fast] = [0.01, 0.05].map(c => at({ c }));
+  near(slow[0], 0.75, 0.025);
+  near(fast[0], 0.62, 0.025);
+  assert.deepEqual([rounded(100 * slow[2]), rounded(100 * fast[2])], [7, 2]);
+  const lasts = c => 1 / (c * 60 * P);
+  assert.deepEqual([rounded(lasts(0.01)), rounded(lasts(0.05))], [85, 17]);
+  assert.equal(rounded(1 / (0.005 * 120 * P)), 85);
+  says('il 60% dei ritorni', 'il 91%', 'dal 63 al 70%', 'dal 91 al 75%', 'sono il 62%');
+});
+test('la figura delle vite racconta ciò che è accaduto', () => {
+  const told = story();
+  assert.ok(told.first.found && told.back.remembered);
+  const { serving, replaced } = othersReplaced(told);
+  assert.equal(serving, replaced);
+});
+test('i dati pubblicati su LISYS', () => {
+  assert.deepEqual(
+    ATTACKS.map(([packets]) => packets),
+    [12, 27, 56, 284, 576],
+  );
+  assert.equal(ATTACKS[0][1], 1);
+  assert.equal(rounded(643775165 / 1e6), 644);
+  // Seventy-two seconds for each detector.
+  near((643775165 * 70) / (365.25 * 24 * 3600), 1429, 2);
+});
+test('le misure disegnate dalle figure sono quelle che si ottengono ripetendole', () => {
+  const brief = { runs: 80 };
+  for (const [trial, share, mistakes] of TRIALS) {
+    const seen = measure({ trial }, {}, brief);
+    near(seen.trial, share, 0.01, `prova ${trial}`);
+    near(seen.mistakes, mistakes, 0.04 * mistakes + 0.02, `prova ${trial}`);
+  }
+  for (const [name, life] of [
+    ['replaced', 14],
+    ['same', 1e6],
+  ]) {
+    const { never } = measure(
+      { life },
+      { visits: [{ count: 20, rate: 1, copies: 5 }] },
+      { days: 320, runs: 300, skip: 20 },
+    );
+    NEVER[name].forEach((share, i) => near(never[i], share, 0.02, `${name} ${i}`));
+  }
+  for (const [days, ...shares] of HABIT)
+    [0, 20].forEach((places, i) => {
+      const visits = [{ count: 10, rate: 10 / days, copies: 5 }];
+      const { found } = measure({ places }, { visits }, { runs: days > 10 ? 160 : 60 });
+      near(found[0], shares[i], 0.035, `ogni ${days} giorni, ${places} posti`);
+    });
+  const visits = [
+    { count: 10, rate: 0.2, copies: 5 },
+    { count: 5000, rate: 0.1, copies: 5 },
+  ];
+  for (const [renewal, ...shares] of RECALL)
+    [0, 20].forEach((places, i) => {
+      const { found } = measure({ threshold: 3, places }, { renewal, visits }, { runs: 120 });
+      near(found[0], shares[i], 0.035, `ricambio ${renewal}, ${places} posti`);
+    });
+  for (const [name, places] of [
+    ['forgetful', 0],
+    ['mindful', 20],
+  ])
+    BALANCE[name].forEach(([mistakes, share], i) => {
+      const seen = measure({ threshold: i + 1, places }, { renewal: 0.01, visits }, { runs: 100 });
+      near(seen.mistakes, mistakes, 0.05 * mistakes + 0.015, `${name} ${i + 1}`);
+      near((2 * seen.found[0] + seen.found[1]) / 3, share, 0.035, `${name} ${i + 1}`);
+    });
+});
+test('la durata di un ricordo si ricava anche dai falsi allarmi', () => {
+  const visits = [
+    { count: 10, rate: 0.2, copies: 5 },
+    { count: 5000, rate: 0.1, copies: 5 },
+  ];
+  const [without, withMemory] = [0, 20].map(places =>
+    measure({ threshold: 3, places }, { renewal: 0.01, visits }, { runs: 200 }),
+  );
+  near(100 * withMemory.kept, 7.3, 0.4);
+  near(without.mistakes, 0.29, 0.015);
+  near(withMemory.mistakes, 0.37, 0.015);
+  says('in media 7,3', 'da 0,29 a 0,37');
+});
+test('i due esercizi a mano', () => {
+  assert.deepEqual([rounded(20 / 34, 2), rounded(4 / 18, 2), rounded(70 / 20, 1)], [0.59, 0.22, 3.5]);
+  const lasts = 1 / (0.005 * 120 * P);
+  assert.deepEqual(
+    [30, 300].map(days => rounded(lasts / (lasts + days), 2)),
+    [0.74, 0.22],
+  );
 });

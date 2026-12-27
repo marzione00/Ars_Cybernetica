@@ -17,6 +17,7 @@ const FIGURES = {
   isola_12: () => import('./section/island.mjs'),
   isola_13: () => import('./section/island.mjs'),
   isola_14: () => import('./section/island.mjs'),
+  isola_15: () => import('./section/island.mjs'),
   // Correcting after the error
   macchina: () => import('./feedback/engine.mjs'),
   sfere: () => import('./feedback/balls.mjs'),
@@ -109,6 +110,19 @@ const FIGURES = {
   arresto: () => import('./chase/halt.mjs'),
   altezza: () => import('./chase/heights.mjs'),
   mosse: () => import('./chase/moves.mjs'),
+  // The game of life
+  selciato: () => import('./life/basalt.mjs'),
+  conto: () => import('./life/counts.mjs'),
+  fauna: () => import('./life/fauna.mjs'),
+  cannone: () => import('./life/gun.mjs'),
+  ceneri: () => import('./life/ash.mjs'),
+  incontri: () => import('./life/chance.mjs'),
+  colpo: () => import('./life/blow.mjs'),
+  ferita: () => import('./life/wound.mjs'),
+  porta: () => import('./life/gate.mjs'),
+  descrizione: () => import('./life/copy.mjs'),
+  esagoni: () => import('./life/hexes.mjs'),
+  fermo: () => import('./life/still.mjs'),
   // Life in common
   cellula: () => import('./symbiosis/cell.mjs'),
   albero: () => import('./symbiosis/tree.mjs'),

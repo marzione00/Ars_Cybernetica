@@ -1,4 +1,4 @@
-// The service of an office repeated with many seeds: the measures that the figures of chapter 6 draw.
+// The service of an office repeated with many seeds: the measures that the figures of chapter 7 draw.
 import { MEMORY, TRIAL, inState, service } from '../../site/assets/system/office.mjs';
 import { generator } from '../../site/assets/system/random.mjs';
 import { randomStrings } from '../../site/assets/system/strings.mjs';

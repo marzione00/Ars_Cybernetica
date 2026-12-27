@@ -8,6 +8,7 @@ On the left are the examples, the exercises and this guide, in the middle the pr
 - **Race**: the fitness of every species, generation by generation. A brighter column marks a species that has changed lately, the dashed line the value of a random combination.
 - **Units**: the deviations of the units of a homeostat, with the limits and the moments at which one of them has changed its connections.
 - **Lamps**: a row for every stroke and a column for every lamp of a random network, with the lamps that differ if one of them is inverted.
+- **Board**: the places occupied in the game of life, on squares or on hexagons, and below them their share generation by generation. The dashed line marks the moment when some of the places are inverted.
 - **Planets**: the temperature of each planet with random feedbacks, until it is lost or to the end.
 - **Time**: the course of the states.
 - **Phases**: the rate as a function of the value, when there is a single state, with the stable and unstable equilibria. With two states, the trajectory and the field of directions.

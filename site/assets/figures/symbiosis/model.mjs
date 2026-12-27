@@ -1,4 +1,4 @@
-// The models of chapter 9: how hard a guest presses its host, how an infection becomes indispensable, and how far the
+// The models of chapter 10: how hard a guest presses its host, how an infection becomes indispensable, and how far the
 // refuse of one trade is the food of another.
 
 // ---- A guest that may be inherited or caught

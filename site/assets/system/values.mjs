@@ -142,6 +142,33 @@ export class Worlds {
     return this.courses.length;
   }
 }
-const KINDS = [Strings, Network, Outbreak, Office, Traffic, Watch, Species, Race, Search, Lamps, Worlds];
+/**
+ * The course of a board of the game of life: see life.mjs. frames holds the living places of each generation; half is the
+ * generation at which some have been inverted, or null; cycle after how many generations the figure repeats, from the
+ * generation «entered» on, or null.
+ */
+export class Garden {
+  static letter = 'y';
+  constructor({ lattice, n, frames, half, cycle, entered }) {
+    Object.assign(this, { lattice, n, frames, half, cycle, entered });
+  }
+  get amount() {
+    return this.frames.at(-1).length;
+  }
+}
+const KINDS = [
+  Strings,
+  Network,
+  Outbreak,
+  Office,
+  Traffic,
+  Watch,
+  Species,
+  Race,
+  Search,
+  Lamps,
+  Worlds,
+  Garden,
+];
 /** The letter of a value; that of a number is n. */
 export const letterOf = value => KINDS.find(kind => value instanceof kind)?.letter ?? 'n';

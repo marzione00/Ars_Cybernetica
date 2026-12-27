@@ -14,10 +14,10 @@ Nel testo riconosciuto del volume i nomi «Gaia» e «Lovelock» non compaiono. 
 
 | Parte | Moduli |
 |---|---|
-| I. Regolazione | 1 Retroazione; 2 Omeostato e varietà necessaria; **3 Ordine spontaneo (nuovo)** |
-| II. Immunità | 4 Proprio ed estraneo; 5 Virus e contagio; 6 Immunità artificiale; 7 Autoimmunità; 8 Coevoluzione |
-| III. Gaia | 9 Definizioni; 10 Daisyworld; 11 Cicli terrestri; 12 Instabilità |
-| IV. Verdetto | 13 Regolatori a confronto |
+| I. Regolazione | 1 Retroazione; 2 Omeostato e varietà necessaria; **3 Ordine spontaneo**; 4 Gioco della vita |
+| II. Immunità | 5 Proprio ed estraneo; 6 Virus e contagio; 7 Immunità artificiale; 8 Autoimmunità; 9 Coevoluzione |
+| III. Gaia | 10 Simbiosi e ipercicli; 11 Definizioni; 12 Daisyworld; 13 Cicli terrestri; 14 Instabilità |
+| IV. Confronto | 15 Regolatori a confronto |
 
 ## 3. Mappa per capitolo
 
@@ -26,15 +26,15 @@ Priorità: **A** fonte portante, **B** sostegno a una lezione, **C** approfondim
 | Cap. | Pagine | Contenuto | Moduli | Priorità |
 |---|---|---|---|---|
 | 1 | 3-26 | Sintesi neodarwiniana e suoi limiti; programma genetico come rete parallela (p. 12) | 3 | C |
-| 2 | 33-67 | Paesaggi di fitness, modello NK | 6, 8 | A |
-| 3 | 69-120 | Flusso di popolazioni sui paesaggi, soglia d'errore, ricombinazione | 5, 8 | B |
-| 4 | 121-172 | Maturazione della risposta immunitaria, spazio delle forme, repertorio anticorpale | 4, 6 | A |
+| 2 | 33-67 | Paesaggi di fitness, modello NK | 7, 9 | A |
+| 3 | 69-120 | Flusso di popolazioni sui paesaggi, soglia d'errore, ricombinazione | 6, 9 | B |
+| 4 | 121-172 | Maturazione della risposta immunitaria, spazio delle forme, repertorio anticorpale | 5, 7 | A |
 | 5 | 173-235 | Attrattori, reti booleane, Ashby, margine del caos | 2, 3 | A |
-| 6 | 237-281 | Coevoluzione, Regina Rossa, valanghe di estinzioni, Tierra | 8, 13, 14 | A |
-| 7 | 287-341 | Origine della vita, insiemi autocatalitici | 3, 9 | B |
-| 8 | 343-356 | Metabolismo connesso come percolazione | 12 | C |
-| 9 | 357-367 | Ipercicli e codice | 9 | B |
-| 10 | 369-404 | Stringhe che agiscono su stringhe, grammatiche casuali, decidibilità | 5, 8 | B |
+| 6 | 237-281 | Coevoluzione, Regina Rossa, valanghe di estinzioni, Tierra | 9, 14, 15 | A |
+| 7 | 287-341 | Origine della vita, insiemi autocatalitici | 3, 10 | B |
+| 8 | 343-356 | Metabolismo connesso come percolazione | 13 | C |
+| 9 | 357-367 | Ipercicli e codice | 10 | B |
+| 10 | 369-404 | Stringhe che agiscono su stringhe, grammatiche casuali, decidibilità | 6, 9 | B |
 | 11 | 411-440 | Architettura delle reti geniche | 3 | C |
 | 12 | 441-522 | Tipi cellulari come attrattori, stabilità omeostatica | 3 | B |
 | 13 | 523-535 | Selezione dei tipi cellulari | nessuno | C |
@@ -47,16 +47,16 @@ Priorità: **A** fonte portante, **B** sostegno a una lezione, **C** approfondim
 | 209-211 | L'omeostato di Ashby è letto come cammino adattativo nello spazio dei parametri; i «muri di costanza» di Ashby anticipano le componenti congelate | Cerniera fra i moduli 2 e 3 |
 | 193, tab. 5.1 | Stabilità omeostatica alta per K = 2, bassa per connettività elevate | Figura principale del modulo 3 |
 | 298 | L'omeostasi come proprietà attesa dei sistemi in cui ogni variabile dipende da poche altre | Tesi del modulo 3, da riprendere nel 14 |
-| 123-142 | Selezione clonale e ipermutazione descritte con il modello NK; limiti dichiarati alle pp. 141-142 | Modulo 6 |
-| 146 | Spazio delle forme di Perelson e Oster: quanti anticorpi occorrono per coprirlo | Moduli 4 e 6; coincide con il par. 5.5 di *Bio-Inspired AI* |
-| 171-172 | Repertorio umano dell'ordine di 10^8 anticorpi | Modulo 4 |
-| 95-100 | Soglia d'errore: oltre un certo tasso di mutazione la selezione perde l'informazione; i virus a RNA vivono in prossimità della soglia | Modulo 5 |
-| 334-335 | Rete idiotipica di Jerne, con anelli di retroazione positiva e memoria | Modulo 6 |
-| 464-465 | Necessità di una teoria statistica delle reti immunitarie | Modulo 6 |
-| 242 | Regina Rossa e strategie evolutivamente stabili | Modulo 8 |
-| 255-262 | Ecosistemi che coevolvono verso il margine del caos | Moduli 8 e 12 |
+| 123-142 | Selezione clonale e ipermutazione descritte con il modello NK; limiti dichiarati alle pp. 141-142 | Modulo 7 |
+| 146 | Spazio delle forme di Perelson e Oster: quanti anticorpi occorrono per coprirlo | Moduli 5 e 7; coincide con il par. 5.5 di *Bio-Inspired AI* |
+| 171-172 | Repertorio umano dell'ordine di 10^8 anticorpi | Modulo 5 |
+| 95-100 | Soglia d'errore: oltre un certo tasso di mutazione la selezione perde l'informazione; i virus a RNA vivono in prossimità della soglia | Modulo 6 |
+| 334-335 | Rete idiotipica di Jerne, con anelli di retroazione positiva e memoria | Modulo 7 |
+| 464-465 | Necessità di una teoria statistica delle reti immunitarie | Modulo 7 |
+| 242 | Regina Rossa e strategie evolutivamente stabili | Modulo 9 |
+| 255-262 | Ecosistemi che coevolvono verso il margine del caos | Moduli 9 e 14 |
 | 274-276 | Tierra di Tom Ray: programmi autoreplicanti che competono, cooperano e si sottraggono risorse nella memoria di un calcolatore | Cerniera fra biologia e informatica, moduli 5 e 8 |
-| 374, 382 | Problemi indecidibili nelle grammatiche; potenza di una macchina di Turing universale | Modulo 5, accanto a Cohen |
+| 374, 382 | Problemi indecidibili nelle grammatiche; potenza di una macchina di Turing universale | Modulo 6, accanto a Cohen |
 
 ## 5. Il filo immunitario e informatico
 
@@ -102,10 +102,10 @@ Condizione da verificare (p. 279): la coevoluzione riesce quando l'accoppiamento
 | Figura | Modulo | Che cosa mostra |
 |---|---|---|
 | Rete booleana con componente congelata | 3 | Il danno si arresta per K = 2 e si propaga per K maggiore |
-| Paesaggio NK con anticorpo in salita | 6 | La mutazione somatica raggiunge un ottimo locale e vi si ferma |
-| Paesaggi accoppiati | 8 | Ogni mossa dell'ospite deforma il rilievo del parassita |
-| Memoria di Tierra | 5, 8 | Programmi astratti che occupano, copiano e perdono spazio |
-| Valanghe di estinzioni | 13 | Frequenza degli eventi in funzione della loro ampiezza |
+| Paesaggio NK con anticorpo in salita | 7 | La mutazione somatica raggiunge un ottimo locale e vi si ferma |
+| Paesaggi accoppiati | 9 | Ogni mossa dell'ospite deforma il rilievo del parassita |
+| Memoria di Tierra | 6, 9 | Programmi astratti che occupano, copiano e perdono spazio |
+| Valanghe di estinzioni | 14 | Frequenza degli eventi in funzione della loro ampiezza |
 
 Le figure vanno calcolate dai modelli. La mappa non prevede la riproduzione di illustrazioni del volume, che è protetto da diritti riservati.
 
@@ -125,3 +125,5 @@ Kauffman stesso qualifica il margine del caos come ipotesi di lavoro (p. 235).
 - Il PDF comprende 731 pagine, con testo riconosciuto di circa 360.000 parole.
 - Sono stati letti la prefazione, l'introduzione tematica, l'indice, i passi della sezione 4 e parte dei sommari di capitolo. Gli altri contenuti sono ricavati dall'indice e dall'introduzione.
 - Le sottolineature a mano presenti nella copia hanno alterato il riconoscimento di alcune parole, formule e tabelle. Ogni formula va confrontata con l'immagine della pagina prima di entrare in una lezione.
+
+Il laboratorio «Le lampade di Kauffman» riprende il capitolo 5 (cicli, bacini, regione immobile, soglia) e il capitolo 12 (i tipi di cellula come cicli). Nel volume la lampadina è l’esempio con cui si introducono le reti booleane; la mappa degli stati corrisponde alle sue figure dei bacini di attrazione.

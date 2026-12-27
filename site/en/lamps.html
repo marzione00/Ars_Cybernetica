@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-Fm2V4j4jUsybyxoNfHdvU9LlXbVw5XPmCojQ/+FPE00='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="author" content="Marzio De Corato">
+  <meta name="theme-color" content="#090b0a">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="Kauffman’s random Boolean networks as a wood of lamps: errors, cycles, basins of attraction, the threshold of disorder.">
+  <title>Kauffman’s lamps · Ars Cybernetica</title>
+  <link rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+  <link rel="alternate" hreflang="it" href="../lampade.html">
+  <link rel="alternate" hreflang="en" href="lamps.html">
+  <link rel="manifest" href="../en/manifest.webmanifest">
+  <link rel="icon" href="../assets/images/mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/images/icon-192.png">
+  <script src="../assets/common/guard.js" integrity="sha384-6QuerTVsMJKXvNb6e+3UdRvF0+sxmsR5MUZ0dir5NWIRSVXd/u8xlvcEl/WrARDh"></script>
+  <script src="../assets/common/theme.js" integrity="sha384-1nfH/WyuoRvaSjlDT1fGQgypmnRkNr7MwjqCb/nhmkMZWTzXLtPQAvfLN6Jr3dBW"></script>
+  <link rel="stylesheet" href="../assets/common/fonts.css" integrity="sha384-lpte+PTY+Nt5Yv5vy5i+mTWIO5snPvXskX5ytbNUFxwbEVGTUvB8DbX6SncJs/L4">
+  <link rel="stylesheet" href="../assets/common/theme.css" integrity="sha384-WtPhbcqUaU/lu89uhE/PQNi6rMFxSdFcBqvbrplWeyzgdQDRqdxQRuBzFaQZS0jw">
+  <link rel="stylesheet" href="../assets/common/signature.css" integrity="sha384-eVQW0a0PpURYClAVqfo2vnTJ4Rohkxx1jbZPCjYKDqIjv5nzrV06/ueYa268gQHT">
+  <link rel="stylesheet" href="../assets/home/home.css" integrity="sha384-7iUVALEo9a5ftD4iuBV2ZA41Jtchq7uoZ+KxQZ7iCZwttLx4Kcjwnj8WO8hdzoGs">
+  <link rel="stylesheet" href="../assets/figures/figures.css" integrity="sha384-jvs8g7qO9FYL69Y88WHIk7hRx+VTmkundWfgR+zEvyzEXzGc4K1GQPmQ/r1qhekD">
+  <link rel="stylesheet" href="../assets/machine/machine.css" integrity="sha384-I8GRU5ZPVbdmP46LJPYPUl8CiqTZMnEkOY14u4D6EUZ233eT0HI1jF/NEY1sTiwy">
+  <link rel="stylesheet" href="../assets/planet/planet.css" integrity="sha384-8RUwtyOo+spCfO1ClLDJW+eohfzpOT2UgQHa2th+n5rlhwORGDJZZ/iukEbjuXnH">
+  <link rel="stylesheet" href="../assets/game/game.css" integrity="sha384-SZoc/VmxNCTswSStfBtnKUD324+1tdpdzelvUxp9fwZ2kVDlg0JVdp2iUoFKCJhl">
+  <link rel="stylesheet" href="../assets/life/life.css" integrity="sha384-sFAc8n9OruetCTtpmBWSFkrh+YV4OqP4HJCEI7wkwGQ97vZghCOpJBw58UQEDNOJ">
+  <link rel="stylesheet" href="../assets/lamps/lamps.css" integrity="sha384-ZboHajwLp88jOKMycv95q2Dk+nF0uhhd3BT+bIQ07a3v6nDQ5Sno/1AMzb0+kAK+">
+  <script type="importmap">{
+ "integrity": {
+  "../assets/common/dom.mjs": "sha384-EHlUihYb+B6aZk+0CMTZADnruE1o5JePYC8DPUnZts3ALl7UMDFsNbGVwADWn6dN",
+  "../assets/common/header.mjs": "sha384-M5B+q0CA+VnYZwCwQQmg2gmgOIXsOVGFU0vIgxdBLY5LESn/cfVzeGw5/e7R/+3y",
+  "../assets/common/i18n.mjs": "sha384-1CnS5tm+8pnYnvJ1KKwysJeLKtbgHYMwupdlcUrN8LmSsivDR8A/nOGIDPTSSJDa",
+  "../assets/common/markdown.mjs": "sha384-r9SKDH3PH7HgZTS6B1Io3v+wQ8o5BcFkuK4TKFCv1a7pGIBrbHvIokzI97ox2y2d",
+  "../assets/common/math.mjs": "sha384-eGkZvrVlpVBo6PExTJjyX95ZPzBGubAgD0jlWkcBrHSIUMaU1RmiDGVizaI0A8Wh",
+  "../assets/common/numbers.mjs": "sha384-/64gzXKNTfJGLgbZ6CEYHxAvMZjLgGuzu4Z11F2auITzcyFXi+Xd6HkpHlADGbyL",
+  "../assets/common/offline.mjs": "sha384-2FSn7kQWOO2dgo/LyJ9A96BNdqjwO/uQ1C9Y5Gac1DOUHggVwalQHmQQZAzCya9M",
+  "../assets/common/theme-button.mjs": "sha384-0OsJ5kkPmP+0LMUSM84gF9ajMRTSDzi0h4R6TgMiy/txtZwVPSDWzM1cAVS1PngX",
+  "../assets/figures/contagion/plot.mjs": "sha384-Xy02Lj+kKQxYXv9gl8bnhxXx5fhp0muK3SCwp9u1DLNAT56lYmjZ/yLGOyUCjroj",
+  "../assets/figures/engine/scene.mjs": "sha384-WvnNqUmH0fJf0ZNZKT0TO69kSJhifhxuz7qXc9ppgzpaELUqPAo99WkuaBcGoRck",
+  "../assets/figures/engine/sheet.mjs": "sha384-TRGzusE+mquMzGdSD/JDUBxjG5gZcx06GTevPDb6jUlfYGu2ezRHrqJ48pnOJp0L",
+  "../assets/figures/engine/space.mjs": "sha384-sh21tSEw51FjCV6GjdRiXxin+Q4kY9gs+ieDHH2Rpp7oyXhw0cY517IBaORyXq7G",
+  "../assets/lamps/basins.mjs": "sha384-a1I8Njj/iwiFlWfPlzVopH0TuY6FFCoVzZHshVe0Ahj4CgeKR/12DLHvul8SrxGA",
+  "../assets/lamps/crowd.mjs": "sha384-D6GSwjiLwwep1h4WMvY9qHQCckylNlFUIbW8am5Cz+eR7tfg1JoJE6SNIv6WoYo0",
+  "../assets/lamps/logbook.mjs": "sha384-dZbbqtzg5vsjjzKpDSN8Ti+juGjBlzefUoVVqKLeotMYyqAdQov2y/ZwF2ub0bSp",
+  "../assets/lamps/main.mjs": "sha384-6D1YRgcIohsOne8xqbF4KFzUqvkgJTWrGxvXQ7o4g01QfdlHlvqWn/cqQsxCiv0e",
+  "../assets/lamps/net.mjs": "sha384-ONthwSOuAf5FERkW7/AwOY0p/v3vXmfUoGoRevqsj1XGCCrpjypveNGfzcPaOCMo",
+  "../assets/lamps/rule.mjs": "sha384-iOWfcnMUj1ADOyxPJg9OFKR/LlFMNIym/BImsDGm0zXwb6bJWYGeOM48nS7Ze+/e",
+  "../assets/lamps/wood.mjs": "sha384-AYdHMLIu+8zwbj4oYRvLvETdnQl+KXthWZ+fhmGuolqwNNC4YjKIeFXlMj2OJTGe",
+  "../assets/machine/controls.mjs": "sha384-UNGHh3ibAEuHbPyA7n8lu8DtfV9tKjHTndXCeAtKbrnS56p6dQl3iOnUh8VpFoqL",
+  "../assets/system/lamps.mjs": "sha384-v3p0z5K1FvX/vJsxR6g08WyqYof75hNgwBja0/LoAquz7c8is2BbDNM+30Va96Kq",
+  "../assets/system/random.mjs": "sha384-YUrNUgVTTv1ZvGsFFX5LwoV9oWAwPVb1t/iL2MiH5OE0fqM6VhqgK1FMD76nvKKm",
+  "../assets/system/values.mjs": "sha384-U6IBM+5WsZAvVVAS5N366bBvh4NjoAl+ClRk7X0mPKV+iH2biUWg8QJyMbfNvzTT"
+ }
+}</script>
+  <script type="module" src="../assets/lamps/main.mjs" integrity="sha384-6D1YRgcIohsOne8xqbF4KFzUqvkgJTWrGxvXQ7o4g01QfdlHlvqWn/cqQsxCiv0e"></script>
+  <script defer src="../assets/common/background.js" data-parte="1" integrity="sha384-Aky4Rg0+b9MNiqi0mG3njRohRq60LjcNjrf4Y6u2PuuBOPB+MKWnOADa5b7dm5iX"></script>
+</head>
+<body>
+  <a class="skip" href="#testo">Skip to the text</a>
+  <header class="top">
+    <a class="brand" href="../en/">
+      <img src="../assets/images/mark.svg" width="32" height="32" alt="">
+      <span>Ars <strong>Cybernetica</strong></span>
+    </a>
+    <nav class="modules" aria-label="Pages">
+      <details class="chapters" id="chapters">
+        <summary>Chapters</summary>
+        <div>
+          <p>Regulation</p>
+          <ul>
+            <li><a href="../en/retroazione/"><span>1</span> Correcting after the error</a></li>
+            <li><a href="../en/omeostato/"><span>2</span> Searching without knowing</a></li>
+            <li><a href="../en/ordine/"><span>3</span> Order without selection</a></li>
+            <li><a href="../en/vita/"><span>4</span> The game of life</a></li>
+          </ul>
+          <p>Immunity</p>
+          <ul>
+            <li><a href="../en/proprio/"><span>5</span> Self and nonself</a></li>
+            <li><a href="../en/contagio/"><span>6</span> The threshold of contagion</a></li>
+            <li><a href="../en/artificiale/"><span>7</span> An immunity that is built</a></li>
+            <li><a href="../en/autoimmunita/"><span>8</span> The defence that wounds</a></li>
+            <li><a href="../en/coevoluzione/"><span>9</span> Running to stay in place</a></li>
+          </ul>
+          <p>Gaia</p>
+          <ul>
+            <li><a href="../en/simbiosi/"><span>10</span> Living together</a></li>
+            <li><a href="../en/gaia/"><span>11</span> The definitions of Gaia</a></li>
+            <li><a href="../en/daisyworld/"><span>12</span> The world of daisies</a></li>
+            <li><a href="../en/cicli/"><span>13</span> The cycles of the Earth</a></li>
+            <li><a href="../en/instabilita/"><span>14</span> The thresholds of climate</a></li>
+          </ul>
+          <p>Comparison</p>
+          <ul>
+            <li><a href="../en/regolatori/"><span>15</span> Regulators compared</a></li>
+          </ul>
+        </div>
+      </details>
+      <a href="../en/lab.html">Workshop</a>
+      <details class="chapters" id="labs">
+        <summary class="inside">Laboratories</summary>
+        <div>
+          <ul>
+            <li><a href="../en/game-of-life.html">The game of life</a></li>
+            <li><a href="../en/lamps.html" aria-current="page">Kauffman’s lamps</a></li>
+            <li><a href="../en/planet.html">Build a planet</a></li>
+            <li><a href="../en/game.html">Cohabitants</a></li>
+          </ul>
+        </div>
+      </details>
+      <a href="../en/credits.html">Credits</a>
+    </nav>
+    <a class="tongue" id="tongue" href="../lampade.html" hreflang="it" lang="it" title="Italiano">IT</a>
+    <button type="button" id="theme" class="quiet">Light theme</button>
+  </header>
+  <main class="play" id="testo">
+    <h1>Kauffman’s lamps</h1>
+    <p class="lead">Along the paths of Themis every apprentice looks after a lamp, and watches a few others. At every stroke of the bell all of them decide together whether to light or to put out their own, following a rule invented on the first evening. Touch a lamp to change its state, as a distracted apprentice would, and watch how far the error goes.</p>
+    <div id="lamps"><p>The animated part requires JavaScript.</p></div>
+    <h2>What one can look for</h2>
+    <p>When each watches two lamps almost everything comes to rest, and the remainder repeats a short pattern. The logbook shows the still region on the left, and on the right the few columns that go on changing. Move the slider to three, then to four. The pattern grows longer until it is lost, and a single error reaches half the island. <a href="../en/ordine/">Chapter 3</a> explains why the threshold lies exactly at two, and how it shifts when the apprentices prefer one of the two answers.</p>
+    <p>With nested rules an apprentice questions the lamps in order, and the first that is found in a certain state decides for all. The wood stays calm even when each watches six. The rules obtained from experiments on genes are for the most part of this kind.</p>
+    <h2>A map with its basins</h2>
+    <p>With up to ten lamps all the states can be followed, which are at most 1,024. The map shows that many different evenings lead to the same pattern, as the slopes of a valley lead to the same river. An error moves the network to another point. If the point belongs to the same basin the pattern returns, and an observer would say that the network has corrected itself. If it belongs to another the pattern changes for ever. In the basins Kauffman saw the cell types of an organism, which have the same genes and keep different ones lit. The number of patterns does not follow the law that he had proposed, and <a href="../en/ordine/">chapter 3</a> tells how this was found out.</p>
+    <p>No lamp knows the pattern, and none measures how far it has strayed from it. The return depends on the shape of the basins. It is an order received without selection and without design, and for this reason <a href="../en/regolatori/">chapter 15</a> distinguishes it from a regulation.</p>
+  </main>
+  <footer class="signature">
+    <div>
+      <p><strong>Marzio De Corato</strong> · Licence <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en">CC BY-NC-SA 4.0</a></p>
+      <nav aria-label="About the site">
+        <a href="../en/credits.html">Licence and credits</a>
+        <a href="https://github.com/marzione00/Ars_Cybernetica">Source code</a>
+      </nav>
+    </div>
+  </footer>
+  <noscript>
+    <p class="notice">The text can be read without JavaScript, which is needed for the animated figures, the benches and the workshop.</p>
+  </noscript>
+</body>
+</html>

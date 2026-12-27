@@ -1,0 +1,174 @@
+/* The laboratory of the game of life: the pavement, its commands, the rule, the forms. */
+.table-of-life {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 2fr);
+  gap: 18px 26px;
+  margin-top: 18px;
+}
+.pavement-frame {
+  padding: 10px;
+  border: 1px solid var(--line-2);
+  background: radial-gradient(ellipse at 50% 30%, var(--raised), var(--deep) 75%);
+}
+.pavement {
+  --empty: color-mix(in srgb, var(--field) 70%, var(--line));
+  --joint: var(--line);
+  --trace: var(--accent);
+  --young: #f7fbf5;
+  --grown: #8ef7bb;
+  --ripe: #45c888;
+  --old: #3d8fb8;
+  --ancient: #31589b;
+  display: block;
+  width: 100%;
+  cursor: crosshair;
+  touch-action: pan-y pinch-zoom;
+}
+:root[data-theme='chiaro'] .pavement {
+  --young: #fff3c9;
+  --grown: #8fd6a4;
+  --ripe: #3f9c66;
+  --old: #2f7fa8;
+  --ancient: #2b4a8c;
+}
+.pavement.drawing {
+  touch-action: none;
+}
+.pavement:focus-visible {
+  outline: 2px solid var(--second);
+  outline-offset: 4px;
+}
+.finger {
+  display: none;
+}
+@media (pointer: coarse) {
+  .finger {
+    display: inline-flex;
+  }
+}
+.numbers {
+  margin-top: 12px;
+  font-family: var(--mono);
+  color: var(--accent);
+}
+.said {
+  min-height: 3em;
+  margin-top: 4px;
+}
+.table-of-life .side {
+  display: grid;
+  align-content: start;
+  gap: 14px;
+  padding: 14px 18px;
+  border: 1px solid var(--line-2);
+  background: var(--surface);
+}
+.table-of-life .side h2 {
+  margin: 4px 0 0;
+  font-size: 1.15rem;
+}
+.told {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 18px 26px;
+  align-items: start;
+  margin-top: 8px;
+}
+.told table {
+  min-width: 0;
+}
+.rule {
+  display: grid;
+  gap: 10px;
+}
+.rule > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.rule span {
+  width: 100%;
+  color: var(--soft);
+  font-size: 0.92rem;
+}
+.rule .count {
+  min-width: 40px;
+  min-height: 40px;
+  padding: 4px 8px;
+  font-family: var(--mono);
+}
+.rule .count[aria-pressed='true'] {
+  border-color: var(--second);
+  background: var(--second-bg);
+  color: var(--second);
+  font-weight: 600;
+}
+.record {
+  display: block;
+  width: 100%;
+}
+.record text {
+  fill: var(--muted);
+  font: 13px var(--mono);
+}
+.record .axis {
+  fill: none;
+  stroke: var(--line-3);
+}
+.record .course {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 1.8;
+}
+.record .level {
+  fill: none;
+  stroke: var(--second);
+  stroke-dasharray: 5 5;
+}
+.record .ash {
+  fill: var(--second);
+}
+.forms {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+  padding: 0;
+  list-style: none;
+}
+.forms button {
+  display: grid;
+  align-content: start;
+  gap: 6px;
+  width: 100%;
+  height: 100%;
+  padding: 12px 14px;
+  text-align: left;
+  border-color: var(--line-2);
+  background: var(--surface);
+}
+.forms .picture {
+  display: grid;
+  place-items: center;
+  height: 92px;
+}
+.forms svg {
+  width: 100%;
+  height: 92px;
+}
+.forms strong::first-letter {
+  text-transform: uppercase;
+}
+.forms .about {
+  color: var(--soft);
+  font-size: 0.92rem;
+  font-weight: 400;
+}
+@media (max-width: 860px) {
+  .table-of-life {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .forms {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  }
+}

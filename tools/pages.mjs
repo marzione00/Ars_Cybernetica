@@ -21,7 +21,16 @@ async function pages(lang) {
   const { workshopPage } = await import('./book/workshop.mjs');
   const { creditsPage } = await import('./book/credits.mjs');
   const { gamePage, planetPage } = await import('./book/play.mjs');
-  const out = [await homePage(), workshopPage(), planetPage(), gamePage(), creditsPage()];
+  const { lampsPage, lifePage } = await import('./book/labs.mjs');
+  const out = [
+    await homePage(),
+    workshopPage(),
+    lifePage(),
+    lampsPage(),
+    planetPage(),
+    gamePage(),
+    creditsPage(),
+  ];
   for (const chapter of CHAPTERS.filter(one => one.ready)) out.push(await chapterPage(chapter));
   if (lang === 'en') out.push(['en/manifest.webmanifest', manifest()]);
   return out;

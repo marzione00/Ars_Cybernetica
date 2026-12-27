@@ -18,6 +18,7 @@ package.json, *.toml    strumenti di chi modifica il codice: il sito non ne dipe
 
 ```
 site/index.html, lab.html, crediti.html    ingresso, officina, crediti
+site/gioco-della-vita.html, lampade.html   i laboratori della prima parte
 site/pianeta.html, gioco.html              «Costruisci un pianeta» e «Coabitanti»
 site/proprio/index.html                    un capitolo, con il suo percorso
 site/en/                                   le stesse pagine in inglese
@@ -31,12 +32,14 @@ Ogni cartella di `site/assets/` conosce soltanto quelle che la precedono in ques
 
 | Cartella | Contenuto |
 |---|---|
-| `common/` | lingue, elementi della pagina, numeri, Markdown e formule, uso senza rete, regola sulle pagine che possono mostrare l’officina, tema, intestazione con il menu dei capitoli |
-| `system/` | il linguaggio e i calcoli: `words`, `expressions`, `compile`, `functions` (con `string-functions`, `network-functions`, `office-functions`, `race-functions`, `search-functions`, `lamp-functions` e `world-functions`), `strings`, `network`, `outbreak`, `office`, `race`, `versions`, `homeostat`, `lamps`, `worlds`, `values`, `demands`, `random`, `budget`, `run`, `loop` |
+| `common/` | lingue, elementi della pagina, numeri, Markdown e formule, uso senza rete, regola sulle pagine che possono mostrare l’officina, tema, intestazione con i menu dei capitoli e dei laboratori |
+| `system/` | il linguaggio e i calcoli: `words`, `expressions`, `compile`, `functions` (con `string-functions`, `network-functions`, `office-functions`, `race-functions`, `search-functions`, `lamp-functions`, `life-functions` e `world-functions`), `strings`, `network`, `outbreak`, `office`, `race`, `versions`, `homeostat`, `lamps`, `life`, `forms`, `worlds`, `values`, `demands`, `random`, `budget`, `run`, `loop` |
 | `figures/` | le figure; `engine/` contiene la scena isometrica, il foglio piano e la cornice con i comandi |
 | `machine/` | un programma al lavoro: cursori, passi, viste, valori. È lo stesso componente nei capitoli e nell’officina |
 | `book/` | elenco dei capitoli, lettura dei manoscritti, pagina di un capitolo, commenti, verifica degli esercizi |
 | `lab/` | l’officina: scelta del capitolo, editor, esempi, esercizi, guida, condivisione |
+| `life/` | «Il gioco della vita»: `tiles`, il selciato disegnato su una tela; `census`, chi vi abita; `record`, la curva; `words`, i nomi delle figure e la galleria |
+| `lamps/` | «Le lampade di Kauffman»: `net`, dove conduce una rete; `wood`, `logbook` e `basins`, i tre disegni; `rule`, la regola di una lampada; `crowd`, le molte reti |
 | `planet/` | «Costruisci un pianeta»: il modello, il globo, i comandi, le frasi che concludono una storia |
 | `game/` | «Coabitanti»: `rules`, le regole; `rivals`, chi gioca da sé; `trials`, le partite senza lettore; `board` e `air`, i disegni |
 | `home/` | pagina di ingresso, con lo spaccato dell’isola |

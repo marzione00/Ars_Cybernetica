@@ -1,6 +1,6 @@
 # Guida di stile
 
-Il libro segue l’impostazione di [Ars Inferendi](https://github.com/marzione00/Ars_Inferendi): capitoli lunghi, un problema storico come punto di partenza, una vicenda che attraversa i capitoli, esperimenti collocati nel punto in cui il ragionamento li richiede. Il [capitolo 4](../site/content/it/chapters/04-proprio.md) è il campione. Il formato dei file è descritto in [Scrivere un capitolo](scrivere-un-capitolo.md).
+Il libro segue l’impostazione di [Ars Inferendi](https://github.com/marzione00/Ars_Inferendi): capitoli lunghi, un problema storico come punto di partenza, una vicenda che attraversa i capitoli, esperimenti collocati nel punto in cui il ragionamento li richiede. Il [capitolo 5](../site/content/it/chapters/05-proprio.md) è il campione. Il formato dei file è descritto in [Scrivere un capitolo](scrivere-un-capitolo.md).
 
 ## Il lavoro del testo
 
@@ -56,7 +56,7 @@ Il testo sempre visibile si regge da solo e contiene le cautele che cambiano il 
 
 ## Numeri
 
-Un numero calcolato si scrive soltanto dopo averlo ottenuto dal programma, ed entra nella prova del capitolo, per esempio `tests/unit/chapter-05.test.mjs`. Quando proviene da un campione si riportano anche la media di trenta campioni e i valori estremi. Un numero preso da una fonte porta con sé la fonte, e viene ricalcolato quando è possibile.
+Un numero calcolato si scrive soltanto dopo averlo ottenuto dal programma, ed entra nella prova del capitolo, per esempio `tests/unit/chapter-06.test.mjs`. Quando proviene da un campione si riportano anche la media di trenta campioni e i valori estremi. Un numero preso da una fonte porta con sé la fonte, e viene ricalcolato quando è possibile.
 
 ## Notazione
 

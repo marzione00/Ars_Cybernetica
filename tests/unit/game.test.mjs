@@ -1,4 +1,4 @@
-// The game «Coabitanti»: its rules, the players without a reader, and the results that chapter 14 quotes.
+// The game «Coabitanti»: its rules, the players without a reader, and the results that chapter 15 quotes.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { LASTED } from '../../site/assets/figures/helm/matches.mjs';
@@ -22,7 +22,7 @@ import { KINDS, TASTES, trials } from '../../site/assets/game/trials.mjs';
 import { generator } from '../../site/assets/system/random.mjs';
 import { quoted } from '../support/quoted.mjs';
 
-const { says } = quoted('14-regolatori.md');
+const { says } = quoted('15-regolatori.md');
 const sum = list => list.reduce((a, b) => a + b, 0);
 const last = list => [...list].at(-1);
 

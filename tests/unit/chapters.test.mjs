@@ -1,5 +1,5 @@
 // The chapters: the programs run, the exercises accept their solutions and refuse the rest, and the two languages have
-// the same structure. The numbers quoted in the text are checked chapter by chapter, in chapter-04 and the others.
+// the same structure. The numbers quoted in the text are checked chapter by chapter, in chapter-05 and the others.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { ENGLISH_FILES, FILES, book, source } from '../support/books.mjs';
@@ -9,7 +9,8 @@ import { blocksOf } from '../../site/assets/book/read.mjs';
 import { NAMES, drawn } from '../../site/assets/figures/index.mjs';
 import { mathMarkup } from '../../site/assets/common/math.mjs';
 import { compile } from '../../site/assets/system/compile.mjs';
-import { run } from '../../site/assets/system/run.mjs';
+import { WORK } from '../../site/assets/system/budget.mjs';
+import { run, samples } from '../../site/assets/system/run.mjs';
 
 const LANGUAGES = ['it', 'en'];
 const programs = chapter => [
@@ -104,6 +105,14 @@ for (const file of FILES) {
       }
   });
 }
+test('ogni banco è abbastanza leggero per la curva, che ne calcola otto campioni per punto', () => {
+  for (const file of FILES)
+    for (const { name, text } of blocksOf(book('it', file), 'bench')) {
+      const program = compile(text);
+      const times = program.chance ? 8 : 1;
+      assert.equal(samples(program, { times, work: WORK }).length, times, `${file} ${name}`);
+    }
+});
 test('ogni figura è disegnata in ciascuno dei suoi momenti', async () => {
   const { prepare } = await import('../../tools/dom.mjs');
   prepare('it');

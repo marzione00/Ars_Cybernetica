@@ -1,4 +1,4 @@
-// The world of daisies (Watson and Lovelock, 1983), for the figures of chapter 11.
+// The world of daisies (Watson and Lovelock, 1983), for the figures of chapter 12.
 
 export const BEST = 22.5; // degrees at which every daisy grows best
 const [WHITE, GROUND, BLACK] = [0.75, 0.5, 0.25]; // the share of light that is sent back

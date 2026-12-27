@@ -5,12 +5,12 @@
 //   { kind: 'text', text }
 //   { kind: 'figure', name, text }             text: the caption
 //   { kind: 'bench', name, title, view, text } text: the program
+//   { kind: 'lab', name, text }                name: a page of LABS in tools/book/frame.mjs; text: what one can do there
 //   { kind: 'detail', depth, title, text }     depth: 2 for a calculation, 3 for a proof
 //   { kind: 'exercise', id, title, text, hints, answer, start, solution, compare, wrong, rules }
 const FENCE = /^```(\w+)(.*)$/;
 const SECTION = /^## (.+?) \{#([a-z0-9_-]+)\}$/;
 const EXERCISE = /^### (?:Esercizio|Exercise): (.+?) \{#([a-z0-9_]+)\}$/;
-const DEPTHS = { calcolo: 2, avanzato: 3 };
 
 const attributes = text =>
   Object.fromEntries(
@@ -58,28 +58,34 @@ export function readChapter(source) {
   flush();
   return { ...values, sections };
 }
+/** The blocks that can stand in any section, by the word that opens them. */
+const BLOCKS = {
+  figura: (given, text) => ({ kind: 'figure', name: given.nome, text }),
+  banco: (given, text) => ({
+    kind: 'bench',
+    name: given.nome,
+    title: given.titolo,
+    view: given.vista ?? null,
+    text,
+  }),
+  laboratorio: (given, text) => ({ kind: 'lab', name: given.nome, text }),
+  calcolo: (given, text) => ({ kind: 'detail', depth: 2, title: given.titolo, text }),
+  avanzato: (given, text) => ({ kind: 'detail', depth: 3, title: given.titolo, text }),
+};
+/** Those that belong to an exercise. */
+const PIECES = {
+  suggerimento: (exercise, _, text) => exercise.hints.push(text),
+  risposta: (exercise, _, text) => (exercise.answer = text),
+  inizio: (exercise, _, text) => (exercise.start = text),
+  soluzione: (exercise, given, text) =>
+    Object.assign(exercise, { solution: text, compare: given.confronta ?? 'valori' }),
+  sbagliata: (exercise, _, text) => exercise.wrong.push(text),
+  regola: (exercise, given, text) =>
+    exercise.rules.push({ refuse: given.vieta ?? null, demand: given.richiede ?? null, message: text }),
+};
 function place(name, given, body, section, exercise) {
-  const { blocks } = section;
-  if (name === 'figura') blocks.push({ kind: 'figure', name: given.nome, text: body });
-  else if (name === 'banco')
-    blocks.push({
-      kind: 'bench',
-      name: given.nome,
-      title: given.titolo,
-      view: given.vista ?? null,
-      text: body,
-    });
-  else if (DEPTHS[name])
-    blocks.push({ kind: 'detail', depth: DEPTHS[name], title: given.titolo, text: body });
-  else if (!exercise) throw Error(`Blocco sconosciuto: ${name}`);
-  else if (name === 'suggerimento') exercise.hints.push(body);
-  else if (name === 'risposta') exercise.answer = body;
-  else if (name === 'inizio') exercise.start = body;
-  else if (name === 'soluzione')
-    Object.assign(exercise, { solution: body, compare: given.confronta ?? 'valori' });
-  else if (name === 'sbagliata') exercise.wrong.push(body);
-  else if (name === 'regola')
-    exercise.rules.push({ refuse: given.vieta ?? null, demand: given.richiede ?? null, message: body });
+  if (Object.hasOwn(BLOCKS, name)) section.blocks.push(BLOCKS[name](given, body));
+  else if (exercise && Object.hasOwn(PIECES, name)) PIECES[name](exercise, given, body);
   else throw Error(`Blocco sconosciuto: ${name}`);
 }
 /** Every block of a kind, in order. */

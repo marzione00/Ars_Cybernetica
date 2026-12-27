@@ -99,13 +99,17 @@ e la soluzione compresa fra zero e uno è $d = (3 - \sqrt{5})/2 \approx 0{,}382$
 La quota di lampade diverse dopo un rintocco, in funzione di quella precedente. Dove la curva incontra la diagonale la differenza non cambia più.
 ```
 
-Il coefficiente $K/2$ ha un significato che il lettore ritroverà nel capitolo 5. È il numero medio di lampade che una lampada alterata altera a sua volta, e la soglia è uno, come per un contagio. Con due lampade osservate l’isola si trova esattamente sulla soglia. L’errore di un apprendista si estingue ottantotto volte su cento, e nei casi rimanenti altera poche lampade. Con tre osservate si diffonde in più di metà dei casi, e quando si diffonde i sentieri delle due isole non hanno quasi più nulla in comune.
+Il coefficiente $K/2$ ha un significato che il lettore ritroverà nel capitolo 6. È il numero medio di lampade che una lampada alterata altera a sua volta, e la soglia è uno, come per un contagio. Con due lampade osservate l’isola si trova esattamente sulla soglia. L’errore di un apprendista si estingue ottantotto volte su cento, e nei casi rimanenti altera poche lampade. Con tre osservate si diffonde in più di metà dei casi, e quando si diffonde i sentieri delle due isole non hanno quasi più nulla in comune.
 
 ```figura nome=diffusione
 Le lampade alterate dall’errore di un solo apprendista, in quattrocento reti di quattrocento lampade per ogni valore di K.
 ```
 
 Si può verificarlo nel banco precedente, spostando il primo cursore. Con zero o una lampada osservata i sentieri sono quasi morti, e nessuna figura vi compare. Con tre la quota ferma scende a poche lampade, e la figura non si ripete entro il tempo dell’osservazione. Con quattro il disegno somiglia alla neve. Fra la rigidità e il disordine vi è una fascia sottile, nella quale una rete conserva una struttura e possiede ancora qualcosa che cambia.
+
+```laboratorio nome=lamps
+Il bosco acceso, con le lampade da toccare una per una. Per le reti piccole si vede la mappa di tutti gli stati, divisa nei suoi bacini.
+```
 
 ## La preferenza degli apprendisti {#preferenza}
 
@@ -181,7 +185,7 @@ La padella e i sentieri differiscono in un punto essenziale. Gli apprendisti seg
 
 Silene non era del tutto convinta. Concedeva che le lampade si fermassero da sole, e osservava che sull’isola molte cose erano state migliorate con pazienza, un tentativo dopo l’altro. Se la selezione è capace di conservare ogni miglioramento, potrebbe togliere di mezzo l’ordine spontaneo quando è inutile e sostituirlo con qualcosa di meglio.
 
-Kauffman esaminò la questione con un secondo modello, nel quale l’adattamento di un organismo è la media dei contributi di $N$ caratteri, e il contributo di ciascuno dipende da sé stesso e da altri $K$. Il capitolo 8 lo userà per due specie che si inseguono. Qui la specie è sola. Prova una modifica alla volta, la conserva se è vantaggiosa, e si arresta quando nessuna modifica singola la migliora.
+Kauffman esaminò la questione con un secondo modello, nel quale l’adattamento di un organismo è la media dei contributi di $N$ caratteri, e il contributo di ciascuno dipende da sé stesso e da altri $K$. Il capitolo 9 lo userà per due specie che si inseguono. Qui la specie è sola. Prova una modifica alla volta, la conserva se è vantaggiosa, e si arresta quando nessuna modifica singola la migliora.
 
 ```banco nome=altezza titolo="Una specie sola" vista=curve
 // Una specie sale su un paesaggio che nessun altro muove.
@@ -204,7 +208,7 @@ Una combinazione a caso vale in media un mezzo. Senza legami la specie raggiunge
 L’altezza media delle cime raggiunte da una specie, secondo i legami fra i suoi caratteri. Un mezzo è il valore di una combinazione a caso.
 ```
 
-Se ogni carattere dipende da tutti gli altri la situazione peggiora al crescere del loro numero. L’altezza delle cime raggiunte scende verso un mezzo, e una specie molto complicata finisce per trovarsi, dopo tutta la sua storia, poco sopra una combinazione estratta a sorte. Kauffman parla di una catastrofe della complessità. A essa si aggiunge un secondo limite. Ogni generazione introduce errori di copiatura, e oltre una certa quantità di informazione la selezione non riesce più a eliminarli con la rapidità con cui si producono. Manfred Eigen lo calcolò nel 1971, e il capitolo 9 mostrerà come alcuni messaggi brevi possano aggirarlo aiutandosi in cerchio. In entrambi i casi l’organismo possiede le proprietà tipiche dell’insieme da cui proviene, e la selezione non basta ad allontanarlo da esse.
+Se ogni carattere dipende da tutti gli altri la situazione peggiora al crescere del loro numero. L’altezza delle cime raggiunte scende verso un mezzo, e una specie molto complicata finisce per trovarsi, dopo tutta la sua storia, poco sopra una combinazione estratta a sorte. Kauffman parla di una catastrofe della complessità. A essa si aggiunge un secondo limite. Ogni generazione introduce errori di copiatura, e oltre una certa quantità di informazione la selezione non riesce più a eliminarli con la rapidità con cui si producono. Manfred Eigen lo calcolò nel 1971, e il capitolo 10 mostrerà come alcuni messaggi brevi possano aggirarlo aiutandosi in cerchio. In entrambi i casi l’organismo possiede le proprietà tipiche dell’insieme da cui proviene, e la selezione non basta ad allontanarlo da esse.
 
 Da qui la sua conclusione, che è una delle tesi più discusse del libro. Quando un carattere ordinato si trova in quasi tutti gli esseri viventi vi sono due spiegazioni. La selezione può averlo prodotto, oppure può non essere stata capace di evitarlo. Per distinguerle occorre sapere quale ordine si troverebbe comunque, e per saperlo si deve costruire un insieme di sistemi a caso e misurarlo.
 
@@ -228,7 +232,7 @@ La vicenda contiene un avvertimento che ritornerà per la Terra. Un modello semp
 
 La seconda riga separa i primi due casi dagli altri. Le lampade ritornano alla propria figura dopo quasi ogni errore, e si potrebbe dire che la mantengono. Non vi è però alcuna misura di quanto se ne siano allontanate, e nessuna azione rivolta a ridurre la distanza. Un osservatore che conoscesse soltanto il comportamento potrebbe attribuire ai sentieri un regolatore che non hanno. La stabilità è un indizio di regolazione, e non ne costituisce una prova.
 
-Per la biosfera la conseguenza è precisa. Un pianeta con molti organismi, molte sostanze e molte relazioni ha un comportamento tipico, che può comprendere una notevole stabilità. Prima di concludere che la vita regoli la Terra occorre sapere che cosa farebbe un pianeta simile, con relazioni assegnate a caso. Il capitolo 10 costruirà molti di questi pianeti e conterà quanti restano abitabili. Occorre anche ricordare che le relazioni reali non sono state estratte a sorte, e che un insieme casuale è un termine di confronto e nulla più.
+Per la biosfera la conseguenza è precisa. Un pianeta con molti organismi, molte sostanze e molte relazioni ha un comportamento tipico, che può comprendere una notevole stabilità. Prima di concludere che la vita regoli la Terra occorre sapere che cosa farebbe un pianeta simile, con relazioni assegnate a caso. Il capitolo 11 costruirà molti di questi pianeti e conterà quanti restano abitabili. Occorre anche ricordare che le relazioni reali non sono state estratte a sorte, e che un insieme casuale è un termine di confronto e nulla più.
 
 ## Dall’isola alla Terra {#terra}
 
@@ -240,11 +244,11 @@ Il terzo anello dell’isola, le lampade, e ciò che vi corrisponde sulla Terra.
 
 Chi volesse attribuire a Gaia l’ordine della Terra dovrebbe prima sottrarre questa parte. Un pianeta privo di abitanti avrebbe ugualmente venti regolari, correnti, stagioni e nubi disposte in fasce. Avrebbe anche regioni immobili e regioni che cambiano, come i sentieri del bosco. Il contributo della vita comincia da ciò che resta quando l’ordine spontaneo è stato tolto dal conto. Quanto sia grande non si può indovinare, e occorre calcolare che cosa farebbe la Terra senza i suoi abitanti.
 
-## Un orario nella terza serra {#pompa}
+## Le tasche degli apprendisti {#tasche}
 
-Ilex scrisse sul registro tre righe, una per la macchina, una per le vasche e una per le lampade. Accanto a ciascuna annotò la causa. Un progetto, una ricerca, il comportamento ordinario di una moltitudine. Gli parve che con queste tre si potesse spiegare tutto ciò che sull’isola si manteneva da sé.
+Ilex scrisse sul registro tre righe, una per la macchina, una per le vasche e una per le lampade. Accanto a ciascuna annotò la causa. Un progetto, una ricerca, il comportamento ordinario di una moltitudine. Lasciò in bianco la riga seguente, come quella del governatore.
 
-La notte seguente la pompa della terza serra, Bryum, versò acqua per due ore. Lo fece anche la notte successiva, alla stessa ora. Non era un guasto, perché la pompa funzionava benissimo. Qualcuno, o qualcosa, le aveva dato un orario diverso. Ilex cercò nelle tre righe una spiegazione. Un nuovo ordine era comparso, serviva a chi lo aveva portato, e l’isola avrebbe dovuto riconoscerlo prima di poterlo correggere. L’ufficio di sanità possedeva un elenco delle schede vietate, e quella scheda non vi figurava.
+La mattina dopo incontrò gli apprendisti che avevano finito il turno. Invece di andare a dormire scendevano verso la riva orientale, dalla parte del vulcano, e camminavano a fatica perché avevano le tasche piene di sassi bianchi. Domandò che cosa ne facessero. Uno di loro rispose che i sassi restavano dov’erano, e che erano le figure a camminare. Ilex li seguì.
 
 ## Esercizi {#esercizi}
 

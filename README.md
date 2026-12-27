@@ -1,4 +1,4 @@
-# Ars Cybernetica 0.15.0
+# Ars Cybernetica 0.16.0
 
 *Regolazione, immunità e teoria di Gaia* · *sine gubernatore*
 
@@ -8,19 +8,21 @@ Libro online sui sistemi che si regolano, con un’officina per costruirli. La p
 
 *Ars Cybernetica is an online book on systems that regulate themselves: control machines, immune systems and computer viruses, the biosphere and Gaia theory. It comes with a workshop in which every experiment is a program of a few lines. Text, programs and pages are available in Italian and in English. The documents of the project are in Italian.*
 
-**Stato.** Tutti i quattordici capitoli sono completi, in italiano e in inglese. Ciò che resta da fare è descritto nel [piano](docs/piano.md).
+**Stato.** Tutti i quindici capitoli sono completi, in italiano e in inglese. Ciò che resta da fare è descritto nel [piano](docs/piano.md).
 
 | Parte | Capitoli |
 |---|---|
-| I. Regolazione | **1 Correggere dopo l’errore** · **2 Cercare senza conoscere** · **3 L’ordine senza selezione** |
-| II. Immunità | **4 Proprio ed estraneo** · **5 La soglia del contagio** · **6 Un’immunità costruita** · **7 La difesa che ferisce** · **8 Correre per restare fermi** |
-| III. Gaia | **9 La vita in comune** · **10 Le definizioni di Gaia** · **11 Il mondo delle margherite** · **12 I cicli della Terra** · **13 Le soglie del clima** |
-| IV. Confronto | **14 Regolatori a confronto** |
+| I. Regolazione | **1 Correggere dopo l’errore** · **2 Cercare senza conoscere** · **3 L’ordine senza selezione** · **4 Il gioco della vita** |
+| II. Immunità | **5 Proprio ed estraneo** · **6 La soglia del contagio** · **7 Un’immunità costruita** · **8 La difesa che ferisce** · **9 Correre per restare fermi** |
+| III. Gaia | **10 La vita in comune** · **11 Le definizioni di Gaia** · **12 Il mondo delle margherite** · **13 I cicli della Terra** · **14 Le soglie del clima** |
+| IV. Confronto | **15 Regolatori a confronto** |
 
 - **Capitoli.** Pagine statiche, leggibili anche senza JavaScript e su carta. Tre livelli di lettura regolano l’apertura dei calcoli e delle dimostrazioni.
 - **Figure.** Isometriche dove occorre vedere un meccanismo, piane dove occorre contare. Si seguono un momento alla volta.
 - **Banchi di prova.** Esperimenti nel testo, con cursori, ripetizione su altri campioni e curva al variare di un parametro. I numeri citati nella prosa sono quelli che i banchi calcolano, e una prova automatica lo controlla.
-- **Officina.** Un editor con un piccolo linguaggio per descrivere insiemi di stringhe, reti di macchine, uffici di rilevatori, specie in competizione, equazioni e anelli causali.
+- **Officina.** Un editor con un piccolo linguaggio per descrivere insiemi di stringhe, reti di macchine, uffici di rilevatori, specie in competizione, reti di lampade, reticoli del gioco della vita, equazioni e anelli causali.
+- **Il gioco della vita.** Il gioco di Conway sui quadrati e sulle colonne esagonali di Themis. Si disegna con il dito, si posano le figure celebri, si cambia la regola, e un censimento dice chi rimane.
+- **Le lampade di Kauffman.** Una rete di lampade che si osservano a vicenda. Si accendono una per una, si riscrivono le loro regole, e per le reti piccole si vede la mappa di tutti gli stati con i suoi bacini.
 - **Costruisci un pianeta.** Vulcani, rocce, ghiaccio, microbi e margherite, con le equazioni della terza parte. Si osserva per quanto tempo un pianeta resta abitabile.
 - **Coabitanti.** Un gioco originale sugli esagoni di Themis. Quattro specie si contendono il terreno, ciascuna si nutre degli scarti di un’altra, e se il clima si guasta perdono tutte.
 

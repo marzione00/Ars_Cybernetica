@@ -313,7 +313,7 @@ Per la biosfera ne deriva una cautela. Una grandezza che ritorna al proprio valo
 
 ## Dall’isola alla Terra {#terra}
 
-In questo libro ogni capitolo porta sul pianeta il risultato appena ricavato. La ragione è un’ipotesi del 1972. Il chimico James Lovelock sostenne che la Terra e i suoi abitanti formino un solo sistema, capace di mantenere condizioni adatte alla vita, e gli diede il nome di Gaia, la dea greca della Terra. L’ipotesi è stata difesa e respinta con uguale energia. Per giudicarla occorre sapere che cosa può fare un regolatore, e a questo servono i primi otto capitoli.
+In questo libro ogni capitolo porta sul pianeta il risultato appena ricavato. La ragione è un’ipotesi del 1972. Il chimico James Lovelock sostenne che la Terra e i suoi abitanti formino un solo sistema, capace di mantenere condizioni adatte alla vita, e gli diede il nome di Gaia, la dea greca della Terra. L’ipotesi è stata difesa e respinta con uguale energia. Per giudicarla occorre sapere che cosa può fare un regolatore, e a questo servono i primi nove capitoli.
 
 ```figura nome=isola_1
 Il primo anello dell’isola, la macchina, e ciò che vi corrisponde sulla Terra.
@@ -321,7 +321,7 @@ Il primo anello dell’isola, la macchina, e ciò che vi corrisponde sulla Terra
 
 Un regolatore come quello di Watt la Terra lo possiede con certezza, e la vita non vi ha parte. Un corpo più caldo emette più calore. Per ogni grado di riscaldamento il pianeta rimanda verso lo spazio circa 3,3 watt in più per ogni metro quadrato. È la forza $K$ di questo regolatore. Un raddoppio dell’anidride carbonica trattiene circa quattro watt per metro quadrato, che fanno le veci del vento. Lo scarto che rimane sarebbe di $4/3{,}3 \approx 1{,}2$ gradi. Altri anelli, dei quali tratterà la terza parte, lo portano a circa tre.
 
-La Terra ha dunque una prima ruota. Se ne abbia anche una seconda, che sommi gli scarti nel tempo e li annulli, è una domanda da un miliardo di anni, e vi risponderanno le pietre del capitolo 12.
+La Terra ha dunque una prima ruota. Se ne abbia anche una seconda, che sommi gli scarti nel tempo e li annulli, è una domanda da un miliardo di anni, e vi risponderanno le pietre del capitolo 13.
 
 ## I tubi della prima serra {#tubi}
 

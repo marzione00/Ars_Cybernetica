@@ -4,6 +4,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { markdownMarkup } from '../../site/assets/common/markdown.mjs';
 import { axes, room } from '../../site/assets/machine/axes.mjs';
+import { garden, isGarden } from '../../site/assets/machine/garden.mjs';
 import { isLamps, lamps } from '../../site/assets/machine/lamps.mjs';
 import { isWorlds, worlds } from '../../site/assets/machine/worlds.mjs';
 import { isNetwork, map } from '../../site/assets/machine/map.mjs';
@@ -126,6 +127,7 @@ test('ogni lavoro ha un costo, e oltre il limite il programma si ferma', () => {
   refused('show size(versions(set("11111111111111111"), 8));', /numero intero fra 0 e 16/);
   refused('show size(versions(set("1111111111111111"), 9));', /sarebbero troppe/);
   refused(`${'show still(lamps(400, 8, 0.5, 1000));'.repeat(20)}`, /troppi calcoli/);
+  refused(`${'show quiet(life(100, 0.4, 3000, 0));'.repeat(30)}`, /troppi calcoli/);
   refused(`${'show lived(worlds(300, 9, 9, 0));'.repeat(40)}`, /troppi calcoli/);
   refused(`${'show jumps(homeostat(12, 2, 1, 5000));'.repeat(3)}`, /troppi calcoli/);
   refused('show size(strings(4, 8)) + degree(web(2000, 2000));', /compreso fra/);
@@ -177,6 +179,8 @@ function invent(random) {
     `let A = species(${number()}, 8, 2); let R = race(A, species(2, 8, ${number()}), ${number()}, 40);`,
     `let S = lamps(20, ${number()}, 0.5, 40);`,
     `let S = worlds(8, ${number()}, 9, ${number()});`,
+    `let S = life(12, ${number()}, 40, ${number()});`,
+    `let S = hexlife(12, ${number()}, 40, ${number()});`,
     `let S = homeostat(${number()}, 2, 1, 40);`,
     `let M = set("1100001111"); let S = versions(M, ${number()});`,
     `state x = ${number()}; x' = ${expression(3)}; run 2;`,
@@ -197,6 +201,7 @@ function look(program, result, about) {
       ...(result.drawn.some(({ value }) => isSearch(value)) ? [needles] : []),
       ...(result.drawn.some(({ value }) => isLamps(value)) ? [lamps] : []),
       ...(result.drawn.some(({ value }) => isWorlds(value)) ? [worlds] : []),
+      ...(result.drawn.some(({ value }) => isGarden(value)) ? [garden] : []),
     ];
     const drawings = views.map(view => {
       const { node, update } = view(step, work);

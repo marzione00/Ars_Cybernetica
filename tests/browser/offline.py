@@ -47,6 +47,8 @@ def main():
                 *((path + '/', '.figure .count') for path in CHAPTERS),
                 ('lab.html', '.machine .results'),
                 *((f'en/{path}/', '.figure .count') for path in CHAPTERS),
+                ('gioco-della-vita.html', '.forms button'),
+                ('lampade.html', '.cases .case'),
                 ('pianeta.html', '.globe'),
                 ('gioco.html', '.place'),
                 ('crediti.html', '.licence'),

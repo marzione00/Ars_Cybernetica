@@ -27,7 +27,14 @@ export const byPart = write =>
     ),
   ).join('\n');
 
-/** The list of the chapters in the header; those that are not ready are announced without a link. */
+/** A list of the header, which opens under it. inside: the page that is read belongs to the list. */
+const folding = (id, name, inside, rows) => `      <details class="chapters" id="${id}">
+        <summary${inside ? ' class="inside"' : ''}>${name}</summary>
+        <div>
+${rows}
+        </div>
+      </details>`;
+/** The chapters; those that are not ready are announced without a link. */
 function chapterList(where, current) {
   const row = one => {
     const title = `<span>${one.number}</span> ${escape(titleOf(one))}`;
@@ -40,12 +47,63 @@ function chapterList(where, current) {
 ${chapters.map(row).join('\n')}
           </ul>`;
   const inside = CHAPTERS.some(one => one.path === current);
-  return `      <details class="chapters" id="chapters">
-        <summary${inside ? ' class="inside"' : ''}>${both('Capitoli', 'Chapters')}</summary>
-        <div>
-${byPart(part)}
-        </div>
-      </details>`;
+  return folding('chapters', both('Capitoli', 'Chapters'), inside, byPart(part));
+}
+/** The pages where one plays with a model: their name in the script of the page, their files, their symbol, their title. */
+export const LABS = [
+  {
+    name: 'life',
+    files: ['gioco-della-vita.html', 'game-of-life.html'],
+    symbol: 'selciato',
+    title: both('Il gioco della vita', 'The game of life'),
+    about: both(
+      'I sassi bianchi del selciato, sugli esagoni e sui quadrati. Si posano a mano, si cambia la regola, e si guarda chi rimane.',
+      'The white stones of the pavement, on hexagons and on squares. Lay them by hand, change the rule, and see who remains.',
+    ),
+  },
+  {
+    name: 'lamps',
+    files: ['lampade.html', 'lamps.html'],
+    symbol: 'lampade',
+    title: both('Le lampade di Kauffman', 'Kauffman’s lamps'),
+    about: both(
+      'Una rete di lampade che si guardano l’un l’altra. Si accendono con le dita, e la rete trova da sé la propria figura.',
+      'A network of lamps that watch one another. Light them with a finger, and the network finds its own pattern.',
+    ),
+  },
+  {
+    name: 'planet',
+    files: ['pianeta.html', 'planet.html'],
+    symbol: 'pianeta',
+    title: both('Costruisci un pianeta', 'Build a planet'),
+    about: both(
+      'Vulcani, rocce, ghiaccio, microbi e margherite. Per quanto tempo un pianeta resta abitabile dipende da chi vi si trova, e da quando.',
+      'Volcanoes, rocks, ice, microbes and daisies. For how long a planet remains habitable depends on who is found there, and when.',
+    ),
+  },
+  {
+    name: 'game',
+    files: ['gioco.html', 'game.html'],
+    symbol: 'coabitanti',
+    title: both('Coabitanti', 'Cohabitants'),
+    about: both(
+      'Un gioco sugli esagoni di Themis. Quattro specie si contendono il terreno e respirano la stessa aria. Se il clima si guasta perdono tutte.',
+      'A game on the hexagons of Themis. Four species contend for the ground and breathe the same air. If the climate is ruined they all lose.',
+    ),
+  },
+];
+export const labAddress = (where, { files }) => where.home + both(...files);
+function labList(where, current) {
+  const rows = LABS.map(one => {
+    const here = one.name === current ? ' aria-current="page"' : '';
+    return `            <li><a href="${labAddress(where, one)}"${here}>${one.title}</a></li>`;
+  });
+  return folding(
+    'labs',
+    both('Laboratori', 'Laboratories'),
+    LABS.some(({ name }) => name === current),
+    `          <ul>\n${rows.join('\n')}\n          </ul>`,
+  );
 }
 /** Where a page stands: its path in Italian and in English, and the way back to the root of the site. */
 export function place(italian, english) {
@@ -64,8 +122,6 @@ export function place(italian, english) {
   };
 }
 export const labLink = (where, query = '') => `${where.home}lab.html${query}`;
-export const planetLink = where => where.home + both('pianeta.html', 'planet.html');
-export const gameLink = where => where.home + both('gioco.html', 'game.html');
 export const creditsLink = where => where.home + both('crediti.html', 'credits.html');
 
 /** A page. part: the part of the book, from 0, for the background. styles and script are paths under assets/, without their extension; figures are the names of those it shows. */
@@ -83,12 +139,12 @@ export function page({
   bar = '',
 }) {
   const assets = where.root + 'assets/';
-  const nav = [
+  const [workshop, credits] = [
     [labLink(where), both('Officina', 'Workshop'), 'lab'],
-    [planetLink(where), both('Pianeta', 'Planet'), 'planet'],
-    [gameLink(where), both('Gioco', 'Game'), 'game'],
     [creditsLink(where), both('Crediti', 'Credits'), 'credits'],
   ];
+  const link = ([href, text, name]) =>
+    `      <a href="${href}"${name === current ? ' aria-current="page"' : ''}>${escape(text)}</a>`;
   return `<!doctype html>
 <html lang="${LANG}">
 <head>
@@ -126,12 +182,9 @@ ${['common/fonts', 'common/theme', 'common/signature', ...styles].map(one => `  
     </a>
     <nav class="modules" aria-label="${both('Pagine', 'Pages')}">
 ${chapterList(where, current)}
-${nav
-  .map(
-    ([href, text, name]) =>
-      `      <a href="${href}"${name === current ? ' aria-current="page"' : ''}>${escape(text)}</a>`,
-  )
-  .join('\n')}
+${link(workshop)}
+${labList(where, current)}
+${link(credits)}
     </nav>
     <a class="tongue" id="tongue" href="${where.other}" hreflang="${both('en', 'it')}" lang="${both('en', 'it')}" title="${both('English', 'Italiano')}">${both('EN', 'IT')}</a>
     <button type="button" id="theme" class="quiet">${both('Tema chiaro', 'Light theme')}</button>

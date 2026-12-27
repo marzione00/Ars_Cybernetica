@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-QONnc0lFj6gpQop/lgMiPvH4temiQDTVlLpQg3ItmnM='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-Ic7fkGizpD2TGk3K6i4es2A7MuEhdH8ri9A/pgCTLS8='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="author" content="Marzio De Corato">
@@ -19,7 +19,7 @@
   <script src="assets/common/guard.js" integrity="sha384-6QuerTVsMJKXvNb6e+3UdRvF0+sxmsR5MUZ0dir5NWIRSVXd/u8xlvcEl/WrARDh"></script>
   <script src="assets/common/theme.js" integrity="sha384-1nfH/WyuoRvaSjlDT1fGQgypmnRkNr7MwjqCb/nhmkMZWTzXLtPQAvfLN6Jr3dBW"></script>
   <link rel="stylesheet" href="assets/common/fonts.css" integrity="sha384-lpte+PTY+Nt5Yv5vy5i+mTWIO5snPvXskX5ytbNUFxwbEVGTUvB8DbX6SncJs/L4">
-  <link rel="stylesheet" href="assets/common/theme.css" integrity="sha384-KTBDHhY+4OhdggXtHXOYIz3/BM4j1OUV4aYDSijrUkns53T+QPMwM2yKQKmWBSZG">
+  <link rel="stylesheet" href="assets/common/theme.css" integrity="sha384-WtPhbcqUaU/lu89uhE/PQNi6rMFxSdFcBqvbrplWeyzgdQDRqdxQRuBzFaQZS0jw">
   <link rel="stylesheet" href="assets/common/signature.css" integrity="sha384-eVQW0a0PpURYClAVqfo2vnTJ4Rohkxx1jbZPCjYKDqIjv5nzrV06/ueYa268gQHT">
   <link rel="stylesheet" href="assets/home/home.css" integrity="sha384-7iUVALEo9a5ftD4iuBV2ZA41Jtchq7uoZ+KxQZ7iCZwttLx4Kcjwnj8WO8hdzoGs">
   <link rel="stylesheet" href="assets/planet/planet.css" integrity="sha384-8RUwtyOo+spCfO1ClLDJW+eohfzpOT2UgQHa2th+n5rlhwORGDJZZ/iukEbjuXnH">
@@ -27,7 +27,7 @@
   <script type="importmap">{
  "integrity": {
   "./assets/common/dom.mjs": "sha384-EHlUihYb+B6aZk+0CMTZADnruE1o5JePYC8DPUnZts3ALl7UMDFsNbGVwADWn6dN",
-  "./assets/common/header.mjs": "sha384-FYZQbqbfqv8eANYPrjJflf4oRUuJwavOhyRgUXmxOhCCxGXQyI5NjRH7Rj3YSk1N",
+  "./assets/common/header.mjs": "sha384-M5B+q0CA+VnYZwCwQQmg2gmgOIXsOVGFU0vIgxdBLY5LESn/cfVzeGw5/e7R/+3y",
   "./assets/common/i18n.mjs": "sha384-1CnS5tm+8pnYnvJ1KKwysJeLKtbgHYMwupdlcUrN8LmSsivDR8A/nOGIDPTSSJDa",
   "./assets/common/markdown.mjs": "sha384-r9SKDH3PH7HgZTS6B1Io3v+wQ8o5BcFkuK4TKFCv1a7pGIBrbHvIokzI97ox2y2d",
   "./assets/common/math.mjs": "sha384-eGkZvrVlpVBo6PExTJjyX95ZPzBGubAgD0jlWkcBrHSIUMaU1RmiDGVizaI0A8Wh",
@@ -45,7 +45,7 @@
  }
 }</script>
   <script type="module" src="assets/game/main.mjs" integrity="sha384-qn19psZtyMX3aWxHDWCXn5k//m8e/Amm4i9jHJqPOWYNEPmS8Nwxc4r3xkoHkowK"></script>
-  <script defer src="assets/common/background.js" data-parte="2" integrity="sha384-Aky4Rg0+b9MNiqi0mG3njRohRq60LjcNjrf4Y6u2PuuBOPB+MKWnOADa5b7dm5iX"></script>
+  <script defer src="assets/common/background.js" data-parte="3" integrity="sha384-Aky4Rg0+b9MNiqi0mG3njRohRq60LjcNjrf4Y6u2PuuBOPB+MKWnOADa5b7dm5iX"></script>
 </head>
 <body>
   <a class="skip" href="#testo">Vai al testo</a>
@@ -63,32 +63,42 @@
             <li><a href="./retroazione/"><span>1</span> Correggere dopo l’errore</a></li>
             <li><a href="./omeostato/"><span>2</span> Cercare senza conoscere</a></li>
             <li><a href="./ordine/"><span>3</span> L’ordine senza selezione</a></li>
+            <li><a href="./vita/"><span>4</span> Il gioco della vita</a></li>
           </ul>
           <p>Immunità</p>
           <ul>
-            <li><a href="./proprio/"><span>4</span> Proprio ed estraneo</a></li>
-            <li><a href="./contagio/"><span>5</span> La soglia del contagio</a></li>
-            <li><a href="./artificiale/"><span>6</span> Un’immunità costruita</a></li>
-            <li><a href="./autoimmunita/"><span>7</span> La difesa che ferisce</a></li>
-            <li><a href="./coevoluzione/"><span>8</span> Correre per restare fermi</a></li>
+            <li><a href="./proprio/"><span>5</span> Proprio ed estraneo</a></li>
+            <li><a href="./contagio/"><span>6</span> La soglia del contagio</a></li>
+            <li><a href="./artificiale/"><span>7</span> Un’immunità costruita</a></li>
+            <li><a href="./autoimmunita/"><span>8</span> La difesa che ferisce</a></li>
+            <li><a href="./coevoluzione/"><span>9</span> Correre per restare fermi</a></li>
           </ul>
           <p>Gaia</p>
           <ul>
-            <li><a href="./simbiosi/"><span>9</span> La vita in comune</a></li>
-            <li><a href="./gaia/"><span>10</span> Le definizioni di Gaia</a></li>
-            <li><a href="./daisyworld/"><span>11</span> Il mondo delle margherite</a></li>
-            <li><a href="./cicli/"><span>12</span> I cicli della Terra</a></li>
-            <li><a href="./instabilita/"><span>13</span> Le soglie del clima</a></li>
+            <li><a href="./simbiosi/"><span>10</span> La vita in comune</a></li>
+            <li><a href="./gaia/"><span>11</span> Le definizioni di Gaia</a></li>
+            <li><a href="./daisyworld/"><span>12</span> Il mondo delle margherite</a></li>
+            <li><a href="./cicli/"><span>13</span> I cicli della Terra</a></li>
+            <li><a href="./instabilita/"><span>14</span> Le soglie del clima</a></li>
           </ul>
           <p>Confronto</p>
           <ul>
-            <li><a href="./regolatori/"><span>14</span> Regolatori a confronto</a></li>
+            <li><a href="./regolatori/"><span>15</span> Regolatori a confronto</a></li>
           </ul>
         </div>
       </details>
       <a href="./lab.html">Officina</a>
-      <a href="./pianeta.html">Pianeta</a>
-      <a href="./gioco.html" aria-current="page">Gioco</a>
+      <details class="chapters" id="labs">
+        <summary class="inside">Laboratori</summary>
+        <div>
+          <ul>
+            <li><a href="./gioco-della-vita.html">Il gioco della vita</a></li>
+            <li><a href="./lampade.html">Le lampade di Kauffman</a></li>
+            <li><a href="./pianeta.html">Costruisci un pianeta</a></li>
+            <li><a href="./gioco.html" aria-current="page">Coabitanti</a></li>
+          </ul>
+        </div>
+      </details>
       <a href="./crediti.html">Crediti</a>
     </nav>
     <a class="tongue" id="tongue" href="en/game.html" hreflang="en" lang="en" title="English">EN</a>
@@ -102,7 +112,7 @@
     <p>A ogni turno una specie fa una cosa sola. Può diffondersi in uno o due posti liberi, contendere un posto a chi vi si trova peggio, entrare a convivere con una specie alla quale è legata dal nutrimento, spostare la temperatura che preferisce, oppure moderarsi. Alla fine del turno ciascuna trasforma un gas in un altro, in proporzione ai posti che occupa e a quanto vi sta bene, e guadagna altrettanti punti. Chi vive male abbandona una parte dei posti.</p>
     <p>Una specie sta bene dove trova il suo terreno, un gas abbondante e una temperatura vicina a quella preferita. La compagnia di un’altra specie nello stesso posto giova a entrambe. Il carbonio e il metano scaldano, la stella cresce di un grado a ogni turno, e il Tifone emette ogni tanto gas oppure cenere.</p>
     <h2>La domanda</h2>
-    <p>Il gioco mette alla prova la domanda del libro. Nessuno governa l’isola, e ognuno cerca il proprio vantaggio. Può accadere che la temperatura si regoli ugualmente? Accade spesso quando ogni specie sta peggio al crescere del proprio effetto, che è la condizione delle margherite del <a href="./daisyworld/">capitolo 11</a>. Accade di rado quando ciascuna prospera nel clima che produce. Il <a href="./regolatori/">capitolo 14</a> discute i risultati di molte partite giocate senza lettori.</p>
+    <p>Il gioco mette alla prova la domanda del libro. Nessuno governa l’isola, e ognuno cerca il proprio vantaggio. Può accadere che la temperatura si regoli ugualmente? Accade spesso quando ogni specie sta peggio al crescere del proprio effetto, che è la condizione delle margherite del <a href="./daisyworld/">capitolo 12</a>. Accade di rado quando ciascuna prospera nel clima che produce. Il <a href="./regolatori/">capitolo 15</a> discute i risultati di molte partite giocate senza lettori.</p>
     <p>Le regole, le specie e i disegni sono originali. L’idea di far contendere un territorio a gruppi di animali mentre il clima cambia ha un precedente illustre in <cite>Dominant Species</cite> di Chad Jensen, pubblicato da GMT Games nel 2010, che il lettore appassionato farà bene a cercare.</p>
   </main>
   <footer class="signature">

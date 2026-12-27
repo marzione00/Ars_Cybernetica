@@ -3,7 +3,7 @@ import { EN, both } from '../../site/assets/common/i18n.mjs';
 import { CHAPTERS, PARTS } from '../../site/assets/book/chapters.mjs';
 import { drawn } from '../../site/assets/figures/index.mjs';
 import { drawing, manuscript } from './chapter.mjs';
-import { NAME, SUBTITLE, escape, gameLink, labLink, page, place, planetLink } from './frame.mjs';
+import { LABS, NAME, SUBTITLE, escape, labAddress, labLink, page, place } from './frame.mjs';
 
 const ROMAN = ['I', 'II', 'III', 'IV'];
 export async function homePage() {
@@ -27,11 +27,11 @@ export async function homePage() {
           </div>${ready ? `\n          <div class="cover">${covers.get(number)}</div>` : ''}
         </li>`;
   };
-  const tool = (href, symbol, name, about) => `    <section class="machine-path">
-      ${stand(symbol, 70)}
+  const tool = one => `    <section class="machine-path">
+      ${stand(one.symbol, 70)}
       <div>
-        <h2><a href="${href}">${name}</a></h2>
-        <p>${about}</p>
+        <h2><a href="${labAddress(where, one)}">${one.title}</a></h2>
+        <p>${one.about}</p>
       </div>
     </section>`;
   const main = `  <main class="page" id="testo">
@@ -48,7 +48,7 @@ export async function homePage() {
       )}</p>
     </div>
 ${EN ? '' : '    <p id="english" class="again" lang="en" hidden><a class="button" href="en/" hreflang="en">This site is also available in English</a></p>\n'}    <section class="isle" aria-label="${both('L’isola di Themis', 'The island of Themis')}">
-      <h2>${both('Quattordici anelli, nessun governatore', 'Fourteen loops, no governor')}</h2>
+      <h2>${both('Quindici anelli, nessun governatore', 'Fifteen loops, no governor')}</h2>
       <p>${both(
         'Ogni capitolo aggiunge un anello all’isola, e mostra che cosa vi corrisponde sulla Terra.',
         'Every chapter adds a loop to the island, and shows what answers to it on the Earth.',
@@ -79,8 +79,7 @@ ${CHAPTERS.filter(({ part }) => part === i)
         )}</p>
       </div>
     </section>
-${tool(planetLink(where), 'pianeta', both('Costruisci un pianeta', 'Build a planet'), both('Vulcani, rocce, ghiaccio, microbi e margherite. Per quanto tempo un pianeta resta abitabile dipende da chi vi si trova, e da quando.', 'Volcanoes, rocks, ice, microbes and daisies. For how long a planet remains habitable depends on who is found there, and when.'))}
-${tool(gameLink(where), 'coabitanti', both('Coabitanti', 'Cohabitants'), both('Un gioco sugli esagoni di Themis. Quattro specie si contendono il terreno e respirano la stessa aria. Se il clima si guasta perdono tutte.', 'A game on the hexagons of Themis. Four species contend for the ground and breathe the same air. If the climate is ruined they all lose.'))}
+${LABS.map(tool).join('\n')}
   </main>`;
   return [
     where.file,

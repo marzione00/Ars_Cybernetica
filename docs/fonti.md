@@ -4,16 +4,28 @@ I libri forniti come riferimento non sono nella repository. Per tre di essi una 
 
 | Opera | Uso | Mappa |
 |---|---|---|
-| G. M. Edelman, *Darwinismo neurale*, Einaudi, 1995 | capitoli 2, 4, 6, 14 | [edelman.md](fonti/edelman.md) |
-| S. A. Kauffman, *The Origins of Order*, Oxford University Press, 1993 | capitoli 3, 4, 8, 9 | [kauffman.md](fonti/kauffman.md) |
-| G. Nicolis, I. Prigogine, *La complessità*, Einaudi, 1991 | capitoli 3, 7, 13 | [nicolis-prigogine.md](fonti/nicolis-prigogine.md) |
-| D. Floreano, C. Mattiussi, *Bio-Inspired Artificial Intelligence*, MIT Press, 2008 | capitoli 1, 4, 6 | da fare |
-| T. Tyrrell, *On Gaia*, Princeton University Press, 2013 | capitoli 10–14 | da fare |
-| F. Jabr, *Una creatura chiamata Terra*, 2024 | capitoli 9, 10 e 12 | da fare |
+| G. M. Edelman, *Darwinismo neurale*, Einaudi, 1995 | capitoli 2, 5, 7, 15 | [edelman.md](fonti/edelman.md) |
+| S. A. Kauffman, *The Origins of Order*, Oxford University Press, 1993 | capitoli 3, 4, 5, 9, 10 | [kauffman.md](fonti/kauffman.md) |
+| G. Nicolis, I. Prigogine, *La complessità*, Einaudi, 1991 | capitoli 3, 8, 14 | [nicolis-prigogine.md](fonti/nicolis-prigogine.md) |
+| D. Floreano, C. Mattiussi, *Bio-Inspired Artificial Intelligence*, MIT Press, 2008 | capitoli 1, 5, 7 | da fare |
+| T. Tyrrell, *On Gaia*, Princeton University Press, 2013 | capitoli 11–15 | da fare |
+| F. Jabr, *Una creatura chiamata Terra*, 2024 | capitoli 10, 11 e 13 | da fare |
 
 Nelle mappe la parola «modulo» indica un capitolo di questo libro, con la stessa numerazione.
 
-## Fonti primarie consultate per il capitolo 4
+## Fonti consultate per il capitolo 4
+
+| Fonte | Che cosa se ne trae |
+|---|---|
+| [Gardner, 1970](https://www.ibiblio.org/lifepatterns/october1970.html) | le tre condizioni di Conway, i tentativi su altri reticoli, la congettura e il premio di cinquanta dollari |
+| [Bays, 2005](https://doi.org/10.25088/ComplexSystems.15.3.245) | la regola per gli esagoni, nascita accanto a due e permanenza accanto a tre o a cinque, e il suo aliante di periodo cinque |
+| [Beer, 2004](https://doi.org/10.1162/1064546041255539) | l’aliante come caso minimo per discutere l’autopoiesi di Maturana e Varela |
+| [Il gioco della vita, Wikipedia](https://it.wikipedia.org/wiki/Gioco_della_vita); [Gemini](https://conwaylife.com/wiki/Gemini) | la data del cannone di Gosper, le figure celebri, le misure della figura che si ricostruisce |
+| [Giardino dell’Eden](https://en.wikipedia.org/wiki/Garden_of_Eden_(cellular_automaton)); [Myhill, 1963](https://www.ams.org/proc/1963-014-04/S0002-9939-1963-0155764-9/) | l’argomento di Moore e la figura trovata da Banks nel 1971 |
+
+Sono calcoli originali del sito, ripetuti in piccolo dalle prove: la quota delle ceneri sui due reticoli, l’effetto di un colpo, le ventidue ferite dell’aliante, il comportamento delle sei regole vicine a quella di Conway, la dimostrazione che con la regola di Bays nulla sta fermo, il valore 465.163.192 per l’argomento di Moore, che nelle esposizioni si trova arrotondato a 465.163.200. Le figure esagonali diverse dall’aliante sono state cercate qui, e possono essere note ad altri con altri nomi. Il libro di von Neumann, quello di Berlekamp, Conway e Guy e quello di Maturana e Varela sono citati attraverso le esposizioni di altri autori.
+
+## Fonti primarie consultate per il capitolo 5
 
 | Fonte | Che cosa se ne trae |
 |---|---|
@@ -27,7 +39,7 @@ Nelle mappe la parola «modulo» indica un capitolo di questo libro, con la stes
 
 Per Pauling, Jerne, Burnet, Billingham, Perelson e Oster, Matzinger il capitolo riporta il dato bibliografico; il contenuto è esposto secondo Edelman, Kauffman e Floreano e Mattiussi. Un controllo sugli originali è ancora da fare.
 
-## Fonti consultate per il capitolo 5
+## Fonti consultate per il capitolo 6
 
 | Fonte | Che cosa se ne trae |
 |---|---|
@@ -39,7 +51,7 @@ Per Pauling, Jerne, Burnet, Billingham, Perelson e Oster, Matzinger il capitolo 
 
 Di Kephart e White, 1991 e 1993, sono stati consultati i riassunti e, per il segnale di arresto del 1991, la citazione in una pagina didattica di Stanford; il testo completo non era accessibile. Di Isaacs e Lindenmann, 1957, e di Barabási e Albert, 1999, si usa ciò che è riportato nei riassunti. Spafford, 1988, è indicato come lettura.
 
-## Fonti consultate per il capitolo 6
+## Fonti consultate per il capitolo 7
 
 | Fonte | Che cosa se ne trae |
 |---|---|
@@ -55,7 +67,7 @@ I testi in rete sono stati letti attraverso estratti. In quello di Hofmeyr e For
 
 Il Timo semplifica ARTIS in quattro punti: il conto dei riconoscimenti ricomincia ogni giorno, la soglia non varia con lo stato di allerta, la memoria non viene copiata negli altri uffici, e una memoria che dà un falso allarme viene sostituita. Sul destino di quest’ultima le fonti tacciono.
 
-## Fonti consultate per il capitolo 7
+## Fonti consultate per il capitolo 8
 
 | Fonte | Che cosa se ne trae |
 |---|---|
@@ -73,7 +85,7 @@ Di Donath e Landsteiner, 1904, Witebsky e Rose, 1956, Garay e Lefever, 1978, e S
 
 Il modello di Nicolis e Prigogine riguarda cellule tumorali. L’applicazione a una squadra che ripulisce macchine è di questo libro, come il modello degli allarmi che si alimentano da soli, il freno e il calcolo della distribuzione a gruppi, i cui valori numerici sono scelti e non misurati.
 
-## Fonti consultate per il capitolo 8
+## Fonti consultate per il capitolo 9
 
 | Fonte | Che cosa se ne trae |
 |---|---|
@@ -111,7 +123,7 @@ I testi in rete sono stati letti attraverso estratti. La stima dei 75.000 regola
 |---|---|
 | [Homeostat, Wikipedia](https://en.wikipedia.org/wiki/Homeostat), con i riferimenti all’archivio di Ashby | la data del 16 marzo 1948, Barnwood House, i comandi della Royal Air Force, il suggerimento di Turing, il giudizio riferito da *Time* |
 | [British Library, 2016](https://britishlibrary.typepad.co.uk/science/2016/04/the-thinking-machine.html) | la biografia e i due libri |
-| [Ashby, *Design for a Brain*, capitolo 8, in un’esposizione in rete](https://strix.timkellogg.me/cybernetics/ashby-homeostat/) | quattro unità, venticinque posizioni, 390.625 combinazioni, numeri a caso di Fisher e Yates, le prove con i fili invertiti e con gli aghi legati |
+| [Ashby, *Design for a Brain*, capitolo 9, in un’esposizione in rete](https://strix.timkellogg.me/cybernetics/ashby-homeostat/) | quattro unità, venticinque posizioni, 390.625 combinazioni, numeri a caso di Fisher e Yates, le prove con i fili invertiti e con gli aghi legati |
 | [Voce sulla varietà](https://en.wikipedia.org/wiki/Variety_(cybernetics)) | il gioco fra disturbo e regolatore, la legge della varietà necessaria |
 | [May, 1972](https://www.mit.edu/~kardar/research/seminars/Populations/papers/May1972.pdf) e [Somorjai e Goswami, 1972](https://www.nature.com/articles/236466a0.pdf) | il risultato di Gardner e Ashby sulla quota critica dei collegamenti, con 4, 7 e 10 variabili |
 | [Metcalfe e Boggs, 1976](https://www.cs.cornell.edu/courses/cs414/2004fa/ethernet.pdf); [lezione sullo standard 802.3](https://sites.ecse.rpi.edu/~koushik/shivkuma-teaching/fall99/ccn_4mac/tsld015.htm) | l’attesa casuale dopo una collisione, il raddoppio fino a 1.024, i sedici tentativi |
@@ -131,7 +143,7 @@ I libri di Ashby non sono stati letti per intero. L’argomento delle mille part
 
 L’articolo di Kauffman del 1969 e quello di Samuelsson e Troein sono citati senza averne letto il testo completo; il contenuto del secondo è quello del titolo e del riassunto. Gli anni di studio di Kauffman e le schede perforate provengono dai suoi racconti autobiografici. Il calcolo della parte immobile, quello dei trentadue miliardi di anni e il banco della padella sono di questo libro.
 
-## Fonti consultate per il capitolo 9
+## Fonti consultate per il capitolo 10
 
 | Fonte | Che cosa se ne trae |
 |---|---|
@@ -162,7 +174,7 @@ Di Eigen e Schuster, di Maynard Smith e di Boerlijst e Hogeweg sono stati consul
 | 8 | Hazen e altri, 2008 | circa 4.300 minerali, due terzi dei quali legati alla vita |
 | 14 | [Lenton e Latour, 2018](https://doi.org/10.1126/science.aau0427) | Gaia 2.0 |
 
-## Fonti consultate per il capitolo 10
+## Fonti consultate per il capitolo 11
 
 | Fonte | Che cosa se ne trae |
 |---|---|
@@ -174,7 +186,7 @@ Di Eigen e Schuster, di Maynard Smith e di Boerlijst e Hogeweg sono stati consul
 
 La composizione delle arie, la quantità attuale di metano e la sua permanenza appartengono alla letteratura corrente. La battuta di Douglas Adams è riferita da Kirchner a memoria, secondo una nota di Tyrrell. Il modello dell’officina è di questo libro. Ne sono nostre anche la relazione fra il ripetersi del successo e la varianza delle probabilità, che è elementare, e la misura del termostato apparente.
 
-## Fonti consultate per il capitolo 11
+## Fonti consultate per il capitolo 12
 
 | Fonte | Che cosa se ne trae |
 |---|---|
@@ -184,7 +196,7 @@ La composizione delle arie, la quantità attuale di metano e la sua permanenza a
 
 I pochi semi che giungono sempre sono una nostra aggiunta, che evita la scomparsa definitiva di una varietà e fa le veci dell’area minima di Watson e Lovelock. I valori con il ventilatore, con l’effetto rovesciato e con i fiori grigi sono calcolati qui.
 
-## Fonti consultate per il capitolo 12
+## Fonti consultate per il capitolo 13
 
 | Fonte | Che cosa se ne trae |
 |---|---|
@@ -197,12 +209,12 @@ I pochi semi che giungono sempre sono una nostra aggiunta, che evita la scompars
 
 La luce del Sole nel passato segue la formula di Gough del 1981. Tre gradi per raddoppio è il valore centrale della letteratura corrente. Il calcolo dello scarto residuo, il confronto con un regolatore integrale, il termostato con due posizioni e il modello del plancton sono di questo libro. I tempi della figura sugli anelli sono ordini di grandezza.
 
-## Fonti consultate per il capitolo 13
+## Fonti consultate per il capitolo 14
 
 | Fonte | Che cosa se ne trae |
 |---|---|
 | Nicolis e Prigogine, pp. 261-267 | l’equazione 6.7, i tre stati, il potenziale, l’effetto delle fluttuazioni e del ritmo dell’orbita |
-| Tyrrell, *On Gaia*, capitolo 8 | i massi caduti dai ghiacci, il magnetismo, la sopravvivenza delle alghe, il balzo da circa −15 a +40 gradi |
+| Tyrrell, *On Gaia*, capitolo 9 | i massi caduti dai ghiacci, il magnetismo, la sopravvivenza delle alghe, il balzo da circa −15 a +40 gradi |
 | [Rassegna di Hoffman](https://www.eoas.ubc.ca/~mjelline/212_website/resources/Required-Reading/Hoffman_panglacialstatereview.pdf); [Hoffman e altri, 1998](https://dschrag.scholars.harvard.edu/file_url/279) | Budyko e la «Terra bianca», Walker, Hays e Kasting nel 1981, un bar in venti milioni di anni, 350 volte la quantità attuale |
 | [Yang e altri, 2012](https://www.atmosp.physics.utoronto.ca/%7epeltier/pubs_recent/Yang,%20J.,%20et%20al.,%20The%20initiation%20of%20soft%20snowball%20and%20hard%20snowball%20climates%20in%20CCSM3_part1,%20J.%20Climate%2025,%202711-2736,%202012.pdf); [Pierrehumbert, 2005](https://courses.seas.harvard.edu/climate/seminars/pdfs/pierrehumbert_05.pdf) | la soglia del 10-10,5% in un modello completo; la difficoltà di uscire dal ghiaccio |
 | [Benzi, 2010](https://npg.copernicus.org/articles/17/431/2010/npg-17-431-2010.pdf); [Hänggi e altri](https://www.physik.uni-augsburg.de/theo1/hanggi/Papers/551.pdf) | la notte del febbraio 1980, il lavoro parallelo di Catherine Nicolis, il giudizio successivo sui dati |
@@ -210,7 +222,7 @@ La luce del Sole nel passato segue la formula di Gough del 1981. Tre gradi per r
 
 Il passaggio del ghiaccio è descritto con una curva logistica, scelta qui. L’incontro fra il ghiaccio e le rocce riduce a due grandezze un meccanismo noto in letteratura; i suoi tempi sono indicativi. Nel banco sul ritmo il disordine è una somma di tre onde, perché nel linguaggio una quantità casuale non può dipendere dal tempo; la figura sull’accordo usa invece un disordine casuale.
 
-## Fonti consultate per il capitolo 14
+## Fonti consultate per il capitolo 15
 
 | Fonte | Che cosa se ne trae |
 |---|---|
@@ -239,7 +251,7 @@ I tentativi della figura sui costi, il confronto fra le condizioni e il rischio 
 | Kauffman, tabella 2.1: altezza delle cime, $N = 96$, $K = 0$, 2, 4, 8, 16 | 0,66, 0,71, 0,70, 0,68, 0,66 | 0,67, 0,71, 0,71, 0,69, 0,66 con $N = 24$ |
 | Tyrrell, 2020: pianeti riusciti una volta che riescono anche la seconda | 39% | 40%, con un modello più semplice |
 | Watson e Lovelock, temperature delle due varietà e intervallo di luce | 17,5 e 27,5 °C; da circa 0,7 a circa 1,6 | 17,5 e 27,5 °C; da 0,71 a 1,55 |
-| Schwartzman e Volk, raffreddamento dovuto alla vita per fattori di 10, 100, 1.000 | 15, 30, 45 gradi | 16, 32, 49 gradi, dalla formula del capitolo 12 |
+| Schwartzman e Volk, raffreddamento dovuto alla vita per fattori di 10, 100, 1.000 | 15, 30, 45 gradi | 16, 32, 49 gradi, dalla formula del capitolo 13 |
 | Nicolis e Prigogine, equazione 6.7: stati stazionari | tre, dei quali due stabili | tre, a −40, −8 e 15 °C |
 | Yang e altri, riduzione della luce che conduce al gelo | 10-10,5% | 10,9% |
 | Hoffman e altri, anidride carbonica necessaria per uscirne | circa 350 volte | circa 190 volte |
