@@ -2,6 +2,16 @@
 
 Ogni voce chiama i capitoli con il numero che avevano allora. La 0.15.0 ne ha aggiunto uno prima delle definizioni di Gaia e la 0.16.0 uno alla fine della prima parte, e i successivi sono avanzati.
 
+## 0.17.0
+
+27 dicembre 2026. Ludus Vitae, la prima unità a tutto schermo.
+
+- Il gioco della vita ha un’isola in rilievo, disegnata dalla scheda grafica: colonne di basalto a sei o a quattro lati, il Tifone, il mare, la notte per il tema scuro e il giorno per quello chiaro. L’isola grande ha più di un milione di colonne, e si passa dalla vista intera a una sola colonna. Dove la scheda manca resta il disegno piano.
+- Le figure si tengono in mano, si girano, si riflettono, si prendono dal selciato e si conservano. Il tempo torna indietro. Una figura e la sua regola viaggiano nell’indirizzo della pagina.
+- Dodici sfide, dal blocco alla porta logica. Ciascuna ha una soluzione verificata dalle prove.
+- L’atlante di tutte le 8.192 regole degli esagoni, e il museo con una figura per ogni periodo trovato.
+- La pagina sostituisce il laboratorio precedente, e ne conserva l’indirizzo.
+
 ## 0.16.1
 
 27 dicembre 2026. Revisione del libro, del codice e dei documenti, alla ricerca di incoerenze e di residui delle versioni precedenti.

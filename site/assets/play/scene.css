@@ -1,0 +1,209 @@
+/* A page that is a scene: the drawing fills the window under the header, and what the reader uses stands over it, on
+   dark glass. Where the drawing is a night the words over it are light in both themes. */
+.scene {
+  --glass: color-mix(in srgb, var(--bg) 80%, transparent);
+  position: relative;
+  min-height: 560px;
+  height: calc(100vh - var(--head, 53px));
+  height: calc(100svh - var(--head, 53px));
+  overflow: hidden;
+  background: var(--deep);
+}
+.scene .board {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+.scene .board:focus-visible {
+  outline: 2px solid var(--second);
+  outline-offset: -4px;
+}
+.titles {
+  position: absolute;
+  z-index: 1;
+  top: 18px;
+  left: 24px;
+  max-width: min(560px, calc(100% - 48px));
+  pointer-events: none;
+  text-shadow:
+    0 0 3px var(--bg),
+    0 1px 14px var(--bg);
+}
+.titles h1 {
+  font-size: clamp(1.75rem, 3.4vw, 2.75rem);
+}
+.titles p {
+  margin-top: 4px;
+}
+.drawer {
+  position: absolute;
+  z-index: 2;
+  top: 18px;
+  right: 18px;
+  width: 318px;
+  max-height: calc(100% - 214px);
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--line);
+  background: var(--glass);
+}
+.tabs {
+  display: flex;
+  border-bottom: 1px solid var(--line);
+}
+.tabs button {
+  flex: 1 1 auto;
+  min-height: 44px;
+  padding: 0 6px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: var(--soft);
+  font-size: 0.92rem;
+}
+.tabs button[aria-selected='true'] {
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
+.drawer [role='tabpanel'] {
+  overflow: auto;
+  padding: 14px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-2) transparent;
+}
+.drawer .tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 10px 0;
+}
+.dock {
+  position: absolute;
+  z-index: 2;
+  right: 18px;
+  bottom: 16px;
+  left: 18px;
+  display: grid;
+  gap: 8px;
+  pointer-events: none;
+}
+.dock .keys,
+.views {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.dock .keys > *,
+.dock .timeline {
+  pointer-events: auto;
+}
+.scene .said {
+  min-height: 1.6em;
+  margin: 0;
+  max-width: 70ch;
+  color: var(--bright);
+  text-shadow:
+    0 0 3px var(--bg),
+    0 1px 12px var(--bg);
+}
+.scene button:not(.primary, .tabs button) {
+  background: var(--glass);
+}
+.scene button[aria-pressed='true']:not(.count) {
+  border-color: var(--accent);
+  background: var(--accent-bg);
+  color: var(--accent-2);
+}
+.views {
+  position: absolute;
+  z-index: 1;
+  right: 18px;
+  bottom: 156px;
+}
+.views .zoom {
+  width: 44px;
+  padding: 0;
+  font-size: 1.3rem;
+}
+.flat .views {
+  display: none;
+}
+/* The flat drawing reaches every corner, and the words need a ground of their own. */
+.flat .titles {
+  padding: 10px 16px 12px;
+  background: var(--glass);
+}
+/* Without its script the page has only words, one under the other. */
+.scene:not(:has(.board)) {
+  height: auto;
+  min-height: 0;
+  padding: 24px;
+}
+.scene:not(:has(.board)) .titles {
+  position: static;
+}
+@media (max-width: 760px) {
+  .titles {
+    top: 8px;
+    left: 14px;
+    max-width: calc(100% - 28px);
+  }
+  .scene .said {
+    font-size: 0.92rem;
+    line-height: 1.35;
+  }
+  .dock {
+    right: 8px;
+    bottom: 8px;
+    left: 8px;
+  }
+  .dock .keys {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .dock .keys button {
+    flex: none;
+    padding: 6px 11px;
+  }
+  .drawer {
+    top: auto;
+    right: 8px;
+    bottom: 184px;
+    left: 8px;
+    width: auto;
+    max-height: 46%;
+    flex-direction: column-reverse;
+  }
+  .tabs {
+    border-top: 1px solid var(--line);
+    border-bottom: 0;
+  }
+  .closed .drawer [role='tabpanel'] {
+    display: none;
+  }
+  /* With a figure in the hand only its tools remain. */
+  .closed.holding .drawer [role='tabpanel']:not([hidden]) {
+    display: block;
+  }
+  .closed.holding .drawer :is(.forms, .about, h3, .hand > button) {
+    display: none;
+  }
+  .closed.holding .drawer .tools {
+    margin: 0;
+  }
+  .views {
+    right: 8px;
+    bottom: 238px;
+  }
+  .closed.holding .views {
+    bottom: 310px;
+  }
+  .scene:not(.closed) .views {
+    display: none;
+  }
+}

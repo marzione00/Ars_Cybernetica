@@ -1,48 +1,127 @@
-/* The laboratory of the game of life: the pavement, its commands, the rule, the forms. */
-.pavement-frame {
-  padding: 10px;
-  border: 1px solid var(--line-2);
-  background: radial-gradient(ellipse at 50% 30%, var(--raised), var(--deep) 75%);
-}
-.pavement {
+/* Ludus Vitae: what stands over the island, and the two rooms that go with it. */
+.scene .board {
   --empty: color-mix(in srgb, var(--field) 70%, var(--line));
   --joint: var(--line);
   --trace: var(--accent);
+}
+.scene .board,
+.sample,
+.cards canvas,
+.museum canvas {
   --young: #f7fbf5;
   --grown: #8ef7bb;
   --ripe: #45c888;
   --old: #3d8fb8;
   --ancient: #31589b;
-  display: block;
-  width: 100%;
-  cursor: crosshair;
-  touch-action: pan-y pinch-zoom;
 }
-:root[data-theme='chiaro'] .pavement {
-  --young: #fff3c9;
-  --grown: #8fd6a4;
-  --ripe: #3f9c66;
+:root[data-theme='chiaro'] :is(.board, .sample, .cards canvas, .museum canvas) {
+  --young: #7bbf90;
+  --grown: #3f9c66;
+  --ripe: #226741;
   --old: #2f7fa8;
   --ancient: #2b4a8c;
 }
-.pavement.drawing {
-  touch-action: none;
+:root[data-theme='chiaro'] .flat .board {
+  --young: #fff3c9;
+  --grown: #8fd6a4;
 }
-.pavement:focus-visible {
-  outline: 2px solid var(--second);
-  outline-offset: 4px;
+.titles .rule-text {
+  color: var(--soft);
 }
-.finger {
-  display: none;
+.titles .numbers {
+  margin-top: 0;
+  color: var(--accent-2);
+  font-size: clamp(0.8rem, 3.4vw, 0.92rem);
 }
-@media (pointer: coarse) {
-  .finger {
-    display: inline-flex;
-  }
+:root[data-theme='chiaro'] .titles .numbers {
+  color: var(--accent);
+}
+.scene.drawing .board {
+  cursor: crosshair;
+}
+
+/* The way from a room to the others. */
+.rooms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 4px;
+  margin: 6px 0 4px -10px;
+}
+.rooms a {
+  display: flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 10px;
+  color: var(--soft);
+  text-decoration: none;
+  pointer-events: auto;
+}
+.rooms a:hover {
+  color: var(--bright);
+}
+.rooms [aria-current] {
+  color: var(--accent);
+  font-weight: 600;
+}
+.scene .rooms {
+  margin-top: 0;
+}
+
+/* The hand of the reader. */
+.about {
+  min-height: 3em;
+  font-size: 0.92rem;
+  line-height: 1.45;
+  color: var(--soft);
+}
+.hand > button {
+  width: 100%;
+  margin-top: 10px;
+}
+.hand h3 {
+  margin-top: 16px;
+  font-size: 1rem;
+}
+.forms {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.forms button {
+  display: grid;
+  gap: 4px;
+  justify-items: center;
+  align-content: space-between;
+  width: 100%;
+  height: 100%;
+  padding: 8px 2px 6px;
+  font-size: 0.82rem;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.forms svg {
+  width: 100%;
+  height: 44px;
+  fill: var(--accent);
+}
+
+/* The pavement and its rule. */
+.choices {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.choices .menu {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
 }
 .rule {
   display: grid;
   gap: 10px;
+  margin: 12px 0;
 }
 .rule > div {
   display: flex;
@@ -55,9 +134,9 @@
   font-size: 0.92rem;
 }
 .rule .count {
-  min-width: 40px;
-  min-height: 40px;
-  padding: 4px 8px;
+  min-width: 34px;
+  min-height: 38px;
+  padding: 4px;
   font-family: var(--mono);
 }
 .rule .count[aria-pressed='true'] {
@@ -66,69 +145,292 @@
   color: var(--second);
   font-weight: 600;
 }
-.record {
-  display: block;
+.drawer table {
   width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
 }
-.record text {
-  fill: var(--muted);
-  font: 13px var(--mono);
+.drawer caption {
+  padding-bottom: 6px;
+  text-align: left;
+  font: 600 1.05rem var(--title);
+  color: var(--bright);
 }
-.record .axis {
+.drawer :is(th, td) {
+  padding: 6px 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+.drawer :is(td, thead th:not(:first-child)) {
+  text-align: right;
+}
+.drawer tbody th {
+  font-weight: 400;
+}
+
+/* The challenges. */
+.trail ol {
+  display: grid;
+  gap: 5px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: task;
+}
+.trail li {
+  counter-increment: task;
+}
+.trail li button {
+  justify-content: flex-start;
+  width: 100%;
+  min-height: 40px;
+}
+.trail li button::before {
+  content: counter(task);
+  min-width: 1.6em;
+  font-family: var(--mono);
+  color: var(--muted);
+}
+.trail .solved button::before {
+  color: var(--accent);
+}
+.trail .solved button::after {
+  content: '';
+  width: 6px;
+  height: 11px;
+  margin-left: auto;
+  border: solid var(--accent);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+.trail h3 {
+  margin-bottom: 6px;
+  font-size: 1.15rem;
+}
+.trail .left {
+  min-height: 1.6em;
+  margin-top: 6px;
+  color: var(--second);
+}
+
+/* The time. */
+.timeline {
+  position: relative;
+  height: 62px;
+  border: 1px solid var(--line);
+  background: var(--glass);
+}
+.timeline svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.timeline path {
   fill: none;
-  stroke: var(--line-3);
+  vector-effect: non-scaling-stroke;
 }
-.record .course {
-  fill: none;
+.timeline .course {
   stroke: var(--accent);
-  stroke-width: 1.8;
+  stroke-width: 2;
 }
-.record .level {
-  fill: none;
+.timeline .under {
+  fill: var(--glow);
+}
+.timeline .level {
   stroke: var(--second);
   stroke-dasharray: 5 5;
 }
-.record .ash {
-  fill: var(--second);
+.timeline .ash {
+  position: absolute;
+  right: 8px;
+  bottom: 2px;
+  font-size: 0.82rem;
+  color: var(--second);
 }
-.forms {
+.timeline input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  appearance: none;
+  background: none;
+  cursor: ew-resize;
+}
+.timeline input::-webkit-slider-thumb {
+  appearance: none;
+  width: 3px;
+  height: 60px;
+  background: var(--second);
+}
+.timeline input::-moz-range-thumb {
+  width: 3px;
+  height: 60px;
+  border: 0;
+  border-radius: 0;
+  background: var(--second);
+}
+.timeline input::-moz-range-track,
+.timeline input::-moz-range-progress {
+  background: none;
+}
+
+/* The atlas. */
+.atlas {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 24px;
+  margin-top: 20px;
+}
+.map {
+  --empty: #141a16;
+  --still: #3f7fae;
+  --beating: #45a774;
+  --slow: #e2fff0;
+  --restless: #8d611f;
+  --around: #090b0a;
+  --chosen: #f5faf6;
+  display: block;
+  width: 100%;
+  cursor: crosshair;
+}
+:root[data-theme='chiaro'] .map {
+  --empty: #d3dfd7;
+  --still: #6aa3c9;
+  --beating: #3f9c66;
+  --slow: #0c3a22;
+  --restless: #d9a656;
+  --around: #fcfefd;
+  --chosen: #070e0a;
+}
+.key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+  color: var(--soft);
+}
+.key i {
+  display: inline-block;
+  width: 13px;
+  height: 13px;
+  margin-right: 7px;
+  vertical-align: -1px;
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+}
+.key .empty {
+  background: #55615a;
+}
+.key .still {
+  background: #5292c0;
+}
+.key .beating {
+  background: #45a774;
+}
+.key .slow {
+  background: var(--bright);
+}
+.key .restless {
+  background: #b27c2c;
+}
+.chosen {
+  display: grid;
   gap: 12px;
-  margin-top: 12px;
+  align-content: start;
+}
+.chosen h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+.chosen dl {
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 4px 12px;
+  margin: 0;
+}
+.chosen dt {
+  color: var(--soft);
+}
+.chosen dd {
+  margin: 0;
+  text-align: right;
+}
+.sample {
+  width: 100%;
+  aspect-ratio: 1;
+  border: 1px solid var(--line-2);
+  background: var(--field);
+}
+.cards,
+.museum {
+  display: grid;
+  gap: 12px;
+  margin: 12px 0 0;
   padding: 0;
   list-style: none;
 }
-.forms button {
+.cards {
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+}
+.cards button {
   display: grid;
-  align-content: start;
   gap: 6px;
   width: 100%;
-  height: 100%;
-  padding: 12px 14px;
-  text-align: left;
-  border-color: var(--line-2);
+  padding: 0 0 8px;
+  background: var(--field);
+}
+.cards canvas,
+.museum canvas {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+}
+
+/* The museum. */
+.museum {
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  margin-top: 20px;
+}
+.museum li {
+  display: grid;
+  align-content: end;
+  gap: 2px;
+  padding: 10px 12px 12px;
+  border: 1px solid var(--line-2);
   background: var(--surface);
 }
-.forms .picture {
-  display: grid;
-  place-items: center;
-  height: 92px;
+.museum strong {
+  font: 600 1.05rem var(--title);
+  color: var(--bright);
 }
-.forms svg {
-  width: 100%;
-  height: 92px;
-}
-.forms strong::first-letter {
-  text-transform: uppercase;
-}
-.forms .about {
+.museum span {
   color: var(--soft);
   font-size: 0.92rem;
-  font-weight: 400;
+}
+.museum .empty {
+  border-style: dashed;
+  background: none;
+}
+.museum .own {
+  border-color: var(--second);
 }
 @media (max-width: 860px) {
-  .forms {
-    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  .atlas {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .chosen {
+    order: -1;
+    grid-template-columns: 130px minmax(0, 1fr);
+  }
+  .chosen .sample {
+    grid-row: span 3;
+  }
+  .chosen .button {
+    grid-column: 1 / -1;
   }
 }

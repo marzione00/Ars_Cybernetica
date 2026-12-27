@@ -46,6 +46,13 @@ export function film(draw) {
     requestAnimationFrame(frame);
   };
 }
+/** Tells a page that fills the window how much of it the header takes, now and whenever it changes. */
+export function fill(scene) {
+  const top = document.querySelector('.top');
+  const measure = () => scene.style.setProperty('--head', top.offsetHeight + 'px');
+  new ResizeObserver(measure).observe(top);
+  measure();
+}
 /** dress(): the theme has changed; renew(): room(), the width that a drawing has at its disposal, is no longer the same. */
 export function attend({ dress, room, renew }) {
   new MutationObserver(dress).observe(document.documentElement, { attributeFilter: ['data-theme'] });

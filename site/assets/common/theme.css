@@ -327,6 +327,10 @@ textarea {
     width: 300px;
   }
 }
+/* A page that belongs to the one above it in the list. */
+.chapters .room {
+  padding-left: 16px;
+}
 .chapters p {
   margin: 12px 0 2px;
   font: 500 0.75rem/1.6 var(--mono);

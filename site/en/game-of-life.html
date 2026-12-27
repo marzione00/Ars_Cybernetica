@@ -2,14 +2,14 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-+WNoUvxyw0JW3CW9CC8ISOYoQARbnkXdi7Fwc6F+Sbg='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-0Q3jQOkfwR25YuHtFRxfexmHus8IqJ9fpPaa59/oKHY='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="author" content="Marzio De Corato">
   <meta name="theme-color" content="#090b0a">
   <meta name="color-scheme" content="dark light">
-  <meta name="description" content="Conway’s game of life, on hexagons and on squares: draw, change the rule, count the shapes that remain.">
-  <title>The game of life · Ars Cybernetica</title>
+  <meta name="description" content="Conway’s game of life in relief, on hexagons and on squares: shapes to lay, reversible time, twelve challenges up to logic gates.">
+  <title>Ludus Vitae · Ars Cybernetica</title>
   <link rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
   <link rel="alternate" hreflang="it" href="../gioco-della-vita.html">
   <link rel="alternate" hreflang="en" href="game-of-life.html">
@@ -19,46 +19,61 @@
   <script src="../assets/common/guard.js" integrity="sha384-6QuerTVsMJKXvNb6e+3UdRvF0+sxmsR5MUZ0dir5NWIRSVXd/u8xlvcEl/WrARDh"></script>
   <script src="../assets/common/theme.js" integrity="sha384-1nfH/WyuoRvaSjlDT1fGQgypmnRkNr7MwjqCb/nhmkMZWTzXLtPQAvfLN6Jr3dBW"></script>
   <link rel="stylesheet" href="../assets/common/fonts.css" integrity="sha384-lpte+PTY+Nt5Yv5vy5i+mTWIO5snPvXskX5ytbNUFxwbEVGTUvB8DbX6SncJs/L4">
-  <link rel="stylesheet" href="../assets/common/theme.css" integrity="sha384-QLmi460ZofPxg65exnrMLpJFRTKLkVEjkOB8aByQ3LNbIstoLCOD6sFJXYnA/z/m">
+  <link rel="stylesheet" href="../assets/common/theme.css" integrity="sha384-UUcSV6z+pMhNJc4/hpCfiKQ8zR0LW4T/i+48NDP4TUps4USl9hGvgL6OyoBvh4pA">
   <link rel="stylesheet" href="../assets/common/signature.css" integrity="sha384-eVQW0a0PpURYClAVqfo2vnTJ4Rohkxx1jbZPCjYKDqIjv5nzrV06/ueYa268gQHT">
   <link rel="stylesheet" href="../assets/common/page.css" integrity="sha384-hQkmZZMFdG6C5Xtyf/8PqYEk7Gwf29MGrgsrljv93eaDkuInSXQ/Sq2aklY7uUIf">
-  <link rel="stylesheet" href="../assets/figures/figures.css" integrity="sha384-Vt6T5RZehAmKB2X+55jtX1vaQdcxvx2HRsFBdp/C07PDcJ+3bafhTVtcGdQbJNZg">
   <link rel="stylesheet" href="../assets/machine/machine.css" integrity="sha384-I8GRU5ZPVbdmP46LJPYPUl8CiqTZMnEkOY14u4D6EUZ233eT0HI1jF/NEY1sTiwy">
   <link rel="stylesheet" href="../assets/play/play.css" integrity="sha384-L7sgJCDcOElQeTWltuHam7HxKQtnQFJIYGF8J20GsvebC3wVxuuKhLJ43vp20yN/">
-  <link rel="stylesheet" href="../assets/life/life.css" integrity="sha384-GjZoHJDdo9VV1M96YkIL36fd4yMUAlHjbe8Y6gRZrDheGSo++XrKBYWTYF1NXv1g">
+  <link rel="stylesheet" href="../assets/play/scene.css" integrity="sha384-fCCYq1MXn6g8UOutEuT90mrmAAW3+HuTw7zaihDmpkPSSkcRj956FY48JSMAdNnI">
+  <link rel="stylesheet" href="../assets/life/life.css" integrity="sha384-fisGLndQEjowcnP+v/EPiv+tbAfrxnRe9mj6KOZYyR1tallEVUFUU/3e9oxyWlZw">
   <script type="importmap">{
  "integrity": {
-  "../assets/common/background.mjs": "sha384-dPap/NkLHlng3cumxWbjfICau8M6FUNV5mOxXK1gkP9MrDrPGhJF+5c4F+6DKzDP",
   "../assets/common/dom.mjs": "sha384-EHlUihYb+B6aZk+0CMTZADnruE1o5JePYC8DPUnZts3ALl7UMDFsNbGVwADWn6dN",
   "../assets/common/header.mjs": "sha384-M5B+q0CA+VnYZwCwQQmg2gmgOIXsOVGFU0vIgxdBLY5LESn/cfVzeGw5/e7R/+3y",
   "../assets/common/i18n.mjs": "sha384-1CnS5tm+8pnYnvJ1KKwysJeLKtbgHYMwupdlcUrN8LmSsivDR8A/nOGIDPTSSJDa",
   "../assets/common/markdown.mjs": "sha384-r9SKDH3PH7HgZTS6B1Io3v+wQ8o5BcFkuK4TKFCv1a7pGIBrbHvIokzI97ox2y2d",
   "../assets/common/math.mjs": "sha384-eGkZvrVlpVBo6PExTJjyX95ZPzBGubAgD0jlWkcBrHSIUMaU1RmiDGVizaI0A8Wh",
-  "../assets/common/mycelium.mjs": "sha384-7xvqCOWw7NT5mJb/GnSZrkMvyqugC3JWkWFa+hqGsK0Luh4gKppyFQjCw0N5u3OZ",
+  "../assets/common/memory.mjs": "sha384-ypvmNyOYWsibEOOrxBObByGf5r9Y1QOzwB2biy/mgnb6EL4OUb3HK2B8uaLZ3B8S",
   "../assets/common/numbers.mjs": "sha384-/64gzXKNTfJGLgbZ6CEYHxAvMZjLgGuzu4Z11F2auITzcyFXi+Xd6HkpHlADGbyL",
   "../assets/common/offline.mjs": "sha384-2FSn7kQWOO2dgo/LyJ9A96BNdqjwO/uQ1C9Y5Gac1DOUHggVwalQHmQQZAzCya9M",
   "../assets/common/theme-button.mjs": "sha384-0OsJ5kkPmP+0LMUSM84gF9ajMRTSDzi0h4R6TgMiy/txtZwVPSDWzM1cAVS1PngX",
-  "../assets/figures/engine/scene.mjs": "sha384-WvnNqUmH0fJf0ZNZKT0TO69kSJhifhxuz7qXc9ppgzpaELUqPAo99WkuaBcGoRck",
-  "../assets/figures/engine/sheet.mjs": "sha384-TRGzusE+mquMzGdSD/JDUBxjG5gZcx06GTevPDb6jUlfYGu2ezRHrqJ48pnOJp0L",
-  "../assets/figures/engine/space.mjs": "sha384-sh21tSEw51FjCV6GjdRiXxin+Q4kY9gs+ieDHH2Rpp7oyXhw0cY517IBaORyXq7G",
-  "../assets/figures/life/patch.mjs": "sha384-Xw0Eme/wVAjT/ZSn136eFxeJaoRz1Ts9C5Ejj4u8LfcDoZ/du5IN3l1qG0C4qUdY",
   "../assets/figures/life/places.mjs": "sha384-YfLnpvQQQAuz5+qk4ENe+WR0vwVc6PNTmqnrIFSwEZbGtntZnBjoiW2YTdhPCrx6",
-  "../assets/life/census.mjs": "sha384-yLY4GmK1xQH0xw5D3kBKXMYxGPSQAlXVKqO4fziTw+9YCA203Kezo4RrAXlwFevc",
-  "../assets/life/main.mjs": "sha384-cXcqNIF2gKTa8l5bSXCDNf7j2ZA2yiP2oJmOf+pqndpweiq5otNNkmss/Tl4nABl",
-  "../assets/life/record.mjs": "sha384-lMcV1srh86o74HlbVrYgMOxSwO3ZlrjNn1vp8lzz5qXEAwvZYDoIZ4zAtJI8izfo",
-  "../assets/life/tiles.mjs": "sha384-xgz8XkdqSDz1oDogvl/o3gYybIXe0tREV0jQVYjJ7NgXYmqzsobdYNswnxogXRCs",
-  "../assets/life/words.mjs": "sha384-9WpsjNsoIdh1kcbHScUbTIv/+JgmRXT5RJmDhIG3wWYuhR1YoVJNodib/+rnaR6e",
+  "../assets/life/address.mjs": "sha384-CguZa7Q5j4JeZHj2gAGM/Vi03SQQSTHjbq+1+BdRHXnDu94fmJgxiFwaotnAXO8z",
+  "../assets/life/census.mjs": "sha384-TPEgWmfYmLP1Mb4PrxxK8kndNAPXmqexVAxmEuV7BrgKwHMAO4Gujd1lS30QOyv1",
+  "../assets/life/collection.mjs": "sha384-2sL7B4UjP7YgZfYUb1S4ZHLpO16OGLGoVu7Zneo0U0MrdryME/rZ8bml/+U6OlHX",
+  "../assets/life/course.mjs": "sha384-DkdutjhRYYbydYELz/WSm++zHAsND4oqS8CP+MIwP2QSh0Vv1UR5wm8BK4ynEAph",
+  "../assets/life/hand.mjs": "sha384-YwOxjHuXIvUOLG0SfNylNTQocy+x/AqQBNB5tXzbH3hZ2XGSwXrjlknrXOmp74tR",
+  "../assets/life/island.mjs": "sha384-abda2Pq6b0ivDGCTkeHeWCQcNjPJsW3tH1Mc7BRNVEg+qUlOCTL8cFu5xdY2Alvr",
+  "../assets/life/main.mjs": "sha384-iNrsUx/9PrtudW50qRfjDhBbfqmy8WJL+BFfSwjhOvRYM+Dm6S1fK1F/ARWSPOUi",
+  "../assets/life/path.mjs": "sha384-Wf5BIAPWSugXY+emxaIMRYFtxtsp24aXf3a/c3lwFfVGp5dckd9akP+4eBl1UNte",
+  "../assets/life/people.mjs": "sha384-nMoUwkKnum958OoPB/xdEqIZW/4kW7+tSblCAxxoCxG+MGFMQqENVkPu0l/09FrS",
+  "../assets/life/picture.mjs": "sha384-zXYvYv5cnlS1fz2+GGVpZPZPMWyAI9D0MMs0mHfSB4UAomfKzexfs+wtn5ZaYE4P",
+  "../assets/life/relief.mjs": "sha384-QiaAUofdAzq+DoMhuxeeZBq/2xTdEfRZWaHBecqi3q1DVO/rDDKgSzIh0eD2Qn9M",
+  "../assets/life/rule.mjs": "sha384-w5hjpNdAOQHXGlUMTJAO9+4g6RVf4BEkWKbx+fYNV/7HXhBBNFSQFH18nCE1PxXz",
+  "../assets/life/tiles.mjs": "sha384-DPUT6+JFXgijhoM5jh/IYPMVqZfzG+FcNCSuwEh82ZRWOi6PxmOk97jp+oq8tk+z",
+  "../assets/life/timeline.mjs": "sha384-ZjYWCgkBGzGKaAr+kyo1jQWMkYxvTMf/dNpV2vllUdkYgVXJ32WeuSb1cbiHpJtc",
+  "../assets/life/trail.mjs": "sha384-GxOgBwWvXjgFlNbBRs25eRU3cbEWInMfELtTDVumdSPEBE9zTH2Vs0tHG1nsyyrV",
+  "../assets/life/words.mjs": "sha384-3PiaNuUTVLbcp+pnU8/RUiP7JaOjakQmfbmFMg/hsNJMa3J3y0MPPYh+x+SzZEAw",
   "../assets/machine/controls.mjs": "sha384-UNGHh3ibAEuHbPyA7n8lu8DtfV9tKjHTndXCeAtKbrnS56p6dQl3iOnUh8VpFoqL",
   "../assets/play/canvas.mjs": "sha384-JnKDpLfqkhgzo8Koe29OiLRyHNhtbiBxfSl63EhI0CISxmN3Sq9Hg0nQLGuvQ9El",
-  "../assets/play/page.mjs": "sha384-Xcn/hfTWqImoaj3sXg4a47KNGacEXfKVeMNkoXRcVVBFrvB1UrJXgxO1olWijjlf",
-  "../assets/system/forms.mjs": "sha384-MAHLHJaFU8LXgi6XiizClPfq/oGZeSTEqZ8A7s6ER9YU7wbJT7VGDLyK7PYFdYij",
-  "../assets/system/life.mjs": "sha384-GwHaDe4PpoQ9Dn9l7KTmi5VXOPOx7O2krJLkrgtq0Q+EEjHN8cZLpqZnwgbvnVSP",
+  "../assets/play/page.mjs": "sha384-UalzUIMUKDZKONhZ0neLaEh9H83GL0wt56TX6GWSkrnYBYTTJP6Fksg3eD+HAjbO",
+  "../assets/relief/camera.mjs": "sha384-DekcTfGOfa42Q/AidJ+zVzS0WjVceot+nHBc90lT5IE7iztgN0mtGV1fSgZxoQ77",
+  "../assets/relief/finish.mjs": "sha384-oP3N++wcWV6q/j1Ch/CJjlJWuxuMOV3c8pKwdTm3FsJzH3+Q42h99MsrgDLB+2J6",
+  "../assets/relief/gl.mjs": "sha384-fjK39rwTegZSThE1t0TLdrYv701xDNVfLZT8N7G8i8UGyJx9Ary7EUnEB1uoLd8q",
+  "../assets/relief/ground.mjs": "sha384-jD/tH75+/frDc/RAt0qgdQt6dRKCgc8fAr082C844JOFk6hfTehxUIPG3M216Hnt",
+  "../assets/relief/light.mjs": "sha384-KSdLikkAe2lftH7yX6mBzJKbdj6POsGEzQauasYDH4VD4Hxf4aaq7DbVkEtKYMm8",
+  "../assets/relief/sea.mjs": "sha384-oCD2TrzFfBstMk558oayDhdViVFt7UyByR5lOxbS10hH2TpsBqtFBb8TK+Muawe9",
+  "../assets/relief/smoke.mjs": "sha384-lkQAs0R7iq3sygT9hPH9wHyWtd5Xt6GLgdRQ+eCpTcmU7BHIEeNPqJb1KUk7DPGb",
+  "../assets/relief/space.mjs": "sha384-//+O6qGnBFvGna2jbue94inl6f4BRkx+6Es+xKiYAZfYcVNzKHYnBAGyypicd498",
+  "../assets/relief/stage.mjs": "sha384-6T37pkQ2eo29V4sZEaUdHXerfVh9cxdnKqEtJesJDHJmqqWZJm60GQvZ3Eh8RCTu",
+  "../assets/system/forms.mjs": "sha384-HiMWn0lCjHmEuYOZdKFqKO7ovzKb7r/2UTqBXt383WiC3CXr8HiKIinZI7zb4V5O",
+  "../assets/system/life.mjs": "sha384-xs51TjWniP+TqmiegO8NFbS2TbInQ8pFJ+d+GlSUAAZE/tMKVnhO50Tbj100vdf6",
+  "../assets/system/noise.mjs": "sha384-5Jq0/tBvIwMqZVBJl+KlvTYtHmQOTgOnIhrbXse7VrD8gzi9XfswFq7TtuAfqBs7",
   "../assets/system/random.mjs": "sha384-YUrNUgVTTv1ZvGsFFX5LwoV9oWAwPVb1t/iL2MiH5OE0fqM6VhqgK1FMD76nvKKm",
   "../assets/system/values.mjs": "sha384-U6IBM+5WsZAvVVAS5N366bBvh4NjoAl+ClRk7X0mPKV+iH2biUWg8QJyMbfNvzTT"
  }
 }</script>
-  <script type="module" src="../assets/life/main.mjs" integrity="sha384-cXcqNIF2gKTa8l5bSXCDNf7j2ZA2yiP2oJmOf+pqndpweiq5otNNkmss/Tl4nABl"></script>
-  <script type="module" src="../assets/common/background.mjs" data-part="1" integrity="sha384-dPap/NkLHlng3cumxWbjfICau8M6FUNV5mOxXK1gkP9MrDrPGhJF+5c4F+6DKzDP"></script>
+  <script type="module" src="../assets/life/main.mjs" integrity="sha384-iNrsUx/9PrtudW50qRfjDhBbfqmy8WJL+BFfSwjhOvRYM+Dm6S1fK1F/ARWSPOUi"></script>
 </head>
 <body>
   <a class="skip" href="#testo">Skip to the text</a>
@@ -105,7 +120,9 @@
         <summary class="inside">Laboratories</summary>
         <div>
           <ul>
-            <li><a href="../en/game-of-life.html" aria-current="page">The game of life</a></li>
+            <li><a href="../en/game-of-life.html" aria-current="page">Ludus Vitae</a></li>
+            <li class="room"><a href="../en/atlas-of-rules.html">Atlas of the rules</a></li>
+            <li class="room"><a href="../en/museum-of-periods.html">Museum of the periods</a></li>
             <li><a href="../en/lamps.html">Kauffman’s lamps</a></li>
             <li><a href="../en/planet.html">Build a planet</a></li>
             <li><a href="../en/game.html">Cohabitants</a></li>
@@ -117,18 +134,26 @@
     <a class="tongue" id="tongue" href="../gioco-della-vita.html" hreflang="it" lang="it" title="Italiano">IT</a>
     <button type="button" id="theme" class="quiet">Light theme</button>
   </header>
-  <main class="page play" id="testo">
-    <h1>The game of life</h1>
-    <p class="lead">The basalt columns of Themis, with their white stones. Each place looks only at those that touch it, and all of them change at the same instant. The colour of a column tells for how long it has been occupied, from the white of the youngest to the blue of the oldest. Where a stone has just been removed a trace lingers for a while.</p>
-    <div id="life"><p>The animated part requires JavaScript.</p></div>
-    <h2>What one can look for</h2>
-    <p>Fill the board at random and wait for it to calm down. The final share is nearly always the same, whatever the beginning, and the same few shapes come back in the table. Then strike the board with the command provided for it. The number returns, and the shapes are different ones. This is the central experiment of <a href="../en/vita/">chapter 4</a>, and the question is whether that number deserves the name of regulation.</p>
+  <main class="unit" id="testo">
+    <section class="scene" id="life" aria-labelledby="name">
+      <div class="titles">
+        <h1 id="name">Ludus Vitae</h1>
+        <nav class="rooms" aria-label="Ludus Vitae"><a href="../en/game-of-life.html" aria-current="page">The island</a><a href="../en/atlas-of-rules.html">Atlas</a><a href="../en/museum-of-periods.html">Museum</a></nav>
+      </div>
+      <div id="life-parts"><p>The animated part requires JavaScript.</p></div>
+    </section>
+    <div class="page play">
+      <p class="lead">John Conway’s game of life, on the basalt columns of Themis. Each place looks only at those that touch it, and all of them change at the same instant. A column rises where there is a stone, and its colour tells for how long, from the pale of the youngest to the blue of the oldest. Where a stone has just been removed an ember lingers for a while.</p>
+      <h2>How to play</h2>
+    <p>Dragging turns the view around the island, and two fingers or the wheel bring it closer. A touch lays a stone, or takes it away. A shape chosen from the collection stays in the hand, where it can be turned, reflected and laid as many times as one likes. The line at the foot is time, and the cursor takes the pavement back to a past generation. The preview marks the places that are about to change.</p>
+    <p>The twelve challenges lead from a shape that stays still to a logic gate. The command “Share” writes the shape in the address of the page, which can be sent to another reader. The large island has more than a million columns, and life occupies its shore.</p>
+      <h2>What one can look for</h2>
+    <p>Fill the pavement at random and wait for it to calm down. The final share is nearly always the same, whatever the beginning, and the same few shapes come back among the inhabitants. Then strike the pavement with the command provided for it. The number returns, and the shapes are different ones. This is the central experiment of <a href="../en/vita/">chapter 4</a>, and the question is whether that number deserves the name of regulation.</p>
     <p>Lay down a glider, and while it walks add or remove a stone. The shape falls apart, and nothing repairs it. Compare the result with the homeostat of <a href="../en/omeostato/">chapter 2</a>, which reacts to a fault by looking for another arrangement. Lasting and regulating oneself are two distinct abilities.</p>
-    <h2>Changing the rule</h2>
-    <p>The numbered buttons settle beside how many neighbours a place fills, and beside how many it stays occupied. Almost all rules are of two kinds. With some the board stops or empties in a few moves, with others a uniform disorder never ends. Those able to produce shapes that travel lie on the border, and are rare.</p>
     <p>On squares try the replicator. Its rule fills a square beside six neighbours as well, and a shape of twelve squares produces another equal to itself every twelve generations. The copy contains no description, and resembles that of a flame more than that of a cell. <a href="../en/vita/">Chapter 4</a> sets out the difference, which is due to von Neumann, and <a href="../en/proprio/">chapter 5</a> meets the programs that exploit it.</p>
-    <h2>What is missing</h2>
-    <p>The board closes on itself, and what leaves by one side comes back by the other. A glider therefore returns to its starting point, and a gun ends up hitting itself. Matter is not conserved, because a stone is born and vanishes without coming from anywhere, and no shape consumes anything in order to last. Selection is missing too. The commonest shapes are those that arise most easily and that nothing runs into, and they do not descend from one another.</p>
+      <h2>What is missing</h2>
+    <p>On the island the shore always stays empty, and a glider that reaches it falls apart. In the flat drawing the board closes on itself instead, and what leaves by one side comes back by the other. Matter is not conserved, because a stone is born and vanishes without coming from anywhere, and no shape consumes anything in order to last. Selection is missing too. The commonest shapes are those that arise most easily and that nothing runs into, and they do not descend from one another.</p>
+    </div>
   </main>
   <footer class="signature">
     <div>

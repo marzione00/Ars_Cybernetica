@@ -1,4 +1,4 @@
-# Ars Cybernetica 0.16.1
+# Ars Cybernetica 0.17.0
 
 *Regolazione, immunità e teoria di Gaia* · *sine gubernatore*
 
@@ -21,7 +21,7 @@ Libro online sui sistemi che si regolano, con un’officina per costruirli. La p
 - **Figure.** Isometriche dove occorre vedere un meccanismo, piane dove occorre contare. Si seguono un momento alla volta.
 - **Banchi di prova.** Esperimenti nel testo, con cursori, ripetizione su altri campioni e curva al variare di un parametro. I numeri citati nella prosa sono quelli che i banchi calcolano, e una prova automatica lo controlla.
 - **Officina.** Un editor con un piccolo linguaggio per descrivere insiemi di stringhe, reti di macchine, uffici di rilevatori, specie in competizione, reti di lampade, reticoli del gioco della vita, equazioni e anelli causali.
-- **Il gioco della vita.** Il gioco di Conway sui quadrati e sulle colonne esagonali di Themis. Si disegna con il dito, si posano le figure celebri, si cambia la regola, e un censimento dice chi rimane.
+- **Ludus Vitae.** Il gioco della vita in rilievo, sulle colonne di basalto di Themis e sui quadrati di Conway, fino a un’isola con più di un milione di colonne. Si posano sassi e figure, si torna indietro nel tempo, si seguono dodici sfide fino a una porta logica. Un atlante raccoglie tutte le 8.192 regole degli esagoni, e un museo una figura per ogni periodo conosciuto.
 - **Le lampade di Kauffman.** Una rete di lampade che si osservano a vicenda. Si accendono una per una, si riscrivono le loro regole, e per le reti piccole si vede la mappa di tutti gli stati con i suoi bacini.
 - **Costruisci un pianeta.** Vulcani, rocce, ghiaccio, microbi e margherite, con le equazioni della terza parte. Si osserva per quanto tempo un pianeta resta abitabile.
 - **Coabitanti.** Un gioco originale sugli esagoni di Themis. Quattro specie si contendono il terreno, ciascuna si nutre degli scarti di un’altra, e se il clima si guasta perdono tutte.

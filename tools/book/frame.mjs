@@ -48,17 +48,34 @@ ${chapters.map(row).join('\n')}
   const inside = CHAPTERS.some(one => one.path === current);
   return folding('chapters', both('Capitoli', 'Chapters'), inside, byPart(part));
 }
-/** The pages where one plays with a model: their name in the script of the page, their files, their symbol, their title. */
+/**
+ * The pages where one plays with a model: their name in the script of the page, their files, their symbol, their title.
+ * One that fills the whole window has rooms too, each with its own name, files and title.
+ */
 export const LABS = [
   {
     name: 'life',
     files: ['gioco-della-vita.html', 'game-of-life.html'],
     symbol: 'selciato',
-    title: both('Il gioco della vita', 'The game of life'),
+    title: 'Ludus Vitae',
     about: both(
-      'I sassi bianchi del selciato, sugli esagoni e sui quadrati. Si posano a mano, si cambia la regola, e si guarda chi rimane.',
-      'The white stones of the pavement, on hexagons and on squares. Lay them by hand, change the rule, and see who remains.',
+      'Il gioco della vita sulle colonne di Themis, in rilievo. Si posano sassi e figure, si torna indietro nel tempo, si seguono dodici sfide, si esplorano tutte le regole.',
+      'The game of life on the columns of Themis, in relief. Lay stones and shapes, go back in time, follow twelve challenges, explore all the rules.',
     ),
+    rooms: [
+      {
+        name: 'atlas',
+        files: ['atlante-delle-regole.html', 'atlas-of-rules.html'],
+        title: both('Atlante delle regole', 'Atlas of the rules'),
+        short: both('Atlante', 'Atlas'),
+      },
+      {
+        name: 'museum',
+        files: ['museo-dei-periodi.html', 'museum-of-periods.html'],
+        title: both('Museo dei periodi', 'Museum of the periods'),
+        short: both('Museo', 'Museum'),
+      },
+    ],
   },
   {
     name: 'lamps',
@@ -93,14 +110,16 @@ export const LABS = [
 ];
 export const labAddress = (where, { files }) => where.home + both(...files);
 function labList(where, current) {
-  const rows = LABS.map(one => {
+  const all = LABS.flatMap(one => [one, ...(one.rooms ?? [])]);
+  const rows = all.map(one => {
     const here = one.name === current ? ' aria-current="page"' : '';
-    return `            <li><a href="${labAddress(where, one)}"${here}>${one.title}</a></li>`;
+    const inner = LABS.includes(one) ? '' : ' class="room"';
+    return `            <li${inner}><a href="${labAddress(where, one)}"${here}>${one.title}</a></li>`;
   });
   return folding(
     'labs',
     both('Laboratori', 'Laboratories'),
-    LABS.some(({ name }) => name === current),
+    all.some(({ name }) => name === current),
     `          <ul>\n${rows.join('\n')}\n          </ul>`,
   );
 }

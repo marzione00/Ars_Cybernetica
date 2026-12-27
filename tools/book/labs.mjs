@@ -35,44 +35,6 @@ ${text(chapter)}
     }),
   ];
 }
-const lifePage = () =>
-  laboratory({
-    name: 'life',
-    part: 0,
-    styles: ['figures/figures', 'machine/machine'],
-    description: both(
-      'Il gioco della vita di Conway, su esagoni e su quadrati: si disegna, si cambia la regola, si contano le figure che restano.',
-      'Conway’s game of life, on hexagons and on squares: draw, change the rule, count the shapes that remain.',
-    ),
-    lead: both(
-      'Le colonne di basalto di Themis, con i loro sassi bianchi. Ogni posto guarda soltanto quelli che lo toccano, e tutti cambiano nello stesso istante. Il colore di una colonna dice da quanto tempo è occupata, dal bianco delle più giovani all’azzurro delle più vecchie. Dove un sasso è stato appena tolto resta per poco una traccia.',
-      'The basalt columns of Themis, with their white stones. Each place looks only at those that touch it, and all of them change at the same instant. The colour of a column tells for how long it has been occupied, from the white of the youngest to the blue of the oldest. Where a stone has just been removed a trace lingers for a while.',
-    ),
-    text: of => `    <h2>${both('Che cosa si può cercare', 'What one can look for')}</h2>
-    <p>${both(
-      `Si riempia il reticolo a caso e si attenda che si calmi. La quota finale è quasi sempre la stessa, da qualunque inizio si parta, e nella tavola ritornano le stesse poche figure. Si colpisca poi il reticolo con il comando apposito. Il numero ritorna, e le figure sono altre. È l’esperimento centrale del ${of('vita')}, e la domanda è se quel numero meriti il nome di regolazione.`,
-      `Fill the board at random and wait for it to calm down. The final share is nearly always the same, whatever the beginning, and the same few shapes come back in the table. Then strike the board with the command provided for it. The number returns, and the shapes are different ones. This is the central experiment of ${of('vita')}, and the question is whether that number deserves the name of regulation.`,
-    )}</p>
-    <p>${both(
-      `Si posi un aliante, e mentre cammina gli si aggiunga o gli si tolga un sasso. La figura si disfa, e nulla la ripara. Si confronti il risultato con l’omeostato del ${of('omeostato')}, che a un guasto reagisce cercando un altro assetto. Durare e regolarsi sono due capacità distinte.`,
-      `Lay down a glider, and while it walks add or remove a stone. The shape falls apart, and nothing repairs it. Compare the result with the homeostat of ${of('omeostato')}, which reacts to a fault by looking for another arrangement. Lasting and regulating oneself are two distinct abilities.`,
-    )}</p>
-    <h2>${both('Cambiare la regola', 'Changing the rule')}</h2>
-    <p>${both(
-      'I pulsanti numerati stabiliscono accanto a quanti vicini un posto si riempie, e accanto a quanti resta occupato. Quasi tutte le regole sono di due specie. Nelle une il reticolo si ferma o si svuota in poche mosse, nelle altre un disordine uniforme non cessa mai. Quelle capaci di produrre figure che si spostano stanno sul confine, e sono rare.',
-      'The numbered buttons settle beside how many neighbours a place fills, and beside how many it stays occupied. Almost all rules are of two kinds. With some the board stops or empties in a few moves, with others a uniform disorder never ends. Those able to produce shapes that travel lie on the border, and are rare.',
-    )}</p>
-    <p>${both(
-      `Sui quadrati si provi il replicatore. La sua regola riempie una casella anche accanto a sei vicine, e una figura di dodici caselle ne produce un’altra uguale ogni dodici generazioni. La copia non contiene alcuna descrizione, e somiglia a quella di una fiamma più che a quella di una cellula. Il ${of('vita')} espone la differenza, che è dovuta a von Neumann, e il ${of('proprio')} incontra i programmi che la sfruttano.`,
-      `On squares try the replicator. Its rule fills a square beside six neighbours as well, and a shape of twelve squares produces another equal to itself every twelve generations. The copy contains no description, and resembles that of a flame more than that of a cell. ${of('vita').replace('>chapter', '>Chapter')} sets out the difference, which is due to von Neumann, and ${of('proprio')} meets the programs that exploit it.`,
-    )}</p>
-    <h2>${both('Che cosa manca', 'What is missing')}</h2>
-    <p>${both(
-      'Il reticolo si richiude su sé stesso, e ciò che esce da un lato rientra dall’altro. Un aliante ritorna dunque al punto di partenza, e un cannone finisce per colpirsi da solo. La materia non si conserva, perché un sasso nasce e scompare senza provenire da alcun luogo, e nessuna figura consuma qualcosa per durare. Manca infine la selezione. Le figure più comuni sono quelle che nascono più facilmente e che nessuno urta, e non discendono l’una dall’altra.',
-      'The board closes on itself, and what leaves by one side comes back by the other. A glider therefore returns to its starting point, and a gun ends up hitting itself. Matter is not conserved, because a stone is born and vanishes without coming from anywhere, and no shape consumes anything in order to last. Selection is missing too. The commonest shapes are those that arise most easily and that nothing runs into, and they do not descend from one another.',
-    )}</p>`,
-  });
-
 const lampsPage = () =>
   laboratory({
     name: 'lamps',
@@ -169,4 +131,4 @@ const gamePage = () =>
     ).replace(/\*([^*]+)\*/, '<cite>$1</cite>')}</p>`,
   });
 
-export const laboratoryPages = () => [lifePage(), lampsPage(), planetPage(), gamePage()];
+export const laboratoryPages = () => [lampsPage(), planetPage(), gamePage()];

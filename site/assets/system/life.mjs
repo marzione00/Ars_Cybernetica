@@ -43,9 +43,11 @@ function neighbours(lattice, wide, high) {
 const mask = counts => counts.reduce((sum, count) => sum | (1 << count), 0);
 
 export class Board {
-  /** On hexagons the rows must be even in number, or the board would not close. */
-  constructor(lattice, wide, high = wide, rule = LATTICES[lattice].rule) {
-    Object.assign(this, { lattice, wide, high });
+  /** On hexagons the rows must be even in number, or the board would not close. open: 1 for the places that can live, on
+   *  an island whose shore stays empty; without it all of them can. */
+  constructor(lattice, wide, high = wide, rule = LATTICES[lattice].rule, open = null) {
+    Object.assign(this, { lattice, wide, high, open });
+    this.room = open ? open.reduce((sum, one) => sum + one, 0) : wide * high;
     this.cells = new Uint8Array(wide * high);
     this.ages = new Uint16Array(wide * high); // for how many generations each place has been alive
     this.near = neighbours(lattice, wide, high);
@@ -70,24 +72,26 @@ export class Board {
     this.cells.fill(0);
     this.ages.fill(0);
   }
+  holds = place => !this.open || Boolean(this.open[place]);
   /** Every place alive with the same probability. */
   sow(share, random) {
-    for (let i = 0; i < this.cells.length; i++) this.set(i, random.share() < share);
+    for (let i = 0; i < this.cells.length; i++) this.set(i, this.holds(i) && random.share() < share);
   }
   /** Inverts a share of the places. */
   strike(share, random) {
-    for (let i = 0; i < this.cells.length; i++) if (random.share() < share) this.set(i, !this.cells[i]);
+    for (let i = 0; i < this.cells.length; i++)
+      if (this.holds(i) && random.share() < share) this.set(i, !this.cells[i]);
   }
   /** One generation. It gives back how many places have changed. */
   step() {
-    const { cells, ages, near, counts, births, stays } = this;
+    const { cells, ages, near, counts, births, stays, open } = this;
     const many = near.length / cells.length;
     counts.fill(0);
     for (let i = 0; i < cells.length; i++)
       if (cells[i]) for (let k = i * many; k < (i + 1) * many; k++) counts[near[k]]++;
     let changed = 0;
     for (let i = 0; i < cells.length; i++) {
-      const alive = ((cells[i] ? stays : births) >> counts[i]) & 1;
+      const alive = ((cells[i] ? stays : births) >> counts[i]) & (open ? open[i] : 1);
       if (alive !== cells[i]) changed++;
       cells[i] = alive;
       ages[i] = alive ? Math.min(65535, ages[i] + 1) : 0;

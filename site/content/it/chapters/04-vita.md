@@ -190,7 +190,7 @@ L’incontro di due alianti, letto come un calcolo. Presenza e assenza dell’al
 Con i cannoni come sorgenti e gli incontri come porte si possono comporre memorie, contatori, stampanti. Nel 1982 Elwyn Berlekamp, Conway e Richard Guy esposero il modo di farne un calcolatore completo. Qualunque programma ha dunque una traduzione in caselle, e la partita che ne deriva lo esegue.
 
 ```laboratorio nome=life
-Il selciato e il reticolo di Conway a tutta pagina. Si posano gli alianti e il cannone, si cambia la regola, si contano le figure che restano.
+L’isola in rilievo, con il selciato e con i quadrati di Conway. Si posano gli alianti e il cannone, si torna indietro nel tempo, si seguono dodici sfide fino a una porta logica, si esplorano tutte le regole.
 ```
 
 La conseguenza è severa. Turing aveva dimostrato nel 1936 che nessuna procedura può stabilire, per ogni programma, se prima o poi si arresterà. Si traduca il programma in modo che la figura si dissolva quando il calcolo termina. Una procedura capace di dire se una figura qualsiasi scomparirà saprebbe allora dire se un programma qualsiasi si arresta, e tale procedura non esiste. La regola si scrive in due righe, non contiene nulla di casuale, e il futuro di alcune figure si può conoscere soltanto eseguendole. Alnus aveva dimostrato in poche parole una proprietà di tutte le figure ferme. Per la domanda «che ne sarà di questa?» un metodo generale manca, e la stessa difficoltà si presenterà a chi vuole riconoscere un virus dal suo testo.
@@ -351,6 +351,7 @@ show "colonne occupate alla fine" alive(V, 400);
 - M. Gardner, *Mathematical Games. The Fantastic Combinations of John Conway’s New Solitaire Game «Life»*, «Scientific American» 223 (1970), n. 4, pp. 120-123.
 - E. R. Berlekamp, J. H. Conway, R. K. Guy, *Winning Ways for Your Mathematical Plays*, Academic Press, London 1982, volume 2, capitolo 25.
 - J. von Neumann, *Theory of Self-Reproducing Automata*, a cura di A. W. Burks, University of Illinois Press, Urbana 1966.
+- N. Brown e altri, *Conway’s Game of Life is Omniperiodic*, arXiv:2312.02799 (2023).
 - C. Bays, *A Note on the Game of Life in Hexagonal and Pentagonal Tessellations*, «Complex Systems» 15 (2005), pp. 245-252.
 - R. D. Beer, *Autopoiesis and Cognition in the Game of Life*, «Artificial Life» 10 (2004), pp. 309-326.
 - E. F. Moore, *Machine Models of Self-Reproduction*, «Proceedings of Symposia in Applied Mathematics» 14 (1962), pp. 17-33.

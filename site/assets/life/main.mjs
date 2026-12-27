@@ -1,262 +1,357 @@
-// The laboratory of the game of life: the board, its commands, the rule, the forms to lay down, who lives there.
-import { button, el, still } from '../common/dom.mjs';
+// Ludus Vitae: the game of life on the pavement of Themis. Here the parts are put together: the view in relief or the flat
+// one, the time of the board, the hand of the reader, the rule, who lives there, the challenges.
+import { $, button, el, still, tabs } from '../common/dom.mjs';
 import { it } from '../common/i18n.mjs';
+import { recall, remember } from '../common/memory.mjs';
 import { percent, whole } from '../common/numbers.mjs';
-import { Patch } from '../figures/life/patch.mjs';
-import { Sheet } from '../figures/engine/sheet.mjs';
 import { slider } from '../machine/controls.mjs';
-import { pointed } from '../play/canvas.mjs';
-import { attend, film, heads, lay, menu } from '../play/page.mjs';
-import { FORMS, placed, put } from '../system/forms.mjs';
-import { Board, LATTICES, Past } from '../system/life.mjs';
+import { attend, fill, film, lay, menu } from '../play/page.mjs';
+import { handle } from '../relief/camera.mjs';
+import { FORMS, centred, covered, shape, straight } from '../system/forms.mjs';
+import { LATTICES } from '../system/life.mjs';
 import { generator } from '../system/random.mjs';
-import { census } from './census.mjs';
-import { Record } from './record.mjs';
+import { fromAddress, toAddress } from './address.mjs';
+import { groupAt } from './census.mjs';
+import { Course } from './course.mjs';
+import { Hand } from './hand.mjs';
+import { People } from './people.mjs';
+import { Relief } from './relief.mjs';
+import { Switches, told, usual } from './rule.mjs';
 import { Tiles } from './tiles.mjs';
-import { GALLERY, NAMES } from './words.mjs';
+import { Timeline } from './timeline.mjs';
+import { Trail } from './trail.mjs';
 
-const REMEMBERED = 256; // states among which the return is looked for
 const PASSAGE = 170; // milliseconds in which a column rises
 const BLOW = 0.02;
-const LEAST = 110; // the width of the picture of a form, in tenths of a place
-const WIDTHS = { large: 30, medium: 48, small: 76 }; // columns of the board, on a screen as wide as a phone
-const FIRST = { lattice: 'hexagon', size: 'medium', share: 0.4, speed: 8 };
+const FOLLOWED = 2e5; // places: on a wider board what is about to change is not marked
+const DRAWN = 'disegno';
 
-const state = { ...FIRST, board: null, t: 0, playing: false, last: 0, seed: 0, drawing: null };
-const past = new Past(REMEMBERED);
-const canvas = el('canvas', {
-  class: 'pavement',
-  tabindex: '0',
-  role: 'application',
-  'aria-label': it`Il reticolo. Le frecce spostano il segno, la barra spaziatrice posa un sasso o lo toglie`,
-});
-const frame = el('div', { class: 'pavement-frame' }, canvas);
-const tiles = new Tiles(canvas);
-const record = new Record();
-const numbers = el('p', { class: 'numbers' });
+const state = {
+  ...{ lattice: 'hexagon', size: 'small', share: 0.4, speed: 7, seed: 4 },
+  ...{ playing: false, last: 0, cursor: null, drawing: false, foresee: false, ghost: [] },
+};
+const course = new Course();
+const people = new People();
+const scene = $('life');
+let view = null;
+
+// ---- What is written
+const ruleText = el('p', { class: 'rule-text' });
+const count = el('p', { class: 'numbers' });
 const said = el('p', { class: 'said', role: 'status' });
-const people = el('tbody');
 const play = button(it`Avvia`, () => (state.playing ? pause() : start()), { class: 'primary' });
 
-// ---- The course
-/** What is written beside the board; the census only when it is asked for or the board rests, because it takes time. */
-function write(counted = !state.playing) {
-  const { board, t } = state;
-  const { living } = board;
-  numbers.textContent = it`generazione ${whole(t)} · posti occupati ${whole(living)} · ${percent(living / board.cells.length, 1)}`;
-  record.show(t);
-  if (counted) count();
+function write() {
+  const { board, t, living } = course;
+  ruleText.textContent = told(board.rule);
+  count.textContent = it`generazione ${whole(t)} · sassi ${whole(living)} · posti ${whole(board.room)}`;
+  timeline.show(course, usual(board) && !trail.task);
+  if (!state.playing) people.show(course);
 }
-function count() {
-  const { board } = state;
-  const list = census(board);
-  const total = list.reduce((sum, [, many]) => sum + many, 0);
-  people.replaceChildren(
-    ...list
-      .slice(0, 7)
-      .map(([name, many]) =>
-        el(
-          'tr',
-          {},
-          el('th', { scope: 'row' }, name ? NAMES[board.lattice][name] : it`altre figure`),
-          el('td', {}, whole(many)),
-          el('td', {}, percent(many / total, 0)),
-        ),
-      ),
-  );
+function tellReturn() {
+  if (course.cycle === null) return;
+  if (!course.living) {
+    pause();
+    said.textContent = it`Dopo ${whole(course.t)} generazioni il selciato è vuoto.`;
+  } else if (course.cycle === 1)
+    said.textContent = it`Dalla generazione ${whole(course.settled)} nulla cambia più.`;
+  else
+    said.textContent = it`Dalla generazione ${whole(course.settled)} la figura si ripete ogni ${whole(course.cycle)}.`;
+}
+
+// ---- The course
+/** The places to be marked: those of a challenge, those about to change, those under the figure in the hand. */
+function marks() {
+  const { foresee, playing, ghost } = state;
+  const coming = foresee && !playing && course.board.cells.length <= FOLLOWED ? course.coming : [];
+  return [...(trail.task ? trail.lit : []), ...coming, ...ghost];
+}
+function refresh() {
+  view.take(false, marks());
+  animate();
 }
 function step() {
-  const { board } = state;
-  board.step();
-  state.t += 1;
+  const before = course.cycle;
+  course.step();
   state.last = performance.now();
-  tiles.take(true);
-  record.add(board.living);
-  const before = past.cycle;
-  past.look(board, state.t);
-  if (past.cycle !== before) rested();
-}
-/** The board has begun to repeat. */
-function rested() {
-  const { board } = state;
-  if (!board.living) {
+  view.take(true, marks());
+  if (trail.judge(course)) {
     pause();
-    said.textContent = it`Dopo ${whole(state.t)} generazioni il reticolo è vuoto.`;
-  } else if (past.cycle === 1)
-    said.textContent = it`Dalla generazione ${whole(past.entered)} nulla cambia più.`;
-  else
-    said.textContent = it`Dalla generazione ${whole(past.entered)} la figura si ripete ogni ${whole(past.cycle)}.`;
-  count();
-}
-/** One frame: a new generation when its time has come, and the columns that rise and sink meanwhile. */
-const animate = film(now => {
-  if (!state.playing && now - state.last > PASSAGE * 1.2) {
-    tiles.draw();
-    return false;
+    choose('tab-trail');
+    scene.classList.remove('closed');
   }
+  if (course.cycle !== before) tellReturn();
+}
+const animate = film(now => {
   const lasts = 1000 / state.speed;
   if (state.playing && now - state.last >= lasts) {
     step();
-    write(false);
+    write();
   }
   const passage = Math.min(PASSAGE, lasts * 0.8);
-  tiles.draw(still() ? 1 : Math.min(1, Math.max(0, (performance.now() - state.last) / passage)));
-  return true;
+  const progress = still() ? 1 : Math.min(1, Math.max(0, (performance.now() - state.last) / passage));
+  const moves = view.draw(progress, still() ? 0 : now / 1000);
+  return moves || state.playing || progress < 1 || (view.alive && !still());
 });
 function start() {
-  if (!state.board.living) sow();
+  if (!course.living) sow();
   state.playing = true;
   play.textContent = it`Ferma`;
   animate();
 }
 function pause() {
+  if (!state.playing) return;
   state.playing = false;
   play.textContent = it`Avvia`;
   write();
 }
 function once() {
-  if (state.playing) pause();
+  pause();
   step();
   write();
   animate();
 }
-
-// ---- Changes from outside
-/** Something else than the rule has changed the board: what was remembered no longer counts. */
+/** Something else than the rule has changed the board. */
 function touched(text = '') {
-  past.forget();
-  past.look(state.board, state.t);
-  tiles.take();
-  state.last = performance.now();
+  course.touched();
   said.textContent = text;
+  refresh();
   write();
-  animate();
 }
-/** A board begins again from what is on it. */
-function begin(text) {
-  state.t = 0;
-  record.begin(state.board);
-  touched(text);
+function begin(text = '') {
+  course.begin(course.board);
+  said.textContent = text;
+  refresh();
+  write();
+}
+/** The board is no longer that of a challenge. */
+function free() {
+  if (trail.task) trail.list();
+  hand.fixed = false;
 }
 function sow() {
+  free();
   state.seed += 1;
-  state.board.sow(state.share, generator(state.seed));
+  course.board.sow(state.share, generator(state.seed));
   begin(it`Posti riempiti a caso, ${percent(state.share, 0)}.`);
 }
 function clear() {
   pause();
-  state.board.clear();
-  begin(it`Il reticolo è vuoto. Si tocchi un posto per riempirlo.`);
+  free();
+  course.board.clear();
+  begin(it`Il selciato è vuoto. Si tocchi un posto per posarvi un sasso.`);
 }
 function strike() {
   state.seed += 1;
-  state.board.strike(BLOW, generator(state.seed));
+  course.board.strike(BLOW, generator(state.seed));
   touched(it`Due posti su cento sono stati invertiti.`);
 }
-function show(name) {
-  const { lattice, board } = state;
-  const { rule } = FORMS[lattice][name];
-  setRule(rule ?? LATTICES[lattice].rule);
-  board.clear();
-  put(board, name);
-  const text = GALLERY[lattice][name];
-  begin(text);
-  canvas.scrollIntoView({ block: 'nearest' });
-  if (!state.playing) start();
-}
+const timeline = new Timeline(at => {
+  pause();
+  course.back(at);
+  refresh();
+  write();
+});
 
 // ---- The board and its rule
-/** The width that the frame leaves to the board. */
-const room = () => Math.max(260, frame.clientWidth - 20);
-/** Makes a board as large as the frame allows. */
-function build() {
-  const { lattice, size } = state;
-  const width = room();
-  const wide = Math.round(WIDTHS[size] * Math.max(1, Math.min(1.8, width / 420)));
-  const high = Math.round((wide * (width < 560 ? 1.15 : 0.74)) / 2) * 2;
-  state.board = new Board(lattice, wide, high);
-  tiles.cursor = null;
-  tiles.fit(state.board, width);
+/** A new board; the challenges are always on the smallest. */
+function build(rule = LATTICES[state.lattice].rule, size = state.size) {
+  const board = view.board(state.lattice, size, rule);
+  state.ghost = [];
+  course.begin(board);
+  switches.show(board);
 }
-const toggles = el('div', { class: 'rule' });
-/** The switches of the rule: beside how many neighbours a place is born, and beside how many it stays. */
-function showRule() {
-  const { board, lattice } = state;
-  const many = LATTICES[lattice].near(0).length;
-  const row = (name, label, from) =>
-    el(
-      'div',
-      { role: 'group', 'aria-label': label },
-      el('span', {}, label),
-      Array.from({ length: many + 1 - from }, (_, i) => {
-        const k = i + from;
-        const on = board.rule[name].includes(k);
-        return button(whole(k), () => change(name, k), { 'aria-pressed': String(on), class: 'count' });
-      }),
-    );
-  toggles.replaceChildren(row('birth', it`Nasce accanto a`, 1), row('stay', it`Resta accanto a`, 0));
+function renew() {
+  free();
+  build();
+  hand.suit(state.lattice);
+  sow();
 }
-function setRule(rule) {
-  state.board.follow(rule);
-  showRule();
-}
-function change(name, k) {
-  const { rule } = state.board;
-  const list = rule[name].includes(k) ? rule[name].filter(one => one !== k) : [...rule[name], k].sort();
-  const place = [...toggles.querySelectorAll('button')].indexOf(document.activeElement);
-  setRule({ ...rule, [name]: list });
-  toggles.querySelectorAll('button')[place]?.focus();
+const switches = new Switches(rule => {
+  setRule(rule);
   touched(it`La regola è cambiata.`);
+});
+function setRule(rule) {
+  course.board.follow(rule);
+  switches.show(course.board);
 }
 
 // ---- The hand of the reader
-function mark(place, alive) {
-  if (place === null || Boolean(state.board.cells[place]) === alive) return;
-  state.board.set(place, alive);
-  touched();
+const hand = new Hand(({ name, points }) => {
+  state.ghost = [];
+  // On a narrow screen the pavement comes back into view, with only the tools of the figure.
+  scene.classList.toggle('holding', Boolean(points));
+  if (points) scene.classList.add('closed');
+  if (name && !trail.task) lonely(name);
+  if (view && course.board) refresh();
+});
+/** A form that needs a rule of its own brings it along. */
+function lonely(name) {
+  const { rule } = FORMS[state.lattice][name] ?? {};
+  if (!rule) return;
+  setRule(rule);
+  touched(it`Questa figura ha bisogno della propria regola, che è stata impostata.`);
 }
-const under = event => tiles.under(...pointed(tiles, event));
-canvas.addEventListener('pointerdown', event => {
-  if (event.button) return;
-  const place = under(event);
+function put(place) {
+  const { board } = course;
+  if (trail.task) {
+    if (course.t || !(hand.points ? trail.figure(board, hand.points, place) : trail.stone(board, place)))
+      return void (said.textContent = it`Qui la sfida non lo permette.`);
+  } else if (hand.points) for (const one of covered(board, hand.points, place)) board.set(one, true);
+  else board.set(place, !board.cells[place]);
+  state.ghost = [];
+  return touched();
+}
+function pickUp(place) {
+  const { board } = course;
+  const group = groupAt(board, place);
+  if (group.length) hand.take(centred(group.map(point => straight(board.lattice, point))));
+}
+function press(place) {
   if (place === null) return;
-  // A finger that slides scrolls the page, unless the reader has asked to draw with it.
-  if (event.pointerType !== 'touch' || state.drawing) {
-    canvas.setPointerCapture(event.pointerId);
-    state.stroke = !state.board.cells[place];
-    mark(place, state.stroke);
-  } else state.tapped = place;
-});
-canvas.addEventListener('pointermove', event => {
-  if (state.stroke !== undefined) mark(under(event), state.stroke);
-});
-canvas.addEventListener('pointerup', event => {
-  if (state.tapped !== undefined && under(event) === state.tapped)
-    mark(state.tapped, !state.board.cells[state.tapped]);
-  state.stroke = state.tapped = undefined;
-});
-canvas.addEventListener('pointercancel', () => {
-  state.stroke = state.tapped = undefined;
-});
+  if (hand.picking) pickUp(place);
+  else put(place);
+}
+/** A line of stones drawn with one movement: where the reader has asked for it, and with the mouse on the flat view. */
+function stroke(event, first) {
+  const free = !trail.task && !hand.points && !hand.picking;
+  if (first && !(free && (state.drawing || (!view.alive && event.pointerType === 'mouse')))) return false;
+  const { board } = course;
+  const place = view.under(event);
+  if (place === null) return true;
+  if (first) state.stroke = !board.cells[place];
+  if (Boolean(board.cells[place]) !== state.stroke) {
+    board.set(place, state.stroke);
+    touched();
+  }
+  return true;
+}
+function hover(event) {
+  if (event.pointerType !== 'mouse' || !hand.points || course.board.cells.length > FOLLOWED) return;
+  const place = view.under(event);
+  state.ghost = place === null ? [] : covered(course.board, hand.points, place);
+  refresh();
+}
 const ARROWS = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] };
-canvas.addEventListener('keydown', event => {
-  const { board } = state;
-  const at = tiles.cursor ?? board.at(board.wide >> 1, board.high >> 1);
+function key(event) {
+  const { board } = course;
+  const at = state.cursor ?? view.middle;
   if (ARROWS[event.key]) {
     const [dx, dy] = ARROWS[event.key];
-    tiles.cursor = board.at((at % board.wide) + dx, Math.floor(at / board.wide) + dy);
-    state.last = performance.now();
+    if (event.shiftKey) view.camera.turn(-dx * 0.12, dy * 0.08);
+    else {
+      const next = board.at((at % board.wide) + dx, Math.floor(at / board.wide) + dy);
+      state.cursor = view.cursor = board.holds(next) ? next : at;
+    }
     animate();
   } else if (event.key === ' ') {
-    tiles.cursor = at;
-    mark(at, !board.cells[at]);
+    state.cursor = view.cursor = at;
+    press(at);
   } else return;
   event.preventDefault();
-});
-canvas.addEventListener('blur', () => {
-  tiles.cursor = null;
+}
+
+// ---- The view
+/** The canvas and its hands; in relief where the browser can, or where the reader asks for it. */
+function look(wanted, forced = false) {
+  const canvas = el('canvas', {
+    class: 'board',
+    tabindex: '0',
+    role: 'application',
+    'aria-label': it`Il selciato. Le frecce spostano il segno, la barra spaziatrice posa un sasso o la figura in mano, le frecce con Maiuscole girano la vista`,
+  });
+  scene.querySelector('.board')?.remove();
+  scene.prepend(canvas);
+  try {
+    view = wanted === 'flat' ? new Tiles(canvas) : new Relief(canvas, forced);
+  } catch {
+    return look('flat');
+  }
+  handle(canvas, view.camera, { tap: event => press(view.under(event)), stroke, hover, changed: animate });
+  canvas.addEventListener('keydown', key);
+  canvas.addEventListener('blur', () => {
+    state.cursor = view.cursor = null;
+    animate();
+  });
+  scene.classList.toggle('flat', !view.alive);
+  return view.alive ? 'relief' : 'flat';
+}
+/** The reader prefers one of the two views. */
+function prefer(kind) {
+  remember(DRAWN, kind);
+  drawing.querySelector('select').value = look(kind, true);
+  renew();
+}
+const near = button(it`Da vicino`, () => approach(!view.near));
+function approach(close, at = null) {
+  view.approach?.(close, !still(), at);
+  near.textContent = close ? it`Isola intera` : it`Da vicino`;
   animate();
+}
+const zoom = (label, sign, by) =>
+  button(
+    sign,
+    () => {
+      view.camera.approach(by);
+      animate();
+    },
+    { 'aria-label': label, class: 'zoom' },
+  );
+
+// ---- The challenges
+const trail = new Trail({
+  open(task) {
+    pause();
+    state.lattice = task.lattice;
+    places.querySelector('select').value = task.lattice;
+    hand.fixed = Boolean(task.hand);
+    build(undefined, 'small');
+    hand.suit(task.lattice);
+    trail.furnish(course.board, view.heart);
+    if (task.hand) hand.take(shape(task.lattice, task.hand));
+    begin(trail.text);
+    approach(true, view.heart);
+    if (task.hand) choose('tab-forms');
+    scene.classList.toggle('closed', Boolean(task.hand));
+  },
+  leave() {
+    hand.fixed = false;
+    renew();
+    approach(false);
+  },
 });
+
+// ---- Sharing
+async function share() {
+  const address = toAddress(course.board);
+  if (!address)
+    return void (said.textContent = it`Un indirizzo può contenere una figura, e qui ce n’è troppa o nessuna.`);
+  history.replaceState(null, '', address);
+  try {
+    await navigator.clipboard.writeText(location.href);
+    said.textContent = it`L’indirizzo della figura è stato copiato.`;
+  } catch {
+    said.textContent = it`La figura è scritta nell’indirizzo della pagina, che si può copiare.`;
+  }
+  return undefined;
+}
+/** The figure that has arrived with the address of the page. */
+function arrived() {
+  const found = fromAddress(location.hash);
+  if (!found) return false;
+  state.lattice = found.lattice;
+  places.querySelector('select').value = found.lattice;
+  build(found.rule);
+  hand.suit(found.lattice);
+  if (!found.points.length) {
+    sow();
+    return true;
+  }
+  for (const place of covered(course.board, found.points, view.heart)) course.board.set(place, true);
+  begin(it`Una figura arrivata con l’indirizzo della pagina.`);
+  approach(true, view.heart);
+  return true;
+}
 
 // ---- The page
 /** A menu for a part of the state on which the whole board depends. */
@@ -270,145 +365,128 @@ const choice = (label, name, options) =>
     },
     state[name],
   );
-/** The picture of a form, drawn as in the figures of the chapter. */
-function picture(lattice, name) {
-  const points = placed(lattice, name);
-  const [xs, ys] = [0, 1].map(k => points.map(point => point[k]));
-  const [left, top] = [Math.min(...xs), Math.floor(Math.min(...ys) / 2) * 2];
-  const [wide, high] = [Math.max(...xs) - left + 1, Math.max(...ys) - top + 1];
-  const scene = new Sheet('');
-  const patch = new Patch(scene, { lattice, wide, high, size: 10 });
-  patch.fill(
-    points.map(([x, y]) => [x - left, y - top]),
-    'blue',
-  );
-  const drawing = scene.frame();
-  const [width, height] = patch.measures;
-  const [w, h] = [Math.max(LEAST, width + 8), Math.max(LEAST / 2, height + 8)]; // a small form is not enlarged too much
-  drawing.setAttribute('viewBox', `${(width - w) / 2} ${(height - h) / 2} ${w} ${h}`);
-  for (const name of ['role', 'aria-label', 'tabindex']) drawing.removeAttribute(name);
-  drawing.setAttribute('aria-hidden', 'true');
-  return drawing;
-}
-const cards = el('ul', { class: 'forms' });
-function gallery() {
-  const { lattice } = state;
-  cards.replaceChildren(
-    ...Object.entries(GALLERY[lattice]).map(([name, about]) =>
-      el(
-        'li',
-        {},
-        el(
-          'button',
-          { type: 'button', onclick: () => show(name) },
-          el('span', { class: 'picture' }, picture(lattice, name)),
-          el('strong', {}, NAMES[lattice][name]),
-          el('span', { class: 'about' }, about),
-        ),
-      ),
-    ),
-  );
-}
-function renew() {
-  build();
-  showRule();
-  gallery();
-  sow();
-}
-const drawn = button(
-  it`Disegna con il dito`,
-  () => {
-    state.drawing = !state.drawing;
-    drawn.setAttribute('aria-pressed', String(state.drawing));
-    canvas.classList.toggle('drawing', state.drawing);
-  },
-  { 'aria-pressed': 'false', class: 'finger' },
+const places = choice(it`Posti`, 'lattice', [
+  ['hexagon', it`esagoni`],
+  ['square', it`quadrati`],
+]);
+const sizes = choice(it`Isola`, 'size', [
+  ['small', it`piccola`],
+  ['medium', it`media`],
+  ['large', it`grande`],
+]);
+const drawing = menu(
+  it`Disegno`,
+  [
+    ['relief', it`in rilievo`],
+    ['flat', it`piano`],
+  ],
+  prefer,
+  'relief',
 );
-lay(
-  'life',
-  el(
-    'div',
-    { class: 'tools' },
-    choice(it`Posti`, 'lattice', [
-      ['hexagon', it`esagoni`],
-      ['square', it`quadrati`],
-    ]),
-    choice(it`Grandezza`, 'size', [
-      ['large', it`grandi`],
-      ['medium', it`medi`],
-      ['small', it`piccoli`],
-    ]),
-  ),
-  el(
-    'div',
-    { class: 'desk' },
-    el(
-      'div',
-      {},
-      frame,
-      el(
-        'div',
-        { class: 'tools', role: 'group', 'aria-label': it`Comandi` },
-        play,
-        button(it`Un passo`, once),
-        button(it`Riempi a caso`, sow),
-        button(it`Colpisci`, strike),
-        button(it`Svuota`, clear),
-        drawn,
-      ),
-      numbers,
-      said,
-      el(
-        'div',
-        { class: 'told' },
-        record.node,
-        el(
-          'table',
-          {},
-          el('caption', {}, it`Chi abita il reticolo`),
-          heads([it`figura`, it`quante`, it`quota`]),
-          people,
-        ),
-      ),
-    ),
-    el(
-      'div',
-      { class: 'side' },
+const flag = (label, name, changed) => {
+  const one = button(
+    label,
+    () => {
+      state[name] = !state[name];
+      one.setAttribute('aria-pressed', String(state[name]));
+      changed();
+    },
+    { 'aria-pressed': 'false' },
+  );
+  return one;
+};
+const PANELS = [
+  ['forms', it`Figure`, () => [hand.node]],
+  [
+    'pavement',
+    it`Selciato`,
+    () => [
+      el('div', { class: 'choices' }, places, sizes, drawing),
       slider({
         label: it`Generazioni al secondo`,
-        min: 1,
-        max: 30,
-        step: 1,
-        value: state.speed,
-        show: whole,
+        ...{ min: 1, max: 30, step: 1, value: state.speed, show: whole },
         change: value => (state.speed = value),
       }),
       slider({
         label: it`Quota da riempire a caso`,
-        min: 0.05,
-        max: 0.95,
-        step: 0.05,
-        value: state.share,
-        show: value => percent(value, 0),
+        ...{ min: 0.05, max: 0.95, step: 0.05, value: state.share, show: value => percent(value, 0) },
         change: value => (state.share = value),
       }),
-      el('h2', {}, it`La regola`),
-      toggles,
+      switches.node,
       button(it`Riporta la regola del capitolo`, () => {
         setRule(LATTICES[state.lattice].rule);
         touched(it`La regola è di nuovo quella del capitolo.`);
       }),
-    ),
+    ],
+  ],
+  ['people', it`Abitanti`, () => [people.node]],
+  ['trail', it`Sfide`, () => [trail.node]],
+];
+const tablist = el(
+  'div',
+  { class: 'tabs', role: 'tablist', 'aria-label': it`Strumenti` },
+  PANELS.map(([id, name]) =>
+    el('button', { type: 'button', role: 'tab', id: 'tab-' + id, 'aria-controls': 'panel-' + id }, name),
   ),
-  el('section', {}, el('h2', {}, it`Figure da posare`), cards),
 );
-renew();
+const panels = PANELS.map(([id, , inside]) =>
+  el(
+    'div',
+    { role: 'tabpanel', id: 'panel-' + id, 'aria-labelledby': 'tab-' + id, tabindex: '0', hidden: true },
+    inside(),
+  ),
+);
+/** On a narrow screen a panel covers the island: touching its name again closes it. */
+let shown = null;
+const choose = tabs(tablist, id => {
+  const closed = shown === id && !scene.classList.contains('closed');
+  scene.classList.toggle('closed', closed);
+  shown = id;
+  for (const panel of panels) panel.hidden = panel.id !== id.replace('tab', 'panel');
+});
+scene.querySelector('.titles').append(ruleText, count);
+lay(
+  'life-parts',
+  el(
+    'div',
+    { class: 'views', role: 'group', 'aria-label': it`Vista` },
+    near,
+    zoom(it`Avvicina`, '+', 0.8),
+    zoom(it`Allontana`, '−', 1.25),
+  ),
+  el('div', { class: 'drawer' }, tablist, panels),
+  el(
+    'div',
+    { class: 'dock' },
+    said,
+    el(
+      'div',
+      { class: 'keys', role: 'group', 'aria-label': it`Comandi` },
+      play,
+      button(it`Un passo`, once),
+      button(it`Riempi a caso`, sow),
+      button(it`Colpisci`, strike),
+      button(it`Svuota`, clear),
+      flag(it`Disegna`, 'drawing', () => scene.classList.toggle('drawing', state.drawing)),
+      flag(it`Anteprima`, 'foresee', refresh),
+      button(it`Condividi`, share),
+    ),
+    timeline.node,
+  ),
+);
+fill(scene);
+const wanted = recall(DRAWN);
+drawing.querySelector('select').value = look(wanted === 'flat' ? 'flat' : 'relief', wanted === 'relief');
+choose('tab-forms');
+scene.classList.add('closed');
+if (!arrived()) renew();
 attend({
   dress: () => {
-    tiles.dress();
+    view.dress();
     animate();
   },
-  room,
+  room: () => (view.alive ? 0 : scene.clientWidth),
   renew,
 });
+addEventListener('resize', animate);
 document.documentElement.dataset.ready = 'true';

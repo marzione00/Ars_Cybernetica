@@ -189,7 +189,15 @@ def workshop(driver, base):
 
 def narrow(base):
     with firefox(width=500, height=800) as driver:
-        labs = ('lab.html', 'gioco-della-vita.html', 'lampade.html', 'pianeta.html', 'gioco.html')
+        labs = (
+            'lab.html',
+            'gioco-della-vita.html',
+            'atlante-delle-regole.html',
+            'museo-dei-periodi.html',
+            'lampade.html',
+            'pianeta.html',
+            'gioco.html',
+        )
         for address in ('', *labs, *(path + '/' for path in CHAPTERS)):
             driver.get(base + address)
             time.sleep(0.4)

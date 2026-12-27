@@ -2177,46 +2177,125 @@ export default {
   'La lampada {0} osserva: {1}.': 'Lamp {0} watches: {1}.',
   'La lampada {0} non osserva nessuno.': 'Lamp {0} watches nobody.',
   'Le risposte della regola': 'The answers of the rule',
+  // life/atlas.mjs
+  Territori: 'Territories',
+  Continenti: 'Continents',
+  Dedalo: 'Maze',
+  Favo: 'Honeycomb',
+  Scogli: 'Reefs',
+  Corridoi: 'Corridors',
+  'La mappa delle regole. Le frecce passano da una regola a quella vicina':
+    'The map of the rules. The arrows go from a rule to the next one',
+  'La regola scelta, all’opera': 'The chosen rule, at work',
+  'Portala sull’isola': 'Take it to the island',
+  'si svuota': 'it empties',
+  'si ferma': 'it stops',
+  'si ripete': 'it repeats',
+  'si calma dopo molto': 'it calms down after long',
+  'resta agitata': 'it stays restless',
+  Esito: 'Outcome',
+  'Si calma dopo': 'It calms down after',
+  'oltre {0} generazioni': 'more than {0} generations',
+  '{0} generazioni': '{0} generations',
+  'Posti occupati': 'Places occupied',
+  'Sei luoghi da visitare': 'Six places to visit',
+  // life/hand.mjs
+  'La figura in mano': 'The shape in the hand',
+  Gira: 'Turn',
+  Rifletti: 'Reflect',
+  Conserva: 'Keep',
+  'Posa la mano': 'Put it down',
+  'Prendi una figura dal selciato': 'Take a shape from the pavement',
+  'La mia raccolta': 'My collection',
+  'Si tocchi una figura sul selciato: entra nella mano con tutti i sassi che la toccano.':
+    'Touch a shape on the pavement: it enters the hand with all the stones that touch it.',
+  'La figura si posa toccando il selciato.': 'The shape is laid by touching the pavement.',
+  'Con la mano vuota ogni tocco posa un sasso, o lo toglie.':
+    'With an empty hand every touch lays a stone, or takes it away.',
+  'Una figura della raccolta, conservata in questo browser.':
+    'A shape of the collection, kept in this browser.',
   // life/main.mjs
-  'Il reticolo. Le frecce spostano il segno, la barra spaziatrice posa un sasso o lo toglie':
-    'The board. The arrows move the mark, the space bar lays a stone or removes it',
-  'generazione {0} · posti occupati {1} · {2}': 'generation {0} · occupied places {1} · {2}',
-  'altre figure': 'other shapes',
-  'Dopo {0} generazioni il reticolo è vuoto.': 'After {0} generations the board is empty.',
+  'generazione {0} · sassi {1} · posti {2}': 'generation {0} · stones {1} · places {2}',
+  'Dopo {0} generazioni il selciato è vuoto.': 'After {0} generations the pavement is empty.',
   'Dalla generazione {0} nulla cambia più.': 'From generation {0} nothing changes any more.',
   'Dalla generazione {0} la figura si ripete ogni {1}.': 'From generation {0} the pattern repeats every {1}.',
   Ferma: 'Stop',
   'Posti riempiti a caso, {0}.': 'Places filled at random, {0}.',
-  'Il reticolo è vuoto. Si tocchi un posto per riempirlo.': 'The board is empty. Touch a place to fill it.',
+  'Il selciato è vuoto. Si tocchi un posto per posarvi un sasso.':
+    'The pavement is empty. Touch a place to lay a stone there.',
   'Due posti su cento sono stati invertiti.': 'Two places in every hundred have been inverted.',
-  'Nasce accanto a': 'Fills beside',
-  'Resta accanto a': 'Stays beside',
   'La regola è cambiata.': 'The rule has changed.',
-  'Disegna con il dito': 'Draw with a finger',
+  'Questa figura ha bisogno della propria regola, che è stata impostata.':
+    'This shape needs a rule of its own, which has been set.',
+  'Qui la sfida non lo permette.': 'The challenge does not allow it here.',
+  'Il selciato. Le frecce spostano il segno, la barra spaziatrice posa un sasso o la figura in mano, le frecce con Maiuscole girano la vista':
+    'The pavement. The arrows move the mark, the space bar lays a stone or the shape in the hand, the arrows with Shift turn the view',
+  'Da vicino': 'Closer',
+  'Isola intera': 'Whole island',
+  'Un indirizzo può contenere una figura, e qui ce n’è troppa o nessuna.':
+    'An address can hold a shape, and here there is too much of it, or none.',
+  'L’indirizzo della figura è stato copiato.': 'The address of the shape has been copied.',
+  'La figura è scritta nell’indirizzo della pagina, che si può copiare.':
+    'The shape is written in the address of the page, which can be copied.',
+  'Una figura arrivata con l’indirizzo della pagina.': 'A shape that arrived with the address of the page.',
   Posti: 'Places',
   esagoni: 'hexagons',
   quadrati: 'squares',
-  Grandezza: 'Size',
-  grandi: 'large',
-  medi: 'medium',
-  piccoli: 'small',
+  Isola: 'Island',
+  piccola: 'small',
+  media: 'medium',
+  grande: 'large',
+  Disegno: 'Drawing',
+  'in rilievo': 'in relief',
+  piano: 'flat',
+  Figure: 'Shapes',
+  Selciato: 'Pavement',
+  'Generazioni al secondo': 'Generations per second',
+  'Quota da riempire a caso': 'Share to fill at random',
+  'Riporta la regola del capitolo': 'Restore the rule of the chapter',
+  'La regola è di nuovo quella del capitolo.': 'The rule is again that of the chapter.',
+  Abitanti: 'Inhabitants',
+  Sfide: 'Challenges',
+  Strumenti: 'Tools',
+  Vista: 'View',
+  Avvicina: 'Approach',
+  Allontana: 'Move away',
   'Un passo': 'One step',
   'Riempi a caso': 'Fill at random',
   Colpisci: 'Strike',
   Svuota: 'Empty',
-  'Chi abita il reticolo': 'Who lives on the board',
+  Disegna: 'Draw',
+  Anteprima: 'Preview',
+  Condividi: 'Share',
+  // life/museum.mjs
+  'periodo {0}': 'period {0}',
+  'Nessuna figura può stare ferma.': 'No shape can stand still.',
+  'Nessuna figura trovata.': 'No shape found.',
+  'La figura di periodo {0}, in moto': 'The shape of period {0}, in motion',
+  '{0} sassi, dalla raccolta di chi legge': '{0} stones, from the collection of the reader',
+  '{0} sassi': '{0} stones',
+  // life/people.mjs
+  'Chi abita il selciato': 'Who lives on the pavement',
   quante: 'how many',
-  'Generazioni al secondo': 'Generations per second',
-  'Quota da riempire a caso': 'Share to fill at random',
-  'La regola': 'The rule',
-  'Riporta la regola del capitolo': 'Restore the rule of the chapter',
-  'La regola è di nuovo quella del capitolo.': 'The rule is again that of the chapter.',
-  'Figure da posare': 'Shapes to lay down',
-  // life/record.mjs
+  'altre figure': 'other shapes',
+  // life/rule.mjs
+  'Nasce accanto a {0}. Resta accanto a {1}.': 'Born beside {0}. Stays beside {1}.',
+  'Nasce accanto a': 'Fills beside',
+  'Resta accanto a': 'Stays beside',
+  // life/timeline.mjs
   'le ceneri': 'the ash',
-  'La quota dei posti occupati nelle ultime generazioni; una linea tratteggiata indica quella che resta di solito':
-    'The share of places occupied in the latest generations; a dashed line marks the one that usually remains',
-  'quota dei posti occupati': 'share of occupied places',
+  'Torna a una generazione passata': 'Go back to a past generation',
+  'generazione {0}, {1} dei posti': 'generation {0}, {1} of the places',
+  // life/trail.mjs
+  'Dodici sfide, da ciò che resta a ciò che calcola. Risolte: {0}.':
+    'Twelve challenges, from what stays to what calculates. Solved: {0}.',
+  'Un aiuto': 'A hint',
+  'Tutte le sfide': 'All the challenges',
+  'Resta un sasso da posare.': 'One stone is left to lay.',
+  'Restano {0} sassi da posare.': '{0} stones are left to lay.',
+  'Riuscita. {0}': 'Solved. {0}',
+  'La prossima': 'The next one',
+  'Questa volta no. {0}': 'Not this time. {0}',
   // life/words.mjs
   alveare: 'beehive',
   barca: 'boat',
@@ -2268,6 +2347,88 @@ export default {
   'Ventiquattro sassi, con un periodo di dodici onde.': 'Twenty-four stones, with a period of twelve waves.',
   'Un disegno con la simmetria di un cristallo di neve. Cambia aspetto a ogni onda e la conserva, se il selciato è abbastanza grande.':
     'A design with the symmetry of a snow crystal. It changes its looks at every wave and keeps the symmetry, if the pavement is large enough.',
+  Restare: 'Staying',
+  'Sui quadrati, con quattro sassi, ottenere una figura che non cambi più.':
+    'On squares, with four stones, obtain a shape that no longer changes.',
+  'Ogni sasso deve averne accanto due o tre, e nessun posto vuoto esattamente tre.':
+    'Every stone must have two or three beside it, and no empty place exactly three.',
+  'È il blocco. Sugli esagoni una figura immobile non esiste, e il capitolo 4 dimostra perché.':
+    'It is the block. On hexagons a still shape does not exist, and chapter 4 proves why.',
+  Battere: 'Beating',
+  'Sugli esagoni, con due sassi, ottenere una figura che ritorni ogni due generazioni.':
+    'On hexagons, with two stones, obtain a shape that comes back every two generations.',
+  'Un posto vuoto si riempie quando ne tocca esattamente due.':
+    'An empty place fills when it touches exactly two.',
+  'È la coppia, la figura che resta più spesso dopo un inizio a caso.':
+    'It is the pair, the shape that remains most often after a random beginning.',
+  'Quattro tempi': 'Four beats',
+  'Con tre sassi ottenere una figura che ritorni uguale ogni quattro generazioni.':
+    'With three stones obtain a shape that comes back the same every four generations.',
+  'I tre sassi non si toccano. Uno si trova fra gli altri due, spostato da un lato.':
+    'The three stones do not touch. One lies between the other two, moved to one side.',
+  'È la trottola, che ha ora tre sassi e ora quattro.':
+    'It is the top, which now has three stones and now four.',
+  'Tre tempi': 'Three beats',
+  'Con non più di sei sassi ottenere una figura che ritorni ogni tre generazioni.':
+    'With no more than six stones obtain a shape that comes back every three generations.',
+  'Si lasci un posto vuoto nel mezzo.': 'Leave an empty place in the middle.',
+  'È l’anello. Con non più di sei sassi, in un cerchio di sette posti, tre è l’unico periodo dispari possibile.':
+    'It is the ring. With no more than six stones, in a circle seven places wide, three is the only odd period possible.',
+  'Il sasso che manca': 'The missing stone',
+  'A questa figura manca un sasso. Con quello giusto si mette in cammino.':
+    'This shape lacks a stone. With the right one it sets off.',
+  'Si cerchi la simmetria. La figura intera è uguale alla propria immagine in uno specchio inclinato.':
+    'Look for the symmetry. The whole shape is equal to its own image in a slanting mirror.',
+  'È l’aliante. Ogni cinque generazioni si ritrova uguale, un posto più in là.':
+    'It is the glider. Every five generations it is the same again, one place farther on.',
+  Mirare: 'Aiming',
+  'Un posto è acceso. Si posi l’aliante ad almeno {0} passi, in modo che vi arrivi.':
+    'One place is lit. Lay the glider at least {0} steps away, so that it gets there.',
+  'L’aliante avanza lungo una delle sei direzioni del selciato, e il comando «Gira» le percorre tutte.':
+    'The glider advances along one of the six directions of the pavement, and the command “Turn” goes through all of them.',
+  'L’aliante ha portato un segnale da un luogo a un altro. È quanto serve per comunicare.':
+    'The glider has carried a signal from one place to another. It is all that is needed to communicate.',
+  Sparire: 'Vanishing',
+  'Un aliante è in cammino. Se ne posi un secondo che lo incontri, e che non lasci nulla.':
+    'A glider is on its way. Lay a second one that meets it, and leaves nothing.',
+  'Si provi a mandarglielo incontro dalla direzione opposta, spostato di poco.':
+    'Try sending it from the opposite direction, slightly to one side.',
+  'I due segnali si sono cancellati. La maggior parte degli urti lascia invece qualche resto.':
+    'The two signals have cancelled each other. Most collisions leave some remains instead.',
+  'Costruire con un urto': 'Building with a collision',
+  'Dall’incontro di due alianti deve restare una coppia, e niente altro.':
+    'From the meeting of two gliders a pair must remain, and nothing else.',
+  'I due devono venirsi incontro sulla stessa linea, e la loro distanza deve essere dispari.':
+    'The two must come towards each other along the same line, and their distance must be odd.',
+  'Un urto può depositare una figura dove si vuole. Una macchina che costruisce comincia da qui.':
+    'A collision can lay a shape wherever one likes. A machine that builds begins from here.',
+  'La porta': 'The gate',
+  'Lasciato solo, l’aliante attraversa i posti accesi. Se ne posi un altro che lo fermi prima, senza lasciare nulla.':
+    'Left alone, the glider crosses the lit places. Lay another one that stops it earlier, without leaving anything.',
+  'Il secondo aliante può arrivare di lato, e deve incontrare il primo entro trenta generazioni.':
+    'The second glider can come from the side, and must meet the first within thirty generations.',
+  'Se A è l’aliante che c’era e B il secondo, i posti accesi rispondono «A e non B». Con molte porte come questa si compone qualunque calcolo.':
+    'If A is the glider that was there and B the second one, the lit places answer “A and not B”. With many gates like this any calculation can be composed.',
+  'Dodici tempi': 'Twelve beats',
+  'Con cinque sassi ottenere una figura che ritorni ogni dodici generazioni.':
+    'With five stones obtain a shape that comes back every twelve generations.',
+  'Due sassi si toccano, e gli altri tre stanno a due passi, in modo da formare un arco.':
+    'Two stones touch, and the other three lie two steps apart, so as to form an arc.',
+  'Fra i 435.897 modi di posare cinque sassi in un cerchio di sette posti, 648 danno questo periodo.':
+    'Of the 435,897 ways of laying five stones in a circle seven places wide, 648 give this period.',
+  'Vita lunga': 'A long life',
+  'Con quattro sassi, far durare il cambiamento almeno {0} generazioni.':
+    'With four stones, make the change last at least {0} generations.',
+  'Due coppie di sassi, a tre passi l’una dall’altra.': 'Two pairs of stones, three steps apart.',
+  'In un cerchio di sette posti nessun altro inizio con quattro sassi dura di più.':
+    'In a circle seven places wide no other beginning with four stones lasts longer.',
+  'Cinque sassi, molto rumore': 'Five stones, much noise',
+  'Sui quadrati, con cinque sassi, far durare il cambiamento almeno {0} generazioni.':
+    'On squares, with five stones, make the change last at least {0} generations.',
+  'Tre sassi in colonna, uno accanto a quello di mezzo, uno accanto a quello in cima, dall’altra parte.':
+    'Three stones in a column, one beside the middle one, one beside the top one, on the other side.',
+  'È il pentomino che Conway seguì a mano. Su un reticolo senza confini si calma dopo 1.103 generazioni.':
+    'It is the pentomino that Conway followed by hand. On a boundless board it calms down after 1,103 generations.',
   // machine/curve.mjs
   '{0} al variare di {1}': '{0} as {1} changes',
   'Ogni punto è la media di {0} campioni. La linea verticale indica il valore scelto con il cursore.':

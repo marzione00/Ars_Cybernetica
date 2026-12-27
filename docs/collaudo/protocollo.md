@@ -40,5 +40,5 @@ Da ripetere su un iPhone, o su un Mac con Safari, e su un telefono Android. Si a
 | 10. Aprire il libro dal sito personale | Si apre nella finestra del sito, e «Torna al sito» la chiude |
 | 11. Aprire «Laboratori», poi «Coabitanti», scegliere «Diffondersi», toccare un esagono tratteggiato e concludere il turno | L’esagono si segna al tocco, le altre specie rispondono, la temperatura cambia |
 | 12. Aprire «Laboratori», poi «Costruisci un pianeta», e toccare «Con i microbi» | Il pianeta entra nello schermo, la storia scorre per nove secondi, poi compare il giudizio |
-| 13. Aprire «Il gioco della vita», toccare «Svuota», posare alcuni sassi con il dito, poi l’aliante della galleria | Un tocco posa e toglie un sasso, la pagina scorre se il dito si muove, l’aliante cammina |
+| 13. Aprire «Ludus Vitae», girare l’isola con un dito e avvicinarla con due, toccare «Svuota», posare alcuni sassi, poi un aliante scelto fra le figure, e toccare «Avvia» | L’isola si muove senza scatti, un tocco posa un sasso dove cade, l’aliante cammina, il cursore del tempo lo riporta indietro |
 | 14. Aprire «Le lampade di Kauffman», toccare una lampada e poi «Un rintocco» più volte | In rosso le lampade alterate; la mappa degli stati segna il cammino della rete |

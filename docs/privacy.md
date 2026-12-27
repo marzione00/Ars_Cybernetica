@@ -5,10 +5,11 @@ Il sito è statico: non richiede account, non contiene un database remoto, non u
 | Che cosa resta sul dispositivo | Dove | Come si elimina |
 |---|---|---|
 | la scelta del tema, `lab-tema`, e il livello di lettura, `cybernetica-livello` | localStorage | cancellando i dati del sito nel browser |
+| in Ludus Vitae: le figure conservate, `cybernetica-figure`, le sfide risolte, `cybernetica-sfide`, e il disegno preferito, `cybernetica-disegno` | localStorage | cancellando i dati del sito nel browser |
 | una copia dei file del sito, per l’uso senza rete | Cache Storage, con un nome che comincia per `cybernetica` | cancellando i dati del sito nel browser |
 
 - **Programmi.** Restano nella pagina finché è aperta. Per conservarli si scarica il file o si copia il collegamento.
-- **Collegamenti.** «Copia collegamento» scrive il programma nell’indirizzo, dopo il segno `#`. Questa parte non viene inviata al server; chi riceve l’indirizzo la può leggere.
+- **Collegamenti.** «Copia collegamento» scrive il programma nell’indirizzo, dopo il segno `#`. Lo stesso fa «Condividi» di Ludus Vitae con una figura e la sua regola. Questa parte non viene inviata al server; chi riceve l’indirizzo la può leggere.
 - **Origine condivisa.** Le pagine pubblicate sotto lo stesso dominio `marzione00.github.io` condividono l’archivio del browser: la scelta del tema vale anche per gli altri libri della collana.
 - **Collegamenti esterni.** Le pagine citate si aprono su altri siti, che seguono le proprie regole. Il sito non comunica loro la pagina di provenienza (`no-referrer`).
 

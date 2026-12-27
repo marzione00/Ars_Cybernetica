@@ -84,7 +84,15 @@ def watched(context, base):
     page = context.new_page()
     page.wrong = []
     page.on('pageerror', lambda error: page.wrong.append(str(error)))
-    page.on('console', lambda m: page.wrong.append(m.text) if m.type in ('error', 'warning') else None)
+    # The driver of the graphics card complains of its own slowness when a picture is read: it is no fault of the page.
+    page.on(
+        'console',
+        lambda m: (
+            page.wrong.append(m.text)
+            if m.type in ('error', 'warning') and 'GL Driver Message' not in m.text
+            else None
+        ),
+    )
     page.on(
         'request',
         lambda r: (

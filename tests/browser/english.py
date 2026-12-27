@@ -34,16 +34,31 @@ def main():
             page.get_by_role('button', name='Adapt').click()
             page.get_by_role('button', name='End the turn').click()
             read(page, 'game')
-        page.goto(base + 'en/game-of-life.html')
+        ready(page, base + 'en/game-of-life.html')
         for lattice in ('squares', 'hexagons'):
+            page.click('#tab-pavement')
             page.get_by_role('combobox', name='Places').select_option(label=lattice)
+            page.click('#tab-forms')
             for card in page.locator('.forms button').all():
                 card.click()
                 read(page, 'life')
-            page.get_by_role('button', name='Stop').click()
-            for name in ('Strike', 'Empty', 'One step', 'Fill at random', 'Restore the rule of the chapter'):
+            for name in ('Put it down', 'Strike', 'Empty', 'One step', 'Fill at random', 'Preview', 'Share'):
                 page.get_by_role('button', name=name, exact=True).click()
                 read(page, 'life')
+        page.click('#tab-people')
+        read(page, 'life')
+        page.click('#tab-trail')
+        for i in range(page.locator('.trail li').count()):
+            page.click('#tab-trail')
+            page.locator('.trail li button').nth(i).click()
+            read(page, 'life')
+            page.click('#tab-trail')
+            page.get_by_role('button', name='A hint').click()
+            read(page, 'life')
+            page.get_by_role('button', name='All the challenges').click()
+        for name in ('en/atlas-of-rules.html', 'en/museum-of-periods.html'):
+            ready(page, base + name)
+            read(page, name)
         page.goto(base + 'en/lamps.html')
         for number in ('10', '30', '100'):
             page.get_by_role('combobox', name='Lamps').select_option(label=number)

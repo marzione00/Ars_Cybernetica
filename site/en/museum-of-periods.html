@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-T069sS2+mkmi/qCUb26cID0ntsO8okbO6mtBw0b2508='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="author" content="Marzio De Corato">
+  <meta name="theme-color" content="#090b0a">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="The shapes of the game of life on hexagons that come back equal to themselves, ordered by period, and the places still empty.">
+  <title>Museum of the periods · Ars Cybernetica</title>
+  <link rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+  <link rel="alternate" hreflang="it" href="../museo-dei-periodi.html">
+  <link rel="alternate" hreflang="en" href="museum-of-periods.html">
+  <link rel="manifest" href="../en/manifest.webmanifest">
+  <link rel="icon" href="../assets/images/mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/images/icon-192.png">
+  <script src="../assets/common/guard.js" integrity="sha384-6QuerTVsMJKXvNb6e+3UdRvF0+sxmsR5MUZ0dir5NWIRSVXd/u8xlvcEl/WrARDh"></script>
+  <script src="../assets/common/theme.js" integrity="sha384-1nfH/WyuoRvaSjlDT1fGQgypmnRkNr7MwjqCb/nhmkMZWTzXLtPQAvfLN6Jr3dBW"></script>
+  <link rel="stylesheet" href="../assets/common/fonts.css" integrity="sha384-lpte+PTY+Nt5Yv5vy5i+mTWIO5snPvXskX5ytbNUFxwbEVGTUvB8DbX6SncJs/L4">
+  <link rel="stylesheet" href="../assets/common/theme.css" integrity="sha384-UUcSV6z+pMhNJc4/hpCfiKQ8zR0LW4T/i+48NDP4TUps4USl9hGvgL6OyoBvh4pA">
+  <link rel="stylesheet" href="../assets/common/signature.css" integrity="sha384-eVQW0a0PpURYClAVqfo2vnTJ4Rohkxx1jbZPCjYKDqIjv5nzrV06/ueYa268gQHT">
+  <link rel="stylesheet" href="../assets/common/page.css" integrity="sha384-hQkmZZMFdG6C5Xtyf/8PqYEk7Gwf29MGrgsrljv93eaDkuInSXQ/Sq2aklY7uUIf">
+  <link rel="stylesheet" href="../assets/play/play.css" integrity="sha384-L7sgJCDcOElQeTWltuHam7HxKQtnQFJIYGF8J20GsvebC3wVxuuKhLJ43vp20yN/">
+  <link rel="stylesheet" href="../assets/life/life.css" integrity="sha384-fisGLndQEjowcnP+v/EPiv+tbAfrxnRe9mj6KOZYyR1tallEVUFUU/3e9oxyWlZw">
+  <script type="importmap">{
+ "integrity": {
+  "../assets/common/background.mjs": "sha384-dPap/NkLHlng3cumxWbjfICau8M6FUNV5mOxXK1gkP9MrDrPGhJF+5c4F+6DKzDP",
+  "../assets/common/dom.mjs": "sha384-EHlUihYb+B6aZk+0CMTZADnruE1o5JePYC8DPUnZts3ALl7UMDFsNbGVwADWn6dN",
+  "../assets/common/header.mjs": "sha384-M5B+q0CA+VnYZwCwQQmg2gmgOIXsOVGFU0vIgxdBLY5LESn/cfVzeGw5/e7R/+3y",
+  "../assets/common/i18n.mjs": "sha384-1CnS5tm+8pnYnvJ1KKwysJeLKtbgHYMwupdlcUrN8LmSsivDR8A/nOGIDPTSSJDa",
+  "../assets/common/markdown.mjs": "sha384-r9SKDH3PH7HgZTS6B1Io3v+wQ8o5BcFkuK4TKFCv1a7pGIBrbHvIokzI97ox2y2d",
+  "../assets/common/math.mjs": "sha384-eGkZvrVlpVBo6PExTJjyX95ZPzBGubAgD0jlWkcBrHSIUMaU1RmiDGVizaI0A8Wh",
+  "../assets/common/memory.mjs": "sha384-ypvmNyOYWsibEOOrxBObByGf5r9Y1QOzwB2biy/mgnb6EL4OUb3HK2B8uaLZ3B8S",
+  "../assets/common/mycelium.mjs": "sha384-7xvqCOWw7NT5mJb/GnSZrkMvyqugC3JWkWFa+hqGsK0Luh4gKppyFQjCw0N5u3OZ",
+  "../assets/common/numbers.mjs": "sha384-/64gzXKNTfJGLgbZ6CEYHxAvMZjLgGuzu4Z11F2auITzcyFXi+Xd6HkpHlADGbyL",
+  "../assets/common/offline.mjs": "sha384-2FSn7kQWOO2dgo/LyJ9A96BNdqjwO/uQ1C9Y5Gac1DOUHggVwalQHmQQZAzCya9M",
+  "../assets/common/theme-button.mjs": "sha384-0OsJ5kkPmP+0LMUSM84gF9ajMRTSDzi0h4R6TgMiy/txtZwVPSDWzM1cAVS1PngX",
+  "../assets/figures/life/places.mjs": "sha384-YfLnpvQQQAuz5+qk4ENe+WR0vwVc6PNTmqnrIFSwEZbGtntZnBjoiW2YTdhPCrx6",
+  "../assets/life/address.mjs": "sha384-CguZa7Q5j4JeZHj2gAGM/Vi03SQQSTHjbq+1+BdRHXnDu94fmJgxiFwaotnAXO8z",
+  "../assets/life/alive.mjs": "sha384-j42ItReF4DWv+6sknkALcuoSfbtSuPXiYnpcEgPeJzvwWYcaITIhL4JyelPu1STN",
+  "../assets/life/collection.mjs": "sha384-2sL7B4UjP7YgZfYUb1S4ZHLpO16OGLGoVu7Zneo0U0MrdryME/rZ8bml/+U6OlHX",
+  "../assets/life/museum.mjs": "sha384-bfpPsk8XQdk+ynnOmOVwFdZ2b6I3I1i14THMkGVhJZZhZTF09lboXTBvr+6605Yw",
+  "../assets/life/periods.mjs": "sha384-jyGObn2axHN+3Tf4wjQn/gSX/lScY/LlE9Vot/An1cy07tVw4xlKS9YIjpfNoRS6",
+  "../assets/life/picture.mjs": "sha384-zXYvYv5cnlS1fz2+GGVpZPZPMWyAI9D0MMs0mHfSB4UAomfKzexfs+wtn5ZaYE4P",
+  "../assets/play/canvas.mjs": "sha384-JnKDpLfqkhgzo8Koe29OiLRyHNhtbiBxfSl63EhI0CISxmN3Sq9Hg0nQLGuvQ9El",
+  "../assets/play/page.mjs": "sha384-UalzUIMUKDZKONhZ0neLaEh9H83GL0wt56TX6GWSkrnYBYTTJP6Fksg3eD+HAjbO",
+  "../assets/system/forms.mjs": "sha384-HiMWn0lCjHmEuYOZdKFqKO7ovzKb7r/2UTqBXt383WiC3CXr8HiKIinZI7zb4V5O",
+  "../assets/system/life.mjs": "sha384-xs51TjWniP+TqmiegO8NFbS2TbInQ8pFJ+d+GlSUAAZE/tMKVnhO50Tbj100vdf6",
+  "../assets/system/values.mjs": "sha384-U6IBM+5WsZAvVVAS5N366bBvh4NjoAl+ClRk7X0mPKV+iH2biUWg8QJyMbfNvzTT"
+ }
+}</script>
+  <script type="module" src="../assets/life/museum.mjs" integrity="sha384-bfpPsk8XQdk+ynnOmOVwFdZ2b6I3I1i14THMkGVhJZZhZTF09lboXTBvr+6605Yw"></script>
+  <script type="module" src="../assets/common/background.mjs" data-part="1" integrity="sha384-dPap/NkLHlng3cumxWbjfICau8M6FUNV5mOxXK1gkP9MrDrPGhJF+5c4F+6DKzDP"></script>
+</head>
+<body>
+  <a class="skip" href="#testo">Skip to the text</a>
+  <header class="top">
+    <a class="brand" href="../en/">
+      <img src="../assets/images/mark.svg" width="32" height="32" alt="">
+      <span>Ars <strong>Cybernetica</strong></span>
+    </a>
+    <nav class="modules" aria-label="Pages">
+      <details class="chapters" id="chapters">
+        <summary>Chapters</summary>
+        <div>
+          <p>Regulation</p>
+          <ul>
+            <li><a href="../en/retroazione/"><span>1</span> Correcting after the error</a></li>
+            <li><a href="../en/omeostato/"><span>2</span> Searching without knowing</a></li>
+            <li><a href="../en/ordine/"><span>3</span> Order without selection</a></li>
+            <li><a href="../en/vita/"><span>4</span> The game of life</a></li>
+          </ul>
+          <p>Immunity</p>
+          <ul>
+            <li><a href="../en/proprio/"><span>5</span> Self and nonself</a></li>
+            <li><a href="../en/contagio/"><span>6</span> The threshold of contagion</a></li>
+            <li><a href="../en/artificiale/"><span>7</span> An immunity that is built</a></li>
+            <li><a href="../en/autoimmunita/"><span>8</span> The defence that wounds</a></li>
+            <li><a href="../en/coevoluzione/"><span>9</span> Running to stay in place</a></li>
+          </ul>
+          <p>Gaia</p>
+          <ul>
+            <li><a href="../en/simbiosi/"><span>10</span> Living together</a></li>
+            <li><a href="../en/gaia/"><span>11</span> The definitions of Gaia</a></li>
+            <li><a href="../en/daisyworld/"><span>12</span> The world of daisies</a></li>
+            <li><a href="../en/cicli/"><span>13</span> The cycles of the Earth</a></li>
+            <li><a href="../en/instabilita/"><span>14</span> The thresholds of climate</a></li>
+          </ul>
+          <p>Comparison</p>
+          <ul>
+            <li><a href="../en/regolatori/"><span>15</span> Regulators compared</a></li>
+          </ul>
+        </div>
+      </details>
+      <a href="../en/lab.html">Workshop</a>
+      <details class="chapters" id="labs">
+        <summary class="inside">Laboratories</summary>
+        <div>
+          <ul>
+            <li><a href="../en/game-of-life.html">Ludus Vitae</a></li>
+            <li class="room"><a href="../en/atlas-of-rules.html">Atlas of the rules</a></li>
+            <li class="room"><a href="../en/museum-of-periods.html" aria-current="page">Museum of the periods</a></li>
+            <li><a href="../en/lamps.html">Kauffman’s lamps</a></li>
+            <li><a href="../en/planet.html">Build a planet</a></li>
+            <li><a href="../en/game.html">Cohabitants</a></li>
+          </ul>
+        </div>
+      </details>
+      <a href="../en/credits.html">Credits</a>
+    </nav>
+    <a class="tongue" id="tongue" href="../museo-dei-periodi.html" hreflang="it" lang="it" title="Italiano">IT</a>
+    <button type="button" id="theme" class="quiet">Light theme</button>
+  </header>
+  <main class="page play" id="testo">
+    <nav class="rooms" aria-label="Ludus Vitae"><a href="../en/game-of-life.html">The island</a><a href="../en/atlas-of-rules.html">Atlas</a><a href="../en/museum-of-periods.html" aria-current="page">Museum</a></nav>
+    <h1>Museum of the periods</h1>
+    <p class="lead">A shape that comes back equal to itself after a certain number of generations has that number as its period. Those of the pavement are collected here, one for each period that is known. The empty places are waiting for somebody to fill them.</p>
+    <div id="museum"><p>The animated part requires JavaScript.</p></div>
+    <h2>How the collection was made</h2>
+    <p>A program filled many millions of small regions at random, mostly with a symmetry, waited for them to calm down and separated the shapes that remained. For each period the museum shows the smallest that was found. Nothing guarantees that there is no smaller one, and a missing period may only be rare.</p>
+    <p>The first place will stay empty for ever. On the pavement no shape can stand still, and <a href="../en/vita/">chapter 4</a> gives the proof. On Conway’s squares the story was different. There are infinitely many still shapes, and the search for the other periods lasted more than fifty years. The last two, 19 and 41, were found in 2023, and since then it has been known that there is a shape for every period.</p>
+    <p>If a shape built on the island comes back with a period that is missing here, keep it in the collection of the hand. The museum recognises it and shows it in its place, in this browser.</p>
+  </main>
+  <footer class="signature">
+    <div>
+      <p><strong>Marzio De Corato</strong> · Licence <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en">CC BY-NC-SA 4.0</a></p>
+      <nav aria-label="About the site">
+        <a href="../en/credits.html">Licence and credits</a>
+        <a href="https://github.com/marzione00/Ars_Cybernetica">Source code</a>
+      </nav>
+    </div>
+  </footer>
+  <noscript>
+    <p class="notice">The text can be read without JavaScript, which is needed for the animated figures, the benches and the workshop.</p>
+  </noscript>
+</body>
+</html>

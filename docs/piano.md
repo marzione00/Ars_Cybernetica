@@ -30,7 +30,7 @@ Ogni capitolo comincia dalla domanda con cui si chiude il precedente, e prima de
 
 ## A che punto è
 
-I quindici capitoli sono completi nelle due lingue. Ciascuno comprende una decina di figure, quattro esercizi e le prove sui numeri citati. Quattro laboratori permettono di giocare con i modelli: *Il gioco della vita* e *Le lampade di Kauffman* per la prima parte, *Costruisci un pianeta* e *Coabitanti* per la terza.
+I quindici capitoli sono completi nelle due lingue. Ciascuno comprende una decina di figure, quattro esercizi e le prove sui numeri citati. Quattro laboratori permettono di giocare con i modelli: *Ludus Vitae* e *Le lampade di Kauffman* per la prima parte, *Costruisci un pianeta* e *Coabitanti* per la terza.
 
 Restano da compiere la lettura integrale da parte dell’autore, i controlli su Safari e sul telefono descritti nel [protocollo](collaudo/protocollo.md), e la decisione sul deposito con DOI. Poi la versione 1.0.0.
 

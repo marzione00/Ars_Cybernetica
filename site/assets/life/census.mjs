@@ -1,43 +1,24 @@
 // Who lives on a board: its forms, recognised however they are turned, and counted.
-import { FORMS, placed, put } from '../system/forms.mjs';
+import { FORMS, mirrored, placed, put, straight, turned } from '../system/forms.mjs';
 import { Board } from '../system/life.mjs';
 
 const SIDE = 40; // of the board on which a form is followed for a whole period
 
-/** The turns and the reflections of a point: eight on squares, twelve on hexagons. */
-const TURNS = {
-  square: ([x, y]) =>
-    [
-      [x, y],
-      [-y, x],
-      [-x, -y],
-      [y, -x],
-    ].flatMap(([a, b]) => [
-      [a, b],
-      [b, a],
-    ]),
-  hexagon: ([q, r]) =>
-    [0, 1, 2, 3, 4, 5]
-      .map(times => {
-        let [a, b] = [q, r];
-        for (let i = 0; i < times; i++) [a, b] = [-b, a + b];
-        return [a, b];
-      })
-      .flatMap(([a, b]) => [
-        [a, b],
-        [b, a],
-      ]),
-};
-/** From a column and a row to the coordinates that turn well. */
-const straight = {
-  square: ([x, y]) => [x, y],
-  hexagon: ([x, y]) => [x - (y - (((y % 2) + 2) % 2)) / 2, y],
-};
+/** Every turn and every reflection of a point: eight on squares, twelve on hexagons. */
+function looksOf(lattice, point) {
+  const list = [];
+  let now = point;
+  for (let i = 0; i < (lattice === 'hexagon' ? 6 : 4); i++) {
+    list.push(now, mirrored(now));
+    now = turned(lattice, now);
+  }
+  return list;
+}
 /** The name of a group of points, the same for all its turns: the first in alphabetical order. */
 function sign(lattice, points) {
-  const turned = points.map(point => TURNS[lattice](straight[lattice](point)));
-  const looks = turned[0].map((_, k) => {
-    const list = turned.map(all => all[k]);
+  const all = points.map(point => looksOf(lattice, straight(lattice, point)));
+  const looks = all[0].map((_, k) => {
+    const list = all.map(one => one[k]);
     const [a, b] = [0, 1].map(axis => Math.min(...list.map(point => point[axis])));
     return list
       .map(([x, y]) => `${x - a},${y - b}`)
@@ -108,4 +89,16 @@ export function census(board) {
     else add(name);
   }
   return [...count].sort(([a, m], [b, n]) => (a === null) - (b === null) || n - m);
+}
+/** The group to which a living place belongs, as [x, y] points; none beside an empty place. */
+export function groupAt(board, place) {
+  const many = board.near.length / board.cells.length;
+  const around = [place, ...board.near.subarray(place * many, (place + 1) * many)];
+  const first = around.find(i => board.cells[i]);
+  if (first === undefined) return [];
+  const group = new Set([first]);
+  const beside = i => board.near.subarray(i * many, (i + 1) * many);
+  for (const one of group)
+    for (const i of beside(one)) for (const j of [i, ...beside(i)]) if (board.cells[j]) group.add(j);
+  return together(board, [...group]);
 }

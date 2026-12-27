@@ -18,7 +18,8 @@ package.json, *.toml    strumenti di chi modifica il codice: il sito non ne dipe
 
 ```
 site/index.html, lab.html, crediti.html    ingresso, officina, crediti
-site/gioco-della-vita.html, lampade.html   i laboratori della prima parte
+site/gioco-della-vita.html                 Ludus Vitae, con atlante-delle-regole.html e museo-dei-periodi.html
+site/lampade.html                          «Le lampade di Kauffman»
 site/pianeta.html, gioco.html              «Costruisci un pianeta» e «Coabitanti»
 site/proprio/index.html                    un capitolo, con il suo percorso
 site/en/                                   le stesse pagine in inglese
@@ -33,13 +34,14 @@ Ogni cartella di `site/assets/` conosce soltanto quelle che la precedono in ques
 | Cartella | Contenuto |
 |---|---|
 | `common/` | lingue, elementi della pagina, numeri, Markdown e formule, uso senza rete, regola sulle pagine che possono mostrare l’officina, tema, intestazione con i menu dei capitoli e dei laboratori; gli stili di ogni pagina, in `theme.css`, e quelli delle pagine con un titolo e un testo, in `page.css` |
-| `system/` | il linguaggio e i calcoli: `words`, `expressions`, `compile`, `functions` (con `string-functions`, `network-functions`, `office-functions`, `race-functions`, `search-functions`, `lamp-functions`, `life-functions` e `world-functions`), `strings`, `network`, `outbreak`, `office`, `race`, `versions`, `homeostat`, `lamps`, `life`, `forms`, `worlds`, `values`, `demands`, `random`, `budget`, `run`, `loop` |
+| `system/` | il linguaggio e i calcoli: `words`, `expressions`, `compile`, `functions` (con `string-functions`, `network-functions`, `office-functions`, `race-functions`, `search-functions`, `lamp-functions`, `life-functions` e `world-functions`), `strings`, `network`, `outbreak`, `office`, `race`, `versions`, `homeostat`, `lamps`, `life`, `forms`, `noise`, `worlds`, `values`, `demands`, `random`, `budget`, `run`, `loop` |
 | `figures/` | le figure, una cartella per capitolo; `engine/` contiene ciò che hanno in comune: la scena isometrica, il foglio piano, gli assi, la cornice con i comandi |
 | `machine/` | un programma al lavoro: cursori, passi, viste, valori. È lo stesso componente nei capitoli e nell’officina |
 | `book/` | elenco dei capitoli, lettura dei manoscritti, pagina di un capitolo, commenti, verifica degli esercizi |
 | `lab/` | l’officina: scelta del capitolo, editor, esempi, esercizi, guida, condivisione |
 | `play/` | ciò che i laboratori hanno in comune: come si apre una pagina, i menu, le tavole, il movimento, la misura e i colori delle tele |
-| `life/` | «Il gioco della vita»: `tiles`, il selciato disegnato su una tela; `census`, chi vi abita; `record`, la curva; `words`, i nomi delle figure e la galleria |
+| `relief/` | il disegno in rilievo con WebGL 2: `gl`, la scheda grafica; `space`, vettori e matrici; `light`, la notte e il giorno; `ground`, le colonne e il tappeto che le sostituisce da lontano; `sea` e `smoke`; `finish`, l’ultima mano; `camera`, l’occhio del lettore; `stage`, l’ordine del disegno |
+| `life/` | Ludus Vitae. L’isola: `main` unisce le parti, `island` è la forma della riva, `relief` e `tiles` i due disegni, `course` il tempo, `timeline` la sua linea, `hand` e `collection` le figure in mano, `rule` e `people` la regola e gli abitanti (contati da `census`), `path` e `trail` le sfide, `address` la condivisione. Le altre stanze: `atlas` con `rules.json`, `museum` con `periods`. `picture` e `alive` disegnano in piccolo |
 | `lamps/` | «Le lampade di Kauffman»: `net`, dove conduce una rete; `wood`, `logbook` e `basins`, i tre disegni; `rule`, la regola di una lampada; `crowd`, le molte reti |
 | `planet/` | «Costruisci un pianeta»: il modello, il globo, i comandi, le frasi che concludono una storia |
 | `game/` | «Coabitanti»: `rules`, le regole; `rivals`, chi gioca da sé; `trials`, le partite senza lettore; `board` e `air`, i disegni |

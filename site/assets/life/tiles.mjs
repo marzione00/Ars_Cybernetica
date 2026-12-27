@@ -1,12 +1,15 @@
 // The board of the laboratory, drawn on a canvas as a pavement seen from a little above: a living place is a column that
 // rises, and its colour tells for how long it has been alive. What has just died leaves a trace that fades.
 import { centre, corners, extent } from '../figures/life/places.mjs';
-import { colours, sharpen } from '../play/canvas.mjs';
+import { colours, pointed, sharpen } from '../play/canvas.mjs';
+import { Board } from '../system/life.mjs';
 
 const TILT = 0.84; // how much the depth is shortened
 const LIFT = 0.62; // the height of a living column, against the width of a place
 const MARGIN = 0.12; // above and below the board, against the same width
-const FADING = 0.86; // what remains of a trace after a generation
+const FADING = 0.7; // what remains of a trace after a generation
+const ACROSS = { small: 34, medium: 60, large: 110 }; // places in a row, on a picture as wide as a phone held upright
+const PHONE = 420; // pixels
 const AGES = [1, 4, 20, 100, Infinity]; // the last generation of each colour
 const COLOURS = ['--young', '--grown', '--ripe', '--old', '--ancient'];
 // The corners between which the visible sides go down.
@@ -18,18 +21,32 @@ const SIDES = {
   square: [[3, 2]],
 };
 
+/** Here the view does not move: whoever turns or approaches it finds nothing to do. */
+const STILL = { turn() {}, approach() {}, shift() {} };
+
 export class Tiles {
+  camera = STILL;
   constructor(canvas) {
     this.canvas = canvas;
     this.pen = canvas.getContext('2d');
     this.ground = document.createElement('canvas');
     this.cursor = null; // the place where the keyboard is
+    this.marks = []; // the places about to change
+  }
+  /** A new board that fills the picture; it closes on itself. */
+  board(lattice, size, rule) {
+    const { clientWidth: width, clientHeight: height } = this.canvas.parentElement;
+    const wide = Math.round(ACROSS[size] * Math.max(1, Math.min(2.6, width / PHONE)));
+    const row = lattice === 'hexagon' ? Math.sqrt(3) / 2 : 1;
+    const high = Math.max(4, Math.floor(((height / width) * wide - LIFT) / (row * TILT) / 2) * 2);
+    this.fit(new Board(lattice, wide, high, rule), width);
+    return this.shown;
   }
   /** Prepares the drawing of a board, in so many pixels of width. */
   fit(board, width) {
     const { lattice, wide, high } = board;
     const [across, down] = extent(lattice, wide, high);
-    this.board = board;
+    this.shown = board;
     this.width = width;
     this.step = width / across;
     this.top = this.step * (LIFT + MARGIN);
@@ -60,13 +77,14 @@ export class Tiles {
   }
   /** The centre of a place, in pixels. */
   centre(i) {
-    const { wide, lattice } = this.board;
+    const { wide, lattice } = this.shown;
     const [x, y] = centre(lattice, i % wide, Math.floor(i / wide));
     return [x * this.step, this.top + y * this.step * TILT];
   }
-  /** The place under a point, given in pixels; null outside the board. */
-  under(x, y) {
-    const { wide, high } = this.board;
+  /** The place under a pointer; null outside the board. */
+  under(event) {
+    const [x, y] = pointed(this, event);
+    const { wide, high } = this.shown;
     const [first, next] = [this.centre(0)[1], this.centre(wide)[1]];
     const about = Math.round((y - first) / (next - first));
     let [best, least] = [null, 0.6 * this.step];
@@ -81,8 +99,9 @@ export class Tiles {
     return best;
   }
   /** Takes the state of the board: what is drawn passes from the state before to this one. */
-  take(aged = false) {
-    const { cells, ages } = this.board;
+  take(aged = false, changing = []) {
+    const { cells, ages } = this.shown;
+    this.marks = changing;
     this.was.set(this.now);
     this.now.set(cells);
     for (let i = 0; i < cells.length; i++) {
@@ -107,21 +126,32 @@ export class Tiles {
   }
   /** Draws the passage from the state before to the present one; progress goes from 0 to 1. */
   draw(progress = 1) {
-    const { pen, board, canvas } = this;
+    const { pen, shown, canvas } = this;
     pen.save();
     pen.setTransform(1, 0, 0, 1, 0, 0);
     pen.clearRect(0, 0, canvas.width, canvas.height);
     pen.drawImage(this.ground, 0, 0);
     pen.restore();
     this.fade(pen);
-    for (const y of this.rows) this.rise(pen, y * board.wide, (y + 1) * board.wide, progress);
-    if (this.cursor !== null) {
-      pen.beginPath();
-      this.outline(pen, this.cursor, this.now[this.cursor] ? this.step * LIFT : 0);
-      pen.strokeStyle = this.mark;
-      pen.lineWidth = 2.5;
-      pen.stroke();
-    }
+    for (const y of this.rows) this.rise(pen, y * shown.wide, (y + 1) * shown.wide, progress);
+    this.ring(this.marks, 1.5);
+    if (this.cursor !== null) this.ring([this.cursor], 2.5);
+  }
+  ring(places, width) {
+    const { pen } = this;
+    pen.beginPath();
+    for (const i of places) this.outline(pen, i, this.now[i] ? this.step * LIFT : 0);
+    pen.strokeStyle = this.mark;
+    pen.lineWidth = width;
+    pen.stroke();
+  }
+  /** The place in the middle of the picture. */
+  get middle() {
+    const { shown } = this;
+    return shown.at(shown.wide >> 1, shown.high >> 1);
+  }
+  get heart() {
+    return this.middle;
   }
   /** The traces, gathered by their strength. */
   fade(pen) {
@@ -143,7 +173,7 @@ export class Tiles {
   /** The living places of a row, from the oldest colour to the youngest. Those behind are drawn before. */
   rise(pen, from, to, progress) {
     const { was, now, tones, step, colours } = this;
-    const sides = SIDES[this.board.lattice];
+    const sides = SIDES[this.shown.lattice];
     colours.forEach((colour, tone) => {
       const list = [];
       for (let i = from; i < to; i++) if ((was[i] || now[i]) && tones[i] === tone) list.push(i);

@@ -1,0 +1,108 @@
+// What the reader holds: a single stone, or a figure that can be turned, reflected and laid as many times as one likes.
+// The figures come from the gallery, from the pavement or from the reader's own collection.
+import { button, el } from '../common/dom.mjs';
+import { it } from '../common/i18n.mjs';
+import { FORMS, centred, mirrored, read, shape, turned } from '../system/forms.mjs';
+import { collection, keep } from './collection.mjs';
+import { picture } from './picture.mjs';
+import { GALLERY, NAMES } from './words.mjs';
+
+export class Hand {
+  /** changed(hand): the reader has taken a figure, or laid it down: its points, and its name in the gallery. */
+  constructor(changed) {
+    Object.assign(this, { changed, points: null, lattice: 'hexagon', picking: false, fixed: false });
+    this.kept = collection();
+    this.list = el('ul', { class: 'forms' });
+    this.own = el('ul', { class: 'forms' });
+    this.about = el('p', { class: 'about' });
+    const act = (text, does) => button(text, does);
+    this.tools = el(
+      'div',
+      { class: 'tools', role: 'group', 'aria-label': it`La figura in mano` },
+      act(it`Gira`, () => this.change(points => points.map(point => turned(this.lattice, point)))),
+      act(it`Rifletti`, () => this.change(points => points.map(mirrored))),
+      act(it`Conserva`, () => this.keep()),
+      act(it`Posa la mano`, () => this.take(null)),
+    );
+    this.pick = button(it`Prendi una figura dal selciato`, () => this.choose(!this.picking), {
+      'aria-pressed': 'false',
+    });
+    this.title = el('h3', {}, it`La mia raccolta`);
+    this.node = el(
+      'div',
+      { class: 'hand' },
+      this.about,
+      this.tools,
+      this.list,
+      this.pick,
+      this.title,
+      this.own,
+    );
+    this.show();
+  }
+  /** The board has changed its places: the figures of one do not fit the other. */
+  suit(lattice) {
+    this.lattice = lattice;
+    this.take(null);
+  }
+  take(points, name = null) {
+    Object.assign(this, { points, name, picking: false });
+    this.show();
+    this.changed(this);
+  }
+  change(by) {
+    this.points = by(this.points);
+    this.show();
+    this.changed(this);
+  }
+  choose(picking) {
+    this.picking = picking;
+    if (picking) this.points = this.name = null;
+    this.show();
+    this.changed(this);
+  }
+  keep() {
+    this.kept = keep(this.lattice, this.points);
+    this.show();
+  }
+  card(points, label, name) {
+    const chosen = Boolean(name) && this.name === name;
+    return el(
+      'li',
+      {},
+      el(
+        'button',
+        {
+          type: 'button',
+          'aria-pressed': String(chosen),
+          onclick: () => this.take(chosen ? null : points, name),
+        },
+        picture(this.lattice, points),
+        el('span', {}, label),
+      ),
+    );
+  }
+  show() {
+    const { lattice, points, name, picking, fixed } = this;
+    this.tools.hidden = !points;
+    this.tools.children[2].hidden = this.tools.children[3].hidden = fixed;
+    this.pick.setAttribute('aria-pressed', String(picking));
+    this.about.textContent = picking
+      ? it`Si tocchi una figura sul selciato: entra nella mano con tutti i sassi che la toccano.`
+      : name
+        ? GALLERY[lattice][name]
+        : points
+          ? it`La figura si posa toccando il selciato.`
+          : it`Con la mano vuota ogni tocco posa un sasso, o lo toglie.`;
+    const own = this.kept.filter(one => one.lattice === lattice);
+    const names = Object.keys(FORMS[lattice]).filter(one => GALLERY[lattice][one]);
+    for (const one of [this.list, this.pick]) one.hidden = fixed;
+    this.title.hidden = this.own.hidden = fixed || !own.length;
+    this.list.replaceChildren(...names.map(one => this.card(shape(lattice, one), NAMES[lattice][one], one)));
+    this.own.replaceChildren(
+      ...own.map(({ code }, i) => this.card(centred(read(code)), String(i + 1), 'own-' + i)),
+    );
+    if (name?.startsWith('own-'))
+      this.about.textContent = it`Una figura della raccolta, conservata in questo browser.`;
+  }
+}

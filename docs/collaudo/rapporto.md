@@ -1,25 +1,24 @@
 # Rapporto di collaudo
 
-Versione 0.16.1, 27 dicembre 2026, su Linux: Chromium con il comando `python3 tools/check.py --style --browser`, Firefox 162 con `python3 tests/browser/firefox.py`.
+Versione 0.17.0, 27 dicembre 2026, su Linux: Chromium con il comando `python3 tools/check.py --style --browser`, Firefox 162 con `python3 tests/browser/firefox.py`.
 
 | Prova | Esito |
 |---|---|
 | Forma e regole del codice (Prettier, ESLint, Ruff) | superata |
-| Prove unitarie | 235 superate, fra le quali 10.000 programmi e 20.000 testi composti a caso |
-| Impronte SHA-256 di 399 file, SRI di 3.388 risorse e moduli | coerenti |
+| Prove unitarie | 248 superate, fra le quali 10.000 programmi e 20.000 testi composti a caso |
+| Impronte SHA-256 di 431 file, SRI di 3.548 risorse e moduli | coerenti |
 | `book` | ingresso, menu dei capitoli e dei laboratori, 64 banchi, livelli di lettura, officina, esercizi, telefono a 360 e 390 pixel, stampa in PDF, lettura senza JavaScript |
 | `figures` | 150 figure e 450 momenti in ciascuna lingua, dentro la propria cornice, più le quindici copertine |
 | `play` | l’isola della pagina di ingresso, sei pianeti e le loro storie, una partita di «Coabitanti» con la tastiera e con il mouse, quattrocento partite senza lettore |
-| `labs` | il gioco della vita, con la tastiera, il mouse e il dito, ogni figura della galleria, la regola che cambia, un colpo e il ritorno alla quiete; le lampade di Kauffman, con un errore, una regola riscritta, la mappa degli stati, 480 reti |
+| `ludus` | Ludus Vitae: sassi e figure con la tastiera e con il mouse, il tempo che torna indietro, l’indirizzo da condividere, anche guasto, le dodici sfide risolte, l’atlante e il museo, il disegno in rilievo su esagoni e quadrati, con l’isola piccola e con quella di un milione di colonne, di notte e di giorno |
+| `labs` | le lampade di Kauffman, con un errore, una regola riscritta, la mappa degli stati, 480 reti |
 | `english` | nessuna parola italiana in pagine, figure, banchi, errori |
-| `accessibility` | axe-core, 48 situazioni per due larghezze e due temi, nessuna violazione; uso con la tastiera |
+| `accessibility` | axe-core, 55 situazioni per due larghezze e due temi, nessuna violazione; uso con la tastiera |
 | `attacks` | testi, collegamenti, programmi e cornici ostili, avvio nella finestra del sito dell’autore; 73 moduli dell’officina alterati uno alla volta e mai eseguiti |
 | `offline` | uso senza rete, copie alterate, passaggio di versione |
-| `firefox` | 44 pagine senza errori, 150 figure e 64 banchi in ciascuna lingua, officina ed esercizio, schermo stretto, uso senza rete |
+| `firefox` | 48 pagine senza errori, 150 figure e 64 banchi in ciascuna lingua, officina ed esercizio, schermo stretto, uso senza rete |
 
-Durante la prima esecuzione di `accessibility` il browser è rimasto bloccato, mentre la macchina di prova era sospesa. La prova è stata ripetuta per intero e superata.
-
-Le pagine sono state confrontate con quelle della 0.16.0 attraverso immagini a due larghezze e nei due temi. Capitoli, officina e crediti sono rimasti uguali; ingresso e laboratori differiscono per pochi margini.
+Il disegno in rilievo è stato provato soltanto su macchine senza scheda grafica, dove un programma la imita. La velocità su un computer e su un telefono veri resta da misurare.
 
 ## Che cosa non è stato verificato
 

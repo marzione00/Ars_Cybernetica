@@ -190,7 +190,7 @@ The meeting of two gliders, read as a calculation. The presence and the absence 
 With guns as sources and meetings as gates one can assemble memories, counters, printers. In 1982 Elwyn Berlekamp, Conway and Richard Guy set out how to make a complete computer of it. Any program therefore has a translation into squares, and the game that follows carries it out.
 
 ```laboratorio nome=life
-The pavement and Conway’s board on a full page. Lay down the gliders and the gun, change the rule, count the shapes that remain.
+The island in relief, with the pavement and with Conway’s squares. Lay down the gliders and the gun, go back in time, follow twelve challenges up to a logic gate, explore all the rules.
 ```
 
 The consequence is severe. Turing had proved in 1936 that no procedure can establish, for every program, whether it will ever stop. Let the program be translated so that the pattern dissolves when the calculation ends. A procedure able to say whether any given pattern will disappear would then be able to say whether any given program stops, and there is no such procedure. The rule is written in two lines, it contains nothing random, and the future of some patterns can be known only by running them. Alnus had proved in a few words a property of all motionless shapes. For the question “what will become of this one?” a general method is lacking, and the same difficulty will meet whoever wants to recognise a virus from its text.
@@ -351,6 +351,7 @@ show "columns occupied at the end" alive(V, 400);
 - M. Gardner, *Mathematical Games. The Fantastic Combinations of John Conway’s New Solitaire Game “Life”*, “Scientific American” 223 (1970), no. 4, pp. 120-123.
 - E. R. Berlekamp, J. H. Conway, R. K. Guy, *Winning Ways for Your Mathematical Plays*, Academic Press, London 1982, volume 2, chapter 25.
 - J. von Neumann, *Theory of Self-Reproducing Automata*, edited by A. W. Burks, University of Illinois Press, Urbana 1966.
+- N. Brown and others, *Conway’s Game of Life is Omniperiodic*, arXiv:2312.02799 (2023).
 - C. Bays, *A Note on the Game of Life in Hexagonal and Pentagonal Tessellations*, “Complex Systems” 15 (2005), pp. 245-252.
 - R. D. Beer, *Autopoiesis and Cognition in the Game of Life*, “Artificial Life” 10 (2004), pp. 309-326.
 - E. F. Moore, *Machine Models of Self-Reproduction*, “Proceedings of Symposia in Applied Mathematics” 14 (1962), pp. 17-33.

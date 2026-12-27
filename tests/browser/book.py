@@ -191,6 +191,8 @@ def phone(base):
                 'crediti.html',
                 'lab.html',
                 'gioco-della-vita.html',
+                'atlante-delle-regole.html',
+                'museo-dei-periodi.html',
                 'lampade.html',
                 'pianeta.html',
                 'gioco.html',
