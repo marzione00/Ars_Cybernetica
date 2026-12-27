@@ -22,7 +22,15 @@ async function pages(lang) {
   const { creditsPage } = await import('./book/credits.mjs');
   const { laboratoryPages } = await import('./book/labs.mjs');
   const { ludusPages } = await import('./book/ludus.mjs');
-  const out = [await homePage(), workshopPage(), ...ludusPages(), ...laboratoryPages(), creditsPage()];
+  const { cohabitantsPage } = await import('./book/cohabitants.mjs');
+  const out = [
+    await homePage(),
+    workshopPage(),
+    ...ludusPages(),
+    ...laboratoryPages(),
+    cohabitantsPage(),
+    creditsPage(),
+  ];
   for (const chapter of CHAPTERS) out.push(await chapterPage(chapter));
   if (lang === 'en') out.push(['en/manifest.webmanifest', manifest()]);
   return out;

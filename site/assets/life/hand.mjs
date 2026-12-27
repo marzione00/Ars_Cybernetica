@@ -27,7 +27,7 @@ export class Hand {
     this.pick = button(it`Prendi una figura dal selciato`, () => this.choose(!this.picking), {
       'aria-pressed': 'false',
     });
-    this.title = el('h3', {}, it`La mia raccolta`);
+    this.title = el('h2', {}, it`La mia raccolta`);
     this.node = el(
       'div',
       { class: 'hand' },

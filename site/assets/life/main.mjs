@@ -1,11 +1,12 @@
 // Ludus Vitae: the game of life on the pavement of Themis. Here the parts are put together: the view in relief or the flat
 // one, the time of the board, the hand of the reader, the rule, who lives there, the challenges.
-import { $, button, el, still, tabs } from '../common/dom.mjs';
+import { $, button, el, still } from '../common/dom.mjs';
 import { it } from '../common/i18n.mjs';
 import { recall, remember } from '../common/memory.mjs';
 import { percent, whole } from '../common/numbers.mjs';
 import { slider } from '../machine/controls.mjs';
-import { attend, fill, film, lay, menu } from '../play/page.mjs';
+import { drawer } from '../play/drawer.mjs';
+import { attend, fill, film, inSight, lay, menu } from '../play/page.mjs';
 import { handle } from '../relief/camera.mjs';
 import { FORMS, centred, covered, shape, straight } from '../system/forms.mjs';
 import { LATTICES } from '../system/life.mjs';
@@ -77,7 +78,7 @@ function step() {
   view.take(true, marks());
   if (trail.judge(course)) {
     pause();
-    choose('tab-trail');
+    tools.open('trail');
     scene.classList.remove('closed');
   }
   if (course.cycle !== before) tellReturn();
@@ -91,7 +92,7 @@ const animate = film(now => {
   const passage = Math.min(PASSAGE, lasts * 0.8);
   const progress = still() ? 1 : Math.min(1, Math.max(0, (performance.now() - state.last) / passage));
   const moves = view.draw(progress, still() ? 0 : now / 1000);
-  return moves || state.playing || progress < 1 || (view.alive && !still());
+  return inSight(scene) && (moves || state.playing || progress < 1 || (view.alive && !still()));
 });
 function start() {
   if (!course.living) sow();
@@ -311,7 +312,7 @@ const trail = new Trail({
     if (task.hand) hand.take(shape(task.lattice, task.hand));
     begin(trail.text);
     approach(true, view.heart);
-    if (task.hand) choose('tab-forms');
+    if (task.hand) tools.open('forms');
     scene.classList.toggle('closed', Boolean(task.hand));
   },
   leave() {
@@ -396,11 +397,11 @@ const flag = (label, name, changed) => {
   return one;
 };
 const PANELS = [
-  ['forms', it`Figure`, () => [hand.node]],
+  ['forms', it`Figure`, hand.node],
   [
     'pavement',
     it`Selciato`,
-    () => [
+    [
       el('div', { class: 'choices' }, places, sizes, drawing),
       slider({
         label: it`Generazioni al secondo`,
@@ -419,31 +420,10 @@ const PANELS = [
       }),
     ],
   ],
-  ['people', it`Abitanti`, () => [people.node]],
-  ['trail', it`Sfide`, () => [trail.node]],
+  ['people', it`Abitanti`, people.node],
+  ['trail', it`Sfide`, trail.node],
 ];
-const tablist = el(
-  'div',
-  { class: 'tabs', role: 'tablist', 'aria-label': it`Strumenti` },
-  PANELS.map(([id, name]) =>
-    el('button', { type: 'button', role: 'tab', id: 'tab-' + id, 'aria-controls': 'panel-' + id }, name),
-  ),
-);
-const panels = PANELS.map(([id, , inside]) =>
-  el(
-    'div',
-    { role: 'tabpanel', id: 'panel-' + id, 'aria-labelledby': 'tab-' + id, tabindex: '0', hidden: true },
-    inside(),
-  ),
-);
-/** On a narrow screen a panel covers the island: touching its name again closes it. */
-let shown = null;
-const choose = tabs(tablist, id => {
-  const closed = shown === id && !scene.classList.contains('closed');
-  scene.classList.toggle('closed', closed);
-  shown = id;
-  for (const panel of panels) panel.hidden = panel.id !== id.replace('tab', 'panel');
-});
+const tools = drawer(scene, PANELS);
 scene.querySelector('.titles').append(ruleText, count);
 lay(
   'life-parts',
@@ -454,7 +434,7 @@ lay(
     zoom(it`Avvicina`, '+', 0.8),
     zoom(it`Allontana`, '−', 1.25),
   ),
-  el('div', { class: 'drawer' }, tablist, panels),
+  tools.node,
   el(
     'div',
     { class: 'dock' },
@@ -477,7 +457,7 @@ lay(
 fill(scene);
 const wanted = recall(DRAWN);
 drawing.querySelector('select').value = look(wanted === 'flat' ? 'flat' : 'relief', wanted === 'relief');
-choose('tab-forms');
+tools.open('forms');
 scene.classList.add('closed');
 if (!arrived()) renew();
 attend({
@@ -488,5 +468,5 @@ attend({
   room: () => (view.alive ? 0 : scene.clientWidth),
   renew,
 });
-addEventListener('resize', animate);
+for (const event of ['resize', 'scroll']) addEventListener(event, animate, { passive: true });
 document.documentElement.dataset.ready = 'true';

@@ -64,6 +64,7 @@ export class Stage {
       rise: 0.55,
       cursor: -1,
       things: [],
+      veils: [],
     });
     this.sharp = Math.min(devicePixelRatio || 1, 2);
     this.make();
@@ -78,6 +79,7 @@ export class Stage {
     const { gl } = this;
     this.finish = new Finish(gl);
     this.sea = new Sea(gl);
+    this.smoke = new Smoke(gl);
     this.shade = shadeOf(gl);
     this.grounds = new Map();
     this.kept = {};
@@ -90,7 +92,7 @@ export class Stage {
    */
   lay(island) {
     const { gl, kept } = this;
-    const { lattice, wide, high, heights, paints, smoke } = island;
+    const { lattice, wide, high, heights, paints } = island;
     this.island = island;
     if (!this.grounds.has(lattice)) this.grounds.set(lattice, new Ground(gl, lattice));
     this.ground = this.grounds.get(lattice);
@@ -104,7 +106,6 @@ export class Stage {
     kept.ground.fill(heights);
     kept.colors.fill(paints);
     kept.coast.fill(Float32Array.from({ length: wide * high }, (_, i) => heights[i * 4]));
-    this.smoke = smoke && new Smoke(gl, smoke);
   }
   /** What lives now: for each place four bytes (now, before, age, trace), and four of the light that it gives. */
   show(states, glow) {
@@ -197,7 +198,8 @@ export class Stage {
     this.ground.draw(values, wide);
     for (const one of this.things) one.draw(values, false);
     this.sea.draw(values);
-    this.smoke?.draw(values);
+    if (this.island.smoke) this.smoke.draw(values, this.island.smoke);
+    for (const one of this.veils) one(values);
     this.finish.end({ blur: this.blur, bloom: sky.bloom, dim: sky.dim });
   }
 }

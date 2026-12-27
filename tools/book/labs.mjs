@@ -99,36 +99,5 @@ const planetPage = () =>
       'The model joins the equations of chapters 11 to 14, and keeps their simplifications. The planet has a single temperature. Oxygen, methane, the drift of the continents and the loss of water to space are missing, and the last would put an end to the story earlier than appears here. The effect of the microbes on the rocks is fixed at four times, a value that is plausible and uncertain. The times therefore serve to compare one planet with another, and are not predictions.',
     )}</p>`,
   });
-const gamePage = () =>
-  laboratory({
-    name: 'game',
-    part: 2,
-    description: both(
-      'Un gioco di specie che si contendono un’isola e ne condividono l’aria: se il clima si guasta perdono tutti.',
-      'A game of species that contend for an island and share its air: if the climate is ruined everybody loses.',
-    ),
-    lead: both(
-      'Quattro specie si contendono gli esagoni di un’isola, e ciascuna si nutre di ciò che un’altra abbandona. Il lettore ne governa una. Vince chi raccoglie più punti in quattordici turni, purché alla fine l’isola sia ancora abitabile. Se gela o si scalda troppo perdono tutti.',
-      'Four species contend for the hexagons of an island, and each feeds on what another leaves behind. The reader governs one of them. Whoever collects most points in fourteen turns wins, provided that at the end the island is still habitable. If it freezes or grows too hot everybody loses.',
-    ),
-    text: of => `    <h2>${both('Le regole', 'The rules')}</h2>
-    <p>${both(
-      'A ogni turno una specie fa una cosa sola. Può diffondersi in uno o due posti liberi, contendere un posto a chi vi si trova peggio, entrare a convivere con una specie alla quale è legata dal nutrimento, spostare la temperatura che preferisce, oppure moderarsi. Alla fine del turno ciascuna trasforma un gas in un altro, in proporzione ai posti che occupa e a quanto vi sta bene, e guadagna altrettanti punti. Chi vive male abbandona una parte dei posti.',
-      'At every turn a species does a single thing. It can spread to one or two free places, contend a place with somebody who is worse off there, go and live together with a species to which it is tied by food, shift the temperature that it prefers, or restrain itself. At the end of the turn each transforms one gas into another, in proportion to the places that it occupies and to how well it lives there, and earns as many points. Whoever lives badly abandons a part of its places.',
-    )}</p>
-    <p>${both(
-      'Una specie sta bene dove trova il suo terreno, un gas abbondante e una temperatura vicina a quella preferita. La compagnia di un’altra specie nello stesso posto giova a entrambe. Il carbonio e il metano scaldano, la stella cresce di un grado a ogni turno, e il Tifone emette ogni tanto gas oppure cenere.',
-      'A species lives well where it finds its ground, an abundant gas and a temperature close to the one it prefers. The company of another species in the same place benefits both. Carbon and methane warm the air, the star grows by one degree at every turn, and Typhon now and then emits gas or ash.',
-    )}</p>
-    <h2>${both('La domanda', 'The question')}</h2>
-    <p>${both(
-      `Il gioco mette alla prova la domanda del libro. Nessuno governa l’isola, e ognuno cerca il proprio vantaggio. Può accadere che la temperatura si regoli ugualmente? Accade spesso quando ogni specie sta peggio al crescere del proprio effetto, che è la condizione delle margherite del ${of('daisyworld')}. Accade di rado quando ciascuna prospera nel clima che produce. Il ${of('regolatori')} discute i risultati di molte partite giocate senza lettori.`,
-      `The game puts the question of the book to the test. Nobody governs the island, and each seeks its own advantage. Can the temperature regulate itself all the same? It often does when every species is worse off as its own effect grows, which is the condition of the daisies of ${of('daisyworld')}. It rarely does when each thrives in the climate that it produces. ${of('regolatori').replace('>chapter', '>Chapter')} discusses the results of many matches played without readers.`,
-    )}</p>
-    <p>${both(
-      'Le regole, le specie e i disegni sono originali. L’idea di far contendere un territorio a gruppi di animali mentre il clima cambia ha un precedente illustre in *Dominant Species* di Chad Jensen, pubblicato da GMT Games nel 2010, che il lettore appassionato farà bene a cercare.',
-      'The rules, the species and the drawings are original. The idea of making groups of animals contend for a territory while the climate changes has a distinguished precedent in *Dominant Species* by Chad Jensen, published by GMT Games in 2010, which the keen reader will do well to look for.',
-    ).replace(/\*([^*]+)\*/, '<cite>$1</cite>')}</p>`,
-  });
 
-export const laboratoryPages = () => [lampsPage(), planetPage(), gamePage()];
+export const laboratoryPages = () => [lampsPage(), planetPage()];

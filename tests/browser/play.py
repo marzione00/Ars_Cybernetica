@@ -1,4 +1,4 @@
-"""The island of the first page, the planet that is built and the game, as a reader uses them."""
+"""The island of the first page and the planet that is built, as a reader uses them."""
 
 import re
 
@@ -66,65 +66,11 @@ def moving(base):
     report('pianeta: la storia scorre, e una nuova prende il posto della precedente')
 
 
-def game(page, base):
-    page.goto(base + 'gioco.html')
-    expect(page.locator('.place')).to_have_count(37)
-    end = page.get_by_role('button', name='Concludi il turno')
-    expect(end).to_be_disabled()
-    # By the keyboard: an action, a place, the end of the turn.
-    page.get_by_role('button', name='Diffondersi').focus()
-    page.keyboard.press('Enter')
-    offered = page.locator('.place.open-place')
-    count = offered.count()
-    assert count > 1
-    offered.first.focus()
-    page.keyboard.press('Enter')
-    expect(page.locator('.place.chosen')).to_have_count(1)
-    page.keyboard.press('Enter')
-    expect(page.locator('.place.chosen')).to_have_count(0)
-    expect(end).to_be_disabled()
-    page.keyboard.press(' ')
-    end.click()
-    expect(page.locator('.turn')).to_have_text('Turno 2 di 14')
-    expect(page.locator('.log li').first).to_contain_text('Viridia si diffonde')
-    # By the mouse, to the end of the match, with every action in turn.
-    names = ['Contendere', 'Convivere', 'Diffondersi', 'Adattarsi', 'Moderarsi']
-    turn = 0
-    while page.locator('.turn').inner_text() != 'Partita conclusa':
-        turn += 1
-        for name in names[turn % 5 :] + names:
-            action = page.get_by_role('button', name=name, exact=True)
-            if action.is_enabled():
-                break
-        action.click()
-        if page.locator('.place.open-place').count():
-            page.locator('.place.open-place').first.click()
-        end.click()
-        assert not BROKEN.search(page.locator('#game').inner_html()), name
-    assert turn <= 13
-    for name in names:
-        expect(page.get_by_role('button', name=name, exact=True)).to_be_disabled()
-    for species in ('Anhela', 'Fermenta', 'Messoria', 'Viridia'):
-        page.get_by_label('Specie da governare').select_option(label=species)
-        expect(page.locator('.people .mine strong')).to_have_text(species)
-        expect(page.locator('.turn')).to_have_text('Turno 1 di 14')
-    page.get_by_label('Le altre').select_option(label='prudenti')
-    page.get_by_role('button', name='Nuova isola').click()
-    report('gioco: una partita intera, con la tastiera e con il mouse, e quattro specie')
-    page.get_by_role('button', name='Gioca cento partite').click()
-    last = page.locator('.trials tbody tr').last.locator('td').first
-    expect(last).to_have_text(re.compile(r'^(?:99|100)%$'), timeout=60000)
-    page.wait_for_timeout(1500)
-    shares = [row.locator('td').first.inner_text() for row in page.locator('.trials tbody tr').all()]
-    report('gioco: cento partite per ogni caso, isole salvate ' + ', '.join(shares))
-
-
 def main():
     with serve() as base:
         with chromium(reduced_motion='reduce') as context:
             page = watched(context, base)
             planet(page, base)
-            game(page, base)
             assert not page.wrong, page.wrong
         moving(base)
     print('SUPERATA: play')

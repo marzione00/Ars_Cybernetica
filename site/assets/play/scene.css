@@ -1,7 +1,7 @@
 /* A page that is a scene: the drawing fills the window under the header, and what the reader uses stands over it, on
    dark glass. Where the drawing is a night the words over it are light in both themes. */
 .scene {
-  --glass: color-mix(in srgb, var(--bg) 80%, transparent);
+  --glass: color-mix(in srgb, var(--bg) 87%, transparent);
   position: relative;
   min-height: 560px;
   height: calc(100vh - var(--head, 53px));
@@ -38,13 +38,21 @@
 .titles p {
   margin-top: 4px;
 }
+/* Numbers are small, and need a ground of their own over the sea. */
+.scene .titles .numbers {
+  width: fit-content;
+  margin-left: -8px;
+  padding: 1px 8px;
+  background: var(--glass);
+  text-shadow: none;
+}
 .drawer {
   position: absolute;
   z-index: 2;
   top: 18px;
   right: 18px;
   width: 318px;
-  max-height: calc(100% - 214px);
+  max-height: calc(100% - var(--dock, 132px) - 96px);
   display: flex;
   flex-direction: column;
   border: 1px solid var(--line);
@@ -122,7 +130,7 @@
   position: absolute;
   z-index: 1;
   right: 18px;
-  bottom: 156px;
+  bottom: calc(var(--dock, 132px) + 26px);
 }
 .views .zoom {
   width: 44px;
@@ -173,7 +181,7 @@
   .drawer {
     top: auto;
     right: 8px;
-    bottom: 184px;
+    bottom: calc(var(--dock, 168px) + 16px);
     left: 8px;
     width: auto;
     max-height: 46%;
@@ -190,7 +198,7 @@
   .closed.holding .drawer [role='tabpanel']:not([hidden]) {
     display: block;
   }
-  .closed.holding .drawer :is(.forms, .about, h3, .hand > button) {
+  .closed.holding .drawer :is(.forms, .about, h2, .hand > button) {
     display: none;
   }
   .closed.holding .drawer .tools {
@@ -198,10 +206,10 @@
   }
   .views {
     right: 8px;
-    bottom: 238px;
+    bottom: calc(var(--dock, 168px) + 70px);
   }
   .closed.holding .views {
-    bottom: 310px;
+    bottom: calc(var(--dock, 168px) + 142px);
   }
   .scene:not(.closed) .views {
     display: none;

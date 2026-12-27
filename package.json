@@ -1,6 +1,6 @@
 {
   "name": "ars-cybernetica",
-  "version": "0.17.0",
+  "version": "0.18.0",
   "private": true,
   "description": "Libro online con officina su cibernetica, immunità e teoria di Gaia. Il sito non dipende da questi pacchetti: servono soltanto a chi modifica il codice.",
   "type": "module",

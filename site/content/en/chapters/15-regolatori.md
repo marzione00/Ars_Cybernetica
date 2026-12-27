@@ -230,21 +230,21 @@ In 1970 Roger Conant and W. Ross Ashby, the inventor of the homeostat, proved a 
 
 This circumstance has a consequence that the reader will already have drawn. Human beings are today modifying the climate much faster than the rocks can correct it, and none of the fast loops that we know was selected to do so in their place. The Earth has overcome worse. It did so with other inhabitants, and over times in which a civilisation finds no shelter. Whoever trusts that the planet will govern itself mistakes the duration of life for his own. The entrance of the harbour is narrow, and for that stretch someone is needed who knows the ship.
 
-## Four egoists on an island {#coabitanti}
+## Six egoists on an island {#coabitanti}
 
-The reasoning of the daisies can be put to the test in a match. In the game *Cohabitants* four species contend for the hexagons of an island. Each consumes one gas and emits another, and the temperature depends on all of them. The star grows at every turn, and the volcano emits gas or ash without warning. If the climate leaves its limits nobody wins. The reader can govern one species, or let all four be governed by calculation and choose each time what benefits them in the next turn.
+The reasoning of the daisies can be put to the test in a match. In the game *Cohabitants* six species contend for the thirty-six territories of an island. Each feeds on what another leaves in the air, and the temperature depends on all of them. The star grows at every turn, and the volcano emits gas or ash without warning. If the climate leaves its limits nobody wins. The reader can govern one species, or let all of them be governed by calculation and choose each time what will give them most colonies at the end of the turn.
 
 ```laboratorio nome=game
-Fourteen turns on the hexagons of Themis, and an air that everybody breathes.
+Twelve turns in relief on the territories of Themis, for one to four people, and an air that everybody breathes. A guided match explains its rules.
 ```
 
 ```figura nome=partite
-The share of islands still habitable at the end, in two hundred matches for each case.
+The share of islands still habitable at the end, in five hundred matches for each case.
 ```
 
-Four selfish species preserve the island in little more than four cases out of ten. The number conceals two different situations, which can be told apart by observing their tastes. When each is better off in the climate opposite to the one that it produces the islands saved are three out of four. When each thrives in the climate that it produces one out of four is left. The species are equally selfish in the two cases. In the first the excess of each returns to its own harm and slows it down, as happens to the daisies. Regulation can therefore arise among players who think only of themselves, provided that the direction of the effects is favourable, and nothing obliges the direction to be so.
+Six selfish species preserve the island in little more than half of the cases. The number conceals two different situations, which can be told apart by observing their tastes. When each is better off in the climate opposite to the one that it produces the islands saved are nearly three out of four. When each thrives in the climate that it produces twelve out of a hundred are left. The species are equally selfish in the two cases. In the first the excess of each returns to its own harm and slows it down, as happens to the daisies. Regulation can therefore arise among players who think only of themselves, provided that the direction of the effects is favourable, and nothing obliges the direction to be so. The clouds of Nubilia, which repeat the hypothesis discussed in chapter 13, do not shift the result. Where they do not cool the air the islands saved are just as many.
 
-A species can instead take account of the common temperature, and give up some places. If only Anhela does so, which by breathing warms the air, the islands saved become ninety-five out of a hundred. Anhela collects 78 points on average, and each of the others more than 90. Whoever shows restraint makes the race possible and comes last in it. Darwin would have recognised the difficulty. A prudent variety succumbs within its own island, and could spread only if islands had daughters. This is one of the reasons why living beings should not be expected to restrain themselves for the good of the planet. A species that did so after calculating the consequences would be a novelty.
+A species can instead take account of the common temperature, and give up some colonies. If only Anhela does so, which by breathing warms the air, the islands saved become seventy-two out of a hundred. It gains by this too, because on an island that lasts more points are collected, and goes from 166 to 176 on average. The others however gain twice as much, and Anhela comes first more rarely. Whoever shows restraint bears alone the cost of a benefit that goes to all. Darwin would have recognised the difficulty. A prudent variety succumbs within its own island, and could spread only if islands had daughters. This is one of the reasons why living beings should not be expected to restrain themselves for the good of the planet. A species that did so after calculating the consequences would be a novelty.
 
 ## From the island to the Earth {#terra}
 

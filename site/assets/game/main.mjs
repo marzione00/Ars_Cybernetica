@@ -1,226 +1,320 @@
-// «Coabitanti»: the page of the game. The reader governs a species, the other three choose by themselves.
-import { button, el, svg } from '../common/dom.mjs';
+// «Coabitanti»: the page of the game. The species that a person governs wait for the reader, the others choose by
+// themselves; the board, the track, the air and the story are drawn from the same match.
+import { $, button, el, still } from '../common/dom.mjs';
 import { it } from '../common/i18n.mjs';
-import { number, percent, whole } from '../common/numbers.mjs';
-import { heads, lay, menu } from '../play/page.mjs';
-import { Air } from './air.mjs';
-import { Board, being } from './board.mjs';
-import { choose } from './rivals.mjs';
-import { SPECIES, TURNS, begin, close, fitness, move, owned, targets, warmth } from './rules.mjs';
-import { KINDS, trials } from './trials.mjs';
-import { ACTIONS, ENDINGS, ERUPTIONS, PEOPLE } from './words.mjs';
+import { recall, remember } from '../common/memory.mjs';
+import { number, whole } from '../common/numbers.mjs';
+import { drawer } from '../play/drawer.mjs';
+import { attend, fill, lay } from '../play/page.mjs';
+import { Air, foreseen } from './air.mjs';
+import { Flat, described } from './flat.mjs';
+import { GUIDE, SEED as GUIDED } from './guide.mjs';
+import { EACH, SEEDS, SHIFT, targets } from './moves.mjs';
+import { People } from './people.mjs';
+import { Place } from './place.mjs';
+import { Relief } from './relief.mjs';
+import { CARES, choose } from './rivals.mjs';
+import { NEAR, SPECIES, TURNS, colonies, warmth } from './rules.mjs';
+import { keep, resumed } from './saved.mjs';
+import { Session } from './session.mjs';
+import { Setup } from './setup.mjs';
+import { Story, last, ranking } from './story.mjs';
+import { Track } from './track.mjs';
+import { ACTIONS, ENDINGS, PEOPLE } from './words.mjs';
 
-const MATCHES = 100;
-const state = { match: null, mine: 0, cares: KINDS.selfish, action: null, places: [], seed: 0, trying: 0 };
+const PAUSES = { book: 260, act: 1200, breath: 700 }; // milliseconds before what a species decides by itself
+const EXHALED = 900; // milliseconds from the breath of the colonies to what follows from it
+const DRAWN = 'disegno';
+const NARROW = 760; // pixels: the panels begin closed
+const PLACED = ['till', 'contend', 'spread']; // the actions that are applied to a territory
 
-const board = new Board(pick);
-const air = new Air();
-const turn = el('p', { class: 'turn' });
-const about = el('p', { class: 'about', role: 'status' });
-const log = el('ul', { class: 'log' });
-const people = el('ul', { class: 'people' });
-const actions = Object.fromEntries(
-  Object.entries(ACTIONS).map(([name, { label }]) => [
-    name,
-    button(label, () => select(name), { 'aria-pressed': 'false' }),
-  ]),
-);
-const confirm = button(it`Concludi il turno`, finish, { class: 'primary' });
+const scene = $('game');
+const state = { session: null, picked: [], offered: [], shown: null, timer: 0, guided: false };
+let view = null;
 
-// ---- The choice of the reader
-function select(action) {
-  state.action = action;
-  state.places = [];
-  refresh();
+// ---- What is written
+const count = el('p', { class: 'numbers' });
+const said = el('p', { class: 'said', role: 'status' });
+const choices = el('div', {
+  class: 'keys choices-of-turn',
+  role: 'group',
+  'aria-label': it`Scelte del turno`,
+});
+const track = new Track(action => act(action));
+const [air, people, story, place] = [new Air(), new People(), new Story(), new Place()];
+const setup = new Setup({
+  begin: options => begin(new Session({ ...options, seed: chance() })),
+  guided: () =>
+    begin(new Session({ seed: GUIDED, players: ['person', ...SPECIES.slice(1).map(() => 'selfish')] }), true),
+  prefer,
+});
+const undo = button(it`Annulla`, back);
+const jump = button(it`Avanti veloce`, hurry);
+
+/** Who is asked to choose now, if it is a person. Who restrains itself has nothing more to choose. */
+const asked = () => {
+  const { players, now } = state.session;
+  return players[now?.species] === 'person' && now.action !== 'rest' ? now.species : null;
+};
+/** Draws everything. told: the territories of the last move; seeds: from where its new colonies come. */
+function draw(told = [], seeds = []) {
+  const { session, picked, offered } = state;
+  const { match, now } = session;
+  view.show(
+    match,
+    { offered, chosen: picked, told: state.shown === null ? told : [...told, state.shown] },
+    seeds,
+  );
+  air.show(match, asked() ?? firstPerson());
+  people.show(session);
+  story.show(session);
+  place.show(match, state.shown);
+  const booking = now?.kind === 'book' && asked() !== null;
+  track.show(session, booking ? session.bookable : [], booking ? (advice()?.choice ?? null) : null);
+  const [degrees, then] = [warmth(match), foreseen(match)].map(v => number(v, 1));
+  count.textContent = match.over
+    ? it`partita conclusa · ${degrees}°`
+    : it`turno ${whole(match.turn + 1)} di ${whole(TURNS)} · ${degrees}° · a fine turno ${then}°`;
+  undo.disabled = lastOwn() < 0;
+  jump.hidden = asked() !== null || Boolean(match.over);
 }
-function pick(place) {
-  const { places } = state;
-  const most = ACTIONS[state.action].choose;
-  if (places.includes(place)) state.places = places.filter(one => one !== place);
-  else state.places = [...places, place].slice(-most);
-  refresh();
+const firstPerson = () => {
+  const found = state.session.players.indexOf('person');
+  return found < 0 ? null : found;
+};
+const offer = (...buttons) => choices.replaceChildren(...buttons);
+
+// ---- The course of a match
+const later = (does, pause) => {
+  clearTimeout(state.timer);
+  state.timer = setTimeout(does, pause);
+};
+function begin(session, guided = false) {
+  Object.assign(state, { session, guided, shown: null });
+  view.fresh();
+  setup.write(session.players);
+  keep(session);
+  next();
 }
-const enough = () => state.action && (!ACTIONS[state.action].choose || state.places.length > 0);
-/** What the reader does, the others in turn, and the end of the turn. */
-function finish() {
-  if (!enough()) return;
-  const { mine, action, places } = state;
-  let { match } = state;
-  const said = [ACTIONS[action].done(PEOPLE[mine].name)];
-  match = move(match, mine, { action, places, toward: warmth(match) - match.best[mine] });
-  for (let i = 1; i < SPECIES.length; i++) {
-    const species = (mine + i) % SPECIES.length;
-    const chosen = choose(match, species, state.cares[species]);
-    match = move(match, species, chosen);
-    said.push(ACTIONS[chosen.action].done(PEOPLE[species].name));
+/** What comes now: a person is asked, a species decides by itself, the island breathes. */
+function next() {
+  clearTimeout(state.timer);
+  const { session } = state;
+  Object.assign(state, { picked: [], offered: [] });
+  const { now } = session;
+  if (!now) return end();
+  if (asked() !== null) return ask();
+  offer();
+  draw(state.told, state.seeds);
+  Object.assign(state, { told: [], seeds: [] });
+  if (now.kind === 'breath') return later(breathe, PAUSES.breath);
+  return later(() => act(choose(session, CARES[session.players[now.species]])), PAUSES[now.kind]);
+}
+/** Carries out a decision, of a person or of a species that chooses by itself. */
+function act(choice) {
+  const { session } = state;
+  if (!session.accepts(choice)) return;
+  const { kind, species, action } = session.now;
+  const places = kind === 'act' && PLACED.includes(action) && choice !== null ? [choice].flat() : [];
+  state.seeds =
+    action === 'spread' ? places.map(to => ({ species, from: nursery(session.match, species, to), to })) : [];
+  state.told = places;
+  state.shown = null;
+  session.decide(choice);
+  if (kind === 'act') said.textContent = last(session);
+  keep(session);
+  next();
+}
+/** The territory from which a new colony comes. */
+function nursery(match, species, to) {
+  const many = from => colonies(match, from, species);
+  return many(to) ? to : NEAR[to].reduce((a, b) => (many(b) > many(a) ? b : a));
+}
+function breathe() {
+  const { session } = state;
+  view.exhale();
+  later(
+    () => {
+      session.breathe();
+      said.textContent = last(session);
+      keep(session);
+      draw();
+      later(next, PAUSES.act * 1.6);
+    },
+    still() ? 0 : EXHALED,
+  );
+}
+/** Everything that does not need a person, at once. */
+function hurry() {
+  clearTimeout(state.timer);
+  const { session } = state;
+  while (session.now && asked() === null) {
+    const { kind, species } = session.now;
+    if (kind === 'breath') session.breathe();
+    else session.decide(choose(session, CARES[session.players[species]]));
   }
-  const eruption = match.eruptions[match.turn];
-  if (eruption) said.push(ERUPTIONS[eruption]);
-  const before = PEOPLE.map((_, species) => owned(match, species).length);
-  match = close(match);
-  PEOPLE.forEach(({ name }, species) => {
-    const lost = before[species] - owned(match, species).length;
-    if (lost > 0) said.push(it`${name} vive male, e abbandona ${whole(lost)} posti.`);
-  });
-  if (match.over) said.push(ENDINGS[match.over], ...result(match));
-  log.replaceChildren(...said.map(text => el('li', {}, text)));
-  Object.assign(state, { match, action: null, places: [] });
-  refresh();
+  keep(session);
+  next();
 }
-function result(match) {
-  if (match.over !== 'lasted') return [];
-  const order = match.scores.map((score, species) => [score, species]).sort(([a], [b]) => b - a);
-  const place = order.findIndex(([, species]) => species === state.mine) + 1;
-  return [
-    it`Prima ${PEOPLE[order[0][1]].name}, con ${number(order[0][0], 0)} punti. ${PEOPLE[state.mine].name} è al posto numero ${whole(place)}.`,
-  ];
+function end() {
+  const { session } = state;
+  offer(
+    button(it`Un’altra isola`, () => begin(new Session({ ...session.kept, seed: chance() })), {
+      class: 'primary',
+    }),
+  );
+  draw();
+  said.textContent = `${ENDINGS[session.match.over]} ${it`Punti: ${ranking(session.match)}.`}`;
+  tools.open('story');
+}
+/** Takes back the last decision of a person; what follows from it is forgotten. */
+const lastOwn = () => {
+  const { log, who, players } = state.session;
+  return who.findLastIndex((species, i) => players[species] === 'person' && log[i] !== true);
+};
+function back() {
+  const i = lastOwn();
+  if (i < 0) return;
+  clearTimeout(state.timer);
+  state.session = state.session.back(i);
+  while (state.session.now?.kind === 'breath') state.session.breathe();
+  Object.assign(state, { shown: null, told: [], seeds: [] });
+  keep(state.session);
+  next();
+}
+const chance = () => 1 + Math.floor(Math.random() * 1e6);
+
+// ---- The choices of a person
+/** What the guide says now, if the match is the guided one: { choice, text }; the last step leaves the choice free. */
+function advice() {
+  if (!state.guided) return null;
+  const { log, who, players } = state.session;
+  return GUIDE[who.filter((species, i) => players[species] === 'person' && log[i] !== true).length] ?? null;
+}
+/** Whether the guide leaves no choice. */
+const bound = () => advice()?.choice !== undefined;
+function ask() {
+  const { session } = state;
+  const { kind, species, action } = session.now;
+  const { name } = PEOPLE[species];
+  const { choice, text } = advice() ?? {};
+  if (kind === 'book') {
+    offer();
+    const which = session.booked(species).length + 1;
+    said.textContent = text ?? it`${name} prenota un’azione, ${whole(which)} di ${whole(EACH)}.`;
+  } else {
+    const { ask: question, none } = ACTIONS[action];
+    const free = targets(session.match, species, action);
+    if (PLACED.includes(action)) state.offered = choice === undefined ? free : [choice].flat();
+    said.textContent = text ?? `${name}. ${free.length ? question : none}`;
+    offer(...options(species, action, free), giveUp(free.length));
+  }
+  draw(state.told, state.seeds);
+  Object.assign(state, { told: [], seeds: [] });
+  return undefined;
+}
+const giveUp = some => button(some ? it`Rinuncia` : it`Continua`, () => act(null), { disabled: bound() });
+/** The buttons of the choices that are not places. */
+function options(species, action, free) {
+  const { match } = state.session;
+  const one = (label, to) => button(label, () => act(to), { disabled: bound() && advice().choice !== to });
+  if (action === 'adapt') {
+    const warmer = match.best[species] + SHIFT;
+    const colder = match.best[species] - SHIFT;
+    return [
+      one(it`Più caldo, ${number(warmer, 0)}°`, SHIFT),
+      one(it`Più freddo, ${number(colder, 0)}°`, -SHIFT),
+    ];
+  }
+  return action === 'join' ? free.map(other => one(it`Con ${PEOPLE[other].name}`, other)) : [];
+}
+/** A territory has been touched: it is chosen, if it is among those that are offered, or it is told what is there. */
+function pick(where) {
+  const { session, offered, picked } = state;
+  const wanted = [...picked, where];
+  if (offered.includes(where)) {
+    if (session.now.action !== 'spread') return act(where);
+    if (session.accepts(wanted)) {
+      if (wanted.length === SEEDS) return act(wanted);
+      state.picked = wanted;
+      if (bound()) state.offered = offered.filter(one => one !== where);
+      offer(
+        button(it`Basta una`, () => act(wanted), { disabled: bound() }),
+        button(it`Cambia`, () => next()),
+      );
+      said.textContent = it`Si tocchi il secondo territorio, oppure lo stesso.`;
+      return draw();
+    }
+  }
+  state.shown = state.shown === where ? null : where;
+  return draw();
+}
+/** The keyboard has reached a territory. */
+function point(where) {
+  said.textContent = described(state.session.match, where);
+  place.show(state.session.match, where);
+}
+
+// ---- The view
+/** In relief where the browser can, or where the reader asks for it. */
+function look(kind, forced = false) {
+  const hands = { pick, point };
+  try {
+    view = kind === 'flat' ? new Flat(hands) : new Relief(hands, forced);
+  } catch {
+    view = new Flat(hands);
+  }
+  scene.querySelector('.board')?.remove();
+  scene.prepend(view.node);
+  scene.classList.toggle('flat', Boolean(view.flat));
+  setup.drawing.querySelector('select').value = view.flat ? 'flat' : 'relief';
+}
+function prefer(kind) {
+  remember(DRAWN, kind);
+  look(kind, true);
+  draw();
+  overview(false);
+}
+
+/** The whole island, in the part of the page that nothing covers. */
+function overview(softly) {
+  if (view.flat) return;
+  const [wide, high] = [scene.clientWidth, scene.clientHeight];
+  const narrow = wide <= NARROW;
+  const covered = narrow ? 0 : scene.querySelector('.drawer').offsetWidth + 18;
+  const foot = high - scene.querySelector('.dock').offsetHeight - (narrow ? 60 : 20);
+  view.whole({ left: 0, right: wide - covered, top: narrow ? 70 : 20, foot }, softly);
 }
 
 // ---- The page
-function person({ name, trade, effect }, species) {
-  const { match, mine } = state;
-  return el(
-    'li',
-    { class: species === mine ? 'mine' : null },
-    svg('svg', { viewBox: '-14 -14 28 28', width: 34, height: 34, 'aria-hidden': 'true' }, being(species)),
-    el(
-      'div',
-      {},
-      el('p', {}, el('strong', {}, name), species === mine ? ` · ${it`governata dal lettore`}` : null),
-      el('p', { class: 'trade' }, `${trade} (${effect})`),
-      el(
-        'p',
-        { class: 'state' },
-        it`${number(match.scores[species], 0)} punti · ${whole(owned(match, species).length)} posti · preferisce ${number(match.best[species], 0)}° · vive al ${percent(fitness(match, species), 0)}`,
-      ),
-    ),
-  );
-}
-function refresh() {
-  const { match, mine, action, places } = state;
-  const offered = action && !match.over ? targets(match, mine, action) : [];
-  board.show(match, { offered, chosen: places });
-  air.show(match, match.best[mine]);
-  people.replaceChildren(...PEOPLE.map(person));
-  turn.textContent = match.over
-    ? it`Partita conclusa`
-    : it`Turno ${whole(match.turn + 1)} di ${whole(TURNS)}`;
-  for (const [name, one] of Object.entries(actions)) {
-    one.disabled = Boolean(match.over) || (ACTIONS[name].choose > 0 && !targets(match, mine, name).length);
-    one.setAttribute('aria-pressed', String(name === action));
-  }
-  confirm.disabled = Boolean(match.over) || !enough();
-  about.textContent = match.over
-    ? ENDINGS[match.over]
-    : action
-      ? ACTIONS[action].about
-      : it`Si scelga che cosa fa ${PEOPLE[mine].name} in questo turno.`;
-}
-function start() {
-  state.seed += 1;
-  Object.assign(state, { match: begin({ seed: state.seed }), action: null, places: [] });
-  log.replaceChildren();
-  refresh();
-}
-
-// ---- A hundred matches without a reader
-const NAMED = [
-  ['selfish', it`Tutte egoiste`],
-  ['algae', it`Una sola prudente, Viridia`],
-  ['breathers', it`Una sola prudente, Anhela`],
-  ['prudent', it`Tutte prudenti`],
-];
-function experiment(rows) {
-  const ask = ++state.trying;
-  const cells = NAMED.map(([, label]) => {
-    const row = el('tr', {}, el('th', { scope: 'row' }, label), el('td'), ...SPECIES.map(() => el('td')));
-    return [row, [...row.querySelectorAll('td')]];
-  });
-  rows.replaceChildren(...cells.map(([row]) => row));
-  const work = NAMED.map(([kind]) => trials(KINDS[kind], MATCHES));
-  // A few matches at a time, so that the page goes on answering.
-  const step = i => {
-    if (ask !== state.trying || i === NAMED.length) return;
-    const [, [share, ...scores]] = cells[i];
-    let now = null;
-    for (let k = 0; k < 5 && (now === null || !now.done); k++) now = work[i].next();
-    if (now.done) {
-      step(i + 1);
-      return;
-    }
-    share.textContent = percent(now.value.lasted / now.value.done, 0);
-    scores.forEach((cell, k) => {
-      cell.textContent = number((now.value.scores[k] * MATCHES) / now.value.done, 0);
-    });
-    setTimeout(() => step(i), 0);
-  };
-  step(0);
-}
-
-const rows = el('tbody');
+const tools = drawer(scene, [
+  ['air', it`Aria`, air.node],
+  ['people', it`Specie`, people.node],
+  ['story', it`Storia`, story.node],
+  ['setup', it`Partita`, setup.node],
+]);
+const zoom = (label, sign, by) =>
+  button(sign, () => view.approach(by), { 'aria-label': label, class: 'zoom' });
+scene.querySelector('.titles').append(count, place.node);
 lay(
-  'game',
+  'game-parts',
   el(
     'div',
-    { class: 'tools' },
-    menu(
-      it`Specie da governare`,
-      PEOPLE.map(({ name }, i) => [i, name]),
-      value => {
-        state.mine = Number(value);
-        start();
-      },
-    ),
-    menu(
-      it`Le altre`,
-      [
-        ['selfish', it`egoiste`],
-        ['prudent', it`prudenti`],
-      ],
-      value => {
-        state.cares = KINDS[value];
-        start();
-      },
-    ),
-    button(it`Nuova isola`, start),
+    { class: 'views', role: 'group', 'aria-label': it`Vista` },
+    button(it`Isola intera`, () => overview()),
+    zoom(it`Avvicina`, '+', 0.8),
+    zoom(it`Allontana`, '−', 1.25),
   ),
-  el(
-    'div',
-    { class: 'desk even' },
-    el('div', { class: 'board-frame' }, board.node),
-    el(
-      'div',
-      { class: 'side' },
-      turn,
-      air.node,
-      el('div', { class: 'tools actions', role: 'group', 'aria-label': it`Azioni` }, Object.values(actions)),
-      about,
-      confirm,
-      el('div', { role: 'log', 'aria-label': it`Che cosa è accaduto` }, log),
-    ),
-    people,
-  ),
-  el(
-    'section',
-    { class: 'trials' },
-    el('h2', {}, it`Quando nessuno guarda`),
-    el(
-      'p',
-      {},
-      it`Cento isole diverse, governate soltanto dal calcolo. Una specie egoista sceglie ciò che le dà più nel turno seguente. Una prudente considera anche quanto la temperatura si allontana dai venti gradi.`,
-    ),
-    button(it`Gioca cento partite per ogni caso`, () => experiment(rows)),
-    el(
-      'div',
-      { class: 'wide', tabindex: '0' },
-      el(
-        'table',
-        {},
-        heads([it`Giocatori`, it`isole ancora abitabili`, ...PEOPLE.map(({ name }) => it`punti di ${name}`)]),
-        rows,
-      ),
-    ),
-  ),
+  tools.node,
+  el('div', { class: 'dock' }, said, el('div', { class: 'keys' }, jump, undo), choices, track.node),
 );
-start();
+fill(scene);
+const wanted = recall(DRAWN);
+look(wanted === 'flat' ? 'flat' : 'relief', wanted === 'relief');
+tools.open('air');
+if (innerWidth <= NARROW) scene.classList.add('closed');
+begin(resumed() ?? new Session({ ...setup.options, seed: chance() }));
+overview(false);
+attend({ dress: () => view.dress(), room: () => scene.clientWidth, renew: () => overview(false) });
+for (const event of ['resize', 'scroll']) addEventListener(event, () => view.awake(), { passive: true });
 document.documentElement.dataset.ready = 'true';

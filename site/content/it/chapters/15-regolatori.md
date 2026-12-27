@@ -230,21 +230,21 @@ Nel 1970 Roger Conant e W. Ross Ashby, l’inventore dell’omeostato, dimostrar
 
 Questa circostanza ha una conseguenza che il lettore avrà già tratta. Gli esseri umani modificano oggi il clima molto più in fretta di quanto le rocce possano correggerlo, e nessuno degli anelli rapidi che conosciamo è stato selezionato per farlo al loro posto. La Terra ha superato di peggio. Lo ha fatto con altri abitanti, e in tempi nei quali una civiltà non trova riparo. Chi confida che il pianeta si governi da sé confonde la durata della vita con la propria. L’ingresso del porto è stretto, e per quel tratto occorre qualcuno che conosca la nave.
 
-## Quattro egoisti su un’isola {#coabitanti}
+## Sei egoisti su un’isola {#coabitanti}
 
-Il ragionamento delle margherite si può mettere alla prova in una partita. Nel gioco *Coabitanti* quattro specie si contendono gli esagoni di un’isola. Ciascuna consuma un gas e ne emette un altro, e la temperatura dipende da tutte. La stella cresce a ogni turno, e il vulcano emette gas o cenere senza preavviso. Se il clima esce dai limiti nessuno vince. Il lettore può governare una specie, oppure lasciare che tutte e quattro siano governate dal calcolo e scelgano ogni volta ciò che le avvantaggia nel turno seguente.
+Il ragionamento delle margherite si può mettere alla prova in una partita. Nel gioco *Coabitanti* sei specie si contendono i trentasei territori di un’isola. Ciascuna si nutre di ciò che un’altra abbandona nell’aria, e la temperatura dipende da tutte. La stella cresce a ogni turno, e il vulcano emette gas o cenere senza preavviso. Se il clima esce dai limiti nessuno vince. Il lettore può governare una specie, oppure lasciare che tutte siano governate dal calcolo e scelgano ogni volta ciò che darà loro più colonie alla fine del turno.
 
 ```laboratorio nome=game
-Quattordici turni sugli esagoni di Themis, e un’aria che tutti respirano.
+Dodici turni in rilievo sui territori di Themis, da una a quattro persone, e un’aria che tutti respirano. Una partita guidata ne spiega le regole.
 ```
 
 ```figura nome=partite
-La parte delle isole ancora abitabili alla fine, in duecento partite per ciascun caso.
+La parte delle isole ancora abitabili alla fine, in cinquecento partite per ciascun caso.
 ```
 
-Quattro specie egoiste conservano l’isola in poco più di quattro casi su dieci. Il numero nasconde due situazioni diverse, che si distinguono osservando i loro gusti. Quando ognuna sta meglio nel clima opposto a quello che produce le isole salvate sono tre su quattro. Quando ognuna prospera nel clima che produce ne resta una su quattro. Le specie sono altrettanto egoiste nei due casi. Nel primo l’eccesso di ciascuna ritorna a suo danno e la rallenta, come accade alle margherite. La regolazione può dunque nascere fra giocatori che pensano soltanto a sé, purché il verso degli effetti sia favorevole, e nulla obbliga il verso a esserlo.
+Sei specie egoiste conservano l’isola in poco più di metà dei casi. Il numero nasconde due situazioni diverse, che si distinguono osservando i loro gusti. Quando ognuna sta meglio nel clima opposto a quello che produce le isole salvate sono quasi tre su quattro. Quando ognuna prospera nel clima che produce ne restano dodici su cento. Le specie sono altrettanto egoiste nei due casi. Nel primo l’eccesso di ciascuna ritorna a suo danno e la rallenta, come accade alle margherite. La regolazione può dunque nascere fra giocatori che pensano soltanto a sé, purché il verso degli effetti sia favorevole, e nulla obbliga il verso a esserlo. Le nubi di Nubilia, che ripetono l’ipotesi discussa nel capitolo 13, non spostano il risultato. Dove non raffreddano l’aria le isole salvate sono altrettante.
 
-Una specie può invece tenere conto della temperatura comune, e rinunciare a qualche posto. Se lo fa soltanto Anhela, che respirando scalda l’aria, le isole salvate diventano novantacinque su cento. Anhela raccoglie in media 78 punti, e ognuna delle altre più di 90. Chi si modera rende possibile la gara e vi arriva ultimo. Darwin avrebbe riconosciuto la difficoltà. Una varietà prudente soccombe dentro la propria isola, e potrebbe diffondersi soltanto se le isole avessero figlie. È una delle ragioni per le quali non ci si deve aspettare che i viventi si moderino per il bene del pianeta. Una specie che lo faccia dopo averne calcolato le conseguenze sarebbe una novità.
+Una specie può invece tenere conto della temperatura comune, e rinunciare a qualche colonia. Se lo fa soltanto Anhela, che respirando scalda l’aria, le isole salvate diventano settantadue su cento. Vi guadagna anche lei, perché su un’isola che dura si raccolgono più punti, e passa in media da 166 a 176. Le altre guadagnano però il doppio, e Anhela arriva prima più di rado. Chi si modera sostiene da solo il costo di un beneficio che va a tutti. Darwin avrebbe riconosciuto la difficoltà. Una varietà prudente soccombe dentro la propria isola, e potrebbe diffondersi soltanto se le isole avessero figlie. È una delle ragioni per le quali non ci si deve aspettare che i viventi si moderino per il bene del pianeta. Una specie che lo faccia dopo averne calcolato le conseguenze sarebbe una novità.
 
 ## Dall’isola alla Terra {#terra}
 

@@ -87,6 +87,7 @@ test('le parti del sito dipendono l’una dall’altra in una sola direzione', (
     'book',
     'lab',
     'play',
+    'relief',
     'life',
     'lamps',
     'planet',
@@ -97,6 +98,7 @@ test('le parti del sito dipendono l’una dall’altra in una sola direzione', (
     for (const [from] of about(url).imported) {
       if (!from.startsWith('.')) continue;
       const [part, other] = [short(url), short(target(url, from))].map(name => name.split('/')[0]);
+      assert.ok(ORDER.includes(part), `${part} non è nell’ordine`);
       assert.ok(ORDER.indexOf(other) <= ORDER.indexOf(part) && other !== 'home', short(url) + ' → ' + from);
     }
 });

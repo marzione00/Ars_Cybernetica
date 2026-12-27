@@ -2,6 +2,17 @@
 
 Ogni voce chiama i capitoli con il numero che avevano allora. La 0.15.0 ne ha aggiunto uno prima delle definizioni di Gaia e la 0.16.0 uno alla fine della prima parte, e i successivi sono avanzati.
 
+## 0.18.0
+
+27 dicembre 2026. «Coabitanti» rifatto, la seconda unità a tutto schermo.
+
+- Un’isola in rilievo di trentasei territori, con sei specie che si vedono nascere e scomparire. Textoria e Nubilia si aggiungono a Viridia, Anhela, Fermenta e Messoria.
+- Regole nuove. Le specie prenotano due azioni ciascuna su una pista dai posti contati, poi le azioni si compiono e l’isola respira. Due specie possono fondersi, i virus colpiscono la popolazione più fitta, le nubi raffreddano e si possono spegnere.
+- Una partita guidata spiega le sei azioni in tre turni. Si gioca da una a quattro persone allo stesso schermo, la mossa si annulla, e la partita si riprende alla visita seguente.
+- L’equilibrio fra le specie è stato cercato con partite simulate, e una prova lo controlla.
+- Capitolo 15: la sezione sul gioco riporta i risultati di tremila partite con le regole nuove. Chi si modera ne trae un vantaggio, e gli altri il doppio.
+- Le pagine a tutto schermo hanno una parte comune, `play/drawer` e `tools/book/unit.mjs`, e la scheda grafica si ferma quando l’isola esce dallo schermo.
+
 ## 0.17.0
 
 27 dicembre 2026. Ludus Vitae, la prima unità a tutto schermo.

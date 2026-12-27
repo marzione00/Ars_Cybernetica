@@ -222,6 +222,8 @@ Il passaggio del ghiaccio è descritto con una curva logistica, scelta qui. L’
 
 I tentativi della figura sui costi, il confronto fra le condizioni e il rischio dei pianeti secondo l’età sono calcoli originali del sito, ripetuti in piccolo dalle prove. I tre regolatori sottoposti allo stesso disturbo sono modelli scelti qui per mostrare tre specie di limite. La griglia dei dieci regolatori estende i criteri di Edelman a casi che egli non tratta.
 
+Le regole di «Coabitanti», l’equilibrio fra le specie e i risultati delle tremila partite sono originali del sito. Dai due giochi che lo hanno preceduto, [Dominant Species](https://www.gmtgames.com) di Chad Jensen (GMT Games, 2010) e [Ursuppe](https://en.wikipedia.org/wiki/Primordial_Soup_(board_game)) di Doris Matthäus e Frank Nestel (1997), provengono due idee generali, dichiarate nella pagina: le azioni che si prenotano prima di compierle, e gli scarti di una specie che nutrono le altre. Nomi, testi, disegni, numeri e regole di quei giochi non vi compaiono. Le nubi di Nubilia si spengono perché l’ipotesi che imitano non ha avuto conferma: si veda il capitolo 13.
+
 ## Fonti delle sezioni «Dall’isola alla Terra»
 
 | Capitolo | Fonte | Che cosa se ne trae |

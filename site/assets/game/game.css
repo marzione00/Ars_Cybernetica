@@ -1,16 +1,317 @@
-/* The page of the game: the island, the air, the choices of the reader, the four species. */
-.desk.even {
-  grid-template-columns: minmax(0, 11fr) minmax(0, 9fr);
+/* Coabitanti: what stands over the island. The colours of the species are the same in the relief and on the panels. */
+.viridia {
+  --being: #6cf5a6;
 }
-.board-frame {
-  padding: 14px;
+.anhela {
+  --being: #ff8f7d;
+}
+.fermenta {
+  --being: #f2b648;
+}
+.messoria {
+  --being: #7db8ff;
+}
+.textoria {
+  --being: #c7a6ff;
+}
+.nubilia {
+  --being: #dff7f4;
+}
+:root[data-theme='chiaro'] .viridia {
+  --being: #1f7f3e;
+}
+:root[data-theme='chiaro'] .anhela {
+  --being: #b13a26;
+}
+:root[data-theme='chiaro'] .fermenta {
+  --being: #8a5a00;
+}
+:root[data-theme='chiaro'] .messoria {
+  --being: #1c5fa8;
+}
+:root[data-theme='chiaro'] .textoria {
+  --being: #6d3fc0;
+}
+:root[data-theme='chiaro'] .nubilia {
+  --being: #3d6f6a;
+}
+.icon {
+  flex: none;
+  vertical-align: middle;
+}
+.being {
+  fill: var(--being);
+}
+.being .open {
+  fill: none;
+  stroke: var(--being);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+}
+.titles .numbers {
+  margin-top: 4px;
+  color: var(--accent-2);
+  font-size: clamp(0.82rem, 3.4vw, 0.95rem);
+}
+:root[data-theme='chiaro'] .titles .numbers {
+  color: var(--accent);
+}
+.place-card {
+  width: max-content;
+  max-width: 300px;
+  margin-top: 12px;
+  padding: 10px 14px;
   border: 1px solid var(--line-2);
-  background: var(--deep);
+  background: var(--glass);
+  text-shadow: none;
 }
-.board-of-game {
+.place-card b {
+  color: var(--bright);
+}
+
+/* The track: six cards, with a round place for each species that books. */
+.track {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 6px;
+  pointer-events: auto;
+}
+.scene .card {
+  display: grid;
+  gap: 2px;
+  align-content: space-between;
+  justify-items: start;
+  min-height: 92px;
+  padding: 8px 10px;
+  text-align: left;
+}
+.scene .card:disabled {
+  opacity: 1;
+  color: var(--soft);
+  cursor: default;
+}
+.scene .card:not(:disabled) {
+  border-color: var(--accent);
+}
+.scene .card.advised {
+  border-color: var(--second);
+  background: var(--second-bg);
+}
+.scene .card.doing {
+  border-color: var(--second);
+}
+.card b {
+  color: var(--bright);
+}
+.card small {
+  font-size: 0.8rem;
+  line-height: 1.25;
+  color: var(--soft);
+}
+.slots {
+  display: flex;
+  gap: 5px;
+}
+.slots i {
+  display: grid;
+  place-items: center;
+  width: 25px;
+  height: 25px;
+  border: 1px dashed var(--line-3);
+  border-radius: 50%;
+}
+.slots i:has(svg) {
+  border: 1px solid var(--line-2);
+  background: var(--field);
+}
+.slots .done {
+  opacity: 0.35;
+}
+.choices-of-turn:empty {
+  display: none;
+}
+.dock:has(.track) {
+  grid-template-columns: 1fr auto;
+  align-items: end;
+}
+.dock > :is(.choices-of-turn, .track) {
+  grid-column: 1 / -1;
+}
+.dock:has(.track) .said {
+  width: fit-content;
+  padding: 7px 12px;
+  background: var(--glass);
+  text-shadow: none;
+}
+
+/* The panels. */
+.drawer h2 {
+  margin: 16px 0 6px;
+  font-size: 1rem;
+}
+.drawer h2:first-child {
+  margin-top: 0;
+}
+.drawer .about {
+  font-size: 0.92rem;
+  line-height: 1.45;
+  color: var(--soft);
+}
+.drawer .choices {
+  display: grid;
+  gap: 6px;
+}
+.drawer .menu {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+}
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 40px;
+}
+.toggle input {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--accent);
+}
+.drawer table {
+  width: 100%;
+  margin-top: 8px;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+.drawer :is(th, td) {
+  padding: 6px 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+.drawer :is(td, thead th:not(:first-child)) {
+  text-align: right;
+}
+.drawer tbody th {
+  font-weight: 400;
+}
+.species {
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.species li {
+  display: grid;
+  grid-template-columns: 34px 1fr auto;
+  align-items: center;
+  gap: 2px 10px;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+}
+.species li[aria-current] {
+  box-shadow: -8px 0 0 -5px var(--second);
+}
+.species strong {
+  font: 600 1.25rem var(--mono);
+  color: var(--bright);
+}
+.species p {
+  grid-column: 1 / -1;
+  font-size: 0.88rem;
+  line-height: 1.4;
+  color: var(--soft);
+}
+.log {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+.log li {
+  padding: 5px 0;
+  border-bottom: 1px solid var(--line);
+}
+.log .turn {
+  color: var(--accent);
+  font-weight: 600;
+}
+.log .sick {
+  color: var(--red);
+}
+.log .end {
+  color: var(--second);
+  font-weight: 600;
+}
+.air-of-game,
+.chart {
   display: block;
   width: 100%;
-  max-height: 78vh;
+}
+.air-of-game text,
+.chart text {
+  font: 500 12px var(--mono);
+  fill: var(--soft);
+}
+.chart text,
+.air-of-game .limit {
+  text-anchor: middle;
+}
+.air-of-game .end,
+.chart .end {
+  text-anchor: end;
+}
+.air-of-game .scale {
+  fill: var(--red);
+  fill-opacity: 0.55;
+}
+.air-of-game .safe {
+  fill: color-mix(in srgb, var(--accent) 45%, var(--field));
+}
+.air-of-game .needle {
+  fill: none;
+  stroke: var(--bright);
+  stroke-width: 3;
+}
+.air-of-game .next {
+  fill: none;
+  stroke: var(--bright);
+  stroke-width: 1.6;
+}
+.air-of-game .wish {
+  fill: var(--second);
+}
+.air-of-game .bar {
+  fill: var(--line-2);
+}
+.air-of-game .carbon {
+  fill: #a08a6e;
+}
+.air-of-game .oxygen {
+  fill: #5fb8d4;
+}
+.air-of-game .methane {
+  fill: var(--second);
+}
+.air-of-game .salts {
+  fill: #a583e6;
+}
+.air-of-game .clouds {
+  fill: var(--soft);
+}
+.chart .level {
+  fill: none;
+  stroke: var(--line-3);
+  stroke-dasharray: 3 4;
+}
+.chart .trace {
+  fill: none;
+  stroke: var(--being, var(--accent));
+  stroke-width: 2;
+}
+
+/* The flat board. */
+.flat .board {
+  padding: 84px 340px calc(var(--dock, 190px) + 24px) 16px;
+  background: var(--deep);
 }
 .place .ground {
   stroke: var(--line-2);
@@ -46,15 +347,28 @@
   stroke-width: 2.4;
   stroke-linecap: round;
 }
-.place.open-place {
+.place text {
+  font: 600 13px var(--mono);
+  fill: var(--bright);
+}
+.place[role='button'] {
   cursor: pointer;
 }
-.place.open-place .ground {
+.place.told .ground {
+  stroke: var(--accent);
+  stroke-width: 3;
+}
+.place.sick .ground {
+  stroke: var(--red);
+  stroke-width: 3;
+}
+.place.offered .ground {
   stroke: var(--second);
   stroke-width: 2.6;
   stroke-dasharray: 6 4;
 }
 .place.chosen .ground {
+  stroke: var(--bright);
   stroke-dasharray: none;
   stroke-width: 4;
 }
@@ -65,156 +379,32 @@
   stroke: var(--bright);
   stroke-width: 4;
 }
-.being {
-  fill: var(--being);
-  stroke: var(--being-edge);
-  stroke-width: 1.4;
-}
-.being .open {
-  fill: none;
-  stroke: var(--being);
-  stroke-width: 4;
-  stroke-linecap: round;
-}
-.being circle.open {
-  stroke-width: 1.6;
-}
-.being .inner {
-  fill: var(--being-edge);
-  stroke: none;
-}
-.viridia {
-  --being: #5fd07f;
-  --being-edge: #0d3a1c;
-}
-.anhela {
-  --being: #ff9d8a;
-  --being-edge: #4a1108;
-}
-.fermenta {
-  --being: #f0b84a;
-  --being-edge: #4a2f00;
-}
-.messoria {
-  --being: #8fc4ff;
-  --being-edge: #0a2c50;
-}
-:root[data-theme='chiaro'] .viridia {
-  --being: #1f7f3e;
-  --being-edge: #eafbef;
-}
-:root[data-theme='chiaro'] .anhela {
-  --being: #b13a26;
-  --being-edge: #fff0ec;
-}
-:root[data-theme='chiaro'] .fermenta {
-  --being: #8a5a00;
-  --being-edge: #fff6e0;
-}
-:root[data-theme='chiaro'] .messoria {
-  --being: #1c5fa8;
-  --being-edge: #eef6ff;
-}
-.turn {
-  font: 600 1.1rem var(--title);
-  color: var(--accent);
-}
-.air-of-game {
-  display: block;
-  width: 100%;
-}
-.air-of-game text {
-  font: 500 12px var(--mono);
-  fill: var(--soft);
-  text-anchor: middle;
-}
-.air-of-game .end {
-  text-anchor: end;
-}
-.air-of-game .degrees {
-  font-size: 15px;
-  fill: var(--bright);
-}
-.air-of-game .scale {
-  fill: var(--red);
-  fill-opacity: 0.55;
-}
-.air-of-game .safe {
-  fill: color-mix(in srgb, var(--accent) 45%, var(--field));
-}
-.air-of-game .needle {
-  fill: none;
-  stroke: var(--bright);
-  stroke-width: 3;
-}
-.air-of-game .wish {
-  fill: var(--second);
-}
-.air-of-game .bar {
-  fill: var(--line-2);
-}
-.air-of-game .oxygen {
-  fill: var(--accent);
-}
-.air-of-game .methane {
-  fill: var(--second);
-}
-.actions button[aria-pressed='true'] {
-  border-color: var(--second);
-  background: var(--second-bg);
-  color: var(--bright);
-}
-.about {
-  min-height: 3.2em;
-  color: var(--soft);
-}
-.log {
-  padding-left: 1.2em;
-  font-size: 0.94rem;
-  color: var(--soft);
-}
-.people {
-  grid-column: 1 / -1;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
-  gap: 10px;
-  padding: 0;
-  list-style: none;
-}
-.people li {
-  display: grid;
-  grid-template-columns: 34px minmax(0, 1fr);
-  gap: 12px;
-  align-items: start;
-  padding: 12px 14px;
-  border: 1px solid var(--line);
-  background: var(--surface);
-}
-.people .mine {
-  border-color: var(--second);
-}
-.people p + p {
-  margin-top: 2px;
-}
-.people .trade {
-  font-size: 0.9rem;
-  color: var(--soft);
-}
-.people .state {
-  font-size: 0.86rem;
-  color: var(--muted);
-}
-.trials button {
-  margin-top: 14px;
-}
-.trials .wide {
-  margin-top: 14px;
-}
-@media (max-width: 860px) {
-  .desk.even {
-    grid-template-columns: minmax(0, 1fr);
+@media (max-width: 760px) {
+  .track {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 5px;
   }
-  .board-frame {
-    padding: 4px;
+  .scene .card {
+    min-height: 58px;
+    padding: 6px 8px;
+    font-size: 0.92rem;
+  }
+  .card small {
+    display: none;
+  }
+  .slots {
+    gap: 3px;
+  }
+  .slots i {
+    width: 22px;
+    height: 22px;
+  }
+  .place-card {
+    margin-top: 6px;
+    padding: 6px 10px;
+    font-size: 0.9rem;
+  }
+  .flat .board {
+    padding: 74px 6px calc(var(--dock, 230px) + 70px);
   }
 }

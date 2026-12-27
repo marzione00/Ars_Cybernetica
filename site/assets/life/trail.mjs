@@ -60,7 +60,7 @@ export class Trail {
   tell(text, actions) {
     const { title } = TASKS[this.task.id];
     this.node.replaceChildren(
-      el('h3', {}, title),
+      el('h2', {}, title),
       el('p', { role: 'status' }, text),
       el('p', { class: 'left' }, this.count),
       el(

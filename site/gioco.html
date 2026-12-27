@@ -2,13 +2,13 @@
 <html lang="it">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-mzCBgcsdfeIwhf+CaZwXmi5Mp91gfbIa0OXNx/+dJSk='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-+LWkD5cs5n5VGT5vG1UVJ6QMRHaOo287wWF0cexns/0='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="author" content="Marzio De Corato">
   <meta name="theme-color" content="#090b0a">
   <meta name="color-scheme" content="dark light">
-  <meta name="description" content="Un gioco di specie che si contendono un’isola e ne condividono l’aria: se il clima si guasta perdono tutti.">
+  <meta name="description" content="Un gioco in rilievo di sei specie che si contendono un’isola e ne condividono l’aria: se il clima si guasta perdono tutti.">
   <title>Coabitanti · Ars Cybernetica</title>
   <link rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
   <link rel="alternate" hreflang="it" href="gioco.html">
@@ -23,32 +23,60 @@
   <link rel="stylesheet" href="assets/common/signature.css" integrity="sha384-eVQW0a0PpURYClAVqfo2vnTJ4Rohkxx1jbZPCjYKDqIjv5nzrV06/ueYa268gQHT">
   <link rel="stylesheet" href="assets/common/page.css" integrity="sha384-hQkmZZMFdG6C5Xtyf/8PqYEk7Gwf29MGrgsrljv93eaDkuInSXQ/Sq2aklY7uUIf">
   <link rel="stylesheet" href="assets/play/play.css" integrity="sha384-L7sgJCDcOElQeTWltuHam7HxKQtnQFJIYGF8J20GsvebC3wVxuuKhLJ43vp20yN/">
-  <link rel="stylesheet" href="assets/game/game.css" integrity="sha384-ImPO5A1voWdBh/Bd4IDca0H7TCcW8HQUkubir//ETMLLPWaih9vKzkiZmujTCJ9v">
+  <link rel="stylesheet" href="assets/play/scene.css" integrity="sha384-mxWWO19wnazi3loJtzKa+B+n4stK7A1yygne2BW13Zs7WOQmfVJiqa/GhVJuNwpL">
+  <link rel="stylesheet" href="assets/game/game.css" integrity="sha384-YwYFiwAUtSxVbAcs+zht7evikNDMAMC0L00zZ0T9c5K69sxy4a3Vtw7y5Bir1Gki">
   <script type="importmap">{
  "integrity": {
-  "./assets/common/background.mjs": "sha384-dPap/NkLHlng3cumxWbjfICau8M6FUNV5mOxXK1gkP9MrDrPGhJF+5c4F+6DKzDP",
   "./assets/common/dom.mjs": "sha384-EHlUihYb+B6aZk+0CMTZADnruE1o5JePYC8DPUnZts3ALl7UMDFsNbGVwADWn6dN",
   "./assets/common/header.mjs": "sha384-M5B+q0CA+VnYZwCwQQmg2gmgOIXsOVGFU0vIgxdBLY5LESn/cfVzeGw5/e7R/+3y",
   "./assets/common/i18n.mjs": "sha384-1CnS5tm+8pnYnvJ1KKwysJeLKtbgHYMwupdlcUrN8LmSsivDR8A/nOGIDPTSSJDa",
   "./assets/common/markdown.mjs": "sha384-r9SKDH3PH7HgZTS6B1Io3v+wQ8o5BcFkuK4TKFCv1a7pGIBrbHvIokzI97ox2y2d",
   "./assets/common/math.mjs": "sha384-eGkZvrVlpVBo6PExTJjyX95ZPzBGubAgD0jlWkcBrHSIUMaU1RmiDGVizaI0A8Wh",
-  "./assets/common/mycelium.mjs": "sha384-7xvqCOWw7NT5mJb/GnSZrkMvyqugC3JWkWFa+hqGsK0Luh4gKppyFQjCw0N5u3OZ",
+  "./assets/common/memory.mjs": "sha384-ypvmNyOYWsibEOOrxBObByGf5r9Y1QOzwB2biy/mgnb6EL4OUb3HK2B8uaLZ3B8S",
   "./assets/common/numbers.mjs": "sha384-/64gzXKNTfJGLgbZ6CEYHxAvMZjLgGuzu4Z11F2auITzcyFXi+Xd6HkpHlADGbyL",
   "./assets/common/offline.mjs": "sha384-2FSn7kQWOO2dgo/LyJ9A96BNdqjwO/uQ1C9Y5Gac1DOUHggVwalQHmQQZAzCya9M",
   "./assets/common/theme-button.mjs": "sha384-0OsJ5kkPmP+0LMUSM84gF9ajMRTSDzi0h4R6TgMiy/txtZwVPSDWzM1cAVS1PngX",
-  "./assets/game/air.mjs": "sha384-Cbkxmp9v1fXQ3j6JXw2SfU2hMjxcW413EPio4JYz7XKcV/CI5IiFRCGlNttGGpxv",
-  "./assets/game/board.mjs": "sha384-E/oBvyjLAtskAQ3eJD6+zvr+7LkrqPiwrYAsrp0UEDqRwPTwwtjBECR21e3naf67",
-  "./assets/game/main.mjs": "sha384-NwdKHpETmTItiDxyW6AL5U3/o7NRtYbvyJI8g41yQbb/vDqX8bGeHWzZKvcRhbKS",
-  "./assets/game/rivals.mjs": "sha384-br2+ekrrn4ukfOHuy3FqGkmBPn2ukX4EA3AgEwWQgTL7coggxgQM9mF0Qjrsxz9x",
-  "./assets/game/rules.mjs": "sha384-+D6YSdTfne/URsnU64XJaARQVX5vi4jTseRvBSeAu9z4vFVKT3ba6SCJ9vxzviJy",
-  "./assets/game/trials.mjs": "sha384-3XkBvHHH02cmDPAmFU0gUgpPXYJOyTQkHY1qsA+kwacxbZVdhFf8Oy1WzhUHpjGA",
-  "./assets/game/words.mjs": "sha384-qfOqOgaeMoYdkY+RgwXHLlmPi7hbCj6Qs+My6CX2H2Chw7oksTdgSCpBZVx1KjQG",
-  "./assets/play/page.mjs": "sha384-UalzUIMUKDZKONhZ0neLaEh9H83GL0wt56TX6GWSkrnYBYTTJP6Fksg3eD+HAjbO",
+  "./assets/game/air.mjs": "sha384-fWwByIeqLC+3TgB4Fncs4DVlI2wh3fcIG1LNUHeUnyV28K4+5mwWnkdMH+ve/QX3",
+  "./assets/game/breath.mjs": "sha384-TmngVS6QOFmEMibspFUboGIvAFI7Ip/7SH0IjuC4fq3HzvuIhnci+AHNs7bkKA3X",
+  "./assets/game/creatures.mjs": "sha384-B2WOQk5Ukv4yeqDQ3WD7pQGsAiwuW54Fy0gXHTvE7POGjlPjkrV3s2XJ+Vb24G3s",
+  "./assets/game/flat.mjs": "sha384-Y8AlNMt5ebawd2eFM4udz3I1lLfRvp7ixpXKw5FtK5Nrz9dNIMwPx8upWAYm1fmb",
+  "./assets/game/guide.mjs": "sha384-4JtUJvmXuiQvbcxBdTPiMLig0xzqB3ITSQpZ/VLYG52dXBywXHPvXofVQFnsaaPV",
+  "./assets/game/icons.mjs": "sha384-w1XUzNsxqTkqp3vtNjidhavn7nVHU2d2bXDcVqd5gh4Fu0wvHtMWqnUhxjY9VSMt",
+  "./assets/game/land.mjs": "sha384-6rt80ppzcTnWIGLpUK8jvtRgF6Lw/6Iu6N7zdIgdaTornmUtwJJ3jvTYVrlo2ttX",
+  "./assets/game/main.mjs": "sha384-pn1IxthgVGgoV+5gjHNsqPOKNpJSRsDiKW0Pmdu5POdKPbzzTrtDY9IWtEfnoPKx",
+  "./assets/game/moves.mjs": "sha384-gbBwbw4G/9vrlbz4eN97H1JZpWMf8OhmreOaYp5ZBCjmxOszVVnKPlGmaEm5r0lw",
+  "./assets/game/people.mjs": "sha384-KdLzP/Nn6gZ8cHw7SXLNlPV5e4lcZrZghFru6Z6ye3E81wv3sY17npxXPtySUnHG",
+  "./assets/game/place.mjs": "sha384-aDYIrzJb18rRkLQsqY/XC0OB89N8MFOyy+Y+S/dKberlRlkuMG+6SiB80rA3bJO/",
+  "./assets/game/relief.mjs": "sha384-NV8h17mc4RreAS/Sl6rJSoUOxxYnZspahzY6BYlONNBpxDks+jEM4smzEFoNRA6n",
+  "./assets/game/rivals.mjs": "sha384-bxfwgFhJ9oZOYApsGM6edgc1fa+uThZIy2F/PqdmcQoK0vznCkDhVVcqHNBZqfeF",
+  "./assets/game/rules.mjs": "sha384-l2RJZZW7tKWMCO2M7DpmLazYxnLW2hRQVXdsPe6YqM3sD0h1lQOeqdlCQg5LES7p",
+  "./assets/game/saved.mjs": "sha384-FNtHdxfjdSJu6QSxK9Dsrv8Tg2g8zKgaTJjUn3p4AUnvGARZs0h82d9AQQBWZ88j",
+  "./assets/game/session.mjs": "sha384-uzzki1aicB1b8vUFaN0j9uCzyO+HiKFKm5kEBnLLzEtClcTVzwjO9prYVTemyzMn",
+  "./assets/game/settlers.mjs": "sha384-D0p+Vo9YLCD7gNCYBr3xv32TC9v/9rxPiUklGxwUfJcv99CALPBUXabhxh91lHxk",
+  "./assets/game/setup.mjs": "sha384-ecq6Q9HJuzx3m3wkX8OsUCzB2piDeytqmh6YpiEmp8spQvQPfqB+GnyEe1QY6cj8",
+  "./assets/game/story.mjs": "sha384-Lw3F+y0rAHjjWuI7o8Bz/6rtiUi9kpoBCuM5XKWUYUw5SXJ2aimdPDpziEv0lHff",
+  "./assets/game/track.mjs": "sha384-gx4Kmymws5hXtyK8e52jKXjtdUDletfWca2S/Li/0Keuu1Yyfdcv3rJ1e8U19fJY",
+  "./assets/game/trials.mjs": "sha384-jSK4Xan4W7hJyMyTeQnRxzIr1emn6wCTUGvskB5q0FaMSsszT6LH5bvase/wC2C+",
+  "./assets/game/words.mjs": "sha384-c4wS1pKP1EvJIHcqqw69qsJaI0TDgyRaUd/7GI9yiLGzb74ORdyWPnOJBLh7qyPW",
+  "./assets/play/drawer.mjs": "sha384-sTy/BKJlBBvHzaf8DfS/em7UgqL6DPdsTMoKxTI08EjBDm0KpIQzVFZ4wl8qGcRD",
+  "./assets/play/page.mjs": "sha384-kEvJkhLGUifOszDgzcZyW/G5/SMm22HcTu6Dsms7NViIWBYr5bR3zEjbWadXjaxs",
+  "./assets/relief/bodies.mjs": "sha384-kYOIPY6pWshEWpdBCaEwn917poIJI012FmTt66G14xE/e3jRQkw9u52xNRCGD/hc",
+  "./assets/relief/camera.mjs": "sha384-DekcTfGOfa42Q/AidJ+zVzS0WjVceot+nHBc90lT5IE7iztgN0mtGV1fSgZxoQ77",
+  "./assets/relief/clouds.mjs": "sha384-2w+qSvfkPG17NURvTG6Gx79V21ka2vZGbyfDIcpNV1QQM8ratay7SGj75lgoaKio",
+  "./assets/relief/finish.mjs": "sha384-oP3N++wcWV6q/j1Ch/CJjlJWuxuMOV3c8pKwdTm3FsJzH3+Q42h99MsrgDLB+2J6",
+  "./assets/relief/gl.mjs": "sha384-fjK39rwTegZSThE1t0TLdrYv701xDNVfLZT8N7G8i8UGyJx9Ary7EUnEB1uoLd8q",
+  "./assets/relief/ground.mjs": "sha384-jD/tH75+/frDc/RAt0qgdQt6dRKCgc8fAr082C844JOFk6hfTehxUIPG3M216Hnt",
+  "./assets/relief/light.mjs": "sha384-KSdLikkAe2lftH7yX6mBzJKbdj6POsGEzQauasYDH4VD4Hxf4aaq7DbVkEtKYMm8",
+  "./assets/relief/sea.mjs": "sha384-oCD2TrzFfBstMk558oayDhdViVFt7UyByR5lOxbS10hH2TpsBqtFBb8TK+Muawe9",
+  "./assets/relief/shapes.mjs": "sha384-aG4GkzQAO0cydzZiRLqUyFvb3h1V/+PWr3v8f3QwcFS81Tfke53iqU3QNvAIQ2/R",
+  "./assets/relief/smoke.mjs": "sha384-/2kzhsj+vBiD5UwrMf7mcb4o12oi6r4CeiqiduVfBLHOxODi1WmAoKmBITlGjvMe",
+  "./assets/relief/space.mjs": "sha384-Nn1RPVIf3aCoR/7yclS+OZs4xG3dEMM9ETLErTiMYU4CVSpwU64eUCrPrMkW8pLR",
+  "./assets/relief/stage.mjs": "sha384-Xe1QOrHJ5X6MiADVSa+THJAJl8p2JlVKT8IejCQXRTlDu0RKJ0CTo5QVwOHalRBF",
+  "./assets/system/noise.mjs": "sha384-5Jq0/tBvIwMqZVBJl+KlvTYtHmQOTgOnIhrbXse7VrD8gzi9XfswFq7TtuAfqBs7",
   "./assets/system/random.mjs": "sha384-YUrNUgVTTv1ZvGsFFX5LwoV9oWAwPVb1t/iL2MiH5OE0fqM6VhqgK1FMD76nvKKm"
  }
 }</script>
-  <script type="module" src="assets/game/main.mjs" integrity="sha384-NwdKHpETmTItiDxyW6AL5U3/o7NRtYbvyJI8g41yQbb/vDqX8bGeHWzZKvcRhbKS"></script>
-  <script type="module" src="assets/common/background.mjs" data-part="3" integrity="sha384-dPap/NkLHlng3cumxWbjfICau8M6FUNV5mOxXK1gkP9MrDrPGhJF+5c4F+6DKzDP"></script>
+  <script type="module" src="assets/game/main.mjs" integrity="sha384-pn1IxthgVGgoV+5gjHNsqPOKNpJSRsDiKW0Pmdu5POdKPbzzTrtDY9IWtEfnoPKx"></script>
 </head>
 <body>
   <a class="skip" href="#testo">Vai al testo</a>
@@ -109,16 +137,31 @@
     <a class="tongue" id="tongue" href="en/game.html" hreflang="en" lang="en" title="English">EN</a>
     <button type="button" id="theme" class="quiet">Tema chiaro</button>
   </header>
-  <main class="page play" id="testo">
-    <h1>Coabitanti</h1>
-    <p class="lead">Quattro specie si contendono gli esagoni di un’isola, e ciascuna si nutre di ciò che un’altra abbandona. Il lettore ne governa una. Vince chi raccoglie più punti in quattordici turni, purché alla fine l’isola sia ancora abitabile. Se gela o si scalda troppo perdono tutti.</p>
-    <div id="game"><p>La parte animata richiede JavaScript.</p></div>
-    <h2>Le regole</h2>
-    <p>A ogni turno una specie fa una cosa sola. Può diffondersi in uno o due posti liberi, contendere un posto a chi vi si trova peggio, entrare a convivere con una specie alla quale è legata dal nutrimento, spostare la temperatura che preferisce, oppure moderarsi. Alla fine del turno ciascuna trasforma un gas in un altro, in proporzione ai posti che occupa e a quanto vi sta bene, e guadagna altrettanti punti. Chi vive male abbandona una parte dei posti.</p>
-    <p>Una specie sta bene dove trova il suo terreno, un gas abbondante e una temperatura vicina a quella preferita. La compagnia di un’altra specie nello stesso posto giova a entrambe. Il carbonio e il metano scaldano, la stella cresce di un grado a ogni turno, e il Tifone emette ogni tanto gas oppure cenere.</p>
-    <h2>La domanda</h2>
-    <p>Il gioco mette alla prova la domanda del libro. Nessuno governa l’isola, e ognuno cerca il proprio vantaggio. Può accadere che la temperatura si regoli ugualmente? Accade spesso quando ogni specie sta peggio al crescere del proprio effetto, che è la condizione delle margherite del <a href="./daisyworld/">capitolo 12</a>. Accade di rado quando ciascuna prospera nel clima che produce. Il <a href="./regolatori/">capitolo 15</a> discute i risultati di molte partite giocate senza lettori.</p>
-    <p>Le regole, le specie e i disegni sono originali. L’idea di far contendere un territorio a gruppi di animali mentre il clima cambia ha un precedente illustre in <cite>Dominant Species</cite> di Chad Jensen, pubblicato da GMT Games nel 2010, che il lettore appassionato farà bene a cercare.</p>
+  <main class="unit" id="testo">
+    <section class="scene" id="game" aria-labelledby="name">
+      <div class="titles">
+        <h1 id="name">Coabitanti</h1>
+        
+      </div>
+      <div id="game-parts"><p>La parte animata richiede JavaScript.</p></div>
+    </section>
+    <div class="page play">
+      <p class="lead">Sei specie abitano i trentasei territori di un’isola, e ciascuna si nutre di ciò che un’altra abbandona. Vince chi in dodici turni raccoglie più punti, purché alla fine l’isola sia ancora abitabile. Se gela o si scalda troppo perdono tutti.</p>
+      <h2>Come si gioca</h2>
+    <p>La partita guidata, che si trova nel pannello «Partita», spiega le regole mentre si gioca. Ogni specie può essere governata da una persona o dal calcolo, e le persone si alternano allo stesso schermo. Un giocatore egoista sceglie ciò che gli dà più colonie alla fine del turno. Uno prudente considera anche quanto la temperatura si allontana dai venti gradi.</p>
+    <p>Il turno ha tre tempi. Prima ogni specie prenota due azioni, una alla volta e cominciando da chi ha meno punti, e i posti sono contati. Poi le azioni si compiono nell’ordine della pista, da «Moderarsi» a «Diffondersi». Infine l’isola respira. Ogni specie trasforma ciò che trova nell’aria, le colonie che vivono bene ne generano un’altra nello stesso territorio, e di quelle che vivono male una scompare. Ogni colonia viva vale allora un punto.</p>
+    <p>Una colonia vive bene dove il cibo abbonda, la temperatura è vicina a quella che preferisce e il terreno è il suo. Le giova la vicinanza di una specie con la quale scambia qualcosa. Due specie che si fondono godono ovunque di questo vantaggio, e ciascuna considera proprio anche il terreno dell’altra. In un territorio c’è posto per sei colonie. Dove cinque o più appartengono alla stessa specie può arrivare un virus, e a ogni turno la popolazione più fitta dell’isola è dimezzata.</p>
+    <p>Il carbonio e il metano scaldano l’aria, e la stella cresce di un grado e quattro decimi a ogni turno. Il Tifone emette sempre un poco di carbonio, e ogni tanto una quantità maggiore, oppure cenere che oscura il Sole per un turno.</p>
+      <div class="wide" tabindex="0"><table>
+        <thead><tr><th scope="col">Specie</th><th scope="col">prende</th><th scope="col">lascia</th><th scope="col">il suo terreno</th><th scope="col">effetto</th></tr></thead>
+        <tbody><tr><th scope="row">Viridia</th><td>carbonio</td><td>ossigeno</td><td>laguna</td><td>raffredda</td></tr><tr><th scope="row">Anhela</th><td>ossigeno</td><td>carbonio</td><td>prato</td><td>scalda</td></tr><tr><th scope="row">Fermenta</th><td>carbonio</td><td>metano</td><td>fango</td><td>scalda</td></tr><tr><th scope="row">Messoria</th><td>metano</td><td>carbonio</td><td>pietre</td><td>raffredda</td></tr><tr><th scope="row">Textoria</th><td>carbonio</td><td>sali</td><td>pietre</td><td>raffredda</td></tr><tr><th scope="row">Nubilia</th><td>sali</td><td>nubi</td><td>laguna</td><td>raffredda</td></tr></tbody>
+      </table></div>
+      <h2>La domanda</h2>
+    <p>Il gioco mette alla prova la domanda del libro. Nessuno governa l’isola, e ognuno cerca il proprio vantaggio. Può accadere che la temperatura si regoli ugualmente? Accade spesso quando ogni specie sta peggio al crescere del proprio effetto, che è la condizione delle margherite del <a href="./daisyworld/">capitolo 12</a>. Accade di rado quando ciascuna prospera nel clima che produce. Il <a href="./regolatori/">capitolo 15</a> discute i risultati di molte partite giocate senza lettori, che si possono ripetere dal pannello «Partita».</p>
+    <p>Le nubi di Nubilia ricordano un’ipotesi che Lovelock propose nel 1987 con Charlson, Andreae e Warren, e che le misure non hanno confermato. Il <a href="./cicli/">capitolo 13</a> ne racconta la storia. Per questo la regola si può spegnere, e il confronto fra le due isole è istruttivo. La fusione fra due specie segue l’idea di Lynn Margulis, alla quale è dedicato il <a href="./simbiosi/">capitolo 10</a>. I virus colpiscono la popolazione più fitta perché un contagio dipende da quanto gli ospiti sono vicini, come mostra il <a href="./contagio/">capitolo 6</a>.</p>
+      <h2>Precedenti</h2>
+    <p>Le regole, le specie e i disegni sono originali, e l’equilibrio fra le specie è stato cercato con migliaia di partite simulate. Due giochi da tavolo hanno aperto la strada, e il lettore appassionato farà bene a cercarli. In <cite>Dominant Species</cite> di Chad Jensen, pubblicato da GMT Games nel 2010, gruppi di animali si contendono un territorio mentre il clima cambia, e si prenotano le azioni prima di compierle. In <cite>Ursuppe</cite> di Doris Matthäus e Frank Nestel, del 1997, conosciuto anche come <cite>Primordial Soup</cite>, ogni ameba si nutre degli scarti delle altre.</p>
+    </div>
   </main>
   <footer class="signature">
     <div>

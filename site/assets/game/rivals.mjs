@@ -1,39 +1,71 @@
-// Who plays against the reader: each looks one turn ahead and chooses what suits it. A prudent one also counts how far
-// the temperature is from the middle.
-import { SPECIES, close, fitness, move, owned, suited, targets, warmth } from './rules.mjs';
+// Who plays without a reader. Each species looks at the end of the turn and chooses what suits it best; a prudent one also
+// minds how far the common temperature is from the middle.
+import { breathe } from './breath.mjs';
+import { SHIFT, move, targets } from './moves.mjs';
+import { colonies, lives, total, vigour, warmth } from './rules.mjs';
 
-/** The moves that a species considers. */
-function* moves(match, species) {
-  yield { action: 'rest' };
-  const away = warmth(match) - match.best[species];
-  if (Math.abs(away) > 1) yield { action: 'adapt', toward: away };
-  const worth = place => suited(match, species, place);
-  for (const action of ['spread', 'contend', 'join']) {
-    const places = targets(match, species, action).sort((a, b) => worth(b) - worth(a));
-    if (places.length) yield { action, places: places.slice(0, 2) };
-  }
+const MIDDLE = 20; // degrees
+const FUTURE = 3; // colonies that a full vigour is worth
+const LOOKED = 4; // places that are compared before choosing the ground to be changed
+export const CARES = { selfish: 0, prudent: 1 };
+
+/** What a situation is worth for a species: its colonies at the end of the turn, how it will live then, and the climate. */
+function worth(match, species, care) {
+  const next = breathe(match, null);
+  const life = lives(next)[species];
+  return total(next, species) + FUTURE * life - care * Math.abs(warmth(next) - MIDDLE);
 }
-/** What a species chooses. care: how much it minds the temperature of all, zero for a selfish one. */
-export function choose(match, species, care = 0) {
-  let [best, value] = [null, -Infinity];
-  for (const one of moves(match, species)) {
-    const after = close(move(match, species, one), null);
-    const lives = after.over === 'frozen' || after.over === 'burnt' ? -5 : 0;
-    const own = owned(after, species).reduce((sum, place) => sum + suited(after, species, place), 0);
-    const worth = own + lives + fitness(after, species) - care * Math.abs(warmth(after) - 20);
-    if (worth > value) [best, value] = [one, worth];
-  }
-  return best;
+/** The places where it would be better to spread, the best first; a crowd attracts viruses. */
+function ordered(match, species, places) {
+  const life = lives(match)[species];
+  const value = place => vigour(match, species, place, life) - 0.04 * colonies(match, place, species);
+  return places
+    .map(place => [value(place), place])
+    .sort((a, b) => b[0] - a[0])
+    .map(([, place]) => place);
 }
-/** A match without a reader. cares: the care of each species. */
-export function match(start, cares = SPECIES.map(() => 0)) {
-  let now = start;
-  while (!now.over) {
-    SPECIES.forEach((_, i) => {
-      const species = (i + now.turn) % SPECIES.length;
-      now = move(now, species, choose(now, species, cares[species]));
-    });
-    now = close(now);
+/** What a species considers for an action. */
+function considered(match, species, action) {
+  if (action === 'rest') return [true];
+  if (action === 'adapt') {
+    const away = Math.round(warmth(match) - match.best[species]);
+    return away ? [Math.max(-SHIFT, Math.min(SHIFT, away))] : [];
   }
-  return now;
+  const free = targets(match, species, action);
+  if (action === 'till') return free.slice(0, LOOKED);
+  if (action !== 'spread') return free;
+  const [first, second, third] = ordered(match, species, free);
+  if (first === undefined) return [];
+  if (second === undefined) return [[first]];
+  return third === undefined
+    ? [[first, second]]
+    : [
+        [first, second],
+        [first, third],
+      ];
+}
+/** The best way of carrying out an action: { to, value, after }; to is null where there is none. */
+function best(match, species, action, care) {
+  let found = { to: null, value: -Infinity, after: match };
+  for (const to of considered(match, species, action)) {
+    const after = move(match, species, action, to);
+    const value = worth(after, species, care);
+    if (value > found.value) found = { to, value, after };
+  }
+  return found;
+}
+/** What a species decides: the action to be booked, or what an action is applied to. */
+export function choose(session, care = 0) {
+  const { kind, species, action } = session.now;
+  if (kind === 'act') return best(session.match, species, action, care).to;
+  // It imagines having already done what it has booked.
+  const before = session
+    .booked(species)
+    .reduce((match, one) => best(match, species, one, care).after, session.match);
+  let [choice, value] = [null, -Infinity];
+  for (const one of session.bookable) {
+    const found = best(before, species, one, care);
+    if (found.value > value || choice === null) [choice, value] = [one, found.value];
+  }
+  return choice;
 }

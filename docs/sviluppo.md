@@ -44,7 +44,7 @@ Le ultime due righe servono per le prove nel browser e per controllare il codice
 
 **Un capitolo.** Una voce in `book/chapters.mjs` e i due manoscritti. Pagine, menu, officina, impronte e prove lo trovano da soli; i numeri citati nella prosa vanno raccolti in una prova del capitolo, come `tests/unit/chapter-06.test.mjs`.
 
-**Un laboratorio.** Una voce in `LABS` di `tools/book/frame.mjs`, la pagina in `tools/book/labs.mjs`, una cartella di `site/assets/` con `main.mjs` e un foglio di stile che portano il nome del laboratorio. Ciò che serve anche agli altri sta in `play/`.
+**Un laboratorio.** Una voce in `LABS` di `tools/book/frame.mjs`, la pagina in `tools/book/labs.mjs`, o con `scenePage()` di `unit.mjs` se riempie la finestra, una cartella di `site/assets/` con `main.mjs` e un foglio di stile che portano il nome del laboratorio. Ciò che serve anche agli altri sta in `play/`.
 
 **Una scena in rilievo.** Un’isola è un elenco di altezze, colori e luci, un posto dopo l’altro, che `lay()` di `relief/stage.mjs` passa alla scheda grafica; `show()` le passa ciò che cambia. Dove il browser imita la scheda con un programma, il disegno in rilievo si apre soltanto a richiesta, e la pagina ne ha sempre uno piano. `tools/atlas.mjs` ricalcola l’atlante delle regole in un quarto d’ora, `tools/periods.c` cerca figure per il museo.
 
@@ -67,14 +67,16 @@ Le ultime due righe servono per le prove nel browser e per controllare il codice
 | `unit/chapter-01` … `unit/chapter-15` | i numeri citati nella prosa di ciascun capitolo |
 | `unit/life`, `unit/lamps` | il censimento delle figure e la memoria degli stati; i bacini, le regole e gli errori delle reti di lampade |
 | `unit/ludus`, `unit/path` | gli indirizzi, anche guasti, il tempo che torna indietro, i numeri dell’atlante e del museo; una soluzione per ogni sfida |
-| `unit/game`, `unit/planet` | le regole di «Coabitanti», le partite senza lettore, il modello di «Costruisci un pianeta» |
+| `unit/game`, `unit/guide`, `unit/matches` | le regole di «Coabitanti» e le mosse più insensate; la partita guidata, che accade come è scritta; le partite senza lettore citate nel capitolo 15 |
+| `unit/planet` | il modello di «Costruisci un pianeta» |
 | `unit/chapters` | programmi, esercizi, corrispondenza fra le due lingue, figure in ogni momento |
 | `unit/notes` | un commento per ogni istruzione |
 | `unit/i18n`, `unit/pages`, `unit/modules` | traduzioni, politica delle pagine, collegamenti, classi degli stili, dipendenze |
 | `unit/portal` | le pagine che possono mostrare l’officina in una finestra |
 | `browser/book` | i capitoli e l’officina usati come fa chi legge, anche sul telefono e senza JavaScript |
 | `browser/figures` | ogni figura percorsa per intero nelle due lingue, dentro la propria cornice |
-| `browser/play` | l’isola della pagina di ingresso, il pianeta da costruire e una partita intera di «Coabitanti» |
+| `browser/cohabitants` | «Coabitanti»: la partita guidata con la tastiera, partite intere con una e con quattro persone, quella ripresa, le copie guaste, il disegno in rilievo |
+| `browser/play` | l’isola della pagina di ingresso e il pianeta da costruire |
 | `browser/ludus` | Ludus Vitae: sassi e figure con la tastiera e con il mouse, il tempo nei due sensi, l’indirizzo da condividere, le dodici sfide risolte, l’atlante, il museo, il disegno in rilievo |
 | `browser/labs` | le lampade di Kauffman, con la tastiera, il mouse e il dito |
 | `browser/english` | nessuna parola italiana nelle pagine inglesi |

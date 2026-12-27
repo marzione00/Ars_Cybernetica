@@ -46,11 +46,16 @@ export function film(draw) {
     requestAnimationFrame(frame);
   };
 }
-/** Tells a page that fills the window how much of it the header takes, now and whenever it changes. */
+/** Whether a drawing at the top of the page can still be seen: a card should not work for nobody. */
+export const inSight = node => node.getBoundingClientRect().bottom > 0;
+/** Tells a page that fills the window how much of it the header and the commands at the foot take, whenever it changes. */
 export function fill(scene) {
-  const top = document.querySelector('.top');
-  const measure = () => scene.style.setProperty('--head', top.offsetHeight + 'px');
-  new ResizeObserver(measure).observe(top);
+  const parts = { '--head': document.querySelector('.top'), '--dock': scene.querySelector('.dock') };
+  const measure = () => {
+    for (const [name, part] of Object.entries(parts)) scene.style.setProperty(name, part.offsetHeight + 'px');
+  };
+  const watch = new ResizeObserver(measure);
+  for (const part of Object.values(parts)) watch.observe(part);
   measure();
 }
 /** dress(): the theme has changed; renew(): room(), the width that a drawing has at its disposal, is no longer the same. */

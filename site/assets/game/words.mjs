@@ -1,11 +1,12 @@
-// The names of the game, and what each of them means.
+// The names of the game, and what is said of each thing.
 import { it } from '../common/i18n.mjs';
+import { number, whole } from '../common/numbers.mjs';
 
 /** In the order of SPECIES. The proper names are the same in the two languages. */
 export const PEOPLE = [
   {
     name: 'Viridia',
-    trade: it`alga verde: prende il carbonio, lascia ossigeno`,
+    trade: it`alga delle lagune: prende il carbonio, lascia ossigeno`,
     effect: it`raffredda`,
   },
   {
@@ -16,59 +17,99 @@ export const PEOPLE = [
   {
     name: 'Fermenta',
     trade: it`microbo del fango: prende il carbonio, lascia metano`,
-    effect: it`scalda molto`,
+    effect: it`scalda`,
   },
   {
     name: 'Messoria',
     trade: it`microbo delle pietre: consuma il metano, lascia carbonio`,
     effect: it`raffredda`,
   },
+  {
+    name: 'Textoria',
+    trade: it`tessitrice delle pietre: le scioglie con il carbonio, lascia sali`,
+    effect: it`raffredda`,
+  },
+  {
+    name: 'Nubilia',
+    trade: it`medusa dell’aria: prende i sali, lascia nubi`,
+    effect: it`raffredda, se le nubi contano`,
+  },
 ];
-export const GAS_NAMES = { carbon: it`carbonio`, oxygen: it`ossigeno`, methane: it`metano` };
-export const GROUND_NAMES = {
-  water: it`acqua`,
-  meadow: it`prato`,
-  mud: it`fango`,
-  stone: it`pietra`,
+export const GAS_NAMES = {
+  carbon: it`carbonio`,
+  oxygen: it`ossigeno`,
+  methane: it`metano`,
+  salts: it`sali`,
+  clouds: it`nubi`,
 };
+export const GROUND_NAMES = {
+  water: it`Laguna`,
+  meadow: it`Prato`,
+  mud: it`Fango`,
+  stone: it`Pietre`,
+  volcano: it`Il Tifone`,
+};
+export const PLAYER_NAMES = { person: it`una persona`, selfish: it`egoista`, prudent: it`prudente` };
+const nameOf = species => PEOPLE[species].name;
+
+/** The actions in the order of the track: their name, what they do, what the reader is asked, what is told afterwards. */
 export const ACTIONS = {
-  spread: {
-    label: it`Diffondersi`,
-    about: it`Occupa uno o due posti liberi vicini ai propri.`,
-    done: name => it`${name} si diffonde.`,
-    choose: 2,
-  },
-  contend: {
-    label: it`Contendere`,
-    about: it`Prende un posto vicino a chi vi si trova peggio.`,
-    done: name => it`${name} caccia un’altra specie da un posto.`,
-    choose: 1,
-  },
-  join: {
-    label: it`Convivere`,
-    about: it`Entra in un posto di chi produce il suo nutrimento, o se ne nutre. Restano entrambi, e vivono meglio.`,
-    done: name => it`${name} entra in casa di un’altra specie, e vi resta.`,
-    choose: 1,
+  rest: {
+    label: it`Moderarsi`,
+    about: it`per un turno mangia un terzo, e resta com’è`,
+    done: species => it`${nameOf(species)} si modera.`,
   },
   adapt: {
     label: it`Adattarsi`,
-    about: it`Sposta di quattro gradi al più la temperatura preferita verso quella presente.`,
-    done: name => it`${name} si adatta alla temperatura presente.`,
-    choose: 0,
+    about: it`sposta di tre gradi il calore che preferisce`,
+    ask: it`Verso quale temperatura si adatta?`,
+    done: (species, to, match) =>
+      it`${nameOf(species)} si adatta, e ora preferisce ${number(match.best[species], 0)}°.`,
   },
-  rest: {
-    label: it`Moderarsi`,
-    about: it`Per questo turno trasforma meno della metà del gas consueto.`,
-    done: name => it`${name} si modera.`,
-    choose: 0,
+  join: {
+    label: it`Fondersi`,
+    about: it`con chi scambia qualcosa, per sempre`,
+    ask: it`Con quale specie si fonde?`,
+    none: it`Nessuna specie con cui scambiare qualcosa abita negli stessi territori.`,
+    done: (species, to) =>
+      it`${nameOf(species)} e ${nameOf(to)} si fondono. Da ora ciascuna vive bene anche sul terreno dell’altra.`,
+  },
+  till: {
+    label: it`Trasformare`,
+    about: it`rende proprio il terreno di un territorio`,
+    ask: it`Si tocchi il territorio da trasformare.`,
+    none: it`Tutti i suoi territori hanno già il terreno che preferisce.`,
+    done: species => it`${nameOf(species)} trasforma il terreno che abita.`,
+  },
+  contend: {
+    label: it`Contendere`,
+    about: it`prende il posto di chi vive peggio in un suo territorio`,
+    ask: it`Si tocchi il territorio da contendere.`,
+    none: it`Nei suoi territori nessuno vive peggio.`,
+    done: species => it`${nameOf(species)} prende il posto di un’altra colonia.`,
+  },
+  spread: {
+    label: it`Diffondersi`,
+    about: it`due nuove colonie, qui o nei territori vicini`,
+    ask: it`Si tocchino due territori, oppure due volte lo stesso.`,
+    none: it`Non c’è più posto, né qui né accanto.`,
+    done: (species, to) =>
+      to.length === 1
+        ? it`${nameOf(species)} fonda una colonia.`
+        : it`${nameOf(species)} fonda ${whole(to.length)} colonie.`,
   },
 };
+export const lostAction = (species, action) => it`${nameOf(species)} rinuncia a «${ACTIONS[action].label}».`;
 export const ERUPTIONS = {
   gas: it`Il Tifone emette gas, e l’aria si scalda.`,
   ash: it`La cenere del Tifone copre il Sole per un turno.`,
 };
+export const epidemic = ({ species }) =>
+  it`Un virus dimezza la popolazione più fitta, che è di ${nameOf(species)}. Chi sopravvive lo ricorda per due turni.`;
 export const ENDINGS = {
-  lasted: it`Dopo quattordici turni l’isola è ancora abitabile.`,
+  lasted: it`Dopo dodici turni l’isola è ancora abitabile.`,
   frozen: it`L’isola è gelata, e hanno perduto tutti.`,
   burnt: it`L’isola è troppo calda per chiunque, e hanno perduto tutti.`,
 };
+/** How a species lives in a place: what will happen to it at the end of the turn. */
+export const FATES = { 1: it`fiorisce`, 0: it`resiste`, [-1]: it`soffre` };

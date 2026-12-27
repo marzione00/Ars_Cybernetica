@@ -361,26 +361,26 @@ export default {
   'Le rocce non ne soddisfano alcuna, e regolano ugualmente. La biosfera ne soddisfa due, e la terza le manca, perché non ha discendenti.':
     'The rocks satisfy none of them, and regulate all the same. The biosphere satisfies two, and lacks the third, because it has no descendants.',
   // figures/comparison/matches.mjs
-  'Sei barre: la parte delle isole ancora abitabili dopo quattordici turni, secondo i gusti delle quattro specie e secondo quante di loro si curano della temperatura comune':
-    'Six bars: the share of islands still habitable after fourteen turns, according to the tastes of the four species and to how many of them mind the common temperature',
+  'Sei barre: la parte delle isole ancora abitabili dopo dodici turni, secondo i gusti delle sei specie e secondo quante di loro si curano della temperatura comune':
+    'Six bars: the share of islands still habitable after twelve turns, according to the tastes of the six species and to how many of them mind the common temperature',
   'egoiste, gusti a caso': 'selfish, tastes at random',
   'egoiste, gusti opposti all’effetto': 'selfish, tastes opposite to the effect',
   'egoiste, gusti uguali all’effetto': 'selfish, tastes equal to the effect',
   'prudente soltanto Viridia': 'only Viridia prudent',
   'prudente soltanto Anhela': 'only Anhela prudent',
   'prudenti tutte': 'all prudent',
-  'Quattro specie egoiste, con preferenze tirate a sorte. Poco più di quattro isole su dieci sono ancora abitabili alla fine.':
-    'Four selfish species, with preferences drawn by lot. Little more than four islands out of ten are still habitable at the end.',
-  'Le stesse specie, ma ciascuna preferisce il clima opposto a quello che produce. Il proprio eccesso le nuoce e la rallenta, e si salvano tre isole su quattro.':
-    'The same species, but each prefers the climate opposite to the one that it produces. Its own excess harms it and slows it down, and three islands out of four are saved.',
-  'Ciascuna prospera nel clima che produce, e lo spinge oltre. Se ne salva una su quattro.':
-    'Each thrives in the climate that it produces, and pushes it further. One out of four is saved.',
+  'Sei specie egoiste, con preferenze tirate a sorte. Poco più di metà delle isole sono ancora abitabili alla fine.':
+    'Six selfish species, with preferences drawn by lot. Little more than half of the islands are still habitable at the end.',
+  'Le stesse specie, ma ciascuna preferisce il clima opposto a quello che produce. Il proprio eccesso le nuoce e la rallenta, e si salvano quasi tre isole su quattro.':
+    'The same species, but each prefers the climate opposite to the one that it produces. Its own excess harms it and slows it down, and nearly three islands out of four are saved.',
+  'Ciascuna prospera nel clima che produce, e lo spinge oltre. Se ne salvano dodici su cento.':
+    'Each thrives in the climate that it produces, and pushes it further. Twelve out of a hundred are saved.',
   'Una sola specie si cura della temperatura di tutti. Se è Viridia, che raffredda, non cambia quasi nulla.':
     'A single species minds the temperature of all. If it is Viridia, which cools, almost nothing changes.',
-  'Se è Anhela, che scalda, si salvano quasi tutte le isole. Anhela raccoglie meno punti di chiunque altro.':
-    'If it is Anhela, which warms, almost all the islands are saved. Anhela collects fewer points than anybody else.',
-  'Se lo fanno tutte e quattro, l’isola si salva quasi sempre.':
-    'If all four do so, the island is almost always saved.',
+  'Se è Anhela, che scalda, si salvano settantadue isole su cento. Anhela ne trae vantaggio, e le altre il doppio.':
+    'If it is Anhela, which warms, seventy-two islands out of a hundred are saved. Anhela gains by it, and the others twice as much.',
+  'Se lo fanno tutte e sei, si salvano quasi nove isole su dieci.':
+    'If all six do so, nearly nine islands out of ten are saved.',
   // figures/comparison/roll.mjs
   'Themis con il registro delle cariche aperto: tutte le righe sono scritte tranne una, e intorno stanno il regolatore a sfere, una vasca, una fila di lampade e una piccola serra':
     'Themis with the register of offices open: all the lines are written except one, and around it stand the flyball governor, a tank, a row of lamps and a small greenhouse',
@@ -1991,82 +1991,172 @@ export default {
   'Vicino alla soglia il ritorno richiede un tempo sempre maggiore. La valle è quasi piana, e la sfera vi si attarda. È un segnale che si può misurare prima del salto.':
     'Near the threshold the return requires an ever longer time. The valley is almost flat, and the ball lingers there. It is a signal that can be measured before the leap.',
   // game/air.mjs
-  'L’aria dell’isola': 'The air of the island',
-  'Temperatura: {0} gradi': 'Temperature: {0} degrees',
-  // game/board.mjs
+  'La temperatura è di {0} gradi.': 'The temperature is {0} degrees.',
+  'La temperatura è di {0} gradi. Se il turno finisse ora cambierebbe di {1}.':
+    'The temperature is {0} degrees. If the turn ended now it would change by {1}.',
+  // game/flat.mjs
   'L’isola': 'The island',
-  libero: 'free',
-  'il Tifone': 'Typhon',
+  // game/guide.mjs
+  'Viridia vive nelle lagune, e ha quattro colonie in due territori. Le serve spazio. Si prenoti «Diffondersi», che ha soltanto tre posti.':
+    'Viridia lives in the lagoons, and has four colonies in two territories. It needs room. Book “Spread”, which has only three places.',
+  'Viridia preferisce 14 gradi, e l’aria ne ha 18. Con la seconda azione si prenoti «Adattarsi».':
+    'Viridia prefers 14 degrees, and the air is at 18. With the second action book “Adapt”.',
+  'Le azioni si compiono da sinistra a destra. Si scelga «Più caldo». Il triangolo giallo del pannello «Aria» si sposta verso la temperatura presente.':
+    'The actions are carried out from left to right. Choose “Warmer”. The yellow triangle in the panel “Air” moves towards the present temperature.',
+  'Si tocchino i due territori illuminati. In uno vive già Anhela, che respira l’ossigeno di Viridia e le rende carbonio. La vicinanza giova a entrambe.':
+    'Touch the two territories that are lit. In one of them Anhela already lives, which breathes the oxygen of Viridia and gives it back carbon. Being close benefits both.',
+  'La cenere del Tifone ha raffreddato l’aria, e nessuno poteva prevederlo. Dove Viridia viveva bene è nata un’altra colonia, e ogni colonia vale un punto. Ora si prenoti «Trasformare».':
+    'The ash of Typhon has cooled the air, and nobody could foresee it. Where Viridia was living well another colony was born, and every colony is worth a point. Now book “Transform”.',
+  'Una laguna è un cattivo terreno per Anhela, che vi starà peggio di Viridia. Si prenoti «Contendere», che si compie dopo «Trasformare».':
+    'A lagoon is a bad ground for Anhela, which will be worse off there than Viridia. Book “Contend”, which is carried out after “Transform”.',
+  'Si tocchi il prato dove le due specie convivono. Diventerà una laguna.':
+    'Touch the meadow where the two species live together. It will become a lagoon.',
+  'Si tocchi lo stesso territorio. Viridia prende il posto di una colonia di Anhela.':
+    'Touch the same territory. Viridia takes the place of a colony of Anhela.',
+  'Le due specie abitano ormai gli stessi territori, e l’una si nutre di ciò che l’altra lascia. Si prenoti «Fondersi». Per Lynn Margulis molte alleanze sono cominciate con una contesa.':
+    'The two species now live in the same territories, and each feeds on what the other leaves. Book “Merge”. For Lynn Margulis many alliances began with a contention.',
+  'In due territori Viridia ha già quattro colonie, e con cinque può arrivare un virus. Si prenoti «Moderarsi», che per un turno la lascia com’è.':
+    'In two territories Viridia already has four colonies, and with five a virus may arrive. Book “Restrain”, which for a turn leaves it as it is.',
+  'Si scelga Anhela. Da ora ciascuna vivrà bene anche sul terreno dell’altra, come se l’avesse sempre accanto.':
+    'Choose Anhela. From now on each will live well on the other’s ground too, as if it always had the other beside it.',
+  'Il virus ha trovato Textoria, che era la più fitta. Da qui si gioca liberi. Si tenga d’occhio la temperatura: sotto zero e sopra quaranta gradi perdono tutti.':
+    'The virus has found Textoria, which was the densest. From here on the match is free. Keep an eye on the temperature: below zero and above forty degrees everybody loses.',
   // game/main.mjs
-  'Concludi il turno': 'End the turn',
-  '{0} vive male, e abbandona {1} posti.': '{0} lives badly, and abandons {1} places.',
-  'Prima {0}, con {1} punti. {2} è al posto numero {3}.':
-    'First {0}, with {1} points. {2} comes in place number {3}.',
-  'governata dal lettore': 'governed by the reader',
-  '{0} punti · {1} posti · preferisce {2}° · vive al {3}':
-    '{0} points · {1} places · prefers {2}° · lives at {3}',
-  'Partita conclusa': 'Match over',
-  'Turno {0} di {1}': 'Turn {0} of {1}',
-  'Si scelga che cosa fa {0} in questo turno.': 'Choose what {0} does in this turn.',
-  'Tutte egoiste': 'All selfish',
-  'Una sola prudente, Viridia': 'Only one prudent, Viridia',
-  'Una sola prudente, Anhela': 'Only one prudent, Anhela',
-  'Tutte prudenti': 'All prudent',
-  'Specie da governare': 'Species to govern',
-  'Le altre': 'The others',
-  egoiste: 'selfish',
-  prudenti: 'prudent',
+  'Scelte del turno': 'Choices of the turn',
+  Annulla: 'Undo',
+  'Avanti veloce': 'Fast forward',
+  'partita conclusa · {0}°': 'match over · {0}°',
+  'turno {0} di {1} · {2}° · a fine turno {3}°': 'turn {0} of {1} · {2}° · at the end of the turn {3}°',
+  'Un’altra isola': 'Another island',
+  'Punti: {0}.': 'Points: {0}.',
+  '{0} prenota un’azione, {1} di {2}.': '{0} books an action, {1} of {2}.',
+  Rinuncia: 'Give up',
+  Continua: 'Go on',
+  'Più caldo, {0}°': 'Warmer, {0}°',
+  'Più freddo, {0}°': 'Colder, {0}°',
+  'Con {0}': 'With {0}',
+  'Basta una': 'One is enough',
+  Cambia: 'Change',
+  'Si tocchi il secondo territorio, oppure lo stesso.': 'Touch the second territory, or the same one.',
+  Aria: 'Air',
+  Specie: 'Species',
+  Storia: 'Story',
+  Partita: 'Match',
+  Vista: 'View',
+  'Isola intera': 'Whole island',
+  Avvicina: 'Approach',
+  Allontana: 'Move away',
+  // game/people.mjs
+  'in {0}': 'in {0}',
+  'Preferisce {0}°. Colonie {1}, territori {2}': 'It prefers {0}°. Colonies {1}, territories {2}',
+  'Fusa con {0}. ': 'Merged with {0}. ',
+  'In questo turno si modera. ': 'In this turn it restrains itself. ',
+  'Giocatore: {0}.': 'Player: {0}.',
+  'Ogni colonia viva alla fine di un turno vale un punto.':
+    'Every colony alive at the end of a turn is worth a point.',
+  // game/place.mjs
+  'Nessuno vi abita. Emette gas oppure cenere.': 'Nobody lives there. It emits gas or ash.',
+  'Posti liberi: {0}.': 'Free places: {0}.',
+  'Non c’è più posto.': 'There is no more room.',
+  // game/relief.mjs
+  'L’isola. Le frecce spostano il segno da un territorio all’altro, Invio lo sceglie, le frecce con Maiuscole girano la vista':
+    'The island. The arrows move the sign from a territory to another, Enter chooses it, the arrows with Shift turn the view',
+  // game/setup.mjs
+  'le nubi raffreddano': 'clouds cool',
+  'i virus colpiscono chi è fitto': 'viruses strike whoever is dense',
+  Disegno: 'Drawing',
+  'in rilievo': 'in relief',
+  piano: 'flat',
   'Nuova isola': 'New island',
-  Azioni: 'Actions',
-  'Che cosa è accaduto': 'What has happened',
+  'Partita guidata': 'Guided match',
+  'Chi governa': 'Who governs',
+  Regole: 'Rules',
   'Quando nessuno guarda': 'When nobody is watching',
-  'Cento isole diverse, governate soltanto dal calcolo. Una specie egoista sceglie ciò che le dà più nel turno seguente. Una prudente considera anche quanto la temperatura si allontana dai venti gradi.':
-    'A hundred different islands, governed by calculation alone. A selfish species chooses what gives it most in the next turn. A prudent one also considers how far the temperature strays from twenty degrees.',
-  'Gioca cento partite per ogni caso': 'Play a hundred matches for each case',
-  Giocatori: 'Players',
-  'isole ancora abitabili': 'islands still habitable',
-  'punti di {0}': 'points of {0}',
+  'Cento isole con i giocatori scelti qui sopra. Le persone sono sostituite da giocatori egoisti.':
+    'A hundred islands with the players chosen above. People are replaced by selfish players.',
+  'Gioca cento partite': 'Play a hundred matches',
+  'punti in media': 'mean points',
+  vittorie: 'wins',
+  'Isole ancora abitabili: {0} di {1}.': 'Islands still habitable: {0} of {1}.',
+  // game/story.mjs
+  'La temperatura alla fine di ogni turno': 'The temperature at the end of each turn',
+  'Le colonie di ogni specie alla fine di ogni turno': 'The colonies of each species at the end of each turn',
+  Temperatura: 'Temperature',
+  Colonie: 'Colonies',
+  'Che cosa è accaduto': 'What has happened',
+  'Fine del turno {0}: {1}°.': 'End of turn {0}: {1}°.',
+  // game/track.mjs
+  'Le azioni, nell’ordine in cui si compiono': 'The actions, in the order in which they are carried out',
+  'posti liberi {0}': 'free places {0}',
   // game/words.mjs
-  'alga verde: prende il carbonio, lascia ossigeno': 'green alga: takes carbon, leaves oxygen',
+  'alga delle lagune: prende il carbonio, lascia ossigeno':
+    'alga of the lagoons: takes carbon, leaves oxygen',
   raffredda: 'cools',
   'verme dei prati: respira l’ossigeno, lascia carbonio': 'meadow worm: breathes oxygen, leaves carbon',
   scalda: 'warms',
   'microbo del fango: prende il carbonio, lascia metano': 'mud microbe: takes carbon, leaves methane',
-  'scalda molto': 'warms greatly',
   'microbo delle pietre: consuma il metano, lascia carbonio':
     'stone microbe: consumes methane, leaves carbon',
+  'tessitrice delle pietre: le scioglie con il carbonio, lascia sali':
+    'weaver of the stones: dissolves them with carbon, leaves salts',
+  'medusa dell’aria: prende i sali, lascia nubi': 'jellyfish of the air: takes salts, leaves clouds',
+  'raffredda, se le nubi contano': 'cools, if clouds count',
   carbonio: 'carbon',
   metano: 'methane',
-  acqua: 'water',
-  prato: 'meadow',
-  fango: 'mud',
-  pietra: 'stone',
-  Diffondersi: 'Spread',
-  'Occupa uno o due posti liberi vicini ai propri.': 'Occupies one or two free places near its own.',
-  '{0} si diffonde.': '{0} spreads.',
-  Contendere: 'Contend',
-  'Prende un posto vicino a chi vi si trova peggio.':
-    'Takes a nearby place from somebody who is worse off there.',
-  '{0} caccia un’altra specie da un posto.': '{0} drives another species from a place.',
-  Convivere: 'Live together',
-  'Entra in un posto di chi produce il suo nutrimento, o se ne nutre. Restano entrambi, e vivono meglio.':
-    'Enters a place of whoever produces its food, or feeds on it. Both remain, and live better.',
-  '{0} entra in casa di un’altra specie, e vi resta.':
-    '{0} enters the house of another species, and stays there.',
-  Adattarsi: 'Adapt',
-  'Sposta di quattro gradi al più la temperatura preferita verso quella presente.':
-    'Shifts the preferred temperature by four degrees at most towards the present one.',
-  '{0} si adatta alla temperatura presente.': '{0} adapts to the present temperature.',
-  Moderarsi: 'Restrain itself',
-  'Per questo turno trasforma meno della metà del gas consueto.':
-    'For this turn it transforms less than half the usual gas.',
+  sali: 'salts',
+  nubi: 'clouds',
+  Laguna: 'Lagoon',
+  Prato: 'Meadow',
+  Fango: 'Mud',
+  Pietre: 'Stones',
+  'Il Tifone': 'Typhon',
+  'una persona': 'a person',
+  egoista: 'selfish',
+  prudente: 'prudent',
+  Moderarsi: 'Restrain',
+  'per un turno mangia un terzo, e resta com’è': 'for a turn eats a third, and stays as it is',
   '{0} si modera.': '{0} restrains itself.',
+  Adattarsi: 'Adapt',
+  'sposta di tre gradi il calore che preferisce': 'shifts by three degrees the warmth it prefers',
+  'Verso quale temperatura si adatta?': 'Towards which temperature does it adapt?',
+  '{0} si adatta, e ora preferisce {1}°.': '{0} adapts, and now prefers {1}°.',
+  Fondersi: 'Merge',
+  'con chi scambia qualcosa, per sempre': 'with a partner in exchange, for ever',
+  'Con quale specie si fonde?': 'With which species does it merge?',
+  'Nessuna specie con cui scambiare qualcosa abita negli stessi territori.':
+    'No species with which to exchange something lives in the same territories.',
+  '{0} e {1} si fondono. Da ora ciascuna vive bene anche sul terreno dell’altra.':
+    '{0} and {1} merge. From now on each lives well on the other’s ground too.',
+  Trasformare: 'Transform',
+  'rende proprio il terreno di un territorio': 'makes the ground of a territory its own',
+  'Si tocchi il territorio da trasformare.': 'Touch the territory to be transformed.',
+  'Tutti i suoi territori hanno già il terreno che preferisce.':
+    'All its territories already have the ground that it prefers.',
+  '{0} trasforma il terreno che abita.': '{0} transforms the ground where it lives.',
+  Contendere: 'Contend',
+  'prende il posto di chi vive peggio in un suo territorio':
+    'takes the place of whoever lives worse in one of its territories',
+  'Si tocchi il territorio da contendere.': 'Touch the territory to be contended.',
+  'Nei suoi territori nessuno vive peggio.': 'In its territories nobody lives worse.',
+  '{0} prende il posto di un’altra colonia.': '{0} takes the place of another colony.',
+  Diffondersi: 'Spread',
+  'due nuove colonie, qui o nei territori vicini': 'two new colonies, here or in the territories nearby',
+  'Si tocchino due territori, oppure due volte lo stesso.': 'Touch two territories, or the same one twice.',
+  'Non c’è più posto, né qui né accanto.': 'There is no more room, neither here nor nearby.',
+  '{0} fonda una colonia.': '{0} founds a colony.',
+  '{0} fonda {1} colonie.': '{0} founds {1} colonies.',
+  '{0} rinuncia a «{1}».': '{0} gives up “{1}”.',
   'Il Tifone emette gas, e l’aria si scalda.': 'Typhon emits gas, and the air grows warmer.',
   'La cenere del Tifone copre il Sole per un turno.': 'The ash of Typhon covers the Sun for a turn.',
-  'Dopo quattordici turni l’isola è ancora abitabile.': 'After fourteen turns the island is still habitable.',
+  'Un virus dimezza la popolazione più fitta, che è di {0}. Chi sopravvive lo ricorda per due turni.':
+    'A virus halves the densest population, which is of {0}. The survivors remember it for two turns.',
+  'Dopo dodici turni l’isola è ancora abitabile.': 'After twelve turns the island is still habitable.',
   'L’isola è gelata, e hanno perduto tutti.': 'The island is frozen, and everybody has lost.',
   'L’isola è troppo calda per chiunque, e hanno perduto tutti.':
     'The island is too hot for anybody, and everybody has lost.',
+  fiorisce: 'flourishes',
+  resiste: 'holds out',
+  soffre: 'suffers',
   // lab/editor.mjs
   Programma: 'Program',
   // lab/guide.mjs
@@ -2152,7 +2242,6 @@ export default {
   'Ogni punto è uno stato dell’intero bosco, e una linea lo unisce a quello che lo segue. Tutte le vie entrano in un anello. Gli stati dello stesso colore finiscono nella stessa figura, e formano il suo bacino. Il segno chiaro indica dove si trova ora la rete, e il cammino che le resta. Si tocchi un punto per cominciare da lì.':
     'Every point is a state of the whole wood, and a line joins it to the one that follows. All the ways enter a ring. States of the same colour end in the same pattern, and form its basin. The bright mark shows where the network is now, and the way that is left to it. Touch a point to begin from there.',
   Lampade: 'Lamps',
-  Regole: 'Rules',
   annidate: 'nested',
   'Altra rete': 'Another network',
   'Altra sera': 'Another evening',
@@ -2231,7 +2320,6 @@ export default {
   'Il selciato. Le frecce spostano il segno, la barra spaziatrice posa un sasso o la figura in mano, le frecce con Maiuscole girano la vista':
     'The pavement. The arrows move the mark, the space bar lays a stone or the shape in the hand, the arrows with Shift turn the view',
   'Da vicino': 'Closer',
-  'Isola intera': 'Whole island',
   'Un indirizzo può contenere una figura, e qui ce n’è troppa o nessuna.':
     'An address can hold a shape, and here there is too much of it, or none.',
   'L’indirizzo della figura è stato copiato.': 'The address of the shape has been copied.',
@@ -2245,9 +2333,6 @@ export default {
   piccola: 'small',
   media: 'medium',
   grande: 'large',
-  Disegno: 'Drawing',
-  'in rilievo': 'in relief',
-  piano: 'flat',
   Figure: 'Shapes',
   Selciato: 'Pavement',
   'Generazioni al secondo': 'Generations per second',
@@ -2256,10 +2341,6 @@ export default {
   'La regola è di nuovo quella del capitolo.': 'The rule is again that of the chapter.',
   Abitanti: 'Inhabitants',
   Sfide: 'Challenges',
-  Strumenti: 'Tools',
-  Vista: 'View',
-  Avvicina: 'Approach',
-  Allontana: 'Move away',
   'Un passo': 'One step',
   'Riempi a caso': 'Fill at random',
   Colpisci: 'Strike',
@@ -2641,6 +2722,8 @@ export default {
     'The daisies disappeared after {0} billion years.',
   'Le margherite sono ancora vive.': 'The daisies are still alive.',
   'Abitabile per {0} miliardi di anni su {1}.': 'Habitable for {0} billion years out of {1}.',
+  // play/drawer.mjs
+  Strumenti: 'Tools',
   // system/budget.mjs
   'Il programma richiede troppi calcoli.': 'The program asks for too much work.',
   // system/compile.mjs

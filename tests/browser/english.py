@@ -19,6 +19,20 @@ def read(page, where):
     assert not found, (where, found[0], text[max(0, found.start() - 60) : found.end() + 60])
 
 
+def play(page):
+    """A match of «Coabitanti» to its end: every sentence of the game passes under the eyes of read()."""
+    for i in range(200):
+        fast = page.get_by_role('button', name='Fast forward')
+        if fast.is_visible():
+            fast.click()
+        read(page, 'game')
+        if 'match over' in page.locator('.numbers').inner_text():
+            return
+        choices = page.locator('.card:enabled, .place.offered, .choices-of-turn button:enabled')
+        choices.nth(i % choices.count()).click()
+    raise AssertionError('the match does not end')
+
+
 def main():
     with serve() as base, chromium(locale='en-GB', reduced_motion='reduce') as context:
         page = watched(context, base)
@@ -29,11 +43,11 @@ def main():
         for model in page.locator('.models button').all():
             model.click()
             read(page, 'planet')
-        page.goto(base + 'en/game.html')
-        while page.get_by_role('button', name='Adapt').is_enabled():
-            page.get_by_role('button', name='Adapt').click()
-            page.get_by_role('button', name='End the turn').click()
-            read(page, 'game')
+        ready(page, base + 'en/game.html')
+        for name in ('Guided match', 'New island'):
+            page.click('#tab-setup')
+            page.get_by_role('button', name=name, exact=True).click()
+            play(page)
         ready(page, base + 'en/game-of-life.html')
         for lattice in ('squares', 'hexagons'):
             page.click('#tab-pavement')

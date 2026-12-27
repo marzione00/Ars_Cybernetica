@@ -37,17 +37,17 @@ void main() {
   seen += vec3(1.76, 0.46, 0.09) * exp(-life * 9.0);
   color = vec4(distant(seen, at), solid);
 }`;
-/** where: { mouth, wind, column: [how high, how wide] }. */
 export class Smoke {
-  constructor(gl, where) {
-    Object.assign(this, { gl, where });
+  constructor(gl) {
+    this.gl = gl;
     this.veil = program(gl, PUFF, LIGHT + VEIL);
     this.none = gl.createVertexArray();
   }
-  draw(values) {
+  /** where: { mouth, wind, column: [how high, how wide] }. */
+  draw(values, where) {
     const { gl } = this;
     this.veil.use();
-    this.veil.set({ ...values, ...this.where });
+    this.veil.set({ ...values, ...where });
     gl.depthMask(false);
     gl.bindVertexArray(this.none);
     through(gl, () => gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 4, CLOUDS));

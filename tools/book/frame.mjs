@@ -103,8 +103,8 @@ export const LABS = [
     symbol: 'coabitanti',
     title: both('Coabitanti', 'Cohabitants'),
     about: both(
-      'Un gioco sugli esagoni di Themis. Quattro specie si contendono il terreno e respirano la stessa aria. Se il clima si guasta perdono tutte.',
-      'A game on the hexagons of Themis. Four species contend for the ground and breathe the same air. If the climate is ruined they all lose.',
+      'Un gioco in rilievo sui territori di Themis. Sei specie si contendono il terreno e respirano la stessa aria, da una a quattro persone allo stesso schermo. Se il clima si guasta perdono tutte.',
+      'A game in relief on the territories of Themis. Six species contend for the ground and breathe the same air, with one to four people at the same screen. If the climate is ruined they all lose.',
     ),
   },
 ];

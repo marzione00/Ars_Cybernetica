@@ -5,7 +5,8 @@ Il sito è statico: non richiede account, non contiene un database remoto, non u
 | Che cosa resta sul dispositivo | Dove | Come si elimina |
 |---|---|---|
 | la scelta del tema, `lab-tema`, e il livello di lettura, `cybernetica-livello` | localStorage | cancellando i dati del sito nel browser |
-| in Ludus Vitae: le figure conservate, `cybernetica-figure`, le sfide risolte, `cybernetica-sfide`, e il disegno preferito, `cybernetica-disegno` | localStorage | cancellando i dati del sito nel browser |
+| in Ludus Vitae: le figure conservate, `cybernetica-figure`, le sfide risolte, `cybernetica-sfide`, e il disegno preferito, `cybernetica-disegno`, che vale anche per «Coabitanti» | localStorage | cancellando i dati del sito nel browser |
+| in «Coabitanti»: la partita in corso, `cybernetica-partita`, che si cancella da sola quando finisce | localStorage | cancellando i dati del sito nel browser |
 | una copia dei file del sito, per l’uso senza rete | Cache Storage, con un nome che comincia per `cybernetica` | cancellando i dati del sito nel browser |
 
 - **Programmi.** Restano nella pagina finché è aperta. Per conservarli si scarica il file o si copia il collegamento.

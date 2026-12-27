@@ -1,7 +1,11 @@
 // The little geometry of the scenes: vectors as lists of three numbers, matrices of the card, by columns.
 
-const minus = (a, b) => a.map((v, i) => v - b[i]);
-const cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
+export const minus = (a, b) => a.map((v, i) => v - b[i]);
+export const cross = (a, b) => [
+  a[1] * b[2] - a[2] * b[1],
+  a[2] * b[0] - a[0] * b[2],
+  a[0] * b[1] - a[1] * b[0],
+];
 const dot = (a, b) => a.reduce((sum, v, i) => sum + v * b[i], 0);
 export const unit = a => {
   const long = Math.hypot(...a) || 1;

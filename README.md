@@ -1,4 +1,4 @@
-# Ars Cybernetica 0.17.0
+# Ars Cybernetica 0.18.0
 
 *Regolazione, immunità e teoria di Gaia* · *sine gubernatore*
 
@@ -24,7 +24,7 @@ Libro online sui sistemi che si regolano, con un’officina per costruirli. La p
 - **Ludus Vitae.** Il gioco della vita in rilievo, sulle colonne di basalto di Themis e sui quadrati di Conway, fino a un’isola con più di un milione di colonne. Si posano sassi e figure, si torna indietro nel tempo, si seguono dodici sfide fino a una porta logica. Un atlante raccoglie tutte le 8.192 regole degli esagoni, e un museo una figura per ogni periodo conosciuto.
 - **Le lampade di Kauffman.** Una rete di lampade che si osservano a vicenda. Si accendono una per una, si riscrivono le loro regole, e per le reti piccole si vede la mappa di tutti gli stati con i suoi bacini.
 - **Costruisci un pianeta.** Vulcani, rocce, ghiaccio, microbi e margherite, con le equazioni della terza parte. Si osserva per quanto tempo un pianeta resta abitabile.
-- **Coabitanti.** Un gioco originale sugli esagoni di Themis. Quattro specie si contendono il terreno, ciascuna si nutre degli scarti di un’altra, e se il clima si guasta perdono tutte.
+- **Coabitanti.** Un gioco originale in rilievo, da una a quattro persone allo stesso schermo. Sei specie si contendono i territori di Themis, ciascuna si nutre degli scarti di un’altra, e se il clima si guasta perdono tutte. Una partita guidata ne spiega le regole.
 
 ## Struttura
 

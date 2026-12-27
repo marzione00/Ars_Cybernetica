@@ -38,7 +38,7 @@ Da ripetere su un iPhone, o su un Mac con Safari, e su un telefono Android. Si a
 | 8. Ruotare il telefono e tornare in verticale | La pagina si dispone di nuovo, senza parti tagliate |
 | 9. Attivare la modalità aereo e aprire il capitolo 15 | Il capitolo si apre con le sue figure |
 | 10. Aprire il libro dal sito personale | Si apre nella finestra del sito, e «Torna al sito» la chiude |
-| 11. Aprire «Laboratori», poi «Coabitanti», scegliere «Diffondersi», toccare un esagono tratteggiato e concludere il turno | L’esagono si segna al tocco, le altre specie rispondono, la temperatura cambia |
+| 11. Aprire «Laboratori», poi «Coabitanti», e nel pannello «Partita» toccare «Partita guidata». Seguire i consigli per tre turni | L’isola in rilievo si gira con un dito, i territori illuminati si scelgono al tocco, le altre specie rispondono, le colonie nascono e l’aria sale quando il turno finisce |
 | 12. Aprire «Laboratori», poi «Costruisci un pianeta», e toccare «Con i microbi» | Il pianeta entra nello schermo, la storia scorre per nove secondi, poi compare il giudizio |
 | 13. Aprire «Ludus Vitae», girare l’isola con un dito e avvicinarla con due, toccare «Svuota», posare alcuni sassi, poi un aliante scelto fra le figure, e toccare «Avvia» | L’isola si muove senza scatti, un tocco posa un sasso dove cade, l’aliante cammina, il cursore del tempo lo riporta indietro |
 | 14. Aprire «Le lampade di Kauffman», toccare una lampada e poi «Un rintocco» più volte | In rosso le lampade alterate; la mappa degli stati segna il cammino della rete |
