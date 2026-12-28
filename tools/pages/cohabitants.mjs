@@ -106,8 +106,8 @@ export const cohabitantsPage = () =>
               'The cards of the actions show how many colonies and what temperature would follow, if the others stood still. The territories on offer are green where a new colony would flourish, yellow where it would resist, red where it would suffer.',
             ),
             both(
-              'Le leggi di ogni isola sono state cercate con migliaia di partite simulate. Chi riposa sempre non ottiene mai i tre sigilli. Chi bada soltanto al turno presente li ottiene qualche volta, e chi guarda lontano molto più spesso. A distinguerli è quasi sempre la rinuncia a una crescita immediata.',
-              'The laws of each island were sought with thousands of simulated matches. Whoever always rests never wins the three seals. Whoever minds only the present turn wins them now and then, and whoever looks far ahead much more often. What sets them apart is almost always giving up an immediate growth.',
+              'Le leggi delle dieci isole sono state cercate con migliaia di partite simulate. Chi riposa sempre non ottiene mai i tre sigilli. Chi bada soltanto al turno presente li ottiene qualche volta, e chi guarda lontano molto più spesso. A distinguerli è quasi sempre la rinuncia a una crescita immediata.',
+              'The laws of the ten islands were sought with thousands of simulated matches. Whoever always rests never wins the three seals. Whoever minds only the present turn wins them now and then, and whoever looks far ahead much more often. What sets them apart is almost always giving up an immediate growth.',
             ),
           ],
         ],

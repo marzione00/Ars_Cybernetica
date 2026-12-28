@@ -9,7 +9,7 @@ Ogni voce chiama i capitoli con il numero che avevano allora. La 0.15.0 ne ha ag
 - Le età dell’isola vanno dal Sole debole di quattro miliardi di anni fa a quello che fra un miliardo di anni sarà troppo forte. In ciascuna si governa una specie, su un’isola con leggi proprie, e si cercano tre sigilli. I livelli sono tre, e il browser conserva i sigilli ottenuti.
 - Le regole nuove appartengono agli scenari: il ferro del mare e l’ossigeno che avvelena, il ghiaccio che riflette la luce, le colate di lava, la polvere dell’asteroide, il virus che cerca la specie più diffusa, i fuochi che crescono a ogni turno. Ogni specie ha un talento e acquisisce mutazioni. Il segno di ogni turno è annunciato, e il territorio minacciato si illumina.
 - Le carte delle azioni dicono quante colonie e quale temperatura ne seguirebbero, e i territori offerti prendono il colore di come vi si vivrebbe. Vale anche nella partita libera.
-- Gli avversari hanno tre caratteri e tre abilità: distratti, attenti, lungimiranti. L’equilibrio di ogni isola è stato cercato con migliaia di partite simulate.
+- Gli avversari hanno tre caratteri e tre abilità: distratti, attenti, lungimiranti. L’equilibrio delle isole è stato cercato con migliaia di partite simulate.
 - Il cielo, il mare e il ghiaccio seguono lo stato dell’aria. Il terreno che cambia, le fusioni, le mutazioni e le eruzioni sono animati. I suoni, spenti finché non si chiedono, nascono nel browser.
 - Alla fine un foglio racconta com’è andata, dice che cosa accadde sulla Terra e permette di rivedere l’isola turno per turno.
 - Nel disegno piano le figure di due specie nello stesso territorio non si sovrappongono più ai numeri.

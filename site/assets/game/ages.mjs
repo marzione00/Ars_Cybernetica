@@ -1,6 +1,6 @@
 // The ten scenarios of «Coabitanti», from the oldest to the last: one species that a reader governs, an island that is not
-// like the others, three goals. Where a number is missing, that of laws.mjs is meant. The numbers were sought with some
-// thousands of matches for each: tests/unit/ages.test.mjs says what is asked of them.
+// like the others, three goals. Where a number is missing, that of laws.mjs is meant. The numbers were sought with
+// many thousands of matches in all: tests/unit/ages.test.mjs says what is asked of them.
 //
 // person: the species of the reader; best: the preferred temperatures; signs: what the volcano and the sky do at the end
 // of each turn; goals: those of goals.mjs, with their measures; gauges: what the page keeps in sight; light: how strong
