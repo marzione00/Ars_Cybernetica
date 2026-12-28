@@ -2,7 +2,7 @@
 import { it } from '../../common/i18n.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 
-const WIDTH = 500;
+const WIDTH = 560;
 const HEIGHT = 52;
 /** The layers from the light downwards: who lives there, what it takes and what it leaves. */
 const LAYERS = [
@@ -13,7 +13,7 @@ const LAYERS = [
   ['teal', it`produttori di metano`, it`prendono idrogeno e anidride carbonica`],
 ];
 /** How deep, in layers, the oxygen reaches by day and by night. */
-export const DEPTHS = { day: 2.2, night: 0.15 };
+export const DEPTHS = { day: 2, night: 0.05 };
 
 export function figure() {
   const scene = new Sheet(
@@ -21,11 +21,10 @@ export function figure() {
   );
   const layers = LAYERS.map(([colour, name, trade], i) => {
     const y = i * (HEIGHT + 4);
-    return [
-      scene.cell([0, y], [WIDTH, HEIGHT], '', colour),
-      scene.text([WIDTH / 2, y + 20], name),
-      scene.text([WIDTH / 2, y + 43], trade),
-    ];
+    const layer = scene.cell([0, y], [WIDTH, HEIGHT], '', colour);
+    scene.text([WIDTH / 2, y + 20], name);
+    scene.text([WIDTH / 2, y + 43], trade);
+    return layer;
   });
   const edge = scene.wire(
     [
@@ -41,9 +40,7 @@ export function figure() {
     it`Di notte nessuno produce ossigeno, e il confine risale quasi fino alla superficie. Lo zolfo ridotto lo segue, e chi non può muoversi deve sopportarlo.`,
   ];
   const show = (k, t) => {
-    layers.forEach((parts, i) => {
-      for (const part of parts) part.fade(k > 0 || i < 2 ? 1 : 0.25);
-    });
+    layers.forEach((layer, i) => layer.fade(k > 0 || i < 2 ? 1 : 0.25));
     const depth =
       k === 0 ? DEPTHS.day * t : k === 1 ? DEPTHS.day : DEPTHS.day + (DEPTHS.night - DEPTHS.day) * t;
     const y = depth * (HEIGHT + 4) - 2;
