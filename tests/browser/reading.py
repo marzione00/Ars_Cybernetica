@@ -19,12 +19,12 @@ def entry(page, base):
         page.goto(base)
         page.locator('.choices').get_by_role('link', name=name).click()
         expect(page.locator('h1')).to_have_text(name)
-    report('pagina di ingresso: quindici capitoli, e ciascuno si apre')
+    report('pagina di ingresso: tutti i capitoli, e ciascuno si apre')
     menu = page.locator('#chapters')
     title = menu.locator('summary')
     for name in names:
         page.goto(base + 'crediti.html')
-        expect(menu.locator('li')).to_have_count(15)
+        expect(menu.locator('li')).to_have_count(len(CHAPTERS))
         expect(menu.locator('a')).to_have_count(len(CHAPTERS))
         title.click()
         menu.get_by_role('link', name=name).click()
@@ -52,7 +52,7 @@ def island(base):
         page.locator('.isle h2').scroll_into_view_if_needed()
         figure = page.locator('.isle .figure')
         # The loops begin to light up by themselves, and stop when they are told.
-        expect(figure.locator('.count')).to_have_text('2 / 15', timeout=15000)
+        expect(figure.locator('.count')).to_have_text(re.compile(r'^2 / \d+$'), timeout=15000)
         figure.get_by_role('button', name='Pausa').click()
         held = figure.locator('.count').inner_text()
         page.wait_for_timeout(5000)
@@ -169,15 +169,16 @@ def forge(page, base):
     expect(options).to_have_count(len(CHAPTERS))
     page.click('#tab-examples')
     for option in options.all():
-        number, name = option.inner_text().split(' · ')
-        choice.select_option(number)
+        name = option.inner_text().split(' · ')[1]
+        path = option.get_attribute('value')
+        choice.select_option(path)
         expect(page.locator('#panel-examples h2')).to_have_text(name)
-        expect(page).to_have_url(f'{base}lab.html?capitolo={number}')
-        expect(page.locator('#tongue')).to_have_attribute('href', re.compile(rf'[?]capitolo={number}$'))
+        expect(page).to_have_url(f'{base}lab.html?capitolo={path}')
+        expect(page.locator('#tongue')).to_have_attribute('href', re.compile(rf'[?]capitolo={path}$'))
         assert typed.input_value() == 'show 7;'
     page.reload()
     page.wait_for_selector('html[data-ready=true]')
-    expect(choice).to_have_value(number)
+    expect(choice).to_have_value(path)
     report('fucina: un capitolo dopo l’altro, senza perdere il programma dell’editor')
     report('fucina: esempi, errori sulla riga, viste, file, collegamento, guida')
 

@@ -61,7 +61,7 @@ Con la luce ordinaria la serra si porta a circa ventidue gradi, cinque meno di q
 
 Le ultime due righe contengono la spiegazione, per chi le osservi mentre il cursore si muove. La temperatura della serra cambia. Quella delle macchie bianche rimane sempre vicina a 17,5 gradi, quella delle scure a 27,5.
 
-## Perché la temperatura si ferma {#equilibrio}
+## L’equilibrio della temperatura {#equilibrio}
 
 Due varietà che si contendono lo stesso suolo convivono soltanto se crescono con la stessa rapidità. Altrimenti la più rapida toglie all’altra i posti che si liberano. Poiché le preferenze sono uguali, crescere con la stessa rapidità significa trovarsi alla stessa altezza sull’arco della figura precedente, una da una parte della cima e una dall’altra. E poiché la differenza di temperatura fra le due è fissata dal colore, le posizioni possibili sono una sola coppia.
 
@@ -96,7 +96,7 @@ Il suolo coperto dalle due varietà durante la stessa storia.
 Ilex volle confrontare i fiori con le sfere della macchina. Nel regolatore del capitolo 1 una sola grandezza, l’altezza delle sfere, corregge in entrambi i sensi. Alnus cercò il corrispondente nella serra e trovò due correttori, ciascuno dei quali funzionava da una parte sola.
 
 ```figura nome=segni
-Che cosa fa ciascuna varietà quando la temperatura si allontana dalla preferita. «Riportano» indica un anello che corregge, «allontanano» uno che aggrava.
+L’effetto di ciascuna varietà quando la temperatura si allontana dalla preferita. «Riportano» indica un anello che corregge, «allontanano» uno che aggrava.
 ```
 
 Una serra di soli fiori scuri, sotto una stella debole, è instabile. Un raffreddamento li riduce, il suolo schiarisce e il raffreddamento prosegue. Una serra di soli fiori bianchi è instabile sotto una stella forte. Le due varietà insieme si trattengono come le redini di un cavallo, ognuna delle quali può soltanto tirare. Quando convivono le bianche hanno troppo freddo e le scure troppo caldo, che è per entrambe la parte dell’arco in cui il loro effetto corregge.
@@ -160,7 +160,7 @@ La temperatura della serra in tre mondi, che differiscono soltanto per l’effet
 
 Se ogni fiore ha la temperatura della serra, i bianchi e gli scuri crescono sempre nella stessa misura. Nessuno prevale, la proporzione fra i colori rimane quella iniziale, e la temperatura segue la stella. La regolazione esisteva perché un fiore bianco rinfrescava prima di tutto sé stesso. Quando faceva troppo caldo ciò lo avvantaggiava sui vicini, e diffondendosi rinfrescava anche la serra. Il beneficio comune era un sottoprodotto del beneficio proprio. Tolto il secondo, il primo scompare.
 
-```banco nome=vicino titolo="Quanto un fiore giova a sé stesso" vista=time
+```banco nome=vicino titolo="Il vantaggio proprio di un fiore" vista=time
 // La stessa serra, dove si può cambiare l’effetto di un fiore sulla propria temperatura.
 
 // Di quanti gradi il colore cambia la temperatura della macchia: zero quando l’aria è mescolata.
@@ -197,13 +197,13 @@ La parabola risponde dunque all’obiezione dei biologi, e la risposta ha una co
 
 La dottoressa Silene sollevò un’altra difficoltà. Le margherite dell’articolo preferiscono per l’eternità ventidue gradi e mezzo. Nel capitolo precedente si era visto che gli esseri viventi si adattano all’ambiente in cui si trovano, e che a questo si deve gran parte della loro buona accoglienza. Domandò che cosa sarebbe accaduto a margherite capaci di fare lo stesso.
 
-Nel 1998 David Robertson e Jennifer Robinson eseguirono il calcolo. Lasciarono che la temperatura preferita si spostasse verso quella presente. La regolazione si indebolì, e con un adattamento rapido e senza limiti scomparve. Un fiore che si trova bene in ogni caso non ha più ragione di opporsi.
+Nel 1998 David Robertson e Jennifer Robinson eseguirono il calcolo. Lasciarono che la temperatura preferita si spostasse verso quella presente. La regolazione si indebolì, e con un adattamento rapido e senza limiti scomparve. Un fiore adatto a qualunque temperatura non ha più ragione di opporsi.
 
 ```figura nome=cedere
 La temperatura del pianeta con margherite che cambiano preferenza, a tre velocità diverse.
 ```
 
-```banco nome=adattarsi titolo="Fiori che si rassegnano" vista=time
+```banco nome=adattarsi titolo="Fiori che si adattano" vista=time
 // Margherite la cui temperatura preferita si sposta verso quella presente, sotto una stella che si scalda.
 
 // Con quale rapidità la preferenza si sposta; zero sono le margherite del 1983.
@@ -236,11 +236,11 @@ show "temperatura della serra" T;
 show "suolo coperto" w + b;
 ```
 
-Il risultato merita attenzione perché oppone due significati della parola successo. Le margherite che si adattano in fretta coprono il suolo quanto le altre e sopravvivono a stelle che ucciderebbero le altre. Il loro pianeta raggiunge temperature di sessanta gradi e più, superiori a quelle di un pianeta senza vita. La vita vi prospera e non regola nulla. Chi giudicasse la salute di quel mondo dall’abbondanza dei fiori lo troverebbe eccellente.
+Il risultato merita attenzione perché oppone due significati della parola successo. Le margherite che si adattano rapidamente coprono il suolo quanto le altre e sopravvivono a stelle che ucciderebbero le altre. Il loro pianeta raggiunge temperature di sessanta gradi e più, superiori a quelle di un pianeta senza vita. La vita vi prospera e non regola nulla. Chi giudicasse la salute di quel mondo dall’abbondanza dei fiori lo troverebbe eccellente.
 
 Lenton e Lovelock risposero nel 2000 che nessun organismo può adattarsi senza limiti. L’acqua gela e bolle, le proteine si disfano, e ogni spostamento della preferenza ha un costo. Introducendo questi vincoli la regolazione ritorna. La disputa si è così trasformata in una domanda precisa e più utile, che riguarda le velocità. Dove l’adattamento è rapido rispetto alla concorrenza gli organismi seguono l’ambiente, dove è lento lo trattengono. I batteri delle sorgenti calde suggeriscono che su milioni di anni l’adattamento abbia pochi limiti fra lo zero e gli ottanta gradi.
 
-```avanzato titolo="Fiori grigi, che non fanno nulla"
+```avanzato titolo="Fiori grigi, privi di effetto"
 Una terza obiezione riguarda gli opportunisti. Produrre un pigmento costa qualcosa, e un fiore dello stesso colore del suolo potrebbe risparmiarlo e godere della temperatura prodotta dagli altri. Si aggiunga una varietà grigia, che rimanda metà della luce, e si faccia pagare alle altre due una frazione $c$ della loro crescita.
 
 Se $c = 0$ i grigi hanno la temperatura della macchia media. Convivono con le bianche quando le due temperature sono ugualmente lontane da 22,5, e poiché la differenza è adesso di cinque gradi si ha $T_w = 20$ e $T_g = 25$. La temperatura della serra resta confinata, in un intervallo ancora più stretto. Con la luce 1,2 il calcolo dà 22,9 gradi.
@@ -248,15 +248,15 @@ Se $c = 0$ i grigi hanno la temperatura della macchia media. Convivono con le bi
 Se $c$ è positivo le bianche possono convivere con i grigi soltanto dove questi crescono peggio, cioè dove fa più caldo. Con $c = 0{,}1$ la serra si assesta a 26,3 gradi, con $c = 0{,}2$ a 29,5. La regolazione resiste agli opportunisti e diventa meno esatta, e ne risente tanto più quanto più costa contribuirvi. La ragione è ancora quella del ventilatore. Il fiore bianco riceve una parte del beneficio che i grigi non ricevono.
 ```
 
-## Che cosa insegna un mondo inventato {#paragone}
+## Il valore di un mondo inventato {#paragone}
 
 | Aspetto | Il regolatore a sfere | L’omeostato | La serra delle margherite |
 | --- | --- | --- | --- |
-| Dove si trova il valore di riferimento | Nella posizione delle sfere | Nel limite del selettore | Nella temperatura che ogni fiore preferisce |
-| Chi misura lo scarto | Le sfere | Il galleggiante | Nessuno, ogni fiore cresce secondo il proprio calore |
-| Che cosa agisce | Una valvola | Un cambiamento a caso | Il suolo coperto da ciascun colore |
+| Sede del valore di riferimento | Nella posizione delle sfere | Nel limite del selettore | Nella temperatura che ogni fiore preferisce |
+| Misura dello scarto | Le sfere | Il galleggiante | Nessuno, ogni fiore cresce secondo il proprio calore |
+| Elemento che agisce | Una valvola | Un cambiamento a caso | Il suolo coperto da ciascun colore |
 | Quale scarto rimane | Dello stesso segno del disturbo | Nessuno, a ricerca conclusa | Di segno opposto al disturbo |
-| Che cosa lo distrugge | Un ritardo | Troppi collegamenti | Il mescolamento dell’aria, l’adattamento, una stella troppo forte |
+| Causa di distruzione | Un ritardo | Troppi collegamenti | Il mescolamento dell’aria, l’adattamento, una stella troppo forte |
 
 La prima riga è quella che conta per l’ipotesi di Gaia. Un regolatore ha bisogno di un riferimento, e chi afferma che la Terra si regola deve dire dove esso sia scritto. Nella parabola è scritto nei fiori, ripetuto milioni di volte, e la serra non ne contiene una copia. Una regolazione senza regolatore è dunque possibile, e non viola alcuna legge della biologia.
 
@@ -266,8 +266,8 @@ Quanto alla Terra, la parabola non prova che ciò accada. Il suo autore non lo p
 
 Le margherite di Bellis hanno alcuni parenti sulla Terra, e nessuno è docile come loro. Una foresta di conifere è scura e scalda i dintorni della neve che copre. Una foresta tropicale fa salire molta acqua nell’aria, si copre di nuvole e in questo modo si raffredda. Un deserto chiaro rimanda la luce, riscalda poco l’aria che gli sta sopra e resta senza pioggia.
 
-```figura nome=isola_12
-Il dodicesimo anello dell’isola, Bellis, e ciò che vi corrisponde sulla Terra.
+```figura nome=isola_15
+Il quindicesimo anello dell’isola, Bellis, e ciò che vi corrisponde sulla Terra.
 ```
 
 In ciascuno di questi casi il colore o il respiro delle piante modifica il luogo in cui esse stesse vivono, e la prima condizione della parabola è rispettata. La seconda, che il vantaggio dell’individuo vada nella direzione utile all’insieme, va controllata caso per caso, e spesso manca. La regolazione delle margherite è dunque possibile sulla Terra per regioni, e non è stata dimostrata per il pianeta intero.
@@ -387,7 +387,7 @@ show "temperatura della serra" T;
 
 ### Esercizio: Una serra di soli fiori scuri {#soli_scuri}
 
-Nel programma mancano le margherite bianche, e la serra si scalda troppo. Si corregga la velocità delle scure in modo che muoiano due volte più in fretta, con una perdita di 0,6 invece di 0,3. Il resto deve rimanere invariato. Si osservi poi che la temperatura diminuisce, e che nessun fiore la sta regolando.
+Nel programma mancano le margherite bianche, e la serra si scalda troppo. Si corregga la velocità delle scure in modo che muoiano due volte più rapidamente, con una perdita di 0,6 invece di 0,3. Il resto deve rimanere invariato. Si osservi poi che la temperatura diminuisce, e che nessun fiore la sta regolando.
 
 ```inizio
 // Una serra con una sola varietà, scura, sotto una stella ordinaria.
@@ -409,7 +409,7 @@ show "temperatura della serra" T;
 ```
 
 ```soluzione confronta=andamento
-// La stessa serra, con fiori che muoiono due volte più in fretta.
+// La stessa serra, con fiori che muoiono due volte più rapidamente.
 
 // Le margherite scure, in centesimi del suolo.
 state b = 30;

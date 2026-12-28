@@ -10,7 +10,7 @@ In February 1858 Alfred Russel Wallace was at Ternate, a small volcanic island o
 
 The essay was read in London on the first of July, together with some pages by Darwin. It is the first text in which natural selection is presented to the public, and it contains a comparison between a machine built by an engineer and a process that has had no builder. The comparison is a happy one. It also has a defect, which is the concern of this chapter. Two things that behave in the same way may exist for different reasons, and the reasons decide what will happen when conditions change.
 
-The fourteen preceding chapters have examined regulators of every kind, one at a time. They can now be set out on the same table.
+The preceding chapters have examined regulators of every kind, one at a time. They can now be set out on the same table.
 
 ## Three names for one line {#riga}
 
@@ -22,7 +22,7 @@ Ilex observed that each of them was right about a part of the island. He asked h
 
 ## Three identical lines {#tracciati}
 
-The first answer is discouraging. As long as things go well one cannot know.
+The first answer is discouraging. As long as conditions remain ordinary the distinction is impossible.
 
 ```figura nome=tracciati
 The deviation of three regulators under the same disturbance: a valve with a stop, a body that tires, a chemical reaction.
@@ -61,7 +61,7 @@ With the ordinary disturbance the three deviations at the end are 0.30, 0.30 and
 
 The limits tell the origin. The stop of the valve is where a builder judged that no storm would arrive. The reserves of a body are enough for the difficulties that its ancestors overcame most often. The limits of the reaction are where the laws of chemistry place them, and those laws were not written to protect anyone. To know a regulator one must therefore question its failures, or its history.
 
-## What a regulator costs {#fatica}
+## The cost of a regulator {#fatica}
 
 History can be measured in attempts. Chapter 2 considered apparatuses like Ashby’s, formed of units connected to one another with strengths taken at random, and found that most of them are unstable. Let us suppose that a stable one is needed. A designer who knows the theory builds it at the first attempt. Whoever does not know it has three other possibilities.
 
@@ -108,9 +108,9 @@ show "suitable detectors, in per cent" 100 * x;
 
 In the program each of the three sliders can be brought to zero. Without variety a suitable detector would never appear. Without any effect of the encounter the share remains tiny. Without copies the share rises to about five per cent and stops, although the suitable detectors live five times longer than the others.
 
-The last case deserves attention, because it is that of chapter 11. What lasts longer becomes more frequent, and when it disappears it takes with it what made it lasting. The next one begins again from the start. Duration selects, and does not accumulate.
+The last case deserves attention, because it is that of chapter 14. What lasts longer becomes more frequent, and when it disappears it takes with it what made it lasting. The next one begins again from the start. Duration selects, and does not accumulate.
 
-```calcolo titolo="The ceiling of those who leave no copies"
+```calcolo titolo="The limit of a search without copies"
 In the figure a detector with $k$ correct positions lives on average for a time proportional to $2^{k/2}$. When the vacant places go to detectors taken at random, the share of those with $k$ correct positions is proportional to the frequency with which they arrive multiplied by the length of their life,
 
 $$p_k \propto \binom{16}{k} \left( \sqrt{2} \right)^k$$
@@ -134,7 +134,7 @@ What would happen if all three conditions were satisfied has been known since 19
 
 ## What nobody has sought {#ordine}
 
-The third origin is the hardest to see, because it leaves neither a drawing nor a genealogy. The lamps of chapter 3 stopped because of a property of networks with few connections. The cells of the pan were born of a flow of heat, and disappeared when the cook Laurus put out the fire. The stones of the pavement, in chapter 4, came back to the same number after every blow, and nobody knew it. No interest contributes to the thermostat of the rocks in chapter 13. Calcium dissolves faster when it is warm, and the climate is held back as a result.
+The third origin is the hardest to see, because it leaves neither a drawing nor a genealogy. The lamps of chapter 3 stopped because of a property of networks with few connections. The cells of the pan were born of a flow of heat, and disappeared when the cook Laurus put out the fire. The stones of the pavement, in chapter 4, came back to the same number after every blow, and nobody knew it. No interest contributes to the thermostat of the rocks in chapter 16. Calcium dissolves faster when it is warm, and the climate is held back as a result.
 
 Stuart Kauffman has long maintained that order of this type is the raw material of selection, which works better on systems that are already ordered to begin with. Nicolis and Prigogine add an observation that closely concerns our subject. They describe complexity as a balance between what innovates and what holds back, and place on its two sides two ways of losing it. On one side there is a system in which each element acts on its own account. On the other there is a uniform state, which crushes every fluctuation, and which they compare to a fossil. They call it, in quotation marks, homeostatic.
 
@@ -145,19 +145,19 @@ The word is the same with which Lovelock described the health of the Earth. In t
 | Question | The machine | The organism | The biosphere |
 | --- | --- | --- | --- |
 | Where the rule comes from | From a design | From a long selection | From many origins, one loop at a time |
-| Where it is kept | In a drawing | In the genes | Nowhere |
-| What it maintains | A value chosen by others | What made it possible to leave descendants | Some quantities, none of which is a purpose |
+| Seat | In a drawing | In the genes | Nowhere |
+| Object of the regulation | A value chosen by others | What made it possible to leave descendants | Some quantities, none of which is a purpose |
 | Which disturbances it knows | Those foreseen | Those met by the ancestors | Those slow enough |
-| What follows a failure | A repair | A death, and others continue | Another arrangement, with other inhabitants |
-| How it improves | When someone corrects the drawing | From generation to generation | It does not improve, and it may last |
+| Consequence of a failure | A repair | A death, and others continue | Another arrangement, with other inhabitants |
+| Path of improvement | When someone corrects the drawing | From generation to generation | It does not improve, and it may last |
 
-The last column sums up the third part. The biosphere contains regulators produced by selection, such as the microbes that bring the nitrogen of the sea back into proportion with phosphorus, and each of them acts for itself. It contains regulators that nobody has selected, such as the rocks. It may have been favoured by duration, because the unstable arrangements have disappeared and no observer could have witnessed them. As a whole it has no descendants, and none of its properties can have been refined for the good of the whole.
+The last column sums up the fourth part. The biosphere contains regulators produced by selection, such as the microbes that bring the nitrogen of the sea back into proportion with phosphorus, and each of them acts for itself. It contains regulators that nobody has selected, such as the rocks. It may have been favoured by duration, because the unstable arrangements have disappeared and no observer could have witnessed them. As a whole it has no descendants, and none of its properties can have been refined for the good of the whole.
 
 One can thus answer, for the Earth, the question that the blank line put to Ilex. The Earth is governed in many places and in many ways, and it is not governed as a single thing. The statement is weaker than Lovelock’s and stronger than the one according to which life is a passenger. It also has the advantage that it can be refuted. It would be refuted by the discovery of a loop that runs through many species, that costs each of them something, that benefits the whole alone, and that has been maintained without any way of excluding those who do not contribute.
 
-## What we ought to see {#eta}
+## The observable predictions {#eta}
 
-A single planet does not allow luck to be told from stability. Chapter 11 showed it by beginning again a hundred times the history of each planet, and no astronomer can do that. If many planets of different ages could be observed, however, a measurement would be possible.
+A single planet does not allow luck to be told from stability. Chapter 14 showed it by beginning again a hundred times the history of each planet, and no astronomer can do that. If many planets of different ages could be observed, however, a measurement would be possible.
 
 ```figura nome=eta
 The part of the planets still habitable that is lost in three hundred million years, according to age. A hundred thousand planets calculated for each hypothesis.
@@ -165,7 +165,7 @@ The part of the planets still habitable that is lost in three hundred million ye
 
 The two populations are chosen so that after three billion years the same part of them is left, seven in a hundred. If only luck counts, the risk of an elderly planet is equal to that of a young one. If some planets possess better loops than others the risk diminishes with age, because the worst have already disappeared. It is selection by duration alone made visible. Demographers know this effect, and know that it can deceive. The risk of each planet has remained what it was. The list of those present has changed.
 
-```banco nome=censimento titolo="How many planets are needed" vista=curve
+```banco nome=censimento titolo="The number of planets needed" vista=curve
 // Two censuses of habitable planets, and how far their difference exceeds the error of sampling.
 
 // The habitable planets observed at each age.
@@ -218,7 +218,7 @@ show "turning, in degrees a minute" r;
 
 A pilot who looks only at the angle makes the ship oscillate more and more. He is the regulator of chapter 1 with an excessive delay. Posidonia asked two questions, how much the ship weighed and how much coal was left to her, and then gave orders that seemed wrong, making the tugs pull the opposite way while the bow was still far from the route.
 
-```calcolo titolo="Why eight minutes"
+```calcolo titolo="The origin of the eight minutes"
 Let $p$ be the angle, $r$ the turning and $f$ the pull. The ship obeys according to $r' = (f - r)/M$. The pilot considers the foreseen angle $q = p + a r$, which changes with speed
 
 $$q' = r + \frac{a}{M} (f - r)$$
@@ -252,16 +252,16 @@ Twelve turns in relief on the territories of Themis, for one to four people, and
 The share of islands still habitable at the end, in five hundred matches for each case.
 ```
 
-Six selfish species preserve the island in little more than half of the cases. The number conceals two different situations, which can be told apart by observing their tastes. When each is better off in the climate opposite to the one that it produces the islands saved are nearly three out of four. When each thrives in the climate that it produces twelve out of a hundred are left. The species are equally selfish in the two cases. In the first the excess of each returns to its own harm and slows it down, as happens to the daisies. Regulation can therefore arise among players who think only of themselves, provided that the direction of the effects is favourable, and nothing obliges the direction to be so. The clouds of Nubilia, which repeat the hypothesis discussed in chapter 13, do not shift the result. Where they do not cool the air the islands saved are just as many.
+Six selfish species preserve the island in little more than half of the cases. The number conceals two different situations, which can be told apart by observing their tastes. When each is better off in the climate opposite to the one that it produces the islands saved are nearly three out of four. When each thrives in the climate that it produces twelve out of a hundred are left. The species are equally selfish in the two cases. In the first the excess of each returns to its own harm and slows it down, as happens to the daisies. Regulation can therefore arise among players who think only of themselves, provided that the direction of the effects is favourable, and nothing obliges the direction to be so. The clouds of Nubilia, which repeat the hypothesis discussed in chapter 16, do not shift the result. Where they do not cool the air the islands saved are just as many.
 
 A species can instead take account of the common temperature, and give up some colonies. If only Anhela does so, which by breathing warms the air, the islands saved become seventy-two out of a hundred. It gains by this too, because on an island that lasts more points are collected, and goes from 166 to 176 on average. The others however gain twice as much, and Anhela comes first more rarely. Whoever shows restraint bears alone the cost of a benefit that goes to all. Darwin would have recognised the difficulty. A prudent variety succumbs within its own island, and could spread only if islands had daughters. This is one of the reasons why living beings should not be expected to restrain themselves for the good of the planet. A species that did so after calculating the consequences would be a novelty.
 
 ## From the island to the Earth {#terra}
 
-The map of Themis is complete. Fifteen loops, met one in each chapter, keep the island at work. Some were designed, others searched at random, others arranged themselves, one is an old enemy that has become indispensable. They touch one another at many points, because the water of the engine feeds the greenhouses and the volcano that heats the boiler darkens the Sun. Nobody has tuned them to one another.
+The map of Themis is complete. Eighteen loops, met one in each chapter, keep the island at work. Some were designed, others searched at random, others arranged themselves, one is an old enemy that has become indispensable. They touch one another at many points, because the water of the engine feeds the greenhouses and the volcano that heats the boiler darkens the Sun. Nobody has tuned them to one another.
 
-```figura nome=isola_15
-The fifteenth loop of the island, the whole island, and what answers to it on the Earth.
+```figura nome=isola_18
+The eighteenth loop of the island, the whole island, and what answers to it on the Earth.
 ```
 
 Lovelock saw a similar map in the Earth, and called it by a single name. It was a fruitful intuition, from which there was born a way of studying the air, the rocks and living beings together that nobody disputes today. The name also suggested a unity that the loops do not show. Margulis preferred to speak of many ecosystems that form a very large one, and the calculations of these pages prove her right.
@@ -293,7 +293,7 @@ In an average cycle there are forty-nine short arrangements and one lasting one.
 ```
 
 ```risposta
-Fifty arrangements are needed on average, that is, forty-nine failures that occupy forty-nine million years. The time spent in lasting arrangements is $1000/1049 \approx 95\%$. In the second cycle nothing changes, and the probability of success is still one in fifty, since no copy of the lasting arrangement has remained. A lymphocyte that recognises an invader leaves instead many descendants, which start from what it had reached. The planet is almost always in good condition, and has never become better at finding it.
+Fifty arrangements are needed on average, that is, forty-nine failures that occupy forty-nine million years. The time spent in lasting arrangements is $1000/1049 \approx 95\%$. In the second cycle nothing changes, and the probability of success is still one in fifty, since no copy of the lasting arrangement has remained. A lymphocyte that recognises an invader leaves instead many descendants, which start from what it had reached. The planet is almost always in good condition, and has never become more skilful at finding it.
 ```
 
 ### Exercise: Three censuses {#censimenti}

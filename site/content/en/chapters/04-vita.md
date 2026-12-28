@@ -73,10 +73,10 @@ The pavement calms down much sooner than Conway’s board, usually within a hund
 Alnus, the mechanic, spared him the labour. Whether there are three stones or a million, he said, the proof is the same.
 
 ```figura nome=fermo
-Why no shape on the pavement can stand still. Empty columns are left uncoloured.
+The proof that on the pavement no shape can stand still. Empty columns are left uncoloured.
 ```
 
-```calcolo titolo="Nothing stands still on the pavement"
+```calcolo titolo="The absence of still shapes"
 Suppose that a shape made of a finite number of stones does not change. In its highest row take the leftmost stone. The two columns above it and the one on its left are empty. Only three possible neighbours are left to it, one on the right and two below.
 
 To stay it needs three occupied neighbours, or five. It therefore has all three, and in particular it has a companion on its right.
@@ -96,7 +96,7 @@ Four shapes from Conway’s game. The first stands still, the second and third r
 
 Posidonia, the harbour pilot, saw nothing strange in any of this. Every day she steered ships over water that rose and fell almost in the same place while the wave went by. A wave, she said, is a way of moving that water receives and hands on. The glider is a way of being arranged that squares receive and hand on. After twenty-four generations none of the starting squares belongs to it any longer, and whoever has followed it with the eye does not hesitate to call it the same.
 
-```calcolo titolo="How fast a shape can run"
+```calcolo titolo="The greatest speed of a shape"
 The state of a square depends on those that touch it. A piece of news therefore cannot travel by more than one square per generation, and this speed, which players write as $c$, is a limit for any shape. The glider advances by one square along the diagonal every four generations, and its speed is $c/4$. The shape of ten stones advances by one column every five waves, which gives $c/5$.
 ```
 
@@ -122,7 +122,7 @@ On squares about three in every hundred remain occupied, provided that the share
 
 One can try to predict the number with the same calculation by Derrida that in the previous chapter described how an error spreads among the lamps. The assumption is that the neighbours of every square are occupied at random.
 
-```calcolo titolo="The number that chance predicts"
+```calcolo titolo="The value expected from chance"
 Let $p$ be the share of occupied squares. If the eight neighbours are independent, the probability that exactly $k$ of them are occupied is $\binom{8}{k} p^k (1-p)^{8-k}$. A square is occupied in the next generation if it was empty with three occupied neighbours, or occupied with two or three. Adding the three cases
 
 $$p' = 28 \, p^3 (1-p)^5 (3-p)$$
@@ -138,7 +138,7 @@ The calculation is exact for the first generation and is then wrong by a factor 
 
 Ilex wished to see what a disturbance would do. When the pavement had calmed down he had two columns in every hundred inverted, chosen at random, by laying a stone where there was none and removing it where there was one.
 
-```banco nome=colpo titolo="A blow halfway through the game" vista=garden
+```banco nome=colpo titolo="A perturbation half way through the game" vista=garden
 // A game that is already calm is disturbed, and then left to itself.
 
 // The share of squares inverted in a single instant.
@@ -213,15 +213,15 @@ On the same board there are copies that need no tape. Let an empty square fill b
 
 The tape and the machine that reads it are also the two parts of a computer. A program is kept in memory as a piece of data, and becomes an order when the machine carries it out. It can therefore be both carried out and copied, and a program may contain the order to copy itself. Von Neumann’s construction needed nothing else in order to leave the realm of theory. An organism uses its own machine to multiply. A program can make use of somebody else’s.
 
-## What lasts {#paragone}
+## The permanence of form {#paragone}
 
 | Aspect | The engine | The paths | The glider | The ash |
 | --- | --- | --- | --- | --- |
-| What stays the same | The speed | Nearly all the lamps | The shape | The number |
-| What changes | The steam consumed | A few lamps, in a cycle | All the squares | The shapes and their places |
+| Constant elements | The speed | Nearly all the lamps | The shape | The number |
+| Variable elements | The steam consumed | A few lamps, in a cycle | All the squares | The shapes and their places |
 | Is there a measure of what stays the same | Yes, the balls | No | No | No |
 | Effect of a small disturbance | It is corrected | It nearly always dies out | It destroys the shape | The number returns, the shapes do not |
-| What happens if conditions change | The speed changes little | Other lamps stop | The shape no longer exists | The number is a different one |
+| Effect of a change in the conditions | The speed changes little | Other lamps stop | The shape no longer exists | The number is a different one |
 
 The last row sums up the result of the chapter. For the engine the conditions are the wind and the load, for the other columns they are the rule itself. The four columns describe four things that last, and whoever watched them for a short time, without touching them, could not tell them apart. A test tells them apart. One must change what lies around them, and see what resists.
 
@@ -235,7 +235,7 @@ The fourth loop of the island, the pavement, and what answers to it on the Earth
 
 The air also has a number that comes back. A molecule of oxygen stays in it for a few thousand years on average, then somebody breathes it and a leaf releases another. The species that produce it and those that consume it have changed many times, while the share has remained close to one fifth for a very long time. Whoever sees the work of a regulator in this constancy may be right. He may also be in the position of the observer of the stones, and call regulation the ordinary behaviour of a rule that nobody has changed.
 
-For the planet the test in the table has been carried out. The Sun has grown brighter by about a third, the volcanoes have changed their pace, the continents have shifted. The rule of the game has changed, and it remains to be established which numbers gave way and which resisted. The chapters of the third part will do so for the temperature and for the gases, one at a time.
+For the planet the test in the table has been carried out. The Sun has grown brighter by about a third, the volcanoes have changed their pace, the continents have shifted. The rule of the game has changed, and it remains to be established which numbers gave way and which resisted. The chapters of the fourth part will do so for the temperature and for the gases, one at a time.
 
 ## A timetable in the third greenhouse {#pompa}
 

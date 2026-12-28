@@ -14,6 +14,8 @@ Il lettore deve comprendere una difficoltà prima che compaia il nome della teor
 - Ars Cybernetica è un percorso interattivo, in inglese *interactive path*, come gli altri moduli della raccolta. «Libro» si dice soltanto delle opere citate; nel testo si scrive «questi capitoli», «queste pagine», «la seconda parte».
 - L’ambiente nel quale si scrivono i programmi è la fucina, in inglese *forge*: nel mito quella di Efesto sta sopra Tifone, che dà il nome al vulcano di Themis. «Officina» compare soltanto nella vicenda, per le fabbriche del continente.
 - Sono escluse le antitesi ornamentali del tipo «non A, ma B», le domande retoriche, le frasi nominali, le chiuse sentenziose, le serie ternarie a effetto, i trattini lunghi, gli annunci di ciò che il testo sta per fare.
+- Un titolo è un sintagma nominale e, dove esiste, contiene il termine proprio: «Il prelievo sostenibile», «Il ritardo tollerabile», «La soglia di Allee». Sono esclusi i titoli e le didascalie in forma di frase colloquiale o di interrogativa indiretta (quanti, quanto, chi, che cosa, quando, perché, come). La stessa regola vale per le intestazioni delle tabelle.
+- Il registro resta alto anche nei particolari: «rapidamente» e non «in fretta», «indefinitamente» e non «per sempre», «le condizioni peggiorano» e non «le cose vanno male».
 - Le domande trovano posto negli esercizi, nella pagina di ingresso e in bocca ai personaggi.
 - La media attesa è di circa venti parole per periodo, con forti oscillazioni. Le frasi brevi servono a fissare un fatto.
 
@@ -73,7 +75,7 @@ Dove una fonte usa simboli diversi si adottano quelli di questa tabella e lo si 
 
 ## Il nome
 
-*Ars cybernetica* è l’arte del timoniere: *kybernan* e *gubernare* sono lo stesso verbo, passato dal greco al latino. Il motto, *sine gubernatore*, dichiara che il timoniere manca. Il titolo resta in latino nelle due edizioni. Il sottotitolo, *Regolazione, immunità e teoria di Gaia*, nomina le prime tre parti; la sicurezza informatica si trova nella seconda, accanto al sistema immunitario.
+*Ars cybernetica* è l’arte del timoniere: *kybernan* e *gubernare* sono lo stesso verbo, passato dal greco al latino. Il motto, *sine gubernatore*, dichiara che il timoniere manca. Il titolo resta in latino nelle due edizioni. Il sottotitolo, *Regolazione, immunità e teoria di Gaia*, nomina tre delle cinque parti, alle quali si aggiungono l’ecologia e il confronto; la sicurezza informatica si trova nella seconda, accanto al sistema immunitario.
 
 ## Le due lingue
 

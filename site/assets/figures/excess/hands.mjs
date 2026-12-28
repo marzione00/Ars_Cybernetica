@@ -29,7 +29,7 @@ export function figure() {
   const marks = [scene.ring([0, 0], 8, ''), scene.ring([0, 0], 8, 'blue lit')];
   const [low, high] = levels(20).map(Math.round);
   const steps = [
-    it`La scheda si diffonde più in fretta quando le macchine colpite sono circa la metà. La squadra ne ripulisce di più quando ve ne sono di più, fino a un massimo che non può superare.`,
+    it`La scheda si diffonde più rapidamente quando le macchine colpite sono circa la metà. La squadra ne ripulisce di più quando ve ne sono di più, fino a un massimo che non può superare.`,
     it`Una squadra capace di ripulire cinque macchine al giorno resta quasi ovunque al di sotto della scheda, che si diffonde anche partendo da una macchina sola.`,
     it`Con venti macchine al giorno la squadra prevale finché le colpite sono meno di ${whole(low)}, perde terreno fra ${whole(low)} e ${whole(high)}, e trova in ${whole(high)} un equilibrio stabile.`,
     it`Con trentacinque la squadra prevale ovunque, e la scheda scompare qualunque sia il numero di macchine già colpite.`,

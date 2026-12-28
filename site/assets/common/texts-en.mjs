@@ -14,16 +14,19 @@ export default {
   Immunità: 'Immunity',
   'Il riconoscimento dell’estraneo negli organismi e nei calcolatori, e la contesa con i virus.':
     'The recognition of the foreign in organisms and in computers, and the contest with viruses.',
+  Ecologia: 'Ecology',
+  'Le popolazioni e le comunità di viventi: la crescita, la concorrenza, la dipendenza reciproca.':
+    'Populations and communities of living things: growth, competition, mutual dependence.',
   Gaia: 'Gaia',
   'La biosfera come sistema regolato: i modelli, le prove, le instabilità.':
     'The biosphere as a regulated system: the models, the evidence, the instabilities.',
   Confronto: 'Comparison',
-  'Che cosa hanno in comune i regolatori incontrati, e che cosa manca a ciascuno.':
-    'What the regulators met along the way have in common, and what each of them lacks.',
+  'Gli elementi comuni ai regolatori incontrati, e i limiti di ciascuno.':
+    'What is common to the regulators met along the way, and the limits of each.',
   Correggere: 'Correcting',
   'dopo l’errore': 'after the error',
-  'Come può una macchina tenere una velocità che nessuno le ricorda?':
-    'How can a machine keep a speed that nobody reminds it of?',
+  'Come può una macchina mantenere una velocità costante senza sorveglianza?':
+    'How can a machine keep a constant speed without supervision?',
   'Dal regolatore di Watt all’analisi di Maxwell del 1868, che separa i dispositivi capaci di annullare uno scarto da quelli che lo riducono soltanto.':
     'From Watt’s governor to Maxwell’s analysis of 1868, which separates the devices able to cancel a deviation from those that only reduce it.',
   Cercare: 'Searching',
@@ -34,7 +37,8 @@ export default {
     'Ashby’s homeostat, which rewires itself at random until it finds stability again, and the law of requisite variety.',
   'L’ordine': 'Order',
   'senza selezione': 'without selection',
-  'Quanta regolarità si ottiene in cambio di nulla?': 'How much regularity comes for free?',
+  'Quanta regolarità può formarsi in assenza di selezione?':
+    'How much regularity can form in the absence of selection?',
   'Le reti booleane casuali e i paesaggi NK di Kauffman, le strutture dissipative di Prigogine.':
     'Kauffman’s random Boolean networks and NK landscapes, Prigogine’s dissipative structures.',
   'Il gioco': 'The game',
@@ -45,8 +49,7 @@ export default {
     'Conway’s game, on squares and on six-sided columns of basalt. Here are shapes that walk, a number that comes back after every disturbance, and von Neumann’s machine that builds itself.',
   Proprio: 'Self',
   'ed estraneo': 'and nonself',
-  'Come si riconosce un virus che nessuno ha mai visto?':
-    'How do you recognise a virus that nobody has ever seen?',
+  'Come si riconosce un virus ancora ignoto?': 'How can a virus that is still unknown be recognised?',
   'Dalla selezione clonale di Burnet alla selezione negativa di Forrest, con un registro di sessanta schede da proteggere e quattrocento rilevatori che ignorano che cosa stanno cercando.':
     'From Burnet’s clonal selection to Forrest’s negative selection, with a register of sixty cards to protect and four hundred detectors that do not know what they are looking for.',
   'La soglia': 'The threshold',
@@ -56,13 +59,12 @@ export default {
     'The epidemic on a network of machines, the threshold of spread and the kill signal proposed by Kephart.',
   'Un’immunità': 'An immunity',
   costruita: 'that is built',
-  'Che cosa accade quando i rilevatori lavorano in una rete vera?':
-    'What happens when the detectors work in a real network?',
+  'Come si comportano i rilevatori in una rete reale?': 'How do the detectors behave in a real network?',
   'L’architettura di ARTIS e LISYS: rilevatori che maturano, ricordano, invecchiano e vengono sostituiti.':
     'The architecture of ARTIS and LISYS: detectors that mature, remember, grow old and are replaced.',
   'La difesa': 'The defence',
   'che ferisce': 'that wounds',
-  'Quanto costa un falso allarme?': 'How much does a false alarm cost?',
+  'Qual è il prezzo di un falso allarme?': 'What is the price of a false alarm?',
   'La bistabilità della risposta immunitaria nel modello di Prigogine, l’autoimmunità e i blocchi provocati dalle difese informatiche.':
     'The bistability of the immune response in Prigogine’s model, autoimmunity, and the failures caused by computer defences.',
   Correre: 'Running',
@@ -72,9 +74,15 @@ export default {
     'The coevolution of parasite and host on Kauffman’s coupled landscapes, and the variation of computer viruses.',
   'La vita': 'Living',
   'in comune': 'together',
-  'Che cosa accade quando l’estraneo resta?': 'What happens when the stranger stays?',
+  'Quali conseguenze ha la permanenza dell’estraneo?':
+    'What are the consequences when the foreign element stays?',
   'Lynn Margulis e la cellula nata da una convivenza fra batteri, le amebe di Jeon, gli ipercicli di Eigen e i loro parassiti, e la domanda sui gas dalla quale cominciò la collaborazione con Lovelock.':
     'Lynn Margulis and the cell born of bacteria living together, Jeon’s amoebae, Eigen’s hypercycles and their parasites, and the question about gases with which the collaboration with Lovelock began.',
+  'I limiti': 'The limits',
+  'della crescita': 'of growth',
+  'Che cosa limita la crescita di una popolazione?': 'What limits the growth of a population?',
+  'La crescita logistica e il prelievo sostenibile, il ritardo che produce oscillazioni, la soglia di Allee, l’estinzione per caso e le metapopolazioni.':
+    'Logistic growth and the sustainable harvest, the delay that produces oscillations, Allee’s threshold, extinction by chance and metapopulations.',
   'Le definizioni': 'The definitions',
   'di Gaia': 'of Gaia',
   'Che cosa afferma, esattamente, l’ipotesi di Lovelock?': 'What exactly does Lovelock’s hypothesis state?',
@@ -88,12 +96,13 @@ export default {
     'The model of Watson and Lovelock, with two species of flowers and a warming star, and the assumptions on which its success depends.',
   'I cicli': 'The cycles',
   'della Terra': 'of the Earth',
-  'Dove passa la retroazione in un pianeta vero?': 'Where does feedback run in a real planet?',
+  'Attraverso quali processi opera la retroazione in un pianeta reale?':
+    'Through which processes does feedback work in a real planet?',
   'Il carbonio, le rocce, le nubi e il fitoplancton, con i segni e i tempi dei rispettivi anelli.':
     'Carbon, rocks, clouds and phytoplankton, with the signs and the times of their loops.',
   'Le soglie': 'The thresholds',
   'del clima': 'of climate',
-  'Quando una regolazione smette di regolare?': 'When does a regulation stop regulating?',
+  'In quali condizioni una regolazione viene meno?': 'Under what conditions does a regulation fail?',
   'Gli stati multipli del clima, la Terra ghiacciata, l’isteresi e le transizioni che non si percorrono a ritroso.':
     'The multiple states of climate, the frozen Earth, hysteresis and the transitions that cannot be retraced.',
   Regolatori: 'Regulators',
@@ -346,7 +355,7 @@ export default {
   'Se i posti liberi vanno a rilevatori nuovi, i migliori durano a lungo e muoiono senza discendenti. La somiglianza sale fino a nove posizioni e mezzo, e non oltre.':
     'If the vacant places go to new detectors, the best ones last long and die without descendants. The resemblance rises to nine and a half positions, and no further.',
   // figures/comparison/effort.mjs
-  'I tentativi necessari per ottenere un apparato stabile, su scala logaritmica, contro il numero delle unità: a caso crescono sempre più in fretta fino a migliaia, per copie successive arrivano a qualche centinaio, con pochi collegamenti restano poco più di uno':
+  'I tentativi necessari per ottenere un apparato stabile, su scala logaritmica, contro il numero delle unità: a caso crescono sempre più rapidamente fino a migliaia, per copie successive arrivano a qualche centinaio, con pochi collegamenti restano poco più di uno':
     'The attempts needed to obtain a stable apparatus, on a logarithmic scale, against the number of units: at random they grow faster and faster up to thousands, through successive copies they reach a few hundred, with few connections they stay little above one',
   'unità dell’apparato': 'units of the apparatus',
   'tentativi necessari, in media': 'attempts needed, on average',
@@ -561,6 +570,150 @@ export default {
   'mai raggiunta': 'never reached',
   'scoperta e ripulita': 'found and cleaned',
   'porta una copia': 'carries a copy',
+  // figures/crowd/branches.mjs
+  'I valori fra i quali si muove una popolazione con una generazione all’anno: uno solo se si moltiplica lentamente, poi due, quattro, e infine una moltitudine senza ordine':
+    'The values between which a population with one generation a year moves: a single one if it multiplies slowly, then two, four, and in the end a multitude without order',
+  'ritmo della crescita, in un anno': 'rate of growth, in a year',
+  'animali, in rapporto al posto': 'animals, in proportion to the room',
+  'Fino a un ritmo di 2 la popolazione si ferma, e ogni colonna del disegno contiene un punto solo.':
+    'Up to a rate of 2 the population settles, and every column of the drawing holds a single point.',
+  'Oltre 2 un anno di abbondanza è seguito da uno di scarsità. I valori diventano due, poi quattro, poi otto.':
+    'Beyond 2 a year of plenty is followed by one of want. The values become two, then four, then eight.',
+  'Sopra {0} non si ripetono più. La regola è la stessa e non contiene nulla di casuale, e il numero dell’anno seguente non si può più prevedere a lungo.':
+    'Above {0} they no longer repeat. The rule is the same and holds nothing random, and the number of the next years can no longer be predicted for long.',
+  // figures/crowd/butterflies.mjs
+  'Dodici isolotti nel mare: su sette vivono delle farfalle, gli altri sono vuoti; le farfalle scompaiono da alcuni e raggiungono altri, finché metà degli isolotti viene coperta dalla cenere':
+    'Twelve islets in the sea: butterflies live on seven of them, the others are empty; the butterflies vanish from some and reach others, until half of the islets are covered by the ash',
+  'Su sette isolotti delle Nereidi vivono le farfalle, e gli altri potrebbero ospitarle. Ciascuna colonia è piccola, e una stagione sfavorevole basta a farla scomparire.':
+    'On seven islets of the Nereids the butterflies live, and the others could hold them. Each colony is small, and one bad season is enough to make it vanish.',
+  'Qualche anno dopo due isolotti si sono svuotati, e altri due sono stati raggiunti. Il numero è rimasto lo stesso, e l’elenco è cambiato.':
+    'Some years later two islets have been emptied, and two others have been reached. The number has remained the same, and the list has changed.',
+  'La cenere copre metà degli isolotti. Ne restano sei in buono stato, e gli arrivi, che provengono da quelli abitati, si diradano.':
+    'The ash covers half of the islets. Six are left in good condition, and the arrivals, which come from the inhabited ones, grow rare.',
+  'Uno alla volta si svuotano anche i sei rimasti intatti. A nessuno di loro era accaduto nulla.':
+    'One at a time the six that remained intact are emptied too. Nothing had happened to any of them.',
+  // figures/crowd/censuses.mjs
+  'Gli abitanti degli Stati Uniti nei censimenti dal 1790 al 2020, e la curva di Pearl e Reed che tende a {0} milioni: i censimenti la seguono fino al 1950 e poi la oltrepassano':
+    'The inhabitants of the United States in the censuses from 1790 to 2020, and the curve of Pearl and Reed, which tends to {0} million: the censuses follow it until 1950 and then go beyond it',
+  'anno del censimento': 'year of the census',
+  'milioni di persone': 'millions of people',
+  'censimenti usati per la curva': 'censuses used for the curve',
+  'censimenti successivi': 'later censuses',
+  'la curva del 1920': 'the curve of 1920',
+  'il limite che essa prevede': 'the limit that it predicts',
+  'Tredici censimenti, dal 1790 al 1910. Pearl e Reed vi fecero passare una curva che cresce sempre più rapidamente e poi sempre più lentamente.':
+    'Thirteen censuses, from 1790 to 1910. Pearl and Reed passed through them a curve that grows faster and faster and then more and more slowly.',
+  'La curva tende a {0} milioni. I quattro censimenti seguenti se ne discostano di pochi punti su cento.':
+    'The curve tends to {0} million. The four censuses that follow differ from it by a few per cent.',
+  'Dal 1960 la distanza aumenta, e fra il 1960 e il 1970 il limite viene oltrepassato. La forma era quella giusta per un mondo che nel frattempo era cambiato.':
+    'From 1960 the distance increases, and between 1960 and 1970 the limit is passed. The shape was the right one for a world that had changed in the meantime.',
+  // figures/crowd/colony.mjs
+  'Coppie guadagnate o perdute in un anno da una colonia di berte: sotto {0} coppie la colonia diminuisce, sopra aumenta fino a {1}':
+    'Pairs gained or lost in a year by a colony of shearwaters: below {0} pairs the colony decreases, above it increases up to {1}',
+  'coppie nella colonia': 'pairs in the colony',
+  'coppie in più o in meno, in un anno': 'pairs more or fewer, in a year',
+  'equilibri che richiamano': 'equilibria that call back',
+  'la soglia': 'the threshold',
+  'la colonia': 'the colony',
+  'Con duecento coppie i gabbiani prendono pochi pulcini per nido. La colonia aumenta, e si ferma a {0} perché manca il posto per altri nidi.':
+    'With two hundred pairs the gulls take few chicks from each nest. The colony increases, and settles at {0} because there is no room for other nests.',
+  'Con cento coppie gli stessi gabbiani si dividono meno nidi, e ne svuotano di più. Quante meno sono le berte, tanto più rapidamente diminuiscono.':
+    'With a hundred pairs the same gulls share fewer nests, and empty more of them. The fewer the shearwaters are, the faster they decrease.',
+  // figures/crowd/counts.mjs
+  anno: 'year',
+  nessuno: 'none',
+  'Le renne dell’isola di San Matteo: ventinove nel 1944, milletrecentocinquanta nel 1957, seimila nel 1963, quarantadue nel 1966':
+    'The reindeer of St Matthew Island: twenty-nine in 1944, one thousand three hundred and fifty in 1957, six thousand in 1963, forty-two in 1966',
+  renne: 'reindeer',
+  'Ventinove renne su un’isola senza lupi, coperta di licheni. In tredici anni diventano 1.350, un terzo in più ogni anno.':
+    'Twenty-nine reindeer on an island without wolves, covered with lichens. In thirteen years they become 1,350, a third more every year.',
+  'Nel 1963 sono circa seimila. I licheni, che ricrescono in decenni, sono quasi scomparsi.':
+    'In 1963 they are about six thousand. The lichens, which take decades to grow again, have almost vanished.',
+  'Tre anni dopo ne restano quarantadue, e fra loro un solo maschio. In mezzo vi era stato un inverno eccezionale.':
+    'Three years later forty-two are left, and only one of them is a male. In between there had been an exceptional winter.',
+  'I tetraoni di Martha’s Vineyard: cinquanta nel 1908, circa duemila nel 1916, seicento nel 1920, tredici nel 1927, uno nel 1928, nessuno dopo il 1932':
+    'The heath hens of Martha’s Vineyard: fifty in 1908, about two thousand in 1916, six hundred in 1920, thirteen in 1927, one in 1928, none after 1932',
+  tetraoni: 'heath hens',
+  'Cinquanta uccelli, un’isola e una riserva. In otto anni diventano circa duemila.':
+    'Fifty birds, one island and a reserve. In eight years they become about two thousand.',
+  'Nel 1916 un incendio attraversa i luoghi di cova. Seguono un inverno durissimo e un arrivo insolito di astori. Nel 1920 sono seicento.':
+    'In 1916 a fire crosses the nesting grounds. A very hard winter follows, and an unusual arrival of goshawks. In 1920 they are six hundred.',
+  'Una malattia del pollame colpisce i superstiti. Nel 1927 sono tredici, e due soltanto sono femmine. L’ultimo viene visto nel marzo del 1932.':
+    'A disease of poultry strikes the survivors. In 1927 they are thirteen, and only two are females. The last one is seen in March 1932.',
+  // figures/crowd/crowding.mjs
+  'Nascite e morti per ciascuna capra secondo il numero delle capre: le nascite diminuiscono con l’affollamento, le morti aumentano, e le due linee si incrociano a {0}; con inverni più duri si incrociano a {1}':
+    'Births and deaths for each goat against the number of the goats: births fall with crowding, deaths rise, and the two lines cross at {0}; with harder winters they cross at {1}',
+  'capre sull’isolotto': 'goats on the islet',
+  'per ogni capra, in un anno': 'for each goat, in a year',
+  'nati per ogni capra': 'born for each goat',
+  'morti per ogni capra': 'dead for each goat',
+  'Con poche capre l’erba abbonda, e per ogni capra nascono più capretti di quante ne muoiano. Il numero aumenta, e la distanza fra le due linee si riduce.':
+    'With few goats the grass is plentiful, and for each goat more kids are born than goats die. The number increases, and the distance between the two lines shrinks.',
+  'Oltre {0} le morti prevalgono, e il numero diminuisce. Da qualunque parte si cominci si ritorna all’incrocio.':
+    'Beyond {0} deaths prevail, and the number falls. From whichever side one begins one returns to the crossing.',
+  'Una serie di inverni duri aggiunge la stessa quota di morti a ogni affollamento. L’incrocio si sposta a {0}. L’inverno ha deciso dove, e a ricondurvi le capre è ancora la pendenza delle due linee.':
+    'A series of hard winters adds the same share of deaths at every crowding. The crossing moves to {0}. The winter has decided where, and what brings the goats back there is still the slope of the two lines.',
+  // figures/crowd/friday.mjs
+  'Gli abitanti della Terra dal 1750 al 2026, e la curva di una formula del 1960 che li seguiva da vicino fino alla fine del secolo e poi sale senza limite':
+    'The inhabitants of the Earth from 1750 to 2026, and the curve of a formula of 1960 that followed them closely until the end of the century and then rises without limit',
+  'miliardi di persone': 'thousands of millions of people',
+  'persone contate o stimate': 'people counted or estimated',
+  'la formula del 1960': 'the formula of 1960',
+  'Nel 1960 gli abitanti della Terra erano tre miliardi. La formula si adattava bene a tutto ciò che si sapeva del passato.':
+    'In 1960 the inhabitants of the Earth were three thousand million. The formula agreed well with everything that was known of the past.',
+  'Per altri trent’anni la previsione rimase vicina al vero: {0} miliardi nel 1990, e ne furono contati {1}.':
+    'For another thirty years the prediction stayed close to the truth: {0} thousand million in 1990, and {1} were counted.',
+  'Poi le due strade si separano. Per il 2010 la formula ne dava {0}, ed erano {1}. La linea sottile è il 13 novembre 2026.':
+    'Then the two roads part. For 2010 the formula gave {0}, and they were {1}. The thin line is 13 November 2026.',
+  // figures/crowd/harvest.mjs
+  'Capre guadagnate in un anno secondo quante ne vivono sull’isolotto, al massimo {0}; una quota fissa di {1} incrocia la curva in due punti, una quota proporzionale in uno solo':
+    'Goats gained in a year against how many live on the islet, at most {0}; a fixed quota of {1} crosses the curve at two points, a proportional quota at one only',
+  'capre in un anno': 'goats in a year',
+  'guadagno annuo': 'yearly gain',
+  'prelievo fisso, {0} l’anno': 'fixed taking, {0} a year',
+  'prelievo proporzionale, un quinto': 'proportional harvest, one fifth',
+  'le capre presenti': 'the goats present',
+  'Il guadagno è nullo quando non c’è nessuna capra e quando il pascolo è pieno. È massimo a metà strada, {0} capre l’anno con {1} presenti.':
+    'The gain is zero when there are no goats and when the pasture is full. It is greatest half way, {0} goats a year with {1} present.',
+  'Un prelievo fisso di {0} incrocia la curva in due punti. A {1} capre l’equilibrio si ristabilisce da solo. Sotto le {2} il prelievo supera le nascite.':
+    'A fixed taking of {0} crosses the curve at two points. At {1} goats the equilibrium restores itself. Below {2} the harvest is greater than the births.',
+  'Un inverno ne uccide la metà, e ne restano {0}. La quota è rimasta la stessa, e l’isolotto si svuota.':
+    'A winter kills half of them, and {0} are left. The quota has remained the same, and the islet empties.',
+  'Un prelievo proporzionale, una capra su cinque, incrocia la curva in un punto solo. Con poche capre diminuisce, e il numero ritorna a {0}.':
+    'A proportional harvest, one goat in five, crosses the curve at one point only. With few goats it falls, and the number returns to {0}.',
+  // figures/crowd/lost.mjs
+  'Quota di isolotti abitati secondo la quota di isolotti perduti: diminuisce lungo una retta e si annulla quando ne sono perduti due su tre, benché il terzo rimasto sia intatto':
+    'Share of the islets inhabited against the share of the islets lost: it falls along a straight line and becomes zero when two out of three are lost, although the third that remains is intact',
+  'isolotti perduti': 'islets lost',
+  'isolotti abitati': 'islets inhabited',
+  'isolotti che si potrebbero abitare': 'islets that could be inhabited',
+  'abitati, secondo il calcolo': 'inhabited, by the calculation',
+  'cento isolotti seguiti uno per uno': 'a hundred islets followed one by one',
+  'Senza perdite sono abitati due isolotti su tre. Quello vuoto non è inutile: fra qualche anno sarà abitato, e un altro sarà vuoto.':
+    'With no losses two islets in three are inhabited. The empty one is not useless: in a few years it will be inhabited, and another will be empty.',
+  'Per ogni isolotto perduto se ne perde uno abitato, e quelli vuoti rimangono gli stessi, un terzo del totale. A due terzi di perdite la specie scompare da tutti, compresi quelli rimasti intatti.':
+    'For every islet lost an inhabited one is lost, and the empty ones remain the same, a third of the whole. At two thirds of losses the species vanishes from all of them, including those that remained intact.',
+  'Con cento isolotti veri e il caso che decide, la fine arriva prima di quanto dica il calcolo.':
+    'With a hundred real islets, and chance to decide, the end comes earlier than the calculation says.',
+  // figures/crowd/nereids.mjs
+  'Le Nereidi, isolotti rocciosi intorno a Themis: capre sul più grande, Galatea, uccelli marini sopra un altro, farfalle su tre':
+    'The Nereids, rocky islets around Themis: goats on the largest, Galatea, sea birds above another, butterflies on three',
+  Galatea: 'Galatea',
+  'le berte': 'the shearwaters',
+  'le farfalle': 'the butterflies',
+  // figures/crowd/swing.mjs
+  'Il numero delle capre per {0} anni: se l’erba ricresce in sei mesi si ferma a {1}, se impiega tre anni vi arriva oscillando, se ne impiega cinque non si ferma mai':
+    'The number of the goats for {0} years: if the grass grows again in six months it settles at {1}, if it takes three years it reaches it with oscillations, if it takes five it never settles',
+  anni: 'years',
+  'l’erba ricresce in sei mesi': 'the grass grows again in six months',
+  'in tre anni': 'in three years',
+  'in cinque anni': 'in five years',
+  'Se l’erba mangiata ricresce in sei mesi, le capre sentono subito di essere troppe. Il loro numero sale e si ferma.':
+    'If the grass that has been eaten grows again in six months, the goats feel at once that they are too many. Their number rises and settles.',
+  'Con tre anni di ritardo continuano ad aumentare quando il pascolo è già consumato, oltrepassano il limite e vi ritornano dopo qualche oscillazione.':
+    'With three years of delay they go on increasing when the pasture has already been used up, go beyond the limit and return to it after a few oscillations.',
+  'Con cinque anni le oscillazioni non si spengono più. Il limite è sempre {0}, e l’isolotto passa da più di mille capre a meno di trenta.':
+    'With five years the oscillations no longer die out. The limit is always {0}, and the islet goes from more than a thousand goats to fewer than thirty.',
   // figures/cycles/clouds.mjs
   'Un anello di cinque caselle: la luce e il calore, il plancton, il gas di zolfo, i grani su cui si formano le gocce, le nuvole; ogni freccia ha un segno, e due frecce sono cerchiate perché le misure non le hanno confermate':
     'A loop of five boxes: light and heat, plankton, the sulphur gas, the grains on which drops form, the clouds; every arrow has a sign, and two arrows are circled because the measurements have not confirmed them',
@@ -617,7 +770,7 @@ export default {
   'fondo del mare': 'bottom of the sea',
   'I vulcani versano anidride carbonica nell’aria, più o meno nella stessa misura ogni anno. Se nulla la togliesse, la quantità aumenterebbe senza fine.':
     'The volcanoes pour carbon dioxide into the air, more or less in the same measure every year. If nothing removed it, the quantity would increase without end.',
-  'L’anidride carbonica si scioglie nella pioggia e la rende leggermente acida. L’acqua scioglie le rocce, tanto più in fretta quanto più fa caldo.':
+  'L’anidride carbonica si scioglie nella pioggia e la rende leggermente acida. L’acqua scioglie le rocce, tanto più rapidamente quanto più fa caldo.':
     'The carbon dioxide dissolves in the rain and makes it slightly acid. The water dissolves the rocks, the faster the warmer it is.',
   'I fiumi portano al mare ciò che si è sciolto. Là diventa calcare, quasi sempre nei gusci di organismi, e si deposita sul fondo.':
     'The rivers carry to the sea what has been dissolved. There it becomes limestone, almost always in the shells of organisms, and settles on the bottom.',
@@ -636,7 +789,7 @@ export default {
     'In {0} million years the rivers bring all the salt that the sea contains. If nothing took it away the limit would be reached in {1}.',
   'Se ogni anno ne esce una frazione fissa il sale cresce fino a un livello, e vi resta. È il lago del capitolo 1, con il sale al posto dell’acqua.':
     'If every year a fixed fraction of it leaves, the salt grows up to a level and stays there. It is the lake of chapter 1, with salt in the place of water.',
-  'Il sale lascia davvero il mare quando un golfo si chiude e si prosciuga. Sono avvenimenti rari, e il livello oscilla intorno al valore medio senza che nulla ve lo richiami in fretta.':
+  'Il sale lascia davvero il mare quando un golfo si chiude e si prosciuga. Sono avvenimenti rari, e il livello oscilla intorno al valore medio senza che nulla ve lo richiami rapidamente.':
     'Salt really leaves the sea when a gulf closes and dries up. These are rare events, and the level swings around the mean value with nothing to call it back there quickly.',
   // figures/cycles/shifted.mjs
   'Tre rette parallele: la temperatura della Terra secondo il calore ricevuto dal Sole, con la vita di oggi, con un decimo e con un centesimo della sua azione sulle rocce; le rette hanno la stessa pendenza e distano sedici gradi':
@@ -662,7 +815,7 @@ export default {
   'calotte di ghiaccio': 'ice sheets',
   'acqua profonda del mare': 'deep water of the sea',
   'calcare del fondo': 'limestone of the bottom',
-  'Sei anelli del clima su una scala dei tempi che va da giorni a milioni di anni: il vapore, la neve e il ghiaccio aggravano le variazioni e agiscono in fretta; il mare profondo, il calcare e le rocce le riducono, e l’ultimo impiega centinaia di migliaia di anni':
+  'Sei anelli del clima su una scala dei tempi che va da giorni a milioni di anni: il vapore, la neve e il ghiaccio aggravano le variazioni e agiscono rapidamente; il mare profondo, il calcare e le rocce le riducono, e l’ultimo impiega centinaia di migliaia di anni':
     'Six loops of the climate on a scale of times that goes from days to millions of years: the vapour, the snow and the ice aggravate the variations and act quickly; the deep sea, the limestone and the rocks reduce them, and the last takes hundreds of thousands of years',
   'un anno': 'a year',
   cento: 'a hundred',
@@ -765,7 +918,7 @@ export default {
   'Oltre una certa luce neppure un suolo tutto bianco è sufficiente. I fiori muoiono insieme, e la temperatura salta al valore che avrebbe avuto senza di loro.':
     'Beyond a certain light not even a wholly white ground is sufficient. The flowers die together, and the temperature leaps to the value that it would have had without them.',
   // figures/daisies/yielding.mjs
-  'La temperatura del pianeta mentre la stella si scalda, con margherite che non cambiano, che si adattano lentamente e che si adattano in fretta: nei primi due casi rimane vicina ai venti gradi, nel terzo sale fino a novanta':
+  'La temperatura del pianeta mentre la stella si scalda, con margherite che non cambiano, che si adattano lentamente e che si adattano rapidamente: nei primi due casi rimane vicina ai venti gradi, nel terzo sale fino a novanta':
     'The temperature of the planet while the star grows warmer, with daisies that do not change, that adapt slowly and that adapt quickly: in the first two cases it remains close to twenty degrees, in the third it rises to ninety',
   'margherite che non cambiano': 'daisies that do not change',
   'adattamento lento': 'slow adaptation',
@@ -774,7 +927,7 @@ export default {
     'The daisies of Watson and Lovelock always prefer the same temperature. As long as they can they maintain it, and they disappear when the star is too strong.',
   'Se la preferenza si sposta lentamente verso la temperatura presente, la regolazione conserva quasi tutta la sua forza, e i fiori sopravvivono più a lungo.':
     'If the preference moves slowly towards the present temperature, the regulation keeps almost all its strength, and the flowers survive longer.',
-  'Se si sposta in fretta i fiori non hanno più motivo di opporsi. Prevalgono quelli scuri, e il pianeta diventa più caldo di quanto sarebbe senza vita. I fiori vi stanno benissimo.':
+  'Se si sposta rapidamente i fiori non hanno più motivo di opporsi. Prevalgono quelli scuri, e il pianeta diventa più caldo di quanto sarebbe senza vita. I fiori vi prosperano.':
     'If it moves quickly the flowers no longer have any reason to offer opposition. The dark ones prevail, and the planet becomes warmer than it would be without life. The flowers do very well there.',
   // figures/engine/player.mjs
   Indietro: 'Back',
@@ -802,7 +955,7 @@ export default {
   'Il ritmo di diffusione della scheda e quello della squadra che ripulisce le macchine: con venti macchine al giorno le due linee si incontrano due volte oltre lo zero':
     'The rate at which the card spreads and that of the crew that cleans the machines: with twenty machines per day the two lines meet twice beyond zero',
   'macchine colpite': 'machines struck',
-  'La scheda si diffonde più in fretta quando le macchine colpite sono circa la metà. La squadra ne ripulisce di più quando ve ne sono di più, fino a un massimo che non può superare.':
+  'La scheda si diffonde più rapidamente quando le macchine colpite sono circa la metà. La squadra ne ripulisce di più quando ve ne sono di più, fino a un massimo che non può superare.':
     'The card spreads fastest when about half of the machines are struck. The crew cleans more of them when there are more, up to a maximum that it cannot exceed.',
   'Una squadra capace di ripulire cinque macchine al giorno resta quasi ovunque al di sotto della scheda, che si diffonde anche partendo da una macchina sola.':
     'A crew able to clean five machines per day stays almost everywhere below the card, which spreads even when it starts from a single machine.',
@@ -953,7 +1106,7 @@ export default {
   'rapidità della seconda ruota: {0}': 'speed of the second wheel: {0}',
   'La seconda ruota gira adagio. La macchina ritrova i sedici giri in una ventina di minuti e vi rimane.':
     'The second wheel turns slowly. The engine finds the sixteen turns again in some twenty minutes and stays there.',
-  'Girando cinque volte più in fretta la ruota supera la posizione giusta prima che la macchina le abbia risposto, deve tornare indietro, e la supera di nuovo.':
+  'Girando cinque volte più rapidamente la ruota supera la posizione giusta prima che la macchina le abbia risposto, deve tornare indietro, e la supera di nuovo.':
     'Turning five times more quickly the wheel passes the right position before the engine has answered it, has to turn back, and passes it again.',
   'Oltre {0} ogni oscillazione è più ampia della precedente. Il regolatore è diventato la causa del moto che dovrebbe correggere.':
     'Beyond {0} every oscillation is wider than the one before. The governor has become the cause of the motion that it should correct.',
@@ -1003,7 +1156,7 @@ export default {
   'vapore aggiunto dalla seconda ruota': 'steam added by the second wheel',
   'Il mare è calmo. Lo scarto è zero e la seconda ruota non gira.':
     'The sea is calm. The deviation is zero and the second wheel does not turn.',
-  'Si leva il vento. La ruota gira tanto più in fretta quanto maggiore è lo scarto, e a ogni giro apre la valvola di un tratto.':
+  'Si leva il vento. La ruota gira tanto più rapidamente quanto maggiore è lo scarto, e a ogni giro apre la valvola di un tratto.':
     'The wind rises. The wheel turns the more quickly the greater the deviation, and at every turn it opens the valve a little further.',
   'La macchina recupera, e la ruota rallenta. Il vapore che essa ha aggiunto è proporzionale all’area compresa fra la curva dello scarto e lo zero.':
     'The engine recovers, and the wheel slows down. The steam that it has added is proportional to the area between the curve of the deviation and zero.',
@@ -1540,7 +1693,7 @@ export default {
   'Con sei copie i falsi allarmi scompaiono, e con essi più di metà delle scoperte: ne resta il {0}.':
     'With six copies the false alarms disappear, and with them more than half of the discoveries: {0} of them remain.',
   // figures/memory/recall.mjs
-  'La quota di ritorni scoperti con la memoria scende dal novantaquattro al sessantadue per cento quando l’isola cambia più in fretta, fino a raggiungere quella di un ufficio senza memoria':
+  'La quota di ritorni scoperti con la memoria scende dal novantaquattro al sessantadue per cento quando l’isola cambia più rapidamente, fino a raggiungere quella di un ufficio senza memoria':
     'The share of returns discovered with memory falls from ninety-four to sixty-two per cent when the island changes more quickly, until it reaches that of an office without memory',
   'schede dell’isola sostituite ogni giorno': 'cards of the island replaced every day',
   'ritorni scoperti': 'returns discovered',
@@ -1760,7 +1913,7 @@ export default {
   'Se le nuove regole sono instabili il limite viene superato di nuovo. Il secondo anello si arresta quando il primo è diventato stabile, e non occorre che sappia per quale ragione.':
     'If the new rules are unstable the limit is exceeded again. The second loop stops when the first has become stable, and it does not need to know for what reason.',
   // figures/search/number.mjs
-  'La quota di apparecchi stabili diminuisce al crescere del numero delle unità, da quasi tutti con due a quasi nessuno con dieci, e tanto più in fretta quanto più forti sono i collegamenti':
+  'La quota di apparecchi stabili diminuisce al crescere del numero delle unità, da quasi tutti con due a quasi nessuno con dieci, e tanto più rapidamente quanto più forti sono i collegamenti':
     'The share of stable apparatuses decreases as the number of units grows, from almost all with two to almost none with ten, and the more quickly the stronger the connections',
   unità: 'units',
   'forza dei collegamenti: {0}': 'strength of the connections: {0}',
@@ -1808,8 +1961,8 @@ export default {
   // figures/section/island.mjs
   'Lo spaccato dell’isola di Themis, con il porto, le terrazze, le serre, il vulcano e ciò che si trova sotto terra; un anello segna {0}, e un globo ricorda ciò che vi corrisponde sulla Terra: {1}':
     'The section of the island of Themis, with the harbour, the terraces, the greenhouses, the volcano and what lies under the ground; a loop marks {0}, and a globe recalls what answers to it on the Earth: {1}',
-  'Lo spaccato dell’isola di Themis; quindici anelli, uno per capitolo, si accendono uno dopo l’altro sulla macchina, sulle serre, sulle lampade, sull’ufficio di sanità, sullo stagno, sul vulcano':
-    'The section of the island of Themis; fifteen loops, one for each chapter, light up one after another on the engine, on the greenhouses, on the lamps, on the health office, on the pond, on the volcano',
+  'Lo spaccato dell’isola di Themis; {0} anelli, uno per capitolo, si accendono uno dopo l’altro sulla macchina, sulle serre, sulle lampade, sull’ufficio di sanità, sullo stagno, sul vulcano':
+    'The section of the island of Themis; {0} loops, one for each chapter, light up one after another on the engine, the greenhouses, the lamps, the health office, the pond, the volcano',
   // figures/section/loops.mjs
   'il calore emesso': 'the heat emitted',
   'Le sfere della macchina aprono e chiudono la valvola del vapore. Il vapore viene dalle fumarole, e l’acqua sale fino alle serre.':
@@ -1870,6 +2023,24 @@ export default {
     'In the pond there live green animals of a single cell, which keep alive the algae that they have swallowed.',
   'L’aria della Terra è fatta in gran parte di scarti. Ciò che un mestiere abbandona è il nutrimento di un altro.':
     'The air of the Earth is made in large part of refuse. What one trade throws away is the food of another.',
+  'le Nereidi': 'the Nereids',
+  'la quantità di vita': 'the quantity of life',
+  'Sugli isolotti intorno a Themis ogni popolazione cresce finché incontra un limite, e il limite la richiama quando lo oltrepassa.':
+    'On the islets around Themis every population grows until it meets a limit, and the limit calls it back when it goes beyond.',
+  'Nessuna specie può crescere senza fine. Prima o poi ciascuna preme sul luogo in cui vive, e per questo la vita non può lasciarlo com’era.':
+    'No species can grow without end. Sooner or later each one presses on the place in which it lives, and so life cannot leave that place as it was.',
+  'i pascoli': 'the pastures',
+  'le catene del nutrimento': 'the chains of nourishment',
+  'Sul fianco del Tifone gli erbivori sono a loro volta prede, e i predatori determinano anche la vegetazione.':
+    'On the side of Typhon the grazers are prey in their turn, and the predators also determine the vegetation.',
+  'Anche sulla Terra la scomparsa di un cacciatore si trasmette di specie in specie, fino alle piante, all’acqua e al suolo.':
+    'On the Earth too the loss of a hunter is passed on from species to species, down to the plants, the water and the soil.',
+  'il bosco sulla lava': 'the wood on the lava',
+  'i suoli': 'the soils',
+  'Su una colata di due secoli fa i licheni, le felci e poi gli alberi hanno formato il terreno sul quale crescono.':
+    'On a flow of two centuries ago lichens, ferns and then trees have formed the ground on which they grow.',
+  'Anche i continenti erano roccia nuda. Le piante vi hanno formato il suolo, e il suolo trattiene l’acqua e consuma le rocce.':
+    'The continents too were bare rock. Plants formed the soil there, and the soil holds the water and wears the rocks away.',
   'le serre sigillate': 'the sealed greenhouses',
   'l’aria improbabile': 'the improbable air',
   'Le tre serre vengono sigillate, e dei fallimenti passati non è rimasto alcun registro.':
@@ -1884,7 +2055,7 @@ export default {
     'On the Earth the colour of vegetation alters the climate, and not always in the direction desired.',
   Bryum: 'Bryum',
   'le rocce e i vulcani': 'the rocks and the volcanoes',
-  'In Bryum la stufa emette anidride carbonica e le pietre la consumano, più in fretta quando fa caldo.':
+  'In Bryum la stufa emette anidride carbonica e le pietre la consumano, più rapidamente quando fa caldo.':
     'In Bryum the stove emits carbon dioxide and the stones consume it, faster when it is warm.',
   'I vulcani e le rocce della Terra fanno lo stesso, in centinaia di migliaia di anni.':
     'The volcanoes and the rocks of the Earth do the same, over hundreds of thousands of years.',
@@ -1900,7 +2071,7 @@ export default {
   'Anche la Terra è governata in molti luoghi e in molti modi. Gli anelli di questa figura non formano un solo regolatore.':
     'The Earth too is governed in many places and in many ways. The loops of this figure do not form a single regulator.',
   // figures/symbiosis/amoeba.mjs
-  'La quota delle amebe che non saprebbero più vivere senza batteri resta vicina a zero per cento generazioni, poi sale in fretta e dopo duecento è quasi completa':
+  'La quota delle amebe che non saprebbero più vivere senza batteri resta vicina a zero per cento generazioni, poi sale rapidamente e dopo duecento è quasi completa':
     'The share of the amoebae that could no longer live without bacteria stays close to zero for a hundred generations, then rises quickly and after two hundred is almost complete',
   'generazioni dopo l’infezione': 'generations after the infection',
   'amebe che dipendono dai batteri': 'amoebae that depend on the bacteria',
@@ -1940,7 +2111,7 @@ export default {
   secondo: 'second',
   terzo: 'third',
   parassita: 'parasite',
-  'Senza aiuto i tre messaggi si contendono le stesse sostanze. Il primo si copia un poco più in fretta, e alla fine occupa il {0} del posto.':
+  'Senza aiuto i tre messaggi si contendono le stesse sostanze. Il primo si copia un poco più rapidamente, e alla fine occupa il {0} del posto.':
     'Without help the three messages contend for the same substances. The first is copied a little faster, and in the end occupies {0} of the room.',
   'Se ciascuno favorisce la copia del seguente, e il terzo quella del primo, restano tutti e tre. Chi rallenta frena anche gli altri, e nessuno può prevalere.':
     'If each favours the copying of the next, and the third that of the first, all three remain. Whoever slows down also holds back the others, and none can prevail.',
@@ -1959,7 +2130,7 @@ export default {
   'prendono idrogeno e anidride carbonica': 'take hydrogen and carbon dioxide',
   'Un tappeto microbico in sezione, spesso pochi millimetri: dall’alto cianobatteri, batteri che respirano, batteri purpurei, batteri del solfato e produttori di metano, con il confine dell’ossigeno che di giorno scende e di notte risale':
     'A microbial mat cut through, a few millimetres thick: from the top cyanobacteria, bacteria that breathe, purple bacteria, sulfate bacteria and methane makers, with the border of the oxygen that goes down by day and rises by night',
-  'In cima la luce è intera. I cianobatteri scompongono l’acqua, e l’ossigeno che ne buttano via scende di un paio di millimetri.':
+  'In cima la luce è intera. I cianobatteri scompongono l’acqua, e l’ossigeno che ne eliminano scende di un paio di millimetri.':
     'At the top the light is whole. The cyanobacteria split water, and the oxygen that they throw away goes down a couple of millimetres.',
   'Sotto arriva soltanto la luce che i primi non hanno usato, di un colore diverso, e altri batteri sanno servirsene. Più in basso non vi è luce né ossigeno, e si vive dei resti di chi sta sopra.':
     'Below there arrives only the light that the first have not used, of a different colour, and other bacteria know how to make use of it. Lower down there is neither light nor oxygen, and one lives on the remains of those above.',
@@ -2075,8 +2246,8 @@ export default {
   andata: 'way out',
   'Nel capitolo 8 le schede dannose, una volta diffuse, richiedevano per essere eliminate un impegno molto maggiore di quello che le avrebbe tenute lontane.':
     'In chapter 8 the harmful cards, once they had spread, required for their elimination a much greater effort than the one that would have kept them away.',
-  'Nel capitolo 12 i fiori resistevano a una stella più forte di quella sotto la quale sarebbero potuti rinascere.':
-    'In chapter 12 the flowers held out against a star stronger than the one under which they could have been born again.',
+  'Nel capitolo 15 i fiori resistevano a una stella più forte di quella sotto la quale sarebbero potuti rinascere.':
+    'In chapter 15 the flowers held out against a star stronger than the one under which they could have been born again.',
   'La Terra si comporta allo stesso modo. In tutti e tre i casi un anello che aggrava è compreso fra due che correggono, e la storia decide fra due stati possibili.':
     'The Earth behaves in the same way. In all three cases a loop that aggravates is enclosed between two that correct, and history decides between two possible states.',
   // figures/thresholds/grazing.mjs
@@ -2214,7 +2385,7 @@ export default {
     'Viridia is extinct, and nobody produces oxygen any more. The sea will turn green with iron again.',
   'Bruciato il metano, mancava chi scaldasse l’aria. Il ghiaccio ha riflesso la luce ed è avanzato fino al mare.':
     'Once the methane had burnt, nobody was left to warm the air. The ice reflected the light and advanced as far as the sea.',
-  'Il carbonio si è accumulato più in fretta di quanto Viridia lo consumasse, e il calore ha superato ciò che la vita sopporta.':
+  'Il carbonio si è accumulato più rapidamente di quanto Viridia lo consumasse, e il calore ha superato ciò che la vita sopporta.':
     'Carbon built up faster than Viridia consumed it, and the heat went beyond what life can bear.',
   'Sulla Terra l’ossigeno comparve stabilmente nell’aria circa 2.400 milioni di anni fa, per opera delle alghe azzurre. Secondo Robert Kopp e i suoi colleghi la perdita del metano avrebbe potuto coprire il pianeta di ghiaccio in circa un milione di anni. Chi non sopportava l’ossigeno sopravvisse nel fango, dove vive tuttora.':
     'On Earth oxygen appeared in the air for good about 2,400 million years ago, through the work of the blue-green algae. According to Robert Kopp and his colleagues the loss of methane could have covered the planet with ice in about a million years. Those who could not bear oxygen survived in the mud, where they still live.',
@@ -2494,7 +2665,7 @@ export default {
   '{0} si è estinta, e l’isola prosegue senza di lei.': '{0} is extinct, and the island goes on without it.',
   'Nessuno ha più scaldato l’aria. Il ghiaccio ha riflesso la luce ed è avanzato fino al mare.':
     'Nobody warmed the air any more. The ice reflected the light and advanced as far as the sea.',
-  'Il calore si è accumulato più in fretta di quanto l’isola potesse disperderlo, e ha superato ciò che la vita sopporta.':
+  'Il calore si è accumulato più rapidamente di quanto l’isola potesse disperderlo, e ha superato ciò che la vita sopporta.':
     'Heat built up faster than the island could shed it, and went beyond what life can bear.',
   'L’isola non ha retto': 'The island has not held',
   'L’isola respira ancora': 'The island still breathes',
@@ -2830,14 +3001,14 @@ export default {
   'Le serre': 'The glasshouses',
   'Nelle serre i segnali diventano calcolo. Un aliante che arriva vale sì, uno che non arriva vale no.':
     'In the glasshouses the signals become calculation. A glider that arrives means yes, one that does not arrive means no.',
-  Restare: 'Staying',
+  'La permanenza': 'Permanence',
   'Con non più di quattro sassi ottenere una figura che non cambi più.':
     'With no more than four stones, obtain a shape that no longer changes.',
   'Ogni sasso deve averne accanto due o tre, e nessun posto vuoto esattamente tre. Tre sassi ad angolo preparano il quarto.':
     'Every stone must have two or three beside it, and no empty place exactly three. Three stones in a corner prepare the fourth.',
   'È il blocco. Sugli esagoni una figura immobile non esiste, e il capitolo 4 dimostra perché.':
     'It is the block. On hexagons a still shape does not exist, and chapter 4 proves why.',
-  Battere: 'Beating',
+  'La pulsazione': 'Pulsation',
   'Con non più di tre sassi ottenere una figura che ritorni ogni due generazioni.':
     'With no more than three stones, obtain a shape that returns every two generations.',
   'Un posto vuoto si riempie quando ne tocca esattamente due.':
@@ -2854,7 +3025,7 @@ export default {
   'I quattro semafori': 'The four traffic lights',
   'Con non più di sei sassi ottenere quattro lampeggiatori, e niente altro.':
     'With no more than six stones, obtain four blinkers, and nothing else.',
-  'Tre sassi in fila e uno sopra quello di mezzo bastano. Cinque in fila fanno più in fretta.':
+  'Tre sassi in fila e uno sopra quello di mezzo bastano. Cinque in fila impiegano meno tempo.':
     'Three stones in a row and one above the middle one are enough. Five in a row are quicker.',
   'I quattro lampeggiatori disposti a croce nascono spesso da sé, e i giocatori inglesi li chiamano semafori.':
     'The four blinkers arranged in a cross often arise by themselves, and players call them traffic lights.',
@@ -2938,7 +3109,7 @@ export default {
     'A cross of five stones, with the lower arm detached by one step.',
   'Da cinque sassi a cento in poco più di quaranta generazioni. Nessuno ha disegnato il prato, che segue dalla regola e dalla posizione dei primi cinque.':
     'From five stones to a hundred in little more than forty generations. Nobody has designed the meadow, which follows from the rule and from the position of the first five.',
-  'Sparire con calma': 'Vanishing slowly',
+  'Una lenta dissoluzione': 'A slow dissolution',
   'Con non più di sette sassi, lasciare il selciato vuoto, e non prima di trenta generazioni.':
     'With no more than seven stones, leave the pavement empty, and not before thirty generations.',
   'Quattro sassi in colonna, uno a sinistra di quello in cima, uno a destra di quello in fondo.':
@@ -2980,14 +3151,14 @@ export default {
     'Look for the symmetry. The whole shape is equal to its own image in a slanting mirror.',
   'È l’aliante del selciato. Ogni cinque generazioni si ritrova uguale, un posto più in là.':
     'It is the glider of the pavement. Every five generations it is found the same, one place further on.',
-  Mirare: 'Aiming',
+  'La mira': 'Aim',
   'Un posto è acceso. Si posi l’aliante ad almeno sedici passi, nella zona chiara, in modo che vi arrivi.':
     'One place is lit. Lay the glider at least sixteen steps away, in the pale zone, so that it gets there.',
   'L’aliante avanza lungo una delle sei direzioni del selciato, e il comando «Gira» le percorre tutte.':
     'The glider advances along one of the six directions of the pavement, and the command “Turn” goes through all of them.',
   'L’aliante ha portato un segnale da un luogo a un altro. È quanto serve per comunicare.':
     'The glider has carried a signal from one place to another. It is all that is needed to communicate.',
-  'Arrivare lontano': 'Getting far',
+  'La lunga distanza': 'The long distance',
   'Con non più di sei sassi, posati entro due passi dal centro, raggiungere il quadrato acceso.':
     'With no more than six stones, laid within two steps of the centre, reach the lit square.',
   'Un aliante vi arriva occupando poco spazio. Per fare presto si provi una fila di cinque, con un sesto sasso due righe sotto il primo.':
@@ -3036,14 +3207,14 @@ export default {
     'The shape is among those of the panel “Shapes”. Look at how it is made, and copy it one stone at a time.',
   'Ne bastano otto, che la compongono in una generazione.':
     'Eight are enough, and they compose it in one generation.',
-  Sparire: 'Vanishing',
+  'La dissoluzione': 'Dissolution',
   'Un aliante è in cammino. Se ne posi un secondo che lo incontri, e che non lasci nulla.':
     'A glider is on its way. Lay a second one that meets it, and leaves nothing.',
   'Si provi a mandarglielo incontro dalla direzione opposta, spostato di poco.':
     'Try sending it from the opposite direction, slightly to one side.',
   'I due segnali si sono cancellati. La maggior parte degli urti lascia invece qualche resto.':
     'The two signals have cancelled each other. Most collisions leave some remains instead.',
-  'Costruire con un urto': 'Building with a collision',
+  'Costruzione per urto': 'Building by collision',
   'Dall’incontro di due alianti deve restare una coppia, e niente altro.':
     'From the meeting of two gliders a pair must remain, and nothing else.',
   'I due devono venirsi incontro sulla stessa linea, e la loro distanza deve essere dispari.':
@@ -3364,6 +3535,14 @@ export default {
     'Twenty-four stones, with a period of twelve generations.',
   'Un disegno con la simmetria di un cristallo di neve. Cambia aspetto a ogni generazione e la conserva, se il selciato è abbastanza grande.':
     'A design with the symmetry of a snow crystal. It changes its looks at every generation and keeps the symmetry, if the pavement is large enough.',
+  // machine/archipelago.mjs
+  'Isolotti abitati e vuoti': 'Islets that are inhabited and islets that are empty',
+  'isolotti abitati: {0} su {1}': 'inhabited islets: {0} out of {1}',
+  'quota abitata': 'share inhabited',
+  abitato: 'inhabited',
+  vuoto: 'empty',
+  perduto: 'lost',
+  'Nessun arcipelago è ancora stato formato.': 'No archipelago has been made yet.',
   // machine/curve.mjs
   '{0} al variare di {1}': '{0} as {1} changes',
   'Ogni punto è la media di {0} campioni. La linea verticale indica il valore scelto con il cursore.':
@@ -3375,6 +3554,13 @@ export default {
   'Calcolo in corso.': 'Computing.',
   // machine/film.mjs
   giorno: 'day',
+  // machine/flocks.mjs
+  animali: 'animals',
+  'Animali di ciascun branco nel tempo': 'Animals of each flock over time',
+  'branchi rimasti: {0}': 'flocks left: {0}',
+  'presente dopo cento anni': 'present after a hundred years',
+  scomparso: 'vanished',
+  'Nessun branco è ancora stato formato.': 'No flock has been made yet.',
   // machine/garden.mjs
   'posti occupati, uno per generazione': 'occupied places, one for each generation',
   'Nessun posto è ancora stato occupato.': 'No place has been occupied yet.',
@@ -3391,6 +3577,8 @@ export default {
   Unità: 'Units',
   Pianeti: 'Planets',
   Reticolo: 'Board',
+  Branchi: 'Flocks',
+  Isolotti: 'Islets',
   Tempo: 'Time',
   Fasi: 'Phases',
   Anello: 'Loop',
@@ -3506,6 +3694,10 @@ export default {
     '{0} is the course of a board of {1} places for {2} generations: at the end the occupied ones are {3}.',
   ' Dalla generazione {0} la figura si ripete ogni {1}.':
     ' From generation {0} the pattern repeats every {1}.',
+  '{0} è la storia di {1} branchi per cento anni: ne sono scomparsi {2}.':
+    '{0} is the history of {1} flocks for a hundred years: {2} of them have vanished.',
+  '{0} è un arcipelago seguito per {1} anni: gli isolotti sono {2}, quelli perduti {3}, e alla fine ne sono abitati {4}.':
+    '{0} is an archipelago followed for {1} years: it has {2} islets, {3} of them lost, and at the end {4} are inhabited.',
   '{0} vale {1}.': '{0} is {1}.',
   'Il programma è letto e nessuna istruzione è ancora stata eseguita.':
     'The program has been read and no instruction has been carried out yet.',
@@ -3524,7 +3716,6 @@ export default {
   'Temperatura di ciascun pianeta nel tempo': 'Temperature of each planet in time',
   'ancora abitabili: {0}': 'still habitable: {0}',
   'abitabile fino alla fine': 'habitable to the end',
-  perduto: 'lost',
   'Nessun pianeta è ancora stato formato.': 'No planet has been formed yet.',
   'periodi di venticinque milioni di anni': 'periods of twenty-five million years',
   // planet/globe.mjs
@@ -3548,7 +3739,6 @@ export default {
   'Microbi che consumano le rocce': 'Microbes that wear the rocks away',
   'Margherite chiare e scure': 'Pale and dark daisies',
   microbi: 'microbes',
-  nessuno: 'none',
   '{0} miliardi di anni · {1} gradi': '{0} billion years · {1} degrees',
   'Pianeti già pronti': 'Planets already prepared',
   'Comincia la storia': 'Begin the story',
@@ -3631,7 +3821,12 @@ export default {
   'L’elenco delle funzioni è nella guida.': 'The list of the functions is in the guide.',
   'Qui è attesa una stringa fra virgolette.': 'A string between quotation marks is expected here.',
   'La funzione {0} si usa così: {1}': 'The function {0} is used like this: {1}',
+  'Il primo valore è il nome di uno stato.': 'The first value is the name of a state.',
+  'Il ritardo non può cambiare nel tempo.': 'The delay cannot change over time.',
+  'Il ritardo non può essere negativo.': 'The delay cannot be negative.',
   // system/functions.mjs
+  'il valore che lo stato x aveva d unità di tempo prima; per il tempo che precede l’inizio, quello iniziale':
+    'the value that the state x had d units of time earlier; for the time before the beginning, the initial one',
   esponenziale: 'exponential',
   'logaritmo naturale': 'natural logarithm',
   'radice quadrata': 'square root',
@@ -3740,6 +3935,25 @@ export default {
     'share of the arrivals of cards of X that were discovered, in the second half of the service',
   'quota delle schede di X arrivate che sono state scoperte almeno una volta, in tutto il servizio':
     'share of the cards of X that arrived and were discovered at least once, in the whole service',
+  // system/population-functions.mjs
+  'la storia di n branchi separati per cento anni: ciascuno comincia con a animali, cresce al ritmo r finché c’è posto per K, e riceve annate buone e cattive di grandezza s; i nati si contano uno per uno':
+    'the history of n separate flocks for a hundred years: each one begins with a animals, grows at the rate r as long as there is room for K, and meets good and bad years of size s; the births are counted one by one',
+  'Il numero di branchi': 'The number of flocks',
+  'Il numero di animali all’inizio': 'The number of animals at the beginning',
+  'Il ritmo della crescita': 'The rate of growth',
+  'Il posto per gli animali': 'The room for the animals',
+  'La grandezza delle annate': 'The size of the good and bad years',
+  'quota dei branchi scomparsi entro cento anni': 'share of the flocks that vanish within a hundred years',
+  'numero medio di animali nei branchi rimasti dopo cento anni; 0 se non ne è rimasto nessuno':
+    'mean number of animals in the flocks that are left after a hundred years; 0 if none is left',
+  'duecento anni di un arcipelago di n isolotti: quelli vuoti vengono raggiunti al ritmo c, moltiplicato per la quota di isolotti abitati, e quelli abitati si svuotano al ritmo e; una quota w non può essere abitata':
+    'two hundred years of an archipelago of n islets: the empty ones are reached at the rate c, multiplied by the share of islets that are inhabited, and the inhabited ones are emptied at the rate e; a share w cannot be inhabited',
+  'Il numero di isolotti': 'The number of islets',
+  'Il ritmo degli arrivi': 'The rate of the arrivals',
+  'Il ritmo delle scomparse': 'The rate of the disappearances',
+  'La quota di isolotti perduti': 'The share of the islets that are lost',
+  'quota degli isolotti abitati, in media negli ultimi cinquant’anni':
+    'share of the islets that are inhabited, on average over the last fifty years',
   // system/race-functions.mjs
   's specie con N caratteri ciascuna, dove l’effetto di un carattere dipende da altri K della stessa specie':
     's species with N traits each, where the effect of a trait depends on K others of the same species',

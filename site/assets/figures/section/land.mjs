@@ -35,10 +35,25 @@ function sea(scene) {
   for (const [from, to, y] of [
     [0, 78, SEA],
     [8, 70, SEA + 12],
-    [648, 700, SEA],
-    [652, 694, SEA + 12],
+    [648, 716, SEA + 4],
+    [652, 708, SEA + 15],
   ])
     scene.wire(wave(from, to, y), 'axis');
+  // The Nereids, the nearest of the islets.
+  for (const [x, half, high] of [
+    [664, 8, 7],
+    [682, 10, 11],
+    [699, 6, 5],
+  ])
+    scene.tile(
+      [
+        [x - half, SEA + 3],
+        [x - half * 0.5, SEA + 3 - high],
+        [x + half * 0.4, SEA + 3 - high * 0.9],
+        [x + half, SEA + 3],
+      ],
+      'rock',
+    );
   // The mail boat.
   scene.tile(
     [

@@ -21,9 +21,9 @@ La colonna «Dove serve» indica i capitoli ai quali l’argomento è utile, per
 | 3 | 69-120 | Flusso di popolazioni sui paesaggi, soglia d’errore, ricombinazione | 3, 9, 10 | B |
 | 4 | 121-172 | Maturazione della risposta immunitaria, spazio delle forme, repertorio anticorpale | 5, 7 | A |
 | 5 | 173-235 | Attrattori, reti booleane, Ashby, margine del caos | 2, 3 | A |
-| 6 | 237-281 | Coevoluzione, Regina Rossa, valanghe di estinzioni, Tierra | 9, 15 | A |
+| 6 | 237-281 | Coevoluzione, Regina Rossa, valanghe di estinzioni, Tierra | 9, 18 | A |
 | 7 | 287-341 | Origine della vita, insiemi autocatalitici | 3, 10 | B |
-| 8 | 343-356 | Metabolismo connesso come percolazione | 13 | C |
+| 8 | 343-356 | Metabolismo connesso come percolazione | 16 | C |
 | 9 | 357-367 | Ipercicli e codice | 10 | B |
 | 10 | 369-404 | Stringhe che agiscono su stringhe, grammatiche casuali, decidibilità | 6, 9 | B |
 | 11 | 411-440 | Architettura delle reti geniche | 3 | C |
@@ -37,7 +37,7 @@ La colonna «Dove serve» indica i capitoli ai quali l’argomento è utile, per
 |---|---|---|
 | 209-211 | L’omeostato di Ashby è letto come cammino adattativo nello spazio dei parametri; i «muri di costanza» di Ashby anticipano le componenti congelate | Cerniera fra i capitoli 2 e 3 |
 | 193, tab. 5.1 | Stabilità omeostatica alta per K = 2, bassa per connettività elevate | Capitolo 3 |
-| 298 | L’omeostasi come proprietà attesa dei sistemi in cui ogni variabile dipende da poche altre | Tesi del capitolo 3, ripresa nel 15 |
+| 298 | L’omeostasi come proprietà attesa dei sistemi in cui ogni variabile dipende da poche altre | Tesi del capitolo 3, ripresa nel 18 |
 | 123-142 | Selezione clonale e ipermutazione descritte con il modello NK; limiti dichiarati alle pp. 141-142 | Capitolo 7 |
 | 146 | Spazio delle forme di Perelson e Oster: quanti anticorpi occorrono per coprirlo | Capitoli 5 e 7; coincide con il par. 5.5 di *Bio-Inspired AI* |
 | 171-172 | Repertorio umano dell’ordine di 10^8 anticorpi | Capitolo 5 |
@@ -46,7 +46,7 @@ La colonna «Dove serve» indica i capitoli ai quali l’argomento è utile, per
 | 464-465 | Necessità di una teoria statistica delle reti immunitarie | Capitolo 7 |
 | 242 | Regina Rossa e strategie evolutivamente stabili | Capitolo 9 |
 | 255-262 | Ecosistemi che coevolvono verso il margine del caos | Capitolo 9 |
-| 274-276 | Tierra di Tom Ray: programmi autoreplicanti che competono, cooperano e si sottraggono risorse nella memoria di un calcolatore | Cerniera fra biologia e informatica, capitolo 15 |
+| 274-276 | Tierra di Tom Ray: programmi autoreplicanti che competono, cooperano e si sottraggono risorse nella memoria di un calcolatore | Cerniera fra biologia e informatica, capitolo 18 |
 | 374, 382 | Problemi indecidibili nelle grammatiche; potenza di una macchina di Turing universale | Capitolo 6, accanto a Cohen |
 
 ## 4. Il filo immunitario e informatico
@@ -98,9 +98,9 @@ Condizione messa alla prova (p. 279): la coevoluzione riesce quando l’accoppia
 | Spazio delle forme (cap. 4) | 5 | `forme` |
 | Paesaggi accoppiati, NKC | 9 | `terreno`, `legami`, `corse`, `altezza`, `arresto` |
 | Ipercicli e soglia d’errore (capp. 3 e 9) | 10 | `iperciclo`, `spirali` |
-| L’ordine come materia della selezione | 15 | nel testo |
+| L’ordine come materia della selezione | 18 | nel testo |
 
-Tierra è raccontata nel capitolo 15 senza essere simulata. Le valanghe di estinzioni sono rimaste fuori da Ars Cybernetica. Le figure sono calcolate dai modelli, e nessuna illustrazione del volume è stata riprodotta.
+Tierra è raccontata nel capitolo 18 senza essere simulata. Le valanghe di estinzioni sono rimaste fuori da Ars Cybernetica. Le figure sono calcolate dai modelli, e nessuna illustrazione del volume è stata riprodotta.
 
 ## 7. Risultati successivi da affiancare al testo
 

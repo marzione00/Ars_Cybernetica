@@ -30,13 +30,13 @@ export const PLACES = {
 };
 export const CHARGES = {
   block: {
-    title: it`Restare`,
+    title: it`La permanenza`,
     text: it`Con non più di quattro sassi ottenere una figura che non cambi più.`,
     hint: it`Ogni sasso deve averne accanto due o tre, e nessun posto vuoto esattamente tre. Tre sassi ad angolo preparano il quarto.`,
     done: it`È il blocco. Sugli esagoni una figura immobile non esiste, e il capitolo 4 dimostra perché.`,
   },
   pair: {
-    title: it`Battere`,
+    title: it`La pulsazione`,
     text: it`Con non più di tre sassi ottenere una figura che ritorni ogni due generazioni.`,
     hint: it`Un posto vuoto si riempie quando ne tocca esattamente due.`,
     done: it`È la coppia, la figura che resta più spesso dopo un inizio a caso.`,
@@ -50,7 +50,7 @@ export const CHARGES = {
   lights: {
     title: it`I quattro semafori`,
     text: it`Con non più di sei sassi ottenere quattro lampeggiatori, e niente altro.`,
-    hint: it`Tre sassi in fila e uno sopra quello di mezzo bastano. Cinque in fila fanno più in fretta.`,
+    hint: it`Tre sassi in fila e uno sopra quello di mezzo bastano. Cinque in fila impiegano meno tempo.`,
     done: it`I quattro lampeggiatori disposti a croce nascono spesso da sé, e i giocatori inglesi li chiamano semafori.`,
   },
   ring: {
@@ -126,7 +126,7 @@ export const CHARGES = {
     done: it`Da cinque sassi a cento in poco più di quaranta generazioni. Nessuno ha disegnato il prato, che segue dalla regola e dalla posizione dei primi cinque.`,
   },
   fade: {
-    title: it`Sparire con calma`,
+    title: it`Una lenta dissoluzione`,
     text: it`Con non più di sette sassi, lasciare il selciato vuoto, e non prima di trenta generazioni.`,
     hint: it`Quattro sassi in colonna, uno a sinistra di quello in cima, uno a destra di quello in fondo.`,
     done: it`La più celebre di queste figure ha sette sassi e si chiama «diehard». Su un reticolo senza confini scompare dopo 130 generazioni.`,
@@ -162,13 +162,13 @@ export const CHARGES = {
     done: it`È l’aliante del selciato. Ogni cinque generazioni si ritrova uguale, un posto più in là.`,
   },
   aim: {
-    title: it`Mirare`,
+    title: it`La mira`,
     text: it`Un posto è acceso. Si posi l’aliante ad almeno sedici passi, nella zona chiara, in modo che vi arrivi.`,
     hint: it`L’aliante avanza lungo una delle sei direzioni del selciato, e il comando «Gira» le percorre tutte.`,
     done: it`L’aliante ha portato un segnale da un luogo a un altro. È quanto serve per comunicare.`,
   },
   far: {
-    title: it`Arrivare lontano`,
+    title: it`La lunga distanza`,
     text: it`Con non più di sei sassi, posati entro due passi dal centro, raggiungere il quadrato acceso.`,
     hint: it`Un aliante vi arriva occupando poco spazio. Per fare presto si provi una fila di cinque, con un sesto sasso due righe sotto il primo.`,
     done: it`Le misure premiano soluzioni diverse. Chi cammina occupa poco spazio, e chi si espande arriva prima.`,
@@ -210,13 +210,13 @@ export const CHARGES = {
     done: it`Ne bastano otto, che la compongono in una generazione.`,
   },
   vanish: {
-    title: it`Sparire`,
+    title: it`La dissoluzione`,
     text: it`Un aliante è in cammino. Se ne posi un secondo che lo incontri, e che non lasci nulla.`,
     hint: it`Si provi a mandarglielo incontro dalla direzione opposta, spostato di poco.`,
     done: it`I due segnali si sono cancellati. La maggior parte degli urti lascia invece qualche resto.`,
   },
   'one-pair': {
-    title: it`Costruire con un urto`,
+    title: it`Costruzione per urto`,
     text: it`Dall’incontro di due alianti deve restare una coppia, e niente altro.`,
     hint: it`I due devono venirsi incontro sulla stessa linea, e la loro distanza deve essere dispari.`,
     done: it`Un urto può depositare una figura dove si vuole. Una macchina che costruisce comincia da qui.`,

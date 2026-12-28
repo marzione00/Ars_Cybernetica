@@ -8,18 +8,19 @@ Themis ha novecento abitanti e appartiene a un arcipelago. Prende il nome dalla 
 
 | Luogo | Che cosa vi accade | Capitoli |
 |---|---|---|
-| **La macchina** | Una macchina a vapore, scaldata dalle fumarole del Tifone, solleva l’acqua fino alle serre. Gira sedici volte al minuto. Il vento secco la rallenta, perché le terrazze chiedono più acqua. | 1, 15 |
-| **Hedera**, la prima serra | Le vasche che si versano acqua a vicenda, con i tubi rifatti la notte prima dello sbarco di Ilex; la scheda quarantadue, che ne regola lo sfiato; le piante verde scuro, che non resistono al caldo | 1, 2, 10, 11, 12 |
+| **La macchina** | Una macchina a vapore, scaldata dalle fumarole del Tifone, solleva l’acqua fino alle serre. Gira sedici volte al minuto. Il vento secco la rallenta, perché le terrazze chiedono più acqua. | 1, 18 |
+| **Hedera**, la prima serra | Le vasche che si versano acqua a vicenda, con i tubi rifatti la notte prima dello sbarco di Ilex; la scheda quarantadue, che ne regola lo sfiato; le piante verde scuro, che non resistono al caldo | 1, 2, 10, 14, 15 |
 | **I sentieri** | Cento lampade, globi di acqua marina con alghe luminose: ognuna è affidata a un apprendista che ne guarda altre due | 2, 3 |
-| **Bryum**, la terza serra | La pompa che riceve la scheda dannosa; poi le pietre, i muschi e la stufa | 4, 5, 12–14 |
+| **Bryum**, la terza serra | La pompa che riceve la scheda dannosa; poi le pietre, i muschi e la stufa | 4, 5, 15–17 |
 | **Il selciato** | Colonne di basalto a sei lati, sulla riva orientale sotto il Tifone; gli apprendisti vi posano e tolgono sassi bianchi a ogni ritorno dell’onda | 4 |
 | **Thymus**, in italiano il Timo | L’ufficio di sanità, dove i rilevatori vengono messi alla prova contro le schede dell’isola; dal capitolo 7 è diviso in quattro, uno per terrazza e uno nella sala della macchina, con cento posti ciascuno e la soglia di otto posizioni | 5–10 |
 | **Il micelio** | La rete degli scambi di schede fra quattrocento macchine, cresciuta senza un disegno | 6 |
 | **Le tre terrazze** | Inferiore, media, superiore; le unisce la teleferica della posta | 5–8 |
 | **Le cucine comuni** | Ventiquattro macchine fermate da un falso allarme | 7, 8 |
 | **Lo stagno** | Gli animali di una sola cellula che portano nel corpo centinaia di alghe vive | 10 |
-| **Bellis**, la seconda serra | Otto vasche; le margherite bianche e scure | 2, 11, 12 |
-| **Il porto** | Le schede arrivano con il battello postale; nell’ultimo capitolo vi entra la nave dell’ispettore | 5–9, 15 |
+| **Bellis**, la seconda serra | Otto vasche; le margherite bianche e scure | 2, 14, 15 |
+| **Il porto** | Le schede arrivano con il battello postale; nell’ultimo capitolo vi entra la nave dell’ispettore | 5–9, 18 |
+| **Le Nereidi** | Cinquanta isolotti intorno a Themis. Su **Galatea**, la maggiore, dieci capre lasciate trent’anni prima sono diventate quattrocento; su **Dione**, uguale per l’erba, il conto sale e scende, e vi furono portati due cani. Sulla quarta e sulla quinta nidificano le berte, su due terzi degli isolotti vivono le farfalle | 11 |
 
 ## Le persone
 
@@ -39,8 +40,8 @@ In ogni capitolo la prima volta si dice anche il compito («la dottoressa Silene
 
 ## Il calendario
 
-Il primo capitolo comincia la sera in cui Ilex sbarca, e il secondo cinque giorni dopo. Alla fine del terzo Ilex segue gli apprendisti sul selciato, e alla fine del quarto la pompa di Bryum comincia a versare acqua nelle ore sbagliate. Le schede e le epidemie occupano le stagioni seguenti. Nel finale del capitolo 9 il Tifone riprende a fumare; alla fine del 10 emette la prima cenere, i battelli smettono di arrivare e le tre serre vengono sigillate per quaranta giorni. Era già accaduto undici volte. Il vento porta il fumo al largo e il sole è fortissimo; il ventottesimo giorno il vento gira e la cenere copre il cielo; il trentottesimo il cielo si apre; il quarantesimo si riaprono le porte. Due giorni dopo arriva la nave dell’ispettore.
+Il primo capitolo comincia la sera in cui Ilex sbarca, e il secondo cinque giorni dopo. Alla fine del terzo Ilex segue gli apprendisti sul selciato, e alla fine del quarto la pompa di Bryum comincia a versare acqua nelle ore sbagliate. Le schede e le epidemie occupano le stagioni seguenti. Nel finale del capitolo 9 il Tifone riprende a fumare; alla fine del 10 emette la prima cenere e i battelli smettono di arrivare. I capitoli 11, 12 e 13 occupano i dieci giorni che precedono la chiusura: vi si decide che cosa si può prendere dalle Nereidi, e quali specie, e quante, chiudere nelle serre. Alla fine del 13 le tre serre vengono sigillate per quaranta giorni. Era già accaduto undici volte. Il vento porta il fumo al largo e il sole è fortissimo; il ventottesimo giorno il vento gira e la cenere copre il cielo; il trentottesimo il cielo si apre; il quarantesimo si riaprono le porte. Due giorni dopo arriva la nave dell’ispettore.
 
 ## Dall’isola alla Terra
 
-Prima della conclusione ogni capitolo porta sul pianeta il risultato appena ricavato, in una sezione con lo stesso nome e con la stessa figura, uno spaccato dell’isola nel quale si accende un anello per volta. La domanda su Gaia accompagna così il lettore dall’inizio; le prove si discutono dal capitolo 11 in poi.
+Prima della conclusione ogni capitolo porta sul pianeta il risultato appena ricavato, in una sezione con lo stesso nome e con la stessa figura, uno spaccato dell’isola nel quale si accende un anello per volta. La domanda su Gaia accompagna così il lettore dall’inizio; le prove si discutono dal capitolo 14 in poi.

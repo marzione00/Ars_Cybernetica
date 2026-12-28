@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-SUn7aEID3pXiwPW5FXB7NIcNn/4nw4fslO+th8zdfHc='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-5YzNUio+UYvfkDcc+G+AeFANXvkMoZqobYEs1JK6Xvg='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="author" content="Marzio De Corato">
@@ -47,7 +47,7 @@
   "./assets/system/forms.mjs": "sha384-ZmhdCjBUxIdRaP6OuDdW0UNwVzlTEeM1Ra7g4eC62T0HW05+R5572qSl8fS4cQL0",
   "./assets/system/life.mjs": "sha384-VVEwCZNJ2dlvaZ3nHHnsAjig83M2OzE5NVG/C+sJad+JCfWP0ISx5WMeSqUvqvgB",
   "./assets/system/random.mjs": "sha384-YUrNUgVTTv1ZvGsFFX5LwoV9oWAwPVb1t/iL2MiH5OE0fqM6VhqgK1FMD76nvKKm",
-  "./assets/system/values.mjs": "sha384-U6IBM+5WsZAvVVAS5N366bBvh4NjoAl+ClRk7X0mPKV+iH2biUWg8QJyMbfNvzTT"
+  "./assets/system/values.mjs": "sha384-5/zvoHw/vGyxkN56HohILIm1+zY7dvNHClcTxlyscImvuNz7wllzN7xdUnbO/X9d"
  }
 }</script>
   <script type="module" src="assets/life/atlas.mjs" integrity="sha384-nRJryry2PkojQFigxZ6rovzX8AbE24FkS2PPrsjlDujwHVZ+b0Sx2f0rjl6ojhyG"></script>
@@ -79,17 +79,21 @@
             <li><a href="./autoimmunita/"><span>8</span> La difesa che ferisce</a></li>
             <li><a href="./coevoluzione/"><span>9</span> Correre per restare fermi</a></li>
           </ul>
-          <p>Gaia</p>
+          <p>Ecologia</p>
           <ul>
             <li><a href="./simbiosi/"><span>10</span> La vita in comune</a></li>
-            <li><a href="./gaia/"><span>11</span> Le definizioni di Gaia</a></li>
-            <li><a href="./daisyworld/"><span>12</span> Il mondo delle margherite</a></li>
-            <li><a href="./cicli/"><span>13</span> I cicli della Terra</a></li>
-            <li><a href="./instabilita/"><span>14</span> Le soglie del clima</a></li>
+            <li><a href="./popolazioni/"><span>11</span> I limiti della crescita</a></li>
+          </ul>
+          <p>Gaia</p>
+          <ul>
+            <li><a href="./gaia/"><span>14</span> Le definizioni di Gaia</a></li>
+            <li><a href="./daisyworld/"><span>15</span> Il mondo delle margherite</a></li>
+            <li><a href="./cicli/"><span>16</span> I cicli della Terra</a></li>
+            <li><a href="./instabilita/"><span>17</span> Le soglie del clima</a></li>
           </ul>
           <p>Confronto</p>
           <ul>
-            <li><a href="./regolatori/"><span>15</span> Regolatori a confronto</a></li>
+            <li><a href="./regolatori/"><span>18</span> Regolatori a confronto</a></li>
           </ul>
         </div>
       </details>
@@ -103,7 +107,7 @@
             <li class="room"><a href="./museo-dei-periodi.html">Museo dei periodi</a></li>
             <li class="room"><a href="./duello.html">Il duello</a></li>
             <li><a href="./lampade.html">Le lampade di Kauffman</a></li>
-            <li><a href="./pianeta.html">Costruisci un pianeta</a></li>
+            <li><a href="./pianeta.html">Laboratorio planetario</a></li>
             <li><a href="./gioco.html">Coabitanti</a></li>
           </ul>
         </div>
@@ -118,7 +122,7 @@
     <h1>Atlante delle regole</h1>
     <p class="lead">Ogni esagono della mappa è una regola. Da sinistra a destra cambia il numero di vicini accanto ai quali un sasso resta, dall’alto in basso quello accanto al quale nasce. Il colore dice che cosa ne segue. Si tocchi una regola per vederla all’opera, e la si porti sull’isola.</p>
     <div id="atlas"><p>La parte animata richiede JavaScript.</p></div>
-    <h2>Come è stata calcolata</h2>
+    <h2>Metodo di calcolo</h2>
     <p>Le regole nelle quali nulla nasce dal nulla sono 8.192. Ciascuna è partita dagli stessi tre reticoli di 64 posti per 64, riempiti a caso per quattro decimi e richiusi su sé stessi, ed è stata seguita finché uno stato non è ritornato, oppure per seimila generazioni. La mappa riporta il caso di mezzo fra i tre.</p>
     <p>Le regole che si fermano presto e quelle che non trovano mai riposo occupano regioni compatte. Quelle che impiegano molto tempo a calmarsi stanno fra le une e le altre, e sono poche. La regola del <a href="./vita/">capitolo 4</a>, che nasce accanto a due e resta accanto a tre o cinque, si trova vicino a quel confine. Che l’interesse stia fra l’ordine e il disordine è un’osservazione che il <a href="./ordine/">capitolo 3</a> ritrova nelle lampade di Kauffman, dove il confine si può calcolare.</p>
   </main>

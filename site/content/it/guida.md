@@ -12,6 +12,8 @@ La pagina ha tre parti: gli esempi con gli esercizi e questa guida, il programma
 - **Lampade**: una riga per ogni rintocco e una colonna per ogni lampada di una rete casuale, con le lampade che risultano diverse se una viene invertita.
 - **Reticolo**: i posti occupati nel gioco della vita, su quadrati o su esagoni, e sotto la loro quota generazione per generazione. La linea tratteggiata segna il momento in cui una parte dei posti viene invertita.
 - **Pianeti**: la temperatura di ciascun pianeta con retroazioni casuali, finché è perduto oppure fino alla fine.
+- **Branchi**: gli animali di ciascun branco, anno dopo anno, finché è scomparso oppure per un secolo.
+- **Isolotti**: un arcipelago visto dall’alto, con gli isolotti abitati, vuoti e perduti, e sotto la quota abitata.
 - **Tempo**: l’andamento degli stati.
 - **Fasi**: la velocità in funzione del valore, quando lo stato è uno solo, con gli equilibri stabili e instabili. Con due stati la traiettoria e il campo delle direzioni.
 - **Anello**: il diagramma causale ricavato dalle equazioni, con il segno di ogni legame e degli anelli che si chiudono.

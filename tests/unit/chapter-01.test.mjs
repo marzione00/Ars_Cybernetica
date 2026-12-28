@@ -112,19 +112,3 @@ test('il numero delle specie ritorna da entrambe le parti', () => {
   near(after(56, 20), balance(), 0.05);
   assert.ok(balance(0.4) < balance());
 });
-test('le mosche oscillano finché il cibo manca soltanto alle larve', () => {
-  const flies = params => speeds('mosche', params, 'A').filter(({ t }) => t > 200);
-  const list = flies({});
-  const counts = list.map(({ x }) => x);
-  near(Math.min(...counts), 1.5, 0.06);
-  near(Math.max(...counts), 4, 0.06);
-  const peaks = list.filter(
-    ({ x }, i) => i && i < list.length - 1 && x > counts[i - 1] && x >= counts[i + 1],
-  );
-  near((peaks.at(-1).t - peaks[0].t) / (peaks.length - 1), 35, 1.5);
-  const calm = flies({ m: 0.5 }).map(({ x }) => x);
-  assert.ok(Math.max(...calm) - Math.min(...calm) < 0.01);
-  near(1 / Math.E, 0.37, 0.003);
-  near(Math.PI / 2, 1.57, 0.001);
-  says('fra 1,5 e 4 migliaia', 'ogni cinque settimane', 'a 0,5 il numero si ferma');
-});

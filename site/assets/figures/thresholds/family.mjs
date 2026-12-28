@@ -54,7 +54,7 @@ export function figure() {
   );
   const steps = [
     it`Nel capitolo 8 le schede dannose, una volta diffuse, richiedevano per essere eliminate un impegno molto maggiore di quello che le avrebbe tenute lontane.`,
-    it`Nel capitolo 12 i fiori resistevano a una stella più forte di quella sotto la quale sarebbero potuti rinascere.`,
+    it`Nel capitolo 15 i fiori resistevano a una stella più forte di quella sotto la quale sarebbero potuti rinascere.`,
     it`La Terra si comporta allo stesso modo. In tutti e tre i casi un anello che aggrava è compreso fra due che correggono, e la storia decide fra due stati possibili.`,
   ];
   const show = (k, t) =>

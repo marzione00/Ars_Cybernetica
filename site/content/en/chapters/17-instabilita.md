@@ -20,7 +20,7 @@ Budyko’s calculation can be reduced to a single line. The temperature increase
 The heat absorbed and the heat emitted, according to the average temperature. Where the curves meet the temperature does not change.
 ```
 
-```banco nome=bilancio titolo="The Earth in one line" vista=phase
+```banco nome=bilancio titolo="The Earth in one equation" vista=phase
 // The balance of heat of a planet that is covered with ice when it is cold.
 
 // The light of the Sun; one is that of today.
@@ -41,7 +41,7 @@ show "temperature after a century" T;
 
 With the present light there are three equilibria. At fifteen degrees lies the climate that we know, at forty below zero a frozen Earth. The third, at eight degrees below zero, is unstable, and the reader can make sure of this by starting from −7 and from −9. In both cases the temperature moves away from it, towards two different worlds. Grégoire Nicolis and Ilya Prigogine placed this equation beside the one that describes the immune response against a tumour, a few pages apart, and it was no accident. Chapter 8 used the other.
 
-```calcolo titolo="The coefficient that decides"
+```calcolo titolo="The decisive coefficient"
 Near an equilibrium a deviation $u$ of the temperature changes with a speed proportional to itself,
 
 $$C u' = \left( \frac{Q}{4} \, b - 4 \varepsilon \sigma T^3 \right) u$$
@@ -240,12 +240,12 @@ Three systems of a different nature. In each of them the way out does not coinci
 | The two states | Clean island, invaded island | Garden, desert | Temperate climate, frost |
 | The loop that aggravates | Every machine struck strikes others | Fewer flowers, less shade for the flowers | More ice, less heat |
 | The loop that restrains | The work of the crew | The competition between the colours | The heat emitted |
-| What shifts the threshold | The number of men in the crew | The light of the star | The light of the Sun, the gases of the air |
+| Cause of the shift of the threshold | The number of men in the crew | The light of the star | The light of the Sun, the gases of the air |
 | The way back | A much larger crew | A much weaker star | Millions of years of volcanoes |
 
 The three columns have in common a mathematical form and little else. The form makes it possible to transfer some predictions, for example that the way back will require more than the way out and that near the threshold the system will slow down. It does not make it possible to transfer the values, nor to conclude that the Earth is ill. An analogy of this kind suggests what to look for, and leaves the whole of the work of finding it to be done.
 
-To the question that runs through the third part the chapter adds an element. An Earth that has frozen at least twice was not protected by a regulator worthy of trust. It returned by a way that depends on the volcanoes, which have no relation to life, and which life passed through in some corner that had remained liquid. Whoever maintains that the Earth is homeostatic must give the word a meaning that comprises this as well. Finally one clarification is needed. The thresholds that are discussed today, those of the ice sheets of Greenland and of Antarctica, of the tropical forests and of the currents of the Atlantic, are different from that of Budyko, concern a warming and are much closer. They have the figure in common with it.
+To the question that runs through the fourth part the chapter adds an element. An Earth that has frozen at least twice was not protected by a regulator worthy of trust. It returned by a way that depends on the volcanoes, which have no relation to life, and which life passed through in some corner that had remained liquid. Whoever maintains that the Earth is homeostatic must give the word a meaning that comprises this as well. Finally one clarification is needed. The thresholds that are discussed today, those of the ice sheets of Greenland and of Antarctica, of the tropical forests and of the currents of the Atlantic, are different from that of Budyko, concern a warming and are much closer. They have the figure in common with it.
 
 ## A sea floor of urchins {#ricci}
 
@@ -274,19 +274,19 @@ show "seaweed" V;
 
 With two units of urchins a thick meadow is preserved, and stops at 7.3. A sparse one, starting from 1.5, is eaten down to 0.7. The number of urchins is the same, and it is the past that decides. In 2015 Scott Ling and many colleagues gathered the measurements of thirteen sea floors in eleven regions of the world. The urchins needed to destroy a submerged wood turned out to be about ten times as many as those below which the wood returns.
 
-Another marine population teaches caution. Fishing had reduced the cod of Newfoundland to a small part of what they had once been, and in 1992 it was closed. The fish did not return, and a textbook of 2011 still cites them as a population that has not recovered. In 2024 the fishery was reopened, and in 2026 the Canadian experts judged the population to be in good condition again. Thirty-two years of waiting can be explained by a different valley, out of which something in the end pushed the sphere, and also by a very slow return in the same valley. To those who were watching, for thirty years, the two cases looked the same.
+Another marine population teaches caution. The fishery of the Newfoundland cod, described in chapter 11, was closed in 1992 when a small part of them was left. The fish did not return, and a textbook of 2011 still cites them as a population that has not recovered. In 2024 the fishery was reopened, and in 2026 the Canadian experts judged the population to be in good condition again. Thirty-two years of waiting can be explained by a different valley, out of which something in the end pushed the sphere, and also by a very slow return in the same valley. To those who were watching, for thirty years, the two cases looked the same.
 
 ## From the island to the Earth {#terra}
 
 The ash of Typhon stayed in the sky for ten days, and the frost of the panes did the rest. On the Earth too volcanoes darken the Sun, and they do so above all with the droplets that form from their sulphur. Those of Pinatubo, in 1991, cooled the planet by about half a degree for a couple of years, and the valley was deep enough to bring it back.
 
-```figura nome=isola_14
-The fourteenth loop of the island, the ash, and what answers to it on the Earth.
+```figura nome=isola_17
+The seventeenth loop of the island, the ash, and what answers to it on the Earth.
 ```
 
 The same volcano that cools in a year warms over millions of years, with the gas that the rocks covered by ice no longer consume. Bryum went through the whole story in forty days, and came out of it with a green patch as wide as a hand. From a similar patch, in some sea that had remained open, all animals and all plants descend. That the patch remained is a fact. That it had to remain is not written in any of the equations of this chapter.
 
-Whoever wishes to repeat the story for six billion years can do so in the laboratory *Build a planet*, which brings together the equations of the third part. With volcanoes and rocks, without any inhabitant, the planet remains habitable from beginning to end. When microbes that hasten the wearing of the stones are added it freezes many times, and the habitable time is reduced to less than half. When the volcanoes are doubled the same microbes leave almost no trace.
+Whoever wishes to repeat the story for six billion years can do so in the *Planetary laboratory*, which brings together the equations of the fourth part. With volcanoes and rocks, without any inhabitant, the planet remains habitable from beginning to end. When microbes that hasten the wearing of the stones are added it freezes many times, and the habitable time is reduced to less than half. When the volcanoes are doubled the same microbes leave almost no trace.
 
 ```laboratorio nome=planet
 Volcanoes, rocks, ice, microbes and daisies. The story of a planet chosen by the reader, from the birth of the star to the present day and beyond.

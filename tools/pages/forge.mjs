@@ -11,7 +11,7 @@ export function forgePage() {
   const panel = (name, first) =>
     `      <div id="panel-${name}" class="panel" role="tabpanel" aria-labelledby="tab-${name}" tabindex="0"${first ? '' : ' hidden'}></div>`;
   const option = one =>
-    `            <option value="${one.number}">${one.number} · ${escape(titleOf(one))}</option>`;
+    `            <option value="${one.path}">${one.number} · ${escape(titleOf(one))}</option>`;
   const choices = byPart((part, chapters) =>
     [
       `          <optgroup label="${escape(part.name)}">`,

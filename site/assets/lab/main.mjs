@@ -15,8 +15,9 @@ import { shelf } from './shelf.mjs';
 const PANELS = ['examples', 'exercises', 'guide'];
 const query = new URLSearchParams(location.search);
 const asked = (italian, english) => query.get(italian) ?? query.get(english);
-const numbered = number => CHAPTERS.find(one => one.number === Number(number));
-let chapter = numbered(asked('capitolo', 'chapter')) ?? CHAPTERS[0];
+/** A chapter by its path, which never changes, or by its number. */
+const chapterOf = name => CHAPTERS.find(one => one.path === name || String(one.number) === name);
+let chapter = chapterOf(asked('capitolo', 'chapter')) ?? CHAPTERS[0];
 
 const machine = new Machine({ line: line => editor.show(line) });
 const editor = new Editor($('editor-host'), { change: edited, run });
@@ -90,12 +91,12 @@ async function change(next) {
     chapter = next;
     verify = null;
     $('check').hidden = true;
-    const query = `?${it`capitolo`}=${chapter.number}`;
+    const query = `?${it`capitolo`}=${chapter.path}`;
     history.replaceState(null, '', location.pathname + query);
     sameChapter(query);
   } catch {
     say(it`Il testo non è disponibile.`);
-    choice.value = String(chapter.number);
+    choice.value = chapter.path;
   }
   choice.disabled = false;
   choice.focus();
@@ -110,8 +111,8 @@ async function start() {
     verify();
     area('study');
   };
-  $('chapter').value = String(chapter.number);
-  $('chapter').onchange = ({ target }) => change(numbered(target.value));
+  $('chapter').value = chapter.path;
+  $('chapter').onchange = ({ target }) => change(chapterOf(target.value));
   sameChapter(location.search);
   const [{ begin, first }] = await Promise.all([
     study(chapter),

@@ -186,6 +186,27 @@ Di Eigen e Schuster, di Maynard Smith e di Boerlijst e Hogeweg sono stati consul
 
 | Fonte | Che cosa se ne trae |
 |---|---|
+| von Foerster, Mora e Amiot, 1960, dal riassunto e dalle discussioni successive | la formula, la data, l’incertezza di cinque anni e mezzo; i valori sono ricalcolati in `crowd/model.mjs` |
+| [Nazioni Unite, *World Population Prospects 2024*](https://population.un.org/wpp/) | gli abitanti dal 1950, il ritmo del 1963 e quello attuale, il massimo previsto |
+| Pearl e Reed, 1920; [censimenti degli Stati Uniti](https://www.census.gov/programs-surveys/decennial-census/decade/2020.html) | i tre numeri della curva; i ventiquattro censimenti |
+| [Hutchinson, 1948](https://people.wku.edu/charles.smith/biogeog/HUTC1948.htm), testo per esteso; [elenco dei convegni Macy](https://asc-cybernetics.org/foundations/history/MacySummary.htm) | le cause circolari, i due modi di studiarle, il ritardo e la nota di Onsager, il mare come ammortizzatore; la presenza al convegno del marzo 1946 |
+| Arcese e Smith, 1988, dal riassunto | i passeri di Mandarte, le sedici coppie nutrite |
+| [Myers e Cadigan, 1994](https://nafo.int/Portals/0/PDFs/sc/1994/scr-94-052.pdf); [rapporto della biblioteca del parlamento canadese, 1992](https://publications.gc.ca/collections/Collection-R/LoPBdP/BP/bp313-e.htm) | i riproduttori nel 1962 e nel 1992; le quote dal 1984 al 1988 |
+| Klein, 1968; Miller, Barry e Calvert, 2005, dai riassunti | i quattro conteggi delle renne; l’inverno del 1963-64 |
+| [Allee e Schuett, 1927](https://doi.org/10.2307/1537055); Allee e Bowen, 1932, dal riassunto | la protezione del gruppo contro l’argento colloidale, per mezzo del muco |
+| [Greenberg, 2014](https://e360.yale.edu/features/fate_of_the_passenger_pigeon_looms_as_a_somber_warning); [Blockstein e Tordoff, 1985](https://sora.unm.edu/sites/default/files/journals/nab/v039n05/p00845-p00851.pdf) | i 136 milioni di colombi del 1871, le poche migliaia del 1890; la spiegazione fondata sulle nidiate distrutte |
+| [Wilcove, sul tetraone](https://www.allaboutbirds.org/news/?p=16078); [Vineyard Gazette, 2014](https://vineyardgazette.com/news/2014/07/17/once-flourishing-heath-hen-made-its-last-stand-island) | i conteggi dal 1908 al 1932 |
+| [Ojanen e altri, 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3810870); [Università di Helsinki](https://www.helsinki.fi/en/projects/ahvenanmaan-ketoverkoston-pitkaaikaisseuranta/glanville-fritillary) | i prati delle Åland, quanti sono occupati, quanti si svuotano e si riempiono in un anno |
+| [Lande, 1988](https://doi.org/10.1007/BF00776426), dal riassunto | la soglia di 0,21 ± 0,02 per la civetta |
+| Jacobson, 1988 | il crollo dell’ottobre 1986 e la correzione |
+| Cain, capitoli 9 e 10 | l’ordine degli argomenti; nessun numero e nessuna figura |
+
+Le Nereidi, le capre di Galatea e la colonia di berte sono invenzioni, e i loro numeri sono scelti da noi.
+
+## Fonti consultate per il capitolo 14
+
+| Fonte | Che cosa se ne trae |
+|---|---|
 | Tyrrell, *On Gaia*, capitoli 1, 3, 9 e 10 | le definizioni di Lovelock, i cinque gradini di Kirchner, i tre indizi e il giudizio, i tempi di permanenza, l’argomento di Berner e Caldeira, l’effetto dell’osservatore |
 | [Tyrrell, 2020](https://eprints.soton.ac.uk/445510/3/Chance_played_a_role_in_determining_.pdf) | centomila pianeti, 100 ripetizioni, intervallo fra −10 e 60 °C, 8.710 riusciti almeno una volta, uno solo sempre, la prova su mille pianeti ripetuti |
 | [Lenton e altri, 2018](https://eprints.soton.ac.uk/422309); [Doolittle, 2014](https://doi.org/10.1007/s10539-013-9384-0) | la selezione sequenziale e quella per sola durata, dai riassunti |
@@ -196,7 +217,7 @@ Di Eigen e Schuster, di Maynard Smith e di Boerlijst e Hogeweg sono stati consul
 
 La composizione delle arie, la quantità attuale di metano e la sua permanenza appartengono alla letteratura corrente. La battuta di Douglas Adams è riferita da Kirchner a memoria, secondo una nota di Tyrrell. Il modello della fucina è di Ars Cybernetica. Ne sono nostre anche la relazione fra il ripetersi del successo e la varianza delle probabilità, che è elementare, e la misura del termostato apparente.
 
-## Fonti consultate per il capitolo 12
+## Fonti consultate per il capitolo 15
 
 | Fonte | Che cosa se ne trae |
 |---|---|
@@ -207,7 +228,7 @@ La composizione delle arie, la quantità attuale di metano e la sua permanenza a
 
 I pochi semi che giungono sempre sono una nostra aggiunta, che evita la scomparsa definitiva di una varietà e fa le veci dell’area minima di Watson e Lovelock. I valori con il ventilatore, con l’effetto rovesciato e con i fiori grigi sono calcolati qui.
 
-## Fonti consultate per il capitolo 13
+## Fonti consultate per il capitolo 16
 
 | Fonte | Che cosa se ne trae |
 |---|---|
@@ -222,7 +243,7 @@ I pochi semi che giungono sempre sono una nostra aggiunta, che evita la scompars
 
 La luce del Sole nel passato segue la formula di Gough del 1981. Tre gradi per raddoppio è il valore centrale della letteratura corrente. Il calcolo dello scarto residuo, il confronto con un regolatore integrale, il termostato con due posizioni e il modello del plancton sono di Ars Cybernetica. I tempi della figura sugli anelli sono ordini di grandezza.
 
-## Fonti consultate per il capitolo 14
+## Fonti consultate per il capitolo 17
 
 | Fonte | Che cosa se ne trae |
 |---|---|
@@ -237,7 +258,7 @@ La luce del Sole nel passato segue la formula di Gough del 1981. Tre gradi per r
 
 Il passaggio del ghiaccio è descritto con una curva logistica, scelta qui. L’incontro fra il ghiaccio e le rocce riduce a due grandezze un meccanismo noto in letteratura; i suoi tempi sono indicativi. Nel banco sul ritmo il disordine è una somma di tre onde, perché nel linguaggio una quantità casuale non può dipendere dal tempo; la figura sull’accordo usa invece un disordine casuale.
 
-## Fonti consultate per il capitolo 15
+## Fonti consultate per il capitolo 18
 
 | Fonte | Che cosa se ne trae |
 |---|---|
@@ -251,7 +272,7 @@ Il passaggio del ghiaccio è descritto con una curva logistica, scelta qui. L’
 
 I tentativi della figura sui costi, il confronto fra le condizioni e il rischio dei pianeti secondo l’età sono calcoli originali del sito, ripetuti in piccolo dalle prove. I tre regolatori sottoposti allo stesso disturbo sono modelli scelti qui per mostrare tre specie di limite. La griglia dei dieci regolatori estende i criteri di Edelman a casi che egli non tratta.
 
-Le regole di «Coabitanti», l’equilibrio fra le specie e i risultati delle tremila partite sono originali del sito. Dai due giochi che lo hanno preceduto, [Dominant Species](https://www.gmtgames.com) di Chad Jensen (GMT Games, 2010) e [Ursuppe](https://en.wikipedia.org/wiki/Primordial_Soup_(board_game)) di Doris Matthäus e Frank Nestel (1997), provengono due idee generali, dichiarate nella pagina: le azioni che si prenotano prima di compierle, e gli scarti di una specie che nutrono le altre. Nomi, testi, disegni, numeri e regole di quei giochi non vi compaiono. Le nubi di Nubilia si spengono perché l’ipotesi che imitano non ha avuto conferma: si veda il capitolo 13.
+Le regole di «Coabitanti», l’equilibrio fra le specie e i risultati delle tremila partite sono originali del sito. Dai due giochi che lo hanno preceduto, [Dominant Species](https://www.gmtgames.com) di Chad Jensen (GMT Games, 2010) e [Ursuppe](https://en.wikipedia.org/wiki/Primordial_Soup_(board_game)) di Doris Matthäus e Frank Nestel (1997), provengono due idee generali, dichiarate nella pagina: le azioni che si prenotano prima di compierle, e gli scarti di una specie che nutrono le altre. Nomi, testi, disegni, numeri e regole di quei giochi non vi compaiono. Le nubi di Nubilia si spengono perché l’ipotesi che imitano non ha avuto conferma: si veda il capitolo 16.
 
 ## Fonti delle dieci età di «Coabitanti»
 
@@ -262,8 +283,8 @@ Ogni scenario si chiude con un breve paragrafo su ciò che accadde sulla Terra. 
 | Il Sole debole | [Kasting, 2004](https://www.as.wvu.edu/biology/bio463/Kasting%202004%20When%20methane%20made%20climate.pdf); [Haqq-Misra e altri, 2008](https://pure.psu.edu/en/publications/a-revised-hazy-methane-greenhouse-for-the-archean-earth/) | il metano dei microbi come riparo dal gelo, e l’incertezza sulla composizione dell’aria |
 | La Grande Ossidazione | Kopp e altri, 2005; Lyons, Reinhard e Planavsky, 2014 | si veda la tabella che segue |
 | La vita in comune | [Betts e altri, 2018](https://doi.org/10.1038/s41559-018-0644-x) | l’origine dei mitocondri fra 2.053 e 1.210 milioni di anni fa |
-| La Terra ghiacciata | le fonti del capitolo 14 | l’età delle rocce, i ghiacciai presso l’equatore, l’uscita proposta da Kirschvink |
-| Le prime foreste | le fonti del capitolo 13 | le radici e la diminuzione dell’anidride carbonica |
+| La Terra ghiacciata | le fonti del capitolo 17 | l’età delle rocce, i ghiacciai presso l’equatore, l’uscita proposta da Kirschvink |
+| Le prime foreste | le fonti del capitolo 16 | le radici e la diminuzione dell’anidride carbonica |
 | La grande moria | [Penn e altri, 2018](https://doi.org/10.1126/science.aat1327); [Università di Stanford](https://earth.stanford.edu/news/what-caused-earths-biggest-mass-extinction) | circa l’80% dell’ossigeno perduto dagli oceani, la stima del 96% delle specie marine |
 | La notte dell’asteroide | [Senel e altri, 2023](https://doi.org/10.1038/s41561-023-01290-4) | la fotosintesi sospesa per circa 620 giorni, tre quarti delle specie scomparse |
 | La Regina Rossa | [Suttle, 2007](https://doi.org/10.1038/nrmicro1750); le fonti del capitolo 9 | circa il 20% della massa dei microbi marini ucciso ogni giorno dai virus; l’idea che colpiscano i più numerosi è un modello ancora discusso |
@@ -279,7 +300,7 @@ Ogni scenario si chiude con un breve paragrafo su ciò che accadde sulla Terra. 
 | 7 | [Falkowski, Fenchel e Delong, 2008](https://doi.org/10.1126/science.1153213) | i geni delle macchine molecolari passano da un microbo all’altro |
 | 8 | [Kopp e altri, 2005](https://doi.org/10.1073/pnas.0504878102); Ward, 2009; Lovelock, 1991 | la perdita del metano e il ghiaccio in circa un milione di anni; l’ipotesi di Medea; la medicina planetaria |
 | 9 | Hazen e altri, 2008 | circa 4.300 minerali, due terzi dei quali legati alla vita |
-| 15 | [Lenton e Latour, 2018](https://doi.org/10.1126/science.aau0427) | Gaia 2.0 |
+| 18 | [Lenton e Latour, 2018](https://doi.org/10.1126/science.aau0427) | Gaia 2.0 |
 
 ## Risultati rifatti
 
@@ -298,7 +319,7 @@ Ogni scenario si chiude con un breve paragrafo su ciò che accadde sulla Terra. 
 | Kauffman, tabella 2.1: altezza delle cime, $N = 96$, $K = 0$, 2, 4, 8, 16 | 0,66, 0,71, 0,70, 0,68, 0,66 | 0,67, 0,71, 0,71, 0,69, 0,66 con $N = 24$ |
 | Tyrrell, 2020: pianeti riusciti una volta che riescono anche la seconda | 39% | 40%, con un modello più semplice |
 | Watson e Lovelock, temperature delle due varietà e intervallo di luce | 17,5 e 27,5 °C; da circa 0,7 a circa 1,6 | 17,5 e 27,5 °C; da 0,71 a 1,55 |
-| Schwartzman e Volk, raffreddamento dovuto alla vita per fattori di 10, 100, 1.000 | 15, 30, 45 gradi | 16, 32, 49 gradi, dalla formula del capitolo 13 |
+| Schwartzman e Volk, raffreddamento dovuto alla vita per fattori di 10, 100, 1.000 | 15, 30, 45 gradi | 16, 32, 49 gradi, dalla formula del capitolo 16 |
 | Nicolis e Prigogine, equazione 6.7: stati stazionari | tre, dei quali due stabili | tre, a −40, −8 e 15 °C |
 | Yang e altri, riduzione della luce che conduce al gelo | 10-10,5% | 10,9% |
 | Hoffman e altri, anidride carbonica necessaria per uscirne | circa 350 volte | circa 190 volte |

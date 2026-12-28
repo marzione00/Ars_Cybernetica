@@ -57,11 +57,11 @@ The speed of the engine after the arrival of the wind, with three governors. The
 
 Ilex observed that the logbook recorded sixteen turns, and not fifteen point four. Alnus replied that a second contrivance was needed to reach sixteen, and that before showing it to him it was better to understand why the first was not enough.
 
-## The deviation that remains {#scarto}
+## The residual deviation {#scarto}
 
 The reason lies in the way in which the governor receives its orders. The valve stays more open than usual only as long as the balls stay lower than usual, and the balls stay lower only as long as the engine is slower than it should be. If the speed returned to sixteen turns the balls would rise again, the added steam would fail and the engine would slow down once more. The deviation is what keeps the valve open. A contrivance of this type needs a part of the error in order to correct the rest.
 
-```calcolo titolo="How much remains"
+```calcolo titolo="The size of the residual deviation"
 Let $e = 16 - v$ be the deviation, $g$ the number of turns obtained from each part of steam and $K$ the strength of the governor. In steady conditions the steam is $s = 100 + K e$, and the speed is
 
 $$v = g \, s - h$$
@@ -77,7 +77,7 @@ With $g = 0.16$, $K = 25$ and $h = 3$ the denominator is 5, and the deviation is
 The deviation that remains after the arrival of a wind of three turns, according to the strength of the governor.
 ```
 
-```banco nome=forza titolo="Doubling the strength" vista=curve
+```banco nome=forza titolo="The effects of a doubled strength" vista=curve
 // The deviation that remains, calculated without following the engine in time.
 
 // The parts of steam added for each turn lost.
@@ -118,7 +118,7 @@ The last condition sets it apart from the balls. At sixteen turns the balls have
 Above, the deviation; below, the position of the second wheel. The wheel stops when the deviation is zero, and not before.
 ```
 
-```calcolo titolo="Why the deviation vanishes"
+```calcolo titolo="The cancelling of the deviation"
 Let $w$ be the steam added by the second wheel, and $q$ its speed. The equation of the wheel is
 
 $$w' = q \, (16 - v)$$
@@ -142,7 +142,7 @@ The cause is delay. When the second wheel opens the valve the engine does not ru
 The speed after the arrival of the wind, with a first wheel of strength 25 and three speeds of the second.
 ```
 
-```banco nome=seconda_ruota titolo="How quickly the second wheel can turn" vista=time
+```banco nome=seconda_ruota titolo="The speed of the second wheel" vista=time
 // The complete governor: the first wheel answers to the present deviation, the second adds up the past ones.
 
 // The strength of the first wheel.
@@ -195,7 +195,7 @@ $$7 \, (1 + 0.16 K) > 1.6 \, q$$
 With $K = 25$ the limit is $q = 35 / 1.6 \approx 21.9$, with $K = 0$ it is $7 / 1.6 \approx 4.4$.
 ```
 
-```avanzato titolo="Where the condition comes from"
+```avanzato titolo="Derivation of the condition"
 On the border between the oscillations that die away and those that grow a pair of solutions is imaginary, $\lambda = \pm i \omega$. By substituting in the equation $a \lambda^3 + b \lambda^2 + c \lambda + d = 0$ and separating the real part from the imaginary one finds
 
 $$-b \, \omega^2 + d = 0, \qquad -a \, \omega^3 + c \, \omega = 0$$
@@ -211,7 +211,7 @@ The two settings as the coordinates of a plane. The straight line is the limit c
 
 Maxwell listed four ways in which an engine can behave after a disturbance. The departure always grows, always decreases, oscillates with a growing amplitude, oscillates with a decreasing one. Only the second and the fourth suit a governor. The list contains an observation that will be of use in all the following chapters. A loop with the right sign can be unstable, if the delay is long and the correction is energetic. Knowing the sign of a feedback is not enough to know what it will do.
 
-## The valve fully open {#burrasca}
+## The saturation of the valve {#burrasca}
 
 On the fifth day a gale took five turns from the engine for a whole hour. Keeping sixteen would have taken more than a hundred and thirty parts of steam, and the boiler gave a hundred and twenty. The engine went on at a little more than fourteen turns, with the valve fully open. So far the logbook contained nothing strange. When the wind dropped the speed rose to nineteen, and for forty minutes it stayed above seventeen, while the inhabitants wondered what all that water was for.
 
@@ -221,7 +221,7 @@ The speed during the gale and afterwards, with a second wheel that always turns 
 
 The second wheel had done what it had been built for. The deviation had remained for an hour, and for an hour it had added it up. At the end it was asking for more than five hundred parts of steam beyond the ordinary, of which only twenty could be given. When the wind ceased it had to travel back the whole distance before the valve began to close. Alnus added a stop, which blocks the wheel when the valve is at the end of its run.
 
-```banco nome=burrasca titolo="A request that cannot be met" vista=time
+```banco nome=burrasca titolo="A request beyond the limit" vista=time
 // A gale asks for more steam than the boiler can give.
 
 // The steam that passes with the valve fully open.
@@ -322,7 +322,7 @@ show "level of equilibrium" q ^ (1 / n);
 
 With a broad flat gap a doubled river raises the level by 59%. If the gap widens upwards it raises it by 32%. A river ten times as rich takes the lake to 4.6 times the ordinary level in the first case, and to 2.5 in the second. The lake has the first wheel and lacks the second, and the deviation remains.
 
-```calcolo titolo="How well a lake resists"
+```calcolo titolo="The resistance of a lake"
 Let $h$ be the level and $Q$ the water that enters, in proportion to the ordinary values. The water leaves as $h^n$, and the equilibrium is at $h^* = Q^{1/n}$. A small change in the river is found again in the level divided by $n$,
 
 $$\frac{\delta h}{h} = \frac{1}{n} \, \frac{\delta Q}{Q}$$
@@ -340,62 +340,17 @@ Daniel Simberloff and Wilson put it to the test in the lagoons of Florida. They 
 
 From cases like these ecology has drawn a distinction that will serve until the last chapter. A frost can *determine* how many animals live in a place. Their number is *regulated* only by what acts with more force when they are many and with less when they are few. Whoever shows that living things influence the air has shown the first thing, and for the second needs another proof.
 
-## A cage of flies {#mosche}
-
-Living things too can hunt, in the sense of the engineers. In the 1950s the entomologist Alexander Nicholson bred in Australia the fly that infests sheep. He gave the adults all the food they wanted, and the larvae fifty grams a day. The flies became thousands and laid an enormous quantity of eggs. The larvae contended for the food and almost all of them died. A couple of weeks later the adults were growing old with nobody to replace them. Once they were few they laid few eggs, the larvae had enough to eat, and the cage filled again.
-
-```banco nome=mosche titolo="Two ways of being too many" vista=time
-// The flies of a cage, in thousands, when food is short for the larvae and when it is short for the adults as well.
-
-// How scarce the food of the adults becomes as their number grows: zero if they always have plenty.
-param "scarcity of the food of the adults" m = 0 in 0..1;
-// The adult flies.
-state A = 1;
-// Four ages between the egg and the adult, which together last fourteen days.
-state a = 0;
-// The second age.
-state b = 0;
-// The third.
-state c = 0;
-// The fourth, from which the adults come out.
-state d = 0;
-// The eggs of a day: sixteen for each fly, fewer if the adults eat little.
-let U = 16 * A / (1 + m * A);
-// The larvae that find food: with too many eggs almost none is left.
-a' = (U * exp(-U / 8) - a) * 4 / 14;
-// Each age receives from the one before.
-b' = (a - b) * 4 / 14;
-// And passes on to the next.
-c' = (b - c) * 4 / 14;
-// Up to the last.
-d' = (c - d) * 4 / 14;
-// The new adults, minus those that die, fifteen in a hundred each day.
-A' = d - 0.15 * A;
-// More than a year.
-run 400;
-// The flies at the end.
-show "thousands of flies" A;
-```
-
-On the bench the flies swing between 1.5 and 4 thousand, with a peak every five weeks, while nothing changes outside the cage. The correction has the right sign, and arrives when the adults that provoked it are already dead. Nicholson made the food of the adults scarce as well. Those who eat little lay fewer eggs at once, and the correction comes before the larvae. The oscillations ceased. The slider does the same, and at 0.5 the number stops.
-
-```avanzato titolo="How much delay can be borne"
-Let a population grow at the rate $r$, and feel its own number with a delay $\tau$. Near the equilibrium the deviation $n$ follows
-
-$$n'(t) = -r \, n(t - \tau)$$
-
-Looking for solutions $e^{\lambda t}$ one obtains $\lambda = -r e^{-\lambda \tau}$. The equation has real solutions only if $r \tau \leq 1/e \approx 0.37$, and in that case the number reaches the equilibrium without overshooting it. With $\lambda = i \omega$ one finds the border between the oscillations that die out and those that grow, $\omega = r$ and $\omega \tau = \pi / 2$. The delay is tolerated as long as $r \tau < 1.57$. A population that responds quickly can bear only short delays, and the condition recalls that of Maxwell.
-```
+Living things too can hunt, in the sense of the engineers. A population that feels its own crowding with some years of delay swings like the engine of Themis when its second wheel is too quick, and the condition that separates harmless oscillations from those that grow has the same form. Chapter 11 obtains it for the flies of a cage and for the goats of an islet.
 
 ## Three governors {#paragone}
 
 | Aspect | The speed of Themis | The manager of the copies | The bacterium |
 | --- | --- | --- | --- |
-| What is measured | The height of the balls | The mean load of the copies | The activity of the receptors |
-| What is corrected | The opening of the valve | The number of copies | The groups added to the receptors |
-| Where the sum of the deviations is kept | In the position of the second wheel | In the present number of copies | In the number of the groups |
-| What produces the oscillations | The delay of the steam and of the engine | The time a copy takes to start | The delay between activity and modification of the receptors |
-| Who has chosen the value to be kept | The builder of the engine | Whoever administers the service | Nobody, the value is the ratio between two speeds |
+| Quantity measured | The height of the balls | The mean load of the copies | The activity of the receptors |
+| Quantity corrected | The opening of the valve | The number of copies | The groups added to the receptors |
+| Place of the sum of the deviations | In the position of the second wheel | In the present number of copies | In the number of the groups |
+| Origin of the oscillations | The delay of the steam and of the engine | The time a copy takes to start | The delay between activity and modification of the receptors |
+| Origin of the value maintained | The builder of the engine | Whoever administers the service | Nobody, the value is the ratio between two speeds |
 
 The last row contains the most important difference. The balls have a weight that somebody has chosen so that the equilibrium should fall at sixteen turns. The manager receives a number written in a file. The bacterium possesses an equilibrium value and no trace of a choice. Natural selection may have favoured the cells in which that ratio was suitable, and the ratio has been preserved together with the genes of the two proteins.
 
@@ -403,15 +358,15 @@ A caution follows for the biosphere. A quantity that returns to its value after 
 
 ## From the island to the Earth {#terra}
 
-Every chapter of Ars Cybernetica carries to the planet the result that it has just obtained. The reason is a hypothesis of 1972. The chemist James Lovelock maintained that the Earth and its inhabitants form a single system, able to keep conditions suited to life, and gave it the name of Gaia, the Greek goddess of the Earth. The hypothesis has been defended and rejected with equal energy. To judge it one must know what a regulator can do, and this is the purpose of the first ten chapters.
+Every chapter of Ars Cybernetica carries to the planet the result that it has just obtained. The reason is a hypothesis of 1972. The chemist James Lovelock maintained that the Earth and its inhabitants form a single system, able to keep conditions suited to life, and gave it the name of Gaia, the Greek goddess of the Earth. The hypothesis has been defended and rejected with equal energy. To judge it one must know what a regulator can do, and this is the purpose of the first thirteen chapters.
 
 ```figura nome=isola_1
 The first loop of the island, the engine, and what answers to it on the Earth.
 ```
 
-A regulator like that of Watt the Earth certainly possesses, and life has no part in it. A warmer body emits more heat. For every degree of warming the planet sends back to space about 3.3 more watts for each square metre. This is the strength $K$ of the regulator. A doubling of carbon dioxide retains about four watts for each square metre, which take the place of the wind. The deviation that remains would be $4/3.3 \approx 1.2$ degrees. Other loops, which the third part will deal with, bring it to about three.
+A regulator like that of Watt the Earth certainly possesses, and life has no part in it. A warmer body emits more heat. For every degree of warming the planet sends back to space about 3.3 more watts for each square metre. This is the strength $K$ of the regulator. A doubling of carbon dioxide retains about four watts for each square metre, which take the place of the wind. The deviation that remains would be $4/3.3 \approx 1.2$ degrees. Other loops, which the fourth part will deal with, bring it to about three.
 
-The Earth thus has a first wheel. Whether it has a second one too, which sums the deviations over time and cancels them, is a question on the scale of a billion years, and the stones of chapter 13 will answer it.
+The Earth thus has a first wheel. Whether it has a second one too, which sums the deviations over time and cancels them, is a question on the scale of a billion years, and the stones of chapter 16 will answer it.
 
 ## The pipes of the first greenhouse {#tubi}
 
@@ -579,5 +534,4 @@ show "final speed" v;
 - *Climate Change 2021. The Physical Science Basis*, contribution of Working Group I to the sixth report of the IPCC, Cambridge University Press, Cambridge 2021, chapter 7. The feedbacks of the climate.
 - J. E. Lovelock, *Gaia. A New Look at Life on Earth*, Oxford University Press, Oxford 1979, new edition 2000, chapter 4. The lake and other governors without a design.
 - R. H. MacArthur, E. O. Wilson, *The Theory of Island Biogeography*, Princeton University Press, Princeton 1967; D. S. Simberloff, E. O. Wilson, *Experimental Zoogeography of Islands. The Colonization of Empty Islands*, “Ecology” 50 (1969), pp. 278-296.
-- A. J. Nicholson, *An Outline of the Dynamics of Animal Populations*, “Australian Journal of Zoology” 2 (1954), pp. 9-65; W. S. C. Gurney, S. P. Blythe, R. M. Nisbet, *Nicholson’s Blowflies Revisited*, “Nature” 287 (1980), pp. 17-21.
 - M. L. Cain, W. D. Bowman, S. D. Hacker, *Ecology*, second edition, Sinauer, Sunderland 2011, chapters 9, 10 and 17. Determining and regulating, on pp. 212-213.

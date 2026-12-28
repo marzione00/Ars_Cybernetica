@@ -56,7 +56,7 @@ I due ritmi al crescere della quota di macchine colpite. Dove le linee si incont
 
 Quando una macchina colpita ne colpisce in media meno di un’altra, la linea del contagio resta per intero al di sotto di quella della scoperta. Il virus scompare, qualunque sia il numero di macchine dal quale è partito. Quando ne colpisce più di una, le due linee si incontrano in un punto diverso da zero, e la quota corrispondente si mantiene nel tempo. Il valore uno separa i due comportamenti e prende il nome di soglia epidemica. Nel resoconto del 1995 due simulazioni la illustrano. Nella prima il ritmo del contagio è cinque volte quello della scoperta, e la diffusione sale fino a un livello stabile. Nella seconda è inferiore del dieci per cento, e si osservano soltanto piccoli focolai che si spengono.
 
-```banco nome=bilancio titolo="Il punto in cui i due ritmi si uguagliano" vista=phase
+```banco nome=bilancio titolo="L’equilibrio fra i due ritmi" vista=phase
 // Un contagio dal quale non si resta protetti: una macchina ripulita può essere colpita di nuovo.
 
 // Quante macchine colpisce ciascuna, quando le altre sono intatte.
@@ -120,7 +120,7 @@ show "soglia" 1 / R;
 
 Con $R = 2$ il 20% delle macchine non viene mai raggiunto. Ciascuna macchina colpita entra in contatto con lo stesso numero di altre dal primo all’ultimo giorno, ma una parte crescente di esse è già stata ripulita e respinge la scheda. Il numero di nuove macchine colpite da ciascuna è quindi $R$ moltiplicato per la quota ancora vulnerabile. Quando la quota scende a $1/R$ il prodotto vale uno, le macchine colpite smettono di aumentare e da allora diminuiscono. Il contagio consuma ciò di cui si alimenta, e la vista «Anello» lo rappresenta come una retroazione negativa fra le due grandezze.
 
-```calcolo titolo="Quante macchine vengono raggiunte"
+```calcolo titolo="La dimensione finale del contagio"
 Dividendo la seconda equazione per la prima si elimina il tempo,
 
 $$\frac{dy}{dx} = -1 + \frac{1}{R \, x}$$
@@ -142,7 +142,7 @@ La quota di macchine colpite in tutto al variare di $R$. I cerchi sono medie di 
 
 La figura mostra per quale ragione i dintorni della soglia siano il luogo in cui conviene intervenire. Portare $R$ da quattro a tre risparmia quattro macchine su cento. Portarlo da 1,5 a uno ne risparmia cinquantotto. Lo stesso sforzo rende poco contro un contagio veloce e molto contro uno che si regge appena.
 
-```avanzato titolo="Quante macchine proteggere in anticipo"
+```avanzato titolo="La protezione preventiva"
 Se una quota $q$ delle macchine viene protetta prima che la scheda arrivi, scegliendola a caso, ciascuna macchina colpita ne trova vulnerabili soltanto $1 - q$, e il contagio non attecchisce quando $R (1 - q) \leq 1$, cioè per
 
 $$q \geq 1 - \frac{1}{R}$$
@@ -211,7 +211,7 @@ Resta un’ultima uniformità da abbandonare. Cyperus, contando le consegne, si 
 
 Reti cresciute in questo modo furono descritte nel 1999 da Albert-László Barabási e Réka Albert. Poco dopo Romualdo Pastor-Satorras e Alessandro Vespignani esaminarono le segnalazioni di 814 virus raccolte fra il 1996 e il 2000, e notarono che molti sopravvivevano per mesi pur essendo assai rari. In una rete uniforme una tale persistenza richiederebbe che ciascuno si trovasse, per una coincidenza, appena al di sopra della soglia. In una rete con pochi nodi collegatissimi la coincidenza diventa superflua, perché la soglia si abbassa, e tende a zero al crescere della rete.
 
-```calcolo titolo="Chi si incontra lungo un collegamento"
+```calcolo titolo="Il grado medio dei vicini"
 Una macchina con $k$ collegamenti viene raggiunta in $k$ modi diversi. Percorrendo un collegamento scelto a caso si arriva quindi più facilmente a una macchina che ne ha molti, e il numero medio di altri collegamenti che vi si trovano è
 
 $$\kappa = \frac{\langle k (k - 1) \rangle}{\langle k \rangle}$$
@@ -309,8 +309,8 @@ La teoria delle epidemie fu elaborata per gli organismi e trasferita ai calcolat
 
 | Funzione | Rete di calcolatori | Tessuto | Popolazione |
 | --- | --- | --- | --- |
-| Chi viene colpito | Una macchina | Una cellula | Un individuo |
-| Come si esce dal contagio | Riparazione, con o senza protezione successiva | Morte della cellula | Guarigione con immunità, oppure morte |
+| Unità colpita | Una macchina | Una cellula | Un individuo |
+| Uscita dal contagio | Riparazione, con o senza protezione successiva | Morte della cellula | Guarigione con immunità, oppure morte |
 | Segnale ai vicini | Avviso e controllo delle macchine collegate | Interferone rilasciato dalle cellule colpite | Avvertimento delle persone incontrate |
 | Forma dei collegamenti | Stabilita da chi installa, modificabile in un istante | Contatto fra cellule vicine e circolazione del sangue | Consuetudini, viaggi |
 | Velocità della difesa | Limitata dal tempo di analisi | Ore per l’interferone, giorni per gli anticorpi | Settimane o mesi |
@@ -335,7 +335,7 @@ Una spiegazione possibile ha la forma di questo capitolo. Ogni molecola di ossig
 
 Ilex approvò l’allarme e domandò chi dovesse darlo. Silene rispose che per il momento nessuno era in grado. Quando Cyperus trovava una scheda in una macchina, ignorava da dove fosse venuta e dove ne fossero state portate le copie. Gli apprendisti lo sapevano il giorno stesso, e lo dimenticavano il giorno dopo.
 
-Si stabilì che ogni consegna fosse annotata su un foglio appeso alla macchina, con l’indicazione di quella di provenienza e di quella di destinazione. Il foglio non serviva a nulla finché tutto andava bene. Quando una scheda veniva scoperta, chi la toglieva leggeva il foglio, si recava alle macchine indicate e, se vi trovava una copia, leggeva anche il loro. Nessuno possedeva la mappa del micelio, e la mappa si ricomponeva a tratti, lungo la strada che la scheda aveva percorso.
+Si stabilì che ogni consegna fosse annotata su un foglio appeso alla macchina, con l’indicazione di quella di provenienza e di quella di destinazione. Il foglio era privo di utilità finché le condizioni restavano ordinarie. Quando una scheda veniva scoperta, chi la toglieva leggeva il foglio, si recava alle macchine indicate e, se vi trovava una copia, leggeva anche il loro. Nessuno possedeva la mappa del micelio, e la mappa si ricomponeva a tratti, lungo la strada che la scheda aveva percorso.
 
 Nei tre mesi seguenti sfuggirono altre cinque schede. La più fortunata raggiunse undici macchine. Silene ne concluse che l’ufficio poteva permettersi rilevatori imperfetti, purché ogni scoperta venisse messa a frutto prima che la notizia invecchiasse.
 
@@ -371,7 +371,7 @@ Si ha $\beta = 3$ e $\delta = 0{,}5$. Conta soltanto quale dei due eventi avvien
 Un nuovo contagio precede la prima scoperta con probabilità $3 / 3{,}5 = 6/7$, qualunque sia il numero di macchine già colpite. L’incidente resta limitato a una macchina se la scoperta avviene subito, con probabilità $1/7$. Il numero medio di macchine colpite è $1 + \beta / \delta = 7$. Senza segnale $R$ varrebbe 6, e il contagio attecchirebbe quasi sempre.
 ```
 
-### Esercizio: Chi viene ripulito non torna {#non_torna}
+### Esercizio: L’immunità dopo la guarigione {#non_torna}
 
 Il programma descrive macchine che, una volta ripulite, tornano vulnerabili. Lo si modifichi in modo che restino protette, come su Themis. Il resto deve rimanere invariato.
 
@@ -424,7 +424,7 @@ show "vulnerabili alla fine" x;
 
 ### Esercizio: Venti cassette {#venti_cassette}
 
-Restano venti cassette sigillate per quattrocento macchine. Il programma le assegna a caso. Lo si modifichi in modo che servano a qualcosa.
+Restano venti cassette sigillate per quattrocento macchine. Il programma le assegna a caso. Lo si modifichi in modo che risultino efficaci.
 
 ```inizio
 // Venti cassette assegnate a caso.

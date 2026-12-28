@@ -11,7 +11,7 @@ In the second book of Alice the Red Queen takes the child by the hand and drags 
 Van Valen had collected the dates of appearance and disappearance of more than twenty-five thousand groups of fossil organisms. For each group he had asked how many of its genera were still present one million years after their appearance, after two, after ten. A species that has existed for a long time has passed many tests, and one would expect its probability of extinction to decrease with age. The counts said otherwise. Of the 1,585 genera of mammals half were left after three million years, half of that half after six, and so on. Age brought no advantage.
 
 ```figura nome=sopravvivenza
-How many genera of mammals survive to a given age. The vertical scale is logarithmic, and a constant probability of extinction appears on it as a straight line.
+The number of genera of mammals that survive to a given age. The vertical scale is logarithmic, and a constant probability of extinction appears on it as a straight line.
 ```
 
 The article came out in 1973 in the first volume of a journal that Van Valen had founded himself. The explanation proposed there attributes the result to the other organisms. If a species improves, the environment of the species with which it interacts grows worse by as much. Each of them must change continually in order to keep the same chances of survival, and the time that has passed does not build up into any advantage.
@@ -46,7 +46,7 @@ The versions of the card of the third greenhouse. The positions from the fifth t
 
 The possible versions are four. The result seems incompatible with the ten free positions, which allow 1,024 different writings. What limits it is a single window of eight positions, the one that goes from the fifth to the twelfth. Six of its positions are obligatory, and the two that remain admit four combinations. At the fifth version one of them is repeated, and the corresponding memory recognises the card. This also explains why two holes had been enough the first time. One preceded the harmful part and one followed it, and every window of eight positions contained at least one of them.
 
-```calcolo titolo="How many versions a card has"
+```calcolo titolo="The number of versions"
 Let $\ell$ be the number of positions, $r$ the threshold of recognition and $f_i$ the number of positions that can be changed in the window of $r$ positions that begins at the $i$-th. Two versions fail to recognise each other only if they differ in every window. In the window $i$ one can write $2^{f_i}$ different combinations, and each can be used once. The number $V$ of versions therefore satisfies
 
 $$V \leq 2^{f}, \qquad f = \min_i f_i$$
@@ -62,7 +62,7 @@ Three cards. The cross marks a position on which the damage depends, the dot a p
 
 The figure shows what matters for the result. If the six necessary positions were scattered along the card the versions would rise to thirty-two, although the free positions are still ten. If the damage depended on no position in particular they would be 256. A defence that remembers finds an end to the race when it can observe the whole of what its adversary is unable to change.
 
-```banco nome=versioni titolo="Rewriting a card as long as it is possible" vista=strings
+```banco nome=versioni titolo="The possible rewritings of a card" vista=strings
 // A card is rewritten until every other version would be recognised by the memories of the previous ones.
 
 // The equal positions in a row that are enough for a memory to recognise a card.
@@ -77,7 +77,7 @@ show "possible versions" size(V);
 
 When the threshold is lowered to six the card has a single version, because a window can contain the harmful part and nothing else. At ten the versions become sixteen. A low threshold would thus seem preferable, and chapter 5 has already shown its price. With six positions in a row every memory would also recognise one card of the island in eleven, and there would be false alarms without end.
 
-```avanzato titolo="Why the writer is never stuck before the time"
+```avanzato titolo="The accessibility of the versions"
 Suppose that every position is free and that $v < 2^r$ versions have already been written, chosen in any way provided that none recognises another. There is always a further one. Associate a node with every combination of $r - 1$ positions, and with every combination of $r$ an arc that leads from the node formed by the first $r - 1$ to the one formed by the last. In a card the successive windows form a path of $\ell - r + 1$ arcs, one for each window.
 
 In the window $i$ the arcs already travelled are $v$, all different. Two arcs of the window $i$ enter every node and two arcs of the window $i + 1$ leave it, and the versions already written use as many on the way in as on the way out. If a free arc enters a node, a free arc leaves it. A free arc of the first window can therefore be extended to the last one, and the path that is obtained is a new version.
@@ -85,7 +85,7 @@ In the window $i$ the arcs already travelled are $v$, all different. Two arcs of
 The versions are exactly $2^r$, whatever the order in which the writer chooses them. With some obligatory positions the argument fails, because a node can have two arcs on the way in and one on the way out, and a writer who chooses badly can stop before $2^f$.
 ```
 
-The prediction was confirmed. The card of the third greenhouse appeared twice more on different boats, rewritten each time, and each time the office took a few days to find it. After the fourth version it did not come back. Silene reminded Ilex that the calculation held with a reservation. The office has ten places for memory, and four versions found room there. With a card of 256 versions the first ones would have been forgotten before the last were used, and the writer could have started again from the beginning.
+The prediction was confirmed. The card of the third greenhouse appeared twice more on different boats, rewritten each time, and each time the office took a few days to find it. After the fourth version it did not come back. Silene reminded Ilex that the calculation held with a reservation. The office has ten places for memory, and four versions found room there. With a card of 256 versions the first ones would have been forgotten before the last were used, and the writer could have begun again.
 
 ## An archipelago that changes its method {#inseguimento}
 
@@ -99,7 +99,7 @@ Let $h$ be the share of the offices that look to the left, and $p$ that of the c
 The two shares in the course of time. The blue circle marks the point at which both are equal to one half.
 ```
 
-```banco nome=inseguimento titolo="Offices and cards chase each other" vista=phase
+```banco nome=inseguimento titolo="The pursuit between offices and cards" vista=phase
 // The islands abandon the method that is struck the most, the writer turns against the most common one.
 
 // How quickly the islands change their method.
@@ -172,7 +172,7 @@ The links between the traits of two species, with six traits, K equal to two and
 
 In turn each species tries to change a trait, and keeps the change if its own fitness grows. That of the other may then increase or decrease. The race ends when neither of the two can improve with a single change. Kauffman compares this state to the Nash equilibrium of the theory of games, with the warning that the moves examined are only the neighbouring ones.
 
-```banco nome=coppia titolo="Two species, and how much each weighs on the other" vista=race
+```banco nome=coppia titolo="The mutual influence of two species" vista=race
 // Two species with twenty-four traits adapt to each other for 250 generations.
 
 // On how many other traits of the same species the effect of each trait depends.
@@ -201,7 +201,7 @@ Three races of two species, which differ only in the number of links between one
 
 Every change that was kept was of advantage to whoever made it. The mean fitness stays low nevertheless, since the gain of one species alters the ground of the other, which stood high and is moved from there towards the average. The next section calculates the point at which the two effects balance.
 
-## At what height one stops {#altezza}
+## The height at equilibrium {#altezza}
 
 The calculation requires two quantities, the gain from a change of one’s own and the loss due to a change of the other’s. The second is obtained in a few lines. A contribution that depends on the trait changed by the adversary is drawn again. Before, its mean value was the fitness of the species; afterwards, its mean value is one half. The better adapted a species is, the more it has to lose.
 
@@ -241,7 +241,7 @@ With $K = 10$ and $C = 2$ the solution gives $F = 0.620$ for four species, 0.562
 
 Kauffman’s values, read in two hundred races for each case, exceed ours by about two hundredths. It has not been possible to establish the cause, because the text does not describe every detail of the procedure. The dependence on $K$ and on $C$ is the same.
 
-## When the race ends {#arresto}
+## The end of the race {#arresto}
 
 The height that has been calculated concerns those who run. Some races stop, and the fitness is then greater, because every species stands on a peak of its own landscape and nobody moves the ground of the other.
 
@@ -317,11 +317,11 @@ Biological evolution has produced solutions that have the same logic. The influe
 
 | Aspect | Themis and the writer of the cards | Antivirus and computer viruses | Host and parasite |
 | --- | --- | --- | --- |
-| What varies in the attack | The free positions of the card | The form of the program | The exposed molecules |
-| What cannot vary | The six positions that do the damage | The work that the program must do | The parts needed to infect |
-| How the defence varies | New memories, another method of examination | Updates prepared by people | Selection of lymphocytes, shuffling of the genes |
-| Who makes the move | Somebody who observes and designs | Somebody who observes and designs | Nobody, the variation is random |
-| How long a move lasts | A season | Hours or days | From days to many generations |
+| Variable part of the attack | The free positions of the card | The form of the program | The exposed molecules |
+| Constant part of the attack | The six positions that do the damage | The work that the program must do | The parts needed to infect |
+| Variation of the defence | New memories, another method of examination | Updates prepared by people | Selection of lymphocytes, shuffling of the genes |
+| Author of the move | Somebody who observes and designs | Somebody who observes and designs | Nobody, the variation is random |
+| Duration of a move | A season | Hours or days | From days to many generations |
 
 The fourth row separates the last column from the other two. The writer of a computer virus studies the antivirus before acting, and can make a change that no succession of small improvements would have produced. The model of the landscapes describes blind moves, tried one at a time. Applied to computers it is of use as a term of comparison, and its conclusion about the mean height cannot be carried over to them without evidence.
 
@@ -337,7 +337,7 @@ The ninth loop of the island, the boats, and what answers to it on the Earth.
 
 Even the rocks have a history that depends on this race. Robert Hazen and his colleagues counted the species of minerals according to the age in which they became possible. A planet without life would perhaps have fifteen hundred. The Earth had, at the time of their work, about 4,300, and most of them exist, directly or indirectly, through the work of living beings, above all of oxygen. Minerals do not reproduce and do not compete. They are the trace left on the ground by those who were running.
 
-From this one obtains a clarification that is useful for the third part. To say that life and the Earth have modified each other is exact, and can be documented with a geologist’s hammer. To say that the Earth has come out of it improved requires one to specify for whom.
+From this one obtains a clarification that is useful for the fourth part. To say that life and the Earth have modified each other is exact, and can be documented with a geologist’s hammer. To say that the Earth has come out of it improved requires one to specify for whom.
 
 ## The smoke of Typhon {#tifone}
 
@@ -381,7 +381,7 @@ With three species, between two changes of one there are on average two of the o
 The height above one half is $0.33 \cdot 2.45 / 12 \approx 0.067$, and the mean fitness is about 0.567. A change of the other species takes away on average $(C / N) \, x = 0.5 \cdot 0.067 \approx 0.034$, that is half of what the species had obtained in comparison with chance. With three species the height is halved, and the mean fitness goes down to about 0.534.
 ```
 
-### Exercise: Where the damage is {#posizioni_danno}
+### Exercise: The position of the damage {#posizioni_danno}
 
 The program supposes that the whole card can be changed. Correct it for a card in which the damage depends on the positions from the third to the sixth. The rest must stay the same.
 

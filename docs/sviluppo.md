@@ -70,11 +70,11 @@ Le ultime due righe servono per le prove nel browser e per controllare il codice
 | `unit/system` | il linguaggio e i calcoli, confrontati con i risultati pubblicati, con la teoria e con procedimenti più lenti |
 | `unit/robustness` | programmi ostili o composti a caso, numeri estremi, limiti di calcolo, testi casuali di Markdown |
 | `unit/network`, `unit/office`, `unit/race`, `unit/homeostat` | reti e contagi, uffici, specie in corsa, omeostati, confrontati con la teoria e con le proprie regole |
-| `unit/chapter-01` … `unit/chapter-15` | i numeri citati nella prosa di ciascun capitolo |
+| `unit/chapter-01` … `unit/chapter-18` | i numeri citati nella prosa di ciascun capitolo |
 | `unit/life`, `unit/lamps` | il censimento delle figure e la memoria degli stati; i bacini, le regole e gli errori delle reti di lampade |
 | `unit/ludus`, `unit/trail`, `unit/duel` | gli indirizzi, anche guasti, il tempo che torna indietro, i numeri dell’atlante e del museo; le soluzioni di ogni sfida con le loro misure, la sfida del giorno, quelle composte; le regole e l’equilibrio del duello |
-| `unit/game`, `unit/scenario`, `unit/ages`, `unit/guide`, `unit/matches` | le regole di «Coabitanti» e le mosse più insensate; le leggi, i sigilli e l’equilibrio delle dieci età; la partita guidata, che accade come è scritta; le partite senza lettore citate nel capitolo 15 |
-| `unit/planet` | il modello di «Costruisci un pianeta» |
+| `unit/game`, `unit/scenario`, `unit/ages`, `unit/guide`, `unit/matches` | le regole di «Coabitanti» e le mosse più insensate; le leggi, i sigilli e l’equilibrio delle dieci età; la partita guidata, che accade come è scritta; le partite senza lettore citate nel capitolo 18 |
+| `unit/planet` | il modello di «Laboratorio planetario» |
 | `unit/chapters` | programmi, esercizi, corrispondenza fra le due lingue, figure in ogni momento |
 | `unit/notes` | un commento per ogni istruzione |
 | `unit/i18n`, `unit/pages`, `unit/modules` | traduzioni, politica delle pagine, collegamenti, classi degli stili, dipendenze |

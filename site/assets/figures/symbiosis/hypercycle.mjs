@@ -53,7 +53,7 @@ export function figure() {
   ].map(([from, to]) => scene.arrow(...between(CENTRES[from], CENTRES[to], 44), `arrow ${COLOURS[from]}`));
   const labels = CENTRES.map(([x, y], i) => scene.text([x, y + (i ? 78 : -68)], names[i]));
   const steps = [
-    it`Senza aiuto i tre messaggi si contendono le stesse sostanze. Il primo si copia un poco più in fretta, e alla fine occupa il ${percent(ENDS[0][0])} del posto.`,
+    it`Senza aiuto i tre messaggi si contendono le stesse sostanze. Il primo si copia un poco più rapidamente, e alla fine occupa il ${percent(ENDS[0][0])} del posto.`,
     it`Se ciascuno favorisce la copia del seguente, e il terzo quella del primo, restano tutti e tre. Chi rallenta frena anche gli altri, e nessuno può prevalere.`,
     it`Un messaggio riceve dal primo una volta e mezza l’aiuto che ne riceve il secondo, e non ne dà ad alcuno. Il secondo viene soppiantato, e con esso il terzo che ne dipendeva. Il parassita occupa il ${percent(ENDS[2][3])} del posto.`,
   ];

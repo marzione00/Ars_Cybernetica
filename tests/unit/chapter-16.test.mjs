@@ -1,4 +1,4 @@
-// The numbers quoted in chapter 13, «I cicli della Terra».
+// The numbers quoted in chapter 16, «I cicli della Terra».
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { PLANTS, STRONG, consumed, help, meetings } from '../../site/assets/figures/cycles/hump.mjs';
@@ -21,7 +21,7 @@ import { COURSE as SALT, LIMIT, REFILL, spread } from '../../site/assets/figures
 import { near } from '../support/numbers.mjs';
 import { quoted, rounded } from '../support/quoted.mjs';
 
-const { shown, says } = quoted('13-cicli.md');
+const { shown, says } = quoted('16-cicli.md');
 
 test('lo scarto che il termostato lascia', () => {
   assert.deepEqual([rounded(LEFT, 3), rounded(PER_FOLD, 2)], [0.487, 7.03]);
@@ -92,10 +92,10 @@ test('il sale del mare con golfi che si chiudono a caso', () => {
   assert.equal(rounded(typical(20), 2), 0.38);
   assert.equal(rounded(LIMIT - 1, 2), 0.76);
   assert.ok(SALT.every(([, salt]) => salt < LIMIT));
-  const levels = quoted('13-cicli.md')
+  const levels = quoted('16-cicli.md')
     .frames('sale')
     .filter(({ t }) => t > 300)
     .map(({ values }) => values.get('S'));
   assert.ok(Math.min(...levels) > 0.85 && Math.max(...levels) < 1.15);
-  quoted('13-cicli.md').says('risulta 0,38', 'a 0,76 sopra', '445 chilogrammi in 64 chilometri quadrati');
+  quoted('16-cicli.md').says('risulta 0,38', 'a 0,76 sopra', '445 chilogrammi in 64 chilometri quadrati');
 });

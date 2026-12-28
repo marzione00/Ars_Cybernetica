@@ -1,11 +1,11 @@
-// «Costruisci un pianeta»: the model, and what the page and chapter 14 say about it.
+// «Laboratorio planetario»: the model, and what the page and chapter 17 say about it.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { AGE, COLD, HOT, NOW, star, story } from '../../site/assets/planet/model.mjs';
 import { freezings, verdict } from '../../site/assets/planet/verdict.mjs';
 import { quoted } from '../support/quoted.mjs';
 
-const { says } = quoted('14-instabilita.md');
+const { says } = quoted('17-instabilita.md');
 const BASE = { volcanoes: 1, rocks: 1, ice: true, daisies: false, microbes: false };
 const built = (choice = {}) => story({ ...BASE, ...choice });
 

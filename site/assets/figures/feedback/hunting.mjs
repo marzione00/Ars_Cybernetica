@@ -37,7 +37,7 @@ export function figure() {
   );
   const steps = [
     it`La seconda ruota gira adagio. La macchina ritrova i sedici giri in una ventina di minuti e vi rimane.`,
-    it`Girando cinque volte più in fretta la ruota supera la posizione giusta prima che la macchina le abbia risposto, deve tornare indietro, e la supera di nuovo.`,
+    it`Girando cinque volte più rapidamente la ruota supera la posizione giusta prima che la macchina le abbia risposto, deve tornare indietro, e la supera di nuovo.`,
     it`Oltre ${number(strongest(K), 1)} ogni oscillazione è più ampia della precedente. Il regolatore è diventato la causa del moto che dovrebbe correggere.`,
   ];
   const show = (k, t) =>

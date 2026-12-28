@@ -73,10 +73,10 @@ Il selciato si calma molto prima del reticolo di Conway, di solito entro un cent
 Il meccanico Alnus gli risparmiò il lavoro. Si tratti di tre sassi o di un milione, disse, la prova è la stessa.
 
 ```figura nome=fermo
-Perché sul selciato nessuna figura può restare immobile. Le colonne vuote non sono colorate.
+La dimostrazione che sul selciato nessuna figura può restare immobile. Le colonne vuote non sono colorate.
 ```
 
-```calcolo titolo="Nulla sta fermo sul selciato"
+```calcolo titolo="L’assenza di figure immobili"
 Si supponga che una figura di un numero finito di sassi non cambi. Nella sua riga più alta si consideri il sasso più a sinistra. Le due colonne sopra di esso e quella alla sua sinistra sono vuote. Gli restano tre soli vicini possibili, uno a destra e due in basso.
 
 Per restare gli occorrono tre vicini occupati, oppure cinque. Li ha dunque tutti e tre, e in particolare ha un compagno alla sua destra.
@@ -96,7 +96,7 @@ Quattro figure del gioco di Conway. La prima è ferma, la seconda e la terza si 
 
 Posidonia, la pilota del porto, non trovò nulla di strano in tutto questo. Conduceva ogni giorno navi su un’acqua che saliva e scendeva quasi nello stesso luogo, mentre l’onda passava. Un’onda, disse, è un modo di muoversi che l’acqua riceve e consegna. L’aliante è un modo di disporsi che le caselle ricevono e consegnano. Dopo ventiquattro generazioni nessuna delle caselle di partenza ne fa più parte, e chi lo ha seguito con gli occhi non esita a chiamarlo lo stesso.
 
-```calcolo titolo="Quanto può correre una figura"
+```calcolo titolo="La velocità massima di una figura"
 Lo stato di una casella dipende da quelle che la toccano. Una novità non può dunque avanzare di più di una casella per generazione, e questa velocità, che i giocatori indicano con $c$, è un limite per qualunque figura. L’aliante avanza di una casella in diagonale ogni quattro generazioni, e la sua velocità è $c/4$. La figura di dieci sassi avanza di una colonna ogni cinque onde, e si ha $c/5$.
 ```
 
@@ -122,7 +122,7 @@ Sui quadrati restano occupate circa tre caselle su cento, purché all’inizio l
 
 Si può tentare di prevedere il numero con lo stesso calcolo di Derrida che nel capitolo precedente descriveva la diffusione di un errore fra le lampade. Si suppone che i vicini di ogni casella siano occupati a caso.
 
-```calcolo titolo="Il numero che il caso prevede"
+```calcolo titolo="Il valore atteso dal caso"
 Sia $p$ la quota delle caselle occupate. Se le otto vicine sono indipendenti, la probabilità che ne siano occupate esattamente $k$ è $\binom{8}{k} p^k (1-p)^{8-k}$. Una casella è occupata alla generazione seguente se era vuota con tre vicini occupati, oppure occupata con due o con tre. Sommando i tre casi
 
 $$p' = 28 \, p^3 (1-p)^5 (3-p)$$
@@ -138,7 +138,7 @@ Il calcolo è esatto per la prima generazione e poi sbaglia di dodici volte. Pre
 
 Ilex volle vedere che cosa facesse un disturbo. Quando il selciato si fu calmato fece invertire due colonne ogni cento, scelte a caso, posando un sasso dove mancava e togliendolo dove c’era.
 
-```banco nome=colpo titolo="Un colpo a metà della partita" vista=garden
+```banco nome=colpo titolo="Una perturbazione a metà della partita" vista=garden
 // Una partita già calma viene disturbata, e poi lasciata a sé stessa.
 
 // La parte delle caselle invertite in un solo istante.
@@ -213,15 +213,15 @@ Sullo stesso reticolo esistono copie che non richiedono alcun nastro. Si stabili
 
 Il nastro e la macchina che lo legge sono anche le due parti di un calcolatore. Un programma è conservato nella memoria come un dato, e diventa un ordine quando la macchina lo esegue. Lo si può dunque eseguire e ricopiare, e un programma può contenere l’ordine di ricopiare sé stesso. Alla costruzione di von Neumann non mancava altro per uscire dalla teoria. Un organismo impiega la propria macchina per moltiplicarsi. Un programma può servirsi della macchina altrui.
 
-## Che cosa dura {#paragone}
+## La permanenza della forma {#paragone}
 
 | Aspetto | La macchina | I sentieri | L’aliante | Le ceneri |
 | --- | --- | --- | --- | --- |
-| Che cosa resta uguale | La velocità | Quasi tutte le lampade | La forma | Il numero |
-| Che cosa cambia | Il vapore consumato | Poche lampade, in cerchio | Tutte le caselle | Le figure e i loro luoghi |
+| Elementi costanti | La velocità | Quasi tutte le lampade | La forma | Il numero |
+| Elementi variabili | Il vapore consumato | Poche lampade, in cerchio | Tutte le caselle | Le figure e i loro luoghi |
 | Esiste una misura di ciò che resta uguale | Sì, le sfere | No | No | No |
 | Effetto di un disturbo piccolo | Viene corretto | Si spegne quasi sempre | Distrugge la forma | Il numero ritorna, le figure no |
-| Che cosa accade se cambiano le condizioni | La velocità cambia poco | Si fermano altre lampade | La forma non esiste più | Il numero è un altro |
+| Effetto di un mutamento delle condizioni | La velocità cambia poco | Si fermano altre lampade | La forma non esiste più | Il numero è un altro |
 
 L’ultima riga raccoglie il risultato del capitolo. Per la macchina le condizioni sono il vento e il carico, per le altre colonne sono la regola stessa. Le quattro colonne descrivono quattro cose che durano, e chi le osservasse per un tempo breve, senza toccarle, non saprebbe distinguerle. Le distingue una prova. Si deve cambiare ciò che sta intorno, e guardare che cosa si oppone.
 
@@ -235,7 +235,7 @@ Il quarto anello dell’isola, il selciato, e ciò che vi corrisponde sulla Terr
 
 L’aria possiede inoltre un numero che ritorna. Una molecola di ossigeno vi resta in media qualche migliaio di anni, poi qualcuno la respira e una foglia ne libera un’altra. Le specie che la producono e quelle che la consumano sono cambiate molte volte, mentre la quota è rimasta vicina a un quinto per tempi assai lunghi. Chi vede in questa costanza l’opera di un regolatore potrebbe avere ragione. Potrebbe anche trovarsi nella condizione dell’osservatore dei sassi, e chiamare regolazione il comportamento ordinario di una regola che nessuno ha cambiato.
 
-Per il pianeta la prova della tabella è stata compiuta. Il Sole si è fatto più luminoso di circa un terzo, i vulcani hanno mutato ritmo, i continenti si sono spostati. La regola del gioco è cambiata, e resta da stabilire quali numeri abbiano ceduto e quali abbiano resistito. I capitoli della terza parte lo faranno per la temperatura e per i gas, uno alla volta.
+Per il pianeta la prova della tabella è stata compiuta. Il Sole si è fatto più luminoso di circa un terzo, i vulcani hanno mutato ritmo, i continenti si sono spostati. La regola del gioco è cambiata, e resta da stabilire quali numeri abbiano ceduto e quali abbiano resistito. I capitoli della quarta parte lo faranno per la temperatura e per i gas, uno alla volta.
 
 ## Un orario nella terza serra {#pompa}
 

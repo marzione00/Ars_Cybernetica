@@ -43,7 +43,7 @@ show "livello di equilibrio" 0.19 * a * T;
 
 Il rapporto fra la quantità contenuta in una riserva e quella che vi passa in un anno si chiama tempo di permanenza. Nell’aria si trovano circa $3{,}7 \cdot 10^{19}$ moli di ossigeno, e ogni anno la respirazione e le altre ossidazioni ne consumano $8{,}4 \cdot 10^{15}$. Il quoziente è di 4.400 anni. Per una storia di miliardi di anni è un attimo. L’ossigeno che respiriamo è dunque stato rinnovato innumerevoli volte, e la sua quantità è il risultato di un pareggio, che in linea di principio avrebbe potuto rompersi.
 
-```calcolo titolo="Quanto dura una riserva"
+```calcolo titolo="La durata di una riserva"
 Sia $M$ la quantità contenuta in una riserva, $F$ quella che entra in un anno e $k$ la frazione che esce. Si ha
 
 $$M' = F - kM$$
@@ -79,15 +79,15 @@ Lovelock si corresse su tre punti. Nella ristampa del 1987 riconobbe di avere us
 
 ## Un viaggio in cerca di zolfo {#viaggio}
 
-Un’ipotesi vale anche per ciò che induce a cercare. Lo zolfo è necessario a ogni vivente, e i fiumi lo portano di continuo dalla terra al mare. Perché la terra non ne rimanga priva qualcosa deve riportarlo indietro attraverso l’aria. I trattati indicavano l’idrogeno solforato, il gas delle uova guaste. Lovelock ne dubitava, poiché l’acqua del mare lo distrugge in fretta e nessuno ne sentiva l’odore al largo. Sapeva che certe alghe producono dimetilsolfuro. Nel 1971 si imbarcò sulla nave oceanografica *Shackleton*, che dal Galles andava in Antartide, con uno strumento costruito in casa, e trovò quel gas nell’acqua lungo tutto il percorso.
+Un’ipotesi vale anche per ciò che induce a cercare. Lo zolfo è necessario a ogni vivente, e i fiumi lo portano di continuo dalla terra al mare. Perché la terra non ne rimanga priva qualcosa deve riportarlo indietro attraverso l’aria. I trattati indicavano l’idrogeno solforato, il gas delle uova guaste. Lovelock ne dubitava, poiché l’acqua del mare lo distrugge rapidamente e nessuno ne sentiva l’odore al largo. Sapeva che certe alghe producono dimetilsolfuro. Nel 1971 si imbarcò sulla nave oceanografica *Shackleton*, che dal Galles andava in Antartide, con uno strumento costruito in casa, e trovò quel gas nell’acqua lungo tutto il percorso.
 
-Lo stesso strumento vide un’altra cosa. Dovunque la nave passasse l’aria conteneva tracce dei gas usati nelle bombolette e nei frigoriferi, che nessun vivente produce e che nulla sembrava distruggere. Nel 1974 Mario Molina e Sherwood Rowland mostrarono dove andassero a finire. Salgono per decenni, e in alto consumano l’ozono.
+Lo stesso strumento vide un’altra cosa. Dovunque la nave passasse l’aria conteneva tracce dei gas usati nelle bombolette e nei frigoriferi, che nessun vivente produce e che nulla sembrava distruggere. Nel 1974 Mario Molina e Sherwood Rowland ne mostrarono la destinazione. Salgono per decenni, e in alto consumano l’ozono.
 
-La previsione sullo zolfo riuscì, e conviene chiedersi quale gradino abbia rafforzato. Che la vita chiuda il ciclo dello zolfo appartiene alla seconda versione, nella quale ambiente e viventi si modificano a vicenda. Che il ciclo mantenga qualcosa a un valore è un’affermazione diversa, e il capitolo 13 racconterà come sia andata quando si provò a misurarla.
+La previsione sullo zolfo riuscì, e conviene chiedersi quale gradino abbia rafforzato. Che la vita chiuda il ciclo dello zolfo appartiene alla seconda versione, nella quale ambiente e viventi si modificano a vicenda. Che il ciclo mantenga qualcosa a un valore è un’affermazione diversa, e il capitolo 16 racconterà come sia andata quando si provò a misurarla.
 
 ## Una disputa di sessant’anni prima {#bosco}
 
-Ai geologi la discussione su Gaia sembrò nuova. Gli ecologi l’avevano già avuta a proposito di un bosco. Nel 1916 l’americano Frederic Clements sostenne che una foresta è un organismo. Nasce su un terreno nudo, attraversa età che si succedono sempre nello stesso ordine, raggiunge una forma adulta, e se viene ferita si ricostruisce. L’anno seguente Henry Gleason rispose che si tratta di piante capitate nello stesso luogo. Ogni specie cresce dove trova le condizioni che le convengono, e le compagne che incontra le sono indifferenti.
+Ai geologi la discussione su Gaia sembrò nuova. Gli ecologi l’avevano già avuta a proposito di un bosco. Nel 1916 l’americano Frederic Clements sostenne che una foresta è un organismo. Nasce su un terreno nudo, attraversa età che si succedono sempre nello stesso ordine, raggiunge una forma adulta, e se viene ferita si ricostruisce. L’anno seguente Henry Gleason rispose che si tratta di piante giunte per caso nello stesso luogo. Ogni specie cresce dove trova le condizioni che le convengono, e le compagne che incontra le sono indifferenti.
 
 ```figura nome=bosco
 Sei specie di alberi lungo un pendio. Le curve sono inventate, e mostrano che cosa ciascuna delle due opinioni farebbe attendere.
@@ -99,7 +99,7 @@ La parola che ne prese il posto nacque dalla stessa discussione. Nel 1935 l’in
 
 Gaia ripete la disputa su una scala più grande, con uno svantaggio che gli ecologi non avevano. Di boschi se ne confrontano a centinaia. Di pianeti abitati se ne conosce uno.
 
-## Tre indizi e ciò che valgono {#indizi}
+## Il valore di tre indizi {#indizi}
 
 Toby Tyrrell, un oceanografo di Southampton, ha dedicato un libro a esaminare gli indizi che Lovelock aveva presentato. Li ha ridotti a tre. L’ambiente è molto adatto a chi vi abita. L’aria e il mare sono in larga misura opera della vita. Le condizioni sono rimaste stabili per miliardi di anni.
 
@@ -150,7 +150,7 @@ In dieci milioni di anni le occasioni sono sei, e la probabilità di superarle �
 
 Il ragionamento dimostra con sicurezza una cosa. Un pianeta governato dalla sola sorte, con probabilità di quella grandezza, non sarebbe durato. Dimostra meno di quanto sembri se viene usato per stabilire la qualità del meccanismo. Fra una moneta lanciata ogni volta e un termostato infallibile vi sono tutti i gradi intermedi, e l’argomento esclude soltanto il primo estremo. Trascura inoltre chi stia compiendo il calcolo.
 
-## Chi può porre la domanda {#osservatore}
+## L’effetto dell’osservatore {#osservatore}
 
 Per domandarsi perché un pianeta sia rimasto abitabile occorre qualcuno che ragioni. Sulla Terra la sua comparsa ha richiesto più di tre miliardi di anni di evoluzione senza interruzioni. Un pianeta diventato sterile dopo un miliardo di anni non ha nessuno che ponga la domanda. Ogni osservatore, ovunque si trovi, scopre dunque che il proprio pianeta è stato abitabile a lungo, qualunque fosse la probabilità che ciò accadesse. Andrew Watson, che ritroveremo nel prossimo capitolo come collaboratore di Lovelock, è stato fra i primi ad applicare questa considerazione a Gaia. Essa porta il nome di principio antropico debole, e quello di effetto di selezione dell’osservatore la descrive meglio.
 
@@ -172,7 +172,7 @@ Restava da misurare quanto valessero il meccanismo e la fortuna quando agiscono 
 
 Il banco seguente contiene una versione ridotta di quell’esperimento. Ogni pianeta ha otto temperature di riferimento, e in ciascuna una spinta casuale. La storia viene percorsa due volte. La prima è quella disegnata. La seconda serve a rispondere a una domanda che nessun abitante potrebbe porre alla propria storia, cioè che cosa sarebbe accaduto ricominciando.
 
-```banco nome=pianeti titolo="Pianeti a caso" vista=worlds
+```banco nome=pianeti titolo="Pianeti estratti a sorte" vista=worlds
 // Cento pianeti con retroazioni estratte a sorte, seguiti per tre miliardi di anni.
 
 // Quanto sono forti le retroazioni, in gradi per cento milioni di anni.
@@ -205,7 +205,7 @@ dove $\sigma^2$ è la varianza delle $p_i$. Se tutte le probabilità sono uguali
 Per la Terra $\bar{p}$ e $\sigma^2$ sono ignoti. Un solo pianeta, incontrato perché è riuscito, consente di dire che la sua $p$ non è nulla.
 ```
 
-Tyrrell trovò che quasi nove pianeti su cento riuscivano almeno una volta, e che uno soltanto, fra centomila, riusciva tutte e cento le volte. Ne concluse che la lunga abitabilità della Terra fu probabilmente un esito che avrebbe potuto essere diverso. Il modello non è una descrizione della Terra, le cui retroazioni non sono state estratte a sorte e si possono studiare una per una. Il capitolo 13 lo farà. La sua utilità è di avere sostituito una scelta fra due parole, fortuna e meccanismo, con una misura che ammette valori intermedi.
+Tyrrell trovò che quasi nove pianeti su cento riuscivano almeno una volta, e che uno soltanto, fra centomila, riusciva tutte e cento le volte. Ne concluse che la lunga abitabilità della Terra fu probabilmente un esito che avrebbe potuto essere diverso. Il modello non è una descrizione della Terra, le cui retroazioni non sono state estratte a sorte e si possono studiare una per una. Il capitolo 16 lo farà. La sua utilità è di avere sostituito una scelta fra due parole, fortuna e meccanismo, con una misura che ammette valori intermedi.
 
 ```banco nome=regolati titolo="Lo stesso esperimento con un termostato" vista=worlds
 // Pianeti ai quali si aggiunge una regolazione che li richiama verso i venticinque gradi.
@@ -234,7 +234,7 @@ Un pianeta che cambia assetto. La durata di ciascuno è estratta a sorte fra uno
 
 Nel 2018 Tim Lenton e cinque colleghi hanno chiamato selezione sequenziale un processo di questo tipo. Quando l’attività degli organismi rende instabile l’ambiente segue uno sconvolgimento, molte specie si estinguono e ne comincia un assetto diverso. Quando lo rende stabile l’assetto dura. Un osservatore che giunga a caso troverà quasi certamente un assetto durevole.
 
-```calcolo titolo="Che cosa trova chi arriva a caso"
+```calcolo titolo="L’attesa di un osservatore casuale"
 La durata $L$ di un assetto sia estratta in modo che ogni potenza di dieci fra 1 e 1.000 sia ugualmente probabile. La durata mediana è allora la radice di 1.000, circa 32.
 
 Un istante preso a caso cade in un assetto con probabilità proporzionale alla sua durata. La probabilità che l’assetto incontrato duri meno di $x$ è
@@ -266,8 +266,8 @@ Un’altra misura viene dai manuali. *Ecology* di Michael Cain, William Bowman e
 
 Da questo capitolo in poi il percorso si inverte. La Terra è l’argomento, e l’isola serve a capirla. Le tre serre sigillate hanno su di essa un vantaggio che nessun geologo possiede. Sono tre, partono da condizioni diverse e si possono riaprire.
 
-```figura nome=isola_11
-L’undicesimo anello dell’isola, le serre sigillate, e ciò che vi corrisponde sulla Terra.
+```figura nome=isola_14
+Il quattordicesimo anello dell’isola, le serre sigillate, e ciò che vi corrisponde sulla Terra.
 ```
 
 La Terra è una serra della quale possediamo un registro solo, scritto da chi vi abita ancora. Per giudicarla restano due vie. Si possono costruire serre simili sulla carta, come fece Tyrrell con i suoi centomila pianeti. Si può anche guardare attraverso il vetro, cercare gli anelli uno per uno e chiedersi che cosa farebbe ciascuno se il disturbo fosse più grande. I due capitoli seguenti prendono la seconda via, il primo con i fiori di Bellis e il secondo con le pietre di Bryum.

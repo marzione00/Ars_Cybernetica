@@ -6,7 +6,9 @@ import { compile } from '../system/compile.mjs';
 import { smooth } from '../figures/engine/space.mjs';
 import { Strings } from '../system/values.mjs';
 import { run, summary } from '../system/run.mjs';
+import { archipelago, isArchipelago } from './archipelago.mjs';
 import { curve } from './curve.mjs';
+import { flocks, isFlocks } from './flocks.mjs';
 import { garden, isGarden } from './garden.mjs';
 import { isLamps, lamps } from './lamps.mjs';
 import { isNetwork, map } from './map.mjs';
@@ -32,6 +34,8 @@ const VIEWS = {
   lamps: { name: it`Lampade`, draw: lamps },
   worlds: { name: it`Pianeti`, draw: worlds },
   garden: { name: it`Reticolo`, draw: garden },
+  flocks: { name: it`Branchi`, draw: flocks },
+  archipelago: { name: it`Isolotti`, draw: archipelago },
   time: { name: it`Tempo`, draw: time },
   phase: { name: it`Fasi`, draw: phase },
   loop: { name: it`Anello`, draw: ring },
@@ -108,8 +112,10 @@ export class Machine {
       lamps: some(isLamps),
       worlds: some(isWorlds),
       garden: some(isGarden),
+      flocks: some(isFlocks),
+      archipelago: some(isArchipelago),
       time: moving,
-      phase: moving,
+      phase: moving && !program.delayed, // with a delay the velocity is not a function of the present values
       loop: moving,
       curve: params && result.shown.length > 0,
     };

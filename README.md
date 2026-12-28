@@ -4,26 +4,27 @@
 
 **Sito: <https://marzione00.github.io/Ars_Cybernetica/>** · **In English: <https://marzione00.github.io/Ars_Cybernetica/en/>**
 
-Percorso interattivo sui sistemi che si regolano, con una fucina per costruirli. La prima parte tratta delle macchine che correggono un errore e dell’ordine che si forma da sé, la seconda dei sistemi immunitari e dei virus informatici, la terza della biosfera e della teoria di Gaia, la quarta mette a confronto i regolatori incontrati. Ogni capitolo muove da un problema storico documentato, lo ritrova a Themis, un’isola vulcanica che nessuno governa, e porta sulla Terra il risultato. Il sito è in italiano e in inglese.
+Percorso interattivo sui sistemi che si regolano, con una fucina per costruirli. La prima parte tratta delle macchine che correggono un errore e dell’ordine che si forma da sé, la seconda dei sistemi immunitari e dei virus informatici, la terza delle popolazioni e delle comunità di viventi, la quarta della biosfera e della teoria di Gaia, la quinta mette a confronto i regolatori incontrati. Ogni capitolo muove da un problema storico documentato, lo ritrova a Themis, un’isola vulcanica che nessuno governa, e porta sulla Terra il risultato. Il sito è in italiano e in inglese.
 
 *Ars Cybernetica is an interactive path through systems that regulate themselves: control machines, immune systems and computer viruses, the biosphere and Gaia theory. It comes with a forge in which every experiment is a program of a few lines. Text, programs and pages are available in Italian and in English. The documents of the project are in Italian.*
 
-**Stato.** Versione 1.1.0: quindici capitoli, una fucina e quattro laboratori, fra i quali un gioco con una campagna di dieci scenari, in italiano e in inglese. I passi successivi sono nel [piano](docs/piano.md).
+**Stato.** Versione 1.3.0: quindici capitoli, una fucina e quattro laboratori, fra i quali un gioco con una campagna di dieci scenari, in italiano e in inglese. I passi successivi sono nel [piano](docs/piano.md).
 
 | Parte | Capitoli |
 |---|---|
 | I. Regolazione | **1 Correggere dopo l’errore** · **2 Cercare senza conoscere** · **3 L’ordine senza selezione** · **4 Il gioco della vita** |
 | II. Immunità | **5 Proprio ed estraneo** · **6 La soglia del contagio** · **7 Un’immunità costruita** · **8 La difesa che ferisce** · **9 Correre per restare fermi** |
-| III. Gaia | **10 La vita in comune** · **11 Le definizioni di Gaia** · **12 Il mondo delle margherite** · **13 I cicli della Terra** · **14 Le soglie del clima** |
-| IV. Confronto | **15 Regolatori a confronto** |
+| III. Ecologia | **10 La vita in comune** · **11 I limiti della crescita** · 12 e 13 in preparazione |
+| IV. Gaia | **14 Le definizioni di Gaia** · **15 Il mondo delle margherite** · **16 I cicli della Terra** · **17 Le soglie del clima** |
+| V. Confronto | **18 Regolatori a confronto** |
 
 - **Capitoli.** Pagine statiche, leggibili anche senza JavaScript e su carta. Tre livelli di lettura regolano l’apertura dei calcoli e delle dimostrazioni.
 - **Figure.** Isometriche dove occorre vedere un meccanismo, piane dove occorre contare. Si seguono un momento alla volta.
 - **Banchi di prova.** Esperimenti nel testo, con cursori, ripetizione su altri campioni e curva al variare di un parametro. I numeri citati nella prosa sono quelli che i banchi calcolano, e una prova automatica lo controlla.
-- **Fucina.** Un editor con un piccolo linguaggio per descrivere insiemi di stringhe, reti di macchine, uffici di rilevatori, specie in competizione, reti di lampade, reticoli del gioco della vita, equazioni e anelli causali.
+- **Fucina.** Un editor con un piccolo linguaggio per descrivere insiemi di stringhe, reti di macchine, uffici di rilevatori, specie in competizione, branchi e arcipelaghi, reti di lampade, reticoli del gioco della vita, equazioni e anelli causali.
 - **Ludus Vitae.** Il gioco della vita in rilievo, sulle colonne di basalto di Themis e sui quadrati di Conway, fino a un’isola con più di un milione di colonne. Si posano sassi e figure e si torna indietro nel tempo. Sessanta sfide in sei regioni conducono da una figura immobile a una memoria e alle porte logiche, e ogni soluzione si misura in sassi, tempo e spazio. Una sfida nuova arriva ogni giorno, un banco permette di comporne altre, e un duello a due colori si gioca in due o contro il calcolo. Un atlante raccoglie tutte le 8.192 regole degli esagoni, e un museo una figura per ogni periodo conosciuto.
 - **Le lampade di Kauffman.** Una rete di lampade che si osservano a vicenda. Si accendono una per una, si riscrivono le loro regole, e per le reti piccole si vede la mappa di tutti gli stati con i suoi bacini.
-- **Costruisci un pianeta.** Vulcani, rocce, ghiaccio, microbi e margherite, con le equazioni della terza parte. Si osserva per quanto tempo un pianeta resta abitabile.
+- **Laboratorio planetario.** Vulcani, rocce, ghiaccio, microbi e margherite, con le equazioni della quarta parte. Si osserva per quanto tempo un pianeta resta abitabile.
 - **Coabitanti.** Un gioco originale in rilievo, da una a quattro persone allo stesso schermo. Sei specie si contendono i territori di Themis, ciascuna si nutre degli scarti di un’altra, e se il clima si guasta perdono tutte. Una campagna di dieci scenari percorre la storia della vita, dal Sole debole a quello che un giorno sarà troppo forte, e una partita guidata spiega le regole.
 
 ## Struttura

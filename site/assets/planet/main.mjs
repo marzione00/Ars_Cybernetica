@@ -1,4 +1,4 @@
-// «Costruisci un pianeta»: the choices of the reader, the story that follows from them, the planets already built.
+// «Laboratorio planetario»: the choices of the reader, the story that follows from them, the planets already built.
 import { button, el, still } from '../common/dom.mjs';
 import { it } from '../common/i18n.mjs';
 import { number } from '../common/numbers.mjs';

@@ -1,4 +1,4 @@
-/* The page «Costruisci un pianeta»: the choices on the left, the planet and its story on the right. */
+/* The page «Laboratorio planetario»: the choices on the left, the planet and its story on the right. */
 #planet {
   display: grid;
   grid-template-columns: minmax(260px, 1fr) minmax(0, 2fr);

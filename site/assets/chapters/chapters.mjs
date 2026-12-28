@@ -1,4 +1,4 @@
-// The fifteen chapters, in the order in which they are read, and the four parts that hold them. The text of a chapter is in
+// The chapters, in the order in which they are read, and the five parts that hold them. The text of a chapter is in
 // content/<language>/chapters/<number>-<path>.md.
 import { it } from '../common/i18n.mjs';
 
@@ -11,10 +11,14 @@ export const PARTS = [
     name: it`Immunità`,
     about: it`Il riconoscimento dell’estraneo negli organismi e nei calcolatori, e la contesa con i virus.`,
   },
+  {
+    name: it`Ecologia`,
+    about: it`Le popolazioni e le comunità di viventi: la crescita, la concorrenza, la dipendenza reciproca.`,
+  },
   { name: it`Gaia`, about: it`La biosfera come sistema regolato: i modelli, le prove, le instabilità.` },
   {
     name: it`Confronto`,
-    about: it`Che cosa hanno in comune i regolatori incontrati, e che cosa manca a ciascuno.`,
+    about: it`Gli elementi comuni ai regolatori incontrati, e i limiti di ciascuno.`,
   },
 ];
 export const CHAPTERS = [
@@ -24,7 +28,7 @@ export const CHAPTERS = [
     part: 0,
     symbol: 'regolatore',
     title: [it`Correggere`, it`dopo l’errore`],
-    use: it`Come può una macchina tenere una velocità che nessuno le ricorda?`,
+    use: it`Come può una macchina mantenere una velocità costante senza sorveglianza?`,
     about: it`Dal regolatore di Watt all’analisi di Maxwell del 1868, che separa i dispositivi capaci di annullare uno scarto da quelli che lo riducono soltanto.`,
   },
   {
@@ -42,7 +46,7 @@ export const CHAPTERS = [
     part: 0,
     symbol: 'rete',
     title: [it`L’ordine`, it`senza selezione`],
-    use: it`Quanta regolarità si ottiene in cambio di nulla?`,
+    use: it`Quanta regolarità può formarsi in assenza di selezione?`,
     about: it`Le reti booleane casuali e i paesaggi NK di Kauffman, le strutture dissipative di Prigogine.`,
   },
   {
@@ -60,7 +64,7 @@ export const CHAPTERS = [
     part: 1,
     symbol: 'scudo',
     title: [it`Proprio`, it`ed estraneo`],
-    use: it`Come si riconosce un virus che nessuno ha mai visto?`,
+    use: it`Come si riconosce un virus ancora ignoto?`,
     about: it`Dalla selezione clonale di Burnet alla selezione negativa di Forrest, con un registro di sessanta schede da proteggere e quattrocento rilevatori che ignorano che cosa stanno cercando.`,
   },
   {
@@ -78,7 +82,7 @@ export const CHAPTERS = [
     part: 1,
     symbol: 'rilevatore',
     title: [it`Un’immunità`, it`costruita`],
-    use: it`Che cosa accade quando i rilevatori lavorano in una rete vera?`,
+    use: it`Come si comportano i rilevatori in una rete reale?`,
     about: it`L’architettura di ARTIS e LISYS: rilevatori che maturano, ricordano, invecchiano e vengono sostituiti.`,
   },
   {
@@ -87,7 +91,7 @@ export const CHAPTERS = [
     part: 1,
     symbol: 'errore',
     title: [it`La difesa`, it`che ferisce`],
-    use: it`Quanto costa un falso allarme?`,
+    use: it`Qual è il prezzo di un falso allarme?`,
     about: it`La bistabilità della risposta immunitaria nel modello di Prigogine, l’autoimmunità e i blocchi provocati dalle difese informatiche.`,
   },
   {
@@ -105,49 +109,58 @@ export const CHAPTERS = [
     part: 2,
     symbol: 'cellula',
     title: [it`La vita`, it`in comune`],
-    use: it`Che cosa accade quando l’estraneo resta?`,
+    use: it`Quali conseguenze ha la permanenza dell’estraneo?`,
     about: it`Lynn Margulis e la cellula nata da una convivenza fra batteri, le amebe di Jeon, gli ipercicli di Eigen e i loro parassiti, e la domanda sui gas dalla quale cominciò la collaborazione con Lovelock.`,
   },
   {
     number: 11,
-    path: 'gaia',
+    path: 'popolazioni',
     part: 2,
+    symbol: 'isolotti',
+    title: [it`I limiti`, it`della crescita`],
+    use: it`Che cosa limita la crescita di una popolazione?`,
+    about: it`La crescita logistica e il prelievo sostenibile, il ritardo che produce oscillazioni, la soglia di Allee, l’estinzione per caso e le metapopolazioni.`,
+  },
+  {
+    number: 14,
+    path: 'gaia',
+    part: 3,
     symbol: 'pianeta',
     title: [it`Le definizioni`, it`di Gaia`],
     use: it`Che cosa afferma, esattamente, l’ipotesi di Lovelock?`,
     about: it`Le formulazioni dell’ipotesi, dalla più debole alla più forte, e le conseguenze che permettono di metterle alla prova.`,
   },
   {
-    number: 12,
+    number: 15,
     path: 'daisyworld',
-    part: 2,
+    part: 3,
     symbol: 'margherite',
     title: [it`Il mondo`, it`delle margherite`],
     use: it`Può un pianeta regolare la temperatura senza volerlo?`,
     about: it`Il modello di Watson e Lovelock, con due specie di fiori e una stella che si scalda, e le ipotesi dalle quali dipende il suo successo.`,
   },
   {
-    number: 13,
+    number: 16,
     path: 'cicli',
-    part: 2,
+    part: 3,
     symbol: 'cicli',
     title: [it`I cicli`, it`della Terra`],
-    use: it`Dove passa la retroazione in un pianeta vero?`,
+    use: it`Attraverso quali processi opera la retroazione in un pianeta reale?`,
     about: it`Il carbonio, le rocce, le nubi e il fitoplancton, con i segni e i tempi dei rispettivi anelli.`,
   },
   {
-    number: 14,
+    number: 17,
     path: 'instabilita',
-    part: 2,
+    part: 3,
     symbol: 'soglia',
     title: [it`Le soglie`, it`del clima`],
-    use: it`Quando una regolazione smette di regolare?`,
+    use: it`In quali condizioni una regolazione viene meno?`,
     about: it`Gli stati multipli del clima, la Terra ghiacciata, l’isteresi e le transizioni che non si percorrono a ritroso.`,
   },
   {
-    number: 15,
+    number: 18,
     path: 'regolatori',
-    part: 3,
+    part: 4,
     symbol: 'bilancia',
     title: [it`Regolatori`, it`a confronto`],
     use: it`Chi governa un’isola senza governatore?`,

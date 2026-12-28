@@ -2,7 +2,8 @@
 //   takes   what it receives, one letter for each argument: n a number, s a set of strings, g a network, e an outbreak,
 //           o an office, p what passes in front of it, w the course of its service, l some species, r their race,
 //           h the search of an apparatus for its stability, v some lamps that watch one another,
-//           m some planets with random feedbacks, y a board of the game of life
+//           m some planets with random feedbacks, y a board of the game of life, f some flocks, i an archipelago,
+//           x the name of a state, which expressions.mjs reads by itself
 //   share   true when it gives a part of a whole, between 0 and 1, which is also drawn as a bar
 //   chance  true when it draws random numbers: it cannot depend on time
 import { it } from '../common/i18n.mjs';
@@ -10,6 +11,7 @@ import { ON_LAMPS } from './lamp-functions.mjs';
 import { ON_LIFE } from './life-functions.mjs';
 import { ON_NETWORKS } from './network-functions.mjs';
 import { ON_OFFICES } from './office-functions.mjs';
+import { ON_POPULATIONS } from './population-functions.mjs';
 import { ON_RACES } from './race-functions.mjs';
 import { ON_SEARCHES } from './search-functions.mjs';
 import { ON_STRINGS } from './string-functions.mjs';
@@ -24,6 +26,12 @@ export const FUNCTIONS = {
   ...ON_LAMPS,
   ...ON_WORLDS,
   ...ON_LIFE,
+  ...ON_POPULATIONS,
+  past: {
+    takes: 'xn',
+    example: 'past(x, 5)',
+    does: it`il valore che lo stato x aveva d unità di tempo prima; per il tempo che precede l’inizio, quello iniziale`,
+  },
   exp: { takes: 'n', example: 'exp(x)', does: it`esponenziale`, work: ([x]) => Math.exp(x) },
   log: { takes: 'n', example: 'log(x)', does: it`logaritmo naturale`, work: ([x]) => Math.log(x) },
   sqrt: { takes: 'n', example: 'sqrt(x)', does: it`radice quadrata`, work: ([x]) => Math.sqrt(x) },

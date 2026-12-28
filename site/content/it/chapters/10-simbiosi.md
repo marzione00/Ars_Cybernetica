@@ -18,7 +18,7 @@ L’idea aveva avuto alcuni precursori. Il russo Konstantin Merezhkovsky l’ave
 
 Per la parte che si è appena conclusa la conseguenza è imbarazzante. Per cinque capitoli il proprio e l’estraneo sono stati due insiemi separati, da distinguere con la massima cura. Secondo Margulis una parte del proprio è un estraneo che non se n’è mai andato.
 
-## Che cosa si doveva trovare {#prove}
+## Le prove richieste {#prove}
 
 Un batterio inghiottito entra avvolto da un lembo della membrana di chi lo inghiotte. Il suo discendente dovrebbe dunque avere due pareti, e i mitocondri e i cloroplasti le hanno. Un batterio possiede geni. Negli stessi anni si trovò che entrambi gli organi ne contengono, separati da quelli del nucleo e disposti in un anello come nei batteri. Una cellula che li perde non sa fabbricarne di nuovi, perché ogni mitocondrio nasce dalla divisione di un altro.
 
@@ -40,7 +40,7 @@ La dottoressa Silene conservava sul davanzale del Timo un bicchiere d’acqua pr
 
 Animali di questo genere esistono, e quello più studiato si chiama *Paramecium bursaria*. Si può separarlo dalle proprie alghe, e confrontare chi le ha con chi non le ha. Nel 2016 Christopher Lowe e i suoi colleghi lo fecero a diverse intensità di luce. Con molta luce chi ospita le alghe cresce meglio. Al buio cresce peggio, perché deve mantenerle e non ne riceve nulla. In mezzo la differenza scompare. Le alghe, dal canto loro, lavorano peggio dentro che fuori, e non vi fu alcuna condizione nella quale entrambi traessero vantaggio dallo stare insieme. Chi ospita ne regola il numero secondo la luce, tenendone di meno quando rendono di meno.
 
-La parola simbiosi significa vita in comune, e non contiene un giudizio. Nel linguaggio corrente è divenuta sinonimo di accordo, mentre il caso dello stagno somiglia a un allevamento. Margulis insisteva sul contatto fisico e sulla durata, e considerava il beneficio una questione da esaminare caso per caso. In questo capitolo chi viene ospitato si chiamerà *inquilino*, qualunque cosa faccia in casa altrui.
+La parola simbiosi significa vita in comune, e non contiene un giudizio. Nel linguaggio corrente è divenuta sinonimo di accordo, mentre il caso dello stagno somiglia a un allevamento. Margulis insisteva sul contatto fisico e sulla durata, e considerava il beneficio una questione da esaminare caso per caso. In questo capitolo chi viene ospitato si chiamerà *inquilino*, qualunque sia la sua condotta.
 
 ## Le amebe di Jeon {#amebe}
 
@@ -73,11 +73,11 @@ Con i valori iniziali la cura uccide il 96% delle amebe. Anticipandola all’ott
 La stessa cura in due momenti. La curva è quella del banco.
 ```
 
-## Quando conviene essere miti {#mitezza}
+## Il vantaggio della mitezza {#mitezza}
 
 Un inquilino può comportarsi in molti modi, e la dottoressa volle sapere da che cosa dipendesse. Le schede dannose del capitolo 6 bloccavano le macchine senza alcun riguardo. Alle alghe dello stagno non conviene uccidere chi le porta. La differenza sta nella via che percorrono per raggiungere una casa nuova.
 
-Un inquilino che passa ai figli di chi lo ospita ha bisogno che questi abbia figli. Uno che si trasmette per contagio ha bisogno di moltiplicarsi in fretta, e ciò che accade in seguito alla casa che lascia non lo riguarda. Molti seguono l’una e l’altra via. Sia $v$ la parte delle nuove case ottenute per eredità.
+Un inquilino che passa ai figli di chi lo ospita ha bisogno che questi abbia figli. Uno che si trasmette per contagio ha bisogno di moltiplicarsi rapidamente, e ciò che accade in seguito alla casa che lascia non lo riguarda. Molti seguono l’una e l’altra via. Sia $v$ la parte delle nuove case ottenute per eredità.
 
 ```banco nome=mitezza titolo="Un inquilino mite e uno aggressivo" vista=time
 // Due varietà di inquilini si contendono le stesse case, e differiscono soltanto per la pressione che esercitano.
@@ -133,7 +133,7 @@ La soglia è parente di quella del capitolo 6, e agisce su un’altra grandezza.
 ```avanzato titolo="Quasi la stessa cosa"
 L’avverbio non è di cautela. Un mitocondrio che passa soltanto per via materna non ricava nulla dai maschi, e una variante che li danneggiasse senza nuocere alle femmine non incontrerebbe alcun ostacolo. In alcune piante esistono varianti di questo genere, che rendono sterile il polline, e i geni del nucleo ne portano altre che ne annullano l’effetto. La contesa del capitolo 9 prosegue dunque in casa, dopo più di un miliardo di anni di convivenza.
 
-Vi è anche una contesa fra inquilini della stessa cellula. Un mitocondrio che si copia più in fretta degli altri aumenta la propria quota, anche se produce meno. La frena il fatto che la cellula passa ai figli pochi mitocondri per volta, sicché le famiglie con molti difettosi si riconoscono e scompaiono. È la selezione fra gruppi, che richiede appunto gruppi piccoli, numerosi e capaci di lasciare discendenti. Il capitolo 11 mostrerà perché la Terra non soddisfa alcuna delle tre condizioni.
+Vi è anche una contesa fra inquilini della stessa cellula. Un mitocondrio che si copia più rapidamente degli altri aumenta la propria quota, anche se produce meno. La frena il fatto che la cellula passa ai figli pochi mitocondri per volta, sicché le famiglie con molti difettosi si riconoscono e scompaiono. È la selezione fra gruppi, che richiede appunto gruppi piccoli, numerosi e capaci di lasciare discendenti. Il capitolo 14 mostrerà perché la Terra non soddisfa alcuna delle tre condizioni.
 ```
 
 ## Prima delle cellule {#ipercicli}
@@ -199,9 +199,9 @@ La debolezza dell’anello fu indicata da John Maynard Smith nel 1979. Chi aiuta
 L’anello, solo e con il parassita. I valori sono quelli del banco.
 ```
 
-Che cosa diventi un messaggio liberato da ogni dovere si era visto in una provetta. Nel 1967 Sol Spiegelman e due collaboratori fornirono all’RNA di un virus il copiatore già pronto, e per settantaquattro volte ne trasferirono una goccia in una provetta nuova. L’RNA si copiava sempre più in fretta, e si accorciava. Alla fine aveva perduto l’83% della propria lunghezza. La ricetta del copiatore, che altri gli procuravano, era fra le parti superflue.
+Che cosa diventi un messaggio liberato da ogni dovere si era visto in una provetta. Nel 1967 Sol Spiegelman e due collaboratori fornirono all’RNA di un virus il copiatore già pronto, e per settantaquattro volte ne trasferirono una goccia in una provetta nuova. L’RNA si copiava sempre più rapidamente, e si accorciava. Alla fine aveva perduto l’83% della propria lunghezza. La ricetta del copiatore, che altri gli procuravano, era fra le parti superflue.
 
-## Un foglio di vicini {#spirali}
+## Ipercicli nello spazio {#spirali}
 
 Il ragionamento di Maynard Smith suppone che ogni messaggio incontri chiunque, come in una provetta agitata. Nel 1991 Maarten Boerlijst e Pauline Hogeweg ripeterono il calcolo su un foglio, dove ogni molecola aiuta soltanto quelle che ha accanto.
 
@@ -225,17 +225,17 @@ Un iperciclo di molecole libere non è stato ancora ottenuto in laboratorio. Qua
 
 Il cerchio compare anche fra rivali. Sulle pareti in ombra delle barriere coralline della Giamaica spugne, briozoi e alghe incrostanti si contendono ogni palmo, e crescono gli uni sugli altri. Nel 1979 Leo Buss e Jeremy Jackson trovarono che non vi era un vincitore. Una specie ne copriva una seconda, la seconda una terza, e la terza la prima. Chi elimina il proprio nemico libera allora il nemico del proprio nemico, e nessuno riesce a restare solo. La catena chiusa conserva le parti sia quando esse si aiutano sia quando si combattono.
 
-## Il nemico in casa {#nemico}
+## Il conflitto fra ospite e inquilino {#nemico}
 
 Se una parte del corpo discende da batteri, come mai le difese non la attaccano? La risposta più semplice è che non la vedono. I mitocondri stanno al chiuso, e le sentinelle del sangue non entrano nelle cellule sane. Ma l’origine non è stata cancellata.
 
 ```figura nome=dentro
-Che cosa accade quando i mitocondri escono dalla cellula che li ospitava.
+Le conseguenze dell’uscita dei mitocondri dalla cellula che li ospitava.
 ```
 
 Nel 2010 Qin Zhang, Carl Hauser e i loro colleghi cercavano la ragione di un fatto noto ai chirurghi. Chi subisce una ferita grave può ammalarsi come se avesse un’infezione diffusa, senza che nel sangue si trovino batteri. Scoprirono che le cellule rotte vi riversano frammenti di mitocondri, e che le sentinelle li riconoscono con gli stessi strumenti che usano per i batteri. L’articolo li chiama *enemies within*, nemici interni. La selezione negativa del capitolo 5 aveva insegnato alle difese a tollerare ciò che incontrano di continuo. Ciò che non incontrano mai resta estraneo, anche se è in casa da prima che esistessero gli animali.
 
-Vi sono poi gli inquilini che non sono mai diventati parte di noi. Si è ripetuto a lungo che i batteri del corpo siano dieci volte più numerosi delle cellule umane. Ron Sender, Shai Fuchs e Ron Milo rifecero il conto nel 2016, e trovarono circa trentottomila miliardi di batteri contro trentamila miliardi di cellule umane. I due numeri sono dello stesso ordine. Il sistema immunitario passa gran parte del proprio tempo a decidere quali lasciare in pace.
+Vi sono poi gli inquilini che non sono mai diventati parte di noi. Si è ripetuto a lungo che i batteri del corpo siano dieci volte più numerosi delle cellule umane. Ron Sender, Shai Fuchs e Ron Milo rifecero il conto nel 2016, e trovarono circa trentottomila miliardi di batteri contro trentamila miliardi di cellule umane. I due numeri sono dello stesso ordine. Il sistema immunitario passa gran parte del proprio tempo a decidere quali tollerare.
 
 Alla fine del capitolo 7 si era detto che l’ufficio di sanità ricava dall’abitudine una definizione di proprio. Ora si può dire di più. Il proprio è una storia di convivenze, e ha un confine che si sposta. L’informatica conosce una situazione simile, sebbene nessuno l’abbia selezionata. Un programma di oggi è formato in larga parte da componenti scritti da estranei, che vi sono entrati perché facevano risparmiare lavoro. Chi volesse toglierli non saprebbe più farlo funzionare. E una difesa che li esamini dall’esterno può scambiarne uno per una minaccia, come accadde nelle vicende del capitolo 8.
 
@@ -245,7 +245,7 @@ All’inizio degli anni Settanta Margulis studiava i batteri e i gas che emetton
 
 Si erano visti una volta nel 1968, a un convegno sull’origine della vita, senza dirsi nulla di importante. Cominciarono a scriversi nell’estate del 1970, e continuarono fino al 2007. Restano quasi trecento lettere. Lovelock aveva un’idea e gli strumenti di un chimico, e sapeva poco degli organismi capaci di metterla in opera. Margulis gli portò i batteri, che per circa metà della storia della vita ne sono stati i soli rappresentanti e che ancora oggi svolgono quasi tutto il lavoro chimico del pianeta. Quando nel 1972 Lovelock usò per la prima volta in un articolo il nome di Gaia le propose di firmarlo con lui, e Margulis rifiutò. I due saggi che fecero conoscere l’ipotesi, nel 1974, portano invece entrambi i nomi, e le lettere mostrano che a scriverli fu soprattutto lei.
 
-Non andarono sempre d’accordo. A Lovelock piaceva dire che la Terra è viva. Margulis trovava la frase fuorviante, e la correggeva in pubblico. Nessun organismo, osservava, mangia i propri scarti. Per lei Gaia era un ecosistema, il più grande di tutti, formato da innumerevoli altri che si scambiano ciò che abbandonano. Non amava nemmeno i modelli matematici, e le margherite del capitolo 12 la lasciavano fredda. Al figlio Dorion, con il quale scrisse molti libri, e agli studenti ripeteva una battuta di uno di loro, secondo la quale Gaia è soltanto la simbiosi veduta dallo spazio.
+Dissentirono più di una volta. A Lovelock piaceva dire che la Terra è viva. Margulis trovava la frase fuorviante, e la correggeva in pubblico. Nessun organismo, osservava, mangia i propri scarti. Per lei Gaia era un ecosistema, il più grande di tutti, formato da innumerevoli altri che si scambiano ciò che abbandonano. Non amava nemmeno i modelli matematici, e accolse con freddezza le margherite del capitolo 15. Al figlio Dorion, con il quale scrisse molti libri, e agli studenti ripeteva una battuta di uno di loro, secondo la quale Gaia è soltanto la simbiosi veduta dallo spazio.
 
 ## Gli scarti degli altri {#scarti}
 
@@ -256,7 +256,7 @@ La battuta contiene un argomento che si può calcolare. Si chiuda in un vaso un 
 
 // Quanti consumatori vi sono all’inizio, in proporzione a tutto il carbonio.
 param "consumatori all’inizio" m = 0.02 in 0..0.1;
-// Quanto in fretta consumano i resti.
+// Con quale rapidità consumano i resti.
 param "voracità" q = 1 in 0.2..2;
 // Il carbonio delle piante.
 state p = 0.02;
@@ -289,16 +289,16 @@ show "piante alla fine" p;
 Con pochi consumatori il vaso si assesta, e in quattro mesi ogni atomo di carbonio passa più di cinque volte per una pianta. Togliendoli tutti passa una volta sola, e alla fine non vi è più nulla di vivo.
 
 ```figura nome=scarti
-Quante volte il carbonio del vaso è stato usato, con i consumatori e senza.
+Il numero di volte in cui il carbonio del vaso è stato usato, con i consumatori e senza.
 ```
 
 Il ragionamento vale per la Terra. I vulcani riversano nell’aria circa un decimo di miliardo di tonnellate di carbonio all’anno, e la vita ne preleva circa cento miliardi. Ogni atomo che entra viene dunque usato all’incirca mille volte prima di uscire. Una biosfera nella quale ciascuno si limitasse a prendere sarebbe mille volte più povera di quella che conosciamo. A tenerla in piedi è l’esistenza di molti mestieri diversi, ognuno dei quali si nutre degli scarti di un altro.
 
 Nessuno di questi mestieri lavora per l’insieme. Il microbo che decompone una foglia ha fame. L’anello si chiude perché uno scarto abbondante è un’occasione, e prima o poi qualcuno ne approfitta. È un risultato importante per la questione di Gaia, e conviene non chiedergli troppo. Il riciclo tiene in movimento la materia, e non decide a quale temperatura né con quale aria. Le stesse regole reggerebbero un vaso caldo o uno freddo. I capitoli seguenti cercheranno un anello che scelga.
 
-L’anello dei mestieri ricorda l’iperciclo, e ne differisce in un punto. In un iperciclo chi prende senza dare rompe il cerchio. Qui nessuno può evitare di dare, poiché vivere significa produrre scarti, e un approfittatore è già il fornitore di qualcun altro. Il cerchio non ha dovuto difendersi, e questo spiega forse perché sia tanto antico.
+L’anello dei mestieri ricorda l’iperciclo, e ne differisce in un punto. In un iperciclo chi riceve senza restituire rompe il cerchio. Qui nessuno può evitare di dare, poiché vivere significa produrre scarti, e un approfittatore è già il fornitore di qualcun altro. Il cerchio non ha dovuto difendersi, e questo spiega forse perché sia tanto antico.
 
-## Cinque mestieri in pochi millimetri {#tappeto}
+## Cinque metabolismi in pochi millimetri {#tappeto}
 
 Il vaso esiste in natura, ed è fra le cose più antiche che si conoscano. Dove l’acqua è troppo salata o troppo calda per gli animali che li mangerebbero, i microbi ricoprono il fondo di un tappeto spesso pochi millimetri. Chi lo taglia con una lama vede strisce di colori diversi, e ogni striscia è un mestiere.
 
@@ -308,11 +308,11 @@ Un tappeto microbico in sezione. Per ogni strato è indicato che cosa prende e c
 
 L’ordine delle strisce non è stato deciso da nessuno. Ciascuno si trova dove gli scarti degli altri arrivano e i loro veleni no. Dall’alto scende la luce, dal basso sale lo zolfo ridotto, e chi ha bisogno di entrambi vive nella fascia sottile in cui si incontrano. Perfino la luce viene spartita. I cianobatteri ne prendono alcuni colori e lasciano passare gli altri, e più in basso vi è chi si è specializzato in quelli.
 
-Il tappeto riceve luce e poco altro, e chiude da solo quasi tutti i cicli del capitolo 13. Le più antiche forme lasciate dai viventi nelle rocce, vecchie di circa tre miliardi e mezzo di anni, sono tappeti come questo, pietrificati strato su strato. Sulla terraferma ne esistono ancora. Nei deserti americani una crosta di cianobatteri lega la sabbia e la rifornisce di azoto. Dove il bestiame l’aveva calpestata, trent’anni dopo la sua partenza il suolo conteneva ancora dal 60 al 70% in meno di carbonio e di azoto.
+Il tappeto riceve luce e poco altro, e chiude da solo quasi tutti i cicli del capitolo 16. Le più antiche forme lasciate dai viventi nelle rocce, vecchie di circa tre miliardi e mezzo di anni, sono tappeti come questo, pietrificati strato su strato. Sulla terraferma ne esistono ancora. Nei deserti americani una crosta di cianobatteri lega la sabbia e la rifornisce di azoto. Dove il bestiame l’aveva calpestata, trent’anni dopo la sua partenza il suolo conteneva ancora dal 60 al 70% in meno di carbonio e di azoto.
 
 Chi cercasse sulla Terra un organismo composto di molte specie farebbe bene a cominciare da qui. Troverebbe un’obiezione. Ogni microbo del tappeto lascia discendenti per conto proprio, e il tappeto intero non ne lascia nessuno. L’ordine c’è, e la selezione che lo ha prodotto ha agito sulle parti.
 
-## Che cosa resta {#eredita}
+## Il bilancio di un’ipotesi {#eredita}
 
 Pochi scienziati hanno avuto ragione su un punto tanto importante, e torto con tanta ostinazione su altri. Margulis pensava che la fusione fra organismi diversi fosse la fonte principale delle specie nuove, e che le mutazioni contassero poco. I biologi dell’evoluzione, che trattava con durezza, non lo hanno accettato. Fuori dal mondo dei microbi i casi documentati sono rari. Negli ultimi anni mise in dubbio che il virus HIV provochi l’AIDS, contro prove che erano allora schiaccianti. Si tratta di un errore, e di un errore pericoloso.
 
@@ -330,7 +330,7 @@ Alcuni suoi critici, fra i quali George Williams, le rimproveravano di vedere co
 
 ## Dall’isola alla Terra {#terra}
 
-La prima rivoluzione dell’aria fu provocata dagli inquilini futuri delle piante. Le alghe azzurre scomponevano l’acqua per ricavarne idrogeno, e ne buttavano via l’ossigeno. Per chi viveva allora era un veleno. Ai batteri che impararono a respirarlo offrì invece una sorgente di energia molto più ricca, e furono questi a diventare mitocondri. La cellula con nucleo riunisce in sé chi produceva lo scarto e chi ne approfittò.
+La prima rivoluzione dell’aria fu provocata dagli inquilini futuri delle piante. Le alghe azzurre scomponevano l’acqua per ricavarne idrogeno, e ne eliminavano l’ossigeno. Per chi viveva allora era un veleno. Ai batteri che impararono a respirarlo offrì invece una sorgente di energia molto più ricca, e furono questi a diventare mitocondri. La cellula con nucleo riunisce in sé chi produceva lo scarto e chi ne approfittò.
 
 ```figura nome=isola_10
 Il decimo anello dell’isola, lo stagno, e ciò che vi corrisponde sulla Terra.
@@ -344,7 +344,7 @@ Cyperus portò a Silene i due elenchi. La scheda quarantadue regolava lo sfiato 
 
 Il meccanico Alnus propose di toglierla, e fece la prova quella sera su una macchina isolata. La pressione salì in pochi minuti. Tre altre schede, scritte negli anni seguenti da persone che ignoravano la storia, contavano sul fatto che lo sfiato si aprisse a quell’ora. Senza la vecchia nemica la serra si sarebbe allagata.
 
-Ilex domandò se la si dovesse considerare propria o estranea. Silene rispose che dodici anni prima la domanda aveva una risposta, e che ora ne aveva un’altra. Aggiunse che lo stesso valeva per gran parte degli abitanti di Themis. La scheda rimase al suo posto. Il mattino dopo il Tifone emise la prima cenere, e le tre porte vennero chiuse.
+Ilex domandò se la si dovesse considerare propria o estranea. Silene rispose che dodici anni prima la domanda aveva una risposta, e che ora ne aveva un’altra. Aggiunse che lo stesso valeva per gran parte degli abitanti di Themis. La scheda rimase al suo posto. Il mattino dopo il Tifone emise la prima cenere, e il battello postale non arrivò.
 
 ## Esercizi {#esercizi}
 

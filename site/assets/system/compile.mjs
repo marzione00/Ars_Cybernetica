@@ -8,7 +8,7 @@
 //   seed 3;                       the beginning of the random numbers
 //   show "recognised" seen(D, X, 8);
 //
-// A program is { items, duration, seed, chance }. The expressions are read by expressions.mjs.
+// A program is { items, duration, seed, chance, delayed }. The expressions are read by expressions.mjs.
 import { it } from '../common/i18n.mjs';
 import { Expressions, numbers } from './expressions.mjs';
 import { FUNCTIONS } from './functions.mjs';
@@ -40,8 +40,8 @@ class Reader extends Expressions {
       this.statement();
     }
     this.verify();
-    const { items, duration, seed, chance } = this;
-    return { items, duration, seed, chance };
+    const { items, duration, seed, chance, delayed } = this;
+    return { items, duration, seed, chance, delayed };
   }
   statement() {
     const { text, kind, line } = this.next;

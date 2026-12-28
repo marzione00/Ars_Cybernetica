@@ -18,43 +18,43 @@ Priorità: **A** fonte portante, **B** sostegno a un capitolo, **C** approfondim
 
 | Capitolo | Pagine | Contenuto | Dove serve | Priorità |
 |---|---|---|---|---|
-| Prefazione del 2000 | vii-xix | Gli errori riconosciuti, i precursori, i critici, il nome | 11, 15 | A |
-| 1 · Introductory | 1-11 | La domanda su Marte, l’entropia, l’aria come costruzione, il nome, la definizione | 3, 11 | A |
-| 2 · In the beginning | 12-29 | Il Sole debole, il ghiaccio, i tappeti scuri, gli elementi rari, l’ossigeno | 12, 13, 14 | B |
-| 3 · The recognition of Gaia | 30-43 | Il castello di sabbia, il mondo in equilibrio, il fuoco, il racconto del dottor Eeger | 8, 11 | A |
-| 4 · Cybernetics | 44-58 | Il forno, la temperatura del corpo, la scatola nera, il guadagno, il ritardo, il lago | 1, 2, 15 | A |
-| 5 · The contemporary atmosphere | 59-77 | I gas uno per uno, i flussi, il fuoco e l’ossigeno, il metano | 11, 13 | B |
-| 6 · The sea | 78-99 | Il sale, le diatomee, lo *Shackleton*, lo zolfo e lo iodio | 11, 13 | A |
-| 7 · Gaia and Man | 100-114 | L’inquinamento, l’ozono, le regioni che contano | 14 | C |
-| 8 · Living within Gaia | 115-132 | Tre proprietà di Gaia, il tempo di risposta, l’ingegnere planetario | 14, 15 | B |
-| 9 · Epilogue | 133-142 | L’intelligenza di un termostato, la previsione, il clima governato | 15 | B |
-| Definitions | 143-146 | Equilibrio e stato stazionario; l’ipotesi e la teoria | 11 | A |
+| Prefazione del 2000 | vii-xix | Gli errori riconosciuti, i precursori, i critici, il nome | 14, 18 | A |
+| 1 · Introductory | 1-11 | La domanda su Marte, l’entropia, l’aria come costruzione, il nome, la definizione | 3, 14 | A |
+| 2 · In the beginning | 12-29 | Il Sole debole, il ghiaccio, i tappeti scuri, gli elementi rari, l’ossigeno | 15, 16, 17 | B |
+| 3 · The recognition of Gaia | 30-43 | Il castello di sabbia, il mondo in equilibrio, il fuoco, il racconto del dottor Eeger | 8, 14 | A |
+| 4 · Cybernetics | 44-58 | Il forno, la temperatura del corpo, la scatola nera, il guadagno, il ritardo, il lago | 1, 2, 18 | A |
+| 5 · The contemporary atmosphere | 59-77 | I gas uno per uno, i flussi, il fuoco e l’ossigeno, il metano | 14, 16 | B |
+| 6 · The sea | 78-99 | Il sale, le diatomee, lo *Shackleton*, lo zolfo e lo iodio | 14, 16 | A |
+| 7 · Gaia and Man | 100-114 | L’inquinamento, l’ozono, le regioni che contano | 17 | C |
+| 8 · Living within Gaia | 115-132 | Tre proprietà di Gaia, il tempo di risposta, l’ingegnere planetario | 17, 18 | B |
+| 9 · Epilogue | 133-142 | L’intelligenza di un termostato, la previsione, il clima governato | 18 | B |
+| Definitions | 143-146 | Equilibrio e stato stazionario; l’ipotesi e la teoria | 14 | A |
 
 ## 3. Passi cardine
 
 | Pagine | Passo | Uso |
 |---|---|---|
-| ix | «some were serious»: la Terra mantenuta confortevole *da* e *per* i viventi era un errore; a regolarsi è l’insieme di vita, aria, mare e rocce | Capitolo 11 |
-| ix, 139-140 | La proposta di liberare clorofluorocarburi contro una glaciazione, e il suo ritiro | Capitolo 15 |
-| xviii | Redfield aveva sostenuto nel 1958 che la composizione dell’aria e del mare fosse governata dalla vita; Hutton, Vernadsky e Hutchinson come precursori | Capitolo 13 |
-| 2 | «I’d look for an entropy reduction», la risposta data ai colleghi di Pasadena | Capitolo 11 |
-| 9 | L’aria paragonata alla pelliccia di un gatto e al nido di una vespa, cose non vive costruite da vivi | Capitolo 11 |
-| 10 | La definizione originaria, un sistema «cibernetico» che cerca un ambiente ottimale | Capitolo 11 |
-| 22 | La crescita del ghiaccio come corsa senza freno, sotto un Sole più debole di un quarto | Capitolo 14 |
-| 23 | Tappeti microbici che anneriscono con la stagione, osservati da Awramik e Golubic: il colore come mezzo per scaldarsi, quattro anni prima delle margherite | Capitolo 12 |
-| 30-35 | La spiaggia liscia, le onde nella sabbia, il castello, il bambino: quattro gradi di improbabilità | Capitolo 11 |
-| 33, 36 | Tabelle 1 e 2: l’aria e il mare del mondo attuale e di un mondo in equilibrio; Venere, Marte e una Terra senza vita | Capitolo 11 |
+| ix | «some were serious»: la Terra mantenuta confortevole *da* e *per* i viventi era un errore; a regolarsi è l’insieme di vita, aria, mare e rocce | Capitolo 14 |
+| ix, 139-140 | La proposta di liberare clorofluorocarburi contro una glaciazione, e il suo ritiro | Capitolo 18 |
+| xviii | Redfield aveva sostenuto nel 1958 che la composizione dell’aria e del mare fosse governata dalla vita; Hutton, Vernadsky e Hutchinson come precursori | Capitolo 16 |
+| 2 | «I’d look for an entropy reduction», la risposta data ai colleghi di Pasadena | Capitolo 14 |
+| 9 | L’aria paragonata alla pelliccia di un gatto e al nido di una vespa, cose non vive costruite da vivi | Capitolo 14 |
+| 10 | La definizione originaria, un sistema «cibernetico» che cerca un ambiente ottimale | Capitolo 14 |
+| 22 | La crescita del ghiaccio come corsa senza freno, sotto un Sole più debole di un quarto | Capitolo 17 |
+| 23 | Tappeti microbici che anneriscono con la stagione, osservati da Awramik e Golubic: il colore come mezzo per scaldarsi, quattro anni prima delle margherite | Capitolo 15 |
+| 30-35 | La spiaggia liscia, le onde nella sabbia, il castello, il bambino: quattro gradi di improbabilità | Capitolo 14 |
+| 33, 36 | Tabelle 1 e 2: l’aria e il mare del mondo attuale e di un mondo in equilibrio; Venere, Marte e una Terra senza vita | Capitolo 14 |
 | 45, 57-58 | Il tremore di chi corregge troppo, e il ritardo che muta la correzione in oscillazione | Capitolo 1 |
 | 49-52 | La temperatura del corpo come accordo fra cinque processi, secondo Benzinger | Capitolo 2 |
-| 53-54 | Come riconoscere un regolatore senza aprirlo: disturbarlo con delicatezza e osservare che cosa resta fermo | Capitoli 1 e 15 |
+| 53-54 | Come riconoscere un regolatore senza aprirlo: disturbarlo con delicatezza e osservare che cosa resta fermo | Capitoli 1 e 18 |
 | 58 | Il lago, regolatore naturale privo di vita, e l’avvertimento di non attribuirlo a Gaia | Capitolo 1 |
-| 80-87 | L’età del mare ricavata dal sale, il limite del 6%, i bacini che evaporano | Capitolo 13 |
-| 94-98 | Il viaggio dello *Shackleton*, 1971: dimetilsolfuro, ioduro di metile, clorofluorocarburi | Capitolo 11 |
-| 119, 123 | Tempo di risposta e guadagno; il cambiamento lento che si scopre tardi | Capitolo 14 |
-| 120 | La definizione di Margulis: ogni specie modifica l’ambiente per riprodursi meglio, e Gaia è la somma | Capitolo 12 |
-| 123-124 | L’uomo costretto a fare per sempre l’ingegnere del pianeta | Capitolo 15 |
-| 137-138 | È intelligente, in un senso limitato, ogni sistema che dia la risposta giusta ad almeno una domanda | Capitolo 15 |
-| 144 | L’ipotesi originaria «we now know to be wrong»; la regolazione come proprietà dell’intero sistema | Capitolo 11 |
+| 80-87 | L’età del mare ricavata dal sale, il limite del 6%, i bacini che evaporano | Capitolo 16 |
+| 94-98 | Il viaggio dello *Shackleton*, 1971: dimetilsolfuro, ioduro di metile, clorofluorocarburi | Capitolo 14 |
+| 119, 123 | Tempo di risposta e guadagno; il cambiamento lento che si scopre tardi | Capitolo 17 |
+| 120 | La definizione di Margulis: ogni specie modifica l’ambiente per riprodursi meglio, e Gaia è la somma | Capitolo 15 |
+| 123-124 | L’uomo costretto a fare per sempre l’ingegnere del pianeta | Capitolo 18 |
+| 137-138 | È intelligente, in un senso limitato, ogni sistema che dia la risposta giusta ad almeno una domanda | Capitolo 18 |
+| 144 | L’ipotesi originaria «we now know to be wrong»; la regolazione come proprietà dell’intero sistema | Capitolo 14 |
 
 ## 4. Le due voci del libro
 
@@ -66,7 +66,7 @@ Priorità: **A** fonte portante, **B** sostegno a un capitolo, **C** approfondim
 | Clorofluorocarburi contro il gelo | Una possibilità alla nostra portata (p. 139) | Una sciocchezza (p. ix) |
 | Il genere del testo | Una narrazione, con la riserva che Gaia non è cosciente | Una «lettera» che non si rivolge agli scienziati (pp. xii, xiv) |
 
-Lo scarto fra le colonne è materia del capitolo 11. L’accusa che i critici rivolsero all’ipotesi, di attribuire uno scopo al pianeta, trova appoggio nella prima e risposta nella seconda.
+Lo scarto fra le colonne è materia del capitolo 14. L’accusa che i critici rivolsero all’ipotesi, di attribuire uno scopo al pianeta, trova appoggio nella prima e risposta nella seconda.
 
 ## 5. Modelli realizzati e valori di controllo
 
@@ -88,9 +88,9 @@ Con i dati di p. 80 (1,2 miliardi di chilometri cubi, 3,4% di sale, 540 milioni 
 | Argomento | Capitolo | Figure |
 |---|---|---|
 | Il lago che si regola | 1 | banco `lago` |
-| La spiaggia, il mondo in equilibrio, il viaggio dello *Shackleton*, la correzione del 2000 | 11 | `spiaggia` |
-| Il sale del mare | 13 | `sale`, banco `sale` |
-| La proposta del 1979, il ritiro, l’ingegnere del pianeta | 15 | nel testo |
+| La spiaggia, il mondo in equilibrio, il viaggio dello *Shackleton*, la correzione del 2000 | 14 | `spiaggia` |
+| Il sale del mare | 16 | `sale`, banco `sale` |
+| La proposta del 1979, il ritiro, l’ingegnere del pianeta | 18 | nel testo |
 
 Restano disponibili per un ampliamento i processi della temperatura corporea (pp. 50-54), i tappeti che si scuriscono con il freddo (p. 23) e il tempo di risposta (p. 119).
 

@@ -156,6 +156,29 @@ export class Garden {
     return this.frames.at(-1).length;
   }
 }
+/** Flocks that live apart: see populations.mjs. courses holds the animals of each one, year after year, until it is gone. */
+export class Flocks {
+  static letter = 'f';
+  constructor({ courses, room }) {
+    Object.assign(this, { courses, room });
+  }
+  get amount() {
+    return this.courses.length;
+  }
+}
+/**
+ * An archipelago: see populations.mjs. years holds, for each year, whether each islet is inhabited; barren says which
+ * islets can never be.
+ */
+export class Archipelago {
+  static letter = 'i';
+  constructor({ years, barren }) {
+    Object.assign(this, { years, barren });
+  }
+  get amount() {
+    return this.barren.length;
+  }
+}
 const KINDS = [
   Strings,
   Network,
@@ -169,6 +192,8 @@ const KINDS = [
   Lamps,
   Worlds,
   Garden,
+  Flocks,
+  Archipelago,
 ];
 /** The letter of a value; that of a number is n. */
 export const letterOf = value => KINDS.find(kind => value instanceof kind)?.letter ?? 'n';

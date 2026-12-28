@@ -1,4 +1,4 @@
-// The matches of «Coabitanti» without a reader, whose results chapter 15 quotes and its figure draws.
+// The matches of «Coabitanti» without a reader, whose results chapter 18 quotes and its figure draws.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { LASTED, MATCHES } from '../../site/assets/figures/comparison/matches.mjs';
@@ -6,7 +6,7 @@ import { SPECIES } from '../../site/assets/game/rules.mjs';
 import { TASTES, cast, trials } from '../../site/assets/game/trials.mjs';
 import { quoted } from '../support/quoted.mjs';
 
-const { says } = quoted('15-regolatori.md');
+const { says } = quoted('18-regolatori.md');
 const last = options => [...trials(MATCHES, options)].at(-1);
 const ANHELA = 1;
 const mean = list => list.reduce((a, b) => a + b, 0) / list.length;

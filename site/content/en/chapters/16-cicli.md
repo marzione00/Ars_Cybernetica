@@ -22,11 +22,11 @@ The journey of the carbon on the Earth. A complete cycle lasts hundreds of milli
 
 On the Earth the cycle comprises the volcanoes, the air, the rocks, the rivers and the bottom of the sea. It is linked with another circulation, much more rapid, in which the plants take carbon dioxide from the air and restore it when they die and decompose. That circulation is enormous and almost balanced. Every year there pass between the air and living beings quantities of carbon about a thousand times greater than those of the volcanoes. For a history of millions of years, however, only what enters and leaves the circuit counts, and what enters passes through the volcanoes, what leaves through the rocks.
 
-The quantity of carbon contained in the air and in the sea is equal to about four hundred thousand years of emissions of the volcanoes. Chapter 11 had drawn from this a reason for disquiet. A reservoir that is renewed in so short a time can be exhausted in as much.
+The quantity of carbon contained in the air and in the sea is equal to about four hundred thousand years of emissions of the volcanoes. Chapter 14 had drawn from this a reason for disquiet. A reservoir that is renewed in so short a time can be exhausted in as much.
 
 ## A valve that nobody sets {#valvola}
 
-In 1981 James Walker, Paul Hays and James Kasting answered the question that Ebelmen had not asked. Rocks dissolve faster when it is warmer, like sugar in tea. An air richer in carbon dioxide retains more heat. When the gas accumulates the Earth grows warmer, the rocks consume more of it and the accumulation stops. When it is scarce the Earth grows cooler, the consumption slows down and the volcanoes replenish it. The three authors proposed that the temperature is where it is because at that temperature the rocks consume exactly what the volcanoes pour in.
+In 1981 James Walker, Paul Hays and James Kasting answered the question that Ebelmen had not asked. Rocks dissolve faster when it is warmer, as happens in almost all chemical reactions. An air richer in carbon dioxide retains more heat. When the gas accumulates the Earth grows warmer, the rocks consume more of it and the accumulation stops. When it is scarce the Earth grows cooler, the consumption slows down and the volcanoes replenish it. The three authors proposed that the temperature is where it is because at that temperature the rocks consume exactly what the volcanoes pour in.
 
 ```figura nome=incontro
 The consumption of the rocks and the emissions of the volcanoes. The meeting point is a stable equilibrium.
@@ -109,7 +109,7 @@ The loops of the climate according to the time in which they act. Every mark on 
 
 The figure shows an unhappy circumstance. The quickest loops are for the most part those that aggravate the variations. Between them and the thermostat there is a long interval in which a disturbance can grow before anything stops it. Chapter 1 had established that a delay can transform a correction into an oscillation. Here the delay has another effect, and leaves the door open to changes that are completed before the correction begins.
 
-## Whom the mosses benefit {#muschi}
+## The benefit of the mosses {#muschi}
 
 On the stones of the greenhouse there grew mosses. The doctor Silene lifted one with a pair of tongs, on the other side of the pane, and showed that the rock beneath it was more worn. Roots, fungi and lichens dissolve the stone with their own acids and keep it moist. They do so to obtain potassium, phosphorus and iron from it. The climate has no part in the matter, and the moss that wears away the rock to feed itself cools the air of all in the same measure, which is negligible.
 
@@ -148,7 +148,7 @@ In the formula the action of the living appears beside that of the volcanoes, in
 
 The cooling was useful to some and harmful to others. When, about three hundred and eighty million years ago, the first forests appeared, their roots attacked the ground in depth. The carbon dioxide decreased, and in all probability this contributed to a long glacial age. The trees had gained potassium.
 
-## When heat is harmful {#gobba}
+## The harm of excessive heat {#gobba}
 
 The indifference of the mosses concerns their purpose. Their vigour, on the contrary, depends on the temperature, and this introduces life into the loop in a different way.
 
@@ -236,11 +236,11 @@ show "microbes that take nitrogen from the air" x;
 
 To take nitrogen from the air costs much energy, and those who do so grow more slowly than the others. When dissolved nitrogen abounds these microbes lose the race. When it is scarce the ordinary plankton slows down, they prevail, and in dying they leave in the water what they have gathered. Multiply the destruction by ten. The proportion changes by a few tenths, and the microbes become ten times more numerous.
 
-It is the mechanism of the daisies. Two species live together only when they grow equally fast, and this fixes the proportion, at a little less than sixteen. The part that is missing is the cost. Chapter 12 had shown that a loop of this type requires a condition, that the common benefit be a by-product of the private benefit. Here the condition is satisfied. Whoever takes nitrogen from the air keeps it for himself as long as he lives, and competition rewards him precisely when the others are short of it.
+It is the mechanism of the daisies. Two species live together only when they grow equally fast, and this fixes the proportion, at a little less than sixteen. The part that is missing is the cost. Chapter 15 had shown that a loop of this type requires a condition, that the common benefit be a by-product of the private benefit. Here the condition is satisfied. Whoever takes nitrogen from the air keeps it for himself as long as he lives, and competition rewards him precisely when the others are short of it.
 
 Phosphorus and iron do not offer the same possibility, because in the air there is no reserve from which to take them. Hawaii gives a proof of it arranged by age. In the forests grown on lavas three hundred years old nitrogen is lacking, which the microbes have not yet gathered. In those of four million years phosphorus is lacking, which the rains have carried away or which has been locked into insoluble minerals. It will return there when the bottom of the sea is raised. In a part of the oceans iron is lacking. In 1993 an expedition dissolved 445 kilograms of it in 64 square kilometres of the Pacific, and in a few days the plankton began to grow four times as fast. A well arranged competition regulates what somebody knows how to produce, and can do nothing against what does not arrive.
 
-## Why the sea is not saltier {#sale}
+## The salinity of the sea {#sale}
 
 In 1715 the astronomer Edmond Halley proposed to measure the age of the world with salt. The rivers carry a little of it to the sea every year, the water evaporates and the salt remains. In 1899 the geologist John Joly carried out the calculation, and found about ninety million years. The Earth is fifty times older. Joly had carefully measured a different quantity, the residence time. The salt must have a way out.
 
@@ -271,7 +271,7 @@ run 600;
 show "salt" S;
 ```
 
-```calcolo titolo="How much the salt swings"
+```calcolo titolo="The size of the oscillations"
 Let the rivers bring in a time $T$ all the salt contained in the sea, and let the gulfs close at random, on average every $g$. If the mean level is to stay equal to one each must take away the fraction $f = g/T$. The mean square $m$ of the salt follows
 
 $$m' = \frac{2}{T} - \frac{1}{g} \left[ 1 - (1 - f)^2 \right] m$$
@@ -289,11 +289,11 @@ Salt could have been the ideal case for Gaia, a vital quantity held within narro
 
 | Aspect | The rocks and the volcanoes | The clouds of the plankton | The nitrogen of the sea |
 | --- | --- | --- | --- |
-| What is regulated | The temperature, through carbon dioxide | The temperature, through the clouds | Nitrogen in relation to phosphorus |
-| Who closes the loop | The chemistry of the rock, which life accelerates | The algae | Microbes in competition |
-| Who gains by acting | Nobody | Nobody, the clouds form elsewhere | Whoever acts |
-| How much time is needed | Hundreds of thousands of years | Days or weeks | Thousands of years |
-| What the measurements say | The mechanism exists, its strength is debated | Two links have not held | Accepted, with imperfect exactness |
+| Quantity regulated | The temperature, through carbon dioxide | The temperature, through the clouds | Nitrogen in relation to phosphorus |
+| Element that closes the loop | The chemistry of the rock, which life accelerates | The algae | Microbes in competition |
+| Beneficiary of the action | Nobody | Nobody, the clouds form elsewhere | Whoever acts |
+| Time required | Hundreds of thousands of years | Days or weeks | Thousands of years |
+| Outcome of the measurements | The mechanism exists, its strength is debated | Two links have not held | Accepted, with imperfect exactness |
 
 The third row answers the question with which the preceding chapter closed. A loop that nobody gains by closing can exist. The thermostat of the rocks proves it, and needs no advantage because it needs no living being. Where instead the loop passes through the behaviour of organisms, the one that stands the test is the one in which each acts for himself.
 
@@ -303,8 +303,8 @@ The Earth thus appears regulated in part and in different ways. Some proportions
 
 Bryum is an Earth in miniature, and differs from the original above all in its clock. The stove takes the place of the volcanoes, the stones that of the continents, the white crust that of the limestone that gathers in the seas. The stones of the greenhouse have been crushed, and offer the water an enormous surface compared with the air that they have to clean. What on the Earth requires hundreds of thousands of years is accomplished there in a few days.
 
-```figura nome=isola_13
-The thirteenth loop of the island, Bryum, and what answers to it on the Earth.
+```figura nome=isola_16
+The sixteenth loop of the island, Bryum, and what answers to it on the Earth.
 ```
 
 The miniature clarifies a point on which those who defend Gaia and those who criticise it can agree. The loop of the rocks would work in a greenhouse without mosses, and with the mosses it works at a lower temperature. Life has entered it like a workman who speeds up a machine already in motion. In the loop of nitrogen, on the other hand, it occupies every place, and if it were removed nothing would be left to regulate.
@@ -317,7 +317,7 @@ On the thirtieth day frost appeared on the panes of the greenhouse. It was a whi
 
 ## Exercises {#esercizi}
 
-### Exercise: Weary volcanoes {#vulcani_stanchi}
+### Exercise: Less active volcanoes {#vulcani_stanchi}
 
 The activity of the volcanoes is reduced to a half. Calculate the temperature at which the thermostat of the rocks settles. Then calculate the temperature if, with the volcanoes of today, the Sun warmed the Earth by ten degrees more. Finally determine what activity of the volcanoes would exactly compensate that increase.
 

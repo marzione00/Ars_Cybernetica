@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-dnlsD4GGr7zyTqU3ITu72IHvfsE4KX+gAPGKAVfLckA='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-vtHASegRk89HUCFqhDMBEQwXX1HYRTuCPfNSYqn2yQU='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="author" content="Marzio De Corato">
@@ -64,7 +64,7 @@
   "./assets/system/life.mjs": "sha384-VVEwCZNJ2dlvaZ3nHHnsAjig83M2OzE5NVG/C+sJad+JCfWP0ISx5WMeSqUvqvgB",
   "./assets/system/noise.mjs": "sha384-5Jq0/tBvIwMqZVBJl+KlvTYtHmQOTgOnIhrbXse7VrD8gzi9XfswFq7TtuAfqBs7",
   "./assets/system/random.mjs": "sha384-YUrNUgVTTv1ZvGsFFX5LwoV9oWAwPVb1t/iL2MiH5OE0fqM6VhqgK1FMD76nvKKm",
-  "./assets/system/values.mjs": "sha384-U6IBM+5WsZAvVVAS5N366bBvh4NjoAl+ClRk7X0mPKV+iH2biUWg8QJyMbfNvzTT"
+  "./assets/system/values.mjs": "sha384-5/zvoHw/vGyxkN56HohILIm1+zY7dvNHClcTxlyscImvuNz7wllzN7xdUnbO/X9d"
  }
 }</script>
   <script type="module" src="assets/duel/main.mjs" integrity="sha384-841u4qaQWEOfRAsi0UuAL218JXZOeYVHU0Mt0fRC9XZjtLjZZLushlWwBItMhxMS"></script>
@@ -95,17 +95,21 @@
             <li><a href="./autoimmunita/"><span>8</span> La difesa che ferisce</a></li>
             <li><a href="./coevoluzione/"><span>9</span> Correre per restare fermi</a></li>
           </ul>
-          <p>Gaia</p>
+          <p>Ecologia</p>
           <ul>
             <li><a href="./simbiosi/"><span>10</span> La vita in comune</a></li>
-            <li><a href="./gaia/"><span>11</span> Le definizioni di Gaia</a></li>
-            <li><a href="./daisyworld/"><span>12</span> Il mondo delle margherite</a></li>
-            <li><a href="./cicli/"><span>13</span> I cicli della Terra</a></li>
-            <li><a href="./instabilita/"><span>14</span> Le soglie del clima</a></li>
+            <li><a href="./popolazioni/"><span>11</span> I limiti della crescita</a></li>
+          </ul>
+          <p>Gaia</p>
+          <ul>
+            <li><a href="./gaia/"><span>14</span> Le definizioni di Gaia</a></li>
+            <li><a href="./daisyworld/"><span>15</span> Il mondo delle margherite</a></li>
+            <li><a href="./cicli/"><span>16</span> I cicli della Terra</a></li>
+            <li><a href="./instabilita/"><span>17</span> Le soglie del clima</a></li>
           </ul>
           <p>Confronto</p>
           <ul>
-            <li><a href="./regolatori/"><span>15</span> Regolatori a confronto</a></li>
+            <li><a href="./regolatori/"><span>18</span> Regolatori a confronto</a></li>
           </ul>
         </div>
       </details>
@@ -119,7 +123,7 @@
             <li class="room"><a href="./museo-dei-periodi.html">Museo dei periodi</a></li>
             <li class="room"><a href="./duello.html" aria-current="page">Il duello</a></li>
             <li><a href="./lampade.html">Le lampade di Kauffman</a></li>
-            <li><a href="./pianeta.html">Costruisci un pianeta</a></li>
+            <li><a href="./pianeta.html">Laboratorio planetario</a></li>
             <li><a href="./gioco.html">Coabitanti</a></li>
           </ul>
         </div>
@@ -139,12 +143,12 @@
     </section>
     <div class="page play">
       <p class="lead">Due popoli sullo stesso selciato, e una regola sola per entrambi. Un sasso nasce dove ne trova tre accanto, e prende il colore della maggioranza. Nessuno dei due può togliere un sasso all’altro. Si può soltanto posare, e lasciare che la regola faccia il resto.</p>
-      <h2>Come si gioca</h2>
+      <h2>Regole del gioco</h2>
     <p>I due inizi sono uguali, a mezzo giro l’uno dall’altro. A ogni mossa si posano non più di due sassi su posti vuoti, poi passa una generazione. Dopo dieci mosse per parte il selciato prosegue da solo per altre dieci generazioni, e vince chi ha più sassi. Chi muove per ultimo dispone di un sasso solo. Si vince prima se l’altro colore scompare.</p>
     <p>L’anteprima segna i posti che la prossima generazione cambierà. Un sasso posato accanto a due avversari può farne nascere un terzo, del loro colore. Lo stesso sasso, accanto a un gruppo folto, può soffocarlo.</p>
       <h2>Tre avversari</h2>
     <p>L’avversario distratto prova dodici mosse e sceglie quella che gli lascia più sassi dopo una generazione. Quello attento ne prova settecento. Quello lungimirante guarda due generazioni avanti, e per le mosse migliori immagina la risposta dell’altro. In duecento partite giocate senza lettori il lungimirante ha battuto l’attento 165 volte. In trecento partite fra due avversari attenti i due colori hanno vinto 145 volte ciascuno, e nulla indica che convenga cominciare o seguire.</p>
-      <h2>Che cosa c’è da osservare</h2>
+      <h2>Elementi da osservare</h2>
     <p>Il colore non cambia nulla della regola, che conta i sassi senza guardarli. Eppure chi è in minoranza in un luogo vi scompare, e il suo colore si perde senza che alcun sasso sia stato tolto. L’identità dipende qui dai vicini, come nei riconoscimenti del <a href="./proprio/">capitolo 5</a>. Il <a href="./coevoluzione/">capitolo 9</a> mostra lo stesso fatto da un altro lato: ciascuno dei due cambia l’ambiente dell’altro, e una mossa buona dieci generazioni fa può non esserlo più.</p>
     </div>
   </main>

@@ -182,6 +182,20 @@ def cellula():
     return s
 
 
+def isolotti():
+    # Three islets in the sea, two of them inhabited.
+    s = Scene(centre=(32, 36))
+    s.ring(0, 0, -6, 29, stroke_dasharray='4 3')
+    for x, y, r, z, live in ((-11, -11, 10, 9, True), (13, -4, 8, 5, False), (-3, 14, 9.5, 7, True)):
+        rim = [(x + r * cos(pi * (2 * j + 1) / 6), y + r * sin(pi * (2 * j + 1) / 6)) for j in range(6)]
+        for (a, b), fill in (((5, 0), LOW), ((0, 1), DARK), ((1, 2), DARK)):
+            s.path([(*rim[a], z), (*rim[b], z), (*rim[b], -6), (*rim[a], -6)], fill=fill)
+        s.path([(*p, z) for p in rim], fill=HIGH if live else LOW)
+        for dx, dy in ((-3, -1), (3, 2)) if live else ():
+            s.ball(x + dx, y + dy, z + 2, 2.6, fill=AMBER)
+    return s
+
+
 def pianeta():
     s = Scene(centre=(32, 32))
     s.ball(0, 0, 0, 24.2, fill=LOW)
@@ -322,6 +336,7 @@ NAMES = [
     'aliante',
     'selciato',
     'lampade',
+    'isolotti',
 ]
 
 

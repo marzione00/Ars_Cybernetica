@@ -41,6 +41,7 @@ export class Expressions {
     this.depth = 0;
     this.known = new Map(); // name → { kind, moving }
     this.chance = false; // whether the program draws random numbers
+    this.delayed = false; // whether a state depends on what it was some time before
   }
 
   // ---- Words
@@ -171,7 +172,36 @@ export class Expressions {
     if (this.next.kind !== 'string') this.stop(it`Qui è attesa una stringa fra virgolette.`);
     return this.take().text.slice(1, -1);
   }
+  /** The value that a state had some time before: the run keeps the course that the state has already made. */
+  before(line, example) {
+    this.expect('(');
+    const { text } = this.next;
+    if (this.known.get(text)?.kind !== 'state')
+      this.stop(
+        it`La funzione ${'past'} si usa così: ${example}`,
+        it`Il primo valore è il nome di uno stato.`,
+        line,
+      );
+    this.take();
+    this.delayed = true;
+    this.expect(',');
+    const delay = this.deeper(() => this.expression());
+    this.expect(')');
+    if (delay.names.has('t') || [...delay.names].some(name => this.known.get(name)?.moving))
+      this.stop(it`Il ritardo non può cambiare nel tempo.`, '', line);
+    return {
+      names: new Set([text, ...delay.names]),
+      random: delay.random,
+      sets: delay.sets,
+      work(values, place) {
+        const [late] = numbers([delay.work(values, place)], line);
+        if (!(late >= 0)) throw new ProgramError(it`Il ritardo non può essere negativo.`, line);
+        return place.past && late ? place.past(text, values.get('t') - late) : values.get(text);
+      },
+    };
+  }
   call(name, line) {
+    if (name === 'past') return this.before(line, FUNCTIONS.past.example);
     const { takes, work, chance = false, share = false, example } = FUNCTIONS[name];
     const texts = takes === 't+';
     const given = this.list(() => (texts ? this.quoted() : this.deeper(() => this.expression())));

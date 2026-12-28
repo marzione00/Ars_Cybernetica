@@ -11,6 +11,8 @@ import { grid, reasons } from '../../site/assets/machine/repertoire.mjs';
 import { chart, states } from '../../site/assets/machine/map.mjs';
 import { atEnd as lampsOf, isLamps } from '../../site/assets/machine/lamps.mjs';
 import { atEnd as gardenOf, isGarden } from '../../site/assets/machine/garden.mjs';
+import { atEnd as archipelagoOf, isArchipelago } from '../../site/assets/machine/archipelago.mjs';
+import { atEnd as flocksOf, isFlocks } from '../../site/assets/machine/flocks.mjs';
 import { atEnd as worldsOf, isWorlds } from '../../site/assets/machine/worlds.mjs';
 import { atEnd as searchOf, isSearch } from '../../site/assets/machine/needles.mjs';
 import { atEnd as serviceOf, isService } from '../../site/assets/machine/office.mjs';
@@ -65,18 +67,25 @@ function mapOf(value) {
   if (outbreak) at(outbreak.end);
   return el('figure', { class: 'chart' }, node, outbreak && states(network));
 }
+/** What draws each kind of value at the end of its course; a network, or what happened there, is drawn by mapOf. */
+const ENDS = [
+  [isService, serviceOf],
+  [isSearch, searchOf],
+  [isLamps, lampsOf],
+  [isWorlds, worldsOf],
+  [isGarden, gardenOf],
+  [isRace, raceOf],
+  [isFlocks, flocksOf],
+  [isArchipelago, archipelagoOf],
+];
 /** The drawing that says most about a result. */
 function pictureOf(result, duration) {
   const [test] = result.tests;
   if (result.names.length) return courseOf(result, duration);
   if (result.drawn.length) {
     const { value } = result.drawn.at(-1);
-    if (isService(value)) return serviceOf(value);
-    if (isSearch(value)) return searchOf(value);
-    if (isLamps(value)) return lampsOf(value);
-    if (isWorlds(value)) return worldsOf(value);
-    if (isGarden(value)) return gardenOf(value);
-    return isRace(value) ? raceOf(value) : mapOf(value);
+    const draw = ENDS.find(([is]) => is(value))?.[1] ?? mapOf;
+    return draw(value);
   }
   return test ? stringsOf(test) : '';
 }
@@ -187,7 +196,7 @@ export async function chapterPage(chapter) {
   const { number, path } = chapter;
   const where = place(`${path}/index.html`, `${path}/index.html`);
   const book = manuscript(chapter);
-  const forge = labLink(where, `?${both('capitolo', 'chapter')}=${number}`);
+  const forge = labLink(where, `?${both('capitolo', 'chapter')}=${path}`);
   const write = writers(number, query => `${forge}&amp;${query}`, where);
   const sections = [];
   for (const section of book.sections) sections.push(await sectionMarkup(section, write));

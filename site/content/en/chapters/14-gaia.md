@@ -43,7 +43,7 @@ show "level of equilibrium" 0.19 * a * T;
 
 The ratio between the quantity contained in a reservoir and the quantity that passes through it in a year is called the residence time. In the air there are about $3.7 \cdot 10^{19}$ moles of oxygen, and every year respiration and the other oxidations consume $8.4 \cdot 10^{15}$ of them. The quotient is 4,400 years. In a history of billions of years it is an instant. The oxygen that we breathe has therefore been renewed innumerable times, and its quantity is the outcome of a balance, which in principle might have been upset.
 
-```calcolo titolo="How long a reservoir lasts"
+```calcolo titolo="The lifetime of a reservoir"
 Let $M$ be the quantity contained in a reservoir, $F$ the quantity that enters in a year and $k$ the fraction that leaves. One has
 
 $$M' = F - kM$$
@@ -81,13 +81,13 @@ Lovelock corrected himself on three points. In the reprint of 1987 he acknowledg
 
 A hypothesis is also worth what it leads one to look for. Sulfur is necessary to every living thing, and the rivers carry it continually from the land to the sea. If the land is not to be left without it something must bring it back through the air. The treatises pointed to hydrogen sulfide, the gas of rotten eggs. Lovelock doubted it, since sea water destroys it quickly and nobody smelt it on the open sea. He knew that certain algae produce dimethyl sulfide. In 1971 he embarked on the research ship *Shackleton*, which was going from Wales to Antarctica, with an instrument built at home, and found that gas in the water along the whole route.
 
-The same instrument saw something else. Wherever the ship passed the air contained traces of the gases used in spray cans and refrigerators, which no living thing produces and which nothing seemed to destroy. In 1974 Mario Molina and Sherwood Rowland showed where they ended up. They rise for decades, and high up they consume the ozone.
+The same instrument saw something else. Wherever the ship passed the air contained traces of the gases used in spray cans and refrigerators, which no living thing produces and which nothing seemed to destroy. In 1974 Mario Molina and Sherwood Rowland showed their destination. They rise for decades, and high up they consume the ozone.
 
-The prediction about sulfur succeeded, and it is worth asking which rung it strengthened. That life closes the cycle of sulfur belongs to the second version, in which environment and living things modify each other. That the cycle keeps something at a value is a different statement, and chapter 13 will tell how it went when somebody tried to measure it.
+The prediction about sulfur succeeded, and it is worth asking which rung it strengthened. That life closes the cycle of sulfur belongs to the second version, in which environment and living things modify each other. That the cycle keeps something at a value is a different statement, and chapter 16 will tell how it went when somebody tried to measure it.
 
 ## A dispute of sixty years before {#bosco}
 
-To geologists the discussion about Gaia seemed new. Ecologists had already had it about a wood. In 1916 the American Frederic Clements maintained that a forest is an organism. It is born on bare ground, goes through ages that always follow in the same order, reaches an adult form, and if it is wounded it rebuilds itself. The following year Henry Gleason replied that these are plants that happen to be in the same place. Each species grows where it finds the conditions that suit it, and is indifferent to the companions it meets.
+To geologists the discussion about Gaia seemed new. Ecologists had already had it about a wood. In 1916 the American Frederic Clements maintained that a forest is an organism. It is born on bare ground, goes through ages that always follow in the same order, reaches an adult form, and if it is wounded it rebuilds itself. The following year Henry Gleason replied that these are plants that have come by chance to the same place. Each species grows where it finds the conditions that suit it, and is indifferent to the companions it meets.
 
 ```figura nome=bosco
 Six species of tree along a slope. The curves are invented, and show what each of the two opinions would lead one to expect.
@@ -99,7 +99,7 @@ The word that took its place was born of the same discussion. In 1935 the Englis
 
 Gaia repeats the dispute on a larger scale, with a disadvantage that the ecologists did not have. Woods are compared by the hundred. Of inhabited planets one is known.
 
-## Three clues and what they are worth {#indizi}
+## The value of three clues {#indizi}
 
 Toby Tyrrell, an oceanographer of Southampton, has devoted a book to examining the clues that Lovelock had presented. He has reduced them to three. The environment is very well suited to those who live in it. The air and the sea are in large measure the work of life. Conditions have remained stable for billions of years.
 
@@ -150,7 +150,7 @@ In ten million years the occasions are six, and the probability of coming throug
 
 The reasoning proves one thing with certainty. A planet governed by chance alone, with probabilities of that size, would not have lasted. It proves less than it seems to if it is used to establish the quality of the mechanism. Between a coin tossed each time and an infallible thermostat there are all the intermediate degrees, and the argument excludes only the first extreme. It overlooks, besides, who is carrying out the calculation.
 
-## Who can ask the question {#osservatore}
+## The effect of the observer {#osservatore}
 
 To ask why a planet has remained habitable somebody is needed who can reason. On the Earth his appearance required more than three billion years of evolution without interruptions. A planet that became sterile after a billion years has nobody to ask the question. Every observer, wherever he may be, therefore discovers that his own planet has been habitable for a long time, whatever the probability that this should happen. Andrew Watson, whom we shall find again in the next chapter as a collaborator of Lovelock, was among the first to apply this consideration to Gaia. It bears the name of weak anthropic principle, and that of observer selection effect describes it better.
 
@@ -172,7 +172,7 @@ It remained to be measured how much mechanism and luck were worth when they act 
 
 The following bench contains a reduced version of that experiment. Every planet has eight reference temperatures, and at each of them a random push. The history is gone through twice. The first is the one that is drawn. The second serves to answer a question that no inhabitant could put to his own history, namely what would have happened on beginning again.
 
-```banco nome=pianeti titolo="Planets at random" vista=worlds
+```banco nome=pianeti titolo="Planets drawn by lot" vista=worlds
 // A hundred planets with feedbacks drawn by lot, followed for three billion years.
 
 // How strong the feedbacks are, in degrees for every hundred million years.
@@ -205,7 +205,7 @@ where $\sigma^2$ is the variance of the $p_i$. If all the probabilities are equa
 For the Earth $\bar{p}$ and $\sigma^2$ are unknown. A single planet, met because it has succeeded, allows us to say that its own $p$ is not nil.
 ```
 
-Tyrrell found that almost nine planets in a hundred succeeded at least once, and that only one, among a hundred thousand, succeeded all hundred times. He concluded that the long habitability of the Earth was probably an outcome that might have been different. The model is no description of the Earth, whose feedbacks have not been drawn by lot and can be studied one by one. Chapter 13 will do so. Its usefulness lies in having replaced a choice between two words, luck and mechanism, with a measurement that admits intermediate values.
+Tyrrell found that almost nine planets in a hundred succeeded at least once, and that only one, among a hundred thousand, succeeded all hundred times. He concluded that the long habitability of the Earth was probably an outcome that might have been different. The model is no description of the Earth, whose feedbacks have not been drawn by lot and can be studied one by one. Chapter 16 will do so. Its usefulness lies in having replaced a choice between two words, luck and mechanism, with a measurement that admits intermediate values.
 
 ```banco nome=regolati titolo="The same experiment with a thermostat" vista=worlds
 // Planets to which a regulation is added that calls them back towards twenty-five degrees.
@@ -234,7 +234,7 @@ A planet that changes arrangement. The duration of each is drawn by lot between 
 
 In 2018 Tim Lenton and five colleagues gave the name of sequential selection to a process of this type. When the activity of organisms makes the environment unstable an upheaval follows, many species become extinct and a different arrangement begins. When it makes it stable the arrangement lasts. An observer who arrives at random will almost certainly find a durable arrangement.
 
-```calcolo titolo="What is found by whoever arrives at random"
+```calcolo titolo="The expectation of a random observer"
 Let the duration $L$ of an arrangement be drawn in such a way that every power of ten between 1 and 1,000 is equally likely. The median duration is then the root of 1,000, about 32.
 
 An instant taken at random falls in an arrangement with a probability proportional to its duration. The probability that the arrangement met lasts less than $x$ is
@@ -266,8 +266,8 @@ Another measure comes from the textbooks. *Ecology* by Michael Cain, William Bow
 
 From this chapter on the direction is reversed. The Earth is the subject, and the island serves to understand it. The three sealed greenhouses have over the Earth an advantage that no geologist possesses. They are three, they start from different conditions and they can be opened again.
 
-```figura nome=isola_11
-The eleventh loop of the island, the sealed greenhouses, and what answers to it on the Earth.
+```figura nome=isola_14
+The fourteenth loop of the island, the sealed greenhouses, and what answers to it on the Earth.
 ```
 
 The Earth is a greenhouse of which we possess a single register, written by those who still live in it. Two ways are left for judging it. One can build similar greenhouses on paper, as Tyrrell did with his hundred thousand planets. One can also look through the glass, search for the loops one by one and ask what each would do if the disturbance were greater. The two following chapters take the second way, the first with the flowers of Bellis and the second with the stones of Bryum.

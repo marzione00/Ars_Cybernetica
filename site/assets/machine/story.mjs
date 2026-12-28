@@ -3,6 +3,8 @@ import { it } from '../common/i18n.mjs';
 import { number, percent, whole } from '../common/numbers.mjs';
 import { degree } from '../system/network.mjs';
 import {
+  Archipelago,
+  Flocks,
   Garden,
   Lamps,
   Network,
@@ -85,6 +87,10 @@ function gardenOf(name, { amount, n, frames, cycle, entered }) {
     ? told + it` La figura non si è ancora ripetuta.`
     : told + it` Dalla generazione ${whole(entered)} la figura si ripete ogni ${whole(cycle)}.`;
 }
+const flocksOf = (name, { amount, courses }) =>
+  it`${name} è la storia di ${whole(amount)} branchi per cento anni: ne sono scomparsi ${whole(courses.filter(course => !course.at(-1)).length)}.`;
+const archipelagoOf = (name, { amount, years, barren }) =>
+  it`${name} è un arcipelago seguito per ${whole(years.length - 1)} anni: gli isolotti sono ${whole(amount)}, quelli perduti ${whole(barren.filter(Boolean).length)}, e alla fine ne sono abitati ${whole(years.at(-1).filter(Boolean).length)}.`;
 const TOLD = [
   [Strings, setOf],
   [Network, networkOf],
@@ -98,6 +104,8 @@ const TOLD = [
   [Lamps, lampsOf],
   [Worlds, worldsOf],
   [Garden, gardenOf],
+  [Flocks, flocksOf],
+  [Archipelago, archipelagoOf],
 ];
 /** What an instruction has put under a name. */
 function made(name, value) {

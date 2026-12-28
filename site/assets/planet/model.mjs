@@ -1,5 +1,5 @@
-// A planet built by the reader: the balance of heat of chapter 14, the rocks and the volcanoes of chapter 13, the daisies
-// of chapter 12, the accidents of chapter 11. Time is in millions of years since the birth of the star, carbon dioxide in
+// A planet built by the reader: the balance of heat of chapter 17, the rocks and the volcanoes of chapter 16, the daisies
+// of chapter 15, the accidents of chapter 14. Time is in millions of years since the birth of the star, carbon dioxide in
 // units of its value before industry, temperatures are in degrees.
 import { generator } from '../system/random.mjs';
 
@@ -10,7 +10,7 @@ const [SUNLIGHT, STEFAN, ZERO, LEAK] = [1361, 5.67e-8, 273, 0.61];
 const [ICY, CLEAR, MELTING, WIDTH] = [0.7, 0.3, -8, 5]; // the light sent back by ice and by open sea
 const [WATTS, MORE] = [10, 0.7]; // for each doubling of the carbon dioxide, vapour included, and how much they increase
 const BARE = -40; // what is lost at the most, when the air has almost no carbon dioxide
-const [DIRECT, SCALE, RESIDENCE] = [0.3, 13.7, 0.4]; // the rocks, as in chapter 13
+const [DIRECT, SCALE, RESIDENCE] = [0.3, 13.7, 0.4]; // the rocks, as in chapter 16
 const [WILLING, PALE] = [22, 0.05]; // the temperature that daisies prefer, and how much they change the light sent back
 const THICK = 300; // the carbon dioxide of the first air, when there are volcanoes
 const [LEAST, MOST] = [1e-3, 1e5]; // what the air can hold, whatever the accidents

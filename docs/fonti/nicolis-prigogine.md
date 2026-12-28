@@ -18,32 +18,32 @@ Priorità: **A** fonte portante, **B** sostegno a un capitolo, **C** approfondim
 
 | Capitolo | Pagine | Contenuto | Dove serve | Priorità |
 |---|---|---|---|---|
-| I | 7-53 | Autoorganizzazione in fisica, chimica e biologia; clima (par. 8) | 3, 13, 14 | A |
+| I | 7-53 | Autoorganizzazione in fisica, chimica e biologia; clima (par. 8) | 3, 16, 17 | A |
 | II | 54-92 | Non equilibrio, *feedback*, entropia, stabilità, biforcazione | 1, 3 | A |
 | III | 93-168 | Spazio delle fasi, cicli limite, attrattori, automi cellulari | 1, 3 | B |
-| IV | 169-223 | Fluttuazioni, transizioni fra stati, informazione | 3, 14 | B |
+| IV | 169-223 | Fluttuazioni, transizioni fra stati, informazione | 3, 17 | B |
 | V | 224-250 | Irreversibilità e fondamenti della meccanica | nessuno | C |
-| VI | 251-278 | Risposta immunitaria, clima, insetti sociali, sistemi umani | 8, 14 | A |
-| App. A, B | 281-302 | Stabilità lineare e biforcazione | 1, 14 | B |
+| VI | 251-278 | Risposta immunitaria, clima, insetti sociali, sistemi umani | 8, 17 | A |
+| App. A, B | 281-302 | Stabilità lineare e biforcazione | 1, 17 | B |
 | App. C | 303-310 | Moti risonanti nei sistemi conservativi | nessuno | C |
-| App. D | 311-317 | Attrattore climatico ricavato da una serie temporale | 14 | B, con cautela |
+| App. D | 311-317 | Attrattore climatico ricavato da una serie temporale | 17 | B, con cautela |
 | App. E | da 318 | Processi primordiali e cosmologia | nessuno | C |
 
 ## 3. Passi cardine
 
 | Pagine | Passo | Uso |
 |---|---|---|
-| 48-49 | Ghiaccio e albedo come ciclo di *feedback* positivo; il clima come sistema lontano dall’equilibrio | Capitolo 14 |
+| 48-49 | Ghiaccio e albedo come ciclo di *feedback* positivo; il clima come sistema lontano dall’equilibrio | Capitolo 17 |
 | 66-67 | Biosfera in stato di non equilibrio; piccole deviazioni accolte o amplificate | Capitolo 3 |
 | 67-72 | Non linearità e *feedback*; attivazione e inibizione enzimatica | Capitolo 1 |
 | 74 | Bilancio dell’entropia di un sistema aperto: scambio con l’esterno e produzione interna | Capitolo 3 |
 | 158-163 | Automi cellulari e attrattori come strumenti di riconoscimento | Capitoli 3 e 5 |
-| 196 | La complessità è collocata fra il disordine e un’uniformità paragonata a un fossile, che gli autori chiamano stato «omeostatico» | Capitoli 3 e 15 |
+| 196 | La complessità è collocata fra il disordine e un’uniformità paragonata a un fossile, che gli autori chiamano stato «omeostatico» | Capitoli 3 e 18 |
 | 258-261 | Modello della risposta immunitaria contro cellule che proliferano, equazioni 6.3-6.6 | Capitolo 8 |
-| 264-266 | Bilancio energetico della Terra, tre stati stazionari, transizioni indotte dalle fluttuazioni, equazioni 6.7-6.9 | Capitolo 14 |
+| 264-266 | Bilancio energetico della Terra, tre stati stazionari, transizioni indotte dalle fluttuazioni, equazioni 6.7-6.9 | Capitolo 17 |
 | 267-274 | Reclutamento delle formiche: l’imprecisione individuale favorisce la scoperta di nuove fonti | nessuno |
 
-Il passo di p. 196 ha rilievo nel confronto finale. L’omeostasi vi è trattata come perdita di complessità, mentre per Lovelock è il segno distintivo di Gaia. Il capitolo 15 espone la differenza di significato.
+Il passo di p. 196 ha rilievo nel confronto finale. L’omeostasi vi è trattata come perdita di complessità, mentre per Lovelock è il segno distintivo di Gaia. Il capitolo 18 espone la differenza di significato.
 
 ## 4. Due sistemi, una struttura
 
@@ -87,9 +87,9 @@ Il libro non fornisce valori numerici per la figura 6.5. Con parametri scelti pe
 |---|---|---|
 | Celle di Bénard | 3 | `celle`, `rami` |
 | Risposta immunitaria con saturazione, isteresi | 8 | `squadra`, `valli`, `ritorno` |
-| Bilancio di energia della Terra | 14 | `calore`, `valle`, `andata`, `famiglia` |
-| Risonanza stocastica | 14 | `coro`, `accordo` |
-| La complessità fra due modi di perderla (p. 196) | 15 | nel testo |
+| Bilancio di energia della Terra | 17 | `calore`, `valle`, `andata`, `famiglia` |
+| Risonanza stocastica | 17 | `coro`, `accordo` |
+| La complessità fra due modi di perderla (p. 196) | 18 | nel testo |
 
 Le formiche e il tasso di errore nella ricerca sono rimasti fuori da Ars Cybernetica.
 

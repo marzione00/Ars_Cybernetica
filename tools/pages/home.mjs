@@ -1,4 +1,4 @@
-// The first page: the four parts with their chapters.
+// The first page: the parts with their chapters.
 import { EN, both } from '../../site/assets/common/i18n.mjs';
 import { CHAPTERS, titleOf } from '../../site/assets/chapters/chapters.mjs';
 import { drawn } from '../../site/assets/figures/index.mjs';
@@ -48,12 +48,12 @@ ${chapters.map(card).join('\n')}
         <p class="tools"><a class="button primary" href="${where.home}${CHAPTERS[0].path}/">${both('Comincia dal capitolo 1', 'Begin with chapter 1')}</a> <a class="button" href="${labLink(where)}">${both('Apri la fucina', 'Open the forge')}</a></p>
       </div>
       <p class="lead">${both(
-        'Un percorso interattivo sui sistemi che si regolano, con una fucina per costruirli. La prima parte tratta delle macchine che correggono un errore e dell’ordine che si forma da sé, la seconda dei sistemi immunitari e dei virus informatici, la terza della biosfera e della teoria di Gaia, la quarta mette a confronto i regolatori incontrati. Il filo che le unisce è una domanda antica, chi governi quando il posto del governatore è vuoto. La accompagna la vicenda di Themis, un’isola vulcanica nella quale quel posto non è mai stato occupato. I calcoli si svolgono nel browser, senza registrazione né installazioni.',
-        'An interactive path through systems that regulate themselves, with a forge to build them. The first part deals with machines that correct an error and with order that forms by itself, the second with immune systems and computer viruses, the third with the biosphere and Gaia theory, and the fourth compares the regulators met along the way. The thread that joins them is an ancient question, who governs when the governor’s place is empty. It is accompanied by the story of Themis, a volcanic island where that place has never been filled. The calculations take place in the browser, with no registration and nothing to install.',
+        'Un percorso interattivo sui sistemi che si regolano, con una fucina per costruirli. La prima parte tratta delle macchine che correggono un errore e dell’ordine che si forma da sé, la seconda dei sistemi immunitari e dei virus informatici, la terza delle popolazioni e delle comunità di viventi, la quarta della biosfera e della teoria di Gaia, la quinta mette a confronto i regolatori incontrati. Il filo che le unisce è una domanda antica, chi governi quando il posto del governatore è vuoto. La accompagna la vicenda di Themis, un’isola vulcanica nella quale quel posto non è mai stato occupato. I calcoli si svolgono nel browser, senza registrazione né installazioni.',
+        'An interactive path through systems that regulate themselves, with a forge to build them. The first part deals with machines that correct an error and with order that forms by itself, the second with immune systems and computer viruses, the third with populations and communities of living things, the fourth with the biosphere and Gaia theory, and the fifth compares the regulators met along the way. The thread that joins them is an ancient question, who governs when the governor’s place is empty. It is accompanied by the story of Themis, a volcanic island where that place has never been filled. The calculations take place in the browser, with no registration and nothing to install.',
       )}</p>
     </div>
 ${EN ? '' : '    <p id="english" class="again" lang="en" hidden><a class="button" href="en/" hreflang="en">This site is also available in English</a></p>\n'}    <section class="isle" aria-label="${both('L’isola di Themis', 'The island of Themis')}">
-      <h2>${both('Quindici anelli, nessun governatore', 'Fifteen loops, no governor')}</h2>
+      <h2>${both('Diciotto anelli, nessun governatore', 'Eighteen loops, no governor')}</h2>
       <p>${both(
         'Ogni capitolo aggiunge un anello all’isola, e mostra che cosa vi corrisponde sulla Terra.',
         'Every chapter adds a loop to the island, and shows what answers to it on the Earth.',

@@ -9,7 +9,7 @@ const POWERS = [0, 1, 2, 3, 4];
 
 export function figure() {
   const scene = new Sheet(
-    it`I tentativi necessari per ottenere un apparato stabile, su scala logaritmica, contro il numero delle unità: a caso crescono sempre più in fretta fino a migliaia, per copie successive arrivano a qualche centinaio, con pochi collegamenti restano poco più di uno`,
+    it`I tentativi necessari per ottenere un apparato stabile, su scala logaritmica, contro il numero delle unità: a caso crescono sempre più rapidamente fino a migliaia, per copie successive arrivano a qualche centinaio, con pochi collegamenti restano poco più di uno`,
   );
   const at = plot(
     scene,

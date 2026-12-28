@@ -22,11 +22,11 @@ Il cammino del carbonio sulla Terra. Un giro completo dura centinaia di milioni 
 
 Sulla Terra il giro comprende i vulcani, l’aria, le rocce, i fiumi e il fondo del mare. Si lega a un’altra circolazione, molto più rapida, nella quale le piante prendono l’anidride carbonica dall’aria e la restituiscono quando muoiono e si decompongono. Quella circolazione è enorme e quasi in pareggio. Ogni anno passano fra l’aria e gli esseri viventi quantità di carbonio circa mille volte maggiori di quelle dei vulcani. Per una storia di milioni di anni conta però soltanto ciò che entra ed esce dal circuito. L’entrata passa dai vulcani, l’uscita dalle rocce.
 
-La quantità di carbonio contenuta nell’aria e nel mare è pari a circa quattrocentomila anni di emissioni dei vulcani. Il capitolo 11 ne aveva tratto un motivo di inquietudine. Una riserva che si rinnova in così poco tempo può esaurirsi in altrettanto.
+La quantità di carbonio contenuta nell’aria e nel mare è pari a circa quattrocentomila anni di emissioni dei vulcani. Il capitolo 14 ne aveva tratto un motivo di inquietudine. Una riserva che si rinnova in così poco tempo può esaurirsi in altrettanto.
 
 ## Una valvola che nessuno regola {#valvola}
 
-Nel 1981 James Walker, Paul Hays e James Kasting risposero alla domanda che Ebelmen non aveva posto. Le rocce si sciolgono più in fretta quando fa più caldo, come lo zucchero nel tè. Un’aria più ricca di anidride carbonica trattiene più calore. Quando il gas si accumula la Terra si scalda, le rocce ne consumano di più e l’accumulo si arresta. Quando scarseggia la Terra si raffredda, il consumo rallenta e i vulcani lo ricostituiscono. I tre autori proposero che la temperatura si trovi dove si trova perché a quella temperatura le rocce consumano esattamente quanto i vulcani versano.
+Nel 1981 James Walker, Paul Hays e James Kasting risposero alla domanda che Ebelmen non aveva posto. Le rocce si sciolgono più rapidamente quando fa più caldo, come avviene in quasi tutte le reazioni chimiche. Un’aria più ricca di anidride carbonica trattiene più calore. Quando il gas si accumula la Terra si scalda, le rocce ne consumano di più e l’accumulo si arresta. Quando scarseggia la Terra si raffredda, il consumo rallenta e i vulcani lo ricostituiscono. I tre autori proposero che la temperatura si trovi dove si trova perché a quella temperatura le rocce consumano esattamente quanto i vulcani versano.
 
 ```figura nome=incontro
 Il consumo delle rocce e le emissioni dei vulcani. L’incontro è un equilibrio stabile.
@@ -109,11 +109,11 @@ Gli anelli del clima secondo il tempo in cui agiscono. Ogni tacca sull’asse va
 
 La figura mostra una circostanza infelice. Gli anelli più rapidi sono in maggioranza quelli che aggravano le variazioni. Fra essi e il termostato vi è un lungo intervallo nel quale un disturbo può crescere prima che qualcosa lo fermi. Il capitolo 1 aveva stabilito che un ritardo può trasformare una correzione in un’oscillazione. Qui il ritardo ha un altro effetto, e lascia aperta la porta a cambiamenti che si compiono per intero prima che la correzione cominci.
 
-## A chi giovano i muschi {#muschi}
+## Il beneficio dei muschi {#muschi}
 
 Sulle pietre della serra crescevano muschi. La dottoressa Silene ne sollevò uno con una pinza, dall’altra parte del vetro, e mostrò che la roccia sotto di esso era più consumata. Radici, funghi e licheni sciolgono la pietra con i propri acidi e la tengono umida. Lo fanno per ricavarne potassio, fosforo e ferro. Il clima non ha parte nella faccenda, e il muschio che consuma la roccia per nutrirsi raffredda l’aria di tutti nella stessa misura, che è trascurabile.
 
-Nel 1989 David Schwartzman e Tyler Volk calcolarono quanto contasse l’insieme. Se oggi le rocce si consumassero dieci volte più in fretta che su una Terra senza vita, questa sarebbe più calda di quindici gradi. Con un fattore di cento la differenza salirebbe a trenta, con mille a quarantacinque. Il fattore esatto è discusso, e le stime vanno da qualche unità a parecchie centinaia. La formula del termostato conduce a valori vicini. Con un fattore di dieci si ottengono sedici gradi, con cento trentadue.
+Nel 1989 David Schwartzman e Tyler Volk calcolarono quanto contasse l’insieme. Se oggi le rocce si consumassero dieci volte più rapidamente che su una Terra senza vita, questa sarebbe più calda di quindici gradi. Con un fattore di cento la differenza salirebbe a trenta, con mille a quarantacinque. Il fattore esatto è discusso, e le stime vanno da qualche unità a parecchie centinaia. La formula del termostato conduce a valori vicini. Con un fattore di dieci si ottengono sedici gradi, con cento trentadue.
 
 ```figura nome=spostamento
 La temperatura della Terra secondo l’effetto del Sole, per tre intensità dell’azione dei viventi sulle rocce.
@@ -148,7 +148,7 @@ Nella formula l’azione dei viventi compare accanto a quella dei vulcani, dentr
 
 Il raffreddamento fu utile ad alcuni e dannoso ad altri. Quando, circa trecentottanta milioni di anni fa, comparvero le prime foreste, le loro radici attaccarono il suolo in profondità. L’anidride carbonica diminuì, e con ogni probabilità ciò contribuì a una lunga epoca glaciale. Gli alberi avevano guadagnato potassio.
 
-## Quando il caldo nuoce {#gobba}
+## Il danno del calore eccessivo {#gobba}
 
 L’indifferenza dei muschi riguarda il loro scopo. Il loro vigore, al contrario, dipende dalla temperatura, e ciò introduce la vita nell’anello in un modo diverso.
 
@@ -236,11 +236,11 @@ show "microbi che prendono l’azoto dall’aria" x;
 
 Prendere l’azoto dall’aria costa molta energia, e chi lo fa cresce più lentamente degli altri. Quando l’azoto disciolto abbonda questi microbi perdono la gara. Quando scarseggia il plancton ordinario rallenta, essi prevalgono, e morendo lasciano nell’acqua ciò che hanno raccolto. Il lettore moltiplichi per dieci la distruzione. La proporzione cambia di pochi decimi, e i microbi diventano dieci volte più numerosi.
 
-È il meccanismo delle margherite. Due specie convivono soltanto quando crescono con la stessa rapidità, e ciò fissa la proporzione, a poco meno di sedici. La parte che manca è il costo. Il capitolo 12 aveva mostrato che un anello di questo tipo richiede una condizione, che il beneficio comune sia un sottoprodotto del beneficio proprio. Qui la condizione è soddisfatta. Chi prende l’azoto dall’aria lo tiene per sé finché vive, e la concorrenza lo premia proprio quando agli altri manca.
+È il meccanismo delle margherite. Due specie convivono soltanto quando crescono con la stessa rapidità, e ciò fissa la proporzione, a poco meno di sedici. La parte che manca è il costo. Il capitolo 15 aveva mostrato che un anello di questo tipo richiede una condizione, che il beneficio comune sia un sottoprodotto del beneficio proprio. Qui la condizione è soddisfatta. Chi prende l’azoto dall’aria lo tiene per sé finché vive, e la concorrenza lo premia proprio quando agli altri manca.
 
-Il fosforo e il ferro non offrono la stessa possibilità, perché nell’aria non ne esiste una riserva da cui prenderli. Le Hawaii ne danno una prova ordinata per età. Nelle foreste cresciute su lave di trecento anni manca l’azoto, che i microbi non hanno ancora raccolto. In quelle di quattro milioni di anni manca il fosforo, che le piogge hanno portato via o che si è chiuso in minerali insolubili. Vi ritornerà quando il fondo del mare sarà sollevato. In una parte degli oceani manca il ferro. Nel 1993 una spedizione ne sciolse 445 chilogrammi in 64 chilometri quadrati di Pacifico, e in pochi giorni il plancton cominciò a crescere quattro volte più in fretta. Una concorrenza ben disposta regola ciò che qualcuno sa produrre, e nulla può contro ciò che non arriva.
+Il fosforo e il ferro non offrono la stessa possibilità, perché nell’aria non ne esiste una riserva da cui prenderli. Le Hawaii ne danno una prova ordinata per età. Nelle foreste cresciute su lave di trecento anni manca l’azoto, che i microbi non hanno ancora raccolto. In quelle di quattro milioni di anni manca il fosforo, che le piogge hanno portato via o che si è chiuso in minerali insolubili. Vi ritornerà quando il fondo del mare sarà sollevato. In una parte degli oceani manca il ferro. Nel 1993 una spedizione ne sciolse 445 chilogrammi in 64 chilometri quadrati di Pacifico, e in pochi giorni il plancton cominciò a crescere quattro volte più rapidamente. Una concorrenza ben disposta regola ciò che qualcuno sa produrre, e nulla può contro ciò che non arriva.
 
-## Perché il mare non è più salato {#sale}
+## La salinità del mare {#sale}
 
 Nel 1715 l’astronomo Edmond Halley propose di misurare l’età del mondo con il sale. I fiumi ne portano al mare un poco ogni anno, l’acqua evapora e il sale rimane. Nel 1899 il geologo John Joly eseguì il calcolo, e trovò circa novanta milioni di anni. La Terra ne ha cinquanta volte di più. Joly aveva misurato con cura una grandezza diversa, il tempo di permanenza. Il sale deve avere un’uscita.
 
@@ -271,7 +271,7 @@ run 600;
 show "sale" S;
 ```
 
-```calcolo titolo="Quanto oscilla il sale"
+```calcolo titolo="L’ampiezza delle oscillazioni"
 I fiumi portino in un tempo $T$ tutto il sale contenuto nel mare, e i golfi si chiudano a caso, in media ogni $g$. Perché il livello medio resti uguale a uno ciascuno deve toglierne la frazione $f = g/T$. Il quadrato medio $m$ del sale segue
 
 $$m' = \frac{2}{T} - \frac{1}{g} \left[ 1 - (1 - f)^2 \right] m$$
@@ -289,11 +289,11 @@ Il sale avrebbe potuto essere il caso ideale per Gaia, una grandezza vitale trat
 
 | Aspetto | Le rocce e i vulcani | Le nuvole del plancton | L’azoto del mare |
 | --- | --- | --- | --- |
-| Che cosa viene regolato | La temperatura, attraverso l’anidride carbonica | La temperatura, attraverso le nuvole | L’azoto in rapporto al fosforo |
-| Chi chiude l’anello | La chimica della roccia, che la vita accelera | Le alghe | Microbi in concorrenza |
-| Chi ne trae vantaggio agendo | Nessuno | Nessuno, le nuvole si formano altrove | Chi agisce |
-| Quanto tempo occorre | Centinaia di migliaia di anni | Giorni o settimane | Migliaia di anni |
-| Che cosa dicono le misure | Il meccanismo esiste, la sua forza è discussa | Due legami non hanno retto | Accettato, con esattezza imperfetta |
+| Grandezza regolata | La temperatura, attraverso l’anidride carbonica | La temperatura, attraverso le nuvole | L’azoto in rapporto al fosforo |
+| Elemento che chiude l’anello | La chimica della roccia, che la vita accelera | Le alghe | Microbi in concorrenza |
+| Beneficiario dell’azione | Nessuno | Nessuno, le nuvole si formano altrove | Chi agisce |
+| Tempo necessario | Centinaia di migliaia di anni | Giorni o settimane | Migliaia di anni |
+| Esito delle misure | Il meccanismo esiste, la sua forza è discussa | Due legami non hanno retto | Accettato, con esattezza imperfetta |
 
 La terza riga risponde alla domanda con cui il capitolo precedente si chiudeva. Un anello che nessuno guadagni a chiudere può esistere. Il termostato delle rocce lo dimostra, e non ha bisogno di alcun vantaggio perché non ha bisogno di alcun vivente. Dove invece l’anello passa per il comportamento di organismi, quello che regge alla prova è quello in cui ciascuno agisce per sé.
 
@@ -303,8 +303,8 @@ La Terra appare così regolata in parte e in modi diversi. Alcune proporzioni de
 
 Bryum è una Terra in miniatura, e differisce dall’originale soprattutto per l’orologio. La stufa fa le veci dei vulcani, le pietre quelle dei continenti, la crosta bianca quella del calcare che si accumula nei mari. Le pietre della serra sono state frantumate, e offrono all’acqua una superficie enorme rispetto all’aria che devono ripulire. Ciò che sulla Terra richiede centinaia di migliaia di anni vi si compie in pochi giorni.
 
-```figura nome=isola_13
-Il tredicesimo anello dell’isola, Bryum, e ciò che vi corrisponde sulla Terra.
+```figura nome=isola_16
+Il sedicesimo anello dell’isola, Bryum, e ciò che vi corrisponde sulla Terra.
 ```
 
 La miniatura chiarisce un punto sul quale chi difende Gaia e chi la critica possono trovarsi d’accordo. L’anello delle rocce funzionerebbe in una serra senza muschi, e con i muschi funziona a una temperatura più bassa. La vita vi è entrata come un operaio che accelera una macchina già in moto. Nell’anello dell’azoto occupa invece ogni posto, e se la si togliesse non resterebbe nulla da regolare.
@@ -317,7 +317,7 @@ Il trentesimo giorno sui vetri della serra comparve la brina. Era una striscia b
 
 ## Esercizi {#esercizi}
 
-### Esercizio: Vulcani stanchi {#vulcani_stanchi}
+### Esercizio: Vulcani meno attivi {#vulcani_stanchi}
 
 L’attività dei vulcani si riduce alla metà. Si calcoli la temperatura alla quale il termostato delle rocce si assesta. Si calcoli poi la temperatura se, con i vulcani di oggi, il Sole scaldasse la Terra di dieci gradi in più. Si determini infine quale attività dei vulcani compenserebbe esattamente quell’aumento.
 

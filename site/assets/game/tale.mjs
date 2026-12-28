@@ -121,7 +121,7 @@ const ENDS = {
   frozen: () =>
     it`Nessuno ha più scaldato l’aria. Il ghiaccio ha riflesso la luce ed è avanzato fino al mare.`,
   burnt: () =>
-    it`Il calore si è accumulato più in fretta di quanto l’isola potesse disperderlo, e ha superato ciò che la vita sopporta.`,
+    it`Il calore si è accumulato più rapidamente di quanto l’isola potesse disperderlo, e ha superato ciò che la vita sopporta.`,
 };
 /** The verdict, by how many goals have been reached. */
 export const verdict = ({ law }, won) =>

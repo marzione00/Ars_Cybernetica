@@ -706,3 +706,50 @@ svg.garden {
 .legend.worlds .lost::before {
   border-top: 3px solid var(--muted);
 }
+
+/* An archipelago: the islets that are inhabited, those that are empty, those where nobody can live. */
+.archipelago .islet {
+  fill: var(--field);
+  stroke: var(--line-3);
+}
+.archipelago .lit {
+  fill: var(--accent);
+  stroke: var(--accent);
+}
+.archipelago .barren {
+  fill: none;
+  stroke: var(--line-3);
+  stroke-dasharray: 2 3;
+}
+.legend.islets li::before {
+  height: 12px;
+  border: 1px solid var(--line-3);
+  background: var(--field);
+}
+.legend.islets .lit::before {
+  background: var(--accent);
+}
+.legend.islets .barren::before {
+  border-style: dashed;
+  background: none;
+}
+
+/* Flocks that live apart: those that vanish stand out among the others. */
+.plot.flocks .lasting {
+  stroke: var(--accent);
+  stroke-width: 0.7;
+  opacity: 0.35;
+}
+.plot.flocks .lost {
+  stroke: var(--second);
+  stroke-width: 1.6;
+}
+.flocks .gone {
+  fill: var(--red);
+}
+.legend.flocks .lasting::before {
+  border-top: 1px solid var(--accent);
+}
+.legend.flocks .lost::before {
+  border-top: 3px solid var(--second);
+}

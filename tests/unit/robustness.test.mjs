@@ -6,6 +6,8 @@ import { markdownMarkup } from '../../site/assets/common/markdown.mjs';
 import { axes, room } from '../../site/assets/machine/axes.mjs';
 import { garden, isGarden } from '../../site/assets/machine/garden.mjs';
 import { isLamps, lamps } from '../../site/assets/machine/lamps.mjs';
+import { archipelago, isArchipelago } from '../../site/assets/machine/archipelago.mjs';
+import { flocks, isFlocks } from '../../site/assets/machine/flocks.mjs';
 import { isWorlds, worlds } from '../../site/assets/machine/worlds.mjs';
 import { isNetwork, map } from '../../site/assets/machine/map.mjs';
 import { isService, office } from '../../site/assets/machine/office.mjs';
@@ -129,6 +131,8 @@ test('ogni lavoro ha un costo, e oltre il limite il programma si ferma', () => {
   refused(`${'show still(lamps(400, 8, 0.5, 1000));'.repeat(20)}`, /troppi calcoli/);
   refused(`${'show quiet(life(100, 0.4, 3000, 0));'.repeat(30)}`, /troppi calcoli/);
   refused(`${'show lived(worlds(300, 9, 9, 0));'.repeat(40)}`, /troppi calcoli/);
+  refused(`${'show vanished(flocks(300, 9, 0, 9, 0));'.repeat(40)}`, /troppi calcoli/);
+  refused(`${'show peopled(islets(300, 1, 1, 0));'.repeat(80)}`, /troppi calcoli/);
   refused(`${'show jumps(homeostat(12, 2, 1, 5000));'.repeat(3)}`, /troppi calcoli/);
   refused('show size(strings(4, 8)) + degree(web(2000, 2000));', /compreso fra/);
   refused(`${'/*'.repeat(100000)}`, /troppo lungo/);
@@ -182,6 +186,9 @@ function invent(random) {
     `let S = life(12, ${number()}, 40, ${number()});`,
     `let S = hexlife(12, ${number()}, 40, ${number()});`,
     `let S = homeostat(${number()}, 2, 1, 40);`,
+    `let S = flocks(9, ${number()}, 0.3, ${number()}, 0.4);`,
+    `let S = islets(9, ${number()}, ${number()}, 0.2);`,
+    `state x = ${number()}; x' = x * (1 - past(x, ${number()})); run ${number()};`,
     `let M = set("1100001111"); let S = versions(M, ${number()});`,
     `state x = ${number()}; x' = ${expression(3)}; run 2;`,
     `param a = 2; state x = 1; state y = 0.5; x' = y ${pick(['*', '/'])} (x - a); y' = ${expression(2)}; run 3;`,
@@ -202,6 +209,8 @@ function look(program, result, about) {
       ...(result.drawn.some(({ value }) => isLamps(value)) ? [lamps] : []),
       ...(result.drawn.some(({ value }) => isWorlds(value)) ? [worlds] : []),
       ...(result.drawn.some(({ value }) => isGarden(value)) ? [garden] : []),
+      ...(result.drawn.some(({ value }) => isFlocks(value)) ? [flocks] : []),
+      ...(result.drawn.some(({ value }) => isArchipelago(value)) ? [archipelago] : []),
     ];
     const drawings = views.map(view => {
       const { node, update } = view(step, work);

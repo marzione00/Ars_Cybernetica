@@ -83,11 +83,14 @@ test('un testo senza misura si ferma con un messaggio', () => {
 });
 test('ogni funzione ha un esempio che si può eseguire', () => {
   const needed =
-    'let S = strings(60, 16); let T = strings(9, 16); let X = strings(9, 16); let D = mature(50, S, 8); let x = 2; let y = 3; let G = grid(40); let E = outbreak(G, 1, 1, 1); let U = office(20, 8, 2, 5); let P = visits(traffic(S, 0.5), X, 1, 5); let W = serve(U, P, 20); let M = set("1100001111111111"); let A = species(1, 24, 8); let B = species(2, 24, 3); let R = race(A, B, 2, 30); let H = homeostat(4, 2, 1, 60); let L = lamps(30, 2, 0.5, 60); let Z = worlds(40, 20, 15, 0); let V = life(20, 0.4, 200, 0.02);';
+    'let S = strings(60, 16); let T = strings(9, 16); let X = strings(9, 16); let D = mature(50, S, 8); let x = 2; let y = 3; let G = grid(40); let E = outbreak(G, 1, 1, 1); let U = office(20, 8, 2, 5); let P = visits(traffic(S, 0.5), X, 1, 5); let W = serve(U, P, 20); let M = set("1100001111111111"); let A = species(1, 24, 8); let B = species(2, 24, 3); let R = race(A, B, 2, 30); let H = homeostat(4, 2, 1, 60); let L = lamps(30, 2, 0.5, 60); let Z = worlds(40, 20, 15, 0); let V = life(20, 0.4, 200, 0.02); let F = flocks(20, 10, 0.3, 40, 0.4); let I = islets(30, 0.3, 0.1, 0);';
   for (const [name, { example, does }] of Object.entries(FUNCTIONS)) {
     assert.ok(does.length > 3 && example.startsWith(name + '('), name);
     const text = example.replace(', 27)', ', 9)');
-    assert.ok(Number.isFinite(values(`${needed} show ${text};`)[0]), example);
+    // What was a moment ago is asked by an equation, about one of its states.
+    const program =
+      name === 'past' ? `state x = 1; x' = -${text}; run 2; show x;` : `${needed} show ${text};`;
+    assert.ok(Number.isFinite(values(program)[0]), example);
   }
 });
 test('lo stesso seme dà gli stessi numeri, e i bit sono equilibrati', () => {
@@ -199,4 +202,40 @@ test('il diagramma causale ha i segni delle derivate', () => {
     ['x y z', -1],
     ['x', 1],
   ]);
+});
+test('un sistema in ritardo oscilla oltre la soglia, e i valori passati sono quelli della soluzione esatta', () => {
+  // x' = -past(x, 1) with x = 1 before the start is 1 - t in the first unit of time, 1 - t + (t - 1)²/2 in the second.
+  const decay = run(compile("state x = 1; x' = -past(x, 1); run 2;")).frames;
+  for (const { t, values: at } of decay)
+    near(at.get('x'), 1 - t + Math.max(0, t - 1) ** 2 / 2, 2e-3, `t = ${t}`);
+  // Hutchinson's equation leaves its equilibrium when r times the delay is greater than half of pi.
+  const swing = r => {
+    const { frames } = run(compile(`state N = 0.5; N' = ${r} * N * (1 - past(N, 1)); run 300;`));
+    const late = frames.filter(({ t }) => t > 270).map(({ values: at }) => at.get('N'));
+    return Math.max(...late) - Math.min(...late);
+  };
+  assert.ok(swing(1.5) < 0.01);
+  assert.ok(swing(1.65) > 0.5);
+  assert.throws(() => run(compile("state x = 1; x' = past(x, -1); run 1;")), /negativo/);
+  assert.throws(() => compile("state x = 1; x' = past(x, x); run 1;"), /non può cambiare nel tempo/);
+  assert.throws(() => compile("param y = 2; state x = 1; x' = past(y, 1); run 1;"), /past si usa così/);
+});
+test('i branchi scompaiono come prevede il calcolo dei processi di ramificazione', () => {
+  // Without good and bad years and with much room, a line of Poisson births of mean m vanishes with the probability q
+  // that solves q = exp(m (q - 1)); ten lines vanish with q to the tenth.
+  const m = Math.exp(0.2);
+  let q = 0;
+  for (let i = 0; i < 2000; i++) q = Math.exp(m * (q - 1));
+  const text = 'show vanished(flocks(300, 3, 0.2, 10000, 0));';
+  near(repeat(compile(text), { times: 40 })[0].mean, q ** 3, 0.015);
+  // With as many births as deaths and no accidents, the mean of all the flocks does not change.
+  const still = values('let F = flocks(300, 200, 0, 10000, 0); show heads(F) * (1 - vanished(F));');
+  near(still[0], 200, 25);
+});
+test('un arcipelago si popola quanto prevede Levins, e il posto perduto conta più della propria quota', () => {
+  const share = lost =>
+    repeat(compile(`show peopled(islets(300, 0.6, 0.1, ${lost}));`), { times: 20 })[0].mean;
+  near(share(0), 1 - 1 / 6, 0.02);
+  near(share(0.4), 0.6 - 1 / 6, 0.02);
+  assert.ok(share(0.9) < 0.01);
 });

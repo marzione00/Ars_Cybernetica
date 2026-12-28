@@ -21,7 +21,7 @@ Priorità: **A** fonte portante, **B** sostegno a un capitolo, **C** approfondim
 | Capitolo | Pagine | Contenuto | Dove serve | Priorità |
 |---|---|---|---|---|
 | Prefazione di Tononi | da XXI | Istruzionismo e selezionismo, dagli anticorpi al cervello | 5 | A |
-| 1 | 5-27 | Requisiti delle teorie selettive, confronto fra le selezioni | 5, 7, 15 | A |
+| 1 | 5-27 | Requisiti delle teorie selettive, confronto fra le selezioni | 5, 7, 18 | A |
 | 2 | 28-49 | Categorizzazione, critica dei modelli a elaborazione d’informazione | 5 | B |
 | 3 | 50-80 | Degenerazione, Darwin I, rientro | 5, 7 | A |
 | 4 | 83-120 | Molecole di adesione cellulare e repertorio primario | nessuno | C |
@@ -32,19 +32,19 @@ Priorità: **A** fonte portante, **B** sostegno a un capitolo, **C** approfondim
 | 9 | 275-309 | Categorizzazione e memoria | 7 | B |
 | 10 | 310-330 | Darwin II, reti selettive e automi percettivi | 7 | B |
 | 11 | 331-354 | Selezione, apprendimento, comportamento; nota su Ashby (p. 346) | 2 | B |
-| 12 | 357-374 | Riassunto e previsioni | 15 | B |
+| 12 | 357-374 | Riassunto e previsioni | 18 | B |
 
 ## 3. Passi cardine
 
 | Pagine | Passo | Uso |
 |---|---|---|
 | XXI-XXII | Pauling riteneva che l’antigene plasmasse l’anticorpo; Burnet propose che lo selezionasse da un repertorio già esistente | Apertura del capitolo 5 |
-| 12, 22 | I tre requisiti di un sistema selettivo | Capitoli 5 e 15 |
+| 12, 22 | I tre requisiti di un sistema selettivo | Capitoli 5 e 18 |
 | 22-23 | Il sistema immunitario soddisfa i tre requisiti | Capitolo 5 |
 | 55-58 | Ampiezza del repertorio, specificità, degenerazione distinta dalla ridondanza | Capitoli 5 e 7 |
 | 58-64 | Darwin I: struttura, tabelle 2 e 3, limiti | Capitoli 5 e 7 |
 | 69 | Il rientro è incompatibile con un sistema a elaborazione d’informazione dotato di flussi specifici | Capitolo 2 |
-| 359 | Istruzione e selezione poste come tesi alternative | Capitolo 15 |
+| 359 | Istruzione e selezione poste come tesi alternative | Capitolo 18 |
 
 ## 4. I tre requisiti come criterio di confronto
 
@@ -77,7 +77,7 @@ Con la stessa soglia, un repertorio di 1.000 stringhe riconosce il 5,9% degli st
 |---|---|---|
 | Pauling e Burnet, istruzione e selezione | 5 | `stampo` |
 | Repertorio e soglia | 5 | `forme`, il banco `darwin` |
-| I tre requisiti | 15 | `condizioni`, `griglia` |
+| I tre requisiti | 18 | `condizioni`, `griglia` |
 
 Darwin I riconosce ciò che somiglia a uno stimolo già incontrato, la selezione negativa ciò che differisce dal proprio. Entrambi operano su stringhe di bit, e la fucina li descrive con le stesse funzioni.
 
