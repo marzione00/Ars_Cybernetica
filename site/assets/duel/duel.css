@@ -1,0 +1,43 @@
+/* The duel of Ludus Vitae: the colours of the two, and the course of their stones. */
+.scene {
+  --first: var(--accent);
+  --other: var(--second);
+}
+#duel .board {
+  --empty: color-mix(in srgb, var(--field) 70%, var(--line));
+  --joint: var(--line);
+  --trace: var(--soft);
+  --young: var(--first);
+  --grown: var(--first);
+  --ripe: var(--first);
+  --old: var(--other);
+  --ancient: var(--other);
+  --kerb: var(--line-3);
+}
+.titles .turn {
+  color: var(--ink);
+}
+.course {
+  display: block;
+  width: 100%;
+  height: 90px;
+  border: 1px solid var(--line);
+}
+.course path {
+  fill: none;
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+}
+.course .first {
+  stroke: var(--first);
+}
+.course .other {
+  stroke: var(--other);
+  stroke-dasharray: 7 3;
+}
+.course + .about {
+  margin-top: 10px;
+}
+.drawer .about + .about {
+  margin-top: 10px;
+}

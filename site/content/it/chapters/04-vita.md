@@ -190,7 +190,7 @@ L’incontro di due alianti, letto come un calcolo. Presenza e assenza dell’al
 Con i cannoni come sorgenti e gli incontri come porte si possono comporre memorie, contatori, stampanti. Nel 1982 Elwyn Berlekamp, Conway e Richard Guy esposero il modo di farne un calcolatore completo. Qualunque programma ha dunque una traduzione in caselle, e la partita che ne deriva lo esegue.
 
 ```laboratorio nome=life
-L’isola in rilievo, con il selciato e con i quadrati di Conway. Si posano gli alianti e il cannone, si torna indietro nel tempo, si seguono dodici sfide fino a una porta logica, si esplorano tutte le regole.
+L’isola in rilievo, con il selciato e con i quadrati di Conway. Si posano gli alianti e il cannone, si torna indietro nel tempo, si seguono sessanta sfide fino a una memoria e alle porte logiche, si esplorano tutte le regole.
 ```
 
 La conseguenza è severa. Turing aveva dimostrato nel 1936 che nessuna procedura può stabilire, per ogni programma, se prima o poi si arresterà. Si traduca il programma in modo che la figura si dissolva quando il calcolo termina. Una procedura capace di dire se una figura qualsiasi scomparirà saprebbe allora dire se un programma qualsiasi si arresta, e tale procedura non esiste. La regola si scrive in due righe, non contiene nulla di casuale, e il futuro di alcune figure si può conoscere soltanto eseguendole. Alnus aveva dimostrato in poche parole una proprietà di tutte le figure ferme. Per la domanda «che ne sarà di questa?» un metodo generale manca, e la stessa difficoltà si presenterà a chi vuole riconoscere un virus dal suo testo.

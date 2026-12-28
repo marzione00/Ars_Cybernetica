@@ -2,13 +2,13 @@
 <html lang="it">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-b1hKkond+TMhYuafZZtrBzdpKPdkrtUnr8lKgsPxIRw='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-tu7nsdG82y1uZoKXtemlY1VU0yYDGx1PhcCFGob8gQA='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="author" content="Marzio De Corato">
   <meta name="theme-color" content="#090b0a">
   <meta name="color-scheme" content="dark light">
-  <meta name="description" content="Il gioco della vita di Conway in rilievo, su esagoni e su quadrati: figure da posare, tempo reversibile, dodici sfide fino alle porte logiche.">
+  <meta name="description" content="Il gioco della vita di Conway in rilievo, su esagoni e su quadrati: figure da posare, tempo reversibile, sessanta sfide in sei regioni, una sfida nuova ogni giorno.">
   <title>Ludus Vitae · Ars Cybernetica</title>
   <link rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
   <link rel="alternate" hreflang="it" href="gioco-della-vita.html">
@@ -25,7 +25,8 @@
   <link rel="stylesheet" href="assets/machine/machine.css" integrity="sha384-I8GRU5ZPVbdmP46LJPYPUl8CiqTZMnEkOY14u4D6EUZ233eT0HI1jF/NEY1sTiwy">
   <link rel="stylesheet" href="assets/play/play.css" integrity="sha384-L7sgJCDcOElQeTWltuHam7HxKQtnQFJIYGF8J20GsvebC3wVxuuKhLJ43vp20yN/">
   <link rel="stylesheet" href="assets/play/scene.css" integrity="sha384-oEfI/K8aemD9RMLzalVMErQdQoYI/vLuysqVF2MfeohYQAzPrnK1YSJ+khB0jNae">
-  <link rel="stylesheet" href="assets/life/life.css" integrity="sha384-ieqQfer/XfAVGcDBz7RRquNEkQ4PuPlqqeQLyeX1XqBbij70rH8N2BT5QzOSkbLp">
+  <link rel="stylesheet" href="assets/play/sheet.css" integrity="sha384-TqW3va7tcCMmDeZ8zk0I3gU6N92l+3oZH/xSgcZSFzOB+Dr7F/7czdJTUuQHjXe5">
+  <link rel="stylesheet" href="assets/life/life.css" integrity="sha384-7BGpElzGG5dX06El3YXXW3AYxvQ786/GpM4Whxub+XND+dpmri1IrGjTLTcLFerB">
   <script type="importmap">{
  "integrity": {
   "./assets/common/dom.mjs": "sha384-EHlUihYb+B6aZk+0CMTZADnruE1o5JePYC8DPUnZts3ALl7UMDFsNbGVwADWn6dN",
@@ -40,25 +41,37 @@
   "./assets/figures/life/places.mjs": "sha384-YfLnpvQQQAuz5+qk4ENe+WR0vwVc6PNTmqnrIFSwEZbGtntZnBjoiW2YTdhPCrx6",
   "./assets/life/address.mjs": "sha384-CguZa7Q5j4JeZHj2gAGM/Vi03SQQSTHjbq+1+BdRHXnDu94fmJgxiFwaotnAXO8z",
   "./assets/life/census.mjs": "sha384-CwNprAU5Gj9dbg5uDTiCdsmoGBJUTVC6dMtQTKst4yQRy3zXkRmSfcNLSt5VtpAU",
+  "./assets/life/clearing.mjs": "sha384-13eqSXOtRLNKoM1wx5Sy/ppq8nWl2MRbbV5OgW/E/Ghwztg+nS9milg0w5wevL1X",
   "./assets/life/collection.mjs": "sha384-2sL7B4UjP7YgZfYUb1S4ZHLpO16OGLGoVu7Zneo0U0MrdryME/rZ8bml/+U6OlHX",
-  "./assets/life/course.mjs": "sha384-DkdutjhRYYbydYELz/WSm++zHAsND4oqS8CP+MIwP2QSh0Vv1UR5wm8BK4ynEAph",
-  "./assets/life/hand.mjs": "sha384-nn2lY0PB4HQrkCqfM5TqBYZYIhkKfNjb2sFqE21pTz/ToukErHI449L/IkHolgnp",
-  "./assets/life/island.mjs": "sha384-abda2Pq6b0ivDGCTkeHeWCQcNjPJsW3tH1Mc7BRNVEg+qUlOCTL8cFu5xdY2Alvr",
-  "./assets/life/main.mjs": "sha384-MqO31Xy5pMmo5wSky9YrhphCAkg4T/S91MX5ocGTy+gvWTG6equlckFwTUlwDX6C",
-  "./assets/life/path.mjs": "sha384-rgA+I4ZjvpA0DRIJDf9ua+Tm0ZzJxMr7WiTWASu3Zqim9EquavapllhZdBfGTTA4",
+  "./assets/life/course.mjs": "sha384-+QbI0dogNAYRM8jhyC3khcA4oumAfMAaqbSIuoLmiaR/syFtRK7i1Ht2m6HJzrvj",
+  "./assets/life/hand.mjs": "sha384-jTEvRhG3YH41zwBEf8Dn3RpeXRuxWig0y22ojAN5PR03EDhJiC5jxIMf7PSGV7rS",
+  "./assets/life/island.mjs": "sha384-Kg7NFBZy4mn8+Jyj/IskYKZT3+M3pMzuPQar/lp3k5GObmKOfW8SrnW5pHqm5RQv",
+  "./assets/life/main.mjs": "sha384-Y9E2GZadtsHfYM6tMOExStYKeLN3sx6/gsnb7gXEN08ZMfgEETikZbM8WtybicWd",
   "./assets/life/people.mjs": "sha384-nMoUwkKnum958OoPB/xdEqIZW/4kW7+tSblCAxxoCxG+MGFMQqENVkPu0l/09FrS",
   "./assets/life/picture.mjs": "sha384-zXYvYv5cnlS1fz2+GGVpZPZPMWyAI9D0MMs0mHfSB4UAomfKzexfs+wtn5ZaYE4P",
-  "./assets/life/relief.mjs": "sha384-y8PmlOtQkVzpbO1tZdVkKRSRkNAfGX09Dvonxm/9QnrDbaDlca0UD43whhCnMhDV",
+  "./assets/life/relief.mjs": "sha384-Sv9h+XSZspx0oFQWh/hG9QD/bCRw35IeCVftARQKmYTKk01Cgm9CKQJ8n+oISZ3Z",
   "./assets/life/rule.mjs": "sha384-w5hjpNdAOQHXGlUMTJAO9+4g6RVf4BEkWKbx+fYNV/7HXhBBNFSQFH18nCE1PxXz",
-  "./assets/life/tiles.mjs": "sha384-u2RRIha+HfxgYBV+sJAr3/3Pu1CcehseOijaMFIH3UhYjqFX9YWKBhDrwXLUDfcU",
+  "./assets/life/tiles.mjs": "sha384-ijuVb2VcHGVNNet0pVhNKEfJ6cgiFOG3gWRuknN9MubTT907jdqfBtSObj0WpF4c",
   "./assets/life/timeline.mjs": "sha384-ZjYWCgkBGzGKaAr+kyo1jQWMkYxvTMf/dNpV2vllUdkYgVXJ32WeuSb1cbiHpJtc",
-  "./assets/life/trail.mjs": "sha384-TGeQzE/BjBcAgM6dkck+TehfEF6R+I+RrB2t9XCHgqeGZZV83xWicuSpbvmgfjCC",
-  "./assets/life/words.mjs": "sha384-mRlJfg6CJ2ZjsssiWdFy0MENwtuxi/oE63OLLLsM5kh6zM3I7VQhBRAVoGgN4IGP",
+  "./assets/life/trail/challenges.mjs": "sha384-Hqf5IqzwstZJwfR+M1H2xIifgHDqVXbEhbxR+WnIoAXxk/AHc7nHjKJmdOMRH0UL",
+  "./assets/life/trail/charges.mjs": "sha384-H84XTeQZlmlzOIilcmAvYADPblUTilw/SZFc73740Pu37aIdwty8xw2Zj+ayliuq",
+  "./assets/life/trail/chart.mjs": "sha384-jnJWH8x2scDLajYZxsnRXYX9pSVFcEGocyIxK3v4K+GKdLAADkKl4JNqzokviNfS",
+  "./assets/life/trail/composed.mjs": "sha384-5QSAo4GalAW3RbP8QUtgHXVsFO1WPofy/TyDLAg8JKn1jXsNtibC7kvOJdq2tCST",
+  "./assets/life/trail/composer.mjs": "sha384-FfA94oGDklXfwL7DfA1IHvMiJuGFYf45zsUya7HBcohnMmW7A8R2gH+4RQNfKkEf",
+  "./assets/life/trail/daily.mjs": "sha384-ueksgFR3Pc94vekHLYMSmYi4X4vsW4DG2w/trY3M++jLu9rokHNCwJJOWsf0u1yR",
+  "./assets/life/trail/desk.mjs": "sha384-zAZnjFaIMVXaGRH2pGsSHxisDWfYfNrXfXEMf5yIM4Mq9HC89PrJZXWYUQ1+keFU",
+  "./assets/life/trail/progress.mjs": "sha384-IzxLibA//32GqHvAf7I9SBFJyLUBi+fSNkHx5L9kTEeQUNziTCt+v/E5O6/O8wqO",
+  "./assets/life/trail/records.mjs": "sha384-dFPnDy8KAqbwdkrj6zPDBtCqjAHHHAK1nOM9Nnu6m7bET1hbT5J1N8pak5p8qBZY",
+  "./assets/life/trail/referee.mjs": "sha384-VOkmyFuUphxf1Fru3vJL4JCU/q3xcat+qy1rZaUU3jeocN9rvRRh7WHKLEsbW1Rq",
+  "./assets/life/trail/regions.mjs": "sha384-YpV28qHw2OOhgxSpIh868ZpBWAhAVdl0YIg5RD7syVp4qWfMnTfzufWZhYyibxRU",
+  "./assets/life/trail/trail.mjs": "sha384-vY1Fioy86DrxZm51i1YWvrxnqRjq1/+f0YE0NB5qkfV8Co0DEFtTCU7lVLSoNeP3",
+  "./assets/life/words.mjs": "sha384-MAlGyTy6n5JXMfOOdapCwLV9+ET2BkGwFYi+erwhfX14iQo/Rlv3wdkXuP7QkINZ",
   "./assets/machine/controls.mjs": "sha384-UNGHh3ibAEuHbPyA7n8lu8DtfV9tKjHTndXCeAtKbrnS56p6dQl3iOnUh8VpFoqL",
   "./assets/play/canvas.mjs": "sha384-JnKDpLfqkhgzo8Koe29OiLRyHNhtbiBxfSl63EhI0CISxmN3Sq9Hg0nQLGuvQ9El",
   "./assets/play/drawer.mjs": "sha384-sTy/BKJlBBvHzaf8DfS/em7UgqL6DPdsTMoKxTI08EjBDm0KpIQzVFZ4wl8qGcRD",
   "./assets/play/page.mjs": "sha384-kEvJkhLGUifOszDgzcZyW/G5/SMm22HcTu6Dsms7NViIWBYr5bR3zEjbWadXjaxs",
   "./assets/play/scene.mjs": "sha384-Dl/NVPem3hfwn/YQ+7Rwb8/E8YGxX8GgTUJfaSCaJ8QI+pXCUHGpZmUQuUJ7c2xk",
+  "./assets/play/sheet.mjs": "sha384-LEP6GPly46kIeTn0rm82XDiqxVt2mHujd1OZawb0PDZ+TptQqiyuJn4LxedO0pg+",
   "./assets/relief/camera.mjs": "sha384-DekcTfGOfa42Q/AidJ+zVzS0WjVceot+nHBc90lT5IE7iztgN0mtGV1fSgZxoQ77",
   "./assets/relief/finish.mjs": "sha384-glg9X1r7TUsyae4QbaMUADjeDLdyj46mNkbgNMFhxnlE0e1kaus30n/Mq3lC3QU0",
   "./assets/relief/gl.mjs": "sha384-fjK39rwTegZSThE1t0TLdrYv701xDNVfLZT8N7G8i8UGyJx9Ary7EUnEB1uoLd8q",
@@ -67,15 +80,15 @@
   "./assets/relief/sea.mjs": "sha384-sGR6i5vcyCjcf47hf3LKb7bKv7fX84k/lWG+goILkZ/SZemgB/46qvzoMY7Jph7c",
   "./assets/relief/smoke.mjs": "sha384-/2kzhsj+vBiD5UwrMf7mcb4o12oi6r4CeiqiduVfBLHOxODi1WmAoKmBITlGjvMe",
   "./assets/relief/space.mjs": "sha384-Nn1RPVIf3aCoR/7yclS+OZs4xG3dEMM9ETLErTiMYU4CVSpwU64eUCrPrMkW8pLR",
-  "./assets/relief/stage.mjs": "sha384-BFIwMDsVOwwT0Psw+qNMOm1jMxwe35TdT4mn9AM8+LG1ESctGNcwypIHBecvavfT",
-  "./assets/system/forms.mjs": "sha384-Su3j6PmBYQdtaR71o796ppmepAwqzdUW81GlcokdoBQveNHVsFQY5GUgvQmHwrYl",
-  "./assets/system/life.mjs": "sha384-xs51TjWniP+TqmiegO8NFbS2TbInQ8pFJ+d+GlSUAAZE/tMKVnhO50Tbj100vdf6",
+  "./assets/relief/stage.mjs": "sha384-e0lY+eauzIyCzKr7JvbkII3ThFUr2oIp/uofBkQXGd1y3CFmThlJnVjx4hNwg9RS",
+  "./assets/system/forms.mjs": "sha384-ZmhdCjBUxIdRaP6OuDdW0UNwVzlTEeM1Ra7g4eC62T0HW05+R5572qSl8fS4cQL0",
+  "./assets/system/life.mjs": "sha384-VVEwCZNJ2dlvaZ3nHHnsAjig83M2OzE5NVG/C+sJad+JCfWP0ISx5WMeSqUvqvgB",
   "./assets/system/noise.mjs": "sha384-5Jq0/tBvIwMqZVBJl+KlvTYtHmQOTgOnIhrbXse7VrD8gzi9XfswFq7TtuAfqBs7",
   "./assets/system/random.mjs": "sha384-YUrNUgVTTv1ZvGsFFX5LwoV9oWAwPVb1t/iL2MiH5OE0fqM6VhqgK1FMD76nvKKm",
   "./assets/system/values.mjs": "sha384-U6IBM+5WsZAvVVAS5N366bBvh4NjoAl+ClRk7X0mPKV+iH2biUWg8QJyMbfNvzTT"
  }
 }</script>
-  <script type="module" src="assets/life/main.mjs" integrity="sha384-MqO31Xy5pMmo5wSky9YrhphCAkg4T/S91MX5ocGTy+gvWTG6equlckFwTUlwDX6C"></script>
+  <script type="module" src="assets/life/main.mjs" integrity="sha384-Y9E2GZadtsHfYM6tMOExStYKeLN3sx6/gsnb7gXEN08ZMfgEETikZbM8WtybicWd"></script>
 </head>
 <body>
   <a class="skip" href="#testo">Vai al testo</a>
@@ -125,6 +138,7 @@
             <li><a href="./gioco-della-vita.html" aria-current="page">Ludus Vitae</a></li>
             <li class="room"><a href="./atlante-delle-regole.html">Atlante delle regole</a></li>
             <li class="room"><a href="./museo-dei-periodi.html">Museo dei periodi</a></li>
+            <li class="room"><a href="./duello.html">Il duello</a></li>
             <li><a href="./lampade.html">Le lampade di Kauffman</a></li>
             <li><a href="./pianeta.html">Costruisci un pianeta</a></li>
             <li><a href="./gioco.html">Coabitanti</a></li>
@@ -140,7 +154,7 @@
     <section class="scene" id="life" aria-labelledby="name">
       <div class="titles">
         <h1 id="name">Ludus Vitae</h1>
-        <nav class="rooms" aria-label="Ludus Vitae"><a href="./gioco-della-vita.html" aria-current="page">L’isola</a><a href="./atlante-delle-regole.html">Atlante</a><a href="./museo-dei-periodi.html">Museo</a></nav>
+        <nav class="rooms" aria-label="Ludus Vitae"><a href="./gioco-della-vita.html" aria-current="page">L’isola</a><a href="./atlante-delle-regole.html">Atlante</a><a href="./museo-dei-periodi.html">Museo</a><a href="./duello.html">Duello</a></nav>
       </div>
       <div id="life-parts"><p>La parte animata richiede JavaScript.</p></div>
     </section>
@@ -148,7 +162,11 @@
       <p class="lead">Il gioco della vita di John Conway, sulle colonne di basalto di Themis. Ogni posto guarda soltanto quelli che lo toccano, e tutti cambiano nello stesso istante. Una colonna si alza dove si trova un sasso, e il suo colore dice da quanto tempo, dal chiaro delle più giovani all’azzurro delle più vecchie. Dove un sasso è stato appena tolto resta per poco una brace.</p>
       <h2>Come si gioca</h2>
     <p>Trascinando si gira intorno all’isola, e con due dita o con la rotella ci si avvicina. Un tocco posa un sasso, o lo toglie. Una figura scelta dalla raccolta resta in mano, si gira, si riflette e si posa quante volte si vuole. La linea in basso è il tempo, e il cursore riporta il selciato a una generazione passata. L’anteprima segna i posti che stanno per cambiare.</p>
-    <p>Le dodici sfide conducono da una figura che resta ferma a una porta logica. Il comando «Condividi» scrive la figura nell’indirizzo della pagina, che si può mandare a un altro lettore. L’isola grande ha più di un milione di colonne, e la vita ne occupa la riva.</p>
+    <p>Il comando «Condividi» scrive la figura nell’indirizzo della pagina, che si può mandare a un altro lettore. L’isola grande ha più di un milione di colonne, e la vita ne occupa la riva.</p>
+      <h2>Le sfide</h2>
+    <p>Le sfide si trovano nel pannello omonimo, e sono sessanta. Si comincia dalle pozze, dove una figura deve soltanto restare, e si attraversano il bosco, la riva, la colata e il recinto, fino alle serre, dove gli alianti diventano segnali e una memoria sta in un blocco solo. Nessuna regione è chiusa. I posti gialli devono essere raggiunti, quelli rossi non devono essere toccati, e la zona chiara è quella in cui si può posare.</p>
+    <p>Ogni soluzione riceve tre misure: i sassi posati, le generazioni trascorse, i posti che hanno ospitato un sasso almeno una volta. Un programma ha cercato le misure migliori fra più di cento milioni di tentativi, e un sigillo premia chi le eguaglia. Raramente una soluzione sola li ottiene tutti. La ricerca non ha provato ogni possibilità, e un lettore può superarla.</p>
+    <p>La sfida del giorno è la stessa per tutti. Mostra una figura nata da pochi sassi, e chiede di ritrovare un inizio che vi conduca. Da lunedì a domenica diventa più difficile. Il banco permette infine di comporre una sfida e di mandarla con un indirizzo, dopo averla risolta.</p>
       <h2>Che cosa si può cercare</h2>
     <p>Si riempia il selciato a caso e si attenda che si calmi. La quota finale è quasi sempre la stessa, da qualunque inizio si parta, e fra gli abitanti ritornano le stesse poche figure. Si colpisca poi il selciato con il comando apposito. Il numero ritorna, e le figure sono altre. È l’esperimento centrale del <a href="./vita/">capitolo 4</a>, e la domanda è se quel numero meriti il nome di regolazione.</p>
     <p>Si posi un aliante, e mentre cammina gli si aggiunga o gli si tolga un sasso. La figura si disfa, e nulla la ripara. Si confronti il risultato con l’omeostato del <a href="./omeostato/">capitolo 2</a>, che a un guasto reagisce cercando un altro assetto. Durare e regolarsi sono due capacità distinte.</p>

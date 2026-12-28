@@ -2,6 +2,17 @@
 
 Ogni voce chiama i capitoli con il numero che avevano allora. La 0.15.0 ne ha aggiunto uno prima delle definizioni di Gaia e la 0.16.0 uno alla fine della prima parte, e i successivi sono avanzati.
 
+## 1.2.0
+
+28 dicembre 2026. «Ludus Vitae» diventa un gioco completo, con una campagna di sessanta sfide e un duello.
+
+- Le sfide sono distribuite in sei regioni: le pozze, il bosco, la riva, la colata, il recinto, le serre. Ognuna si gioca in una radura con la riva uguale in ogni direzione, perché una soluzione valga lo stesso su ogni schermo e nei due disegni. Le dodici sfide precedenti ne fanno parte, e chi le aveva risolte le ritrova.
+- Ogni soluzione riceve tre misure, sassi, tempo e spazio, che si confrontano con le migliori conosciute. Le ha cercate `tools/challenges.c`, e le prove le verificano una per una con il codice del sito. I sigilli sono 158.
+- Dopo un tentativo fallito i sassi restano al loro posto, e si correggono. Alcune sfide provano la stessa soluzione in due casi, come una porta logica richiede. «Fino in fondo» conduce subito alla fine.
+- La sfida del giorno mostra una figura, uguale per tutti, della quale ritrovare un inizio. Il banco permette di comporre una sfida e di mandarla con un indirizzo, dopo averla risolta.
+- «Il duello», in una pagina propria, è il gioco della vita con due colori. Si gioca in due oppure contro il calcolo, che ha tre abilità. Chi muove per ultimo dispone di un sasso solo: trecento partite simulate mostrano che così nessuno dei due è favorito.
+- Tornare a una generazione passata non fa più dimenticare al selciato quando ha cominciato a ripetersi.
+
 ## 1.1.0
 
 28 dicembre 2026. «Coabitanti» diventa un gioco completo, con una campagna di dieci scenari.

@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-Wep2KTfAUGV9m0GdJIY0DIj+hzYvZozeJYeq2ZG3C68='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-JszR5OoUpsS9Atx2t+JcOb4khseN9rpjF1EXa1hvTH4='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="author" content="Marzio De Corato">
@@ -23,7 +23,7 @@
   <link rel="stylesheet" href="assets/common/signature.css" integrity="sha384-uyCv61FHP/XcUTFflN58+gSPk7/3dOFEDd67Sfzwsb8t5dso9y+Dhvql7Oo2/1ZE">
   <link rel="stylesheet" href="assets/common/page.css" integrity="sha384-rvlSZj0m5PPnKkLTrbCiruxitrpcrnOFH4TzwA8iiSWIDDW6Os/OWD1hvzH9zmdP">
   <link rel="stylesheet" href="assets/play/play.css" integrity="sha384-L7sgJCDcOElQeTWltuHam7HxKQtnQFJIYGF8J20GsvebC3wVxuuKhLJ43vp20yN/">
-  <link rel="stylesheet" href="assets/life/life.css" integrity="sha384-ieqQfer/XfAVGcDBz7RRquNEkQ4PuPlqqeQLyeX1XqBbij70rH8N2BT5QzOSkbLp">
+  <link rel="stylesheet" href="assets/life/life.css" integrity="sha384-7BGpElzGG5dX06El3YXXW3AYxvQ786/GpM4Whxub+XND+dpmri1IrGjTLTcLFerB">
   <script type="importmap">{
  "integrity": {
   "./assets/common/background.mjs": "sha384-jXFJn/YGS7jBSe1PbNy7RrEwggyo0LU9WMwpPhUdE7l6zqL7QXxcOugwFpqwU9/v",
@@ -46,8 +46,8 @@
   "./assets/life/picture.mjs": "sha384-zXYvYv5cnlS1fz2+GGVpZPZPMWyAI9D0MMs0mHfSB4UAomfKzexfs+wtn5ZaYE4P",
   "./assets/play/canvas.mjs": "sha384-JnKDpLfqkhgzo8Koe29OiLRyHNhtbiBxfSl63EhI0CISxmN3Sq9Hg0nQLGuvQ9El",
   "./assets/play/page.mjs": "sha384-kEvJkhLGUifOszDgzcZyW/G5/SMm22HcTu6Dsms7NViIWBYr5bR3zEjbWadXjaxs",
-  "./assets/system/forms.mjs": "sha384-Su3j6PmBYQdtaR71o796ppmepAwqzdUW81GlcokdoBQveNHVsFQY5GUgvQmHwrYl",
-  "./assets/system/life.mjs": "sha384-xs51TjWniP+TqmiegO8NFbS2TbInQ8pFJ+d+GlSUAAZE/tMKVnhO50Tbj100vdf6",
+  "./assets/system/forms.mjs": "sha384-ZmhdCjBUxIdRaP6OuDdW0UNwVzlTEeM1Ra7g4eC62T0HW05+R5572qSl8fS4cQL0",
+  "./assets/system/life.mjs": "sha384-VVEwCZNJ2dlvaZ3nHHnsAjig83M2OzE5NVG/C+sJad+JCfWP0ISx5WMeSqUvqvgB",
   "./assets/system/values.mjs": "sha384-U6IBM+5WsZAvVVAS5N366bBvh4NjoAl+ClRk7X0mPKV+iH2biUWg8QJyMbfNvzTT"
  }
 }</script>
@@ -102,6 +102,7 @@
             <li><a href="./gioco-della-vita.html">Ludus Vitae</a></li>
             <li class="room"><a href="./atlante-delle-regole.html">Atlante delle regole</a></li>
             <li class="room"><a href="./museo-dei-periodi.html" aria-current="page">Museo dei periodi</a></li>
+            <li class="room"><a href="./duello.html">Il duello</a></li>
             <li><a href="./lampade.html">Le lampade di Kauffman</a></li>
             <li><a href="./pianeta.html">Costruisci un pianeta</a></li>
             <li><a href="./gioco.html">Coabitanti</a></li>
@@ -114,7 +115,7 @@
     <button type="button" id="theme" class="quiet">Tema chiaro</button>
   </header>
   <main class="page play" id="testo">
-    <nav class="rooms" aria-label="Ludus Vitae"><a href="./gioco-della-vita.html">L’isola</a><a href="./atlante-delle-regole.html">Atlante</a><a href="./museo-dei-periodi.html" aria-current="page">Museo</a></nav>
+    <nav class="rooms" aria-label="Ludus Vitae"><a href="./gioco-della-vita.html">L’isola</a><a href="./atlante-delle-regole.html">Atlante</a><a href="./museo-dei-periodi.html" aria-current="page">Museo</a><a href="./duello.html">Duello</a></nav>
     <h1>Museo dei periodi</h1>
     <p class="lead">Una figura che dopo un certo numero di generazioni ritorna uguale ha quel numero per periodo. Qui sono raccolte quelle del selciato, una per ogni periodo che si conosce. I posti vuoti attendono qualcuno che li riempia.</p>
     <div id="museum"><p>La parte animata richiede JavaScript.</p></div>

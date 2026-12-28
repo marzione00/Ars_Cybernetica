@@ -108,6 +108,10 @@ export class Stage {
     kept.colors.fill(paints);
     kept.coast.fill(Float32Array.from({ length: wide * high }, (_, i) => heights[i * 4]));
   }
+  /** Other colours for the same island, in the form of its paints. */
+  paint(paints) {
+    this.kept.colors.fill(paints);
+  }
   /** What lives now: for each place four bytes (now, before, age, trace), and four of the light that it gives. */
   show(states, glow) {
     this.kept.states.fill(states);

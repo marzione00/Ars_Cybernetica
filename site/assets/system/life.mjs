@@ -121,14 +121,16 @@ export class Past {
   }
   forget() {
     this.seen.clear();
-    this.entered = this.cycle = null;
+    this.entered = this.cycle = this.found = null;
   }
   /** Looks at a board at generation t: from which generation it repeats, and how long the cycle is, if it does. */
   look(board, t) {
     if (this.cycle !== null) return;
     const { key } = board;
     const before = this.seen.get(key);
-    if (before !== undefined) [this.entered, this.cycle] = [before, t - before];
+    // The same generation again: somebody has gone back in time, and the board follows the same way.
+    if (before === t) return;
+    if (before !== undefined) [this.entered, this.cycle, this.found] = [before, t - before, t];
     else this.seen.set(key, t);
     if (this.seen.size > this.most) this.seen.delete(this.seen.keys().next().value);
   }

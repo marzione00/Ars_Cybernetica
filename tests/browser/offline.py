@@ -50,6 +50,7 @@ def main():
                 ('gioco-della-vita.html', '.forms button'),
                 ('atlante-delle-regole.html', '.chosen dd'),
                 ('museo-dei-periodi.html', '.museum canvas'),
+                ('duello.html', '.board'),
                 ('lampade.html', '.cases .case'),
                 ('pianeta.html', '.globe'),
                 ('gioco.html', '.place'),

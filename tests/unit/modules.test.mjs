@@ -89,6 +89,7 @@ test('le parti del sito dipendono l’una dall’altra in una sola direzione', (
     'play',
     'relief',
     'life',
+    'duel',
     'lamps',
     'planet',
     'game',

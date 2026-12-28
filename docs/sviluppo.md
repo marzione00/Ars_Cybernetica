@@ -52,6 +52,8 @@ Le ultime due righe servono per le prove nel browser e per controllare il codice
 
 **L’atlante e il museo.** `node tools/atlas.mjs` ricalcola le 8.192 regole in un quarto d’ora. `tools/periods.c` cerca figure per il museo, e `tools/periods.mjs` controlla quelle trovate e le scrive in `life/periods.mjs`: i comandi sono in testa ai due file.
 
+**Le sfide di Ludus Vitae.** Una sfida nuova si aggiunge in `life/trail/regions.mjs`, con i suoi testi in `charges.mjs`. `node tools/challenges.mjs nome` ne cerca le soluzioni migliori con `tools/challenges.c`, che richiede un compilatore, e scrive le misure in `records.mjs` e le soluzioni in `tests/unit/answers.json`. Le prove le rigiocano con il codice del sito. Senza nomi la ricerca riguarda tutte, e dura una decina di minuti.
+
 ## Convenzioni
 
 - Nomi e commenti sono in inglese; le frasi per chi usa il sito, i documenti e i messaggi degli strumenti in italiano.
@@ -70,7 +72,7 @@ Le ultime due righe servono per le prove nel browser e per controllare il codice
 | `unit/network`, `unit/office`, `unit/race`, `unit/homeostat` | reti e contagi, uffici, specie in corsa, omeostati, confrontati con la teoria e con le proprie regole |
 | `unit/chapter-01` … `unit/chapter-15` | i numeri citati nella prosa di ciascun capitolo |
 | `unit/life`, `unit/lamps` | il censimento delle figure e la memoria degli stati; i bacini, le regole e gli errori delle reti di lampade |
-| `unit/ludus`, `unit/path` | gli indirizzi, anche guasti, il tempo che torna indietro, i numeri dell’atlante e del museo; una soluzione per ogni sfida |
+| `unit/ludus`, `unit/trail`, `unit/duel` | gli indirizzi, anche guasti, il tempo che torna indietro, i numeri dell’atlante e del museo; le soluzioni di ogni sfida con le loro misure, la sfida del giorno, quelle composte; le regole e l’equilibrio del duello |
 | `unit/game`, `unit/scenario`, `unit/ages`, `unit/guide`, `unit/matches` | le regole di «Coabitanti» e le mosse più insensate; le leggi, i sigilli e l’equilibrio delle dieci età; la partita guidata, che accade come è scritta; le partite senza lettore citate nel capitolo 15 |
 | `unit/planet` | il modello di «Costruisci un pianeta» |
 | `unit/chapters` | programmi, esercizi, corrispondenza fra le due lingue, figure in ogni momento |
@@ -80,7 +82,7 @@ Le ultime due righe servono per le prove nel browser e per controllare il codice
 | `browser/reading` | la pagina di ingresso, i capitoli e la fucina usati come fa chi legge, anche sul telefono e senza JavaScript |
 | `browser/figures` | ogni figura percorsa per intero nelle due lingue, dentro la propria cornice |
 | `browser/cohabitants` | «Coabitanti»: le dieci età giocate fino in fondo, la partita guidata con la tastiera, partite intere con una e con quattro persone, quella ripresa, le copie guaste, il disegno in rilievo |
-| `browser/ludus` | Ludus Vitae: sassi e figure con la tastiera e con il mouse, il tempo nei due sensi, l’indirizzo da condividere, le dodici sfide risolte, l’atlante, il museo, il disegno in rilievo, il dito |
+| `browser/ludus` | Ludus Vitae: sassi e figure con la tastiera e con il mouse, il tempo nei due sensi, l’indirizzo da condividere, le sessanta sfide risolte, quella del giorno, una composta e mandata, una partita del duello, l’atlante, il museo, il disegno in rilievo, il dito |
 | `browser/labs` | le lampade di Kauffman, con la tastiera, il mouse e il dito; il pianeta da costruire e le sue storie |
 | `browser/english` | nessuna parola italiana nelle pagine inglesi |
 | `browser/accessibility` | regole di axe-core nei due temi e a due larghezze, uso con la tastiera |

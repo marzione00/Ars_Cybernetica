@@ -3,11 +3,17 @@
 // relief.mjs where the card is missing.
 import { centre, corners, extent } from '../figures/life/places.mjs';
 import { colours, pointed, sharpen } from '../play/canvas.mjs';
+import { NARROW } from '../play/scene.mjs';
 import { Board } from '../system/life.mjs';
+import { SIGNS, clearing } from './clearing.mjs';
 
 const TILT = 0.84; // how much the depth is shortened
 const LIFT = 0.62; // the height of a living column, against the width of a place
 const MARGIN = 0.12; // above and below the board, against the same width
+/** What the tools take around a clearing, in pixels: above, on the right, below, on the left. */
+const WIDE = [20, 350, 150, 400];
+/** On a telephone the panel is under the clearing, and takes less when it is closed. */
+const [PANEL, FOLDED, SIDE] = [374, 136, 6];
 const FADING = 0.7; // what remains of a trace after a generation
 const ACROSS = { small: 34, medium: 60, large: 110 }; // places in a row, on a picture as wide as a phone held upright
 const PHONE = 420; // pixels
@@ -35,24 +41,43 @@ export class Tiles {
     this.cursor = null; // the place where the keyboard is
     this.marks = []; // the places about to change
   }
-  /** A new board that fills the picture; it closes on itself. */
-  board(lattice, size, rule) {
+  /** A new board that fills the picture and closes on itself; or a clearing, with its shore. */
+  board(lattice, size, rule, cleared = null) {
     const { clientWidth: width, clientHeight: height } = this.canvas.parentElement;
+    Object.assign(this, { hearth: null, rim: [], marked: {} });
+    if (cleared) return this.clear(lattice, rule, cleared.room);
     const wide = Math.round(ACROSS[size] * Math.max(1, Math.min(2.6, width / PHONE)));
     const row = lattice === 'hexagon' ? Math.sqrt(3) / 2 : 1;
     const high = Math.max(4, Math.floor(((height / width) * wide - LIFT) / (row * TILT) / 2) * 2);
     this.fit(new Board(lattice, wide, high, rule), width);
     return this.shown;
   }
-  /** Prepares the drawing of a board, in so many pixels of width. */
-  fit(board, width) {
+  clear(lattice, rule, room) {
+    const { wide, high, middle, far, open } = clearing(lattice, room);
+    Object.assign(this, { hearth: middle, rim: [...far.keys()].filter(i => far[i] === room + 1) });
+    const { clientWidth, clientHeight } = this.canvas.parentElement;
+    this.fit(new Board(lattice, wide, high, rule, open), clientWidth, clientHeight);
+    return this.shown;
+  }
+  /** What stands around a clearing on a scene of this width. */
+  around(width) {
+    if (width > NARROW) return WIDE;
+    const scene = this.canvas.parentElement;
+    const { offsetTop, offsetHeight } = scene.querySelector('.titles');
+    return [offsetTop + offsetHeight, SIDE, scene.classList.contains('closed') ? FOLDED : PANEL, SIDE];
+  }
+  /** Prepares the drawing of a board, in so many pixels of width; if the height is given too, clear of what stands around. */
+  fit(board, width, height = 0) {
     const { lattice, wide, high } = board;
     const [across, down] = extent(lattice, wide, high);
-    this.shown = board;
-    this.width = width;
-    this.step = width / across;
-    this.top = this.step * (LIFT + MARGIN);
-    sharpen(width, this.top + this.step * (down * TILT + MARGIN), this.canvas, this.ground);
+    Object.assign(this, { shown: board, width });
+    const [top, right, bottom, left] = height ? this.around(width) : [0, 0, 0, 0];
+    const tall = down * TILT + LIFT + 2 * MARGIN; // in places
+    this.step = (width - left - right) / across;
+    if (height) this.step = Math.min(this.step, (height - top - bottom) / tall);
+    this.left = left + (width - left - right - across * this.step) / 2;
+    this.top = top + this.step * (LIFT + MARGIN);
+    sharpen(width, height || tall * this.step, this.canvas, this.ground);
     const full = this.step * (this.step > 7 ? 0.93 : 0.98);
     this.corners = corners(lattice).map(([x, y]) => [x * full, y * full * TILT]);
     this.rows = Array.from({ length: high }, (_, y) => y);
@@ -69,19 +94,34 @@ export class Tiles {
     [this.trace, this.mark] = ['--trace', '--second'].map(colour);
     const pen = this.ground.getContext('2d');
     pen.clearRect(0, 0, this.ground.width, this.ground.height);
-    pen.beginPath();
-    this.now.forEach((_, i) => this.outline(pen, i, 0));
-    pen.fillStyle = colour('--empty');
-    pen.fill();
+    const { shown } = this;
+    const cover = (places, name) => {
+      pen.beginPath();
+      for (const i of places) this.outline(pen, i, 0);
+      pen.fillStyle = colour(name);
+      pen.fill();
+    };
+    // Around a clearing stands a row of stones.
+    cover(this.rim, '--kerb');
+    cover(
+      [...this.now.keys()].filter(i => shown.holds(i)),
+      '--empty',
+    );
     pen.strokeStyle = colour('--joint');
     pen.lineWidth = 0.7;
     if (this.step > 7) pen.stroke();
+    for (const name of [...SIGNS].reverse()) cover(this.marked[name] ?? [], `--${name}`);
+  }
+  /** Paints the places that a challenge marks: { lit, shut, free }, lists of places. */
+  sign(marked) {
+    this.marked = marked;
+    this.dress();
   }
   /** The centre of a place, in pixels. */
   centre(i) {
     const { wide, lattice } = this.shown;
     const [x, y] = centre(lattice, i % wide, Math.floor(i / wide));
-    return [x * this.step, this.top + y * this.step * TILT];
+    return [this.left + x * this.step, this.top + y * this.step * TILT];
   }
   /** The place under a pointer; null outside the board. */
   under(event) {
@@ -153,7 +193,7 @@ export class Tiles {
     return shown.at(shown.wide >> 1, shown.high >> 1);
   }
   get heart() {
-    return this.middle;
+    return this.hearth ?? this.middle;
   }
   /** The traces, gathered by their strength. */
   fade(pen) {

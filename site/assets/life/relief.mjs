@@ -7,33 +7,43 @@ import { rgb, skyOf } from '../relief/light.mjs';
 import { Stage } from '../relief/stage.mjs';
 import { Board } from '../system/life.mjs';
 import { blend, slope } from '../system/noise.mjs';
+import { SIGNS } from './clearing.mjs';
 import { island } from './island.mjs';
 
 const FAR = { target: [-6, 3, -8], away: 122, yaw: 0.46, pitch: 0.34 };
 const NEAR = { target: [6, 2, 20], away: 34, yaw: 0.3, pitch: 0.66 };
+const WHOLE = 3.1; // how far the eye stands, for each step from the middle of a clearing to its shore
 const FADING = 0.72; // what remains of a trace after a generation
 const CHANGING = 255; // the mark of what is about to change
 const TONES = { young: [0.66, 1, 0.78], grown: rgb('#6cf5a6'), old: rgb('#4f9dff'), ember: rgb('#f2b648') };
 /** The light that a living place throws around it, by its age: three bytes for each. */
-const THROWN = Uint8Array.from({ length: 256 * 3 }, (_, i) => {
-  const age = Math.floor(i / 3);
-  const tone =
-    age < 7 ? blend([0.5, 1, 0.68], TONES.grown, age / 7) : blend(TONES.grown, TONES.old, slope(7, 40, age));
-  return tone[i % 3] * 235;
-});
+const thrown = ({ grown, old }) =>
+  Uint8Array.from({ length: 256 * 3 }, (_, i) => {
+    const age = Math.floor(i / 3);
+    const tone = age < 7 ? blend([0.5, 1, 0.68], grown, age / 7) : blend(grown, old, slope(7, 40, age));
+    return tone[i % 3] * 235;
+  });
+/** The paint of the places that a challenge marks: a colour, how much it covers, how much light it has of its own. */
+const PAINTS = {
+  lit: { color: rgb('#f2b648'), covers: 0.8, light: 0.34 },
+  shut: { color: rgb('#e0452e'), covers: 0.8, light: 0.3 },
+  free: { color: rgb('#7fb4a2'), covers: 0.3, light: 0 },
+};
 
 export class Relief {
-  /** forced: also where the browser warns that it will be slow. */
-  constructor(canvas, forced) {
+  /** forced: also where the browser warns that it will be slow. tones: other colours for what lives. */
+  constructor(canvas, forced, tones = {}) {
     this.canvas = canvas;
+    this.tones = { ...TONES, ...tones };
+    this.thrown = thrown(this.tones);
     this.camera = new Camera(FAR, [9, 190]);
-    this.stage = new Stage(canvas, this.camera, TONES, forced);
+    this.stage = new Stage(canvas, this.camera, this.tones, forced);
     this.near = false;
     this.dress();
   }
-  /** A new board, on an island of a given size; its places are those of the pavement. */
-  board(lattice, size, rule) {
-    const made = island(lattice, size);
+  /** A new board, on an island of a given size; its places are those of the pavement, or of a clearing (see island.mjs). */
+  board(lattice, size, rule, clearing = null) {
+    const made = island(lattice, size, clearing);
     const { wide, high, open, by, paints } = made;
     if (this.by !== by) {
       const { target, away } = FAR;
@@ -41,7 +51,7 @@ export class Relief {
       this.camera.limits = [9, 190 * by];
       this.near = false;
     }
-    Object.assign(this, { by, island: made, shown: new Board(lattice, wide, high, rule, open) });
+    Object.assign(this, { by, clearing, island: made, shown: new Board(lattice, wide, high, rule, open) });
     this.states = new Uint8Array(wide * high * 4);
     this.before = new Uint8Array(wide * high);
     this.traces = new Float32Array(wide * high);
@@ -53,13 +63,27 @@ export class Relief {
     this.take();
     return this.shown;
   }
+  /** Paints the places that a challenge marks: { lit, shut, free }, lists of places. */
+  sign(marked) {
+    const { paints } = this.island;
+    const all = paints.slice();
+    for (const name of [...SIGNS].reverse()) {
+      const { color, covers, light } = PAINTS[name];
+      for (const i of marked[name] ?? []) {
+        const own = [0, 1, 2].map(k => (all[i * 4 + k] / 255) ** 2);
+        const mixed = blend(own, color, covers).map(v => Math.sqrt(v) * 255);
+        all.set([...mixed, light * 255], i * 4);
+      }
+    }
+    this.stage.paint(all);
+  }
   dress() {
     this.stage.sky = { ...skyOf(document.documentElement.dataset.theme === 'chiaro') };
   }
   /** Takes the state of the board. aged: a generation has passed; changing: the places to be marked. */
   take(aged = false, changing = []) {
     const { cells, ages, open } = this.shown;
-    const { states, shine, before, traces } = this;
+    const { states, shine, before, traces, thrown } = this;
     for (let i = 0, k = 0; i < cells.length; i++, k += 4) {
       if (!open[i]) continue;
       const alive = cells[i];
@@ -72,9 +96,9 @@ export class Relief {
       states[k + 3] = traces[i] * 127;
       const from = states[k + 2] * 3;
       const ember = traces[i] * 30;
-      shine[k] = alive ? THROWN[from] : ember;
-      shine[k + 1] = alive ? THROWN[from + 1] : ember * 0.6;
-      shine[k + 2] = alive ? THROWN[from + 2] : ember * 0.1;
+      shine[k] = alive ? thrown[from] : ember;
+      shine[k + 1] = alive ? thrown[from + 1] : ember * 0.6;
+      shine[k + 2] = alive ? thrown[from + 2] : ember * 0.1;
       before[i] = alive;
     }
     for (const i of changing) states[i * 4 + 3] = CHANGING;
@@ -120,8 +144,11 @@ export class Relief {
       return this.camera.go({ ...FAR, target: FAR.target.map(v => v * by), away: FAR.away * by }, softly);
     // The tools cover the right side, or the lower half of a narrow screen: what is looked at stands clear of them.
     const narrow = this.canvas.clientWidth <= NARROW;
-    const [aside, down] = narrow ? [0, 0.22] : [0.08, 0];
-    const away = NEAR.away * (narrow ? 1.35 : 1.15);
+    const { clearing } = this;
+    const open = clearing && !this.canvas.parentElement.classList.contains('closed');
+    const [aside, down] = narrow ? [0, open ? 0.36 : 0.22] : [clearing ? 0.05 : 0.08, 0];
+    const usual = clearing ? Math.max(24, clearing.room * WHOLE) : NEAR.away;
+    const away = usual * (narrow ? (clearing ? 1.55 : 1.35) : 1.15);
     const [s, c] = [Math.sin(NEAR.yaw), Math.cos(NEAR.yaw)];
     const moved = [c * aside + s * down, 0, c * down - s * aside];
     const target = (at === null ? NEAR.target.map(v => v * by) : this.point(at)).map(
@@ -154,10 +181,10 @@ export class Relief {
   }
   /** The place in the middle of the picture. */
   get middle() {
-    return this.nearest(this.camera.target);
+    return this.clearing ? this.island.heart : this.nearest(this.camera.target);
   }
   /** The place in the middle of the pavement, from which every shore is far. */
   get heart() {
-    return this.nearest(NEAR.target.map(v => v * this.by));
+    return this.clearing ? this.island.heart : this.nearest(NEAR.target.map(v => v * this.by));
   }
 }

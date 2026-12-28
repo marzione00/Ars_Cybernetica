@@ -19,6 +19,7 @@ const PAIRS = [
   ['gioco-della-vita.html', 'en/game-of-life.html'],
   ['atlante-delle-regole.html', 'en/atlas-of-rules.html'],
   ['museo-dei-periodi.html', 'en/museum-of-periods.html'],
+  ['duello.html', 'en/duel.html'],
   ['lampade.html', 'en/lamps.html'],
   ['pianeta.html', 'en/planet.html'],
   ['gioco.html', 'en/game.html'],

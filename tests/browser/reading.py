@@ -210,6 +210,7 @@ def phone(base):
                 'gioco-della-vita.html',
                 'atlante-delle-regole.html',
                 'museo-dei-periodi.html',
+                'duello.html',
                 'lampade.html',
                 'pianeta.html',
                 'gioco.html',

@@ -3,6 +3,7 @@
 import { rgb } from '../relief/light.mjs';
 import { SHAPES } from '../relief/ground.mjs';
 import { blend, slope, smoothChance } from '../system/noise.mjs';
+import { distances } from './clearing.mjs';
 
 /** How many times larger than the smallest is each island, along a side. */
 const SIZES = { small: 1, medium: 2.6, large: 6.3 };
@@ -15,6 +16,19 @@ const [LAVA, FLOW] = [
   [1, 0.22, 0.03],
 ];
 const chance = smoothChance(7);
+/** The stones that close a clearing, one tone for each region of the challenges, and one for the duel. */
+const KERBS = {
+  pools: '#3fb7a4',
+  wood: '#5fae4e',
+  shore: '#d8c48a',
+  lava: '#d4552f',
+  walled: '#d99a3c',
+  houses: '#7fb6d8',
+  duel: '#c9d6cf',
+};
+const HEART = [6, 20]; // the middle of the pavement, on the smallest island
+const RAISED = 0.5; // how much the stones around a clearing stand above it
+const LEVEL = 0.62; // how far inside the pavement everything is, where a clearing has been made
 
 /** The ground at a point, on the smallest island: how far inside the pavement, how high the cone, how far the crater. */
 function relief(x, z) {
@@ -43,25 +57,45 @@ function paintOf({ crater, cone }, { x, z, height, uneven, open }, thin) {
   const stone = blend(blend(BASALT, WORN, uneven * 0.6), MOSS, moss);
   return [...blend(blend(stone, BURNT, slope(5, 17, cone) * 0.75), WET, slope(0.9, 0.1, height)), 0];
 }
-/** An island: what the stage must lay (see there), and open, 1 for each place that can live. */
-export function island(lattice, size) {
+/** Gives a place the level ground of a clearing, and makes the slope around it. beyond: how many steps outside it is. */
+const levelled = (place, beyond) => {
+  const share = slope(6, 1, beyond);
+  return { ...place, inside: Math.max(place.inside, LEVEL * share), cone: place.cone * (1 - share) };
+};
+/** The place of a board, on the smallest island, from which its shores are farthest. */
+function heartOf(lattice, wide, high) {
+  const { row } = SHAPES[lattice];
+  return Math.round(HEART[1] / row + high / 2) * wide + Math.round(HEART[0] + wide / 2);
+}
+/**
+ * An island: what the stage must lay (see there), and open, 1 for each place that can live. clearing: { room, kerb } on the
+ * smallest island, only the places within so many steps of its heart, closed by stones of a tone.
+ */
+export function island(lattice, size, clearing = null) {
   const by = SIZES[size];
   const { shift, row } = SHAPES[lattice];
   const [wide, high] = [Math.round(WIDE * by), Math.round((DEEP * by) / row / 2) * 2];
   const [grown, thin] = [by ** 0.8, by ** -0.35];
   const open = new Uint8Array(wide * high);
+  const heart = heartOf(lattice, wide, high);
+  const far = clearing && distances({ lattice, wide, high }, heart);
+  const kerb = clearing && rgb(KERBS[clearing.kerb]);
   const heights = new Float32Array(wide * high * 4);
   const paints = new Uint8Array(wide * high * 4);
   for (let i = 0; i < open.length; i++) {
     const [a, b] = [i % wide, Math.floor(i / wide)];
     const [x, z] = [(a + shift * (b & 1) - wide / 2) / by, ((b - high / 2) * row) / by];
     const uneven = chance.at(a, b);
-    const place = relief(x, z);
-    const height = heightOf(place, uneven, grown);
-    open[i] = Number(place.inside > 0.17 && place.cone < 0.5 && height > 0.9);
+    const beyond = clearing ? far[i] - clearing.room : 0;
+    const place = clearing ? levelled(relief(x, z), beyond) : relief(x, z);
+    const height = heightOf(place, uneven, grown) + (clearing && beyond === 1 ? RAISED : 0);
+    open[i] = Number(clearing ? beyond <= 0 : place.inside > 0.17 && place.cone < 0.5 && height > 0.9);
     heights.set([height, slope(1, 0.15, height), uneven, 0], i * 4);
     if (height === SEA) continue;
-    const [red, green, blue, own] = paintOf(place, { x, z, height, uneven, open: open[i] }, thin);
+    const [red, green, blue, own] =
+      clearing && beyond === 1
+        ? [...kerb.map(v => v * (0.55 + 0.3 * uneven)), 0]
+        : paintOf(place, { x, z, height, uneven, open: open[i] }, thin);
     paints.set([Math.sqrt(red) * 255, Math.sqrt(green) * 255, Math.sqrt(blue) * 255, own * 255], i * 4);
   }
   const smoke = {
@@ -69,5 +103,5 @@ export function island(lattice, size) {
     wind: [30, 7, -16].map(v => v * grown),
     column: [30 * grown, 5.2 * grown],
   };
-  return { lattice, wide, high, heights, paints, smoke, open, by };
+  return { lattice, wide, high, heights, paints, smoke, open, by, heart };
 }

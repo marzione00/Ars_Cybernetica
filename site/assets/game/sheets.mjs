@@ -4,6 +4,7 @@
 import { button, el } from '../common/dom.mjs';
 import { it } from '../common/i18n.mjs';
 import { whole } from '../common/numbers.mjs';
+import { Sheet, lights } from '../play/sheet.mjs';
 import { held } from './goals.mjs';
 import { HISTORY } from './history.mjs';
 import { icon } from './icons.mjs';
@@ -32,36 +33,6 @@ const goalList = (law, won) =>
     }),
   );
 
-/** A sheet over the island: what it covers waits meanwhile, and Escape leaves it. */
-class Sheet {
-  constructor(name, returns, label) {
-    this.below = [];
-    this.node = el('section', {
-      ...{ class: `sheet ${name}`, role: 'dialog', 'aria-labelledby': label, hidden: true },
-      onkeydown: ({ key }) => key === 'Escape' && this.leave(returns),
-    });
-  }
-  /** below: the parts of the page that the sheet covers. */
-  open(below) {
-    Object.assign(this, { below });
-    for (const part of below) part.inert = true;
-    this.node.hidden = false;
-    this.node.scrollTop = 0;
-  }
-  leave(then) {
-    for (const part of this.below) part.inert = false;
-    this.node.hidden = true;
-    then();
-  }
-}
-
-/** The seals of a scenario as small signs, lit as far as they have been won. */
-const lights = many =>
-  el(
-    'span',
-    { class: 'lights', 'aria-hidden': 'true' },
-    Array.from({ length: MOST }, (_, i) => el('i', { class: i < many ? 'lit' : null })),
-  );
 export class Ages extends Sheet {
   /** opens(scenario): the reader looks at one; guided(), free(): prefers a match without a scenario; returns(): goes back. */
   constructor({ opens, guided, free, returns }) {
@@ -104,7 +75,7 @@ export class Ages extends Sheet {
           el(
             'button',
             { type: 'button', onclick: () => this.leave(() => this.opens(name)) },
-            ...[icon(lawOf(name).person, 30), el('b', {}, title), el('small', {}, when), lights(seals)],
+            ...[icon(lawOf(name).person, 30), el('b', {}, title), el('small', {}, when), lights(seals, MOST)],
             el('span', { class: 'sr-only' }, `. ${told}`),
           ),
         );

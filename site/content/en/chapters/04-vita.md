@@ -190,7 +190,7 @@ The meeting of two gliders, read as a calculation. The presence and the absence 
 With guns as sources and meetings as gates one can assemble memories, counters, printers. In 1982 Elwyn Berlekamp, Conway and Richard Guy set out how to make a complete computer of it. Any program therefore has a translation into squares, and the game that follows carries it out.
 
 ```laboratorio nome=life
-The island in relief, with the pavement and with Conway’s squares. Lay down the gliders and the gun, go back in time, follow twelve challenges up to a logic gate, explore all the rules.
+The island in relief, with the pavement and with Conway’s squares. Lay down the gliders and the gun, go back in time, follow sixty challenges up to a memory and to logic gates, explore all the rules.
 ```
 
 The consequence is severe. Turing had proved in 1936 that no procedure can establish, for every program, whether it will ever stop. Let the program be translated so that the pattern dissolves when the calculation ends. A procedure able to say whether any given pattern will disappear would then be able to say whether any given program stops, and there is no such procedure. The rule is written in two lines, it contains nothing random, and the future of some patterns can be known only by running them. Alnus had proved in a few words a property of all motionless shapes. For the question “what will become of this one?” a general method is lacking, and the same difficulty will meet whoever wants to recognise a virus from its text.

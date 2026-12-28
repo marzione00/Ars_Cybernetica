@@ -73,14 +73,33 @@ def main():
         page.click('#tab-people')
         read(page, 'life')
         page.click('#tab-trail')
-        for i in range(page.locator('.trail li').count()):
-            page.click('#tab-trail')
-            page.locator('.trail li button').nth(i).click()
-            read(page, 'life')
-            page.click('#tab-trail')
-            page.get_by_role('button', name='A hint').click()
-            read(page, 'life')
-            page.get_by_role('button', name='All the challenges').click()
+        read(page, 'life')
+        page.get_by_role('button', name='Compose a challenge').click()
+        read(page, 'bench')
+        page.get_by_role('button', name='All the challenges').click()
+        read(page, 'chart')
+        for address in ('oggi', 'sfida.1.1', 'sfida.3.7', 'sfida.6.4', 'gara.q.4.r.12-12-2o.12-11-o.1-1-5'):
+            page.evaluate(f"location.hash = '#{address}'")
+            read(page, address)
+            hint = page.get_by_role('button', name='A hint')
+            if hint.is_visible():
+                hint.click()
+            page.get_by_role('button', name='To the end').click()
+            read(page, address)
+        # The words of all the challenges, those for who succeeds included.
+        words = page.evaluate(
+            """import(new URL('../assets/life/trail/charges.mjs', location.href)).then(({ CHARGES, PLACES }) =>
+                 [...Object.values(CHARGES), ...Object.values(PLACES)].flatMap(one => Object.values(one)))"""
+        )
+        assert len(words) == 252
+        for text in words:
+            assert not ITALIAN.search(text), text
+        ready(page, base + 'en/duel.html')
+        for name in ('Preview', 'Let a generation pass'):
+            page.get_by_role('button', name=name, exact=True).click()
+            read(page, 'duel')
+        page.click('#tab-rules')
+        read(page, 'duel')
         for name in ('en/atlas-of-rules.html', 'en/museum-of-periods.html'):
             ready(page, base + name)
             read(page, name)

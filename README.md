@@ -1,4 +1,4 @@
-# Ars Cybernetica 1.1.0
+# Ars Cybernetica 1.2.0
 
 *Regolazione, immunità e teoria di Gaia* · *sine gubernatore*
 
@@ -21,7 +21,7 @@ Percorso interattivo sui sistemi che si regolano, con una fucina per costruirli.
 - **Figure.** Isometriche dove occorre vedere un meccanismo, piane dove occorre contare. Si seguono un momento alla volta.
 - **Banchi di prova.** Esperimenti nel testo, con cursori, ripetizione su altri campioni e curva al variare di un parametro. I numeri citati nella prosa sono quelli che i banchi calcolano, e una prova automatica lo controlla.
 - **Fucina.** Un editor con un piccolo linguaggio per descrivere insiemi di stringhe, reti di macchine, uffici di rilevatori, specie in competizione, reti di lampade, reticoli del gioco della vita, equazioni e anelli causali.
-- **Ludus Vitae.** Il gioco della vita in rilievo, sulle colonne di basalto di Themis e sui quadrati di Conway, fino a un’isola con più di un milione di colonne. Si posano sassi e figure, si torna indietro nel tempo, si seguono dodici sfide fino a una porta logica. Un atlante raccoglie tutte le 8.192 regole degli esagoni, e un museo una figura per ogni periodo conosciuto.
+- **Ludus Vitae.** Il gioco della vita in rilievo, sulle colonne di basalto di Themis e sui quadrati di Conway, fino a un’isola con più di un milione di colonne. Si posano sassi e figure e si torna indietro nel tempo. Sessanta sfide in sei regioni conducono da una figura immobile a una memoria e alle porte logiche, e ogni soluzione si misura in sassi, tempo e spazio. Una sfida nuova arriva ogni giorno, un banco permette di comporne altre, e un duello a due colori si gioca in due o contro il calcolo. Un atlante raccoglie tutte le 8.192 regole degli esagoni, e un museo una figura per ogni periodo conosciuto.
 - **Le lampade di Kauffman.** Una rete di lampade che si osservano a vicenda. Si accendono una per una, si riscrivono le loro regole, e per le reti piccole si vede la mappa di tutti gli stati con i suoi bacini.
 - **Costruisci un pianeta.** Vulcani, rocce, ghiaccio, microbi e margherite, con le equazioni della terza parte. Si osserva per quanto tempo un pianeta resta abitabile.
 - **Coabitanti.** Un gioco originale in rilievo, da una a quattro persone allo stesso schermo. Sei specie si contendono i territori di Themis, ciascuna si nutre degli scarti di un’altra, e se il clima si guasta perdono tutte. Una campagna di dieci scenari percorre la storia della vita, dal Sole debole a quello che un giorno sarà troppo forte, e una partita guidata spiega le regole.

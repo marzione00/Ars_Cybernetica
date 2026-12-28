@@ -29,7 +29,7 @@ export class Course {
   }
   /** After how many generations the board repeats, and since when; null as long as it does not. */
   get cycle() {
-    return this.past.cycle;
+    return this.past.cycle !== null && this.t >= this.past.found ? this.past.cycle : null;
   }
   get settled() {
     return this.past.entered;
@@ -56,7 +56,8 @@ export class Course {
     this.keep();
     this.states[this.at].touched = true;
   }
-  /** Goes to one of the states that are kept. What followed is lost only when time starts again, or a hand intervenes. */
+  /** Goes to one of the states that are kept. What followed is lost only when time starts again, or a hand intervenes; what
+   *  is remembered of the return is still true, because from there the board follows the same way. */
   back(at) {
     const { board } = this;
     this.at = Math.max(0, Math.min(this.states.length - 1, at));
@@ -64,7 +65,6 @@ export class Course {
     board.clear();
     for (let i = 0; i < list.length; i += 2) [board.cells[list[i]], board.ages[list[i]]] = [1, list[i + 1]];
     this.t = t;
-    this.past.forget();
   }
   /** The places that the next generation will change. */
   get coming() {

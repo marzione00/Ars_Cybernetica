@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-dnlsD4GGr7zyTqU3ITu72IHvfsE4KX+gAPGKAVfLckA='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="author" content="Marzio De Corato">
+  <meta name="theme-color" content="#090b0a">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="Il gioco della vita con due colori, contro un’altra persona o contro il calcolo. Ogni mossa posa due sassi, e poi il selciato decide.">
+  <title>Il duello · Ars Cybernetica</title>
+  <link rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+  <link rel="alternate" hreflang="it" href="duello.html">
+  <link rel="alternate" hreflang="en" href="en/duel.html">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="assets/images/mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/images/icon-192.png">
+  <script src="assets/common/guard.js" integrity="sha384-6QuerTVsMJKXvNb6e+3UdRvF0+sxmsR5MUZ0dir5NWIRSVXd/u8xlvcEl/WrARDh"></script>
+  <script src="assets/common/theme.js" integrity="sha384-1nfH/WyuoRvaSjlDT1fGQgypmnRkNr7MwjqCb/nhmkMZWTzXLtPQAvfLN6Jr3dBW"></script>
+  <link rel="stylesheet" href="assets/common/fonts.css" integrity="sha384-lpte+PTY+Nt5Yv5vy5i+mTWIO5snPvXskX5ytbNUFxwbEVGTUvB8DbX6SncJs/L4">
+  <link rel="stylesheet" href="assets/common/theme.css" integrity="sha384-UUcSV6z+pMhNJc4/hpCfiKQ8zR0LW4T/i+48NDP4TUps4USl9hGvgL6OyoBvh4pA">
+  <link rel="stylesheet" href="assets/common/signature.css" integrity="sha384-uyCv61FHP/XcUTFflN58+gSPk7/3dOFEDd67Sfzwsb8t5dso9y+Dhvql7Oo2/1ZE">
+  <link rel="stylesheet" href="assets/common/page.css" integrity="sha384-rvlSZj0m5PPnKkLTrbCiruxitrpcrnOFH4TzwA8iiSWIDDW6Os/OWD1hvzH9zmdP">
+  <link rel="stylesheet" href="assets/life/life.css" integrity="sha384-7BGpElzGG5dX06El3YXXW3AYxvQ786/GpM4Whxub+XND+dpmri1IrGjTLTcLFerB">
+  <link rel="stylesheet" href="assets/play/play.css" integrity="sha384-L7sgJCDcOElQeTWltuHam7HxKQtnQFJIYGF8J20GsvebC3wVxuuKhLJ43vp20yN/">
+  <link rel="stylesheet" href="assets/play/scene.css" integrity="sha384-oEfI/K8aemD9RMLzalVMErQdQoYI/vLuysqVF2MfeohYQAzPrnK1YSJ+khB0jNae">
+  <link rel="stylesheet" href="assets/play/sheet.css" integrity="sha384-TqW3va7tcCMmDeZ8zk0I3gU6N92l+3oZH/xSgcZSFzOB+Dr7F/7czdJTUuQHjXe5">
+  <link rel="stylesheet" href="assets/duel/duel.css" integrity="sha384-NcofVSaCwY+fZvDinYQmrFT+wV88eZ2gmjXBJzE6r4zaq3JJYkr00rqE2Rt1uH3e">
+  <link rel="stylesheet" href="assets/duel/duel.css" integrity="sha384-NcofVSaCwY+fZvDinYQmrFT+wV88eZ2gmjXBJzE6r4zaq3JJYkr00rqE2Rt1uH3e">
+  <script type="importmap">{
+ "integrity": {
+  "./assets/common/dom.mjs": "sha384-EHlUihYb+B6aZk+0CMTZADnruE1o5JePYC8DPUnZts3ALl7UMDFsNbGVwADWn6dN",
+  "./assets/common/header.mjs": "sha384-M5B+q0CA+VnYZwCwQQmg2gmgOIXsOVGFU0vIgxdBLY5LESn/cfVzeGw5/e7R/+3y",
+  "./assets/common/i18n.mjs": "sha384-1CnS5tm+8pnYnvJ1KKwysJeLKtbgHYMwupdlcUrN8LmSsivDR8A/nOGIDPTSSJDa",
+  "./assets/common/markdown.mjs": "sha384-r9SKDH3PH7HgZTS6B1Io3v+wQ8o5BcFkuK4TKFCv1a7pGIBrbHvIokzI97ox2y2d",
+  "./assets/common/math.mjs": "sha384-E4xgixziUaVPCsrQtG9gMOksiqIBYe1DMoY8ARKZaGnus4gmgteIP9UTmoZWPQNe",
+  "./assets/common/memory.mjs": "sha384-ypvmNyOYWsibEOOrxBObByGf5r9Y1QOzwB2biy/mgnb6EL4OUb3HK2B8uaLZ3B8S",
+  "./assets/common/numbers.mjs": "sha384-S4vA85XTlvzhA8f+8i+J4cBa3na2W9hZC+9foTmBasSVBWeLCExrsBz21eXU+Iao",
+  "./assets/common/offline.mjs": "sha384-2FSn7kQWOO2dgo/LyJ9A96BNdqjwO/uQ1C9Y5Gac1DOUHggVwalQHmQQZAzCya9M",
+  "./assets/common/theme-button.mjs": "sha384-0OsJ5kkPmP+0LMUSM84gF9ajMRTSDzi0h4R6TgMiy/txtZwVPSDWzM1cAVS1PngX",
+  "./assets/duel/main.mjs": "sha384-841u4qaQWEOfRAsi0UuAL218JXZOeYVHU0Mt0fRC9XZjtLjZZLushlWwBItMhxMS",
+  "./assets/duel/rivals.mjs": "sha384-l43wRAjenTFMBKvJ394zIyo+dAk4bSo6BfWyNLyULmx3jjTN/O57O/yPpJISBV5L",
+  "./assets/duel/rules.mjs": "sha384-prSxgx6FRliFRsprzBZ5kkHnZuyyLDPm7OfACXfKyAjLZCAo8R88IMOU+1/xXiOX",
+  "./assets/figures/life/places.mjs": "sha384-YfLnpvQQQAuz5+qk4ENe+WR0vwVc6PNTmqnrIFSwEZbGtntZnBjoiW2YTdhPCrx6",
+  "./assets/life/clearing.mjs": "sha384-13eqSXOtRLNKoM1wx5Sy/ppq8nWl2MRbbV5OgW/E/Ghwztg+nS9milg0w5wevL1X",
+  "./assets/life/island.mjs": "sha384-Kg7NFBZy4mn8+Jyj/IskYKZT3+M3pMzuPQar/lp3k5GObmKOfW8SrnW5pHqm5RQv",
+  "./assets/life/relief.mjs": "sha384-Sv9h+XSZspx0oFQWh/hG9QD/bCRw35IeCVftARQKmYTKk01Cgm9CKQJ8n+oISZ3Z",
+  "./assets/life/tiles.mjs": "sha384-ijuVb2VcHGVNNet0pVhNKEfJ6cgiFOG3gWRuknN9MubTT907jdqfBtSObj0WpF4c",
+  "./assets/play/canvas.mjs": "sha384-JnKDpLfqkhgzo8Koe29OiLRyHNhtbiBxfSl63EhI0CISxmN3Sq9Hg0nQLGuvQ9El",
+  "./assets/play/drawer.mjs": "sha384-sTy/BKJlBBvHzaf8DfS/em7UgqL6DPdsTMoKxTI08EjBDm0KpIQzVFZ4wl8qGcRD",
+  "./assets/play/page.mjs": "sha384-kEvJkhLGUifOszDgzcZyW/G5/SMm22HcTu6Dsms7NViIWBYr5bR3zEjbWadXjaxs",
+  "./assets/play/scene.mjs": "sha384-Dl/NVPem3hfwn/YQ+7Rwb8/E8YGxX8GgTUJfaSCaJ8QI+pXCUHGpZmUQuUJ7c2xk",
+  "./assets/relief/camera.mjs": "sha384-DekcTfGOfa42Q/AidJ+zVzS0WjVceot+nHBc90lT5IE7iztgN0mtGV1fSgZxoQ77",
+  "./assets/relief/finish.mjs": "sha384-glg9X1r7TUsyae4QbaMUADjeDLdyj46mNkbgNMFhxnlE0e1kaus30n/Mq3lC3QU0",
+  "./assets/relief/gl.mjs": "sha384-fjK39rwTegZSThE1t0TLdrYv701xDNVfLZT8N7G8i8UGyJx9Ary7EUnEB1uoLd8q",
+  "./assets/relief/ground.mjs": "sha384-l6kPEUgcJ7AJJxAAbXwubWrxV10lmEu6RTk2+1y1p/OK45dQFLdHroc5Pm5ny96W",
+  "./assets/relief/light.mjs": "sha384-M5FZ3QfHaeAuTv+eTVCEZRKnj8SuJValM/ZuLTvJpBSniVGoLdqTDwgEfBgkkCgp",
+  "./assets/relief/sea.mjs": "sha384-sGR6i5vcyCjcf47hf3LKb7bKv7fX84k/lWG+goILkZ/SZemgB/46qvzoMY7Jph7c",
+  "./assets/relief/smoke.mjs": "sha384-/2kzhsj+vBiD5UwrMf7mcb4o12oi6r4CeiqiduVfBLHOxODi1WmAoKmBITlGjvMe",
+  "./assets/relief/space.mjs": "sha384-Nn1RPVIf3aCoR/7yclS+OZs4xG3dEMM9ETLErTiMYU4CVSpwU64eUCrPrMkW8pLR",
+  "./assets/relief/stage.mjs": "sha384-e0lY+eauzIyCzKr7JvbkII3ThFUr2oIp/uofBkQXGd1y3CFmThlJnVjx4hNwg9RS",
+  "./assets/system/forms.mjs": "sha384-ZmhdCjBUxIdRaP6OuDdW0UNwVzlTEeM1Ra7g4eC62T0HW05+R5572qSl8fS4cQL0",
+  "./assets/system/life.mjs": "sha384-VVEwCZNJ2dlvaZ3nHHnsAjig83M2OzE5NVG/C+sJad+JCfWP0ISx5WMeSqUvqvgB",
+  "./assets/system/noise.mjs": "sha384-5Jq0/tBvIwMqZVBJl+KlvTYtHmQOTgOnIhrbXse7VrD8gzi9XfswFq7TtuAfqBs7",
+  "./assets/system/random.mjs": "sha384-YUrNUgVTTv1ZvGsFFX5LwoV9oWAwPVb1t/iL2MiH5OE0fqM6VhqgK1FMD76nvKKm",
+  "./assets/system/values.mjs": "sha384-U6IBM+5WsZAvVVAS5N366bBvh4NjoAl+ClRk7X0mPKV+iH2biUWg8QJyMbfNvzTT"
+ }
+}</script>
+  <script type="module" src="assets/duel/main.mjs" integrity="sha384-841u4qaQWEOfRAsi0UuAL218JXZOeYVHU0Mt0fRC9XZjtLjZZLushlWwBItMhxMS"></script>
+</head>
+<body>
+  <a class="skip" href="#testo">Vai al testo</a>
+  <header class="top">
+    <a class="brand" href="./">
+      <img src="assets/images/mark.svg" width="32" height="32" alt="">
+      <span>Ars <strong>Cybernetica</strong></span>
+    </a>
+    <nav class="modules" aria-label="Pagine">
+      <details class="chapters" id="chapters">
+        <summary>Capitoli</summary>
+        <div>
+          <p>Regolazione</p>
+          <ul>
+            <li><a href="./retroazione/"><span>1</span> Correggere dopo l’errore</a></li>
+            <li><a href="./omeostato/"><span>2</span> Cercare senza conoscere</a></li>
+            <li><a href="./ordine/"><span>3</span> L’ordine senza selezione</a></li>
+            <li><a href="./vita/"><span>4</span> Il gioco della vita</a></li>
+          </ul>
+          <p>Immunità</p>
+          <ul>
+            <li><a href="./proprio/"><span>5</span> Proprio ed estraneo</a></li>
+            <li><a href="./contagio/"><span>6</span> La soglia del contagio</a></li>
+            <li><a href="./artificiale/"><span>7</span> Un’immunità costruita</a></li>
+            <li><a href="./autoimmunita/"><span>8</span> La difesa che ferisce</a></li>
+            <li><a href="./coevoluzione/"><span>9</span> Correre per restare fermi</a></li>
+          </ul>
+          <p>Gaia</p>
+          <ul>
+            <li><a href="./simbiosi/"><span>10</span> La vita in comune</a></li>
+            <li><a href="./gaia/"><span>11</span> Le definizioni di Gaia</a></li>
+            <li><a href="./daisyworld/"><span>12</span> Il mondo delle margherite</a></li>
+            <li><a href="./cicli/"><span>13</span> I cicli della Terra</a></li>
+            <li><a href="./instabilita/"><span>14</span> Le soglie del clima</a></li>
+          </ul>
+          <p>Confronto</p>
+          <ul>
+            <li><a href="./regolatori/"><span>15</span> Regolatori a confronto</a></li>
+          </ul>
+        </div>
+      </details>
+      <a href="./lab.html">Fucina</a>
+      <details class="chapters" id="labs">
+        <summary class="inside">Laboratori</summary>
+        <div>
+          <ul>
+            <li><a href="./gioco-della-vita.html">Ludus Vitae</a></li>
+            <li class="room"><a href="./atlante-delle-regole.html">Atlante delle regole</a></li>
+            <li class="room"><a href="./museo-dei-periodi.html">Museo dei periodi</a></li>
+            <li class="room"><a href="./duello.html" aria-current="page">Il duello</a></li>
+            <li><a href="./lampade.html">Le lampade di Kauffman</a></li>
+            <li><a href="./pianeta.html">Costruisci un pianeta</a></li>
+            <li><a href="./gioco.html">Coabitanti</a></li>
+          </ul>
+        </div>
+      </details>
+      <a href="./crediti.html">Crediti</a>
+    </nav>
+    <a class="tongue" id="tongue" href="en/duel.html" hreflang="en" lang="en" title="English">EN</a>
+    <button type="button" id="theme" class="quiet">Tema chiaro</button>
+  </header>
+  <main class="unit" id="testo">
+    <section class="scene" id="duel" aria-labelledby="name">
+      <div class="titles">
+        <h1 id="name">Il duello</h1>
+        <nav class="rooms" aria-label="Ludus Vitae"><a href="./gioco-della-vita.html">L’isola</a><a href="./atlante-delle-regole.html">Atlante</a><a href="./museo-dei-periodi.html">Museo</a><a href="./duello.html" aria-current="page">Duello</a></nav>
+      </div>
+      <div id="duel-parts"><p>La parte animata richiede JavaScript.</p></div>
+    </section>
+    <div class="page play">
+      <p class="lead">Due popoli sullo stesso selciato, e una regola sola per entrambi. Un sasso nasce dove ne trova tre accanto, e prende il colore della maggioranza. Nessuno dei due può togliere un sasso all’altro. Si può soltanto posare, e lasciare che la regola faccia il resto.</p>
+      <h2>Come si gioca</h2>
+    <p>I due inizi sono uguali, a mezzo giro l’uno dall’altro. A ogni mossa si posano non più di due sassi su posti vuoti, poi passa una generazione. Dopo dieci mosse per parte il selciato prosegue da solo per altre dieci generazioni, e vince chi ha più sassi. Chi muove per ultimo dispone di un sasso solo. Si vince prima se l’altro colore scompare.</p>
+    <p>L’anteprima segna i posti che la prossima generazione cambierà. Un sasso posato accanto a due avversari può farne nascere un terzo, del loro colore. Lo stesso sasso, accanto a un gruppo folto, può soffocarlo.</p>
+      <h2>Tre avversari</h2>
+    <p>L’avversario distratto prova dodici mosse e sceglie quella che gli lascia più sassi dopo una generazione. Quello attento ne prova settecento. Quello lungimirante guarda due generazioni avanti, e per le mosse migliori immagina la risposta dell’altro. In duecento partite giocate senza lettori il lungimirante ha battuto l’attento 165 volte. In trecento partite fra due avversari attenti i due colori hanno vinto 145 volte ciascuno, e nulla indica che convenga cominciare o seguire.</p>
+      <h2>Che cosa c’è da osservare</h2>
+    <p>Il colore non cambia nulla della regola, che conta i sassi senza guardarli. Eppure chi è in minoranza in un luogo vi scompare, e il suo colore si perde senza che alcun sasso sia stato tolto. L’identità dipende qui dai vicini, come nei riconoscimenti del <a href="./proprio/">capitolo 5</a>. Il <a href="./coevoluzione/">capitolo 9</a> mostra lo stesso fatto da un altro lato: ciascuno dei due cambia l’ambiente dell’altro, e una mossa buona dieci generazioni fa può non esserlo più.</p>
+    </div>
+  </main>
+  <footer class="signature">
+    <div>
+      <p><strong>Marzio De Corato</strong> · Licenza <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.it">CC BY-NC-SA 4.0</a></p>
+      <nav aria-label="Informazioni sul sito">
+        <a href="./crediti.html">Licenza e crediti</a>
+        <a href="https://github.com/marzione00/Ars_Cybernetica">Codice del sito</a>
+      </nav>
+    </div>
+  </footer>
+  <noscript>
+    <p class="notice">Il testo si legge anche senza JavaScript, che serve per le figure animate, i banchi di prova e la fucina.</p>
+  </noscript>
+</body>
+</html>

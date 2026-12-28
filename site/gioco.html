@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-w1DjXVScJimMWPio4pIwdI5R7VCQ2vqfrMqU2DRBLA8='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-JWubLagwW/DZIod5ppN/Ho361l/ovBtyOY7zjgNUM7E='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="author" content="Marzio De Corato">
@@ -24,8 +24,9 @@
   <link rel="stylesheet" href="assets/common/page.css" integrity="sha384-rvlSZj0m5PPnKkLTrbCiruxitrpcrnOFH4TzwA8iiSWIDDW6Os/OWD1hvzH9zmdP">
   <link rel="stylesheet" href="assets/play/play.css" integrity="sha384-L7sgJCDcOElQeTWltuHam7HxKQtnQFJIYGF8J20GsvebC3wVxuuKhLJ43vp20yN/">
   <link rel="stylesheet" href="assets/play/scene.css" integrity="sha384-oEfI/K8aemD9RMLzalVMErQdQoYI/vLuysqVF2MfeohYQAzPrnK1YSJ+khB0jNae">
+  <link rel="stylesheet" href="assets/play/sheet.css" integrity="sha384-TqW3va7tcCMmDeZ8zk0I3gU6N92l+3oZH/xSgcZSFzOB+Dr7F/7czdJTUuQHjXe5">
   <link rel="stylesheet" href="assets/game/game.css" integrity="sha384-NDiKXSE4VRbFNV3n8srHUy+uW6WGZN8yLi+82CnRNZfWK1JlxBtsBH7a0Mgh29is">
-  <link rel="stylesheet" href="assets/game/scenario.css" integrity="sha384-fe3lkqtkClAvC4YtwhkfingnhJ2FNufsQo2ES7M+m1eBLm/kS6FGnX7PBhuftD/B">
+  <link rel="stylesheet" href="assets/game/scenario.css" integrity="sha384-8k7IeM7Tfk31MMliUJeGPftD6VzmmaDMTlLePB9aiWt4/D3fSWtRlyLak383AV9x">
   <script type="importmap">{
  "integrity": {
   "./assets/common/dom.mjs": "sha384-EHlUihYb+B6aZk+0CMTZADnruE1o5JePYC8DPUnZts3ALl7UMDFsNbGVwADWn6dN",
@@ -71,7 +72,7 @@
   "./assets/game/session.mjs": "sha384-3ozK8lf4Qk9HXRAnVg7k2jfMtVJrovsw8oQr82yKbAiCj7pJlGy/rAj708j+F/pM",
   "./assets/game/settlers.mjs": "sha384-D0p+Vo9YLCD7gNCYBr3xv32TC9v/9rxPiUklGxwUfJcv99CALPBUXabhxh91lHxk",
   "./assets/game/setup.mjs": "sha384-A5JgUfFEc3v9etCbHv+t0yg7FSkt2YcaJ4zrbs3QUytmO/rZh1C8EKteRzk8aEmQ",
-  "./assets/game/sheets.mjs": "sha384-e1gA1jpyYyKoEsmTU6zmIB3Z+VqU2s9mJv6QRW1ZCaZAMax7NDh7gstsVlWEX4Ye",
+  "./assets/game/sheets.mjs": "sha384-CkCXKNzLhgRvtFyaJoc0MwJCcNkXpjSbE03jW/RHUkhduXpbAjd5C/CFPIjwMagk",
   "./assets/game/story.mjs": "sha384-4nLFymnrFL6oUa9BQ1jjcwAd67Qn7N3qpRA7m3EMH3DX5xpfhwjCCelKM5PF2MHM",
   "./assets/game/tale.mjs": "sha384-RR5QDADJG+UmMQ2PlO02gW5LjpW/1Ayf3lqFG6FDKD/kAYW6gRJnOkOyHepyh95Q",
   "./assets/game/track.mjs": "sha384-/b9HVcuw55VeOK2bHdLvvzqHJv8Hx3l26/mg0pr8U+pzSyRxghPu3Q8bROFUFVim",
@@ -80,6 +81,7 @@
   "./assets/play/drawer.mjs": "sha384-sTy/BKJlBBvHzaf8DfS/em7UgqL6DPdsTMoKxTI08EjBDm0KpIQzVFZ4wl8qGcRD",
   "./assets/play/page.mjs": "sha384-kEvJkhLGUifOszDgzcZyW/G5/SMm22HcTu6Dsms7NViIWBYr5bR3zEjbWadXjaxs",
   "./assets/play/scene.mjs": "sha384-Dl/NVPem3hfwn/YQ+7Rwb8/E8YGxX8GgTUJfaSCaJ8QI+pXCUHGpZmUQuUJ7c2xk",
+  "./assets/play/sheet.mjs": "sha384-LEP6GPly46kIeTn0rm82XDiqxVt2mHujd1OZawb0PDZ+TptQqiyuJn4LxedO0pg+",
   "./assets/play/sound.mjs": "sha384-LaqnKvONmSOBKPI53eXKHzMtnXhNpOLODQfMp5MzDG2Gh0Gqw/YZYWfgpWq1+uyl",
   "./assets/relief/bodies.mjs": "sha384-kYOIPY6pWshEWpdBCaEwn917poIJI012FmTt66G14xE/e3jRQkw9u52xNRCGD/hc",
   "./assets/relief/camera.mjs": "sha384-DekcTfGOfa42Q/AidJ+zVzS0WjVceot+nHBc90lT5IE7iztgN0mtGV1fSgZxoQ77",
@@ -92,7 +94,7 @@
   "./assets/relief/shapes.mjs": "sha384-aG4GkzQAO0cydzZiRLqUyFvb3h1V/+PWr3v8f3QwcFS81Tfke53iqU3QNvAIQ2/R",
   "./assets/relief/smoke.mjs": "sha384-/2kzhsj+vBiD5UwrMf7mcb4o12oi6r4CeiqiduVfBLHOxODi1WmAoKmBITlGjvMe",
   "./assets/relief/space.mjs": "sha384-Nn1RPVIf3aCoR/7yclS+OZs4xG3dEMM9ETLErTiMYU4CVSpwU64eUCrPrMkW8pLR",
-  "./assets/relief/stage.mjs": "sha384-BFIwMDsVOwwT0Psw+qNMOm1jMxwe35TdT4mn9AM8+LG1ESctGNcwypIHBecvavfT",
+  "./assets/relief/stage.mjs": "sha384-e0lY+eauzIyCzKr7JvbkII3ThFUr2oIp/uofBkQXGd1y3CFmThlJnVjx4hNwg9RS",
   "./assets/system/noise.mjs": "sha384-5Jq0/tBvIwMqZVBJl+KlvTYtHmQOTgOnIhrbXse7VrD8gzi9XfswFq7TtuAfqBs7",
   "./assets/system/random.mjs": "sha384-YUrNUgVTTv1ZvGsFFX5LwoV9oWAwPVb1t/iL2MiH5OE0fqM6VhqgK1FMD76nvKKm"
  }
@@ -147,6 +149,7 @@
             <li><a href="./gioco-della-vita.html">Ludus Vitae</a></li>
             <li class="room"><a href="./atlante-delle-regole.html">Atlante delle regole</a></li>
             <li class="room"><a href="./museo-dei-periodi.html">Museo dei periodi</a></li>
+            <li class="room"><a href="./duello.html">Il duello</a></li>
             <li><a href="./lampade.html">Le lampade di Kauffman</a></li>
             <li><a href="./pianeta.html">Costruisci un pianeta</a></li>
             <li><a href="./gioco.html" aria-current="page">Coabitanti</a></li>

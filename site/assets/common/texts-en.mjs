@@ -115,6 +115,46 @@ export default {
   // common/theme-button.mjs
   'Tema scuro': 'Dark theme',
   'Tema chiaro': 'Light theme',
+  // duel/main.mjs
+  Verde: 'Green',
+  Ambra: 'Amber',
+  distratto: 'careless',
+  attento: 'careful',
+  lungimirante: 'farsighted',
+  Riprendi: 'Take back',
+  'I sassi dei due colori, dopo ogni mossa': 'The stones of the two colours, after every move',
+  '{0} {1} · {2} {3} · turno {4} di {5}': '{0} {1} · {2} {3} · turn {4} of {5}',
+  'Posa, e passi una generazione': 'Lay them, and let a generation pass',
+  'Passi una generazione': 'Let a generation pass',
+  'Vittorie contro il calcolo: distratto {0}, attento {1}, lungimirante {2}.':
+    'Wins against the computer: careless {0}, careful {1}, farsighted {2}.',
+  'Vince il colore {0}.': 'The winner is {0}.',
+  'I due colori sono pari.': 'The two colours are equal.',
+  'Nessuno tocca più nulla. Restano {0} generazioni.':
+    'Nobody touches anything any more. Generations left: {0}.',
+  '{0} sta pensando.': '{0} is thinking.',
+  'Tocca al colore {0}. Sassi in mano: {1}.': 'It is the turn of {0}. Stones in hand: {1}.',
+  'Tocca al colore {0}. La mano è vuota.': 'It is the turn of {0}. The hand is empty.',
+  'Il selciato del duello. Le frecce spostano il segno, la barra spaziatrice posa un sasso o lo riprende':
+    'The pavement of the duel. The arrows move the mark, the space bar lays a stone or takes it back',
+  Contro: 'Against',
+  'un’altra persona': 'another person',
+  'il calcolo {0}': 'the {0} computer',
+  Comincia: 'Begin',
+  'chi legge': 'the reader',
+  'l’altro': 'the other',
+  Anteprima: 'Preview',
+  Partita: 'Match',
+  'Nuova partita': 'New match',
+  Regole: 'Rules',
+  'A ogni mossa si posano non più di due sassi su posti vuoti, e poi passa una generazione. La regola è quella di Conway, e un sasso nasce del colore che ha la maggioranza fra i tre genitori.':
+    'At every move no more than two stones are laid on empty places, and then a generation passes. The rule is Conway’s, and a stone is born of the colour that has the majority among its three parents.',
+  'Dopo {0} mosse per parte nessuno tocca più nulla, e passano altre {1} generazioni. Vince chi ha più sassi alla fine, oppure chi resta solo prima.':
+    'After {0} moves each nobody touches anything any more, and another {1} generations pass. Whoever has more stones at the end wins, or whoever is left alone before.',
+  'Chi muove per ultimo dispone di un sasso solo, perché conosce già ciò che ha fatto l’altro.':
+    'Whoever moves last has a single stone, because they already know what the other has done.',
+  'Al centro': 'To the centre',
+  Comandi: 'Commands',
   // figures/chase/ground.mjs
   'Un paesaggio di colonne sul quale una specie sale fino a una cima; quando l’altra specie cambia le colonne si alzano e si abbassano, la cima diventa una valle, e la salita ricomincia':
     'A landscape of columns on which a species climbs to a peak; when the other species changes the columns rise and fall, the peak becomes a valley, and the climb begins again',
@@ -2166,7 +2206,6 @@ export default {
   Aria: 'Air',
   Specie: 'Species',
   Storia: 'Story',
-  Partita: 'Match',
   'Isola intera': 'Whole island',
   // game/meters.mjs
   calore: 'heat',
@@ -2198,7 +2237,6 @@ export default {
   'Nuova isola': 'New island',
   'Partita guidata': 'Guided match',
   'Chi governa': 'Who governs',
-  Regole: 'Rules',
   'Quando nessuno guarda': 'When nobody is watching',
   'Cento isole con i giocatori scelti qui sopra. Le persone sono sostituite da giocatori egoisti.':
     'A hundred islands with the players chosen above. People are replaced by selfish players.',
@@ -2215,7 +2253,6 @@ export default {
   'sigilli {0} su {1}, isola {2}': 'seals {0} out of {1}, {2} island',
   'nessun sigillo': 'no seal',
   'Tre sigilli, da avere alla fine del turno {0}': 'Three seals, to be held at the end of turn {0}',
-  Comincia: 'Begin',
   'Tutte le età': 'All the ages',
   'La temperatura alla fine di ogni turno': 'The temperature at the end of each turn',
   'Ciò che è nell’aria alla fine di ogni turno': 'What is in the air at the end of every turn',
@@ -2523,7 +2560,6 @@ export default {
   annidate: 'nested',
   'Altra rete': 'Another network',
   'Altra sera': 'Another evening',
-  Comandi: 'Commands',
   'Un rintocco': 'One stroke',
   'Un errore a caso': 'An error at random',
   'Lampade osservate da ciascuna': 'Lamps watched by each',
@@ -2594,6 +2630,8 @@ export default {
   'La regola è cambiata.': 'The rule has changed.',
   'Questa figura ha bisogno della propria regola, che è stata impostata.':
     'This shape needs a rule of its own, which has been set.',
+  'Il tempo è già partito. «Da capo» riporta all’inizio.':
+    'Time has already started. “From the start” takes it back to the beginning.',
   'Qui la sfida non lo permette.': 'The challenge does not allow it here.',
   'Il selciato. Le frecce spostano il segno, la barra spaziatrice posa un sasso o la figura in mano, le frecce con Maiuscole girano la vista':
     'The pavement. The arrows move the mark, the space bar lays a stone or the shape in the hand, the arrows with Shift turn the view',
@@ -2601,8 +2639,6 @@ export default {
   'Un indirizzo può contenere una figura, e qui ce n’è troppa o nessuna.':
     'An address can hold a shape, and here there is too much of it, or none.',
   'L’indirizzo della figura è stato copiato.': 'The address of the shape has been copied.',
-  'La figura è scritta nell’indirizzo della pagina, che si può copiare.':
-    'The shape is written in the address of the page, which can be copied.',
   'Una figura arrivata con l’indirizzo della pagina.': 'A shape that arrived with the address of the page.',
   Posti: 'Places',
   esagoni: 'hexagons',
@@ -2624,8 +2660,9 @@ export default {
   Colpisci: 'Strike',
   Svuota: 'Empty',
   Disegna: 'Draw',
-  Anteprima: 'Preview',
   Condividi: 'Share',
+  'Fino in fondo': 'To the end',
+  'Da capo': 'From the start',
   // life/museum.mjs
   'periodo {0}': 'period {0}',
   'Nessuna figura può stare ferma.': 'No shape can stand still.',
@@ -2645,22 +2682,532 @@ export default {
   'le ceneri': 'the ash',
   'Torna a una generazione passata': 'Go back to a past generation',
   'generazione {0}, {1} dei posti': 'generation {0}, {1} of the places',
-  // life/trail.mjs
-  'Dodici sfide, da ciò che resta a ciò che calcola. Risolte: {0}.':
-    'Twelve challenges, from what stays to what calculates. Solved: {0}.',
-  'Un aiuto': 'A hint',
+  // life/trail/challenges.mjs
+  'sassi {0}, tempo {1}, spazio {2}': 'stones {0}, time {1}, space {2}',
+  'la migliore nota': 'the best known',
+  'Ludus Vitae, {0}': 'Ludus Vitae, {0}',
+  ', meglio di chi l’ha disegnata': ', better than whoever drew it',
+  'chi l’ha disegnata': 'whoever drew it',
+  'La sfida del giorno': 'The challenge of the day',
+  'Con non più di {0} sassi, ottenere esattamente la figura accesa in una delle generazioni che seguono.':
+    'With no more than {0} stones, obtain exactly the lit shape in one of the generations that follow.',
+  'La figura è nata da un inizio con {0} sassi, dopo {1} generazioni.':
+    'The shape was born from a beginning with {0} stones, after this many generations: {1}.',
+  'Giorni di seguito: {0}. La prossima arriva domani, ed è la stessa per tutti.':
+    'Days in a row: {0}. The next one comes tomorrow, and it is the same for everyone.',
+  Racconta: 'Tell others',
+  'Mandata da un altro lettore': 'Sent by another reader',
+  'chi l’ha composta': 'whoever composed it',
+  'Da risolvere prima di mandarla': 'To be solved before it is sent',
+  'Manda la sfida': 'Send the challenge',
+  Modifica: 'Change it',
+  // life/trail/charges.mjs
+  'Le pozze': 'The pools',
+  'Nelle pozze della riva ciò che conta è restare. Una figura resta se dopo qualche tempo è di nuovo uguale a sé stessa.':
+    'In the pools of the shore what counts is to last. A shape lasts if after some time it is again equal to itself.',
+  'Il bosco': 'The wood',
+  'Nel bosco si semina. Pochi sassi possono crescere molto, o agitarsi a lungo prima che torni la quiete.':
+    'In the wood one sows. A few stones can grow a great deal, or stay restless for long before the calm returns.',
+  'La riva': 'The shore',
+  'Sulla riva le figure si mettono in cammino. Nessun sasso si sposta, e la forma passa da un gruppo di posti a un altro.':
+    'On the shore the shapes set out. No stone moves, and the form passes from one group of places to another.',
+  'La colata': 'The lava flow',
+  'Sulla colata le figure si urtano. Da un incontro può restare nulla, una figura sola, o un disordine che dura a lungo.':
+    'On the lava flow the shapes collide. A meeting can leave nothing, a single shape, or a disorder that lasts for long.',
+  'Il recinto': 'The walled garden',
+  'Nel recinto c’è qualcosa da custodire. Si impara a togliere ciò che è estraneo, a riparare, e a conoscere il prezzo di ogni difesa.':
+    'In the walled garden there is something to look after. Here one learns to remove what is foreign, to repair, and to know the price of every defence.',
+  'Le serre': 'The glasshouses',
+  'Nelle serre i segnali diventano calcolo. Un aliante che arriva vale sì, uno che non arriva vale no.':
+    'In the glasshouses the signals become calculation. A glider that arrives means yes, one that does not arrive means no.',
+  Restare: 'Staying',
+  'Con non più di quattro sassi ottenere una figura che non cambi più.':
+    'With no more than four stones, obtain a shape that no longer changes.',
+  'Ogni sasso deve averne accanto due o tre, e nessun posto vuoto esattamente tre. Tre sassi ad angolo preparano il quarto.':
+    'Every stone must have two or three beside it, and no empty place exactly three. Three stones in a corner prepare the fourth.',
+  'È il blocco. Sugli esagoni una figura immobile non esiste, e il capitolo 4 dimostra perché.':
+    'It is the block. On hexagons a still shape does not exist, and chapter 4 proves why.',
+  Battere: 'Beating',
+  'Con non più di tre sassi ottenere una figura che ritorni ogni due generazioni.':
+    'With no more than three stones, obtain a shape that returns every two generations.',
+  'Un posto vuoto si riempie quando ne tocca esattamente due.':
+    'An empty place fills when it touches exactly two.',
+  'È la coppia, la figura che resta più spesso dopo un inizio a caso.':
+    'It is the pair, the shape that remains most often after a random beginning.',
+  'Quattro tempi': 'Four beats',
+  'Con non più di quattro sassi ottenere una figura che ritorni ogni quattro generazioni.':
+    'With no more than four stones, obtain a shape that returns every four generations.',
+  'Tre sassi bastano, e non si toccano. Uno si trova fra gli altri due, spostato da un lato.':
+    'Three stones are enough, and they do not touch. One lies between the other two, shifted to one side.',
+  'È la trottola, che ha ora tre sassi e ora quattro.':
+    'It is the top, which now has three stones and now four.',
+  'I quattro semafori': 'The four traffic lights',
+  'Con non più di sei sassi ottenere quattro lampeggiatori, e niente altro.':
+    'With no more than six stones, obtain four blinkers, and nothing else.',
+  'Tre sassi in fila e uno sopra quello di mezzo bastano. Cinque in fila fanno più in fretta.':
+    'Three stones in a row and one above the middle one are enough. Five in a row are quicker.',
+  'I quattro lampeggiatori disposti a croce nascono spesso da sé, e i giocatori inglesi li chiamano semafori.':
+    'The four blinkers arranged in a cross often arise by themselves, and players call them traffic lights.',
+  'Tre tempi': 'Three beats',
+  'Con non più di sei sassi ottenere una figura che ritorni ogni tre generazioni.':
+    'With no more than six stones obtain a shape that comes back every three generations.',
+  'Si lasci un posto vuoto nel mezzo.': 'Leave an empty place in the middle.',
+  'È l’anello, che nasce anche da quattro sassi. Con non più di sei, in un cerchio di sette posti, tre è l’unico periodo dispari possibile.':
+    'It is the ring, which also arises from four stones. With no more than six, in a circle seven places wide, three is the only odd period possible.',
+  'Lo stagno': 'The pond',
+  'Con non più di sei sassi ottenere uno stagno, otto sassi immobili intorno a quattro posti vuoti.':
+    'With no more than six stones, obtain a pond, eight still stones around four empty places.',
+  'Un angolo di tre sassi, e un quarto che lo tocca soltanto con la punta.':
+    'A corner of three stones, and a fourth that touches it only with its tip.',
+  'Ogni sasso dello stagno ne ha accanto due, e nessun posto vuoto ne tocca tre. Per questo nulla cambia.':
+    'Every stone of the pond has two beside it, and no empty place touches three. This is why nothing changes.',
+  'Due ritmi insieme': 'Two rhythms together',
+  'Con non più di otto sassi ottenere un selciato che ritorni ogni sei generazioni.':
+    'With no more than eight stones, obtain a pavement that returns every six generations.',
+  'Una figura batte in due tempi e un’altra in tre. Insieme ritornano quando entrambe sono di nuovo all’inizio.':
+    'One shape beats in two, another in three. Together they return when both are at their beginning again.',
+  'Sei è il minimo comune multiplo di due e di tre. Le due figure non si toccano, e il ritmo comune appartiene soltanto al selciato intero.':
+    'Six is the least common multiple of two and three. The two shapes do not touch, and the common rhythm belongs only to the whole pavement.',
+  'Dodici tempi': 'Twelve beats',
+  'Con non più di sei sassi ottenere una figura che ritorni ogni dodici generazioni.':
+    'With no more than six stones, obtain a shape that returns every twelve generations.',
+  'Due sassi si toccano, e altri tre stanno a due passi, in modo da formare un arco.':
+    'Two stones touch, and another three stand two steps away, so as to form an arc.',
+  'Fra i 435.897 modi di posare cinque sassi in un cerchio di sette posti, 648 danno questo periodo.':
+    'Of the 435,897 ways of laying five stones in a circle seven places wide, 648 give this period.',
+  'Quindici tempi': 'Fifteen beats',
+  'Sui quadrati, con non più di dieci sassi, ottenere una figura che ritorni ogni quindici generazioni.':
+    'On squares, with no more than ten stones, obtain a shape that returns every fifteen generations.',
+  'Dieci sassi in fila vi arrivano. Con otto si provino due T coricate, con le traverse affacciate a cinque passi l’una dall’altra.':
+    'Ten stones in a row get there. With eight, try two T shapes lying on their sides, their crossbars facing each other five steps apart.',
+  'È il pentadecathlon. Conway lo trovò nel 1970, mentre seguiva la storia delle file di sassi.':
+    'It is the pentadecathlon. Conway found it in 1970, while he was following the history of rows of stones.',
+  'Il pulsar': 'The pulsar',
+  'Con non più di dodici sassi ottenere un pulsar, che ne ha fino a settantadue e ritorna ogni tre generazioni.':
+    'With no more than twelve stones, obtain a pulsar, which has up to seventy-two of them and returns every three generations.',
+  'Due file di cinque sassi, l’una di fronte all’altra, con cinque righe vuote nel mezzo. Con due file di tre e un sasso al centro ne bastano sette, e occorre più tempo.':
+    'Two rows of five stones facing each other, with five empty rows between them. With two rows of three and one stone in the centre seven are enough, and it takes longer.',
+  'Sette sassi preparano un orologio di settantadue. In un quadrato di sette posti per sette nessun inizio con cinque o sei vi arriva.':
+    'Seven stones prepare a clock of seventy-two. In a square seven places by seven no beginning with five or six gets there.',
+  'Vita lunga': 'A long life',
+  'Con non più di cinque sassi, far durare il cambiamento almeno quindici generazioni.':
+    'With no more than five stones, make the change last at least fifteen generations.',
+  'Due coppie di sassi, a tre passi l’una dall’altra.': 'Two pairs of stones, three steps apart.',
+  'In un cerchio di sette posti nessun inizio con quattro sassi dura più di diciassette generazioni. Con cinque se ne raggiungono trentacinque.':
+    'In a circle seven places wide no beginning with four stones lasts more than seventeen generations. With five, thirty-five are reached.',
+  'Con non più di sette sassi, arrivare ad averne venti.':
+    'With no more than seven stones, come to have twenty.',
+  'Cinque possono bastare: due coppie e un sasso solo, lontani pochi passi.':
+    'Five can be enough: two pairs and a single stone, a few steps apart.',
+  'La fioritura dura poco. Con cinque sassi il massimo arriva alla sesta generazione, e alla settima il selciato è vuoto.':
+    'The blossoming is brief. With five stones the peak comes at the sixth generation, and at the seventh the pavement is empty.',
+  'I rami': 'The branches',
+  'Con non più di sette sassi, posati entro tre passi dal centro, raggiungere il cerchio acceso.':
+    'With no more than seven stones, laid within three steps of the centre, reach the lit circle.',
+  'Si provi un arco di sei sassi, uguale a destra e a sinistra, che guardi verso il centro.':
+    'Try an arc of six stones, the same on the right and on the left, facing the centre.',
+  'Sul selciato nulla avanza più di un posto per generazione. I rami più veloci che sono stati trovati ne impiegano nove per cinque passi.':
+    'On the pavement nothing advances by more than one place per generation. The fastest branches that have been found take nine for five steps.',
+  'Quattro alveari': 'Four beehives',
+  'Con non più di sette sassi ottenere quattro alveari, e niente altro.':
+    'With no more than seven stones, obtain four beehives, and nothing else.',
+  'Sette sassi in fila.': 'Seven stones in a row.',
+  'I giocatori inglesi chiamano questo gruppo «honey farm», la fattoria del miele. Bastano sei sassi, e con sette in fila si fa prima.':
+    'Players call this group a honey farm. Six stones are enough, and seven in a row are quicker.',
+  'Cinque sassi, molto rumore': 'Five stones, much noise',
+  'Con non più di cinque sassi, far durare il cambiamento almeno duecento generazioni.':
+    'With no more than five stones, make the change last at least two hundred generations.',
+  'Tre sassi in colonna, uno accanto a quello di mezzo, uno accanto a quello in cima, dall’altra parte.':
+    'Three stones in a column, one beside the middle one, one beside the top one, on the other side.',
+  'La figura più nota è il pentomino che Conway seguì a mano. Su un reticolo senza confini si calma dopo 1.103 generazioni. Qui la riva cambia la storia, e conta anche il luogo in cui lo si posa.':
+    'The best known shape is the pentomino that Conway followed by hand. On a board without borders it calms down after 1,103 generations. Here the shore changes its history, and the place where it is laid counts too.',
+  'Il prato': 'The meadow',
+  'Con non più di sette sassi, arrivare ad averne cento.':
+    'With no more than seven stones, come to have a hundred.',
+  'Una croce di cinque sassi, con il braccio inferiore staccato di un passo.':
+    'A cross of five stones, with the lower arm detached by one step.',
+  'Da cinque sassi a cento in poco più di quaranta generazioni. Nessuno ha disegnato il prato, che segue dalla regola e dalla posizione dei primi cinque.':
+    'From five stones to a hundred in little more than forty generations. Nobody has designed the meadow, which follows from the rule and from the position of the first five.',
+  'Sparire con calma': 'Vanishing slowly',
+  'Con non più di sette sassi, lasciare il selciato vuoto, e non prima di trenta generazioni.':
+    'With no more than seven stones, leave the pavement empty, and not before thirty generations.',
+  'Quattro sassi in colonna, uno a sinistra di quello in cima, uno a destra di quello in fondo.':
+    'Four stones in a column, one to the left of the top one, one to the right of the bottom one.',
+  'La più celebre di queste figure ha sette sassi e si chiama «diehard». Su un reticolo senza confini scompare dopo 130 generazioni.':
+    'The most famous of these shapes has seven stones and is called “diehard”. On a board without borders it vanishes after 130 generations.',
+  'La fiammata': 'The blaze',
+  'Con non più di otto sassi, arrivare ad averne trenta e poi lasciare il selciato vuoto.':
+    'With no more than eight stones, come to have thirty and then leave the pavement empty.',
+  'Un sasso al centro e due triangoli intorno, orientati allo stesso modo, l’uno a due passi e l’altro a quattro.':
+    'A stone in the centre and two triangles around it, turned the same way, one at two steps and the other at four.',
+  'La simmetria fa divampare il fuoco e lo spegne. I sassi salgono a trentasei, e due generazioni dopo non ne resta alcuno.':
+    'Symmetry makes the fire flare up and puts it out. The stones rise to thirty-six, and two generations later none is left.',
+  'La rosa': 'The rose',
+  'Con non più di dodici sassi ottenere una figura che ritorni ogni quindici generazioni.':
+    'With no more than twelve stones, obtain a shape that returns every fifteen generations.',
+  'Un cerchio di dodici sassi, tutti a tre passi dal centro. Si lascino vuoti i sei vertici.':
+    'A circle of twelve stones, all of them three steps from the centre. Leave the six corners empty.',
+  'È la rosa. Cresce fino a sessantasei sassi e ritorna a dodici.':
+    'It is the rose. It grows to sixty-six stones and returns to twelve.',
+  'La tempesta': 'The storm',
+  'Con non più di sei sassi, far durare il cambiamento almeno quaranta generazioni.':
+    'With no more than six stones, make the change last at least forty generations.',
+  'Due coppie vicine, e due sassi isolati dalla parte opposta del cerchio.':
+    'Two pairs close together, and two isolated stones on the opposite side of the circle.',
+  'Fra i 2.324.784 modi di posare sei sassi in un cerchio di sette posti, soltanto 36 arrivano a quaranta generazioni.':
+    'Of the 2,324,784 ways of laying six stones in a circle seven places wide, only 36 reach forty generations.',
+  'Il primo passo': 'The first step',
+  'Con non più di sei sassi ottenere un aliante, e niente altro.':
+    'With no more than six stones, obtain a glider, and nothing else.',
+  'Tre sassi in fila. Uno sopra l’ultimo. Uno ancora più in alto, sopra quello di mezzo.':
+    'Three stones in a row. One above the last. One higher still, above the middle one.',
+  'Ogni quattro generazioni l’aliante si ritrova uguale, una casella più in basso e una di lato. Lo notò Richard Guy nel 1969.':
+    'Every four generations the glider is found the same, one square lower and one to the side. Richard Guy noticed it in 1969.',
+  'Il sasso che manca': 'The missing stone',
+  'A questa figura manca un sasso. Con quello giusto si mette in cammino.':
+    'This shape lacks a stone. With the right one it sets off.',
+  'Si cerchi la simmetria. La figura intera è uguale alla propria immagine in uno specchio inclinato.':
+    'Look for the symmetry. The whole shape is equal to its own image in a slanting mirror.',
+  'È l’aliante del selciato. Ogni cinque generazioni si ritrova uguale, un posto più in là.':
+    'It is the glider of the pavement. Every five generations it is found the same, one place further on.',
+  Mirare: 'Aiming',
+  'Un posto è acceso. Si posi l’aliante ad almeno sedici passi, nella zona chiara, in modo che vi arrivi.':
+    'One place is lit. Lay the glider at least sixteen steps away, in the pale zone, so that it gets there.',
+  'L’aliante avanza lungo una delle sei direzioni del selciato, e il comando «Gira» le percorre tutte.':
+    'The glider advances along one of the six directions of the pavement, and the command “Turn” goes through all of them.',
+  'L’aliante ha portato un segnale da un luogo a un altro. È quanto serve per comunicare.':
+    'The glider has carried a signal from one place to another. It is all that is needed to communicate.',
+  'Arrivare lontano': 'Getting far',
+  'Con non più di sei sassi, posati entro due passi dal centro, raggiungere il quadrato acceso.':
+    'With no more than six stones, laid within two steps of the centre, reach the lit square.',
+  'Un aliante vi arriva occupando poco spazio. Per fare presto si provi una fila di cinque, con un sesto sasso due righe sotto il primo.':
+    'A glider gets there taking up little space. To be quick try a row of five, with a sixth stone two rows below the first.',
+  'Le misure premiano soluzioni diverse. Chi cammina occupa poco spazio, e chi si espande arriva prima.':
+    'The measures reward different solutions. What walks takes up little space, and what spreads arrives sooner.',
+  'Dal blocco all’aliante': 'From the block to the glider',
+  'Con non più di tre sassi, trasformare il blocco in un aliante.':
+    'With no more than three stones, turn the block into a glider.',
+  'Due sassi bastano. Uno tocca il blocco con la punta, l’altro sta sulla stessa riga, a un posto di distanza.':
+    'Two stones are enough. One touches the block with its tip, the other is on the same row, one place away.',
+  'Una figura immobile e due sassi. Dopo una generazione la figura è in cammino.':
+    'A still shape and two stones. After one generation the shape is on its way.',
+  'La gara': 'The race',
+  'Raggiungere i posti accesi entro cinquanta generazioni, partendo dalla zona chiara. Nella mano ci sono un aliante e un’astronave.':
+    'Reach the lit places within fifty generations, starting from the pale zone. In the hand there are a glider and a spaceship.',
+  'L’aliante avanza di un posto ogni quattro generazioni, l’astronave di due.':
+    'The glider advances by one place every four generations, the spaceship by two.',
+  'L’astronave corre a metà della velocità massima, che è di un posto per generazione.':
+    'The spaceship runs at half the greatest speed, which is one place per generation.',
+  'Il varco': 'The gap',
+  'Si posi l’aliante nella zona chiara, in modo che oltrepassi la fila dei triangoli e raggiunga i posti accesi.':
+    'Lay the glider in the pale zone, so that it gets past the row of triangles and reaches the lit places.',
+  'Il varco al centro è il più largo. L’aliante sale in due direzioni diverse, e una sola conduce lì dalla posizione che si è scelta.':
+    'The gap in the centre is the widest. The glider goes up in two different directions, and only one of them leads there from the position that has been chosen.',
+  'Un triangolo che batte è un ostacolo quanto un muro. L’aliante che lo sfiora si disfa.':
+    'A triangle that beats is as much of an obstacle as a wall. The glider that brushes against it falls apart.',
+  'L’incrocio': 'The crossing',
+  'Un aliante è già in cammino. Se ne posi un secondo nella zona chiara, che ne attraversi la strada. Entrambi devono arrivare ai posti accesi.':
+    'A glider is already on its way. Lay a second one in the pale zone, which crosses its path. Both must arrive at the lit places.',
+  'Contano i tempi. Un posto di differenza alla partenza vale quattro generazioni all’incrocio.':
+    'Timing counts. One place of difference at the start is worth four generations at the crossing.',
+  'Due segnali possono passare per lo stesso luogo, purché in momenti diversi.':
+    'Two signals can pass through the same spot, provided they do so at different moments.',
+  'I gemelli': 'The twins',
+  'Con non più di otto sassi ottenere due alianti, e niente altro.':
+    'With no more than eight stones, obtain two gliders, and nothing else.',
+  'In alto una piccola V di tre sassi. Sotto la punta un altro sasso, poi due affiancati, poi uno di lato.':
+    'At the top a small V of three stones. Under its tip another stone, then two side by side, then one to the side.',
+  'Fra i 480.700 modi di posare sette sassi in un quadrato di cinque posti per cinque, soltanto ventiquattro danno due alianti soli.':
+    'Of the 480,700 ways of laying seven stones in a square five places by five, only twenty-four give two gliders alone.',
+  'L’astronave': 'The spaceship',
+  'Con non più di nove sassi ottenere un’astronave, e niente altro.':
+    'With no more than nine stones, obtain a spaceship, and nothing else.',
+  'La figura è fra quelle del pannello «Figure». Si guardi com’è fatta, e la si copi un sasso alla volta.':
+    'The shape is among those of the panel “Shapes”. Look at how it is made, and copy it one stone at a time.',
+  'Ne bastano otto, che la compongono in una generazione.':
+    'Eight are enough, and they compose it in one generation.',
+  Sparire: 'Vanishing',
+  'Un aliante è in cammino. Se ne posi un secondo che lo incontri, e che non lasci nulla.':
+    'A glider is on its way. Lay a second one that meets it, and leaves nothing.',
+  'Si provi a mandarglielo incontro dalla direzione opposta, spostato di poco.':
+    'Try sending it from the opposite direction, slightly to one side.',
+  'I due segnali si sono cancellati. La maggior parte degli urti lascia invece qualche resto.':
+    'The two signals have cancelled each other. Most collisions leave some remains instead.',
+  'Costruire con un urto': 'Building with a collision',
+  'Dall’incontro di due alianti deve restare una coppia, e niente altro.':
+    'From the meeting of two gliders a pair must remain, and nothing else.',
+  'I due devono venirsi incontro sulla stessa linea, e la loro distanza deve essere dispari.':
+    'The two must come towards each other along the same line, and their distance must be odd.',
+  'Un urto può depositare una figura dove si vuole. Una macchina che costruisce comincia da qui.':
+    'A collision can lay a shape wherever one likes. A machine that builds begins from here.',
+  'L’anello': 'The ring',
+  'Dall’incontro di due alianti deve restare un anello, e niente altro.':
+    'The meeting of two gliders must leave a ring, and nothing else.',
+  'I due vengono di nuovo l’uno verso l’altro sulla stessa linea. Questa volta la distanza deve essere pari.':
+    'The two come towards each other on the same line again. This time the distance must be even.',
+  'Un passo in più o in meno alla partenza, e la figura che resta è un’altra.':
+    'One step more or less at the start, and the shape that remains is another.',
+  'Un blocco': 'A block',
+  'Dall’incontro di due alianti deve restare un blocco, e niente altro. I posti rossi, vicino alla riva, non devono essere toccati.':
+    'The meeting of two gliders must leave a block, and nothing else. The red places, near the shore, must not be touched.',
+  'Il secondo aliante arrivi di lato, ad angolo retto.':
+    'The second glider should arrive from the side, at a right angle.',
+  'Con incontri come questo si depositano blocchi dove si vuole, e con i blocchi si compongono figure più grandi.':
+    'With meetings like this one blocks are deposited wherever one likes, and with blocks larger shapes are composed.',
+  'Una fattoria in due': 'A farm for two',
+  'Dall’incontro di due alianti devono restare quattro alveari, e niente altro.':
+    'The meeting of two gliders must leave four beehives, and nothing else.',
+  'Di nuovo ad angolo retto. I due si toccano quasi subito.':
+    'At a right angle again. The two touch almost at once.',
+  'Dieci sassi in cammino ne lasciano ventiquattro immobili.':
+    'Ten stones on their way leave twenty-four that are still.',
+  'Il rimbalzo': 'The rebound',
+  'Dopo l’incontro deve restare un aliante solo, che raggiunga la riva da cui veniva il primo.':
+    'After the meeting a single glider must remain, and reach the shore from which the first one came.',
+  'Il secondo arriva dalla parte opposta, su una linea vicina a quella del primo.':
+    'The second arrives from the opposite side, on a line close to that of the first.',
+  'Con un urto solo la direzione si inverte. Sugli esagoni, in oltre tre milioni di urti provati, nessuno ha deviato un aliante.':
+    'With a single collision the direction is reversed. On hexagons, in more than three million collisions tried, none has deflected a glider.',
+  'Quattro triangoli': 'Four triangles',
+  'Dall’incontro di due alianti devono restare quattro triangoli, e niente altro.':
+    'The meeting of two gliders must leave four triangles, and nothing else.',
+  'Il secondo viene dalla direzione opposta, su una linea spostata di quattro posti.':
+    'The second comes from the opposite direction, on a line shifted by four places.',
+  'I due alianti avevano venti sassi, i quattro triangoli ne hanno dodici. In questo mondo nemmeno il numero si conserva.':
+    'The two gliders had twenty stones, the four triangles have twelve. In this world not even the number is conserved.',
+  'Il grande disordine': 'The great disorder',
+  'Dall’incontro di due alianti deve nascere un’agitazione che duri almeno centocinquanta generazioni.':
+    'The meeting of two gliders must give rise to an agitation that lasts at least a hundred and fifty generations.',
+  'Si provi con il secondo aliante girato di un quarto e riflesso, quasi a contatto con il primo.':
+    'Try with the second glider turned by a quarter and reflected, almost in contact with the first.',
+  'Dieci sassi bastano per molte centinaia di generazioni. Un posto di differenza alla partenza cambia tutto ciò che segue.':
+    'Ten stones are enough for many hundreds of generations. One place of difference at the start changes everything that follows.',
+  'La pagnotta': 'The loaf',
+  'Dall’incontro di due alianti deve restare una pagnotta, e niente altro.':
+    'The meeting of two gliders must leave a loaf, and nothing else.',
+  'Il secondo viene dalla direzione opposta, due righe più in basso.':
+    'The second comes from the opposite direction, two rows lower.',
+  'Fra le figure immobili che restano dopo un inizio a caso la pagnotta viene terza, dopo il blocco e l’alveare.':
+    'Among the still shapes that remain after a random beginning the loaf comes third, after the block and the beehive.',
+  'Tre per un pulsar': 'Three for a pulsar',
+  'Due alianti sono in cammino. Se ne posi un terzo, in modo che resti un pulsar e niente altro.':
+    'Two gliders are on their way. Lay a third one, so that a pulsar remains and nothing else.',
+  'Arriva dal basso a destra, nella direzione opposta al primo. Parte cinque posti a destra del centro e sei più in basso.':
+    'It arrives from the lower right, in the direction opposite to the first. It starts five places to the right of the centre and six lower.',
+  'Tre alianti di cinque sassi costruiscono una figura che ne ha fino a settantadue e batte in tre tempi.':
+    'Three gliders of five stones build a shape that has up to seventy-two and beats in three.',
+  'La puntura': 'The sting',
+  'Con non più di due sassi, spegnere l’anello.': 'With no more than two stones, put out the ring.',
+  'Il posto vuoto nel mezzo.': 'The empty place in the middle.',
+  'Un sasso solo basta, se cade nel punto giusto. Anche un anticorpo agisce in un punto preciso.':
+    'A single stone is enough, if it falls on the right spot. An antibody too acts on a precise spot.',
+  'Proprio ed estraneo': 'Self and non-self',
+  'Il blocco è di casa, il lampeggiatore no. Con non più di tre sassi si tolga il secondo, lasciando intatto il primo.':
+    'The block belongs here, the blinker does not. With no more than three stones remove the second, leaving the first intact.',
+  'Un sasso solo, a due passi da un’estremità del lampeggiatore.':
+    'A single stone, two steps from one end of the blinker.',
+  'Distinguere e togliere senza danno è il compito dell’immunità, e il capitolo 5 ne calcola il costo.':
+    'To distinguish and to remove without damage is the task of immunity, and chapter 5 calculates its cost.',
+  'Lo scudo': 'The shield',
+  'Un aliante sta per colpire il blocco. Con non più di quattro sassi, posati nella zona chiara, si faccia in modo che il blocco resti intatto.':
+    'A glider is about to hit the block. With no more than four stones, laid in the pale zone, make sure that the block stays intact.',
+  'Tre sassi ad angolo diventano un blocco, e un blocco sulla strada dell’aliante può spegnerlo.':
+    'Three stones in a corner become a block, and a block on the path of the glider can put it out.',
+  'Di solito lo scudo si consuma insieme all’intruso, e un secondo aliante troverebbe la strada libera.':
+    'Usually the shield is used up together with the intruder, and a second glider would find the way clear.',
+  'Le braci': 'The embers',
+  'Dopo un incendio sono rimasti un blocco e un lampeggiatore. Con un solo aliante si lasci il selciato vuoto.':
+    'After a fire a block and a blinker have remained. With a single glider leave the pavement empty.',
+  'Si posi l’aliante fra i due, e lo si provi in tutte le direzioni.':
+    'Lay the glider between the two, and try it in every direction.',
+  'Un segnale solo ha ripulito due figure. Il capitolo 4 chiama ceneri ciò che resta quando un selciato si calma.':
+    'A single signal has cleaned up two shapes. Chapter 4 calls ash what remains when a pavement calms down.',
+  'La cura': 'The cure',
+  'A questa rosa mancano due sassi. Li si rimetta al loro posto, in modo che ritorni a battere in quindici tempi.':
+    'This rose lacks two stones. Put them back in their place, so that it beats in fifteen again.',
+  'La rosa è uguale a sé stessa dopo un sesto di giro.':
+    'The rose is equal to itself after a sixth of a turn.',
+  'La rosa da sola non si ripara. Chi cura confronta uno stato con uno scopo, e qui lo scopo lo conosceva soltanto il lettore.':
+    'The rose does not repair itself. Whoever cures compares a state with a purpose, and here only the reader knew the purpose.',
+  'Spegnere il pulsar': 'Putting out the pulsar',
+  'Con non più di tre sassi, lasciare il selciato vuoto.':
+    'With no more than three stones, leave the pavement empty.',
+  'Due sassi sull’asse della figura, uno sopra e uno sotto, alla stessa distanza.':
+    'Two stones on the axis of the shape, one above and one below, at the same distance.',
+  'Una figura di settantadue sassi dipende dalla propria simmetria. Due sassi al posto giusto la spengono in quattordici generazioni.':
+    'A shape of seventy-two stones depends on its own symmetry. Two stones in the right place put it out in fourteen generations.',
+  'L’intruso': 'The intruder',
+  'Un aliante va verso l’anello. Con non più di tre sassi, posati nella zona chiara, si faccia in modo che alla fine resti soltanto l’anello.':
+    'A glider is heading for the ring. With no more than three stones, laid in the pale zone, make sure that in the end only the ring remains.',
+  'Conviene agire lontano dall’anello, sul margine della zona chiara, dove l’aliante passa per primo.':
+    'It is better to act far from the ring, at the edge of the pale zone, where the glider passes first.',
+  'La difesa costa meno quando agisce presto. Vicino all’anello gli stessi sassi possono danneggiarlo.':
+    'Defence costs less when it acts early. Near the ring the same stones can damage it.',
+  'Spegnere l’incendio': 'Quenching the fire',
+  'Quattordici generazioni fa cinque sassi hanno dato origine a questo disordine. Con non più di due sassi lo si spenga.':
+    'Fourteen generations ago five stones gave rise to this disorder. With no more than two stones put it out.',
+  'Un sasso solo può bastare, nel posto vuoto chiuso fra i sassi in alto a sinistra.':
+    'A single stone can be enough, in the empty place enclosed by the stones at the upper left.',
+  'Su un reticolo senza confini questo pentomino resta agitato per più di mille generazioni. Un sasso, posato in tempo, le cancella tutte.':
+    'On a board without borders this pentomino stays restless for more than a thousand generations. One stone, laid in time, cancels them all.',
+  'Due fronti': 'Two fronts',
+  'Due alianti vengono da parti opposte. Con due blocchi si protegga l’alveare, che deve restare intatto.':
+    'Two gliders come from opposite sides. With two blocks protect the beehive, which must stay intact.',
+  'Ogni blocco fermi un aliante, e si consumi con lui.':
+    'Each block should stop a glider, and be used up with it.',
+  'Chi si difende da un lato solo perde comunque. Con due minacce il costo della difesa raddoppia.':
+    'Whoever defends only one side loses all the same. With two threats the cost of defence doubles.',
+  'La corona': 'The crown',
+  'Con due sassi, spegnere una corona di ventiquattro.': 'With two stones, put out a crown of twenty-four.',
+  'I due sassi stanno a cinque passi dal centro, a un terzo di giro l’uno dall’altro.':
+    'The two stones stand five steps from the centre, a third of a turn from each other.',
+  'Un sasso solo non basta mai. La ricerca li ha provati tutti, uno per uno.':
+    'A single stone is never enough. The search has tried them all, one by one.',
+  'L’uncino': 'The hook',
+  'Due alianti arrivano uno dopo l’altro. Con l’uncino li si fermi prima dei posti rossi, in modo che alla fine resti soltanto lui.':
+    'Two gliders arrive one after the other. With the hook stop them before the red places, so that in the end only the hook remains.',
+  'L’uncino va posato accanto alla strada degli alianti. Si provino i diversi versi con «Gira» e «Rifletti».':
+    'The hook must be laid beside the path of the gliders. Try its different sides with “Turn” and “Reflect”.',
+  'È una delle poche figure che si riparano da sé. Per qualche generazione perde la forma, e poi la ritrova.':
+    'It is one of the few shapes that repair themselves. For a few generations it loses its form, and then finds it again.',
+  'La svolta': 'The bend',
+  'Con una barca si devii l’aliante verso la riva accesa. Deve restare lui solo.':
+    'With a boat deflect the glider towards the lit shore. It alone must remain.',
+  'La barca va posata di lato, a due o tre posti dalla strada dell’aliante.':
+    'The boat must be laid to the side, two or three places from the path of the glider.',
+  'La barca si consuma nell’urto. È una deviazione che serve una volta sola.':
+    'The boat is used up in the collision. It is a deflection that serves only once.',
+  'Il ritorno': 'The way back',
+  'Con due blocchi si rimandi l’aliante da dove viene. Deve restare lui solo.':
+    'With two blocks send the glider back to where it comes from. It alone must remain.',
+  'I due blocchi stanno ai due lati della strada, a pochi posti da essa.':
+    'The two blocks stand on the two sides of the path, a few places from it.',
+  'Un segnale che torna indietro dice a chi lo ha mandato che la strada è occupata.':
+    'A signal that comes back tells the sender that the way is taken.',
+  'A o B': 'A or B',
+  'L’aliante A può esserci o mancare. Si posi B nella zona chiara, in modo che in entrambi i casi almeno un aliante arrivi ai posti accesi.':
+    'Glider A may be there or be missing. Lay B in the pale zone, so that in both cases at least one glider arrives at the lit places.',
+  'B può seguire la stessa strada di A, a una certa distanza.':
+    'B can follow the same path as A, at some distance.',
+  'È la porta «A o B». Che A arrivi da solo si sapeva, e le due prove hanno verificato gli altri casi.':
+    'It is the gate “A or B”. That A arrives by itself was known, and the two trials have checked the other cases.',
+  'La porta': 'The gate',
+  'Lasciato solo, l’aliante attraversa i posti rossi. Se ne posi un altro nella zona chiara, che lo fermi prima, senza lasciare nulla.':
+    'Left alone, the glider crosses the red places. Lay another one in the pale zone that stops it before, without leaving anything.',
+  'Il secondo aliante può arrivare di lato, e deve incontrare il primo entro trenta generazioni.':
+    'The second glider can come from the side, and must meet the first within thirty generations.',
+  'Se A è l’aliante che c’era e B il secondo, quei posti rispondono «A e non B». Con molte porte come questa si compone qualunque calcolo.':
+    'If A is the glider that was there and B the second, those places answer “A and not B”. With many gates like this one any calculation is composed.',
+  'O l’uno o l’altro': 'One or the other',
+  'Da solo, B deve arrivare ai posti accesi. Quando c’è anche A non deve arrivare nessuno dei due.':
+    'Alone, B must arrive at the lit places. When A is there too neither of them must arrive.',
+  'B deve incontrare A e cancellarsi con lui, su una strada che conduca allo stesso luogo.':
+    'B must meet A and cancel out with it, on a path that leads to the same place.',
+  'È la porta che risponde quando due segnali sono diversi. Con essa si confrontano due messaggi, un simbolo alla volta.':
+    'It is the gate that answers when two signals are different. With it two messages are compared, one symbol at a time.',
+  'A e B': 'A and B',
+  'Una lampada sta accanto alla strada di A. Deve essere raggiunta quando ci sono A e B, e mai quando B è solo.':
+    'A lamp stands beside the path of A. It must be reached when both A and B are there, and never when B is alone.',
+  'La lampada può essere toccata da ciò che nasce dall’urto.':
+    'The lamp can be touched by what arises from the collision.',
+  'È la porta «A e B». Il risultato viene dall’urto, che richiede entrambi.':
+    'It is the gate “A and B”. The result comes from the collision, which requires both.',
+  'La memoria': 'Memory',
+  'Due alianti arrivano uno dopo l’altro. Con un blocco si faccia passare soltanto il secondo.':
+    'Two gliders arrive one after the other. With a block let only the second one through.',
+  'Il primo aliante deve spegnersi insieme al blocco.':
+    'The first glider must go out together with the block.',
+  'Davanti a due segnali uguali il selciato si è comportato in due modi. Il primo ha lasciato una traccia, il posto vuoto del blocco, ed è la forma più semplice di memoria.':
+    'Before two equal signals the pavement has behaved in two ways. The first has left a trace, the empty place of the block, and it is the simplest form of memory.',
+  'Da uno a due': 'From one to two',
+  'Con due barche si trasformi un aliante in due, che arrivino alle due rive accese. Devono restare loro soli.':
+    'With two boats turn one glider into two, which arrive at the two lit shores. They alone must remain.',
+  'Una barca per lato, a cinque e a sei posti dalla strada dell’aliante.':
+    'One boat on each side, five and six places from the path of the glider.',
+  'Con questa duplicazione, la porta «A e non B» e un segnale sempre presente si costruisce ogni altra porta.':
+    'With this duplication, the gate “A and not B” and a signal that is always present every other gate can be built.',
+  'Il cannone': 'The gun',
+  'Il cannone emette un aliante ogni trenta generazioni. Con un uncino si fermi il flusso, in modo che il selciato ritorni ogni trenta generazioni e nessun aliante raggiunga i posti rossi.':
+    'The gun fires a glider every thirty generations. With a hook stop the stream, so that the pavement returns every thirty generations and no glider reaches the red places.',
+  'Basta un uncino accanto alla strada, come nella prima di queste sfide.':
+    'A hook beside the path is enough, as in the first of these challenges.',
+  'Un flusso continuo è assorbito da sette sassi, che ogni volta ritrovano la propria forma.':
+    'A continuous stream is absorbed by seven stones, which find their own form again every time.',
+  // life/trail/chart.mjs
+  'Risolte {0} su {1} · sigilli {2} su {3}': 'Solved {0} out of {1} · seals {2} out of {3}',
+  'Le regioni dell’isola': 'The regions of the island',
+  'Dieci sfide per regione. Ogni soluzione si misura in sassi posati, in generazioni e in posti toccati, e un sigillo premia chi eguaglia la migliore che si conosca.':
+    'Ten challenges for each region. Every solution is measured in stones laid, in generations and in places touched, and a seal rewards whoever equals the best one known.',
+  'Componi una sfida': 'Compose a challenge',
+  'Gioca liberamente': 'Play freely',
+  riuscita: 'solved',
+  'da disegnare': 'to be drawn',
+  'giorni di seguito: {0}': 'days in a row: {0}',
+  'risolta, sigilli {0} su {1}': 'solved, seals {0} out of {1}',
+  'da risolvere': 'to be solved',
+  // life/trail/composer.mjs
+  'raggiungere i posti accesi': 'reach the lit places',
+  'disegnare la figura accesa': 'draw the lit shape',
+  'lasciare il selciato vuoto': 'leave the pavement empty',
+  'ritornare ogni tante generazioni': 'return every so many generations',
+  'durare tante generazioni': 'last so many generations',
+  'raggiungere almeno uno dei posti accesi': 'reach at least one of the lit places',
+  'ottenere esattamente la figura accesa in una delle generazioni che seguono':
+    'obtain exactly the lit shape in one of the generations that follow',
+  'ottenere un selciato che ritorni ogni {0} generazioni':
+    'obtain a pavement whose period, in generations, is {0}',
+  'far durare il cambiamento almeno {0} generazioni':
+    'make the change last for at least this many generations: {0}',
+  'Con un sasso solo': 'With a single stone',
+  'Con non più di {0} sassi': 'With no more than {0} stones',
+  'Una sfida composta': 'A composed challenge',
+  'La sfida è risolta.': 'The challenge is solved.',
+  'Sassi dati': 'Given stones',
+  'Posti accesi': 'Lit places',
+  'Che cosa si posa': 'What is laid',
+  'Mettila alla prova': 'Try it out',
+  'Si posino i sassi che il lettore troverà e si accendano i posti che dovrà raggiungere. La sfida si può mandare dopo averla risolta.':
+    'Lay the stones that the reader will find and light the places to be reached. The challenge can be sent once it has been solved.',
+  'Si chiede di': 'What is asked',
+  'Quante generazioni': 'How many generations',
+  'Sassi che si possono posare': 'Stones that may be laid',
+  'Svuota tutto': 'Empty everything',
   'Tutte le sfide': 'All the challenges',
-  'Resta un sasso da posare.': 'One stone is left to lay.',
-  'Restano {0} sassi da posare.': '{0} stones are left to lay.',
+  // life/trail/desk.mjs
+  'Il risultato è stato copiato.': 'The result has been copied.',
+  'L’indirizzo della sfida è stato copiato.': 'The address of the challenge has been copied.',
+  'Sessanta sfide in sei regioni, una sfida nuova ogni giorno, e un banco per comporne altre.':
+    'Sixty challenges in six regions, a new challenge every day, and a bench for composing others.',
+  // life/trail/trail.mjs
+  sassi: 'stones',
+  spazio: 'space',
+  'Il primo caso è riuscito. Ora il secondo.': 'The first case has succeeded. Now the second.',
+  'Questa volta no. {0}': 'Not this time. {0}',
   'Riuscita. {0}': 'Solved. {0}',
   'La prossima': 'The next one',
-  'Questa volta no. {0}': 'Not this time. {0}',
+  Migliora: 'Do better',
+  ', sigillo': ', seal',
+  ', superata': ', surpassed',
+  'Le misure': 'The measures',
+  questa: 'this one',
+  'la Sua migliore': 'your best',
+  'Questa soluzione fa meglio di quella conosciuta.':
+    'This solution does better than the one that was known.',
+  Correggi: 'Correct it',
+  'Un aiuto': 'A hint',
+  'Caso {0} di {1}.': 'Case {0} of {1}.',
+  'Resta un sasso da posare.': 'One stone is left to lay.',
+  'Restano {0} sassi da posare.': '{0} stones are left to lay.',
+  'La figura in mano si posa con un tocco.': 'The shape in the hand is laid with a touch.',
+  'La mano è vuota. Una figura posata si riprende con un tocco.':
+    'The hand is empty. A shape that has been laid is taken back with a touch.',
   // life/words.mjs
   alveare: 'beehive',
   barca: 'boat',
   nave: 'ship',
   pagnotta: 'loaf',
   stagno: 'pond',
+  uncino: 'hook',
   rospo: 'toad',
   pentadecathlon: 'pentadecathlon',
   astronave: 'spaceship',
@@ -2707,88 +3254,6 @@ export default {
     'Twenty-four stones, with a period of twelve generations.',
   'Un disegno con la simmetria di un cristallo di neve. Cambia aspetto a ogni generazione e la conserva, se il selciato è abbastanza grande.':
     'A design with the symmetry of a snow crystal. It changes its looks at every generation and keeps the symmetry, if the pavement is large enough.',
-  Restare: 'Staying',
-  'Sui quadrati, con quattro sassi, ottenere una figura che non cambi più.':
-    'On squares, with four stones, obtain a shape that no longer changes.',
-  'Ogni sasso deve averne accanto due o tre, e nessun posto vuoto esattamente tre.':
-    'Every stone must have two or three beside it, and no empty place exactly three.',
-  'È il blocco. Sugli esagoni una figura immobile non esiste, e il capitolo 4 dimostra perché.':
-    'It is the block. On hexagons a still shape does not exist, and chapter 4 proves why.',
-  Battere: 'Beating',
-  'Sugli esagoni, con due sassi, ottenere una figura che ritorni ogni due generazioni.':
-    'On hexagons, with two stones, obtain a shape that comes back every two generations.',
-  'Un posto vuoto si riempie quando ne tocca esattamente due.':
-    'An empty place fills when it touches exactly two.',
-  'È la coppia, la figura che resta più spesso dopo un inizio a caso.':
-    'It is the pair, the shape that remains most often after a random beginning.',
-  'Quattro tempi': 'Four beats',
-  'Con tre sassi ottenere una figura che ritorni uguale ogni quattro generazioni.':
-    'With three stones obtain a shape that comes back the same every four generations.',
-  'I tre sassi non si toccano. Uno si trova fra gli altri due, spostato da un lato.':
-    'The three stones do not touch. One lies between the other two, moved to one side.',
-  'È la trottola, che ha ora tre sassi e ora quattro.':
-    'It is the top, which now has three stones and now four.',
-  'Tre tempi': 'Three beats',
-  'Con non più di sei sassi ottenere una figura che ritorni ogni tre generazioni.':
-    'With no more than six stones obtain a shape that comes back every three generations.',
-  'Si lasci un posto vuoto nel mezzo.': 'Leave an empty place in the middle.',
-  'È l’anello. Con non più di sei sassi, in un cerchio di sette posti, tre è l’unico periodo dispari possibile.':
-    'It is the ring. With no more than six stones, in a circle seven places wide, three is the only odd period possible.',
-  'Dodici tempi': 'Twelve beats',
-  'Con cinque sassi ottenere una figura che ritorni ogni dodici generazioni.':
-    'With five stones obtain a shape that comes back every twelve generations.',
-  'Due sassi si toccano, e gli altri tre stanno a due passi, in modo da formare un arco.':
-    'Two stones touch, and the other three lie two steps apart, so as to form an arc.',
-  'Fra i 435.897 modi di posare cinque sassi in un cerchio di sette posti, 648 danno questo periodo.':
-    'Of the 435,897 ways of laying five stones in a circle seven places wide, 648 give this period.',
-  'Vita lunga': 'A long life',
-  'Con quattro sassi, far durare il cambiamento almeno {0} generazioni.':
-    'With four stones, make the change last at least {0} generations.',
-  'Due coppie di sassi, a tre passi l’una dall’altra.': 'Two pairs of stones, three steps apart.',
-  'In un cerchio di sette posti nessun altro inizio con quattro sassi dura di più.':
-    'In a circle seven places wide no other beginning with four stones lasts longer.',
-  'Cinque sassi, molto rumore': 'Five stones, much noise',
-  'Sui quadrati, con cinque sassi, far durare il cambiamento almeno {0} generazioni.':
-    'On squares, with five stones, make the change last at least {0} generations.',
-  'Tre sassi in colonna, uno accanto a quello di mezzo, uno accanto a quello in cima, dall’altra parte.':
-    'Three stones in a column, one beside the middle one, one beside the top one, on the other side.',
-  'È il pentomino che Conway seguì a mano. Su un reticolo senza confini si calma dopo 1.103 generazioni.':
-    'It is the pentomino that Conway followed by hand. On a boundless board it calms down after 1,103 generations.',
-  'Il sasso che manca': 'The missing stone',
-  'A questa figura manca un sasso. Con quello giusto si mette in cammino.':
-    'This shape lacks a stone. With the right one it sets off.',
-  'Si cerchi la simmetria. La figura intera è uguale alla propria immagine in uno specchio inclinato.':
-    'Look for the symmetry. The whole shape is equal to its own image in a slanting mirror.',
-  'È l’aliante. Ogni cinque generazioni si ritrova uguale, un posto più in là.':
-    'It is the glider. Every five generations it is the same again, one place farther on.',
-  Mirare: 'Aiming',
-  'Un posto è acceso. Si posi l’aliante ad almeno {0} passi, in modo che vi arrivi.':
-    'One place is lit. Lay the glider at least {0} steps away, so that it gets there.',
-  'L’aliante avanza lungo una delle sei direzioni del selciato, e il comando «Gira» le percorre tutte.':
-    'The glider advances along one of the six directions of the pavement, and the command “Turn” goes through all of them.',
-  'L’aliante ha portato un segnale da un luogo a un altro. È quanto serve per comunicare.':
-    'The glider has carried a signal from one place to another. It is all that is needed to communicate.',
-  Sparire: 'Vanishing',
-  'Un aliante è in cammino. Se ne posi un secondo che lo incontri, e che non lasci nulla.':
-    'A glider is on its way. Lay a second one that meets it, and leaves nothing.',
-  'Si provi a mandarglielo incontro dalla direzione opposta, spostato di poco.':
-    'Try sending it from the opposite direction, slightly to one side.',
-  'I due segnali si sono cancellati. La maggior parte degli urti lascia invece qualche resto.':
-    'The two signals have cancelled each other. Most collisions leave some remains instead.',
-  'Costruire con un urto': 'Building with a collision',
-  'Dall’incontro di due alianti deve restare una coppia, e niente altro.':
-    'From the meeting of two gliders a pair must remain, and nothing else.',
-  'I due devono venirsi incontro sulla stessa linea, e la loro distanza deve essere dispari.':
-    'The two must come towards each other along the same line, and their distance must be odd.',
-  'Un urto può depositare una figura dove si vuole. Una macchina che costruisce comincia da qui.':
-    'A collision can lay a shape wherever one likes. A machine that builds begins from here.',
-  'La porta': 'The gate',
-  'Lasciato solo, l’aliante attraversa i posti accesi. Se ne posi un altro che lo fermi prima, senza lasciare nulla.':
-    'Left alone, the glider crosses the lit places. Lay another one that stops it earlier, without leaving anything.',
-  'Il secondo aliante può arrivare di lato, e deve incontrare il primo entro trenta generazioni.':
-    'The second glider can come from the side, and must meet the first within thirty generations.',
-  'Se A è l’aliante che c’era e B il secondo, i posti accesi rispondono «A e non B». Con molte porte come questa si compone qualunque calcolo.':
-    'If A is the glider that was there and B the second one, the lit places answer “A and not B”. With many gates like this any calculation can be composed.',
   // machine/curve.mjs
   '{0} al variare di {1}': '{0} as {1} changes',
   'Ogni punto è la media di {0} campioni. La linea verticale indica il valore scelto con il cursore.':

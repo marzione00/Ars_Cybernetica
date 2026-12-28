@@ -59,8 +59,8 @@ export const LABS = [
     symbol: 'selciato',
     title: 'Ludus Vitae',
     about: both(
-      'Il gioco della vita sulle colonne di Themis, in rilievo. Si posano sassi e figure, si torna indietro nel tempo, si seguono dodici sfide, si esplorano tutte le regole.',
-      'The game of life on the columns of Themis, in relief. Lay stones and shapes, go back in time, follow twelve challenges, explore all the rules.',
+      'Il gioco della vita sulle colonne di Themis, in rilievo. Sessanta sfide in sei regioni, una sfida nuova ogni giorno, un duello a due colori, l’atlante di tutte le regole.',
+      'The game of life on the columns of Themis, in relief. Sixty challenges in six regions, a new challenge every day, a duel in two colours, the atlas of all the rules.',
     ),
     rooms: [
       {
@@ -74,6 +74,12 @@ export const LABS = [
         files: ['museo-dei-periodi.html', 'museum-of-periods.html'],
         title: both('Museo dei periodi', 'Museum of the periods'),
         short: both('Museo', 'Museum'),
+      },
+      {
+        name: 'duel',
+        files: ['duello.html', 'duel.html'],
+        title: both('Il duello', 'The duel'),
+        short: both('Duello', 'Duel'),
       },
     ],
   },

@@ -29,16 +29,19 @@ export const paragraphs = list => list.map(text => `    <p>${text}</p>`).join('\
 export const sections = list =>
   list.map(([title, texts, more = '']) => `      <h2>${title}</h2>\n${paragraphs(texts)}${more}`).join('\n');
 
-/** The page of a scene. name: that of LABS; own: its style sheets, after the first; text: given the function that writes the way to a chapter, what stands under
- *  the scene. */
-export function scenePage({ name, lead, text, description, styles, own = [] }) {
-  const lab = labOf(name);
+/**
+ * The page of a scene. name: that of LABS, or of a room of unit; styles and own: its style sheets, before and after its
+ * first; text: given the function that writes the way to a chapter, what stands under the scene.
+ */
+export function scenePage({ name, unit = null, lead, text, description, styles, own = [] }) {
+  const lab = unit ? unit.rooms.find(one => one.name === name) : labOf(name);
+  const whole = unit ?? lab;
   const where = place(...lab.files);
   const main = `  <main class="unit" id="testo">
     <section class="scene" id="${name}" aria-labelledby="name">
       <div class="titles">
         <h1 id="name">${lab.title}</h1>
-        ${lab.rooms ? rooms(where, lab, name) : ''}
+        ${whole.rooms ? rooms(where, whole, name) : ''}
       </div>
       <div id="${name}-parts"><p>${SILENT}</p></div>
     </section>
@@ -53,7 +56,7 @@ ${text(chapterOf(where))}
       where,
       title: `${lab.title} · ${NAME}`,
       description,
-      styles: ['common/page', ...styles, 'play/play', 'play/scene', `${name}/${name}`, ...own],
+      styles: ['common/page', ...styles, 'play/play', 'play/scene', 'play/sheet', `${name}/${name}`, ...own],
       script: name + '/main',
       background: false,
       current: name,

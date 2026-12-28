@@ -10,7 +10,7 @@ import { GALLERY, NAMES } from './words.mjs';
 export class Hand {
   /** changed(hand): the reader has taken a figure, or laid it down: its points, and its name in the gallery. */
   constructor(changed) {
-    Object.assign(this, { changed, points: null, lattice: 'hexagon', picking: false, fixed: false });
+    Object.assign(this, { changed, points: null, lattice: 'hexagon', picking: false, offered: null });
     this.kept = collection();
     this.list = el('ul', { class: 'forms' });
     this.own = el('ul', { class: 'forms' });
@@ -45,6 +45,18 @@ export class Hand {
     this.lattice = lattice;
     this.take(null);
   }
+  /** The forms that a challenge gives, [name, how many are left], in place of all the others; null: there is no challenge. */
+  offer(list) {
+    const left = list?.filter(([, many]) => many) ?? [];
+    const named = left.some(([name]) => name === this.name);
+    this.offered = list;
+    if (list && !named) {
+      const [first] = left[0] ?? [null];
+      Object.assign(this, { points: first && shape(this.lattice, first), name: first, picking: false });
+    }
+    this.show();
+    this.changed(this);
+  }
   take(points, name = null) {
     Object.assign(this, { points, name, picking: false });
     this.show();
@@ -65,7 +77,7 @@ export class Hand {
     this.kept = keep(this.lattice, this.points);
     this.show();
   }
-  card(points, label, name) {
+  card(points, label, name, many = null) {
     const chosen = Boolean(name) && this.name === name;
     return el(
       'li',
@@ -75,15 +87,16 @@ export class Hand {
         {
           type: 'button',
           'aria-pressed': String(chosen),
-          onclick: () => this.take(chosen ? null : points, name),
+          onclick: () => (chosen ? this.take(null) : this.take(points, name)),
         },
         picture(this.lattice, points),
         el('span', {}, label),
+        many && el('small', {}, `× ${many}`),
       ),
     );
   }
   show() {
-    const { lattice, points, name, picking, fixed } = this;
+    const { lattice, points, name, picking, offered } = this;
     this.tools.hidden = !points;
     this.pick.setAttribute('aria-pressed', String(picking));
     this.about.textContent = picking
@@ -94,10 +107,15 @@ export class Hand {
           ? it`La figura si posa toccando il selciato.`
           : it`Con la mano vuota ogni tocco posa un sasso, o lo toglie.`;
     const own = this.kept.filter(one => one.lattice === lattice);
-    const names = Object.keys(FORMS[lattice]).filter(one => GALLERY[lattice][one]);
-    for (const one of [...this.loose, this.list, this.pick]) one.hidden = fixed;
-    this.title.hidden = this.own.hidden = fixed || !own.length;
-    this.list.replaceChildren(...names.map(one => this.card(shape(lattice, one), NAMES[lattice][one], one)));
+    const all = Object.keys(FORMS[lattice]).filter(one => GALLERY[lattice][one]);
+    const names = offered ?? all.map(one => [one, null]);
+    for (const one of [...this.loose, this.pick, this.about]) one.hidden = Boolean(offered);
+    this.title.hidden = this.own.hidden = Boolean(offered) || !own.length;
+    this.list.replaceChildren(
+      ...names
+        .filter(([, many]) => many !== 0)
+        .map(([one, many]) => this.card(shape(lattice, one), NAMES[lattice][one], one, many)),
+    );
     this.own.replaceChildren(
       ...own.map(({ code }, i) => this.card(centred(read(code)), String(i + 1), 'own-' + i)),
     );

@@ -30,8 +30,8 @@ Ogni capitolo comincia dalla domanda con cui si chiude il precedente, e prima de
 
 ## A che punto è
 
-La versione 1.1.0 contiene i quindici capitoli nelle due lingue. Ciascuno comprende una decina di figure, quattro esercizi e le prove sui numeri citati. Quattro laboratori permettono di giocare con i modelli: *Ludus Vitae* e *Le lampade di Kauffman* per la prima parte, *Costruisci un pianeta* per la terza, *Coabitanti* per la quarta, con una campagna di dieci scenari sulla storia della Terra.
+La versione 1.2.0 contiene i quindici capitoli nelle due lingue. Ciascuno comprende una decina di figure, quattro esercizi e le prove sui numeri citati. Quattro laboratori permettono di giocare con i modelli: *Ludus Vitae* e *Le lampade di Kauffman* per la prima parte, *Costruisci un pianeta* per la terza, *Coabitanti* per la quarta. Il primo ha una campagna di sessanta sfide e un duello, l’ultimo una campagna di dieci scenari sulla storia della Terra.
 
-Il prossimo passo è una campagna di sfide per *Ludus Vitae*, che porterà il numero alla 1.2.0. Ne restano tre che nessuna prova automatica sostituisce: le osservazioni che nasceranno dall’uso, i controlli su un telefono e su un Mac descritti nel [protocollo](collaudo/protocollo.md), e la decisione sul deposito con DOI. Le correzioni cambiano l’ultima cifra del numero, un capitolo, un laboratorio o una campagna quella di mezzo.
+Restano tre passi che nessuna prova automatica sostituisce: le osservazioni che nasceranno dall’uso, i controlli su un telefono e su un Mac descritti nel [protocollo](collaudo/protocollo.md), e la decisione sul deposito con DOI. Le correzioni cambiano l’ultima cifra del numero, un capitolo, un laboratorio o una campagna quella di mezzo.
 
 Il linguaggio della fucina descrive omeostati dal capitolo 2, lampade dal 3, il gioco della vita dal 4, reti di macchine dal 6, uffici di rilevatori dal 7, specie in corsa dal 9 e pianeti dall’11.

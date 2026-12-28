@@ -8,7 +8,7 @@ import { drawer } from '../play/drawer.mjs';
 import { attend, fill, film, inSight, lay, menu } from '../play/page.mjs';
 import { drawings, preferred, shownIn, views } from '../play/scene.mjs';
 import { handle } from '../relief/camera.mjs';
-import { FORMS, centred, covered, shape, straight } from '../system/forms.mjs';
+import { FORMS, centred, covered, straight } from '../system/forms.mjs';
 import { LATTICES } from '../system/life.mjs';
 import { generator } from '../system/random.mjs';
 import { fromAddress, toAddress } from './address.mjs';
@@ -20,7 +20,7 @@ import { Relief } from './relief.mjs';
 import { Switches, told, usual } from './rule.mjs';
 import { Tiles } from './tiles.mjs';
 import { Timeline } from './timeline.mjs';
-import { Trail } from './trail.mjs';
+import { Desk } from './trail/desk.mjs';
 
 const PASSAGE = 170; // milliseconds in which a column rises
 const BLOW = 0.02;
@@ -45,7 +45,7 @@ function write() {
   const { board, t, living } = course;
   ruleText.textContent = told(board.rule);
   count.textContent = it`generazione ${whole(t)} · sassi ${whole(living)} · posti ${whole(board.room)}`;
-  timeline.show(course, usual(board) && !trail.task);
+  timeline.show(course, usual(board) && !desk.busy);
   if (!state.playing) people.show(course);
 }
 function tellReturn() {
@@ -60,11 +60,11 @@ function tellReturn() {
 }
 
 // ---- The course
-/** The places to be marked: those of a challenge, those about to change, those under the figure in the hand. */
+/** The places to be marked: those about to change, those under the figure in the hand. */
 function marks() {
   const { foresee, playing, ghost } = state;
   const coming = foresee && !playing && course.board.cells.length <= FOLLOWED ? course.coming : [];
-  return [...(trail.task ? trail.lit : []), ...coming, ...ghost];
+  return [...coming, ...ghost];
 }
 function refresh() {
   view.take(false, marks());
@@ -72,15 +72,31 @@ function refresh() {
 }
 function step() {
   const before = course.cycle;
+  trail.ready(course);
   course.step();
   state.last = performance.now();
-  view.take(true, marks());
-  if (trail.judge(course)) {
-    pause();
-    tools.open('trail');
-    scene.classList.remove('closed');
+  const decided = trail.judge(course);
+  view.take(!decided || trail.over, marks());
+  if (trail.over && decided) ended();
+  if (course.cycle !== before && !trail.task) tellReturn();
+}
+/** A challenge has been decided: the panel says how. */
+function ended() {
+  pause();
+  tools.open('trail');
+  scene.classList.remove('closed');
+}
+/** A challenge goes to its end at once. */
+function finish() {
+  pause();
+  while (trail.task && !trail.over) {
+    trail.ready(course);
+    course.step();
+    trail.judge(course);
   }
-  if (course.cycle !== before) tellReturn();
+  refresh();
+  write();
+  ended();
 }
 const animate = film(now => {
   const lasts = 1000 / state.speed;
@@ -94,7 +110,8 @@ const animate = film(now => {
   return inSight(scene) && (moves || state.playing || progress < 1 || (!view.flat && !still()));
 });
 function start() {
-  if (!course.living) sow();
+  if (trail.over) trail.rewind();
+  if (!course.living && !desk.busy) sow();
   state.playing = true;
   play.textContent = it`Ferma`;
   animate();
@@ -126,8 +143,11 @@ function begin(text = '') {
 }
 /** The board is no longer that of a challenge. */
 function free() {
-  if (trail.task) trail.list();
-  hand.fixed = false;
+  if (!desk.busy) return;
+  desk.rest();
+  forms.append(hand.node);
+  hand.offer(null);
+  modes();
 }
 function sow() {
   free();
@@ -154,18 +174,25 @@ const timeline = new Timeline(at => {
 });
 
 // ---- The board and its rule
-/** A new board; the challenges are always on the smallest. */
-function build(rule = LATTICES[state.lattice].rule, size = state.size) {
-  const board = view.board(state.lattice, size, rule);
+/** A new board. clearing: that of a challenge, always on the smallest island. */
+function build(rule = LATTICES[state.lattice].rule, clearing = null) {
+  const board = view.board(state.lattice, clearing ? 'small' : state.size, rule, clearing);
   state.ghost = [];
   course.begin(board);
   switches.show(board);
 }
 function renew() {
+  if (desk.busy) approach(false);
   free();
   build();
   hand.suit(state.lattice);
   sow();
+}
+/** The same board, or the same challenge, on a drawing that is new or has another size. */
+function again() {
+  if (trail.task) trail.begin(trail.open);
+  else if (desk.composer.open) desk.composer.begin();
+  else renew();
 }
 const switches = new Switches(rule => {
   setRule(rule);
@@ -180,9 +207,10 @@ function setRule(rule) {
 const hand = new Hand(({ name, points }) => {
   state.ghost = [];
   // On a narrow screen the pavement comes back into view, with only the tools of the figure.
-  scene.classList.toggle('holding', Boolean(points));
-  if (points) scene.classList.add('closed');
-  if (name && !trail.task) lonely(name);
+  const alone = Boolean(points) && !desk.busy;
+  scene.classList.toggle('holding', alone);
+  if (alone) scene.classList.add('closed');
+  if (name && !desk.busy) lonely(name);
   if (view && course.board) refresh();
 });
 /** A form that needs a rule of its own brings it along. */
@@ -192,12 +220,21 @@ function lonely(name) {
   setRule(rule);
   touched(it`Questa figura ha bisogno della propria regola, che è stata impostata.`);
 }
+/** What the reader lays in a challenge, or takes back. */
+function attempt(place) {
+  if (trail.over || course.t)
+    return void (said.textContent = it`Il tempo è già partito. «Da capo» riporta all’inizio.`);
+  const lifted = trail.lift(place);
+  if (lifted) return hand.take(lifted.points, lifted.name);
+  const laid = hand.points ? trail.figure(hand.name, hand.points, place) : trail.stone(place);
+  if (!laid) said.textContent = it`Qui la sfida non lo permette.`;
+  return undefined;
+}
 function put(place) {
   const { board } = course;
-  if (trail.task) {
-    if (course.t || !(hand.points ? trail.figure(board, hand.points, place) : trail.stone(board, place)))
-      return void (said.textContent = it`Qui la sfida non lo permette.`);
-  } else if (hand.points) for (const one of covered(board, hand.points, place)) board.set(one, true);
+  if (desk.composer.open) return desk.composer.press(place);
+  if (trail.task) return attempt(place);
+  if (hand.points) for (const one of covered(board, hand.points, place)) board.set(one, true);
   else board.set(place, !board.cells[place]);
   state.ghost = [];
   return touched();
@@ -214,7 +251,7 @@ function press(place) {
 }
 /** A line of stones drawn with one movement: where the reader has asked for it, and with the mouse on the flat view. */
 function stroke(event, first) {
-  const free = !trail.task && !hand.points && !hand.picking;
+  const free = !desk.busy && !hand.points && !hand.picking;
   if (first && !(free && (state.drawing || (view.flat && event.pointerType === 'mouse')))) return false;
   const { board } = course;
   const place = view.under(event);
@@ -285,27 +322,39 @@ function approach(close, at = null) {
 }
 
 // ---- The challenges
-const trail = new Trail({
-  open(task) {
+/** The clearing of a challenge, empty: its board and its middle. */
+function prepare({ lattice, room }, kerb = 'duel') {
+  pause();
+  state.lattice = lattice;
+  places.querySelector('select').value = lattice;
+  said.textContent = '';
+  tools.open('trail');
+  scene.classList.remove('closed');
+  modes();
+  build(undefined, { room, kerb });
+  hand.suit(lattice);
+  hand.offer([]);
+  approach(true, view.heart);
+  return { board: course.board, middle: view.heart };
+}
+const desk = new Desk({
+  prepare,
+  sign: marked => view.sign(marked),
+  tools: hand.node,
+  laid() {
     pause();
-    state.lattice = task.lattice;
-    places.querySelector('select').value = task.lattice;
-    hand.fixed = Boolean(task.hand);
-    build(undefined, 'small');
-    hand.suit(task.lattice);
-    trail.furnish(course.board, view.heart);
-    if (task.hand) hand.take(shape(task.lattice, task.hand));
-    begin(trail.text);
-    approach(true, view.heart);
-    if (task.hand) tools.open('forms');
-    scene.classList.toggle('closed', Boolean(task.hand));
+    begin();
+    hand.offer(trail.task ? (trail.hand ?? []) : []);
   },
-  leave() {
-    hand.fixed = false;
-    renew();
-    approach(false);
+  run() {
+    course.begin(course.board);
+    state.last = performance.now();
   },
+  covered: () => [...scene.children].filter(part => part !== parts).concat(tools.node, dock, commands),
+  tell: copy,
+  free: () => renew(),
 });
+const { trail } = desk;
 
 // ---- Sharing
 async function share() {
@@ -313,16 +362,23 @@ async function share() {
   if (!address)
     return void (said.textContent = it`Un indirizzo può contenere una figura, e qui ce n’è troppa o nessuna.`);
   history.replaceState(null, '', address);
-  try {
-    await navigator.clipboard.writeText(location.href);
-    said.textContent = it`L’indirizzo della figura è stato copiato.`;
-  } catch {
-    said.textContent = it`La figura è scritta nell’indirizzo della pagina, che si può copiare.`;
-  }
-  return undefined;
+  return copy(location.href, it`L’indirizzo della figura è stato copiato.`);
 }
-/** The figure that has arrived with the address of the page. */
+/** Gives a text to the clipboard, and says it; if the browser refuses, the text itself is shown. */
+async function copy(text, done) {
+  try {
+    await navigator.clipboard.writeText(text);
+    said.textContent = done;
+  } catch {
+    said.textContent = text;
+  }
+}
+/** What has arrived with the address of the page: a challenge, or a figure. */
 function arrived() {
+  if (/^#(sfid|oggi$|gara)/.test(location.hash)) {
+    renew();
+    return desk.arrived(location.hash);
+  }
   const found = fromAddress(location.hash);
   if (!found) return false;
   state.lattice = found.lattice;
@@ -362,7 +418,7 @@ const sizes = choice(it`Isola`, 'size', [
 ]);
 const drawing = drawings(kind => {
   look(kind, true);
-  renew();
+  again();
 });
 const flag = (label, name, changed) => {
   const one = button(
@@ -376,8 +432,9 @@ const flag = (label, name, changed) => {
   );
   return one;
 };
+const forms = el('div', {}, hand.node);
 const PANELS = [
-  ['forms', it`Figure`, hand.node],
+  ['forms', it`Figure`, forms],
   [
     'pavement',
     it`Selciato`,
@@ -401,49 +458,56 @@ const PANELS = [
     ],
   ],
   ['people', it`Abitanti`, people.node],
-  ['trail', it`Sfide`, trail.node],
+  ['trail', it`Sfide`, desk.node],
 ];
 const tools = drawer(scene, PANELS);
 scene.querySelector('.titles').append(ruleText, count);
-lay(
-  'life-parts',
-  views(near, by => {
-    view.camera.approach(by);
-    animate();
-  }),
-  tools.node,
-  el(
-    'div',
-    { class: 'dock' },
-    said,
-    el(
-      'div',
-      { class: 'keys', role: 'group', 'aria-label': it`Comandi` },
-      play,
-      button(it`Un passo`, once),
-      button(it`Riempi a caso`, sow),
-      button(it`Colpisci`, strike),
-      button(it`Svuota`, clear),
-      flag(it`Disegna`, 'drawing', () => scene.classList.toggle('drawing', state.drawing)),
-      flag(it`Anteprima`, 'foresee', refresh),
-      button(it`Condividi`, share),
-    ),
-    timeline.node,
-  ),
+/** The commands of the time and of the board: always, while one plays freely, during a challenge. */
+const KEYS = {
+  always: [play, button(it`Un passo`, once), flag(it`Anteprima`, 'foresee', refresh)],
+  free: [
+    button(it`Riempi a caso`, sow),
+    button(it`Colpisci`, strike),
+    button(it`Svuota`, clear),
+    flag(it`Disegna`, 'drawing', () => scene.classList.toggle('drawing', state.drawing)),
+    button(it`Condividi`, share),
+  ],
+  trail: [button(it`Fino in fondo`, finish), button(it`Da capo`, () => trail.rewind())],
+};
+function modes() {
+  for (const one of KEYS.free) one.hidden = desk.busy;
+  for (const one of KEYS.trail) one.hidden = !trail.task;
+  dock.classList.toggle('composing', desk.composer.open);
+  scene.classList.toggle('busy', desk.busy);
+}
+const dock = el(
+  'div',
+  { class: 'dock' },
+  said,
+  el('div', { class: 'keys', role: 'group', 'aria-label': it`Comandi` }, Object.values(KEYS).flat()),
+  timeline.node,
 );
+const commands = views(near, by => {
+  view.camera.approach(by);
+  animate();
+});
+const parts = $('life-parts');
+lay('life-parts', commands, tools.node, dock, desk.chart.node);
+modes();
 fill(scene);
 const { kind, forced } = preferred();
 look(kind, forced);
 tools.open('forms');
 scene.classList.add('closed');
 if (!arrived()) renew();
+addEventListener('hashchange', arrived);
 attend({
   dress: () => {
     view.dress();
     animate();
   },
   room: () => (view.flat ? scene.clientWidth : 0),
-  renew,
+  renew: again,
 });
 for (const event of ['resize', 'scroll']) addEventListener(event, animate, { passive: true });
 document.documentElement.dataset.ready = 'true';

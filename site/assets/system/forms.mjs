@@ -14,6 +14,7 @@ export const FORMS = {
     tub: { code: 'bo$obo$bo', period: 1 },
     loaf: { code: 'b2o$o2bo$bobo$2bo', period: 1 },
     pond: { code: 'b2o$o2bo$o2bo$b2o', period: 1 },
+    hook: { code: '2o$obo$2bo$2b2o', period: 1 },
     blinker: { code: '3o', period: 2 },
     toad: { code: 'b3o$3o', period: 2 },
     pulsar: {
@@ -109,6 +110,19 @@ export function centred(places) {
   });
   return places.map(([x, y]) => [x - a, y - b]);
 }
+/** How many steps there are between two places, in the coordinates that turn. */
+export const steps = (lattice, [a, b], [c, d] = [0, 0]) => {
+  const [x, y] = [a - c, b - d];
+  const [wide, high] = [Math.abs(x), Math.abs(y)];
+  return lattice === 'hexagon' ? (wide + high + Math.abs(x + y)) / 2 : Math.max(wide, high);
+};
+/** The places within so many steps of the middle; and those exactly so far from it. */
+export function disc(far, lattice = 'hexagon') {
+  const line = Array.from({ length: 2 * far + 1 }, (_, i) => i - far);
+  return line.flatMap(b => line.map(a => [a, b])).filter(point => steps(lattice, point) <= far);
+}
+export const ring = (far, lattice = 'hexagon') =>
+  disc(far, lattice).filter(point => steps(lattice, point) === far);
 /** The places of a form around its middle, in the coordinates that turn. */
 export function shape(lattice, name) {
   const { code, places, sixth, mirrored: reflected } = FORMS[lattice][name];

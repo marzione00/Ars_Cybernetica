@@ -241,13 +241,23 @@ def forge(driver, base):
 
 
 def laboratories(driver, base):
-    """The four laboratories, a few steps each; the first match of Cohabitants is the guided one, up to its end."""
+    """The laboratories, a few steps each; the first match of Cohabitants is the guided one, up to its end."""
     text = 'document.querySelector("{}").innerText'
     ready(driver, base + 'gioco-della-vita.html')
     for name in ('Svuota', 'Riempi a caso', 'Un passo', 'Un passo'):
         press(driver, 'main', name)
     until(driver, text.format('.numbers') + '.startsWith("generazione 2 ")')
-    clean(driver, 'Ludus Vitae')
+    # A challenge solved with three stones, which the page lays as if a finger had touched the flat drawing.
+    ready(driver, base + 'gioco-della-vita.html#sfida.1.1')
+    board = driver.find_element(By.CSS_SELECTOR, '.board')
+    board.send_keys(Keys.SPACE, Keys.ARROW_RIGHT, Keys.SPACE, Keys.ARROW_DOWN, Keys.SPACE)
+    press(driver, 'main', 'Fino in fondo')
+    until(driver, text.format('.trail [role=status]') + '.startsWith("Riuscita")')
+    clean(driver, 'sfida')
+    ready(driver, base + 'duello.html')
+    press(driver, 'main', 'Passi una generazione')
+    until(driver, text.format('.numbers') + '.includes("turno 2 di 10")')
+    clean(driver, 'duello')
     ready(driver, base + 'gioco.html#eta')
     driver.find_element(By.CSS_SELECTOR, '.ages .keys button:last-child').click()
     driver.find_element(By.ID, 'tab-setup').click()
@@ -277,7 +287,9 @@ def laboratories(driver, base):
     press(driver, 'main', 'Con i microbi')
     until(driver, text.format('.verdict') + ' !== ""')
     clean(driver, 'pianeta')
-    report('laboratori: Ludus Vitae, la partita guidata di Coabitanti, le lampade, il pianeta')
+    report(
+        'laboratori: Ludus Vitae, una sfida, il duello, la partita guidata di Coabitanti, le lampade, il pianeta'
+    )
 
 
 def narrow(engine, base):
@@ -287,6 +299,7 @@ def narrow(engine, base):
             'gioco-della-vita.html',
             'atlante-delle-regole.html',
             'museo-dei-periodi.html',
+            'duello.html',
             'lampade.html',
             'pianeta.html',
             'gioco.html',
