@@ -179,6 +179,32 @@ export class Archipelago {
     return this.barren.length;
   }
 }
+/**
+ * Prey and predators that pursue one another from place to place: see communities.mjs. weeks holds, for each week, what
+ * there is in each place: 0 nothing, 1 the prey alone, 2 the prey with their predators.
+ */
+export class Pursuit {
+  static letter = 'c';
+  constructor({ weeks }) {
+    this.weeks = weeks;
+  }
+  get amount() {
+    return this.weeks[0].length;
+  }
+}
+/**
+ * Communities whose species act on one another at random: see communities.mjs. all holds each of them, with its links
+ * [a, b, hunt], its eigenvalues and whether it is steady; axes the two half-axes of the ellipse in which they gather.
+ */
+export class Webs {
+  static letter = 'k';
+  constructor({ size, all, axes }) {
+    Object.assign(this, { size, all, axes });
+  }
+  get amount() {
+    return this.all.length;
+  }
+}
 const KINDS = [
   Strings,
   Network,
@@ -194,6 +220,8 @@ const KINDS = [
   Garden,
   Flocks,
   Archipelago,
+  Pursuit,
+  Webs,
 ];
 /** The letter of a value; that of a number is n. */
 export const letterOf = value => KINDS.find(kind => value instanceof kind)?.letter ?? 'n';

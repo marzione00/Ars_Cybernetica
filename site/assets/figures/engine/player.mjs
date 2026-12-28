@@ -1,8 +1,9 @@
 // The frame of a figure: the drawing, the sentence of the step, the commands. A figure without steps is only a drawing.
 //
-// A figure is an object { scene, steps, show }:
+// A figure is an object { scene, steps, show, focus }:
 //   steps       the sentences, one for each moment
 //   show(k, t)  draws the moment k; t goes from 0 to 1 while the moment arrives from the one before
+//   focus(k)    where to look at the moment k, across the drawing: a narrow screen shows only a part of a wide one
 // show() depends on nothing else, so that a moment can be reached from any other.
 import { button, el, still } from '../../common/dom.mjs';
 import { it } from '../../common/i18n.mjs';
@@ -14,14 +15,11 @@ const SHORTEST = 1500;
 
 export class Player {
   /** caption: the element that stands under the drawing. */
-  constructor({ scene, steps = [], show }, caption) {
-    Object.assign(this, { steps, show, at: 0, playing: false, frame: 0, timer: 0 });
+  constructor({ scene, steps = [], show, focus }, caption) {
+    Object.assign(this, { scene, steps, show, focus, at: 0, playing: false, frame: 0, timer: 0 });
     this.sentence = el('p', { class: 'moment' });
-    this.node = el(
-      'figure',
-      { class: 'figure' },
-      el('div', { class: 'stage', tabindex: '0' }, scene.frame()),
-    );
+    this.stage = el('div', { class: 'stage', tabindex: '0' }, scene.frame());
+    this.node = el('figure', { class: 'figure' }, this.stage);
     if (steps.length) this.node.append(this.sentence, this.commands());
     if (caption) this.node.append(caption);
     if (steps.length) this.arrive(false);
@@ -77,6 +75,7 @@ export class Player {
     cancelAnimationFrame(this.frame);
     this.sentence.textContent = this.steps[this.at];
     this.refresh();
+    if (this.focus) requestAnimationFrame(() => this.turn(moving && !still()));
     if (!moving || still()) {
       this.show(this.at, 1);
       return;
@@ -89,5 +88,13 @@ export class Player {
     };
     this.show(this.at, 0);
     this.frame = requestAnimationFrame(draw);
+  } /** Brings into sight the part of a wide drawing that the moment speaks of; a drawing that fits does not move. */
+  turn(gently) {
+    const [left, , width] = this.scene.node.getAttribute('viewBox').split(' ').map(Number);
+    const across = this.scene.node.getBoundingClientRect().width;
+    this.stage.scrollTo({
+      left: ((this.focus(this.at) - left) / width) * across - this.stage.clientWidth / 2,
+      behavior: gently ? 'smooth' : 'auto',
+    });
   }
 }

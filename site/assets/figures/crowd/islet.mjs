@@ -15,12 +15,17 @@ const SHRUBS = [
   [0.15, 0.62],
 ];
 
-/** { top, shrubs }: its ground, which can change its colour, and its plants. h: the height of the cliff. */
-export function islet(scene, centre, { r, h, seed }) {
-  // A line of foam around the rock.
-  const foam = coast(centre, r * 1.24, 0, seed);
-  scene.wire([...foam, foam[0]], 'axis');
-  const [lower, upper] = [coast(centre, r * 1.08, 0, seed), coast(centre, r, h, seed)];
+/**
+ * { top, shrubs }: its ground, which can change its colour, and its plants. h is the height of the cliff; a rock that
+ * stands on an islet has its base at the height of the ground.
+ */
+export function islet(scene, centre, { r, h, seed, base = 0 }) {
+  if (!base) {
+    // A line of foam around the cliff.
+    const foam = coast(centre, r * 1.24, 0, seed);
+    scene.wire([...foam, foam[0]], 'axis');
+  }
+  const [lower, upper] = [coast(centre, r * 1.08, base, seed), coast(centre, r, h, seed)];
   lower.forEach((_, k) => {
     const next = (k + 1) % CORNERS;
     scene.tile([upper[k], upper[next], lower[next], lower[k]], 'rock');
@@ -68,6 +73,12 @@ export const butterfly = (scene, [x, y, z], size = 6) =>
 export function goat(scene, [x, y, z]) {
   scene.box([x, y, z + 3], [9, 4, 4], 'stone');
   scene.box([x + 8, y + 0.5, z + 6], [4, 3, 3.4], 'stone');
+}
+/** A dog, seen from its side: lower than a goat, with its tail in the air. */
+export function dog(scene, [x, y, z]) {
+  scene.box([x - 2.5, y + 1, z + 5], [2.5, 1.2, 3.5], 'amber');
+  scene.box([x, y, z + 2.5], [11, 3, 3], 'amber');
+  scene.box([x + 10, y, z + 5], [4.5, 3, 3], 'amber');
 }
 /** Shearwaters in flight. */
 export const birds = (scene, places) =>

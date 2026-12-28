@@ -368,7 +368,7 @@ La sera Cyperus consegnò a Laurus un foglio con tre righe. Da Galatea si poteva
 
 Laurus disse che era il foglio più complicato che avesse mai ricevuto per un piatto di carne, e domandò perché non bastasse un numero. Ilex rispose che un numero sarebbe stato giusto nell’anno in cui veniva scritto.
 
-Prima di riporre il registro Cyperus voltò ancora una pagina. Sulla seconda isola, Dione, c’era erba per altrettante capre, e la stessa mano ne aveva lasciate dieci nello stesso anno. I numeri salivano fino a trecento, scendevano a trenta, tornavano a trecento, e non si erano mai fermati. L’erba di Dione, secondo Alnus, era bellissima. Silene chiese che cos’altro vi fosse sull’isola. In fondo alla pagina, con un inchiostro diverso, qualcuno aveva annotato l’arrivo di due cani.
+Prima di riporre il registro Cyperus voltò ancora una pagina. Sulla seconda isola, Dione, c’era erba per altrettante capre, e la stessa mano ne aveva lasciate dieci nello stesso anno. Per dodici anni i conti delle due isole erano stati uguali, 10, 45, 154, 303. Su Dione erano seguiti 321, 231, 63 e 27. L’erba di Dione, secondo Alnus, era bellissima. Silene chiese che cos’altro vi fosse sull’isola. Accanto al dodicesimo anno, con un inchiostro diverso, qualcuno aveva annotato l’arrivo di due cani.
 
 ## Esercizi {#esercizi}
 

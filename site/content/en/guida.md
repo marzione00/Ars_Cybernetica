@@ -13,9 +13,10 @@ The page has three parts: the examples with the exercises and this guide, the pr
 - **Board**: the places occupied in the game of life, on squares or on hexagons, and below them their share generation by generation. The dashed line marks the moment when some of the places are inverted.
 - **Planets**: the temperature of each planet with random feedbacks, until it is lost or to the end.
 - **Flocks**: the animals of each flock, year after year, until it has vanished or for a century.
-- **Islets**: an archipelago seen from above, with the islets that are inhabited, empty and lost, and below the share that is inhabited.
+- **Islets**: an archipelago seen from above, with the islets that are inhabited, empty and lost, and below the share that is inhabited. The places of a pursuit, with the prey and with the predators, are seen in the same way.
+- **Communities**: on the left the links between the species of the first community, on the right the eigenvalues of all of them. A community is stable if none of its own passes the line of zero, and the dashed outline is the one that the theory predicts.
 - **Time**: the course of the states.
-- **Phases**: the rate as a function of the value, when there is a single state, with the stable and unstable equilibria. With two states, the trajectory and the field of directions.
+- **Phases**: the rate as a function of the value, when there is a single state, with the stable and unstable equilibria. With two states, the trajectory, the field of directions and the lines along which one of the two does not change.
 - **Loop**: the causal diagram worked out from the equations, with the sign of each link and of the loops that close.
 - **Curve**: the values that are shown as a parameter changes.
 

@@ -14,14 +14,14 @@ Percorso interattivo sui sistemi che si regolano, con una fucina per costruirli.
 |---|---|
 | I. Regolazione | **1 Correggere dopo l’errore** · **2 Cercare senza conoscere** · **3 L’ordine senza selezione** · **4 Il gioco della vita** |
 | II. Immunità | **5 Proprio ed estraneo** · **6 La soglia del contagio** · **7 Un’immunità costruita** · **8 La difesa che ferisce** · **9 Correre per restare fermi** |
-| III. Ecologia | **10 La vita in comune** · **11 I limiti della crescita** · 12 e 13 in preparazione |
+| III. Ecologia | **10 La vita in comune** · **11 I limiti della crescita** · **12 Predazione e competizione** · 13 in preparazione |
 | IV. Gaia | **14 Le definizioni di Gaia** · **15 Il mondo delle margherite** · **16 I cicli della Terra** · **17 Le soglie del clima** |
 | V. Confronto | **18 Regolatori a confronto** |
 
 - **Capitoli.** Pagine statiche, leggibili anche senza JavaScript e su carta. Tre livelli di lettura regolano l’apertura dei calcoli e delle dimostrazioni.
 - **Figure.** Isometriche dove occorre vedere un meccanismo, piane dove occorre contare. Si seguono un momento alla volta.
 - **Banchi di prova.** Esperimenti nel testo, con cursori, ripetizione su altri campioni e curva al variare di un parametro. I numeri citati nella prosa sono quelli che i banchi calcolano, e una prova automatica lo controlla.
-- **Fucina.** Un editor con un piccolo linguaggio per descrivere insiemi di stringhe, reti di macchine, uffici di rilevatori, specie in competizione, branchi e arcipelaghi, reti di lampade, reticoli del gioco della vita, equazioni e anelli causali.
+- **Fucina.** Un editor con un piccolo linguaggio per descrivere insiemi di stringhe, reti di macchine, uffici di rilevatori, specie in competizione, branchi e arcipelaghi, comunità di specie, reti di lampade, reticoli del gioco della vita, equazioni e anelli causali.
 - **Ludus Vitae.** Il gioco della vita in rilievo, sulle colonne di basalto di Themis e sui quadrati di Conway, fino a un’isola con più di un milione di colonne. Si posano sassi e figure e si torna indietro nel tempo. Sessanta sfide in sei regioni conducono da una figura immobile a una memoria e alle porte logiche, e ogni soluzione si misura in sassi, tempo e spazio. Una sfida nuova arriva ogni giorno, un banco permette di comporne altre, e un duello a due colori si gioca in due o contro il calcolo. Un atlante raccoglie tutte le 8.192 regole degli esagoni, e un museo una figura per ogni periodo conosciuto.
 - **Le lampade di Kauffman.** Una rete di lampade che si osservano a vicenda. Si accendono una per una, si riscrivono le loro regole, e per le reti piccole si vede la mappa di tutti gli stati con i suoi bacini.
 - **Laboratorio planetario.** Vulcani, rocce, ghiaccio, microbi e margherite, con le equazioni della quarta parte. Si osserva per quanto tempo un pianeta resta abitabile.

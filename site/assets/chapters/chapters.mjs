@@ -122,6 +122,15 @@ export const CHAPTERS = [
     about: it`La crescita logistica e il prelievo sostenibile, il ritardo che produce oscillazioni, la soglia di Allee, l’estinzione per caso e le metapopolazioni.`,
   },
   {
+    number: 12,
+    path: 'predazione',
+    part: 2,
+    symbol: 'inseguimento',
+    title: [it`Predazione`, it`e competizione`],
+    use: it`Da che cosa dipende la convivenza di specie che si nutrono l’una dell’altra?`,
+    about: it`Il ciclo di preda e predatore, il principio di Volterra, il paradosso dell’arricchimento, l’esclusione competitiva, la specie chiave e la stabilità delle reti alimentari.`,
+  },
+  {
     number: 14,
     path: 'gaia',
     part: 3,

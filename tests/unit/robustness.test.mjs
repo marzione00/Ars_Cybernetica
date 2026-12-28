@@ -8,6 +8,7 @@ import { garden, isGarden } from '../../site/assets/machine/garden.mjs';
 import { isLamps, lamps } from '../../site/assets/machine/lamps.mjs';
 import { archipelago, isArchipelago } from '../../site/assets/machine/archipelago.mjs';
 import { flocks, isFlocks } from '../../site/assets/machine/flocks.mjs';
+import { isWebs, webs } from '../../site/assets/machine/webs.mjs';
 import { isWorlds, worlds } from '../../site/assets/machine/worlds.mjs';
 import { isNetwork, map } from '../../site/assets/machine/map.mjs';
 import { isService, office } from '../../site/assets/machine/office.mjs';
@@ -133,6 +134,8 @@ test('ogni lavoro ha un costo, e oltre il limite il programma si ferma', () => {
   refused(`${'show lived(worlds(300, 9, 9, 0));'.repeat(40)}`, /troppi calcoli/);
   refused(`${'show vanished(flocks(300, 9, 0, 9, 0));'.repeat(40)}`, /troppi calcoli/);
   refused(`${'show peopled(islets(300, 1, 1, 0));'.repeat(80)}`, /troppi calcoli/);
+  refused(`${'show lasting(pursuit(300, 1, 1, 1));'.repeat(80)}`, /troppi calcoli/);
+  refused(`${'show steady(webs(60, 1, 1, 0));'.repeat(9)}`, /troppi calcoli/);
   refused(`${'show jumps(homeostat(12, 2, 1, 5000));'.repeat(3)}`, /troppi calcoli/);
   refused('show size(strings(4, 8)) + degree(web(2000, 2000));', /compreso fra/);
   refused(`${'/*'.repeat(100000)}`, /troppo lungo/);
@@ -188,6 +191,8 @@ function invent(random) {
     `let S = homeostat(${number()}, 2, 1, 40);`,
     `let S = flocks(9, ${number()}, 0.3, ${number()}, 0.4);`,
     `let S = islets(9, ${number()}, ${number()}, 0.2);`,
+    `let S = pursuit(9, ${number()}, ${number()}, 0.7);`,
+    `let S = webs(9, 0.5, ${number()}, 0.5);`,
     `state x = ${number()}; x' = x * (1 - past(x, ${number()})); run ${number()};`,
     `let M = set("1100001111"); let S = versions(M, ${number()});`,
     `state x = ${number()}; x' = ${expression(3)}; run 2;`,
@@ -211,6 +216,7 @@ function look(program, result, about) {
       ...(result.drawn.some(({ value }) => isGarden(value)) ? [garden] : []),
       ...(result.drawn.some(({ value }) => isFlocks(value)) ? [flocks] : []),
       ...(result.drawn.some(({ value }) => isArchipelago(value)) ? [archipelago] : []),
+      ...(result.drawn.some(({ value }) => isWebs(value)) ? [webs] : []),
     ];
     const drawings = views.map(view => {
       const { node, update } = view(step, work);

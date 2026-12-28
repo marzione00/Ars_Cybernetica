@@ -1,6 +1,7 @@
 // A step in words: what the instruction does and what it gives with these numbers.
 import { it } from '../common/i18n.mjs';
 import { number, percent, whole } from '../common/numbers.mjs';
+import { lasting } from '../system/communities.mjs';
 import { degree } from '../system/network.mjs';
 import {
   Archipelago,
@@ -10,12 +11,14 @@ import {
   Network,
   Office,
   Outbreak,
+  Pursuit,
   Race,
   Search,
   Species,
   Strings,
   Traffic,
   Watch,
+  Webs,
   Worlds,
 } from '../system/values.mjs';
 import { figure } from './results.mjs';
@@ -91,6 +94,10 @@ const flocksOf = (name, { amount, courses }) =>
   it`${name} è la storia di ${whole(amount)} branchi per cento anni: ne sono scomparsi ${whole(courses.filter(course => !course.at(-1)).length)}.`;
 const archipelagoOf = (name, { amount, years, barren }) =>
   it`${name} è un arcipelago seguito per ${whole(years.length - 1)} anni: gli isolotti sono ${whole(amount)}, quelli perduti ${whole(barren.filter(Boolean).length)}, e alla fine ne sono abitati ${whole(years.at(-1).filter(Boolean).length)}.`;
+const pursuitOf = (name, value) =>
+  it`${name} è un inseguimento su ${whole(value.amount)} posti: i predatori sono rimasti per ${whole(lasting(value))} settimane su ${whole(value.weeks.length - 1)}.`;
+const websOf = (name, { amount, size, all }) =>
+  it`${name} è un gruppo di ${whole(amount)} comunità di ${whole(size)} specie: quelle stabili sono ${whole(all.filter(one => one.steady).length)}.`;
 const TOLD = [
   [Strings, setOf],
   [Network, networkOf],
@@ -106,6 +113,8 @@ const TOLD = [
   [Garden, gardenOf],
   [Flocks, flocksOf],
   [Archipelago, archipelagoOf],
+  [Pursuit, pursuitOf],
+  [Webs, websOf],
 ];
 /** What an instruction has put under a name. */
 function made(name, value) {

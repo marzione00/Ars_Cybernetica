@@ -1,7 +1,7 @@
 // The loops of the island, one for each chapter: where each one runs on the island, what answers to it on the Earth.
 import { it } from '../../common/i18n.mjs';
 
-/** place: the centre of the loop in the section; wide: the half axes of the ring that marks it. */
+/** place: the centre of the loop in the section; wide: the half axes of its ring; above: whether the name is over it. */
 export const LOOPS = [
   {
     place: [438, 106],
@@ -94,6 +94,7 @@ export const LOOPS = [
   {
     place: [490, 90],
     wide: [17, 18],
+    above: true, // below there is the entrance of the steam
     island: it`i pascoli`,
     earth: it`le catene del nutrimento`,
     here: it`Sul fianco del Tifone gli erbivori sono a loro volta prede, e i predatori determinano anche la vegetazione.`,

@@ -368,7 +368,7 @@ In the evening Cyperus handed Laurus a sheet with three lines. From Galatea one 
 
 Laurus said that it was the most complicated sheet that he had ever been given for a dish of meat, and asked why one number was not enough. Ilex answered that a number would have been right in the year in which it was written.
 
-Before putting the register back Cyperus turned one more page. On the second island, Dione, there was grass for as many goats, and the same hand had left ten of them there in the same year. The numbers rose to three hundred, fell to thirty, went back to three hundred, and had never settled. The grass of Dione, according to Alnus the mechanic, was splendid. Silene asked what else there was on the island. At the foot of the page, in a different ink, someone had noted the arrival of two dogs.
+Before putting the register back Cyperus turned one more page. On the second island, Dione, there was grass for as many goats, and the same hand had left ten of them there in the same year. For twelve years the counts of the two islands had been equal, 10, 45, 154, 303. On Dione there had followed 321, 231, 63 and 27. The grass of Dione, according to Alnus the mechanic, was splendid. Silene asked what else there was on the island. Next to the twelfth year, in a different ink, someone had noted the arrival of two dogs.
 
 ## Exercises {#esercizi}
 

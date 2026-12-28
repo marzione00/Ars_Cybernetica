@@ -13,9 +13,10 @@ La pagina ha tre parti: gli esempi con gli esercizi e questa guida, il programma
 - **Reticolo**: i posti occupati nel gioco della vita, su quadrati o su esagoni, e sotto la loro quota generazione per generazione. La linea tratteggiata segna il momento in cui una parte dei posti viene invertita.
 - **Pianeti**: la temperatura di ciascun pianeta con retroazioni casuali, finché è perduto oppure fino alla fine.
 - **Branchi**: gli animali di ciascun branco, anno dopo anno, finché è scomparso oppure per un secolo.
-- **Isolotti**: un arcipelago visto dall’alto, con gli isolotti abitati, vuoti e perduti, e sotto la quota abitata.
+- **Isolotti**: un arcipelago visto dall’alto, con gli isolotti abitati, vuoti e perduti, e sotto la quota abitata. Allo stesso modo si vedono i posti di un inseguimento, con le prede e con i predatori.
+- **Comunità**: a sinistra i legami fra le specie della prima comunità, a destra gli autovalori di tutte. Una comunità è stabile se nessuno dei suoi supera la linea dello zero, e il contorno tratteggiato è quello previsto dalla teoria.
 - **Tempo**: l’andamento degli stati.
-- **Fasi**: la velocità in funzione del valore, quando lo stato è uno solo, con gli equilibri stabili e instabili. Con due stati la traiettoria e il campo delle direzioni.
+- **Fasi**: la velocità in funzione del valore, quando lo stato è uno solo, con gli equilibri stabili e instabili. Con due stati la traiettoria, il campo delle direzioni e le linee lungo le quali uno dei due non varia.
 - **Anello**: il diagramma causale ricavato dalle equazioni, con il segno di ogni legame e degli anelli che si chiudono.
 - **Curva**: i valori mostrati al variare di un parametro.
 

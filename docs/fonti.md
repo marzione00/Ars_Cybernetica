@@ -4,15 +4,15 @@ I libri forniti come riferimento non sono nella repository. Per sei di essi una 
 
 | Opera | Capitoli che la usano | Mappa |
 |---|---|---|
-| G. M. Edelman, *Darwinismo neurale*, Einaudi, 1995 | 5, 15 | [edelman.md](fonti/edelman.md) |
-| S. A. Kauffman, *The Origins of Order*, Oxford University Press, 1993 | 2, 3, 5, 9, 10, 15 | [kauffman.md](fonti/kauffman.md) |
-| G. Nicolis, I. Prigogine, *La complessità*, Einaudi, 1991 | 3, 8, 14, 15 | [nicolis-prigogine.md](fonti/nicolis-prigogine.md) |
-| J. E. Lovelock, *Gaia. A New Look at Life on Earth*, Oxford University Press, 1979, nuova edizione 2000 | 1, 11, 13, 15 | [lovelock.md](fonti/lovelock.md) |
-| M. L. Cain, W. D. Bowman, S. D. Hacker, *Ecology*, seconda edizione, Sinauer, 2011 | 1, 2, 5, 6, 10-15 | [cain.md](fonti/cain.md) |
-| J. Morris e altri, *Biology: How Life Works*, seconda edizione, Freeman, 2016 | 5, 6, 7, 9, 10, 11 | [morris.md](fonti/morris.md) |
+| G. M. Edelman, *Darwinismo neurale*, Einaudi, 1995 | 5, 18 | [edelman.md](fonti/edelman.md) |
+| S. A. Kauffman, *The Origins of Order*, Oxford University Press, 1993 | 2, 3, 5, 9, 10, 18 | [kauffman.md](fonti/kauffman.md) |
+| G. Nicolis, I. Prigogine, *La complessità*, Einaudi, 1991 | 3, 8, 17, 18 | [nicolis-prigogine.md](fonti/nicolis-prigogine.md) |
+| J. E. Lovelock, *Gaia. A New Look at Life on Earth*, Oxford University Press, 1979, nuova edizione 2000 | 1, 14, 16, 18 | [lovelock.md](fonti/lovelock.md) |
+| M. L. Cain, W. D. Bowman, S. D. Hacker, *Ecology*, seconda edizione, Sinauer, 2011 | 1, 2, 5, 6, 10-12, 14-18 | [cain.md](fonti/cain.md) |
+| J. Morris e altri, *Biology: How Life Works*, seconda edizione, Freeman, 2016 | 5, 6, 7, 9, 10, 14 | [morris.md](fonti/morris.md) |
 | D. Floreano, C. Mattiussi, *Bio-Inspired Artificial Intelligence*, MIT Press, 2008 | 2, 5, 7 | nelle tabelle dei capitoli |
-| T. Tyrrell, *On Gaia*, Princeton University Press, 2013 | da 11 a 15 | nelle tabelle dei capitoli |
-| F. Jabr, *Una creatura chiamata Terra*, Aboca, 2025 | 11, 13 | nelle tabelle dei capitoli |
+| T. Tyrrell, *On Gaia*, Princeton University Press, 2013 | da 14 a 18 | nelle tabelle dei capitoli |
+| F. Jabr, *Una creatura chiamata Terra*, Aboca, 2025 | 14, 16 | nelle tabelle dei capitoli |
 
 ## Fonti dei nomi
 
@@ -203,6 +203,28 @@ Di Eigen e Schuster, di Maynard Smith e di Boerlijst e Hogeweg sono stati consul
 
 Le Nereidi, le capre di Galatea e la colonia di berte sono invenzioni, e i loro numeri sono scelti da noi.
 
+## Fonti consultate per il capitolo 12
+
+| Fonte | Che cosa se ne trae |
+|---|---|
+| [Townsend, 1786](https://historyofeconomicthought.mcmaster.ca/townsend/poorlaw.html), testo per esteso; [Lepenies, 2014](https://ideas.repec.org/a/oup/cambje/v38y2014i2p447-457..html), dal riassunto | le capre, i levrieri, le rocce, i rinvii a Dampier e a Ulloa; l’uso politico del racconto |
+| [Rassegna del 2026 per il centenario della memoria di Volterra](https://arxiv.org/pdf/2611.24855) | le percentuali di Fiume dal 1914 al 1923, l’incontro fra D’Ancona e Volterra nel 1925, la priorità di Lotka |
+| [Stern e altri, 1959](https://ageconsearch.umn.edu/record/381505/files/v29n02p081.pdf); [Cornell, *Rodolia cardinalis*](https://biocontrol.entomology.cornell.edu/predators/Rodolia.php) | la cocciniglia del 1868, la coccinella dell’inverno 1888-89, il ritorno dopo il DDT nella valle di San Joaquin |
+| Rosenzweig e MacArthur, 1963; Rosenzweig, 1971 | le isocline e il paradosso; i calcoli sono nostri |
+| [Fussmann e altri, 2000](https://people.mio.osupytheas.fr/~poggiale/ens/M2/Publis/bifurc_RealSyst.pdf); [comunicato](https://www.eurekalert.org/pub_releases/2000-11/NCSU-Reff-1511100.php) | alghe e rotiferi, quiete con ricambi lenti e rapidi, oscillazione con quelli intermedi |
+| [Krebs e altri, 1995](https://doi.org/10.1126/science.269.5227.1112), dal riassunto; [Università della British Columbia, 1997](https://archive.news.ubc.ca/ubcreports/1997/97feb06/krebs.html) | i fattori 2, 3 e 11, gli otto anni, il declino ritardato e non impedito |
+| [Gause, 1934](https://archive.org/details/struggleforexist00gauz), capitolo V per esteso | il volume contato, il cibo rinnovato, i due stadi della concorrenza, il *Didinium* |
+| [gauseR](https://github.com/cran/gauseR), raccolta dei dati di Gause, tabella 4 dell’appendice | i conteggi giornalieri delle due specie, sole e insieme; i pesi 2,2 e 0,36 sono ricavati da noi |
+| [Huffaker, 1958](https://ageconsearch.umn.edu/record/381496), dal riassunto e dai manuali | le centoventi arance, la vaselina, i bastoncini, le tre oscillazioni |
+| [Paine, 1966](https://doi.org/10.1086/282400), dai riassunti; [Lafferty e Suchanek, 2016](https://pubs.usgs.gov/publication/70175674) | il tratto di otto metri per due, le quindici specie ridotte a otto; le trecento specie che vivono fra le cozze |
+| [Hobbs e altri, 2024](https://esa.org/blog/2024/02/07/apex-predators-not-a-quick-fix-for-restoring-ecosystems-20-year-csu-study-finds/), dalla presentazione della rivista | i salici di Yellowstone dopo vent’anni di esperimento |
+| [Allesina e Tang, 2012](https://pubmed.ncbi.nlm.nih.gov/22343894/); [versione estesa](https://ar5iv.labs.arxiv.org/html/1105.2071) | le soglie per coppie di segno opposto e uguale, l’effetto di una struttura realistica |
+| [Suttle, 2007](https://doi.org/10.1038/nrmicro1750); [Weitz e altri, 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4438322) | il quinto della massa ucciso ogni giorno, l’incertezza della stima, la via della materia disciolta, l’ipotesi di Thingstad |
+| [Storia di Creeper](https://isc.sans.edu/diary/27208); [npm, marzo 2016](https://blog.npmjs.org/post/141577284765/kik-left-pad-and-npm.html) | le ventotto macchine; il pacchetto di undici righe |
+| Cain, capitoli 11, 12, 15 e 20 | l’ordine degli argomenti e la stella di Paine; nessun numero e nessuna figura |
+
+Dione, i suoi cani e i banchi di Hedera sono invenzioni. I parametri delle equazioni sono scelti in modo che il registro abbia i numeri del testo. Lo scoglio della figura è un modello nostro, e non pretende di riprodurre i conteggi di Paine.
+
 ## Fonti consultate per il capitolo 14
 
 | Fonte | Che cosa se ne trae |
@@ -316,6 +338,7 @@ Ogni scenario si chiude con un breve paragrafo su ciò che accadde sulla Terra. 
 | Equazione 6.5, soglia superiore con $\theta = 0{,}1$ | 3,025 | 3,026 |
 | Axelsson, allarmi fondati con un errore su centomila | 66% | 67% |
 | Derrida e Pomeau, differenza finale con $K = 3$, 4, 5 | 0,382, 0,456, 0,481 | 0,379, 0,458, 0,481, da 400 reti di 400 lampade |
+| Allesina e Tang, soglia per prede e predatori rispetto a quella di May | 2,75 volte | con 40 specie, al valore della rispettiva soglia, sono stabili il 76% e il 71% delle comunità |
 | Kauffman, tabella 2.1: altezza delle cime, $N = 96$, $K = 0$, 2, 4, 8, 16 | 0,66, 0,71, 0,70, 0,68, 0,66 | 0,67, 0,71, 0,71, 0,69, 0,66 con $N = 24$ |
 | Tyrrell, 2020: pianeti riusciti una volta che riescono anche la seconda | 39% | 40%, con un modello più semplice |
 | Watson e Lovelock, temperature delle due varietà e intervallo di luce | 17,5 e 27,5 °C; da circa 0,7 a circa 1,6 | 17,5 e 27,5 °C; da 0,71 a 1,55 |

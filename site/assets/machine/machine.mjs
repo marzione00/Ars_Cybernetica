@@ -23,6 +23,7 @@ import { START, stepsOf } from './steps.mjs';
 import { story } from './story.mjs';
 import { chain, sliders } from './strip.mjs';
 import { time } from './time.mjs';
+import { isWebs, webs } from './webs.mjs';
 import { isWorlds, worlds } from './worlds.mjs';
 
 const VIEWS = {
@@ -36,6 +37,7 @@ const VIEWS = {
   garden: { name: it`Reticolo`, draw: garden },
   flocks: { name: it`Branchi`, draw: flocks },
   archipelago: { name: it`Isolotti`, draw: archipelago },
+  webs: { name: it`Comunità`, draw: webs },
   time: { name: it`Tempo`, draw: time },
   phase: { name: it`Fasi`, draw: phase },
   loop: { name: it`Anello`, draw: ring },
@@ -114,6 +116,7 @@ export class Machine {
       garden: some(isGarden),
       flocks: some(isFlocks),
       archipelago: some(isArchipelago),
+      webs: some(isWebs),
       time: moving,
       phase: moving && !program.delayed, // with a delay the velocity is not a function of the present values
       loop: moving,

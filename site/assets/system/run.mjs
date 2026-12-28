@@ -75,6 +75,27 @@ function amount(item, values, place) {
   const value = item.expression.work(values, place);
   return typeof value === 'object' ? value.amount : finite(value, item.line, item.label);
 }
+/** What each state has been at every step of length h: past() looks between one step and the next, mean() at them all. */
+function memory(names, first, h) {
+  const made = first.map(value => [value]);
+  const between = (course, t) => {
+    const at = Math.min(Math.max(0, t / h), course.length - 1);
+    const i = Math.min(Math.floor(at), course.length - 2);
+    return i < 0 ? course[0] : course[i] + (at - i) * (course[i + 1] - course[i]);
+  };
+  const of = name => made[names.indexOf(name)];
+  return {
+    keep: x => made.forEach((course, k) => course.push(x[k])),
+    past: (name, t) => between(of(name), t),
+    mean(name, since) {
+      const course = of(name);
+      const from = Math.min(course.length - 2, Math.max(0, Math.round(since / h)));
+      let sum = (course[from] + course.at(-1)) / 2;
+      for (let i = from + 1; i < course.length - 1; i++) sum += course[i];
+      return sum / (course.length - 1 - from);
+    },
+  };
+}
 /** The fourth-order Runge–Kutta method, with a fixed step. */
 function course(program, start, names, place) {
   const moving = program.items.filter(item => item.kind === 'rate' || (item.kind === 'let' && item.moving));
@@ -91,14 +112,7 @@ function course(program, start, names, place) {
     return out;
   };
   let x = names.map(name => start.get(name));
-  // What each state has been, at every step: past() looks for it between one step and the next.
-  const made = names.map((_, k) => [x[k]]);
-  place.past = (name, t) => {
-    const course = made[names.indexOf(name)];
-    const at = Math.min(Math.max(0, t / h), course.length - 1);
-    const i = Math.min(Math.floor(at), course.length - 2);
-    return i < 0 ? course[0] : course[i] + (at - i) * (course[i + 1] - course[i]);
-  };
+  place.memory = memory(names, x, h);
   const followed = moving.filter(item => item.kind === 'let');
   const keep = t => {
     slope(t, x);
@@ -115,7 +129,7 @@ function course(program, start, names, place) {
       const c = slope(t + h / 2, add(x, b, h / 2));
       const d = slope(t + h, add(x, c, h));
       x = x.map((value, k) => value + (h / 6) * (a[k] + 2 * b[k] + 2 * c[k] + d[k]));
-      made.forEach((course, k) => course.push(x[k]));
+      place.memory.keep(x);
     }
     const wrong = x.findIndex(value => !Number.isFinite(value) || Math.abs(value) > HIGHEST);
     if (wrong >= 0) {

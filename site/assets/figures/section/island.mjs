@@ -51,9 +51,10 @@ function chapter(number) {
   const now = ringed(scene, loop, 'amber');
   const earth = globe(scene);
   const [x, y] = loop.place;
+  const under = number === LOOPS.length ? -8 : 17;
   const names = [
     scene.text(
-      [Math.min(600, Math.max(90, x)), y + loop.wide[1] + (number === LOOPS.length ? -8 : 17)],
+      [Math.min(600, Math.max(90, x)), loop.above ? y - loop.wide[1] - 8 : y + loop.wide[1] + under],
       loop.island,
       'strong',
     ),
@@ -67,7 +68,7 @@ function chapter(number) {
     earth.forEach(part => part.fade(k ? 0.15 + 0.85 * t : 0.15));
     names[1].fade(k ? t : 0);
   };
-  return { scene, steps, show };
+  return { scene, steps, show, focus: k => (k ? GLOBE[0] : x) };
 }
 
 /** The figure of the first page: every chapter adds its loop. */

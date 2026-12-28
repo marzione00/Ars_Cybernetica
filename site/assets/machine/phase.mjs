@@ -1,5 +1,6 @@
 // The space of the states. With one state it shows its rate against its value, and the equilibria where the rate is
-// zero; with two or more, the course of the first two among the arrows of the rates.
+// zero; with two or more, the course of the first two among the arrows of the rates. When they are two, the lines along
+// which one of the rates is zero cross where the system can rest.
 import { el, svg } from '../common/dom.mjs';
 import { it } from '../common/i18n.mjs';
 import { number } from '../common/numbers.mjs';
@@ -8,6 +9,7 @@ import { equilibria } from '../system/loop.mjs';
 import { ASIDE, rates } from '../system/run.mjs';
 import { axes, room } from './axes.mjs';
 import { nothing } from './time.mjs';
+import { zeros } from './zeros.mjs';
 
 /** The place reached at a frame that may lie between two of those that are kept. */
 function pointAt(frames, names, at) {
@@ -71,6 +73,37 @@ function line(step, { program, result }) {
   };
   return { node, update };
 }
+/** The direction in which the system moves from many points of a plane, as short lines. */
+function arrows(speed, wide, plane) {
+  const lines = [];
+  const [across, up] = [14, 9];
+  for (let i = 0; i < across; i++)
+    for (let j = 0; j < up; j++) {
+      const x = mix(...wide[0], (i + 0.5) / across);
+      const y = mix(...wide[1], (j + 0.5) / up);
+      const [u, v] = speed(x, y);
+      const [du, dv] = [
+        (u / (wide[0][1] - wide[0][0])) * (plane.right - plane.left),
+        (-v / (wide[1][1] - wide[1][0])) * (plane.bottom - plane.top),
+      ];
+      const size = Math.hypot(du, dv);
+      if (size > 1e-9 && size < Infinity)
+        lines.push(
+          `M${plane.x(x)} ${plane.y(y)}l${((du / size) * 13).toFixed(1)} ${((dv / size) * 13).toFixed(1)}`,
+        );
+    }
+  return svg('path', { class: 'field', d: lines.join('') });
+}
+/** The two lines along which the first or the second of the rates is zero. */
+const nullclines = (speed, wide, plane) =>
+  ['one', 'two'].map((hue, k) =>
+    svg('path', {
+      class: `nullcline ${hue}`,
+      d: zeros((x, y) => speed(x, y)[k], wide)
+        .map(points => 'M' + points.map(([x, y]) => `${plane.x(x)} ${plane.y(y)}`).join('L'))
+        .join(''),
+    }),
+  );
 function plane2(step, { program, result }) {
   const { frames, names } = result;
   const pair = names.slice(0, 2);
@@ -82,23 +115,15 @@ function plane2(step, { program, result }) {
     ),
   );
   const plane = axes(...wide, { across: pair[0], up: pair[1] });
-  const arrows = [];
-  const [across, up] = [14, 9];
-  for (let i = 0; i < across; i++)
-    for (let j = 0; j < up; j++) {
-      const x = mix(...wide[0], (i + 0.5) / across);
-      const y = mix(...wide[1], (j + 0.5) / up);
-      const [u, v] = rates(program, new Map(frames[0].values).set(pair[0], x).set(pair[1], y), ASIDE);
-      const [du, dv] = [
-        (u / (wide[0][1] - wide[0][0])) * (plane.right - plane.left),
-        (-v / (wide[1][1] - wide[1][0])) * (plane.bottom - plane.top),
-      ];
-      const size = Math.hypot(du, dv);
-      if (size > 1e-9 && size < Infinity)
-        arrows.push(
-          `M${plane.x(x)} ${plane.y(y)}l${((du / size) * 13).toFixed(1)} ${((dv / size) * 13).toFixed(1)}`,
-        );
-    }
+  // Each rate depends on its own state in the first place: the pair may be written in any order.
+  const order = pair.map(name =>
+    program.items.filter(({ kind }) => kind === 'rate').findIndex(item => item.name === name),
+  );
+  const speed = (x, y) => {
+    const all = rates(program, new Map(frames[0].values).set(pair[0], x).set(pair[1], y), ASIDE);
+    return order.map(k => all[k]);
+  };
+  const alone = names.length === 2;
   const path = list => 'M' + list.map(([x, y]) => `${plane.x(x)} ${plane.y(y)}`).join('L');
   const done = svg('path', { class: 'curve one' });
   const head = svg('circle', { class: 'head two', r: 5.5 });
@@ -106,12 +131,17 @@ function plane2(step, { program, result }) {
     plane,
     it`Traiettoria nello spazio di ${pair[0]} e ${pair[1]}`,
     [
-      svg('path', { class: 'field', d: arrows.join('') }),
+      arrows(speed, wide, plane),
+      alone && nullclines(speed, wide, plane),
       svg('path', { class: 'curve faint one', d: path(at) }),
       done,
       head,
     ],
-    it`I tratti indicano la direzione in cui il sistema si muove da ciascun punto.`,
+    it`I tratti indicano la direzione in cui il sistema si muove da ciascun punto.` +
+      (alone
+        ? ' ' +
+          it`Lungo la linea a tratti lunghi non varia ${pair[0]}, lungo quella a tratti brevi non varia ${pair[1]}.`
+        : ''),
   );
   const update = share => {
     const now = mix(step.before, step.frame, share);

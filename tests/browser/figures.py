@@ -71,12 +71,33 @@ def moving(page, base):
     report('animazione: avanza, si ferma, riparte dalla mano di chi legge')
 
 
+def narrow(page, base):
+    """On a phone the section of the island is wider than the screen, and shows the ring of the chapter by itself."""
+    for path in CHAPTERS:
+        ready(page, f'{base}{path}/')
+        figure = page.locator('.figure', has=page.locator('.scene.wide .curve.amber')).last
+        walk(page)
+        figure.scroll_into_view_if_needed()
+        page.wait_for_timeout(200)
+        for moment in range(2):
+            box = figure.locator('.scene .text.strong text:visible').nth(moment).bounding_box()
+            assert box['x'] > 0 and box['x'] + box['width'] < page.viewport_size['width'], (path, moment, box)
+            if not moment:
+                figure.locator('.tools button').nth(2).click()
+                page.wait_for_timeout(200)
+    report('schermo stretto: l’anello del capitolo e il globo entrano da soli nel riquadro')
+
+
 def main():
     with serve() as base:
         with chromium(reduced_motion='reduce') as context:
             page = watched(context, base)
             every(page, base, '')
             every(page, base, 'en/')
+            assert not page.wrong, page.wrong
+        with chromium(viewport={'width': 412, 'height': 900}, reduced_motion='reduce') as context:
+            page = watched(context, base)
+            narrow(page, base)
             assert not page.wrong, page.wrong
         with chromium() as context:
             page = watched(context, base)

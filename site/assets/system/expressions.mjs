@@ -42,6 +42,7 @@ export class Expressions {
     this.known = new Map(); // name → { kind, moving }
     this.chance = false; // whether the program draws random numbers
     this.delayed = false; // whether a state depends on what it was some time before
+    this.showing = false; // whether the expression is one of those that are shown at the end
   }
 
   // ---- Words
@@ -172,18 +173,20 @@ export class Expressions {
     if (this.next.kind !== 'string') this.stop(it`Qui è attesa una stringa fra virgolette.`);
     return this.take().text.slice(1, -1);
   }
-  /** The value that a state had some time before: the run keeps the course that the state has already made. */
-  before(line, example) {
+  /** The value that a state had some time before, or its mean since then: the run keeps the course already made. */
+  before(name, line) {
+    const past = name === 'past';
+    if (!past && !this.showing) this.stop(it`La funzione ${name} si usa soltanto in ${'show'}.`, '', line);
     this.expect('(');
     const { text } = this.next;
     if (this.known.get(text)?.kind !== 'state')
       this.stop(
-        it`La funzione ${'past'} si usa così: ${example}`,
+        it`La funzione ${name} si usa così: ${FUNCTIONS[name].example}`,
         it`Il primo valore è il nome di uno stato.`,
         line,
       );
     this.take();
-    this.delayed = true;
+    if (past) this.delayed = true;
     this.expect(',');
     const delay = this.deeper(() => this.expression());
     this.expect(')');
@@ -196,12 +199,13 @@ export class Expressions {
       work(values, place) {
         const [late] = numbers([delay.work(values, place)], line);
         if (!(late >= 0)) throw new ProgramError(it`Il ritardo non può essere negativo.`, line);
-        return place.past && late ? place.past(text, values.get('t') - late) : values.get(text);
+        if (!place.memory || !late) return values.get(text);
+        return place.memory[name](text, values.get('t') - late);
       },
     };
   }
   call(name, line) {
-    if (name === 'past') return this.before(line, FUNCTIONS.past.example);
+    if (FUNCTIONS[name].takes === 'xn') return this.before(name, line);
     const { takes, work, chance = false, share = false, example } = FUNCTIONS[name];
     const texts = takes === 't+';
     const given = this.list(() => (texts ? this.quoted() : this.deeper(() => this.expression())));

@@ -15,7 +15,9 @@ import {
   randomStrings,
   written,
 } from '../../site/assets/system/strings.mjs';
+import { spectrum } from '../../site/assets/system/spectrum.mjs';
 import { pieces } from '../../site/assets/system/words.mjs';
+import { zeros } from '../../site/assets/machine/zeros.mjs';
 import { near } from '../support/numbers.mjs';
 
 const values = (text, options) => run(compile(text), options).shown.map(({ value }) => value);
@@ -83,13 +85,16 @@ test('un testo senza misura si ferma con un messaggio', () => {
 });
 test('ogni funzione ha un esempio che si può eseguire', () => {
   const needed =
-    'let S = strings(60, 16); let T = strings(9, 16); let X = strings(9, 16); let D = mature(50, S, 8); let x = 2; let y = 3; let G = grid(40); let E = outbreak(G, 1, 1, 1); let U = office(20, 8, 2, 5); let P = visits(traffic(S, 0.5), X, 1, 5); let W = serve(U, P, 20); let M = set("1100001111111111"); let A = species(1, 24, 8); let B = species(2, 24, 3); let R = race(A, B, 2, 30); let H = homeostat(4, 2, 1, 60); let L = lamps(30, 2, 0.5, 60); let Z = worlds(40, 20, 15, 0); let V = life(20, 0.4, 200, 0.02); let F = flocks(20, 10, 0.3, 40, 0.4); let I = islets(30, 0.3, 0.1, 0);';
+    'let S = strings(60, 16); let T = strings(9, 16); let X = strings(9, 16); let D = mature(50, S, 8); let x = 2; let y = 3; let G = grid(40); let E = outbreak(G, 1, 1, 1); let U = office(20, 8, 2, 5); let P = visits(traffic(S, 0.5), X, 1, 5); let W = serve(U, P, 20); let M = set("1100001111111111"); let A = species(1, 24, 8); let B = species(2, 24, 3); let R = race(A, B, 2, 30); let H = homeostat(4, 2, 1, 60); let L = lamps(30, 2, 0.5, 60); let Z = worlds(40, 20, 15, 0); let V = life(20, 0.4, 200, 0.02); let F = flocks(20, 10, 0.3, 40, 0.4); let I = islets(30, 0.3, 0.1, 0); let K = webs(9, 0.5, 0.3, 0); let Q = pursuit(30, 2, 3, 0.7);';
   for (const [name, { example, does }] of Object.entries(FUNCTIONS)) {
     assert.ok(does.length > 3 && example.startsWith(name + '('), name);
     const text = example.replace(', 27)', ', 9)');
-    // What was a moment ago is asked by an equation, about one of its states.
-    const program =
-      name === 'past' ? `state x = 1; x' = -${text}; run 2; show x;` : `${needed} show ${text};`;
+    // What was a moment ago is asked by an equation, about one of its states; its mean at the end.
+    const special = {
+      past: `state x = 1; x' = -${text}; run 2; show x;`,
+      mean: `state x = 1; x' = -x; run 2; show ${text};`,
+    };
+    const program = special[name] ?? `${needed} show ${text};`;
     assert.ok(Number.isFinite(values(program)[0]), example);
   }
 });
@@ -238,4 +243,110 @@ test('un arcipelago si popola quanto prevede Levins, e il posto perduto conta pi
   near(share(0), 1 - 1 / 6, 0.02);
   near(share(0.4), 0.6 - 1 / 6, 0.02);
   assert.ok(share(0.9) < 0.01);
+});
+test('la media di uno stato è quella dell’ultima parte del suo corso', () => {
+  // Over a whole turn the mean of a cosine is zero, over half a turn it is not; beyond the beginning nothing is added.
+  const turn = "state x = 1; state y = 0; x' = y; y' = -x; run 12.566370614;";
+  near(values(`${turn} show mean(x, 6.283185307);`)[0], 0, 1e-6);
+  near(values(`${turn} show mean(y, 3.1415926535);`)[0], 2 / Math.PI, 1e-5);
+  near(values("state x = 0; x' = 1; run 10; show mean(x, 1000);")[0], 5, 1e-9);
+  near(values("state x = 0; x' = 1; run 10; show mean(x, 0);")[0], 10, 1e-9);
+  assert.throws(() => compile("state x = 1; x' = mean(x, 2); run 1;"), /soltanto in show/);
+});
+test('gli autovalori sono quelli delle matrici di cui si conoscono, e conservano la traccia', () => {
+  const sorted = list => list.map(([a, b]) => [a, b]).sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+  const same = (matrix, expected) =>
+    sorted(spectrum(matrix)).forEach((value, i) => value.forEach((v, k) => near(v, expected[i][k], 1e-9)));
+  same(
+    [
+      [0, 1],
+      [-1, 0],
+    ],
+    [
+      [0, -1],
+      [0, 1],
+    ],
+  );
+  same(
+    [
+      [2, 0, 0],
+      [0, 3, 4],
+      [0, 4, 9],
+    ],
+    [
+      [1, 0],
+      [2, 0],
+      [11, 0],
+    ],
+  );
+  same(
+    [
+      [0, 0, 1],
+      [1, 0, 0],
+      [0, 1, 0],
+    ],
+    [
+      [-0.5, -Math.sqrt(0.75)],
+      [-0.5, Math.sqrt(0.75)],
+      [1, 0],
+    ],
+  );
+  const random = generator(8);
+  for (let n = 1; n <= 30; n++) {
+    const matrix = Array.from({ length: n }, () => Array.from({ length: n }, () => random.share() - 0.5));
+    const found = spectrum(matrix);
+    const trace = matrix.reduce((sum, row, i) => sum + row[i], 0);
+    const squares = matrix.reduce(
+      (sum, row, i) => sum + row.reduce((all, value, j) => all + value * matrix[j][i], 0),
+      0,
+    );
+    assert.equal(found.length, n);
+    near(
+      found.reduce((sum, [a]) => sum + a, 0),
+      trace,
+      1e-9,
+    );
+    near(
+      found.reduce((sum, [a, b]) => sum + a * a - b * b, 0),
+      squares,
+      1e-9,
+    );
+  }
+});
+test('le comunità casuali perdono la stabilità dove prevede May, e quelle di prede e predatori più tardi', () => {
+  // With 40 species and half of the links the border is a strength of 1 / √20; for prey and predators it is wider.
+  const share = (strength, hunts) =>
+    repeat(compile(`show steady(webs(40, 0.5, ${strength}, ${hunts}));`), { times: 4 })[0].mean;
+  const border = 1 / Math.sqrt(20);
+  assert.ok(share(0.7 * border, 0) > 0.97 && share(1.4 * border, 0) < 0.03);
+  assert.ok(share(2 * border, 1) > 0.95 && share(4.5 * border, 1) < 0.05);
+});
+test('un inseguimento dura quando i posti sono molti, e finisce presto quando sono pochi', () => {
+  const weeks = n => repeat(compile(`show lasting(pursuit(${n}, 2, 3, 0.7));`), { times: 20 })[0].mean;
+  assert.ok(weeks(10) < 15 && weeks(200) === 200);
+  // Where the prey are never used up the predators stay where they have arrived.
+  assert.equal(values('show lasting(pursuit(10, 5, 20, 0));')[0], 200);
+});
+test('le linee a velocità nulla passano dove la funzione è zero', () => {
+  const circle = zeros(
+    (x, y) => x * x + y * y - 4,
+    [
+      [-3, 3],
+      [-3, 3],
+    ],
+  );
+  assert.equal(circle.length, 1);
+  assert.ok(circle[0].length > 50);
+  for (const [x, y] of circle.flat()) near(Math.hypot(x, y), 2, 0.01);
+  // A rate that is zero along the whole border does not draw the border.
+  assert.equal(
+    zeros(
+      (x, y) => x * (1 + y),
+      [
+        [0, 1],
+        [0, 1],
+      ],
+    ).length,
+    0,
+  );
 });

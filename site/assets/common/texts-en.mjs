@@ -83,6 +83,12 @@ export default {
   'Che cosa limita la crescita di una popolazione?': 'What limits the growth of a population?',
   'La crescita logistica e il prelievo sostenibile, il ritardo che produce oscillazioni, la soglia di Allee, l’estinzione per caso e le metapopolazioni.':
     'Logistic growth and the sustainable harvest, the delay that produces oscillations, Allee’s threshold, extinction by chance and metapopulations.',
+  Predazione: 'Predation',
+  'e competizione': 'and competition',
+  'Da che cosa dipende la convivenza di specie che si nutrono l’una dell’altra?':
+    'On what does the coexistence of species that feed on one another depend?',
+  'Il ciclo di preda e predatore, il principio di Volterra, il paradosso dell’arricchimento, l’esclusione competitiva, la specie chiave e la stabilità delle reti alimentari.':
+    'The cycle of prey and predator, the principle of Volterra, the paradox of enrichment, competitive exclusion, the keystone species and the stability of food webs.',
   'Le definizioni': 'The definitions',
   'di Gaia': 'of Gaia',
   'Che cosa afferma, esattamente, l’ipotesi di Lovelock?': 'What exactly does Lovelock’s hypothesis state?',
@@ -1310,6 +1316,193 @@ export default {
     'The wood according to Gleason. Each species grows where it finds the water it needs, and the companions it meets depend on the place.',
   'Dopo un mutamento del clima ciascuna si sposta per conto proprio. I pollini dell’ultima glaciazione mostrano boschi composti di specie che oggi non vivono insieme in nessun luogo.':
     'After a change in the climate each moves on its own account. The pollen of the last ice age shows woods composed of species that today do not live together anywhere.',
+  // figures/hunt/adriatic.mjs
+  'Quota di squali e razze nel pesce venduto a Fiume dal 1914 al 1923, in percentuale: 11,9 nel primo anno, 36,4 nel 1918, 10,7 nell’ultimo':
+    'Sharks and rays in the fish sold at Fiume from 1914 to 1923, per cent: 11.9 in the first year, 36.4 in 1918, 10.7 in the last',
+  'squali e razze, per cento del pescato': 'sharks and rays, per cent of the catch',
+  'anni di pesca ordinaria': 'years of ordinary fishing',
+  'gli anni di guerra dell’Italia': 'the war years of Italy',
+  'Nel 1914 gli squali e le razze, che si nutrono di altri pesci, erano il 12% del pescato. Durante la guerra l’Adriatico fu minato e pattugliato, e le barche uscirono poco.':
+    'In 1914 the sharks and rays, which feed on other fish, were 12% of the catch. During the war the Adriatic was mined and patrolled, and the boats seldom went out.',
+  'Negli anni di guerra la loro quota fu in media del {0}%, con un massimo nel 1918.':
+    'In the war years their share was {0}% on average, with a maximum in 1918.',
+  'Ripresa la pesca, la quota diminuì, e dal 1920 al 1923 fu in media del {0}%.':
+    'When fishing resumed the share fell, and from 1920 to 1923 it was {0}% on average.',
+  // figures/hunt/clouds.mjs
+  'Gli autovalori di quaranta comunità casuali: con {0} specie formano un disco a sinistra della linea dello zero, con {1} il disco la supera, con altrettante specie che si nutrono l’una dell’altra diventa un’ellisse stretta e alta che resta a sinistra':
+    'The eigenvalues of forty random communities: with {0} species they form a disc to the left of the line of zero, with {1} the disc passes it, with as many species that feed on one another it becomes a tall and narrow ellipse that stays on the left',
+  'parte reale: positiva se lo scostamento cresce': 'real part: positive if the deviation grows',
+  'parte immaginaria: rapidità dell’oscillazione': 'imaginary part: speed of the oscillation',
+  '{0} specie, effetti indipendenti': '{0} species, independent effects',
+  '{0} specie, prede e predatori': '{0} species, prey and predators',
+  'zona instabile': 'unstable region',
+  'Con {0} specie i punti stanno in un disco intorno a −1. Quasi nessuno supera lo zero, e le comunità stabili sono {1} su 40.':
+    'With {0} species the points lie in a disc around −1. Almost none of them passes zero, and {1} communities out of 40 are stable.',
+  'Con {0} specie il disco si allarga, e supera la linea. Le comunità stabili sono {1} su 40.':
+    'With {0} species the disc widens and passes the line. The stable communities are {1} out of 40.',
+  'Se in ogni coppia una specie si nutre dell’altra, il disco si schiaccia in un’ellisse. Le oscillazioni sono più rapide, la linea non viene raggiunta, e le comunità stabili sono {0} su 40.':
+    'If in every pair one species feeds on the other, the disc is squeezed into an ellipse. The oscillations are faster, the line is not reached, and {0} communities out of 40 are stable.',
+  // figures/hunt/dione.mjs
+  'Dione, un isolotto con l’erba alta: quattro capre al pascolo, due cani che si avvicinano, tre capre sulle rocce dove i cani non salgono':
+    'Dione, an islet with tall grass: four goats at pasture, two dogs that draw near, three goats on the rocks where the dogs cannot climb',
+  'le rocce': 'the rocks',
+  'le capre': 'the goats',
+  'i cani': 'the dogs',
+  // figures/hunt/effort.mjs
+  'Media delle prede e dei predatori secondo l’intensità della pesca: la prima aumenta, la seconda diminuisce fino ad annullarsi quando la pesca eguaglia la crescita delle prede':
+    'The means of prey and predators against the intensity of fishing: the first rises, the second falls, and becomes zero when fishing equals the growth of the prey',
+  'parte dei pesci pescata in un anno': 'part of the fish caught in a year',
+  'media, in unità del modello': 'mean, in units of the model',
+  prede: 'prey',
+  'predatori, moltiplicati per {0}': 'predators, multiplied by {0}',
+  'l’intensità della pesca': 'the intensity of fishing',
+  'La pesca toglie una parte delle prede e una parte dei predatori. Per compensare la perdita ai predatori occorrono più prede, e la media delle prede aumenta.':
+    'Fishing removes a part of the prey and a part of the predators. The predators need more prey to make up for it, and the mean of the prey rises.',
+  'Con la metà dei pesci presa ogni anno i predatori sono il {0} del pescato.':
+    'With half of the fish taken every year the predators are {0} of the catch.',
+  'Con le barche in porto la pesca scende a un decimo, e i predatori diventano il {0}. Il modello riproduce la direzione e la grandezza del cambiamento.':
+    'With the boats in harbour fishing falls to a tenth, and the predators become {0}. The model reproduces the direction and the size of the change.',
+  'predatori: {0}': 'predators: {0}',
+  // figures/hunt/enrichment.mjs
+  'Il minimo e il massimo delle capre secondo quante ne nutrirebbe l’erba: un solo valore, {0}, fino a {1}, poi due rami che si allontanano finché il minimo scende sotto le due capre':
+    'The fewest and the most goats against how many the grass would feed: a single value, {0}, up to {1}, then two branches that draw apart until the fewest are less than two goats',
+  'capre per le quali c’è erba': 'goats for which there is grass',
+  'capre presenti, scala logaritmica': 'goats present, logarithmic scale',
+  'il massimo del ciclo': 'the most in a cycle',
+  'il minimo del ciclo': 'the fewest in a cycle',
+  'meno di due capre': 'fewer than two goats',
+  'Finché l’erba basta per meno di {0} capre il massimo e il minimo coincidono. Ogni aumento dell’erba si traduce in altri cani, e le capre restano {1}.':
+    'As long as there is grass for fewer than {0} goats, the most and the fewest coincide. Every increase in the grass turns into more dogs, and the goats remain {1}.',
+  'Oltre quel punto comincia l’oscillazione. Con erba per 400 capre, quella di Dione, il numero va da {0} a {1}.':
+    'Beyond that point the oscillation begins. With grass for 400 goats, as on Dione, the number goes from {0} to {1}.',
+  'Con erba per 600 il minimo è di {0} capre, e oltre {1} scende sotto le due. Il pascolo più ricco è quello in cui le capre rischiano di scomparire.':
+    'With grass for 600 the fewest are {0} goats, and beyond {1} they are less than two. The richest pasture is the one where the goats risk disappearing.',
+  // figures/hunt/hares.mjs
+  'Densità delle lepri a Kluane rispetto ai terreni di confronto: due volte senza predatori di terra, tre volte con cibo aggiunto, undici volte con entrambi':
+    'Density of the hares at Kluane against the control land: twice as great without ground predators, three times with food added, eleven times with both',
+  'densità delle lepri, rispetto al confronto': 'density of the hares, against the control',
+  confronto: 'control',
+  'senza linci': 'no lynxes',
+  'più cibo': 'more food',
+  entrambi: 'both',
+  'Un recinto elettrico teneva lontani linci e coyote da un chilometro quadrato di foresta. Fra il massimo e la discesa del ciclo le lepri vi erano il doppio che altrove.':
+    'An electric fence kept lynxes and coyotes out of a square kilometre of forest. During the peak and the decline of the cycle there were twice as many hares there as elsewhere.',
+  'Dove veniva aggiunto cibo erano il triplo.': 'Where food was added there were three times as many.',
+  'Con il recinto e con il cibo erano undici volte tante. Se i due effetti fossero indipendenti sarebbero state sei volte, come indica la linea tratteggiata.':
+    'With the fence and the food there were eleven times as many. If the two effects were independent there would have been six times as many, as the dashed line shows.',
+  // figures/hunt/nullclines.mjs
+  'Capre e cani con erba per {0} e per {1} capre: nel primo caso la traiettoria si avvolge verso l’incrocio delle due linee, nel secondo descrive sempre lo stesso anello':
+    'Goats and dogs with grass for {0} and for {1} goats: in the first case the course winds towards the crossing of the two lines, in the second it always draws the same ring',
+  capre: 'goats',
+  cani: 'dogs',
+  'le capre non variano': 'the goats do not change',
+  'i cani non variano': 'the dogs do not change',
+  'dal registro di Dione in poi': 'from the register of Dione onwards',
+  'Lungo la linea a gobba le capre nate sono quante quelle mangiate, con erba per {0}. Sopra la linea le capre diminuiscono, sotto aumentano.':
+    'Along the humped line as many goats are born as are eaten, with grass for {0}. Above the line the goats decrease, below it they increase.',
+  'Ai cani occorrono {0} capre. A destra della linea verticale i cani aumentano, a sinistra diminuiscono. Dove le due linee si incrociano entrambi i numeri potrebbero restare fermi.':
+    'The dogs need {0} goats. To the right of the vertical line the dogs increase, to the left they decrease. Where the two lines cross both numbers could stand still.',
+  'Con erba per {0} capre l’incrocio si trova a destra della cima, che cade a {1}. La traiettoria vi si avvolge e si ferma.':
+    'With grass for {0} goats the crossing is to the right of the top, which falls at {1}. The course winds around it and stops.',
+  'Con erba per {0} la cima si sposta a {1}, a destra dell’incrocio. L’equilibrio esiste ancora e respinge, e la traiettoria descrive un anello.':
+    'With grass for {0} the top moves to {1}, to the right of the crossing. The equilibrium still exists and repels, and the course draws a ring.',
+  // figures/hunt/orbits.mjs
+  'Capre e cani secondo le equazioni di Lotka e Volterra: tre curve chiuse, una dentro l’altra, intorno al punto di {0} capre e {1} cani':
+    'Goats and dogs by the equations of Lotka and Volterra: three closed curves, one inside the other, around the point of {0} goats and {1} dogs',
+  'dal registro di Dione, 303 capre e 2 cani': 'from the register of Dione, 303 goats and 2 dogs',
+  'da altri due inizi': 'from two other beginnings',
+  'la media di ogni ciclo': 'the mean of every cycle',
+  'Con molte capre i cani aumentano. Quando i cani sono molti le capre diminuiscono, poi diminuiscono i cani, e il punto ritorna dove era partito.':
+    'With many goats the dogs increase. When the dogs are many the goats decrease, then the dogs decrease, and the point comes back to where it had started.',
+  'Ogni inizio descrive una curva propria. Un inverno che uccide metà delle capre sposta il punto su un’altra curva, e nulla lo riporta sulla prima.':
+    'Every beginning draws a curve of its own. A winter that kills half of the goats moves the point to another curve, and nothing takes it back to the first.',
+  'Le tre curve sono molto diverse e hanno la stessa media, {0} capre e {1} cani. La media non dipende dall’inizio.':
+    'The three curves are very different and have the same mean, {0} goats and {1} dogs. The mean does not depend on the beginning.',
+  // figures/hunt/outcomes.mjs
+  'Quattro quadri con le linee di due specie concorrenti: nel primo prevale la prima, nel secondo la seconda, nel terzo convivono, nel quarto prevale quella più numerosa all’inizio':
+    'Four squares with the lines of two competing species: in the first the first species prevails, in the second the second, in the third they coexist, in the fourth the one that was more numerous at the beginning prevails',
+  'prevale la prima': 'the first prevails',
+  'prevale la seconda': 'the second prevails',
+  convivenza: 'coexistence',
+  'prevale la più numerosa': 'the more numerous prevails',
+  'prima specie': 'first species',
+  'seconda specie': 'second species',
+  'la prima specie non varia': 'the first species does not change',
+  'la seconda specie non varia': 'the second species does not change',
+  'le traiettorie da due inizi': 'the courses from two beginnings',
+  'Le due linee non si incrociano, e quella della prima specie è la più esterna. Dovunque si cominci la seconda scompare.':
+    'The two lines do not cross, and that of the first species is the outer one. Wherever one begins, the second disappears.',
+  'Con le linee scambiate l’esito è l’opposto.': 'With the lines exchanged the outcome is the opposite.',
+  'Ciascuna specie danneggia sé stessa più di quanto danneggi l’altra. Le linee si incrociano, e l’incrocio richiama ogni traiettoria.':
+    'Each species harms itself more than it harms the other. The lines cross, and the crossing attracts every course.',
+  'Ciascuna danneggia l’altra più di sé stessa. L’incrocio respinge, e sopravvive la specie che all’inizio era più numerosa.':
+    'Each one harms the other more than itself. The crossing repels, and the species that was more numerous at the beginning survives.',
+  // figures/hunt/registers.mjs
+  'Le capre di Galatea e di Dione, contate ogni quattro anni: uguali fino al dodicesimo anno, poi {0} sulla prima e {1} sulla seconda, dove sono arrivati due cani':
+    'The goats of Galatea and of Dione, counted every four years: the same until the twelfth year, then {0} on the first and {1} on the second, where two dogs have arrived',
+  'anni dopo le prime dieci capre': 'years after the first ten goats',
+  'capre di Galatea': 'goats of Galatea',
+  'capre di Dione': 'goats of Dione',
+  'cani di Dione, moltiplicati per dieci': 'dogs of Dione, multiplied by ten',
+  'Nei primi dodici anni i due registri riportano gli stessi numeri, 10, 45, 154 e 303. L’erba e le capre erano uguali.':
+    'In the first twelve years the two registers give the same numbers, 10, 45, 154 and 303. The grass and the goats were the same.',
+  'Nel dodicesimo anno arrivano due cani. Su Galatea le capre si fermano a quattrocento, su Dione se ne contano {0}.':
+    'In the twelfth year two dogs arrive. On Galatea the goats stop at four hundred, on Dione the counts are {0}.',
+  'Le equazioni del capitolo proseguono il registro. Le capre diminuiscono, i cani restano senza cibo, le capre ritornano, e il ciclo si ripete ogni ventisette anni.':
+    'The equations of the chapter carry the register on. The goats decrease, the dogs are left without food, the goats return, and the cycle repeats every twenty-seven years.',
+  // figures/hunt/rock.mjs
+  'Uno scoglio fra le maree diviso in {0} posti: con le stelle marine vi convivono {1} specie, senza le stelle le cozze occupano quasi tutto e ne restano {2}':
+    'A rock between the tides divided into {0} places: with the starfish {1} species live there together, without them the mussels take almost everything and {2} are left',
+  'le cozze': 'the mussels',
+  'le altre specie, in tre colori': 'the other species, in three colours',
+  'roccia libera': 'bare rock',
+  'Le stelle marine si nutrono soprattutto di cozze, e lasciano libera una parte della roccia. Sullo stesso scoglio convivono {0} specie.':
+    'The starfish feed above all on mussels, and leave a part of the rock bare. On the same rock {0} species live together.',
+  'Le stelle vengono tolte e rigettate in mare ogni volta che ritornano. Le cozze crescono sopra le altre specie, che non trovano più dove posarsi.':
+    'The starfish are removed and thrown back into the sea whenever they return. The mussels grow over the other species, which no longer find a place to settle.',
+  'Alla fine le cozze occupano il {0}% dello scoglio, e le specie rimaste sono {1}. Fra quelle scomparse ve ne sono che la stella non mangiava.':
+    'In the end the mussels take {0}% of the rock, and {1} species are left. Among those that have gone are some that the starfish did not eat.',
+  'specie presenti: {0}, cozze sul {1}% dello scoglio': 'species present: {0}, mussels on {1}% of the rock',
+  // figures/hunt/shunt.mjs
+  'Due vie per la materia prodotta dalle alghe del mare: quella che porta agli animali e ai pesci, e quella dei virus, che rompono le cellule e restituiscono la materia all’acqua e ai batteri':
+    'Two ways for the matter that the algae of the sea produce: the one that leads to the animals and the fish, and that of the viruses, which burst the cells and give the matter back to the water and to the bacteria',
+  alghe: 'algae',
+  'animali minuti': 'tiny animals',
+  pesci: 'fish',
+  'materia disciolta': 'dissolved matter',
+  batteri: 'bacteria',
+  virus: 'viruses',
+  'Gli animali minuti si nutrono di alghe e di batteri, e i pesci si nutrono di loro. A ogni passaggio gran parte della materia viene respirata.':
+    'The tiny animals feed on algae and bacteria, and the fish feed on them. At each passage most of the matter is breathed out.',
+  'Un virus rompe la cellula in cui si è moltiplicato. Ciò che essa conteneva si scioglie nell’acqua, e i pesci non ne ricevono nulla.':
+    'A virus bursts the cell in which it has multiplied. What the cell held dissolves in the water, and none of it reaches the fish.',
+  'I batteri assorbono la materia disciolta, e molti sono a loro volta infettati. L’azoto, il fosforo e il ferro ritornano disponibili vicino alla superficie, dove le alghe possono usarli di nuovo.':
+    'The bacteria absorb the dissolved matter, and many of them are infected in their turn. Nitrogen, phosphorus and iron become available again near the surface, where the algae can use them once more.',
+  // figures/hunt/tray.mjs
+  'Un vassoio con {0} arance: alcune senza acari, altre con gli acari che si nutrono della buccia, altre raggiunte anche dai predatori; il disegno cambia ogni settimana e i tre gruppi restano':
+    'A tray with {0} oranges: some without mites, others with the mites that feed on the peel, others reached by the predators too; the pattern changes every week and the three groups remain',
+  'arance senza acari': 'oranges without mites',
+  'con le prede': 'with the prey',
+  'con le prede e i predatori': 'with the prey and the predators',
+  'All’inizio metà delle arance ha gli acari che ne mangiano la buccia, e su una su dieci è arrivato anche il predatore.':
+    'At the beginning half of the oranges have the mites that eat their peel, and on one in ten the predator has arrived too.',
+  'Dove arriva il predatore le prede finiscono in poche settimane, e l’arancia resta vuota. Prima di finire qualche preda è passata altrove.':
+    'Where the predator arrives the prey are used up in a few weeks, and the orange is left empty. Before the end some of the prey have moved elsewhere.',
+  'Dopo {0} settimane le prede sono su {1} arance, i predatori su {2}. Un’arancia svuotata viene raggiunta di nuovo dalle prede, e più tardi dai predatori.':
+    'After {0} weeks the prey are on {1} oranges, the predators on {2}. An orange that has been emptied is reached again by the prey, and later by the predators.',
+  'Dopo {0} settimane l’inseguimento continua. Le due specie si sono estinte insieme {1} volte su ciascuna arancia, in media, e sul vassoio nessuna delle due.':
+    'After {0} weeks the pursuit goes on. The two species have died out together {1} times on each orange, on average, and on the tray neither of them has.',
+  'settimana {0}': 'week {0}',
+  // figures/hunt/tubes.mjs
+  'Individui di due specie di parameci per sedici giorni: da sole si fermano a circa {0} e {1}, insieme la prima arriva a più di trecento e la seconda si riduce a nove':
+    'Individuals of two species of Paramecium for sixteen days: alone they stop at about {0} and {1}, together the first reaches more than three hundred and the second is reduced to nine',
+  'individui in mezzo centimetro cubo': 'individuals in half a cubic centimetre',
+  'Paramecium aurelia': 'Paramecium aurelia',
+  'Paramecium caudatum': 'Paramecium caudatum',
+  'Ciascuna specie, da sola in una provetta con cibo rinnovato ogni giorno, cresce e si ferma come le capre di Galatea. I cerchi sono i conteggi di Gause, le linee le equazioni.':
+    'Each species, alone in a tube with food renewed every day, grows and stops like the goats of Galatea. The rings are the counts of Gause, the lines the equations.',
+  'Nella stessa provetta crescono entrambe per quattro giorni. Poi il cibo scarseggia, e la seconda diminuisce fino quasi a scomparire, benché da sola prosperasse.':
+    'In the same tube both of them grow for four days. Then food becomes scarce, and the second decreases until it has almost disappeared, although it throve alone.',
   // figures/immunity/contradiction.mjs
   'Il programma P interroga il verificatore su sé stesso: se la risposta è «virus» non fa nulla, se è «innocuo» si propaga':
     'Program P asks the verifier about itself: if the answer is “virus” it does nothing, if it is “harmless” it spreads',
@@ -2177,7 +2370,6 @@ export default {
   // figures/symbiosis/tree.mjs
   'Un albero che cresce dal basso: dai batteri si staccano due rami, quello che respira ossigeno e quello delle alghe azzurre, che entrano uno dopo l’altro nel ramo della cellula con nucleo; un terzo ingresso, quello del flagello, è tratteggiato':
     'A tree that grows from below: from the bacteria two branches depart, the one that breathes oxygen and the one of the blue-green algae, which enter one after the other the branch of the cell with a nucleus; a third entry, that of the flagellum, is dashed',
-  batteri: 'bacteria',
   'animali e funghi': 'animals and fungi',
   'origine comune': 'common origin',
   'respira ossigeno': 'breathes oxygen',
@@ -3542,6 +3734,13 @@ export default {
   abitato: 'inhabited',
   vuoto: 'empty',
   perduto: 'lost',
+  settimana: 'week',
+  settimane: 'weeks',
+  'Posti vuoti, posti con le prede e posti dove sono arrivati i predatori':
+    'Empty places, places with the prey and places that the predators have reached',
+  'posti con le prede: {0}, con i predatori: {1}': 'places with the prey: {0}, with the predators: {1}',
+  'quota dei posti': 'share of the places',
+  'prede e predatori': 'prey and predators',
   'Nessun arcipelago è ancora stato formato.': 'No archipelago has been made yet.',
   // machine/curve.mjs
   '{0} al variare di {1}': '{0} as {1} changes',
@@ -3579,6 +3778,7 @@ export default {
   Reticolo: 'Board',
   Branchi: 'Flocks',
   Isolotti: 'Islets',
+  Comunità: 'Communities',
   Tempo: 'Time',
   Fasi: 'Phases',
   Anello: 'Loop',
@@ -3624,6 +3824,8 @@ export default {
   'Traiettoria nello spazio di {0} e {1}': 'Trajectory in the space of {0} and {1}',
   'I tratti indicano la direzione in cui il sistema si muove da ciascun punto.':
     'The strokes show the direction in which the system moves from each point.',
+  'Lungo la linea a tratti lunghi non varia {0}, lungo quella a tratti brevi non varia {1}.':
+    'Along the line of long dashes {0} does not change, along that of short dashes {1} does not change.',
   'Il programma non contiene stati da rappresentare.': 'The program contains no states to show.',
   // machine/race.mjs
   'primo gruppo': 'first group',
@@ -3698,6 +3900,10 @@ export default {
     '{0} is the history of {1} flocks for a hundred years: {2} of them have vanished.',
   '{0} è un arcipelago seguito per {1} anni: gli isolotti sono {2}, quelli perduti {3}, e alla fine ne sono abitati {4}.':
     '{0} is an archipelago followed for {1} years: it has {2} islets, {3} of them lost, and at the end {4} are inhabited.',
+  '{0} è un inseguimento su {1} posti: i predatori sono rimasti per {2} settimane su {3}.':
+    '{0} is a pursuit over {1} places: the predators have lasted for {2} weeks out of {3}.',
+  '{0} è un gruppo di {1} comunità di {2} specie: quelle stabili sono {3}.':
+    '{0} is a group of {1} communities of {2} species: {3} of them are stable.',
   '{0} vale {1}.': '{0} is {1}.',
   'Il programma è letto e nessuna istruzione è ancora stata eseguita.':
     'The program has been read and no instruction has been carried out yet.',
@@ -3711,6 +3917,16 @@ export default {
   'Il programma non contiene stati: i suoi valori non cambiano nel tempo.':
     'The program contains no states: its values do not change in time.',
   'Andamento di {0} nel tempo': 'Course of {0} in time',
+  // machine/webs.mjs
+  'parte reale': 'real part',
+  'parte immaginaria': 'imaginary part',
+  'Una comunità di {0} specie e gli autovalori di tutte le comunità':
+    'A community of {0} species and the eigenvalues of all the communities',
+  'stabili: {0} su {1}': 'stable: {0} out of {1}',
+  'una specie si nutre dell’altra': 'one species feeds on the other',
+  'due effetti indipendenti': 'two independent effects',
+  autovalori: 'eigenvalues',
+  'Nessuna comunità è ancora stata formata.': 'No community has been made yet.',
   // machine/worlds.mjs
   gradi: 'degrees',
   'Temperatura di ciascun pianeta nel tempo': 'Temperature of each planet in time',
@@ -3779,6 +3995,25 @@ export default {
   Suoni: 'Sounds',
   // system/budget.mjs
   'Il programma richiede troppi calcoli.': 'The program asks for too much work.',
+  // system/community-functions.mjs
+  'duecento settimane di prede e predatori su n posti: le prede raggiungono i posti vuoti al ritmo c e i predatori i posti con le prede al ritmo h, moltiplicati per la quota dei posti da cui possono arrivare; dove sono insieme le prede si esauriscono al ritmo e':
+    'two hundred weeks of prey and predators over n places: the prey reach the empty places at the rate c and the predators those with the prey at the rate h, each multiplied by the share of places from which they can come; where they are together the prey are used up at the rate e',
+  'Il numero di posti': 'The number of places',
+  'Il ritmo degli arrivi': 'The rate of the arrivals',
+  'Il ritmo della caccia': 'The rate of the hunt',
+  'Il ritmo dell’esaurimento': 'The rate at which the prey are used up',
+  'le settimane trascorse prima che i predatori scompaiano da tutti i posti, al massimo duecento':
+    'the weeks that pass before the predators vanish from all the places, two hundred at most',
+  'quota dei posti con le prede, in media nelle ultime cento settimane':
+    'share of the places with the prey, on average over the last hundred weeks',
+  'quaranta comunità di n specie: due specie sono legate con probabilità c, con effetti estratti da una distribuzione normale di deviazione s; in una quota q delle coppie una specie si nutre dell’altra':
+    'forty communities of n species: two species are joined with probability c, with effects drawn from a normal distribution of deviation s; in a share q of the pairs one species feeds on the other',
+  'Il numero di specie': 'The number of species',
+  'La probabilità di un legame': 'The probability of a link',
+  'La forza dei legami': 'The strength of the links',
+  'La quota di coppie fra preda e predatore': 'The share of pairs of prey and predator',
+  'quota delle comunità stabili, nelle quali ogni piccolo scostamento si estingue':
+    'share of the communities that are stable, in which every small deviation dies away',
   // system/compile.mjs
   'Qui è atteso un nome.': 'A name is expected here.',
   '«{0}» è una parola del linguaggio e non può essere un nome.':
@@ -3820,6 +4055,7 @@ export default {
   'Il nome «{0}» non è stato dichiarato.': 'The name “{0}” has not been declared.',
   'L’elenco delle funzioni è nella guida.': 'The list of the functions is in the guide.',
   'Qui è attesa una stringa fra virgolette.': 'A string between quotation marks is expected here.',
+  'La funzione {0} si usa soltanto in {1}.': 'The function {0} is used only in {1}.',
   'La funzione {0} si usa così: {1}': 'The function {0} is used like this: {1}',
   'Il primo valore è il nome di uno stato.': 'The first value is the name of a state.',
   'Il ritardo non può cambiare nel tempo.': 'The delay cannot change over time.',
@@ -3827,6 +4063,8 @@ export default {
   // system/functions.mjs
   'il valore che lo stato x aveva d unità di tempo prima; per il tempo che precede l’inizio, quello iniziale':
     'the value that the state x had d units of time earlier; for the time before the beginning, the initial one',
+  'la media dello stato x nelle ultime d unità di tempo; si usa soltanto in {0}':
+    'the mean of the state x over the last d units of time; it is used only in {0}',
   esponenziale: 'exponential',
   'logaritmo naturale': 'natural logarithm',
   'radice quadrata': 'square root',
@@ -3949,7 +4187,6 @@ export default {
   'duecento anni di un arcipelago di n isolotti: quelli vuoti vengono raggiunti al ritmo c, moltiplicato per la quota di isolotti abitati, e quelli abitati si svuotano al ritmo e; una quota w non può essere abitata':
     'two hundred years of an archipelago of n islets: the empty ones are reached at the rate c, multiplied by the share of islets that are inhabited, and the inhabited ones are emptied at the rate e; a share w cannot be inhabited',
   'Il numero di isolotti': 'The number of islets',
-  'Il ritmo degli arrivi': 'The rate of the arrivals',
   'Il ritmo delle scomparse': 'The rate of the disappearances',
   'La quota di isolotti perduti': 'The share of the islets that are lost',
   'quota degli isolotti abitati, in media negli ultimi cinquant’anni':
@@ -3957,7 +4194,6 @@ export default {
   // system/race-functions.mjs
   's specie con N caratteri ciascuna, dove l’effetto di un carattere dipende da altri K della stessa specie':
     's species with N traits each, where the effect of a trait depends on K others of the same species',
-  'Il numero di specie': 'The number of species',
   'Il numero di caratteri': 'The number of traits',
   'Il numero di legami': 'The number of links',
   'il corso di due gruppi di specie per d generazioni, dove ogni carattere risente di C caratteri di ciascuna delle altre specie':

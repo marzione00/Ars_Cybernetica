@@ -345,6 +345,19 @@
   stroke: var(--line-3);
   stroke-width: 1.4;
 }
+/* Where one of the two rates is zero. */
+.plot .nullcline {
+  fill: none;
+  stroke-width: 1.6;
+  stroke-dasharray: 7 4;
+}
+.plot .nullcline.one {
+  stroke: var(--accent);
+}
+.plot .nullcline.two {
+  stroke: var(--second);
+  stroke-dasharray: 2 4;
+}
 .plot .note {
   font: 12px var(--mono);
   fill: var(--muted);
@@ -716,6 +729,10 @@ svg.garden {
   fill: var(--accent);
   stroke: var(--accent);
 }
+.archipelago .hunted {
+  fill: var(--second);
+  stroke: var(--second);
+}
 .archipelago .barren {
   fill: none;
   stroke: var(--line-3);
@@ -729,9 +746,51 @@ svg.garden {
 .legend.islets .lit::before {
   background: var(--accent);
 }
+.legend.islets .hunted::before {
+  background: var(--second);
+}
 .legend.islets .barren::before {
   border-style: dashed;
   background: none;
+}
+
+/* Communities joined at random: the links of one, and the eigenvalues of all of them. */
+.webs .tie {
+  fill: none;
+  stroke: var(--line-3);
+}
+.webs .tie.hunt {
+  stroke: var(--second);
+  opacity: 0.6;
+}
+.webs .species,
+.webs .mode {
+  fill: none;
+  stroke: var(--bright);
+  stroke-width: 7;
+  stroke-linecap: round;
+}
+.webs .mode {
+  stroke: var(--accent);
+  stroke-width: 3;
+  opacity: 0.75;
+}
+.webs .mode.wild {
+  stroke: var(--red);
+}
+.webs .edge {
+  fill: none;
+  stroke: var(--soft);
+  stroke-dasharray: 5 4;
+}
+.legend.webs .tie::before {
+  border-top: 2px solid var(--line-3);
+}
+.legend.webs .hunt::before {
+  border-top: 2px solid var(--second);
+}
+.legend.webs .mode::before {
+  border-top: 3px dotted var(--accent);
 }
 
 /* Flocks that live apart: those that vanish stand out among the others. */

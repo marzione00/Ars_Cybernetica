@@ -196,6 +196,19 @@ def isolotti():
     return s
 
 
+def inseguimento():
+    # A prey and a predator on the same closed course, one behind the other.
+    s = Scene(centre=(32, 34))
+    s.ring(0, 0, -2, 28, fill=DARK)
+    s.ring(0, 0, 0, 28)
+    s.ring(0, 0, 0, 17, fill=MID, stroke_width=1.2)
+    s.ring(0, 0, 0, 22.5, turn=(0.02, 0.6), stroke=LIT, stroke_width=2)
+    s.ball(0, 0, 2, 2.4, fill=HIGH)
+    s.ball(22.5 * cos(2 * pi * 0.62), 22.5 * sin(2 * pi * 0.62), 3, 4.2, fill=HIGH)
+    s.ball(22.5, 0, 3, 5, fill=AMBER)
+    return s
+
+
 def pianeta():
     s = Scene(centre=(32, 32))
     s.ball(0, 0, 0, 24.2, fill=LOW)
@@ -337,6 +350,7 @@ NAMES = [
     'selciato',
     'lampade',
     'isolotti',
+    'inseguimento',
 ]
 
 

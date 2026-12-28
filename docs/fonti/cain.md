@@ -32,8 +32,8 @@ Priorità: **A** fonte portante, **B** sostegno a un capitolo, **C** approfondim
 | 8. Distribuzioni | 177-197 | Lontre, ricci e alghe; il cactus e la falena | 6, 17 | A |
 | 9. Crescita delle popolazioni | 199-219 | Regolare e determinare; curva logistica; una previsione fallita | 1 | A |
 | 10. Dinamica delle popolazioni | 221-238 | Ritardo e oscillazioni; mosche di Nicholson; Allee; metapopolazioni | 1, 6, 17 | A |
-| 11. Competizione | 241-258 | Chi porta la risorsa più in basso; cianobatteri che si dividono la luce | 10 | B |
-| 12. Predazione | 261-281 | Preda e predatore; pascolo che cambia segno; prede che si evolvono durante l’esperimento | 9, 17 | B |
+| 11. Competizione | 241-258 | Chi porta la risorsa più in basso; cianobatteri che si dividono la luce | 10, 12 | A |
+| 12. Predazione | 261-281 | Preda e predatore; pascolo che cambia segno; prede che si evolvono durante l’esperimento | 9, 12, 17 | A |
 | 13. Parassitismo | 283-303 | Parassiti che guidano l’ospite; mixomatosi; soglia dell’epidemia | 6, 9 | A |
 | 14. Mutualismo | 305-321 | Jeon e l’ameba; yucca che punisce i bari; formiche agricoltrici | 5, 10 | A |
 | 15. La comunità | 323-342 | Reti circolari di concorrenti; specie che costruiscono l’ambiente | 4, 15 | B |
@@ -41,7 +41,7 @@ Priorità: **A** fonte portante, **B** sostegno a un capitolo, **C** approfondim
 | 17. Biogeografia | 363-385 | Il numero di specie di un’isola come equilibrio di ingressi e uscite | 1 | A |
 | 18. Diversità | 387-406 | Diversità e resistenza alla siccità | 2, 15 | B |
 | 19. Produzione | 409-427 | Sorgenti idrotermali; laghi di Schindler; ferro nell’oceano | 10, 16, 18 | A |
-| 20. Flusso di energia | 429-450 | Reti alimentari; Paine; May e la complessità che rende instabili | 3, 15 | A |
+| 20. Flusso di energia | 429-450 | Reti alimentari; Paine; May e la complessità che rende instabili | 3, 12, 15 | A |
 | 21. Nutrienti | 452-472 | Tempo di residenza; Hawaii; croste biologiche; Lago Washington | 10, 16, 17 | B |
 | 22. Conservazione | 476-499 | Crollo del merluzzo; vortice di estinzione | 17 | B |
 | 23. Paesaggi | 501-523 | Lupi di Yellowstone; gestione adattativa | 1, 18 | B |
@@ -116,13 +116,14 @@ L’indice manda la voce *feedback* a otto pagine, quasi tutte su retroazioni po
 | I parassiti che guidano l’ospite | 6 | nel testo |
 | I concorrenti in cerchio; le croste del deserto | 10 | nel testo |
 | Crescita, regolazione, ritardo, effetto Allee, estinzione per caso, metapopolazioni | 11 | tutte quelle del capitolo |
+| Preda e predatore, concorrenza, specie chiave, complessità e stabilità | 12 | tutte quelle del capitolo |
 | Clements, Gleason e Tansley; il nome che manca | 14 | `bosco` |
 | Il doppio effetto di una foresta abbattuta | 15 | nel testo |
 | Hawaii; il ferro sparso nel mare | 16 | nel testo |
 | Ricci, lontre, merluzzi | 17 | `ricci`, banco `ricci` |
 | Il ferro come proposta di governo; la gestione adattativa | 18 | nel testo |
 
-Restano disponibili per un ampliamento la stella marina di Paine (pp. 444-445), la legge del più parsimonioso nelle risorse (pp. 243-245), le prede che si evolvono durante l’esperimento (p. 278), i laghi di Schindler (p. 421) e il lago Washington (p. 469).
+Restano disponibili per un ampliamento la legge del più parsimonioso nelle risorse (pp. 243-245), le prede che si evolvono durante l’esperimento (p. 278), i laghi di Schindler (p. 421) e il lago Washington (p. 469).
 
 ## 8. Stato della lettura
 

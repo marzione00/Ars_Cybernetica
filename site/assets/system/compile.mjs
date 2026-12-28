@@ -125,7 +125,9 @@ class Reader extends Expressions {
     let label = null;
     if (this.next.kind === 'string') label = this.take().text.slice(1, -1).trim();
     const from = this.at;
+    this.showing = true;
     const expression = this.expression();
+    this.showing = false;
     label ||= this.words
       .slice(from, this.at)
       .map(word => (word.text === ',' ? ', ' : word.text))
