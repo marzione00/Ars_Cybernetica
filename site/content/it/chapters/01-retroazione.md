@@ -6,9 +6,9 @@ copertina: macchina
 
 ## Il mulino di Blackfriars {#mulino}
 
-Il 28 maggio 1788 Matthew Boulton scrisse al suo socio James Watt di avere visto a Londra, nell’Albion Mill, un congegno che teneva alla giusta distanza le macine di un mulino. Quando le macine girano più in fretta tendono ad allontanarsi, e la farina riesce grossolana. Il congegno sfruttava la stessa velocità che creava il difetto. Due pesi appesi a un asse in rotazione si allargavano al crescere della velocità, e allargandosi riavvicinavano le pietre.
+Il 28 maggio 1788 Matthew Boulton scrisse al suo socio James Watt di avere visto a Londra, nell’Albion Mill, un congegno che teneva alla giusta distanza le macine di un mulino. Quando le macine girano più rapidamente tendono ad allontanarsi, e la farina riesce grossolana. Il congegno sfruttava la stessa velocità che creava il difetto. Due pesi appesi a un asse in rotazione si allargavano al crescere della velocità, e allargandosi riavvicinavano le pietre.
 
-Watt aveva allora una difficoltà simile. Le sue macchine muovevano telai, magli e laminatoi, e ogni volta che un operaio inseriva o staccava un utensile l’albero comune rallentava o accelerava. Un addetto doveva stare alla valvola del vapore e correggere a occhio. Nel novembre dello stesso anno la ditta disegnò un dispositivo nel quale i pesi, sollevandosi, chiudevano la valvola. All’inizio del 1789 era in funzione, e quattro anni più tardi i concorrenti lo copiavano.
+Watt aveva allora una difficoltà simile. Le sue macchine muovevano telai, magli e laminatoi, e ogni volta che un operaio inseriva o staccava un utensile l’albero comune rallentava o accelerava. Un addetto doveva stare alla valvola del vapore e correggere a vista. Nel novembre dello stesso anno la ditta disegnò un dispositivo nel quale i pesi, sollevandosi, chiudevano la valvola. All’inizio del 1789 era in funzione, e quattro anni più tardi i concorrenti lo copiavano.
 
 ```figura nome=sfere
 Il regolatore di Watt. Le sfere girano con la macchina, e la loro altezza stabilisce quanto vapore passa nel condotto.
@@ -57,11 +57,11 @@ La velocità della macchina dopo l’arrivo del vento, con tre regolatori. La li
 
 Ilex osservò che il registro segnava sedici giri, e non quindici e quattro decimi. Alnus rispose che per arrivare a sedici occorreva un secondo congegno, e che prima di mostrarglielo conveniva capire perché il primo non bastasse.
 
-## Lo scarto che rimane {#scarto}
+## Lo scarto residuo {#scarto}
 
 La ragione si trova nel modo in cui il regolatore riceve i propri ordini. La valvola resta più aperta dell’ordinario soltanto finché le sfere restano più basse dell’ordinario, e le sfere restano più basse soltanto finché la macchina è più lenta di quanto dovrebbe. Se la velocità tornasse a sedici giri le sfere risalirebbero, il vapore aggiunto verrebbe meno e la macchina rallenterebbe di nuovo. Lo scarto è ciò che tiene aperta la valvola. Un congegno di questo tipo ha bisogno di una parte dell’errore per correggere il resto.
 
-```calcolo titolo="Quanto rimane"
+```calcolo titolo="Il valore dello scarto residuo"
 Sia $e = 16 - v$ lo scarto, $g$ il numero di giri che si ottengono da ogni parte di vapore e $K$ la forza del regolatore. In condizioni stabili il vapore è $s = 100 + K e$, e la velocità vale
 
 $$v = g \, s - h$$
@@ -77,7 +77,7 @@ Con $g = 0{,}16$, $K = 25$ e $h = 3$ il denominatore è 5, e lo scarto vale 0,6 
 Lo scarto che rimane dopo l’arrivo di un vento da tre giri, secondo la forza del regolatore.
 ```
 
-```banco nome=forza titolo="Raddoppiare la forza" vista=curve
+```banco nome=forza titolo="Gli effetti di una forza doppia" vista=curve
 // Lo scarto che rimane, calcolato senza seguire la macchina nel tempo.
 
 // Le parti di vapore aggiunte per ogni giro perduto.
@@ -110,7 +110,7 @@ Se la caldaia perde un decimo della propria efficacia, la macchina senza regolat
 
 ## La seconda ruota {#memoria}
 
-Alnus chiamava prima ruota quella che portava le sfere. Il secondo congegno era una ruota dentata, più piccola del volano e quasi nascosta dietro la caldaia. Girava in un senso quando la macchina era troppo lenta e nel senso opposto quando era troppo veloce, tanto più in fretta quanto maggiore era lo scarto. Muovendosi apriva o chiudeva la stessa valvola. Quando la velocità era giusta la ruota stava ferma, dovunque si trovasse.
+Alnus chiamava prima ruota quella che portava le sfere. Il secondo congegno era una ruota dentata, più piccola del volano e quasi nascosta dietro la caldaia. Girava in un senso quando la macchina era troppo lenta e nel senso opposto quando era troppo veloce, tanto più rapidamente quanto maggiore era lo scarto. Muovendosi apriva o chiudeva la stessa valvola. Quando la velocità era giusta la ruota stava ferma, dovunque si trovasse.
 
 L’ultima condizione la distingue dalle sfere. A sedici giri le sfere hanno una sola altezza possibile, e la valvola una sola apertura. La ruota può arrestarsi in qualunque posizione, e tenere la valvola aperta quanto è necessario anche se lo scarto è scomparso. La posizione raggiunta è la somma di tutti gli scarti passati, ciascuno moltiplicato per la sua durata.
 
@@ -118,7 +118,7 @@ L’ultima condizione la distingue dalle sfere. A sedici giri le sfere hanno una
 In alto lo scarto, in basso la posizione della seconda ruota. La ruota si ferma quando lo scarto è zero, e non prima.
 ```
 
-```calcolo titolo="Perché lo scarto si annulla"
+```calcolo titolo="L’annullamento dello scarto"
 Sia $w$ il vapore aggiunto dalla seconda ruota, e sia $q$ la sua rapidità. L’equazione della ruota è
 
 $$w' = q \, (16 - v)$$
@@ -130,7 +130,7 @@ $$w = \frac{h}{0{,}16}$$
 Con $h = 3$ sono 18,75 parti di vapore. La ruota contiene ormai una misura del vento, che nessuno le ha comunicato.
 ```
 
-La riserva contenuta nella dimostrazione è essenziale. Essa stabilisce dove la macchina si fermerà, se si ferma, e tace sulla possibilità che non si fermi mai. Nel 1866 William Siemens aveva descritto un regolatore di questo tipo per gli orologi e i telescopi, e altri ne esistevano nei laboratori. Funzionavano bene in alcune condizioni e in altre si mettevano a oscillare. Il problema di Maxwell nasceva da lì.
+La riserva contenuta nella dimostrazione è essenziale. Essa stabilisce dove la macchina si fermerà, se si ferma, e tace sulla possibilità che non si fermi mai. Nel 1866 William Siemens aveva descritto un regolatore di questo tipo per gli orologi e i telescopi, e altri ne esistevano nei laboratori. Funzionavano bene in alcune condizioni e in altre cominciavano a oscillare. Il problema di Maxwell nasceva da lì.
 
 ## La caccia {#caccia}
 
@@ -142,7 +142,7 @@ La causa è il ritardo. Quando la seconda ruota apre la valvola la macchina non 
 La velocità dopo l’arrivo del vento, con una prima ruota di forza 25 e tre rapidità della seconda.
 ```
 
-```banco nome=seconda_ruota titolo="Quanto in fretta può girare la seconda ruota" vista=time
+```banco nome=seconda_ruota titolo="La velocità della seconda ruota" vista=time
 // Il regolatore completo: la prima ruota risponde allo scarto presente, la seconda somma quelli passati.
 
 // La forza della prima ruota.
@@ -195,7 +195,7 @@ $$7 \, (1 + 0{,}16 K) > 1{,}6 \, q$$
 Con $K = 25$ il limite è $q = 35 / 1{,}6 \approx 21{,}9$, con $K = 0$ è $7 / 1{,}6 \approx 4{,}4$.
 ```
 
-```avanzato titolo="Da dove viene la condizione"
+```avanzato titolo="Derivazione della condizione"
 Al confine fra le oscillazioni che si spengono e quelle che crescono una coppia di soluzioni è immaginaria, $\lambda = \pm i \omega$. Sostituendo nell’equazione $a \lambda^3 + b \lambda^2 + c \lambda + d = 0$ e separando la parte reale da quella immaginaria si trova
 
 $$-b \, \omega^2 + d = 0, \qquad -a \, \omega^3 + c \, \omega = 0$$
@@ -211,7 +211,7 @@ Le due regolazioni come coordinate di un piano. La retta è il limite calcolato 
 
 Maxwell elencò quattro modi nei quali una macchina può comportarsi dopo un disturbo. Lo scostamento cresce sempre, diminuisce sempre, oscilla con ampiezza crescente, oscilla con ampiezza calante. Soltanto il secondo e il quarto convengono a un regolatore. L’elenco contiene un’osservazione che servirà in tutti i capitoli seguenti. Un anello con il segno giusto può essere instabile, se il ritardo è lungo e la correzione è energica. Conoscere il segno di una retroazione non basta a sapere che cosa essa farà.
 
-## La valvola tutta aperta {#burrasca}
+## La saturazione della valvola {#burrasca}
 
 Il quinto giorno una burrasca tolse alla macchina cinque giri per un’ora intera. Per mantenerne sedici sarebbero occorse più di centotrenta parti di vapore, e la caldaia ne dava centoventi. La macchina proseguì a poco più di quattordici giri, con la valvola tutta aperta. Fin qui il registro non conteneva nulla di strano. Quando il vento cadde la velocità salì a diciannove, e per quaranta minuti si mantenne sopra i diciassette, mentre gli abitanti si chiedevano a che cosa servisse tutta quell’acqua.
 
@@ -221,7 +221,7 @@ La velocità durante la burrasca e dopo, con una seconda ruota che gira sempre e
 
 La seconda ruota aveva fatto ciò per cui era stata costruita. Lo scarto era rimasto per un’ora, e per un’ora essa lo aveva sommato. Alla fine chiedeva più di cinquecento parti di vapore oltre l’ordinario, venti delle quali soltanto potevano essere date. Al cessare del vento dovette percorrere a ritroso l’intera distanza prima che la valvola cominciasse a chiudersi. Alnus aggiunse un fermo, che blocca la ruota quando la valvola è al termine della corsa.
 
-```banco nome=burrasca titolo="Una richiesta che non può essere soddisfatta" vista=time
+```banco nome=burrasca titolo="Una richiesta oltre il limite" vista=time
 // Una burrasca chiede più vapore di quanto la caldaia possa dare.
 
 // Il vapore che passa con la valvola tutta aperta.
@@ -275,9 +275,9 @@ L’attività dei recettori di un batterio e il numero dei gruppi metilici, quan
 
 // Di quanto il nuovo nutrimento riduce l’attività.
 param "aumento del nutrimento" L = 0.8 in 0..2;
-// Quanto in fretta l’enzima che toglie i gruppi agisce sui recettori attivi.
+// Con quale rapidità l’enzima che toglie i gruppi agisce sui recettori attivi.
 param "rapidità dell’enzima che li toglie" b = 0.4 in 0.1..1;
-// Quanto in fretta l’altro enzima li aggiunge, qualunque sia l’attività.
+// Con quale rapidità l’altro enzima li aggiunge, qualunque sia l’attività.
 param "rapidità dell’enzima che li aggiunge" r = 0.4 in 0.1..1;
 // I gruppi aggiunti ai recettori, dal valore per cui l’attività è in equilibrio.
 state m = r / b;
@@ -322,7 +322,7 @@ show "livello di equilibrio" q ^ (1 / n);
 
 Con un varco largo e piano un fiume raddoppiato alza il livello del 59%. Se il varco si allarga verso l’alto lo alza del 32%. Un fiume dieci volte più ricco porta il lago a 4,6 volte il livello ordinario nel primo caso, e a 2,5 nel secondo. Il lago possiede la prima ruota e non la seconda, e lo scarto rimane.
 
-```calcolo titolo="Quanto resiste un lago"
+```calcolo titolo="La resistenza di un lago"
 Siano $h$ il livello e $Q$ l’acqua che entra, in rapporto ai valori ordinari. L’acqua esce come $h^n$, e l’equilibrio si trova in $h^* = Q^{1/n}$. Una piccola variazione del fiume si ritrova nel livello divisa per $n$,
 
 $$\frac{\delta h}{h} = \frac{1}{n} \, \frac{\delta Q}{Q}$$
@@ -344,7 +344,7 @@ L’ecologia ha ricavato da casi simili una distinzione che servirà fino all’
 
 Anche gli esseri viventi vanno a caccia, nel senso degli ingegneri. Negli anni Cinquanta l’entomologo Alexander Nicholson allevava in Australia la mosca che infesta le pecore. Agli adulti dava tutto il cibo che volevano, alle larve cinquanta grammi al giorno. Le mosche diventavano migliaia e deponevano una quantità enorme di uova. Le larve si contendevano il cibo e morivano quasi tutte. Un paio di settimane più tardi gli adulti invecchiavano senza che nessuno li sostituisse. Rimasti in pochi deponevano poche uova, le larve avevano di che nutrirsi, e la gabbia si riempiva di nuovo.
 
-```banco nome=mosche titolo="Due modi di essere troppi" vista=time
+```banco nome=mosche titolo="Due forme di affollamento" vista=time
 // Le mosche di una gabbia, in migliaia, quando il cibo manca alle larve e quando manca anche agli adulti.
 
 // Quanto il cibo degli adulti scarseggia al crescere del loro numero: zero se ne hanno sempre a volontà.
@@ -377,25 +377,25 @@ run 400;
 show "migliaia di mosche" A;
 ```
 
-Nel banco le mosche oscillano fra 1,5 e 4 migliaia, con un picco ogni cinque settimane, mentre fuori dalla gabbia nulla cambia. La correzione ha il segno giusto, e arriva quando gli adulti che l’hanno provocata sono già morti. Nicholson rese scarso anche il cibo degli adulti. Chi mangia poco depone subito meno uova, e la correzione precede le larve. Le oscillazioni cessarono. Il cursore fa lo stesso, e a 0,5 il numero si ferma.
+Nel banco le mosche oscillano fra 1,5 e 4 migliaia, con un picco ogni cinque settimane, mentre fuori dalla gabbia nulla cambia. La correzione ha il segno giusto, e arriva quando gli adulti che l’hanno provocata sono già morti. Nicholson rese scarso anche il cibo degli adulti. Una mosca che si nutre poco depone subito meno uova, e la correzione precede le larve. Le oscillazioni cessarono. Il cursore fa lo stesso, e a 0,5 il numero si ferma.
 
-```avanzato titolo="Quanto ritardo si può sopportare"
+```avanzato titolo="Il ritardo tollerabile"
 Una popolazione cresca al ritmo $r$, e risenta del proprio numero con un ritardo $\tau$. Vicino all’equilibrio lo scarto $n$ segue
 
 $$n'(t) = -r \, n(t - \tau)$$
 
-Cercando soluzioni $e^{\lambda t}$ si ottiene $\lambda = -r e^{-\lambda \tau}$. L’equazione ha soluzioni reali soltanto se $r \tau \leq 1/e \approx 0{,}37$, e in tal caso il numero raggiunge l’equilibrio senza oltrepassarlo. Con $\lambda = i \omega$ si trova il confine fra le oscillazioni che si spengono e quelle che crescono, $\omega = r$ e $\omega \tau = \pi / 2$. Il ritardo è tollerato finché $r \tau < 1{,}57$. Una popolazione che risponda in fretta sopporta soltanto ritardi brevi, e la condizione ricorda quella di Maxwell.
+Cercando soluzioni $e^{\lambda t}$ si ottiene $\lambda = -r e^{-\lambda \tau}$. L’equazione ha soluzioni reali soltanto se $r \tau \leq 1/e \approx 0{,}37$, e in tal caso il numero raggiunge l’equilibrio senza oltrepassarlo. Con $\lambda = i \omega$ si trova il confine fra le oscillazioni che si spengono e quelle che crescono, $\omega = r$ e $\omega \tau = \pi / 2$. Il ritardo è tollerato finché $r \tau < 1{,}57$. Una popolazione che risponda rapidamente sopporta soltanto ritardi brevi, e la condizione ricorda quella di Maxwell.
 ```
 
 ## Tre regolatori {#paragone}
 
 | Aspetto | La velocità di Themis | Il gestore delle copie | Il batterio |
 | --- | --- | --- | --- |
-| Che cosa si misura | L’altezza delle sfere | Il carico medio delle copie | L’attività dei recettori |
-| Che cosa si corregge | L’apertura della valvola | Il numero delle copie | I gruppi aggiunti ai recettori |
-| Dove si conserva la somma degli scarti | Nella posizione della seconda ruota | Nel numero attuale delle copie | Nel numero dei gruppi |
-| Che cosa produce le oscillazioni | Il ritardo del vapore e della macchina | Il tempo di avvio di una copia | Il ritardo fra attività e modifica dei recettori |
-| Chi ha scelto il valore da mantenere | Il costruttore della macchina | Chi amministra il servizio | Nessuno, il valore è il rapporto fra due rapidità |
+| Grandezza misurata | L’altezza delle sfere | Il carico medio delle copie | L’attività dei recettori |
+| Grandezza corretta | L’apertura della valvola | Il numero delle copie | I gruppi aggiunti ai recettori |
+| Sede della somma degli scarti | Nella posizione della seconda ruota | Nel numero attuale delle copie | Nel numero dei gruppi |
+| Origine delle oscillazioni | Il ritardo del vapore e della macchina | Il tempo di avvio di una copia | Il ritardo fra attività e modifica dei recettori |
+| Origine del valore mantenuto | Il costruttore della macchina | Chi amministra il servizio | Nessuno, il valore è il rapporto fra due rapidità |
 
 L’ultima riga contiene la differenza più importante. Le sfere hanno un peso che qualcuno ha scelto perché l’equilibrio cadesse a sedici giri. Il gestore riceve un numero scritto in un file. Il batterio possiede un valore di equilibrio e nessuna traccia di una scelta. La selezione naturale può avere favorito le cellule nelle quali quel rapporto era adatto, e il rapporto si è conservato insieme ai geni delle due proteine.
 
@@ -417,7 +417,7 @@ La Terra ha dunque una prima ruota. Se ne abbia anche una seconda, che sommi gli
 
 Ilex fu soddisfatto. La velocità si manteneva da sé perché qualcuno, in un’officina del continente, aveva calcolato il peso di due sfere, la rapidità di una ruota e la posizione di un fermo. Annotò nel registro che la macchina era governata da un progetto, e che il progettista non aveva mai messo piede sull’isola.
 
-Alnus non condivideva la sua tranquillità. La prima serra, chiamata Hedera per l’edera che ne copriva i vetri, aveva quattro vasche collegate da tubi, e ciascuna versava acqua alle altre secondo il proprio livello. I collegamenti erano stati rifatti in fretta, la notte prima dello sbarco di Ilex, da un operaio che non possedeva alcuno schema. Alcuni erano probabilmente invertiti. In un anello invertito ogni scarto si aggiunge al precedente, e una vasca avrebbe dovuto traboccare entro poche ore.
+Alnus non condivideva la sua tranquillità. La prima serra, chiamata Hedera per l’edera che ne copriva i vetri, aveva quattro vasche collegate da tubi, e ciascuna versava acqua alle altre secondo il proprio livello. I collegamenti erano stati rifatti frettolosamente, la notte prima dello sbarco di Ilex, da un operaio che non possedeva alcuno schema. Alcuni erano probabilmente invertiti. In un anello invertito ogni scarto si aggiunge al precedente, e una vasca avrebbe dovuto traboccare entro poche ore.
 
 Erano passati cinque giorni, e nessuna vasca aveva traboccato. Alnus aveva trovato, sotto ciascuna, una cassetta con venticinque contatti e una lancetta che ogni tanto scattava da sola. Ilex volle sapere come un apparecchio potesse correggere un guasto del quale nessuno, neppure chi lo aveva costruito, conosceva la natura.
 

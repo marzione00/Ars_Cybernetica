@@ -8,7 +8,7 @@ import { RECALL } from './measured.mjs';
 
 export function figure() {
   const scene = new Sheet(
-    it`La quota di ritorni scoperti con la memoria scende dal novantaquattro al sessantadue per cento quando l’isola cambia più in fretta, fino a raggiungere quella di un ufficio senza memoria`,
+    it`La quota di ritorni scoperti con la memoria scende dal novantaquattro al sessantadue per cento quando l’isola cambia più rapidamente, fino a raggiungere quella di un ufficio senza memoria`,
   );
   const at = plot(
     scene,

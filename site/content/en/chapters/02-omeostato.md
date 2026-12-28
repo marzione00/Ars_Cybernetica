@@ -4,7 +4,7 @@ apertura: Four tanks had been connected in one night by a workman who possessed 
 copertina: vasche
 ---
 
-## A machine of no use {#gloucester}
+## A machine without a purpose {#gloucester}
 
 In March 1948, in the psychiatric hospital of Barnwood House, on the outskirts of Gloucester, William Ross Ashby finished building an apparatus on which he had been working for two years. It was made of four metal boxes, obtained from bomb-release controls that the Royal Air Force no longer used. On top of each a magnetic needle could turn to the right and to the left. When everything was in order the four needles stood in the centre. If somebody moved one of them, all of them stirred for a few moments and then returned to the centre.
 
@@ -41,7 +41,7 @@ The first ten hours of a greenhouse. Each curve is the level of a tank, the circ
 
 The steward Ilex asked which of the twenty-five positions was the right one. Alnus replied that the question had no answer. A position is suitable only together with those chosen by the other three tanks, and the same combination would become disastrous if a pipe were moved. The possible combinations are twenty-five to the fourth power, that is 390,625. The apparatus had not examined them, and had stopped at the first that allowed it to stop.
 
-## A loop inside another {#anelli}
+## Two orders of feedback {#anelli}
 
 A governor like that of the engine possesses a single loop, and the loop has the right sign because somebody has fitted it with care. In the greenhouse the loops were many, their signs were unknown and some were surely wrong. What put things right was a second loop, slower, which acted on the connections of the first.
 
@@ -61,7 +61,7 @@ For seven hours nothing changed. The levels were close to the ordinary, and a sm
 
 Alnus then put the pipes back in their original position, and discovered a limit that the previous test had concealed. The solution of the first hours was lost. The selectors keep no trace of the positions that they have left, and a greenhouse that returns to conditions already met may have to begin the search again as if it had never known them. An organism that alternated two environments every day by this means alone would spend its life searching. Ashby recognised this, and devoted the following years to more complicated apparatuses, in which the solutions that had been found could accumulate. The homeostat adapts and does not learn, and the difference between the two things will occupy the second part, where the health office will have to decide which detectors to keep.
 
-## How many attempts {#tentativi}
+## The number of attempts {#tentativi}
 
 The duration of the search depends on a single quantity, the probability that a combination taken at random is stable. With two tanks it can be calculated in full, and the calculation shows what makes unstable a set of parts each of which, by itself, would be quiet.
 
@@ -169,7 +169,7 @@ With all the pipes open eight tanks require hundreds of jumps, and after ten day
 
 Ecologists took some decades to find what was missing from the calculation. The relations of a wood or of a pond are not distributed at random. Where they have been measured, the species that influence one another strongly are few, and many others influence one another hardly at all. In models built with these proportions the weak links damp the oscillations produced by the strong ones. A great number of parts can therefore hold together, on condition that most of the connections count for little. It is Ashby’s solution, the groups almost separate, reached by another way.
 
-## How many answers are needed {#varieta}
+## The variety of the responses {#varieta}
 
 The doctor Silene, who had come down to the greenhouse to examine some plants, asked a different question. It concerned the glass shutters, which one of the apprentices opened or closed according to the weather. The weather could present itself in many ways, and the shutters had few positions. She wished to know how far it was possible, with those positions, to keep a constant temperature, supposing the apprentice to be the ablest in the world.
 
@@ -263,9 +263,9 @@ The responses are four and the disturbances innumerable, and Ashby’s law seems
 
 The value to be maintained can itself change. A hibernating dormouse lets its blood go down to a few degrees, and saves almost all its energy. If the air comes near to freezing it produces heat again, enough not to freeze. The governor has stayed on, and has another limit.
 
-## Others who search at random {#altrove}
+## Other random searches {#altrove}
 
-The bacterium of the previous chapter swims straight on as long as conditions improve, and when they grow worse it makes a tumble that turns it in any direction whatever. It does not measure which direction is the best. It changes at random when things go badly and keeps what it has when they go well. It is the rule of Ashby’s slow loop, with the direction of the motion in place of the connections.
+The bacterium of the previous chapter swims straight on as long as conditions improve, and when they grow worse it makes a tumble that turns it in any direction whatever. It does not measure which direction is the best. It changes at random when conditions worsen and keeps its own arrangement when they improve. It is the rule of Ashby’s slow loop, with the direction of the motion in place of the connections.
 
 A similar rule made it possible, in the nineteen-seventies, for many computers to communicate on a single cable. In the Ethernet of Robert Metcalfe and David Boggs nobody assigns turns. When two machines transmit together their signals overlap, both notice it and fall silent, and each waits for a time drawn at random before trying again. If they waited for the same time they would collide again. After every collision the range of possible times doubles, from two values to four, to eight, up to 1,024, and after sixteen failed attempts the machine gives up. The widening of the range is a way of acquiring variety. The more machines contend for the cable, the more different times are needed for two of them not to choose the same.
 
@@ -273,11 +273,11 @@ A similar rule made it possible, in the nineteen-seventies, for many computers t
 
 | Aspect | The greenhouse of Themis | The network on a single cable | The bacterium that swims |
 | --- | --- | --- | --- |
-| What signals failure | A level beyond the limit | A collision | A worsening of the environment |
-| What is changed at random | The connections of a tank | The waiting time | The direction |
-| What puts an end to the search | The absence of further signals | A successful transmission | Nothing, the search starts again continually |
-| How much variety is available | Twenty-five contacts for each tank | Up to 1,024 times | All directions |
-| Who has set the limit | The builder of the box | Whoever wrote the protocol | Natural selection |
+| Signal of failure | A level beyond the limit | A collision | A worsening of the environment |
+| Object of the random change | The connections of a tank | The waiting time | The direction |
+| End of the search | The absence of further signals | A successful transmission | Nothing, the search starts again continually |
+| Variety available | Twenty-five contacts for each tank | Up to 1,024 times | All directions |
+| Origin of the limit | The builder of the box | Whoever wrote the protocol | Natural selection |
 
 The last row prevents one from considering the homeostat a system that regulates itself in every sense. It finds the connections by trial. The limit, the clock, the selector and the rule by which one jumps when the limit is exceeded were designed. Ashby was aware of this, and distinguished the essential variables of an organism, such as the temperature of the blood or the quantity of sugar, from all the others. An animal can change its behaviour at random when it is hungry, on condition that something has already established that hunger is to be avoided.
 
@@ -303,7 +303,7 @@ He asked Alnus where, in that case, the box with the contacts was. Alnus had loo
 
 ## Exercises {#esercizi}
 
-### Exercise: How often one tries again {#ogni_quanto}
+### Exercise: The interval between attempts {#ogni_quanto}
 
 In a greenhouse the probability that a combination taken at random is stable is one fifth, and every attempt requires three hours. Calculate the mean wait before rest and the probability that after thirty hours it has not yet been found. A second greenhouse is formed by two independent sections, each of which succeeds with probability one fifth. Compare the mean number of attempts needed if the two sections are treated as a single whole and if they are brought to rest one after the other.
 
@@ -335,7 +335,7 @@ In bits the variety that is lacking is $\log_2 30 - \log_2 5$.
 The results are at least $30 / 5 = 6$. To reduce them to two one needs $30 / 2 = 15$ remedies, to reduce them to one thirty are needed. In bits one has $\log_2 30 - \log_2 5 = \log_2 6 \approx 2.58$. Alnus can choose between increasing the number of his remedies and reducing that of the possible faults, for example with a simpler pump. The two ways have the same effect on the result.
 ```
 
-### Exercise: Too many pipes {#troppi_tubi}
+### Exercise: An excess of pipes {#troppi_tubi}
 
 A greenhouse has ten tanks, each connected to all the others, and the selectors never stop jumping. Modify the program so that every connection is present with probability two tenths. The rest must stay the same.
 

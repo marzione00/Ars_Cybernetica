@@ -73,7 +73,7 @@ Ogni durata della prova corrisponde a un punto. La linea è la previsione del ca
 
 L’articolo del 2000 permette di controllare il conto su un caso reale. Una prova di quattro giorni seguita da quattordici di servizio occupa quattro giorni su diciotto, il 22% del tempo. La quota di rilevatori immaturi misurata da Hofmeyr e Forrest fu del 23%, con un’incertezza di un punto. Sull’isola è maggiore perché le sessanta schede escludono molti candidati, e occorrono in media quasi tre candidati perché uno superi la prova.
 
-```calcolo titolo="Quanti falsi allarmi attendersi"
+```calcolo titolo="Il numero atteso di falsi allarmi"
 Due schede casuali hanno otto posizioni contigue uguali con probabilità $P_M = 5/256$. Un candidato riconosce quindi in media $\lambda = 60 \, P_M \approx 1{,}17$ schede dell’isola. Una scheda che passa in $a$ copie al giorno in media, con legge di Poisson, non si presenta affatto in $T$ giorni con probabilità $e^{-a T}$. Il candidato supera la prova se non ne incontra alcuna, cioè con probabilità
 
 $$\pi(T) = e^{-\lambda (1 - e^{-a T})}$$
@@ -85,7 +85,7 @@ Ogni giorno di prova in più riduce le schede sconosciute di un fattore $e^{-a} 
 
 Una prova più lunga sembra allora sempre conveniente, purché l’ufficio abbia posti a sufficienza. Silene la fissò in quattro giorni, e rimandò la decisione definitiva a quando avesse capito che cosa accade alle schede estranee.
 
-## Perché sostituire ciò che funziona {#ricambio}
+## Il ricambio dei rilevatori {#ricambio}
 
 Un rilevatore che ha superato la prova e non ha dato falsi allarmi non presenta alcun difetto. Alnus, che avrebbe tenuto in funzione una pompa in quelle condizioni fino a consumarla, domandò per quale ragione dovesse essere sostituito dopo due settimane.
 
@@ -118,7 +118,7 @@ I due valori mostrati si muovono in direzioni opposte. Portando la vita media da
 La quota di schede ancora sconosciute dopo uno, due, tre arrivi. All’inizio il ricambio è svantaggioso, dal secondo arrivo in poi prevale.
 ```
 
-```avanzato titolo="Perché la discesa non è più rapida"
+```avanzato titolo="La lentezza della discesa"
 Dopo il primo arrivo resta sconosciuto il 35,5% delle schede. Se a ogni ritorno la scheda trovasse un ufficio del tutto nuovo, e se tutte le schede fossero ugualmente riconoscibili, dopo il secondo ne resterebbe il quadrato, cioè il 12,6%. Se ne osserva il 23,8%.
 
 Fra un arrivo e il successivo trascorrono in media venti giorni, e un rilevatore su quattro è ancora al proprio posto, poiché $e^{-20/14} \approx 0{,}24$. Vi è poi una causa che il tempo non elimina. Una scheda estranea simile a molte schede dell’isola può essere riconosciuta soltanto da pochi rilevatori, giacché quasi tutti quelli adatti vengono scartati durante la prova. Le schede facili vengono scoperte al primo o al secondo arrivo, e fra quelle rimaste le difficili sono sempre più numerose. Al limite si trovano le lacune del capitolo 5, che nessun rilevatore ammesso riconosce.
@@ -132,7 +132,7 @@ Si supponga che ogni ufficio legga le sedici posizioni in un ordine fissato a ca
 Esaminando tutte le 65.536 stringhe, il registro dell’isola ha 258 lacune nell’ordine naturale. Le schede che sono lacune per tutti e quattro gli uffici, in quattro ordini scelti a caso, sono due. Ripetendo il calcolo su trenta registri le lacune di un ufficio sono in media 253, e quelle comuni a quattro uffici sono in tutto sedici, una ogni due registri. Nell’articolo del 2000 la diversità delle letture migliora fino a tre volte il riconoscimento delle stringhe più simili al proprio. Nello studio del 2005, su dati diversi, lo stesso accorgimento non produsse un miglioramento misurabile.
 ```
 
-## Una scheda che passa tutti i giorni {#abitudine}
+## Una scheda abituale {#abitudine}
 
 Cyperus, che teneva il conto degli arrivi, notò un’eccezione. Una scheda di provenienza ignota passava quasi ogni mattina dall’ufficio della terrazza inferiore, e non era mai stata segnalata. Apparteneva a un ventilatore arrivato con l’ultimo battello, e Alnus confermò di non averla mai iscritta nel registro.
 
@@ -156,7 +156,7 @@ Nei quattro uffici il conto ricominciava ogni mattina. Una scheda dell’isola p
 Il numero di copie che passano in un giorno. Le barre attenuate restano al di sotto della soglia e non producono allarmi.
 ```
 
-```banco nome=soglia titolo="Quante copie attendere" vista=office
+```banco nome=soglia titolo="La soglia di attivazione" vista=office
 // Un rilevatore dà l’allarme quando riconosce abbastanza copie nello stesso giorno.
 
 // Quante copie occorrono per un allarme.
@@ -187,7 +187,7 @@ Il secondo cursore mostra a quale avversario la difesa resta esposta. Una scheda
 
 Quando un rilevatore dava l’allarme, Silene andava a vedere. Se la scheda apparteneva all’isola il rilevatore finiva nella stufa, se era estranea veniva lodato. La verifica costava tempo, e aveva un effetto che si coglie immaginando di abolirla. Un rilevatore che riconosce una scheda dell’isola la segnala il 39% dei giorni, e senza verifica lo farebbe per tutte le due settimane della sua vita, all’incirca cinque volte. Con la verifica lo fa una volta sola.
 
-Nel 1970 Peter Bretscher e Melvin Cohn avevano attribuito al sistema immunitario un controllo dello stesso genere. Un linfocita che riconosce il proprio antigene riceve un primo segnale. Se ne riceve anche un secondo, di altra origine, si attiva. Se il primo rimane solo, il linfocita viene messo fuori gioco. I linfociti pericolosi sfuggiti al timo si eliminerebbero quindi da sé, alla prima occasione in cui riconoscono qualcosa che nessun altro ha trovato sospetto.
+Nel 1970 Peter Bretscher e Melvin Cohn avevano attribuito al sistema immunitario un controllo dello stesso genere. Un linfocita che riconosce il proprio antigene riceve un primo segnale. Se ne riceve anche un secondo, di altra origine, si attiva. Se il primo rimane solo, il linfocita viene reso inattivo. I linfociti pericolosi sfuggiti al timo si eliminerebbero quindi da sé, alla prima occasione in cui riconoscono qualcosa che nessun altro ha trovato sospetto.
 
 LISYS imita il meccanismo, e affida il secondo segnale a una persona. All’operatore non si chiede di rispondere ai falsi allarmi. Se entro un giorno non conferma, il rilevatore muore. Nelle misure del 2000 l’accorgimento divide per tre i falsi allarmi. Vi si nasconde un’ipotesi che i calcoli di questo capitolo condividono, cioè che chi verifica non sbagli mai e sia sempre presente.
 
@@ -245,10 +245,10 @@ Se le cose stessero così converrebbe conservare tutto ciò che ha avuto success
 Portando a una su cento la quota di schede sostituite ogni giorno, i ritorni scoperti scendono dal 91 al 75%. Con cinque su cento sono il 62%, come in un ufficio senza memoria. Nello stesso tempo i posti occupati si riducono a sette e poi a due. Nessuno ha deciso di svuotarli. Una memoria dà l’allarme alla prima copia, e basta che l’isola adotti una scheda che le somiglia perché l’allarme sia falso, la verifica lo smentisca e il rilevatore venga perduto.
 
 ```figura nome=ricordo
-Il valore della memoria al variare della rapidità con cui l’isola cambia. La linea inferiore non ne risente, perché i rilevatori comuni vengono sostituiti più in fretta delle schede.
+Il valore della memoria al variare della rapidità con cui l’isola cambia. La linea inferiore non ne risente, perché i rilevatori comuni vengono sostituiti più rapidamente delle schede.
 ```
 
-```calcolo titolo="Quanto dura un ricordo"
+```calcolo titolo="La durata di un ricordo"
 Ogni giorno entrano in servizio $c N_S$ schede nuove, e ciascuna viene riconosciuta da una data memoria con probabilità $P_M$. Poiché una sola copia è sufficiente, la memoria va perduta poco dopo il primo riconoscimento. La sua durata media è quindi
 
 $$L \approx \frac{1}{c \, N_S \, P_M}$$
@@ -268,7 +268,7 @@ Le voci nuove si aggiungono a un capo, e all’altro le vecchie vanno perdute. A
 
 La maggior parte degli archivi contiene poche decine di voci. Un batterio potrebbe conservarne migliaia con poca spesa, e il banco propone una ragione per non farlo.
 
-```banco nome=archivio titolo="Quante voci conservare" vista=curve
+```banco nome=archivio titolo="La dimensione dell’archivio" vista=curve
 // La quota di nemici fermati da un archivio di una certa lunghezza.
 
 // Le voci dell’archivio.
@@ -295,7 +295,7 @@ show "nemici riconosciuti" m;
 Tre quote al variare della lunghezza dell’archivio, con i valori iniziali del banco.
 ```
 
-Con i valori iniziali conviene conservare trentadue voci. Un archivio più lungo riconosce qualche nemico in più, e tiene occupate le proteine con descrizioni invecchiate mentre quella giusta attende. Se i nemici cambiano più in fretta il massimo si sposta verso archivi più corti. È la regola dell’ufficio di Silene, e qui nessuno l’ha enunciata. Il conto riproduce l’ordine di grandezza osservato e non dimostra che la causa sia questa, perché altri modelli vi arrivano per altre strade.
+Con i valori iniziali conviene conservare trentadue voci. Un archivio più lungo riconosce qualche nemico in più, e tiene occupate le proteine con descrizioni invecchiate mentre quella giusta attende. Se i nemici cambiano più rapidamente il massimo si sposta verso archivi più corti. È la regola dell’ufficio di Silene, e qui nessuno l’ha enunciata. Il conto riproduce l’ordine di grandezza osservato e non dimostra che la causa sia questa, perché altri modelli vi arrivano per altre strade.
 
 Il nemico intanto risponde. Fra i virus che riescono a infettare un batterio immunizzato si trovano quelli nei quali una sola lettera del tratto archiviato è cambiata. L’archivio perde una voce, il batterio ne aggiunge un’altra, e comincia la corsa della quale tratterà il capitolo 9.
 
@@ -311,7 +311,7 @@ La curva è ripida a sinistra e quasi piatta a destra. Partendo da zero falsi al
 
 La memoria sposta l’intera curva verso l’alto, e in questo consiste il suo contributo. Vi è tuttavia un’eccezione nell’angolo inferiore, dove le due curve si incrociano. Una memoria si accontenta di una copia qualunque sia la soglia imposta agli altri rilevatori, e i suoi falsi allarmi non possono essere eliminati aumentandola. Un ufficio che non sopportasse più di un falso allarme ogni due settimane farebbe meglio a rinunciare a ricordare.
 
-La parola equilibrio indica qui una situazione diversa da quella del capitolo precedente. Nessuna forza riporta l’ufficio nel punto scelto. Chi lo ha progettato ve lo ha collocato, e se l’isola comincia a cambiare più in fretta il punto si sposta senza che alcun allarme lo segnali.
+La parola equilibrio indica qui una situazione diversa da quella del capitolo precedente. Nessuna forza riporta l’ufficio nel punto scelto. Chi lo ha progettato ve lo ha collocato, e se l’isola comincia a cambiare più rapidamente il punto si sposta senza che alcun allarme lo segnali.
 
 ## LISYS alla prova {#verifica}
 
@@ -335,9 +335,9 @@ Il giudizio va accostato a ciò che i calcoli hanno mostrato. LISYS funziona con
 
 | Funzione | L’ufficio di Themis | LISYS | Vertebrato |
 | --- | --- | --- | --- |
-| Che cosa viene riconosciuto | Una scheda di sedici fori | Una connessione, 49 bit | Un frammento di molecola |
-| Dove avviene la prova | In un vassoio, fra le schede di passaggio | Nella rete, fra il traffico ordinario | Nel timo, prima dell’ingresso in circolazione |
-| Chi conferma | Silene | L’operatore, entro un giorno | Un secondo segnale di altre cellule |
+| Oggetto riconosciuto | Una scheda di sedici fori | Una connessione, 49 bit | Un frammento di molecola |
+| Sede della prova | In un vassoio, fra le schede di passaggio | Nella rete, fra il traffico ordinario | Nel timo, prima dell’ingresso in circolazione |
+| Origine della conferma | Silene | L’operatore, entro un giorno | Un secondo segnale di altre cellule |
 | Durata di un elemento comune | Due settimane | Due settimane | Variabile, da giorni ad anni |
 | Forma della memoria | Un rilevatore conservato | Un rilevatore conservato, copiato nei nodi vicini | Una popolazione di cellule e di anticorpi che si rinnova |
 
@@ -397,7 +397,7 @@ Fra due eventi senza memoria, il primo con ritmo $1/R$ e il secondo con ritmo $1
 Si ha $L = 1 / (0{,}005 \cdot 120 \cdot 5/256) \approx 85$ giorni, come nell’esempio del capitolo, perché il doppio delle schede cambia con metà del ritmo. La memoria è ancora presente con probabilità $85 / 115 \approx 0{,}74$ nel primo caso e $85 / 385 \approx 0{,}22$ nel secondo. Nel secondo caso il posto resta occupato inutilmente quasi quattro volte su cinque, e in cambio produce prima o poi un falso allarme.
 ```
 
-### Esercizio: Chi ricorda la sesta scheda {#sesta_scheda}
+### Esercizio: La memoria della sesta scheda {#sesta_scheda}
 
 L’ufficio del programma scopre le schede che ritornano poco più di una volta su due. Lo si modifichi in modo che i rilevatori che le hanno scoperte vengano conservati, fino a un massimo di dieci. Il resto deve rimanere invariato.
 
@@ -448,7 +448,7 @@ let W = serve(U, P, 300);
 show "ritorni scoperti" found(W, K);
 ```
 
-### Esercizio: Troppi allarmi {#troppi_allarmi}
+### Esercizio: Un eccesso di allarmi {#troppi_allarmi}
 
 L’ufficio del programma tiene i rilevatori in prova per un giorno, e dà circa cinque falsi allarmi al giorno. Senza toccare la durata della prova né quella del servizio, lo si modifichi in modo che l’allarme richieda quattro copie nello stesso giorno.
 

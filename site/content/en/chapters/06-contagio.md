@@ -56,7 +56,7 @@ The two rates as the share of machines struck increases. Where the lines meet, a
 
 When a machine that has been struck strikes on average fewer than one other, the line of contagion stays entirely below that of discovery. The virus disappears, whatever the number of machines from which it started. When it strikes more than one, the two lines meet at a point other than zero, and the corresponding share is maintained over time. The value one separates the two behaviours and is called the epidemic threshold. In the account of 1995 two simulations illustrate it. In the first the rate of contagion is five times that of discovery, and the spread rises to a stable level. In the second it is ten per cent lower, and only small outbreaks that die out are observed.
 
-```banco nome=bilancio titolo="The point where the two rates are equal" vista=phase
+```banco nome=bilancio titolo="The balance between the two rates" vista=phase
 // A contagion that leaves no protection: a machine that has been cleaned can be struck again.
 
 // How many machines each one strikes, when the others are untouched.
@@ -120,7 +120,7 @@ show "threshold" 1 / R;
 
 With $R = 2$, 20% of the machines are never reached. Each machine that has been struck comes into contact with the same number of others from the first day to the last, but a growing part of these has already been cleaned and rejects the card. The number of new machines struck by each one is therefore $R$ multiplied by the share that is still vulnerable. When the share falls to $1/R$ the product is one, the machines struck stop increasing and from then on they decrease. The contagion uses up what it feeds on, and the “Loop” view shows this as a negative feedback between the two quantities.
 
-```calcolo titolo="How many machines are reached"
+```calcolo titolo="The final size of the contagion"
 Dividing the second equation by the first eliminates time,
 
 $$\frac{dy}{dx} = -1 + \frac{1}{R \, x}$$
@@ -142,7 +142,7 @@ The share of machines struck in all as $R$ varies. The circles are means of simu
 
 The figure shows why the neighbourhood of the threshold is the place where it pays to act. Bringing $R$ from four to three spares four machines in a hundred. Bringing it from 1.5 to one spares fifty-eight. The same effort yields little against a fast contagion and a great deal against one that barely sustains itself.
 
-```avanzato titolo="How many machines to protect in advance"
+```avanzato titolo="Preventive protection"
 If a share $q$ of the machines is protected before the card arrives, chosen at random, each machine that has been struck finds only $1 - q$ of them vulnerable, and the contagion does not take hold when $R (1 - q) \leq 1$, that is, for
 
 $$q \geq 1 - \frac{1}{R}$$
@@ -211,7 +211,7 @@ One last uniformity remains to be given up. While counting the deliveries, Cyper
 
 Networks that have grown in this way were described in 1999 by Albert-László Barabási and Réka Albert. Shortly afterwards Romualdo Pastor-Satorras and Alessandro Vespignani examined the reports of 814 viruses collected between 1996 and 2000, and noticed that many survived for months although they were very rare. In a uniform network such persistence would require each of them to be, by coincidence, just above the threshold. In a network with a few nodes that have a great many links the coincidence becomes superfluous, because the threshold falls, and tends to zero as the network grows.
 
-```calcolo titolo="Whom one meets along a link"
+```calcolo titolo="The mean degree of the neighbours"
 A machine with $k$ links is reached in $k$ different ways. Going along a link chosen at random, one therefore arrives more easily at a machine that has many, and the mean number of other links that are found there is
 
 $$\kappa = \frac{\langle k (k - 1) \rangle}{\langle k \rangle}$$
@@ -309,8 +309,8 @@ The theory of epidemics was worked out for organisms and transferred to computer
 
 | Function | Computer network | Tissue | Population |
 | --- | --- | --- | --- |
-| What is struck | A machine | A cell | An individual |
-| How the contagion ends | Repair, with or without later protection | Death of the cell | Recovery with immunity, or death |
+| Unit struck | A machine | A cell | An individual |
+| Way out of the contagion | Repair, with or without later protection | Death of the cell | Recovery with immunity, or death |
 | Signal to the neighbours | Warning and check of the linked machines | Interferon released by the cells that are struck | Warning of the people one has met |
 | Shape of the links | Set by whoever installs, can be changed in an instant | Contact between neighbouring cells and circulation of the blood | Habits, journeys |
 | Speed of the defence | Limited by the time of analysis | Hours for interferon, days for antibodies | Weeks or months |
@@ -335,7 +335,7 @@ A possible explanation has the form of this chapter. Every molecule of oxygen so
 
 Ilex approved the alarm and asked who was to give it. Silene answered that for the time being nobody was able to. When Cyperus found a card in a machine, he did not know where it had come from or where its copies had been taken. The apprentices knew it on the same day, and forgot it on the next.
 
-It was decided that every delivery would be written on a sheet hung on the machine, with the machine it came from and the one it was going to. The sheet was of no use as long as all went well. When a card was discovered, whoever removed it read the sheet, went to the machines indicated and, if a copy was found there, read their sheets too. Nobody possessed the map of the mycelium, and the map was put together again in stretches, along the road that the card had taken.
+It was decided that every delivery would be written on a sheet hung on the machine, with the machine it came from and the one it was going to. The sheet was of no use as long as conditions remained ordinary. When a card was discovered, whoever removed it read the sheet, went to the machines indicated and, if a copy was found there, read their sheets too. Nobody possessed the map of the mycelium, and the map was put together again in stretches, along the road that the card had taken.
 
 In the following three months five more cards escaped. The luckiest of them reached eleven machines. Silene concluded that the office could afford imperfect detectors, provided that each discovery was put to use before the news grew old.
 
@@ -371,7 +371,7 @@ Here $\beta = 3$ and $\delta = 0.5$. All that matters is which of the two events
 A new contagion precedes the first discovery with probability $3 / 3.5 = 6/7$, whatever the number of machines already struck. The incident stays limited to one machine if the discovery takes place at once, with probability $1/7$. The mean number of machines struck is $1 + \beta / \delta = 7$. Without a signal $R$ would be 6, and the contagion would almost always take hold.
 ```
 
-### Exercise: Once cleaned, no return {#non_torna}
+### Exercise: Immunity after recovery {#non_torna}
 
 The program describes machines that become vulnerable again once they have been cleaned. Change it so that they stay protected, as on Themis. The rest must remain as it is.
 

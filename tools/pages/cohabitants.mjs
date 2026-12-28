@@ -63,7 +63,7 @@ export const cohabitantsPage = () =>
     text: of =>
       sections([
         [
-          both('Come si gioca', 'How to play'),
+          both('Regole del gioco', 'Rules of the game'),
           [
             both(
               'La partita guidata, che si trova nel pannello «Partita», spiega le regole mentre si gioca. Ogni specie può essere governata da una persona o dal calcolo, e le persone si alternano allo stesso schermo. Un giocatore egoista sceglie ciò che gli dà più colonie alla fine del turno. Uno prudente considera anche quanto la temperatura si allontana dai venti gradi.',
@@ -95,7 +95,7 @@ export const cohabitantsPage = () =>
           agesTable(),
         ],
         [
-          both('Che cosa cambia in uno scenario', 'What changes in a scenario'),
+          both('Caratteri di uno scenario', 'Features of a scenario'),
           [
             both(
               'Le regole sono quelle della partita libera, con alcune aggiunte. Un territorio ospita quattro colonie. Ogni specie ha un talento, e in certi turni acquisisce una mutazione fra tre. Il segno di ogni turno è annunciato, e il territorio che sarà colpito dalla lava, dalla marea o dall’asteroide si illumina di viola.',

@@ -11,7 +11,7 @@ const share = (strength, n) => STABLE[strength].find(([units]) => units === n)[1
 
 export function figure() {
   const scene = new Sheet(
-    it`La quota di apparecchi stabili diminuisce al crescere del numero delle unità, da quasi tutti con due a quasi nessuno con dieci, e tanto più in fretta quanto più forti sono i collegamenti`,
+    it`La quota di apparecchi stabili diminuisce al crescere del numero delle unità, da quasi tutti con due a quasi nessuno con dieci, e tanto più rapidamente quanto più forti sono i collegamenti`,
   );
   const at = plot(
     scene,

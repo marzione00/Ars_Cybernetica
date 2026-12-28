@@ -10,11 +10,11 @@ const book = (author, title, rest) => `      <li>${author}, <cite>${title}</cite
 export function creditsPage() {
   const where = place('crediti.html', 'credits.html');
   const parts = [
-    ['ambito', both('Che cosa copre', 'What it covers')],
+    ['ambito', both('Ambito della licenza', 'Scope of the licence')],
     ['usi', both('Usi permessi', 'Permitted uses')],
     ['citare', both('Come citare', 'How to cite')],
     ['libri', both('Libri e articoli', 'Books and articles')],
-    ['calcolo', both('Che cosa calcola', 'What it calculates')],
+    ['calcolo', both('Oggetto dei calcoli', 'Object of the calculations')],
     ['dati', both('Dati', 'Data')],
     ['ripresi', both('Materiali ripresi', 'Material reused')],
     ['garanzie', both('Garanzie e versione', 'Warranty and version')],

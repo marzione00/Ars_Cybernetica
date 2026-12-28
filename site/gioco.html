@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-JWubLagwW/DZIod5ppN/Ho361l/ovBtyOY7zjgNUM7E='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-0WdKrhll0L+UPHpwymD62SdPsuuWPviUarFIsDceeRY='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="author" content="Marzio De Corato">
@@ -50,7 +50,7 @@
   "./assets/game/guide.mjs": "sha384-4JtUJvmXuiQvbcxBdTPiMLig0xzqB3ITSQpZ/VLYG52dXBywXHPvXofVQFnsaaPV",
   "./assets/game/hand.mjs": "sha384-IImeLTZAb7X71vaH9bQnmXciie8f0ARR7Yof8cgAshpr4c7tWfeUJW5cdmvUiJAO",
   "./assets/game/herald.mjs": "sha384-gvz45AgaNr8L4Q8Wtr6LW/Lp6ZJmpoDP4Er36M9W8zp509dimoHX4FYJbbkBFFNa",
-  "./assets/game/history.mjs": "sha384-cIppoPIJnlpXqd/Zn4w9AJdZGeTLnu38AjR+3mLWLz51qb4lgm4vpYyr2hMcH3Kl",
+  "./assets/game/history.mjs": "sha384-7aHZN7tIInRr3uhbpkmjyw3g2mA3m6t8tt+fb39+iJYD1IDaUTk2GzJkHCOn0Bsn",
   "./assets/game/icons.mjs": "sha384-w1XUzNsxqTkqp3vtNjidhavn7nVHU2d2bXDcVqd5gh4Fu0wvHtMWqnUhxjY9VSMt",
   "./assets/game/land.mjs": "sha384-b8AZD5/23JVg+7Qmltz+p9zxZ74NdNqylbpm9R3gyoMis80nJWJqqAvDTNL4W0Kb",
   "./assets/game/laws.mjs": "sha384-d23BEseV6C1EYFLKUtNndBQWepq9dNoWpHIpfXsg442mrRuUf7RCh+2Uzs63Oyi2",
@@ -74,7 +74,7 @@
   "./assets/game/setup.mjs": "sha384-A5JgUfFEc3v9etCbHv+t0yg7FSkt2YcaJ4zrbs3QUytmO/rZh1C8EKteRzk8aEmQ",
   "./assets/game/sheets.mjs": "sha384-CkCXKNzLhgRvtFyaJoc0MwJCcNkXpjSbE03jW/RHUkhduXpbAjd5C/CFPIjwMagk",
   "./assets/game/story.mjs": "sha384-4nLFymnrFL6oUa9BQ1jjcwAd67Qn7N3qpRA7m3EMH3DX5xpfhwjCCelKM5PF2MHM",
-  "./assets/game/tale.mjs": "sha384-RR5QDADJG+UmMQ2PlO02gW5LjpW/1Ayf3lqFG6FDKD/kAYW6gRJnOkOyHepyh95Q",
+  "./assets/game/tale.mjs": "sha384-exCjjb1X+1Z3CSzmM97RrzunXl2hSx89f0QKMdMd7z6KSsZYcLrraZ9hNMePMujs",
   "./assets/game/track.mjs": "sha384-/b9HVcuw55VeOK2bHdLvvzqHJv8Hx3l26/mg0pr8U+pzSyRxghPu3Q8bROFUFVim",
   "./assets/game/trials.mjs": "sha384-gSRiIwBaK6jVLZB47LtCvneH+6pzEE5d/dEclo21I0toYa855d9hHCGUlkGYWMdP",
   "./assets/game/words.mjs": "sha384-rYA6sOtQJTdYzSvuoJPajLOuXaoASctBge1e7kpb+wR0VZO9tUc8g33f2dc7VB7M",
@@ -151,7 +151,7 @@
             <li class="room"><a href="./museo-dei-periodi.html">Museo dei periodi</a></li>
             <li class="room"><a href="./duello.html">Il duello</a></li>
             <li><a href="./lampade.html">Le lampade di Kauffman</a></li>
-            <li><a href="./pianeta.html">Costruisci un pianeta</a></li>
+            <li><a href="./pianeta.html">Laboratorio planetario</a></li>
             <li><a href="./gioco.html" aria-current="page">Coabitanti</a></li>
           </ul>
         </div>
@@ -171,7 +171,7 @@
     </section>
     <div class="page play">
       <p class="lead">Sei specie abitano i trentasei territori di un’isola, e ciascuna si nutre di ciò che un’altra abbandona. Vince chi in dodici turni raccoglie più punti, purché alla fine l’isola sia ancora abitabile. Se gela o si scalda troppo perdono tutti. Dieci scenari portano le stesse specie attraverso la storia della Terra.</p>
-      <h2>Come si gioca</h2>
+      <h2>Regole del gioco</h2>
     <p>La partita guidata, che si trova nel pannello «Partita», spiega le regole mentre si gioca. Ogni specie può essere governata da una persona o dal calcolo, e le persone si alternano allo stesso schermo. Un giocatore egoista sceglie ciò che gli dà più colonie alla fine del turno. Uno prudente considera anche quanto la temperatura si allontana dai venti gradi.</p>
     <p>Il turno ha tre tempi. Prima ogni specie prenota due azioni, una alla volta e cominciando da chi ha meno punti, e i posti sono contati. Poi le azioni si compiono nell’ordine della pista, da «Moderarsi» a «Diffondersi». Infine l’isola respira. Ogni specie trasforma ciò che trova nell’aria, le colonie che vivono bene ne generano un’altra nello stesso territorio, e di quelle che vivono male una scompare. Ogni colonia viva vale allora un punto.</p>
     <p>Una colonia vive bene dove il cibo abbonda, la temperatura è vicina a quella che preferisce e il terreno è il suo. Le giova la vicinanza di una specie con la quale scambia qualcosa. Due specie che si fondono godono ovunque di questo vantaggio, e ciascuna considera proprio anche il terreno dell’altra. In un territorio c’è posto per sei colonie. Dove cinque o più appartengono alla stessa specie può arrivare un virus, e a ogni turno la popolazione più fitta dell’isola è dimezzata.</p>
@@ -186,7 +186,7 @@
         <thead><tr><th scope="col">Età</th><th scope="col">quando</th><th scope="col">si governa</th><th scope="col">sigilli</th></tr></thead>
         <tbody><tr><th scope="row">Il Sole debole</th><td>Quattro miliardi di anni fa</td><td>Fermenta</td><td>isola viva, tepore, popolo numeroso</td></tr><tr><th scope="row">La Grande Ossidazione</th><td>Due miliardi e quattrocento milioni di anni fa</td><td>Viridia</td><td>isola viva, aria nuova, prima fra tutte</td></tr><tr><th scope="row">La vita in comune</th><td>Fra due e un miliardo di anni fa</td><td>Anhela</td><td>isola viva, due in una, prima fra tutte</td></tr><tr><th scope="row">La Terra ghiacciata</th><td>Settecento milioni di anni fa</td><td>Messoria</td><td>isola viva, senza ghiaccio, prima fra tutte</td></tr><tr><th scope="row">Le prime foreste</th><td>Trecentottanta milioni di anni fa</td><td>Textoria</td><td>isola viva, clima mite, prima fra tutte</td></tr><tr><th scope="row">La grande moria</th><td>Duecentocinquantadue milioni di anni fa</td><td>Anhela</td><td>isola viva, nessuno escluso, popolo numeroso</td></tr><tr><th scope="row">La notte dell’asteroide</th><td>Sessantasei milioni di anni fa</td><td>Viridia</td><td>isola viva, nessuno escluso, prima fra tutte</td></tr><tr><th scope="row">La corsa della Regina Rossa</th><td>In ogni tempo</td><td>Fermenta</td><td>isola viva, popolo numeroso, prima fra tutte</td></tr><tr><th scope="row">L’età del fuoco</th><td>Oggi</td><td>Textoria</td><td>isola viva, aria leggera, nessuno escluso</td></tr><tr><th scope="row">La sera del Sole</th><td>Fra un miliardo di anni</td><td>Nubilia</td><td>isola viva, frescura, prima fra tutte</td></tr></tbody>
       </table></div>
-      <h2>Che cosa cambia in uno scenario</h2>
+      <h2>Caratteri di uno scenario</h2>
     <p>Le regole sono quelle della partita libera, con alcune aggiunte. Un territorio ospita quattro colonie. Ogni specie ha un talento, e in certi turni acquisisce una mutazione fra tre. Il segno di ogni turno è annunciato, e il territorio che sarà colpito dalla lava, dalla marea o dall’asteroide si illumina di viola.</p>
     <p>Sulle carte delle azioni si legge quante colonie e quale temperatura ne seguirebbero, se gli altri stessero fermi. I territori offerti sono verdi dove una nuova colonia fiorirebbe, gialli dove resisterebbe, rossi dove soffrirebbe.</p>
     <p>Le leggi delle dieci isole sono state cercate con migliaia di partite simulate. Chi riposa sempre non ottiene mai i tre sigilli. Chi bada soltanto al turno presente li ottiene qualche volta, e chi guarda lontano molto più spesso. A distinguerli è quasi sempre la rinuncia a una crescita immediata.</p>

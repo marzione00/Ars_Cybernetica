@@ -15,7 +15,7 @@ const [LEFT, STEP, FROM, ROW] = [190, 48, -2, 34];
 
 export function figure() {
   const scene = new Sheet(
-    it`Sei anelli del clima su una scala dei tempi che va da giorni a milioni di anni: il vapore, la neve e il ghiaccio aggravano le variazioni e agiscono in fretta; il mare profondo, il calcare e le rocce le riducono, e l’ultimo impiega centinaia di migliaia di anni`,
+    it`Sei anelli del clima su una scala dei tempi che va da giorni a milioni di anni: il vapore, la neve e il ghiaccio aggravano le variazioni e agiscono rapidamente; il mare profondo, il calcare e le rocce le riducono, e l’ultimo impiega centinaia di migliaia di anni`,
   );
   const x = power => LEFT + (power - FROM) * STEP;
   const rows = LOOPS.map(([name, from, to, corrects], i) => [

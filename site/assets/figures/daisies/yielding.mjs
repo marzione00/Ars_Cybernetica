@@ -10,7 +10,7 @@ const HUES = ['blue', 'amber', 'red'];
 
 export function figure() {
   const scene = new Sheet(
-    it`La temperatura del pianeta mentre la stella si scalda, con margherite che non cambiano, che si adattano lentamente e che si adattano in fretta: nei primi due casi rimane vicina ai venti gradi, nel terzo sale fino a novanta`,
+    it`La temperatura del pianeta mentre la stella si scalda, con margherite che non cambiano, che si adattano lentamente e che si adattano rapidamente: nei primi due casi rimane vicina ai venti gradi, nel terzo sale fino a novanta`,
   );
   const at = plot(
     scene,
@@ -33,7 +33,7 @@ export function figure() {
   const steps = [
     it`Le margherite di Watson e Lovelock preferiscono sempre la medesima temperatura. Finché possono la mantengono, e scompaiono quando la stella è troppo forte.`,
     it`Se la preferenza si sposta lentamente verso la temperatura presente, la regolazione conserva quasi tutta la sua forza, e i fiori sopravvivono più a lungo.`,
-    it`Se si sposta in fretta i fiori non hanno più motivo di opporsi. Prevalgono quelli scuri, e il pianeta diventa più caldo di quanto sarebbe senza vita. I fiori vi stanno benissimo.`,
+    it`Se si sposta rapidamente i fiori non hanno più motivo di opporsi. Prevalgono quelli scuri, e il pianeta diventa più caldo di quanto sarebbe senza vita. I fiori vi prosperano.`,
   ];
   const show = (k, t) =>
     lines.forEach((line, i) => line.fade(i === k ? 1 : i < k ? 0.45 : 0).reveal(i === k ? t : 1));

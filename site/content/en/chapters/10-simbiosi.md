@@ -18,7 +18,7 @@ The idea had had some precursors. The Russian Konstantin Merezhkovsky had propos
 
 For the part that has just ended the consequence is awkward. For five chapters self and nonself have been two separate sets, to be told apart with the greatest care. According to Margulis a part of the self is a stranger that never went away.
 
-## What had to be found {#prove}
+## The evidence required {#prove}
 
 A bacterium that is swallowed enters wrapped in a piece of the membrane of whoever swallows it. Its descendant should therefore have two walls, and mitochondria and chloroplasts have them. A bacterium possesses genes. In those same years both organs were found to contain some, separate from those of the nucleus and arranged in a ring as in bacteria. A cell that loses them cannot make new ones, because every mitochondrion is born from the division of another.
 
@@ -73,7 +73,7 @@ With the initial values the cure kills 96% of the amoebae. If it is brought forw
 The same cure at two moments. The curve is that of the bench.
 ```
 
-## When it pays to be mild {#mitezza}
+## The advantage of mildness {#mitezza}
 
 A lodger can behave in many ways, and the doctor wished to know what this depended on. The harmful cards of chapter 6 blocked the machines without any regard. It does not pay the algae of the pond to kill whoever carries them. The difference lies in the road that they travel to reach a new house.
 
@@ -201,7 +201,7 @@ The ring, alone and with the parasite. The values are those of the bench.
 
 What becomes of a message freed from every duty had been seen in a test tube. In 1967 Sol Spiegelman and two collaborators supplied the RNA of a virus with a ready-made copier, and seventy-four times transferred a drop of it to a new tube. The RNA was copied faster and faster, and grew shorter. In the end it had lost 83% of its length. The recipe of the copier, which others were providing, was among the superfluous parts.
 
-## A sheet of neighbours {#spirali}
+## Hypercycles in space {#spirali}
 
 The reasoning of Maynard Smith supposes that every message meets everybody, as in a shaken test tube. In 1991 Maarten Boerlijst and Pauline Hogeweg repeated the calculation on a sheet, where every molecule helps only those beside it.
 
@@ -225,17 +225,17 @@ A hypercycle of free molecules has not yet been obtained in a laboratory. Someth
 
 The circle appears among rivals too. On the shaded walls of the coral reefs of Jamaica sponges, bryozoans and encrusting algae contend for every inch, and grow over one another. In 1979 Leo Buss and Jeremy Jackson found that there was no winner. One species covered a second, the second a third, and the third the first. Whoever eliminates an enemy then sets free the enemy of that enemy, and nobody succeeds in remaining alone. The closed chain preserves its parts both when they help one another and when they fight.
 
-## The enemy in the house {#nemico}
+## The conflict between host and tenant {#nemico}
 
 If a part of the body descends from bacteria, why do the defences not attack it? The simplest answer is that they do not see it. Mitochondria stay indoors, and the sentinels of the blood do not enter healthy cells. But the origin has not been cancelled.
 
 ```figura nome=dentro
-What happens when mitochondria leave the cell that housed them.
+The consequences when the mitochondria leave the cell that housed them.
 ```
 
 In 2010 Qin Zhang, Carl Hauser and their colleagues were looking for the reason of a fact known to surgeons. Whoever suffers a serious wound may fall ill as if from a widespread infection, without any bacteria being found in the blood. They discovered that the broken cells pour fragments of mitochondria into it, and that the sentinels recognise these with the same instruments that they use for bacteria. The article calls them *enemies within*. The negative selection of chapter 5 had taught the defences to tolerate what they meet continually. What they never meet remains foreign, even if it has been in the house since before there were animals.
 
-Then there are the lodgers that have never become part of us. It was long repeated that the bacteria of the body are ten times more numerous than human cells. Ron Sender, Shai Fuchs and Ron Milo did the count again in 2016, and found about thirty-eight trillion bacteria against thirty trillion human cells. The two numbers are of the same order. The immune system spends a large part of its time deciding which ones to leave in peace.
+Then there are the lodgers that have never become part of us. It was long repeated that the bacteria of the body are ten times more numerous than human cells. Ron Sender, Shai Fuchs and Ron Milo did the count again in 2016, and found about thirty-eight trillion bacteria against thirty trillion human cells. The two numbers are of the same order. The immune system spends a large part of its time deciding which ones to tolerate.
 
 At the end of chapter 7 it was said that the health office draws from habit a definition of the self. More can be said now. The self is a history of living together, and has a border that moves. Computing knows a similar situation, although nobody has selected it. A program of today is formed in large part of components written by strangers, which entered it because they saved work. Whoever wished to remove them could no longer make it run. And a defence that examines them from outside may take one of them for a threat, as happened in the events of chapter 8.
 
@@ -245,7 +245,7 @@ At the beginning of the nineteen-seventies Margulis was studying bacteria and th
 
 They had met once in 1968, at a conference on the origin of life, without saying anything of importance to each other. They began to write to each other in the summer of 1970, and went on until 2007. Almost three hundred letters remain. Lovelock had an idea and the instruments of a chemist, and knew little of the organisms able to put it into effect. Margulis brought him the bacteria, which for about half of the history of life were its only representatives and which even today carry out almost all the chemical work of the planet. When in 1972 Lovelock used the name of Gaia in an article for the first time he proposed that she should sign it with him, and Margulis declined. The two essays that made the hypothesis known, in 1974, bear both names instead, and the letters show that it was chiefly she who wrote them.
 
-They did not always agree. Lovelock liked to say that the Earth is alive. Margulis found the sentence misleading, and corrected it in public. No organism, she observed, eats its own waste. For her Gaia was an ecosystem, the largest of all, formed of innumerable others that exchange what they throw away. Nor did she care for mathematical models, and the daisies of chapter 12 left her cold. To her son Dorion, with whom she wrote many books, and to her students she used to repeat a remark made by one of them, according to which Gaia is merely symbiosis seen from space.
+They disagreed more than once. Lovelock liked to say that the Earth is alive. Margulis found the sentence misleading, and corrected it in public. No organism, she observed, eats its own waste. For her Gaia was an ecosystem, the largest of all, formed of innumerable others that exchange their waste. Nor did she care for mathematical models, and she received the daisies of chapter 12 coolly. To her son Dorion, with whom she wrote many books, and to her students she used to repeat a remark made by one of them, according to which Gaia is merely symbiosis seen from space.
 
 ## The refuse of others {#scarti}
 
@@ -289,16 +289,16 @@ show "plants at the end" p;
 With a few consumers the jar settles, and in four months every atom of carbon passes more than five times through a plant. If all of them are removed it passes only once, and at the end nothing is left alive.
 
 ```figura nome=scarti
-How many times the carbon of the jar has been used, with the consumers and without.
+The number of times that the carbon of the jar has been used, with the consumers and without.
 ```
 
 The argument holds for the Earth. Volcanoes pour into the air about a tenth of a billion tonnes of carbon a year, and life takes about a hundred billion from it. Every atom that enters is therefore used about a thousand times before it leaves. A biosphere in which everyone did nothing but take would be a thousand times poorer than the one we know. What keeps it standing is the existence of many different trades, each of which feeds on the refuse of another.
 
 None of these trades works for the whole. The microbe that decomposes a leaf is hungry. The loop closes because abundant refuse is an opportunity, and sooner or later somebody profits from it. This is an important result for the question of Gaia, and it is as well not to ask too much of it. Recycling keeps matter in motion, and does not decide at what temperature nor with what air. The same rules would hold a warm jar or a cold one. The following chapters will look for a loop that chooses.
 
-The ring of trades recalls the hypercycle, and differs from it in one point. In a hypercycle whoever takes without giving breaks the circle. Here nobody can avoid giving, since to live means to produce refuse, and a profiteer is already the supplier of somebody else. The circle has not had to defend itself, and this perhaps explains why it is so ancient.
+The ring of trades recalls the hypercycle, and differs from it in one point. In a hypercycle whoever receives without returning anything breaks the circle. Here nobody can avoid giving, since to live means to produce refuse, and a profiteer is already the supplier of somebody else. The circle has not had to defend itself, and this perhaps explains why it is so ancient.
 
-## Five trades in a few millimetres {#tappeto}
+## Five metabolisms in a few millimetres {#tappeto}
 
 The jar exists in nature, and is among the most ancient things known. Where the water is too salty or too hot for the animals that would eat them, microbes cover the bottom with a mat a few millimetres thick. Whoever cuts it with a blade sees stripes of different colours, and every stripe is a trade.
 
@@ -312,7 +312,7 @@ The mat receives light and little else, and closes on its own almost all the cyc
 
 Whoever looked on the Earth for an organism composed of many species would do well to begin here. He would find an objection. Every microbe of the mat leaves descendants on its own account, and the whole mat leaves none. The order is there, and the selection that produced it has acted on the parts.
 
-## What remains {#eredita}
+## The balance of a hypothesis {#eredita}
 
 Few scientists have been right on so important a point, and wrong so obstinately on others. Margulis thought that the fusion of different organisms was the main source of new species, and that mutations counted for little. Evolutionary biologists, whom she treated harshly, did not accept this. Outside the world of microbes the documented cases are rare. In her last years she cast doubt on the fact that the HIV virus causes AIDS, against evidence that was by then overwhelming. This is an error, and a dangerous one.
 
@@ -330,7 +330,7 @@ Some of her critics, among them George Williams, reproached her with seeing coll
 
 ## From the island to the Earth {#terra}
 
-The first revolution of the air was brought about by the future lodgers of the plants. The blue-green algae split water to obtain hydrogen from it, and threw the oxygen away. To those who lived at the time it was a poison. To the bacteria that learned to breathe it, on the other hand, it offered a far richer source of energy, and it was these that became mitochondria. The cell with a nucleus unites in itself the producer of the refuse and the one that profited from it.
+The first revolution of the air was brought about by the future lodgers of the plants. The blue-green algae split water to obtain hydrogen from it, and discarded the oxygen. To those who lived at the time it was a poison. To the bacteria that learned to breathe it, on the other hand, it offered a far richer source of energy, and it was these that became mitochondria. The cell with a nucleus unites in itself the producer of the refuse and the one that profited from it.
 
 ```figura nome=isola_10
 The tenth loop of the island, the pond, and what answers to it on the Earth.

@@ -44,7 +44,7 @@ const lampsPage = () =>
       'Lungo i sentieri di Themis ogni apprendista cura una lampada, e ne osserva alcune altre. A ogni rintocco tutti decidono insieme se accendere o spegnere la propria, secondo una regola inventata la prima sera. Si tocchi una lampada per cambiarne lo stato, come farebbe un apprendista distratto, e si guardi fin dove arriva l’errore.',
       'Along the paths of Themis every apprentice looks after a lamp, and watches a few others. At every stroke of the bell all of them decide together whether to light or to put out their own, following a rule invented on the first evening. Touch a lamp to change its state, as a distracted apprentice would, and watch how far the error goes.',
     ),
-    text: of => `    <h2>${both('Che cosa si può cercare', 'What one can look for')}</h2>
+    text: of => `    <h2>${both('Spunti di ricerca', 'Suggestions for inquiry')}</h2>
     <p>${both(
       `Con due lampade osservate da ciascuna quasi tutto si ferma, e il resto ripete una breve figura. Il registro mostra a sinistra la regione immobile, e a destra le poche colonne che continuano a cambiare. Si porti il cursore a tre, poi a quattro. La figura si allunga fino a perdersi, e un solo errore raggiunge mezza isola. Il ${of('ordine')} spiega perché la soglia si trovi proprio a due, e come si sposti quando gli apprendisti preferiscono una delle due risposte.`,
       `When each watches two lamps almost everything comes to rest, and the remainder repeats a short pattern. The logbook shows the still region on the left, and on the right the few columns that go on changing. Move the slider to three, then to four. The pattern grows longer until it is lost, and a single error reaches half the island. ${of('ordine', true)} explains why the threshold lies exactly at two, and how it shifts when the apprentices prefer one of the two answers.`,
@@ -76,7 +76,7 @@ const planetPage = () =>
       'Un pianeta grande come la Terra gira intorno a una stella che in sei miliardi di anni accresce la propria luce di più della metà. Si scelga che cosa vi si trova, e si guardi per quanto tempo rimane abitabile.',
       'A planet as large as the Earth goes round a star whose light, in six billion years, increases by more than a half. Choose what is found on it, and watch for how long it remains habitable.',
     ),
-    text: of => `    <h2>${both('Che cosa si può cercare', 'What one can look for')}</h2>
+    text: of => `    <h2>${both('Spunti di ricerca', 'Suggestions for inquiry')}</h2>
     <p>${both(
       `Con i soli vulcani e le sole rocce il pianeta resta abitabile per l’intera storia, sebbene nessuno vi abiti. È l’anello del ${of('cicli')}. Chi volesse attribuire alla vita la buona temperatura della Terra deve prima fare i conti con questo risultato.`,
       `With volcanoes and rocks alone the planet remains habitable for the whole story, although nobody inhabits it. This is the loop of ${of('cicli')}. Whoever wished to credit life with the good temperature of the Earth must first reckon with this result.`,
@@ -89,7 +89,7 @@ const planetPage = () =>
       `Le margherite del ${of('daisyworld')} attenuano le variazioni finché la temperatura resta vicina a quella che preferiscono, e muoiono quando servirebbero di più. Gli accidenti raddoppiano o dimezzano più volte il gas dell’aria a intervalli regolari, e ripetendo la storia con altri accidenti si ritrova la domanda del ${of('gaia')}, quanto debba alla fortuna un pianeta che è durato.`,
       `The daisies of ${of('daisyworld')} soften the variations as long as the temperature remains close to the one that they prefer, and die when they would be needed most. The accidents double or halve the gas of the air several times at regular intervals, and by repeating the story with other accidents one finds again the question of ${of('gaia')}, how much a planet that has lasted owes to luck.`,
     )}</p>
-    <h2>${both('Che cosa manca', 'What is missing')}</h2>
+    <h2>${both('Limiti del modello', 'Limits of the model')}</h2>
     <p>${both(
       'Il modello unisce le equazioni dei capitoli da 11 a 14, e ne conserva le semplificazioni. Il pianeta ha una sola temperatura. Mancano l’ossigeno, il metano, la deriva dei continenti e la perdita dell’acqua verso lo spazio, che metterebbe fine alla storia prima di quanto risulti qui. L’effetto dei microbi sulle rocce è fissato a quattro volte, un valore plausibile e incerto. I tempi servono dunque a confrontare un pianeta con un altro, e non sono previsioni.',
       'The model joins the equations of chapters 11 to 14, and keeps their simplifications. The planet has a single temperature. Oxygen, methane, the drift of the continents and the loss of water to space are missing, and the last would put an end to the story earlier than appears here. The effect of the microbes on the rocks is fixed at four times, a value that is plausible and uncertain. The times therefore serve to compare one planet with another, and are not predictions.',

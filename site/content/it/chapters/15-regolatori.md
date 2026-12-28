@@ -22,7 +22,7 @@ Ilex osservò che ciascuno aveva ragione su una parte dell’isola. Domandò com
 
 ## Tre linee identiche {#tracciati}
 
-La prima risposta è scoraggiante. Finché le cose vanno bene non si può sapere.
+La prima risposta è scoraggiante. Finché le condizioni restano ordinarie la distinzione è impossibile.
 
 ```figura nome=tracciati
 Lo scarto di tre regolatori sottoposti allo stesso disturbo: una valvola con un fermo, un corpo che si stanca, una reazione chimica.
@@ -45,7 +45,7 @@ state z = 0;
 x' = d - max(-1.5, min(1.5, x));
 // Il corpo risponde secondo le proprie forze.
 y' = d - w * y;
-// Le forze si ricostituiscono lentamente, e uno scarto grande le consuma in fretta.
+// Le forze si ricostituiscono lentamente, e uno scarto grande le consuma rapidamente.
 w' = 0.05 * (1 - w) - 0.004 * min(abs(y), 5) ^ 4 * w;
 // La reazione cresce con lo scarto sempre più rapidamente, e non può scendere sotto zero.
 z' = d - (exp(z) - 1);
@@ -61,7 +61,7 @@ Con il disturbo ordinario i tre scarti alla fine valgono 0,30, 0,30 e 0,26. Un o
 
 I limiti raccontano l’origine. Il fermo della valvola si trova dove un costruttore ha ritenuto che nessuna tempesta sarebbe arrivata. Le riserve di un corpo bastano per le difficoltà che i suoi antenati hanno superato più spesso. I limiti della reazione stanno dove li mettono le leggi della chimica, che non sono state scritte per proteggere qualcuno. Per conoscere un regolatore occorre dunque interrogare i suoi fallimenti, oppure la sua storia.
 
-## Quanto costa un regolatore {#fatica}
+## Il costo di un regolatore {#fatica}
 
 La storia si può misurare in tentativi. Il capitolo 2 aveva considerato apparati come quello di Ashby, formati da unità collegate fra loro con intensità prese a caso, e aveva trovato che la maggior parte è instabile. Si supponga di averne bisogno di uno stabile. Un progettista che conosce la teoria lo costruisce al primo tentativo. Chi non la conosce ha altre tre possibilità.
 
@@ -69,7 +69,7 @@ La storia si può misurare in tentativi. Il capitolo 2 aveva considerato apparat
 I tentativi necessari per ottenere un apparato stabile, secondo il numero delle unità. L’asse verticale procede per potenze di dieci.
 ```
 
-La prima è provare a caso, e il costo cresce sempre più in fretta. La seconda è provare a caso *a partire da ciò che ha funzionato meglio*. Fino a otto unità il vantaggio non esiste, e le copie costano perfino di più. Con undici unità il rapporto è di diciannove a uno a favore delle copie, e con dodici supera ottanta. È la differenza fra la selezione e la fortuna, e per vederla occorre che il problema sia abbastanza difficile. La terza possibilità non richiede alcuna ricerca. Se ogni unità è collegata a poche altre la stabilità è il caso ordinario, e basta non sforzarsi di evitarla.
+La prima è provare a caso, e il costo cresce sempre più rapidamente. La seconda è provare a caso *a partire da ciò che ha funzionato meglio*. Fino a otto unità il vantaggio non esiste, e le copie costano perfino di più. Con undici unità il rapporto è di diciannove a uno a favore delle copie, e con dodici supera ottanta. È la differenza fra la selezione e la fortuna, e per vederla occorre che il problema sia abbastanza difficile. La terza possibilità non richiede alcuna ricerca. Se ogni unità è collegata a poche altre la stabilità è il caso ordinario, e basta non sforzarsi di evitarla.
 
 Sono le tre origini di cui si discuteva sull’isola. Il progetto spende conoscenza. La selezione spende tentativi, e ne spende pochi perché conserva il risultato di quelli precedenti. L’ordine spontaneo non spende nulla, e non si può nemmeno chiedergli qualcosa di preciso.
 
@@ -108,9 +108,9 @@ show "rilevatori adatti, in percento" 100 * x;
 
 Nel programma si può portare a zero ciascuno dei tre cursori. Senza varietà non comparirebbe mai un rilevatore adatto. Senza effetto dell’incontro la quota resta piccolissima. Senza copie la quota sale fino al cinque per cento circa e si ferma, sebbene i rilevatori adatti vivano cinque volte più degli altri.
 
-L’ultimo caso merita attenzione, perché è quello del capitolo 11. Chi dura di più diventa più frequente, e quando scompare porta con sé ciò che lo rendeva durevole. Il successivo ricomincia da capo. La durata seleziona, e non accumula.
+L’ultimo caso merita attenzione, perché è quello del capitolo 11. Chi dura di più diventa più frequente, e quando scompare porta con sé ciò che lo rendeva durevole. Il successivo ricomincia dall’inizio. La durata seleziona, e non accumula.
 
-```calcolo titolo="Il soffitto di chi non lascia copie"
+```calcolo titolo="Il limite di una ricerca senza copie"
 Nella figura un rilevatore con $k$ posizioni corrette vive in media un tempo proporzionale a $2^{k/2}$. Quando i posti liberi vanno a rilevatori presi a caso, la quota di quelli con $k$ posizioni corrette è proporzionale alla frequenza con cui arrivano per la durata della loro vita,
 
 $$p_k \propto \binom{16}{k} \left( \sqrt{2} \right)^k$$
@@ -134,7 +134,7 @@ Che cosa accadrebbe se tutte e tre le condizioni fossero soddisfatte si sa dal 1
 
 ## Ciò che nessuno ha cercato {#ordine}
 
-La terza origine è la più difficile da vedere, perché non lascia né un disegno né una genealogia. Le lampade del capitolo 3 si fermavano per una proprietà delle reti con pochi collegamenti. Le celle della padella nascevano da un flusso di calore, e scomparivano quando il cuoco Laurus spegneva il fuoco. I sassi del selciato, nel capitolo 4, ritornavano allo stesso numero dopo ogni colpo, e nessuno lo conosceva. Al termostato delle rocce del capitolo 13 non contribuisce alcun interesse. Il calcio si scioglie più in fretta quando fa caldo, e il clima ne risulta trattenuto.
+La terza origine è la più difficile da vedere, perché non lascia né un disegno né una genealogia. Le lampade del capitolo 3 si fermavano per una proprietà delle reti con pochi collegamenti. Le celle della padella nascevano da un flusso di calore, e scomparivano quando il cuoco Laurus spegneva il fuoco. I sassi del selciato, nel capitolo 4, ritornavano allo stesso numero dopo ogni colpo, e nessuno lo conosceva. Al termostato delle rocce del capitolo 13 non contribuisce alcun interesse. Il calcio si scioglie più rapidamente quando fa caldo, e il clima ne risulta trattenuto.
 
 Stuart Kauffman ha sostenuto a lungo che l’ordine di questo tipo sia la materia prima della selezione, che lavora meglio su sistemi già ordinati in partenza. Nicolis e Prigogine vi aggiungono un’osservazione che riguarda da vicino il nostro argomento. Descrivono la complessità come un equilibrio fra ciò che innova e ciò che trattiene, e collocano ai due lati due modi di perderla. Da una parte vi è un sistema in cui ogni elemento agisce per conto proprio. Dall’altra vi è uno stato uniforme, che schiaccia ogni fluttuazione, e che essi paragonano a un fossile. Lo chiamano, fra virgolette, omeostatico.
 
@@ -145,17 +145,17 @@ La parola è la stessa con cui Lovelock descriveva la salute della Terra. Nel pr
 | Domanda | La macchina | L’organismo | La biosfera |
 | --- | --- | --- | --- |
 | Da dove viene la regola | Da un progetto | Da una lunga selezione | Da molte origini, un anello per volta |
-| Dove è conservata | In un disegno | Nei geni | In nessun luogo |
-| Che cosa mantiene | Un valore scelto da altri | Ciò che ha permesso di lasciare discendenti | Alcune quantità, nessuna delle quali è uno scopo |
+| Sede | In un disegno | Nei geni | In nessun luogo |
+| Oggetto della regolazione | Un valore scelto da altri | Ciò che ha permesso di lasciare discendenti | Alcune quantità, nessuna delle quali è uno scopo |
 | Quali disturbi conosce | Quelli previsti | Quelli incontrati dagli antenati | Quelli abbastanza lenti |
-| Che cosa segue a un fallimento | Una riparazione | Una morte, e altri continuano | Un altro assetto, con altri abitanti |
-| Come migliora | Quando qualcuno corregge il disegno | Di generazione in generazione | Non migliora, e può durare |
+| Conseguenza di un fallimento | Una riparazione | Una morte, e altri continuano | Un altro assetto, con altri abitanti |
+| Via del miglioramento | Quando qualcuno corregge il disegno | Di generazione in generazione | Non migliora, e può durare |
 
 L’ultima colonna riassume la terza parte. La biosfera contiene regolatori prodotti dalla selezione, come i microbi che riportano l’azoto del mare in rapporto con il fosforo, e ciascuno di loro agisce per sé. Contiene regolatori che nessuno ha selezionato, come le rocce. Può essere stata favorita dalla durata, perché gli assetti instabili sono scomparsi e un osservatore non avrebbe potuto assistervi. Come insieme non possiede discendenti, e nessuna delle sue proprietà può essere stata affinata per il bene dell’insieme.
 
 Si può quindi rispondere, per la Terra, alla domanda che la riga in bianco poneva a Ilex. La Terra è governata in molti luoghi e in molti modi, e non è governata come una cosa sola. L’affermazione è più debole di quella di Lovelock e più forte di quella secondo cui la vita sarebbe un passeggero. Ha inoltre il vantaggio di potere essere smentita. La smentirebbe la scoperta di un anello che attraversi molte specie, che costi a ciascuna di esse, che giovi soltanto all’insieme, e che si sia mantenuto senza che vi sia stato un modo di escludere chi non contribuisce.
 
-## Che cosa dovremmo vedere {#eta}
+## Le previsioni osservabili {#eta}
 
 Un solo pianeta non permette di distinguere la fortuna dalla stabilità. Il capitolo 11 lo aveva mostrato ricominciando cento volte la storia di ciascun pianeta, e nessun astronomo può farlo. Se si potessero osservare molti pianeti di età diversa, tuttavia, una misura sarebbe possibile.
 
@@ -165,7 +165,7 @@ La parte dei pianeti ancora abitabili che si perde in trecento milioni di anni, 
 
 Le due popolazioni sono scelte in modo che dopo tre miliardi di anni ne rimanga la stessa parte, sette su cento. Se conta soltanto la sorte, il rischio di un pianeta anziano è uguale a quello di uno giovane. Se alcuni pianeti possiedono anelli migliori di altri il rischio diminuisce con l’età, perché i peggiori sono già scomparsi. È la selezione per sola durata resa visibile. I demografi conoscono questo effetto, e sanno che può ingannare. Il rischio di ciascun pianeta è rimasto quello che era. È cambiato l’elenco dei presenti.
 
-```banco nome=censimento titolo="Quanti pianeti occorrono" vista=curve
+```banco nome=censimento titolo="Il numero di pianeti necessario" vista=curve
 // Due censimenti di pianeti abitabili, e quanto la loro differenza supera l’errore di campionamento.
 
 // I pianeti abitabili osservati a ciascuna età.
@@ -218,7 +218,7 @@ show "rotazione, in gradi al minuto" r;
 
 Un pilota che guardi soltanto l’angolo fa oscillare la nave sempre di più. È il regolatore del capitolo 1 con un ritardo eccessivo. Posidonia fece due domande, quanto pesasse la nave e quanto carbone le fosse rimasto, e poi diede ordini che sembravano sbagliati, facendo tirare in senso contrario quando la prua era ancora lontana dalla rotta.
 
-```calcolo titolo="Perché otto minuti"
+```calcolo titolo="L’origine degli otto minuti"
 Sia $p$ l’angolo, $r$ la rotazione e $f$ il tiro. La nave obbedisce secondo $r' = (f - r)/M$. Il pilota considera l’angolo previsto $q = p + a r$, che cambia con velocità
 
 $$q' = r + \frac{a}{M} (f - r)$$
@@ -228,7 +228,7 @@ Quando $a = M$ i due termini in $r$ si cancellano, e resta $q' = f$. La grandezz
 
 Nel 1970 Roger Conant e W. Ross Ashby, l’inventore dell’omeostato, dimostrarono un teorema che ha per titolo la propria conclusione. Ogni buon regolatore di un sistema deve essere un modello di quel sistema. Le ipotesi sono più restrittive di quanto il titolo lasci credere, poiché la dimostrazione riguarda i regolatori che siano insieme i più efficaci e i più semplici. Il caso del pilota ne mostra il senso. Le sfere della macchina contengono il modello del loro costruttore, i linfociti quello che gli antenati hanno pagato con la vita. La biosfera non contiene alcun modello di sé stessa. Contiene, da poco tempo, esseri capaci di farne uno.
 
-Questa circostanza ha una conseguenza che il lettore avrà già tratta. Gli esseri umani modificano oggi il clima molto più in fretta di quanto le rocce possano correggerlo, e nessuno degli anelli rapidi che conosciamo è stato selezionato per farlo al loro posto. La Terra ha superato di peggio. Lo ha fatto con altri abitanti, e in tempi nei quali una civiltà non trova riparo. Chi confida che il pianeta si governi da sé confonde la durata della vita con la propria. L’ingresso del porto è stretto, e per quel tratto occorre qualcuno che conosca la nave.
+Questa circostanza ha una conseguenza che il lettore avrà già tratta. Gli esseri umani modificano oggi il clima molto più rapidamente di quanto le rocce possano correggerlo, e nessuno degli anelli rapidi che conosciamo è stato selezionato per farlo al loro posto. La Terra ha superato di peggio. Lo ha fatto con altri abitanti, e in tempi nei quali una civiltà non trova riparo. Chi confida che il pianeta si governi da sé confonde la durata della vita con la propria. L’ingresso del porto è stretto, e per quel tratto occorre qualcuno che conosca la nave.
 
 ## Due proposte di governo {#proposte}
 
@@ -293,7 +293,7 @@ In un ciclo medio vi sono quarantanove assetti brevi e uno durevole.
 ```
 
 ```risposta
-Occorrono in media cinquanta assetti, cioè quarantanove fallimenti che occupano quarantanove milioni di anni. Il tempo trascorso in assetti durevoli è $1000/1049 \approx 95\%$. Nel secondo ciclo non cambia nulla, e la probabilità di riuscire resta una su cinquanta, poiché dell’assetto durevole non è rimasta alcuna copia. Un linfocita che riconosce un invasore lascia invece molti discendenti, che partono da ciò che egli aveva raggiunto. Il pianeta è quasi sempre in buone condizioni, e non è mai diventato più bravo a trovarle.
+Occorrono in media cinquanta assetti, cioè quarantanove fallimenti che occupano quarantanove milioni di anni. Il tempo trascorso in assetti durevoli è $1000/1049 \approx 95\%$. Nel secondo ciclo non cambia nulla, e la probabilità di riuscire resta una su cinquanta, poiché dell’assetto durevole non è rimasta alcuna copia. Un linfocita che riconosce un invasore lascia invece molti discendenti, che partono da ciò che egli aveva raggiunto. Il pianeta è quasi sempre in buone condizioni, e non è mai diventato più abile nel trovarle.
 ```
 
 ### Esercizio: Tre censimenti {#censimenti}

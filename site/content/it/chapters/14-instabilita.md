@@ -20,7 +20,7 @@ Il calcolo di Budyko si può ridurre a una sola riga. La temperatura aumenta qua
 Il calore assorbito e quello emesso, secondo la temperatura media. Dove le curve si incontrano la temperatura non cambia.
 ```
 
-```banco nome=bilancio titolo="La Terra in una riga" vista=phase
+```banco nome=bilancio titolo="La Terra in un’equazione" vista=phase
 // Il bilancio del calore di un pianeta che si copre di ghiaccio quando fa freddo.
 
 // La luce del Sole; uno è quella di oggi.
@@ -41,7 +41,7 @@ show "temperatura dopo un secolo" T;
 
 Con la luce attuale gli equilibri sono tre. A quindici gradi si trova il clima che conosciamo, a quaranta sotto zero una Terra ghiacciata. Il terzo, a otto gradi sotto zero, è instabile, e il lettore può accertarsene partendo da −7 e da −9. In entrambi i casi la temperatura se ne allontana, verso due mondi diversi. Grégoire Nicolis e Ilya Prigogine posero questa equazione accanto a quella che descrive la risposta immunitaria contro un tumore, a poche pagine di distanza, e non era un caso. Il capitolo 8 usava l’altra.
 
-```calcolo titolo="Il coefficiente che decide"
+```calcolo titolo="Il coefficiente decisivo"
 Vicino a un equilibrio uno scarto $u$ della temperatura cambia con velocità proporzionale a sé stesso,
 
 $$C u' = \left( \frac{Q}{4} \, b - 4 \varepsilon \sigma T^3 \right) u$$
@@ -225,7 +225,7 @@ show "scarto dopo venti anni, in gradi" u;
 show "temperatura" T;
 ```
 
-In una valle profonda la sfera ritorna in fretta. In una valle che si sta spianando si attarda. Con la luce di oggi, in questo modello, un anno insolito viene dimenticato in poco più di tre anni. Con la luce ridotta del dieci per cento ne occorrono otto, e vicino alla soglia il tempo cresce senza limite. La temperatura media, frattanto, è diminuita di dieci gradi senza alcun segno di precipitare.
+In una valle profonda la sfera ritorna rapidamente. In una valle che si sta spianando si attarda. Con la luce di oggi, in questo modello, un anno insolito viene dimenticato in poco più di tre anni. Con la luce ridotta del dieci per cento ne occorrono otto, e vicino alla soglia il tempo cresce senza limite. La temperatura media, frattanto, è diminuita di dieci gradi senza alcun segno di precipitare.
 
 Questo rallentamento si può misurare in una serie di osservazioni, poiché ogni anno somiglia sempre di più al precedente. Nel 2008 Vasilis Dakos e Marten Scheffer, con altri colleghi, esaminarono otto bruschi mutamenti del clima passato e lo trovarono prima di ciascuno. Il segnale ha due limiti. Compare soltanto quando il sistema si avvicina lentamente a una soglia, e tace quando è un disturbo a scagliarlo oltre la cresta. Inoltre una valle può diventare meno profonda e poi tornare com’era. Il rallentamento indica che una difesa si sta indebolendo, e non fissa una data.
 
@@ -240,7 +240,7 @@ Tre sistemi di natura diversa. In ciascuno la via dell’andata non coincide con
 | I due stati | Isola pulita, isola invasa | Giardino, deserto | Clima temperato, gelo |
 | L’anello che aggrava | Ogni macchina colpita ne colpisce altre | Meno fiori, meno ombra per i fiori | Più ghiaccio, meno calore |
 | L’anello che trattiene | Il lavoro della squadra | La concorrenza fra i colori | Il calore emesso |
-| Che cosa sposta la soglia | Il numero degli uomini nella squadra | La luce della stella | La luce del Sole, i gas dell’aria |
+| Causa dello spostamento della soglia | Il numero degli uomini nella squadra | La luce della stella | La luce del Sole, i gas dell’aria |
 | La via del ritorno | Una squadra molto più numerosa | Una stella molto più debole | Milioni di anni di vulcani |
 
 Le tre colonne hanno in comune una forma matematica e poco altro. La forma consente di trasferire alcune previsioni, per esempio che il ritorno richiederà più dell’andata e che vicino alla soglia il sistema rallenterà. Non consente di trasferire i valori, né di concludere che la Terra sia malata. Un’analogia di questo genere suggerisce che cosa cercare, e lascia da fare per intero il lavoro di trovarlo.
@@ -286,7 +286,7 @@ Il quattordicesimo anello dell’isola, la cenere, e ciò che vi corrisponde sul
 
 Lo stesso vulcano che raffredda in un anno riscalda in milioni di anni, con il gas che le rocce coperte dal ghiaccio non consumano più. Bryum ha percorso l’intera vicenda in quaranta giorni, e ne è uscita con una macchia verde larga come una mano. Da una macchia simile, in qualche mare rimasto aperto, discendono tutti gli animali e tutte le piante. Che la macchia sia rimasta è un fatto. Che dovesse rimanere non è scritto in nessuna delle equazioni di questo capitolo.
 
-Chi vuole ripetere la vicenda per sei miliardi di anni può farlo nel laboratorio *Costruisci un pianeta*, che riunisce le equazioni della terza parte. Con i vulcani e le rocce, senza alcun abitante, il pianeta resta abitabile dal principio alla fine. Aggiungendo microbi che accelerano il consumo delle pietre gela molte volte, e il tempo abitabile si riduce a meno della metà. Raddoppiando i vulcani gli stessi microbi quasi non lasciano traccia.
+Chi vuole ripetere la vicenda per sei miliardi di anni può farlo nel *Laboratorio planetario*, che riunisce le equazioni della terza parte. Con i vulcani e le rocce, senza alcun abitante, il pianeta resta abitabile dal principio alla fine. Aggiungendo microbi che accelerano il consumo delle pietre gela molte volte, e il tempo abitabile si riduce a meno della metà. Raddoppiando i vulcani gli stessi microbi quasi non lasciano traccia.
 
 ```laboratorio nome=planet
 Vulcani, rocce, ghiaccio, microbi e margherite. La storia di un pianeta scelto dal lettore, dalla nascita della stella a oggi e oltre.

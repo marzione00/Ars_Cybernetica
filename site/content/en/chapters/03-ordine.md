@@ -43,7 +43,7 @@ The states of three lamps. Another choice of the rules would give other arrows, 
 
 The surprise concerns the length. A hundred lamps can be in $2^{100}$ states, a number of thirty-one digits. A network that wandered through them at random would have to wait a very long time before meeting one that it had already seen.
 
-```calcolo titolo="How long the disorder would last"
+```calcolo titolo="The expected duration of disorder"
 If every state led to another chosen at random among them all, the cycle would have a median length of about
 
 $$\frac{1}{2} \cdot 2^{N/2}$$
@@ -51,7 +51,7 @@ $$\frac{1}{2} \cdot 2^{N/2}$$
 with $N$ lamps. For $N = 100$ this gives $2^{49} \approx 5.6 \cdot 10^{14}$ strokes. At two strokes an hour this makes thirty-two billion years, more than twice the age of the universe. A network in which every apprentice watched all the lamps would behave in this way. If he watches two the typical cycle is five strokes long.
 ```
 
-## Why they stop {#gelo}
+## The origin of the frost {#gelo}
 
 Cyperus, the clerk of the health office, who was fond of lists, proposed to write down all the possible rules. Whoever watches two lamps can see them in four states, and answers each of these in two ways. There are sixteen rules.
 
@@ -69,7 +69,7 @@ A network of a hundred lamps. At every pass those stop that watch only lamps whi
 
 The process leaves behind it a motionless region that crosses the whole island, and inside it some groups of lamps that are still free. These groups no longer communicate, because every way from one to another passes through lamps that do not change. Each repeats its own short cycle on its own account. The preceding chapter had shown that a search succeeds only if the system is divided into independent parts. Here the division comes about by itself.
 
-```avanzato titolo="How many lamps the frost reaches"
+```avanzato titolo="The extent of the frost"
 Let $f$ be the share of lamps that are known to be still. A watched lamp is still with probability $f$. If among the $K$ watched there are $k$ that are still, the rule is reduced to a function of the other $K - k$, with $2^{K-k}$ independent answers, and it is constant with probability $2 \cdot 2^{-2^{K-k}}$. In a very large network the share at the next pass is
 
 $$f' = \sum_{k=0}^{K} \binom{K}{k} f^{k} (1 - f)^{K-k} \, 2^{\,1 - 2^{K-k}}$$
@@ -181,7 +181,7 @@ A disturbance of two hundredths, positive or negative, leads to two opposite fin
 
 The pan and the paths differ on one essential point. The apprentices follow fixed rules and their order requires nothing else. The cells last as long as the flame is lit. As soon as it is put out the heat spreads and the pattern disappears. Prigogine called structures of this kind dissipative, since they exist at the expense of a flow of energy. An organism belongs to the same family, and so does the atmosphere of a planet heated by a star.
 
-## Where selection stops {#selezione}
+## The limits of selection {#selezione}
 
 Silene was not wholly convinced. She granted that the lamps stopped by themselves, and observed that many things on the island had been improved with patience, one attempt after another. If selection is able to preserve every improvement, it might clear spontaneous order out of the way when it is useless and replace it with something better.
 
@@ -212,7 +212,7 @@ If every trait depends on all the others the situation grows worse as their numb
 
 Hence his conclusion, which is among his most debated theses. When an ordered trait is found in almost all living beings there are two explanations. Selection may have produced it, or it may have been unable to avoid it. To distinguish them one needs to know what order would be found in any case, and to know that one must build a set of systems at random and measure it.
 
-## What a gift is worth {#limiti}
+## The value of order for free {#limiti}
 
 Kauffman had found a second gift in his network. A network usually has several different cycles, and which of them is reached depends on the initial state. He proposed that each cycle corresponded to a type of cell. A cell of the liver and one of the skin have the same genes and keep some different ones switched on, like two cycles of the same network. In his simulations the number of cycles grew roughly as the square root of the number of genes. The human genome was then thought to hold a hundred thousand genes, whose square root is 316, and about two hundred and fifty types of cell were counted. Yeast and bacteria seemed to lie on the same line.
 
@@ -224,11 +224,11 @@ The episode contains a warning that will return for the Earth. A simple model ca
 
 | Aspect | The engine | The tanks | The paths | The pan |
 | --- | --- | --- | --- | --- |
-| Who produced it | A design | A search by trial | The typical properties of a network | A flow of heat beyond a threshold |
+| Origin | A design | A search by trial | The typical properties of a network | A flow of heat beyond a threshold |
 | Is there a value to be kept | Yes, the speed required | Yes, the limit of the level | No | No |
-| What chance does | It disturbs | It supplies the alternatives | It builds the network | It chooses the direction |
-| What becomes of a small disturbance | It is corrected | It dies away, or causes a new jump | It almost always dies away | It dies away, after the choice |
-| What destroys it | Too long a delay | Too many connections | Too many lamps watched | The interruption of the flow |
+| Role of chance | It disturbs | It supplies the alternatives | It builds the network | It chooses the direction |
+| Outcome of a small disturbance | It is corrected | It dies away, or causes a new jump | It almost always dies away | It dies away, after the choice |
+| Cause of destruction | Too long a delay | Too many connections | Too many lamps watched | The interruption of the flow |
 
 The second row separates the first two cases from the others. The lamps return to their own pattern after almost every mistake, and one might say that they maintain it. There is however no measurement of how far they have moved away from it, and no action directed at reducing the distance. An observer who knew only the behaviour might attribute to the paths a regulator that they do not have. Stability is a clue to regulation, and does not constitute a proof of it.
 

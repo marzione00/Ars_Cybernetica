@@ -1,4 +1,4 @@
-// «Costruisci un pianeta»: the model, and what the page and chapter 14 say about it.
+// «Laboratorio planetario»: the model, and what the page and chapter 14 say about it.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { AGE, COLD, HOT, NOW, star, story } from '../../site/assets/planet/model.mjs';
