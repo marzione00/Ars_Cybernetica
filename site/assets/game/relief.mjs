@@ -9,6 +9,7 @@ import { Clouds } from '../relief/clouds.mjs';
 import { rgb, skyOf } from '../relief/light.mjs';
 import { Stage } from '../relief/stage.mjs';
 import { SHAPES } from './creatures.mjs';
+import { threatened } from './breath.mjs';
 import { MIDDLES, changing, columnAt, land, smoke, territory } from './land.mjs';
 import { between, moodOf, skyWith } from './mood.mjs';
 import { PLACES, VOLCANO } from './rules.mjs';
@@ -29,6 +30,7 @@ const OFFERED = { 1: rgb('#7dff9e'), 0: rgb('#f2b648'), [-1]: rgb('#ff5a46') };
 const LIGHTS = {
   chosen: { color: rgb('#f5faf6'), share: 0.9, own: 0.22, raised: true },
   told: { color: rgb('#9ff5c4'), share: 0.8, own: 0.14, raised: true },
+  menaced: { color: rgb('#b46cff'), share: 0.95, own: 0.32 },
   sick: { color: rgb('#ff4a36'), share: 0.9, own: 0.26 },
 };
 
@@ -125,6 +127,8 @@ export class Relief {
     const { match, marks, cursor } = this;
     const lights = PLACES.map(() => null);
     if (match.sick) lights[match.sick.place] = LIGHTS.sick;
+    const menaced = threatened(match);
+    if (menaced !== null) lights[menaced] = LIGHTS.menaced;
     for (const place of marks.told ?? []) lights[place] = LIGHTS.told;
     for (const [place, fate] of marks.offered ?? [])
       lights[place] = { color: OFFERED[fate], share: 0.95, own: 0.3 };
@@ -159,7 +163,7 @@ export class Relief {
     const { kind, species, to, sign, at } = this.gesture;
     const t = (now - at) / GESTURE;
     if (t < 0 || t >= 1) return { bright: {}, more: [] };
-    if (kind === 'sign') return { bright: {}, more: scenery.thrown(sign, t) };
+    if (kind === 'sign') return { bright: {}, more: scenery.thrown(sign, t, this.match.struck) };
     const pulse = Math.sin(Math.PI * t);
     const { island, posts } = this;
     if (kind === 'join')

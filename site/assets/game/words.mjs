@@ -117,6 +117,8 @@ export const ERUPTIONS = {
   ash: it`La cenere del Tifone copre il Sole per un turno.`,
   upwelling: it`Dal fondo del mare sale altro ferro, che trattiene ossigeno.`,
   tide: it`La marea sommerge un territorio, che diventa laguna.`,
+  lava: it`Una colata di lava copre un territorio, scalda l’aria e ne toglie ossigeno.`,
+  impact: it`Un asteroide distrugge un territorio, e la polvere copre il Sole.`,
 };
 export const epidemic = ({ species }) =>
   it`Un virus dimezza la popolazione più fitta, che è di ${nameOf(species)}. Chi sopravvive lo ricorda per due turni.`;

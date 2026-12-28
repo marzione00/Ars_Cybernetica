@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-EKAS3dvKadbvo0aFHk23f1jvi1WLrgsjUR9+g2gH2l0='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-rP/jl0uEGCfpmyXCN61t1pcLsV/7F1aj2rDPrbUGTzY='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="author" content="Marzio De Corato">
@@ -24,7 +24,7 @@
   <link rel="stylesheet" href="../assets/common/page.css" integrity="sha384-rvlSZj0m5PPnKkLTrbCiruxitrpcrnOFH4TzwA8iiSWIDDW6Os/OWD1hvzH9zmdP">
   <link rel="stylesheet" href="../assets/play/play.css" integrity="sha384-L7sgJCDcOElQeTWltuHam7HxKQtnQFJIYGF8J20GsvebC3wVxuuKhLJ43vp20yN/">
   <link rel="stylesheet" href="../assets/play/scene.css" integrity="sha384-oEfI/K8aemD9RMLzalVMErQdQoYI/vLuysqVF2MfeohYQAzPrnK1YSJ+khB0jNae">
-  <link rel="stylesheet" href="../assets/game/game.css" integrity="sha384-SQtsGWNMbI8sWrvo6CKfPUlULdfWLQZGBN9HFFZuMsP8Wa9ajeM31+x9KiKDKNbk">
+  <link rel="stylesheet" href="../assets/game/game.css" integrity="sha384-6pLTRw+nkGu+5cMr65HSBexjL/CL/Nl1pwUAQyQnX4FcAa2zZiQuZkACAZjzISNr">
   <script type="importmap">{
  "integrity": {
   "../assets/common/dom.mjs": "sha384-EHlUihYb+B6aZk+0CMTZADnruE1o5JePYC8DPUnZts3ALl7UMDFsNbGVwADWn6dN",
@@ -36,43 +36,46 @@
   "../assets/common/numbers.mjs": "sha384-S4vA85XTlvzhA8f+8i+J4cBa3na2W9hZC+9foTmBasSVBWeLCExrsBz21eXU+Iao",
   "../assets/common/offline.mjs": "sha384-2FSn7kQWOO2dgo/LyJ9A96BNdqjwO/uQ1C9Y5Gac1DOUHggVwalQHmQQZAzCya9M",
   "../assets/common/theme-button.mjs": "sha384-0OsJ5kkPmP+0LMUSM84gF9ajMRTSDzi0h4R6TgMiy/txtZwVPSDWzM1cAVS1PngX",
+  "../assets/game/ages.mjs": "sha384-7goX/o70juc6thIvQkPSlFTYLeOZ8zF6mN7FATsSK+Y+IoO4XxKiIG0WeZntYuGF",
   "../assets/game/air.mjs": "sha384-YURWqkYP5gAz0x9c0Et1DCugdb7Z43ECi7PlC+yt2ZgWKIJXX7LuUHgmRfeVVFJQ",
   "../assets/game/asking.mjs": "sha384-tcF9zEa+JIGo0sASAtvlER7HKJYMTmyTFhxSJ2S7SYDdOajIURGkkwO8YlgpmLj+",
-  "../assets/game/breath.mjs": "sha384-km/rq0YKcdJjfE1i1cBg5Q0SP+9N7R5ek51HPQSN1HMpDEpvO1T6JrdtoJjUSAzx",
+  "../assets/game/breath.mjs": "sha384-HGnpPprB/IkFHzbgoTqwBA2b3bTEuWHfgHrKN8DfVIVlhLGtXsxLeQBpZiAe0EIj",
   "../assets/game/course.mjs": "sha384-f7KjJbdDN9AeH+U1TAXqFCqxTkin2AcDa6USKitFQ+ischbsTdlMGunUP7HQLeuY",
   "../assets/game/creatures.mjs": "sha384-B2WOQk5Ukv4yeqDQ3WD7pQGsAiwuW54Fy0gXHTvE7POGjlPjkrV3s2XJ+Vb24G3s",
-  "../assets/game/flat.mjs": "sha384-pChwM974jnwBUKtKCuwYwfiooyTNiRLvHRnif7TuNWWq/PRh6V+h5KgMZC3YGPlZ",
+  "../assets/game/flat.mjs": "sha384-zYiSn2/rcV//FsYK0CM15U84tIEt/+mJw7giMAFIuGY7LyYdM5ZqmZKrzwF6Mz1h",
   "../assets/game/forecast.mjs": "sha384-AWIan5ZjbMBAk821NhtWDWCmp4aWs1mzjFsdvuGpmZ7WMXr3p8SrIxe7BO3/iqZC",
-  "../assets/game/goals.mjs": "sha384-H2szjSnOnMbtI2+L2pAuTfFRmm2sy2tP4M4LKiXKQXwcR3UaWv6rNaF0FAgTM2UI",
+  "../assets/game/goals.mjs": "sha384-hf/U02qzbBxniK4sUjpO/QULg0c2JjbBrdWn6JIu34fka45lnKudBi0YO+vtak1T",
   "../assets/game/guide.mjs": "sha384-4JtUJvmXuiQvbcxBdTPiMLig0xzqB3ITSQpZ/VLYG52dXBywXHPvXofVQFnsaaPV",
   "../assets/game/hand.mjs": "sha384-IImeLTZAb7X71vaH9bQnmXciie8f0ARR7Yof8cgAshpr4c7tWfeUJW5cdmvUiJAO",
   "../assets/game/herald.mjs": "sha384-gvz45AgaNr8L4Q8Wtr6LW/Lp6ZJmpoDP4Er36M9W8zp509dimoHX4FYJbbkBFFNa",
+  "../assets/game/history.mjs": "sha384-cIppoPIJnlpXqd/Zn4w9AJdZGeTLnu38AjR+3mLWLz51qb4lgm4vpYyr2hMcH3Kl",
   "../assets/game/icons.mjs": "sha384-w1XUzNsxqTkqp3vtNjidhavn7nVHU2d2bXDcVqd5gh4Fu0wvHtMWqnUhxjY9VSMt",
   "../assets/game/land.mjs": "sha384-b8AZD5/23JVg+7Qmltz+p9zxZ74NdNqylbpm9R3gyoMis80nJWJqqAvDTNL4W0Kb",
-  "../assets/game/laws.mjs": "sha384-LynQ9FonRnQOisFWTLDZLkHVhim6tPtR8A8w8NeEUbsDjhnZdXuyNd5EgaWEnOy7",
-  "../assets/game/main.mjs": "sha384-hCDy+Xuyu6PmUtBGu50L3WxKWMd/gy4/lWE5EwqFRP638RT6itT5iXAvzx6fparm",
-  "../assets/game/meters.mjs": "sha384-zKpAB24CmQWQlrAEU6uAr3qh2Im7x/0lPGoh1MK2AQk2UK6dI4FWteWxxuN29u3L",
-  "../assets/game/moments.mjs": "sha384-rLogz665o0v8zOyHF9ocIPgwa3kJfqpW5HAQJBbiOn7URKU2K6ZK7OkAzOEtYhw8",
-  "../assets/game/mood.mjs": "sha384-Ffvwox52nun5e2bfwOa83jKlbu/Q08FL/HqAR+NxmmO6kZVhuuMNWgc0PqMQOk6Y",
-  "../assets/game/moves.mjs": "sha384-q4OhtSD7cfq2MzDlsr+n7X55wIIlgbrzB/YZUY+dhjqzk6kPOjrIlHPR7Sb5gnOk",
-  "../assets/game/mutations.mjs": "sha384-Ql+pP+2NjEEcLXWy6bm7bYurSBkncN8SNAuTz9mnP0bYPE3RfXbtziQH5YTPKXDm",
+  "../assets/game/laws.mjs": "sha384-d23BEseV6C1EYFLKUtNndBQWepq9dNoWpHIpfXsg442mrRuUf7RCh+2Uzs63Oyi2",
+  "../assets/game/main.mjs": "sha384-6EOHjXJ2U+AGY/hnnJ/ZuhSFgbFGublY++CDBSLkD2YgK+tAhcfGG9R6A5PNN2S2",
+  "../assets/game/meters.mjs": "sha384-29dTtFanTjs6S1U3a9CArGZAHOiNaPRYby9DuUsvbD4bOIGe9Tf0bhE+Woj4KaSL",
+  "../assets/game/moments.mjs": "sha384-NdNb/gjDM/cafSkT2dQ/5Ogp4lqYbWesy4F6tzp6Rob/Fr7PZBmty6PY0E3UvxUa",
+  "../assets/game/mood.mjs": "sha384-DxV9J7hj6rLytviDNkJlUCZbOUz0Zld6Hbf+Y6/1Nc7UGbGUP7AQuW0TPBRBASzu",
+  "../assets/game/moves.mjs": "sha384-wETM8lguzZwAqE/gSCssA3Ahkn3aS4nn8lhurKfu84789uyff1oCReIVkamEx5/f",
+  "../assets/game/mutations.mjs": "sha384-0IatZgbRJZJS1ehQ3+gvjFzQ0n2kU+O6SsYllAM28Xw6jH5Z/42b1PmkXpqpLEEm",
   "../assets/game/people.mjs": "sha384-w3j4eo2/5f6dtPjLT8vEtTNIVYF56gub0IGz+Ii1L3GLZr3cKAeOAOdEDpJhFUR/",
   "../assets/game/place.mjs": "sha384-OAWH0Mf4cBbdouAVM/FjmUwzqf/dycIx/2pVPB3AMJx2sv78/3vakafAmy1Hrsry",
-  "../assets/game/relief.mjs": "sha384-Q36epWGsisEuck79bPx/dYnDrHsyc91oLZaU7skBoFhiT3wgrd2wtJCPd5Kgom3L",
+  "../assets/game/record.mjs": "sha384-Rm+SgxauUR58z750EH/OCbxsD5DTu4C4gT1T/EZpn4HOlpcAEOXT+n5sj/xPbNvv",
+  "../assets/game/relief.mjs": "sha384-E8pXmliQ0VbZR+OcNJopeD1HsnQhrHu/wgYmi2Zp4RkDlrrIagiyojQ8c9fYx1J7",
   "../assets/game/rivals.mjs": "sha384-b8N7OtIe09jilXHkIjurXkro/Cq1ZEQN1jTCpGCAz0TFL/pHuIHRfJTFt14JpnrA",
-  "../assets/game/rules.mjs": "sha384-ri6cGCxC1jCZvOrGjsfFkyt6LAwify6Q86COC8gZHKCGjJ9a6uGYAUCojW0fH5O0",
-  "../assets/game/saved.mjs": "sha384-ndJXkNEZuyJLeUf20P4WzYPKMiMmelwYKy4CRia0ljcJVN79NJKhYWm+NLfHaEig",
-  "../assets/game/scenery.mjs": "sha384-nHt6c0r0LPbpwZ8VokT64j3Esa+PAT3siUe5NfYhBIBtlf+DTXx/ZlUyYGVrSo7s",
-  "../assets/game/score.mjs": "sha384-qkm0Sn8UhaD+fuURR1pHhXS0h1Rl6ZhvDbhh/4JqY1UBDdf4Aoy5mbVZE/YRMLzv",
+  "../assets/game/rules.mjs": "sha384-MmPo+CiFgzOIwq8KIaREg/qHZnmN57/zkaBCxjBvorWi/5o5ngg0BnJoghhkJC7H",
+  "../assets/game/saved.mjs": "sha384-7WzS6T6G5ptct0JRa/qb0Ix2uusVUx8KJf/OoRMRcdRJ6ECa6QVLTZAYOio9891v",
+  "../assets/game/scenery.mjs": "sha384-siXY2BowqdAWmpjeZ52h03UNW9g5fL7CzsCn4J+sCuPy+Zy5bvEMf30RtBbq/7hF",
+  "../assets/game/score.mjs": "sha384-Imd3j2zLp40zC/EDcFA5KVw8wqHuG+1gHBu13+TN5k5ZZ/vP0tso5G0XpTAqImQz",
   "../assets/game/session.mjs": "sha384-3ozK8lf4Qk9HXRAnVg7k2jfMtVJrovsw8oQr82yKbAiCj7pJlGy/rAj708j+F/pM",
   "../assets/game/settlers.mjs": "sha384-D0p+Vo9YLCD7gNCYBr3xv32TC9v/9rxPiUklGxwUfJcv99CALPBUXabhxh91lHxk",
-  "../assets/game/setup.mjs": "sha384-Uu3fV/mSI53GHuPyj0NdfpWwtV+gsGkR1RmQXTd5ngvVBoWH6TNP3lR0bZCs14td",
-  "../assets/game/sheets.mjs": "sha384-kSA9jJP18akg+kKRMjLeh7wpV6dhdwPhPgxEIoMKBu6kXcjBTGt9jyuy8xWiTgJ4",
+  "../assets/game/setup.mjs": "sha384-A5JgUfFEc3v9etCbHv+t0yg7FSkt2YcaJ4zrbs3QUytmO/rZh1C8EKteRzk8aEmQ",
+  "../assets/game/sheets.mjs": "sha384-F0rCGJodavnBUZkjeJJVEMl+/L9e9cDX4WSM6nZwd6yLsLsZ7oOhCpBhgzin1dkQ",
   "../assets/game/story.mjs": "sha384-4nLFymnrFL6oUa9BQ1jjcwAd67Qn7N3qpRA7m3EMH3DX5xpfhwjCCelKM5PF2MHM",
-  "../assets/game/tale.mjs": "sha384-s+IHWnV4JRTi1A3D0cddRv41Hs4vHoNh/IZ59ClvhDFjh2PIqUyNK69gzNz2Tzca",
+  "../assets/game/tale.mjs": "sha384-RR5QDADJG+UmMQ2PlO02gW5LjpW/1Ayf3lqFG6FDKD/kAYW6gRJnOkOyHepyh95Q",
   "../assets/game/track.mjs": "sha384-/b9HVcuw55VeOK2bHdLvvzqHJv8Hx3l26/mg0pr8U+pzSyRxghPu3Q8bROFUFVim",
   "../assets/game/trials.mjs": "sha384-gSRiIwBaK6jVLZB47LtCvneH+6pzEE5d/dEclo21I0toYa855d9hHCGUlkGYWMdP",
-  "../assets/game/words.mjs": "sha384-PTSVMebm0cU/2lpLrMKY+rI09LTTr0W2rqx8FNUmUR8pYJYaWyhEU8C2YO4PNB/+",
+  "../assets/game/words.mjs": "sha384-rYA6sOtQJTdYzSvuoJPajLOuXaoASctBge1e7kpb+wR0VZO9tUc8g33f2dc7VB7M",
   "../assets/play/drawer.mjs": "sha384-sTy/BKJlBBvHzaf8DfS/em7UgqL6DPdsTMoKxTI08EjBDm0KpIQzVFZ4wl8qGcRD",
   "../assets/play/page.mjs": "sha384-kEvJkhLGUifOszDgzcZyW/G5/SMm22HcTu6Dsms7NViIWBYr5bR3zEjbWadXjaxs",
   "../assets/play/scene.mjs": "sha384-Dl/NVPem3hfwn/YQ+7Rwb8/E8YGxX8GgTUJfaSCaJ8QI+pXCUHGpZmUQuUJ7c2xk",
@@ -93,7 +96,7 @@
   "../assets/system/random.mjs": "sha384-YUrNUgVTTv1ZvGsFFX5LwoV9oWAwPVb1t/iL2MiH5OE0fqM6VhqgK1FMD76nvKKm"
  }
 }</script>
-  <script type="module" src="../assets/game/main.mjs" integrity="sha384-hCDy+Xuyu6PmUtBGu50L3WxKWMd/gy4/lWE5EwqFRP638RT6itT5iXAvzx6fparm"></script>
+  <script type="module" src="../assets/game/main.mjs" integrity="sha384-6EOHjXJ2U+AGY/hnnJ/ZuhSFgbFGublY++CDBSLkD2YgK+tAhcfGG9R6A5PNN2S2"></script>
 </head>
 <body>
   <a class="skip" href="#testo">Skip to the text</a>
@@ -173,10 +176,16 @@
         <thead><tr><th scope="col">Species</th><th scope="col">takes</th><th scope="col">leaves</th><th scope="col">its ground</th><th scope="col">effect</th></tr></thead>
         <tbody><tr><th scope="row">Viridia</th><td>carbon</td><td>oxygen</td><td>lagoon</td><td>cools</td></tr><tr><th scope="row">Anhela</th><td>oxygen</td><td>carbon</td><td>meadow</td><td>warms</td></tr><tr><th scope="row">Fermenta</th><td>carbon</td><td>methane</td><td>mud</td><td>warms</td></tr><tr><th scope="row">Messoria</th><td>methane</td><td>carbon</td><td>stones</td><td>cools</td></tr><tr><th scope="row">Textoria</th><td>carbon</td><td>salts</td><td>stones</td><td>cools</td></tr><tr><th scope="row">Nubilia</th><td>salts</td><td>clouds</td><td>lagoon</td><td>cools, if clouds count</td></tr></tbody>
       </table></div>
-      <h2>The Great Oxidation</h2>
-    <p>It is the first scenario of the game. The reader governs Viridia for ten turns, on an island that has no oxygen yet. What Viridia gives off is held back by the iron of the sea as long as there is some, and only then does it build up. It then burns the methane that kept the island warm and poisons Fermenta and Messoria, which find shelter in the mud. Three seals reward an island that is still habitable, a new air, and the first place among the species.</p>
-    <p>The rules are those of the free match, with a few additions. A territory has room for four colonies. Every species has a talent, and at the beginning of the second, fifth and eighth turns it acquires one mutation out of three. The sign of each turn is announced, and tells what Typhon and the sea will do. The cards of the actions show how many colonies and what temperature would follow, if the others stood still. The territories on offer are green where a new colony would flourish, yellow where it would resist, red where it would suffer.</p>
-    <p>Whoever only rests always loses the island, which grows too hot. Whoever minds only the present turn wins the three seals in little more than a quarter of the trial matches on the uncertain island. Whoever looks far ahead almost always wins them, and often has to give up an immediate growth.</p>
+      <h2>The ages of the island</h2>
+    <p>The campaign goes through the history of life in ten scenarios, from the faint Sun of the first ages to the one that some day will be too strong. In each one you govern a species, on an island that has rules of its own, and look for three seals. The first is always an island that is still habitable. Three levels change what is asked and the character of the neighbours, and the browser keeps the seals that have been won.</p>
+      <div class="wide" tabindex="0"><table>
+        <thead><tr><th scope="col">Age</th><th scope="col">when</th><th scope="col">you govern</th><th scope="col">seals</th></tr></thead>
+        <tbody><tr><th scope="row">The faint Sun</th><td>Four billion years ago</td><td>Fermenta</td><td>living island, warmth, first of all</td></tr><tr><th scope="row">The Great Oxidation</th><td>Two billion four hundred million years ago</td><td>Viridia</td><td>living island, new air, first of all</td></tr><tr><th scope="row">Living together</th><td>Between two and one billion years ago</td><td>Anhela</td><td>living island, two in one, first of all</td></tr><tr><th scope="row">The frozen Earth</th><td>Seven hundred million years ago</td><td>Messoria</td><td>living island, free of ice, first of all</td></tr><tr><th scope="row">The first forests</th><td>Three hundred and eighty million years ago</td><td>Textoria</td><td>living island, mild climate, first of all</td></tr><tr><th scope="row">The great dying</th><td>Two hundred and fifty-two million years ago</td><td>Anhela</td><td>living island, nobody left out, a numerous people</td></tr><tr><th scope="row">The night of the asteroid</th><td>Sixty-six million years ago</td><td>Viridia</td><td>living island, nobody left out, first of all</td></tr><tr><th scope="row">The race of the Red Queen</th><td>At all times</td><td>Fermenta</td><td>living island, a numerous people, first of all</td></tr><tr><th scope="row">The age of fire</th><td>Today</td><td>Textoria</td><td>living island, light air, nobody left out</td></tr><tr><th scope="row">The evening of the Sun</th><td>A billion years from now</td><td>Nubilia</td><td>living island, coolness, nobody left out</td></tr></tbody>
+      </table></div>
+      <h2>What changes in a scenario</h2>
+    <p>The rules are those of the free match, with a few additions. A territory has room for four colonies. Every species has a talent, and at certain turns it acquires one mutation out of three. The sign of each turn is announced, and the territory that will be struck by the lava, by the tide or by the asteroid is lit in violet.</p>
+    <p>The cards of the actions show how many colonies and what temperature would follow, if the others stood still. The territories on offer are green where a new colony would flourish, yellow where it would resist, red where it would suffer.</p>
+    <p>The laws of each island were sought with thousands of simulated matches. Whoever always rests never wins the three seals. Whoever minds only the present turn wins them now and then, and whoever looks far ahead much more often. What sets them apart is almost always giving up an immediate growth.</p>
       <h2>The question</h2>
     <p>The game puts the question of Ars Cybernetica to the test. Nobody governs the island, and each seeks its own advantage. Can the temperature regulate itself all the same? It often does when every species is worse off as its own effect grows, which is the condition of the daisies of <a href="../en/daisyworld/">chapter 12</a>. It rarely does when each thrives in the climate that it produces. <a href="../en/regolatori/">Chapter 15</a> discusses the results of many matches played without readers, which can be repeated from the panel “Match”.</p>
     <p>The clouds of Nubilia recall a hypothesis that Lovelock put forward in 1987 with Charlson, Andreae and Warren, and that measurements have not confirmed. <a href="../en/cicli/">Chapter 13</a> tells its story. For this reason the rule can be switched off, and the comparison between the two islands is instructive. The merging of two species follows the idea of Lynn Margulis, to whom <a href="../en/simbiosi/">chapter 10</a> is devoted. The viruses strike the densest population because a contagion depends on how close its hosts are, as <a href="../en/contagio/">chapter 6</a> shows.</p>

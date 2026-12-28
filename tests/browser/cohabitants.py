@@ -29,7 +29,8 @@ def enter(page, base):
     """The page, and a free match where the scenario would open."""
     ready(page, base + PAGE)
     if page.locator('.proem').is_visible():
-        page.locator('.proem').get_by_role('button', name='Partita libera').click()
+        page.locator('.proem').get_by_role('button', name='Tutte le età').click()
+        page.locator('.ages').get_by_role('button', name='Partita libera').click()
 
 
 def begin(page, *people, guided=False):
@@ -183,12 +184,43 @@ def scenario(page, base):
     expect(finale).to_be_hidden()
     expect(page.locator('.numbers')).to_have_text('turno 1 di 10')
     page.click('#tab-setup')
-    page.get_by_role('button', name='La Grande Ossidazione').click()
-    expect(opening).to_be_visible()
-    opening.get_by_role('button', name='Partita libera').click()
+    page.locator('.drawer').get_by_role('button', name='Le età dell’isola').click()
+    expect(page.locator('.ages')).to_be_visible()
+    page.locator('.ages').get_by_role('button', name='Partita libera').click()
     expect(page.locator('.meters')).to_be_hidden()
-    page.evaluate('localStorage.clear()')
     report('scenario: apertura, livelli, indicatori, mutazioni, finale e ritorno all’isola iniziale')
+
+
+def campaign(page, base):
+    """The ten ages, one after the other, each to its last sheet; the seals that are won remain in the list."""
+    page.evaluate('localStorage.clear()')
+    ready(page, base + PAGE + '#eta')
+    ages = page.locator('.ages')
+    expect(ages.locator('li')).to_have_count(10)
+    most = 0
+    for i in range(10):
+        title = ages.locator('li b').nth(i).inner_text()
+        ages.locator('li button').nth(i).click()
+        opening = page.locator('.proem')
+        expect(opening.locator('h2')).to_have_text(title)
+        expect(opening.locator('.goals li')).to_have_count(3)
+        opening.locator('label', has_text='clemente').click()
+        opening.get_by_role('button', name='Comincia').click()
+        to_the_end(page)
+        sound(page)
+        finale = page.locator('.finale')
+        expect(finale.locator('.when')).to_have_text(title)
+        most += finale.locator('.goals .held').count()
+        finale.get_by_role('button', name='Tutte le età').click()
+        expect(ages.locator('.when')).to_have_text(f'Sigilli: {most} di 30')
+    assert most > 5, most
+    # A damaged memory is as if there were none.
+    page.evaluate('localStorage.setItem(\'cybernetica-sigilli\', \'{"faint":{"clement":"<b>"},"x":3}\')')
+    page.reload()
+    page.wait_for_selector('html[data-ready=true]')
+    expect(ages.locator('.when')).to_have_text('Sigilli: 0 di 30')
+    page.evaluate('localStorage.clear()')
+    report(f'campagna: le dieci età giocate fino in fondo, {most} sigilli su 30 conservati nell’elenco')
 
 
 def opening_fits(page):
@@ -294,6 +326,7 @@ def main():
         with chromium(reduced_motion='reduce') as context:
             page = watched(context, base)
             scenario(page, base)
+            campaign(page, base)
             enter(page, base)
             expect(page.locator('#game.flat')).to_have_count(1)
             follow(page)

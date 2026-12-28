@@ -40,6 +40,7 @@ const TARGETS = {
     return homes(match, species).filter(place => rival(match, species, place, life) !== null);
   },
   spread(match, species) {
+    if (has(match, species, 'drift')) return LANDS.filter(place => roomIn(match, place) > 0);
     const reached = new Set(homes(match, species).flatMap(place => [place, ...NEAR[place]]));
     if (['flagellum', 'roaming'].some(one => has(match, species, one)))
       for (const place of [...reached]) for (const next of NEAR[place]) reached.add(next);
@@ -54,7 +55,13 @@ const EFFECTS = {
   rest: (match, species) => ({ resting: changed(match.resting, species, true) }),
   adapt: (match, species, to) => ({ best: changed(match.best, species, match.best[species] + to) }),
   join: (match, species, to) => ({ unions: changed(changed(match.unions, species, to), to, species) }),
-  till: (match, species, to) => ({ grounds: changed(match.grounds, to, SPECIES[species].ground) }),
+  till(match, species, to) {
+    const grounds = changed(match.grounds, to, SPECIES[species].ground);
+    if (!has(match, species, 'roots') || !roomIn(match, to)) return { grounds };
+    const living = match.living.slice();
+    living[to * MANY + species] += 1;
+    return { grounds, living };
+  },
   contend(match, species, to) {
     const other = rival(match, species, to);
     const living = match.living.slice();

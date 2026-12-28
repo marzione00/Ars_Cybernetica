@@ -29,11 +29,18 @@ const SIGNS = {
   gas: sound => sound.rustle({ from: 70, to: 260, lasts: 2, loud: 0.7, rises: 0.15 }),
   ash: sound => sound.rustle({ from: 400, to: 60, lasts: 2.4, loud: 0.6, rises: 0.2 }),
   upwelling: sound => sound.note({ pitch: 55, bends: 1.5, lasts: 1.8, loud: 0.3, rises: 0.3 }),
+  lava: sound => sound.rustle({ from: 50, to: 190, lasts: 2.6, loud: 0.85, rises: 0.1 }),
+  impact(sound) {
+    sound.note({ pitch: 440, bends: 0.12, lasts: 0.5, loud: 0.2 });
+    sound.rustle({ from: 900, to: 40, after: 0.36, lasts: 3, loud: 1 });
+  },
   tide: sound => sound.rustle({ from: 300, to: 900, lasts: 1.8, loud: 0.25, rises: 0.6 }),
 };
 const MOMENTS = {
   iron: sound => chord(sound, [0, 2, 5, 7], { lasts: 2.2, loud: 0.13, rises: 0.05 }),
   air: sound => chord(sound, [5, 7, 8, 10], { lasts: 2.4, loud: 0.12, rises: 0.05 }),
+  ice: sound => chord(sound, [10, 9, 6, 4], { apart: 0.2, lasts: 2, loud: 0.09 }),
+  thaw: sound => chord(sound, [4, 6, 7, 9], { lasts: 2, loud: 0.11, rises: 0.05 }),
   cold: sound => chord(sound, [10, 9, 6], { lasts: 1.8, loud: 0.09 }),
   hot: sound => chord(sound, [0, 1, 0], { apart: 0.22, lasts: 1.2, loud: 0.2, wave: 'triangle' }),
   gone: sound => chord(sound, [3, 1, 0], { apart: 0.3, lasts: 1.6, loud: 0.17 }),

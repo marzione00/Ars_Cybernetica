@@ -2,8 +2,10 @@
 // territory is a button, for the mouse, for the keyboard and for whoever listens to the page.
 import { svg } from '../common/dom.mjs';
 import { it } from '../common/i18n.mjs';
+import { threatened } from './breath.mjs';
 import { inset } from './icons.mjs';
 import { LANDS, PLACES, SPECIES, VOLCANO, colonies } from './rules.mjs';
+import { SIGN_WORDS } from './tale.mjs';
 import { FATES, GROUND_NAMES, PEOPLE } from './words.mjs';
 
 const SIDE = 34;
@@ -21,7 +23,7 @@ const MARKS = {
   stone: 'M-9 27l4 -7l4 7zM1 27l4 -5l4 5z',
 };
 /** Where the figures stand in a hexagon, when there are one, two, three or more species. */
-const [LEFT, RIGHT, UP, MID, DOWN] = [-11, 11, -16, -5, 6];
+const [LEFT, RIGHT, UP, MID, DOWN] = [-14, 14, -16, -5, 6];
 const POSTS = {
   1: [[0, MID]],
   2: [
@@ -80,6 +82,7 @@ export class Flat {
   }
   /** marks: as in relief.mjs. */
   show(match, marks = {}) {
+    const menaced = threatened(match);
     for (const place of LANDS) {
       const cell = this.cells[place];
       const here = dwellers(match, place);
@@ -87,11 +90,15 @@ export class Flat {
       const fate = marks.offered?.get(place);
       if (fate !== undefined) states.push('offered', PROSPECTS[fate]);
       if (match.sick?.place === place) states.push('sick');
+      if (menaced === place) states.push('menaced');
       cell.setAttribute('class', ['place', match.grounds[place], ...states].join(' '));
       for (const [name, value] of Object.entries({
         role: 'button',
         tabindex: 0,
-        'aria-label': described(match, place) + (fate === undefined ? '' : `: ${FATES[fate]}`),
+        'aria-label': [
+          described(match, place) + (fate === undefined ? '' : `: ${FATES[fate]}`),
+          ...(menaced === place ? [SIGN_WORDS[match.eruptions[match.turn]].label] : []),
+        ].join('. '),
         'aria-pressed': String(states.includes('chosen')),
       }))
         cell.setAttribute(name, value);
@@ -100,7 +107,7 @@ export class Flat {
         svg('path', { class: 'mark', d: MARKS[match.grounds[place]] }),
         ...here.flatMap(([species, many], i) => {
           const [x, y] = POSTS[here.length][i];
-          const size = here.length < 4 ? 19 : 14;
+          const size = here.length < 2 ? 19 : 14;
           return [
             inset(species, x - size / 2 - 3, y - size / 2, size),
             svg('text', { x: x + size / 2 - 2, y: y + 5 }, String(many)),

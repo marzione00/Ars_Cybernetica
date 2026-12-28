@@ -14,8 +14,7 @@ const one = (list, name) => name === undefined || list.includes(name);
 /** The session that was kept, or null. */
 export function resumed() {
   const { seed, players, skill, scenario, level, rules, log } = recall(KEPT) ?? {};
-  const named =
-    one(Object.keys(SKILLS), skill) && one(Object.keys(SCENARIOS), scenario) && one(LEVELS, level);
+  const named = one(Object.keys(SKILLS), skill) && one(SCENARIOS, scenario) && one(LEVELS, level);
   const sound =
     named &&
     Number.isSafeInteger(seed) &&

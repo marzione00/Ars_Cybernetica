@@ -1,38 +1,93 @@
-// What a scenario tells: how it opens, its seals, its levels, the signs of a turn, what a species may acquire, the moments
-// that are announced, and how it ends.
+// The words that the scenarios have in common: their goals and levels, the signs of a turn, what a species may acquire, the
+// moments that are announced, and how a match ends. What each one tells is in history.mjs.
 import { it } from '../common/i18n.mjs';
-import { number } from '../common/numbers.mjs';
+import { number, whole } from '../common/numbers.mjs';
+import { HISTORY } from './history.mjs';
 import { PEOPLE } from './words.mjs';
 
-export const OPENING = {
-  when: it`Due miliardi e quattrocento milioni di anni fa`,
-  title: it`La Grande Ossidazione`,
-  story: [
-    it`Il lettore governa Viridia, un’alga che ha imparato a nutrirsi di luce e lascia ossigeno. Il mare è verde di ferro disciolto, e una foschia di metano tiene calda l’isola sotto un Sole ancora debole.`,
-    it`Finché c’è ferro, il mare trattiene quell’ossigeno. Poi il metano comincerà a bruciare, e l’isola a raffreddarsi. Fermenta e Messoria non lo hanno mai incontrato, e ne saranno avvelenate.`,
-  ],
-  task: it`Tre sigilli, da avere alla fine del decimo turno`,
-};
-export const SEAL_WORDS = {
+const nameOf = species => PEOPLE[species].name;
+const reader = ({ person }) => nameOf(person);
+/** Each goal: its name, what it asks, given the laws and its measures, and what is said when only the others have been
+ *  reached. */
+export const GOAL_WORDS = {
   alive: { label: it`Isola viva`, about: () => it`la temperatura resta fra zero e quaranta gradi` },
+  first: {
+    label: it`Prima fra tutte`,
+    about: law => it`nessuna specie ha più punti di ${reader(law)}`,
+    missed: law => it`L’isola è abitabile, e un’altra specie ne ha tratto più vantaggio di ${reader(law)}.`,
+  },
+  all: {
+    label: it`Nessuno escluso`,
+    about: () => it`tutte le specie sono ancora sull’isola`,
+    missed: () => it`L’isola è abitabile, e ha perduto per sempre qualcuno dei suoi abitanti.`,
+  },
+  many: {
+    label: it`Popolo numeroso`,
+    about: (law, least) => it`almeno ${whole(least)} colonie di ${reader(law)}`,
+    missed: law => it`${reader(law)} è sopravvissuta con poche colonie, e il suo futuro è incerto.`,
+  },
+  lands: {
+    label: it`Terre abitate`,
+    about: (law, least) => it`almeno ${whole(least)} territori di ${reader(law)} e di chi si è fuso con lei`,
+    missed: law => it`L’isola è abitabile, e ${reader(law)} ne occupa ancora poco.`,
+  },
+  merged: {
+    label: it`Due in una`,
+    about: (law, other) => it`${reader(law)} si è fusa con ${nameOf(other)}`,
+    missed: (law, other) =>
+      it`${reader(law)} e ${nameOf(other)} sono rimaste separate, e l’ossigeno continua a dividerle.`,
+  },
   air: {
     label: it`Aria nuova`,
-    about: ({ breathable }) => it`l’ossigeno arriva almeno a ${number(breathable, 0)}`,
+    about: (law, least) => it`l’ossigeno arriva almeno a ${number(least, 0)}`,
+    missed: () =>
+      it`L’isola è abitabile, ma il ferro e il metano hanno consumato quasi tutto l’ossigeno. L’aria nuova dovrà attendere.`,
   },
-  first: { label: it`Prima fra tutte`, about: () => it`nessuna specie ha più punti di Viridia` },
+  carbon: {
+    label: it`Aria leggera`,
+    about: (law, most) => it`il carbonio non supera ${number(most, 0)}`,
+    missed: () => it`L’isola è abitabile, e la sua aria contiene ancora troppo carbonio.`,
+  },
+  warm: {
+    label: it`Tepore`,
+    about: (law, least) => it`la temperatura è almeno di ${number(least, 0)} gradi`,
+    missed: () => it`L’isola non è gelata, e resta troppo fredda per chi verrà dopo.`,
+  },
+  cool: {
+    label: it`Frescura`,
+    about: (law, most) => it`la temperatura non supera ${number(most, 0)} gradi`,
+    missed: () => it`L’isola resiste, e il calore è ormai vicino al limite.`,
+  },
+  mild: {
+    label: it`Clima mite`,
+    about: (law, least, most) => it`la temperatura è fra ${number(least, 0)} e ${number(most, 0)} gradi`,
+    missed: () => it`L’isola è abitabile, e il suo clima è ancora lontano dall’equilibrio.`,
+  },
+  clear: {
+    label: it`Senza ghiaccio`,
+    about: () => it`l’isola è libera dal ghiaccio`,
+    missed: () => it`L’isola è viva sotto il ghiaccio, che continua a riflettere la luce.`,
+  },
 };
-export const LEVEL_WORDS = {
-  clement: { label: it`clemente`, about: it`poco ferro nel mare, vicini prudenti` },
-  uncertain: { label: it`incerta`, about: it`Anhela egoista, Fermenta prudente, Messoria invidiosa` },
-  harsh: { label: it`aspra`, about: it`molto ferro, e tre vicini invidiosi che guardano lontano` },
-};
-/** The signs of a turn: what the volcano and the sea will do when it ends. */
+export const LEVEL_NAMES = { clement: it`clemente`, uncertain: it`incerta`, harsh: it`aspra` };
+const CHARACTERS = { selfish: it`egoista`, prudent: it`prudente`, envious: it`invidiosa` };
+/** How the neighbours of the reader play. */
+export function neighbours({ present, person, players, skill }) {
+  const list = present
+    .filter(species => species !== person)
+    .map(species => `${nameOf(species)} ${CHARACTERS[players[species]]}`)
+    .join(', ');
+  return skill === 'farsighted' ? it`${list}. Guardano lontano.` : `${list}.`;
+}
+/** The signs of a turn: what the volcano and the sky will do when it ends. */
 export const SIGN_WORDS = {
   quiet: { label: it`Quiete`, about: it`il Tifone tace` },
   gas: { label: it`Gas`, about: it`il Tifone scalderà l’aria` },
-  ash: { label: it`Cenere`, about: it`il Tifone oscurerà il Sole` },
+  ash: { label: it`Cenere`, about: it`l’aria si oscurerà` },
   upwelling: { label: it`Ferro`, about: it`dal fondo salirà altro ferro` },
-  tide: { label: it`Marea`, about: it`un territorio diverrà laguna` },
+  tide: { label: it`Marea`, about: it`il territorio viola diverrà laguna` },
+  lava: { label: it`Lava`, about: it`una colata coprirà il territorio viola` },
+  impact: { label: it`Asteroide`, about: it`cadrà sul territorio viola` },
 };
 /** What a species may acquire, and the talents with which it begins. */
 export const TRAIT_WORDS = {
@@ -48,38 +103,34 @@ export const TRAIT_WORDS = {
   roaming: { label: it`Migrazione`, about: it`si diffonde anche due territori più in là` },
   spores: { label: it`Spore`, about: it`l’ultima colonia di un fango sopravvive` },
   mat: { label: it`Tappeto`, about: it`vive bene su ogni terreno` },
+  roots: { label: it`Radici`, about: it`dove trasforma il terreno nasce una colonia` },
+  drift: { label: it`Deriva`, about: it`si diffonde ovunque sull’isola` },
 };
 /** The moments that are announced over the island: a title, and a line. */
 export const MOMENT_WORDS = {
   iron: () => [it`Il ferro è finito`, it`L’ossigeno resta nell’aria, e il metano comincia a bruciare.`],
   air: () => [it`L’aria è nuova`, it`C’è ossigeno abbastanza per chi lo respira.`],
+  ice: () => [it`Il ghiaccio avanza`, it`Riflette la luce, e l’isola si raffredda da sé.`],
+  thaw: () => [it`Il ghiaccio si ritira`, it`L’isola torna ad assorbire la luce.`],
   cold: () => [it`L’isola si copre di ghiaccio`, it`Sotto zero gradi perdono tutti.`],
   hot: () => [it`L’isola brucia`, it`Oltre quaranta gradi perdono tutti.`],
-  gone: ({ species }) => [it`${PEOPLE[species].name} non c’è più`, it`L’aria perde ciò che lasciava.`],
+  gone: ({ species }) => [it`${nameOf(species)} non c’è più`, it`L’aria perde ciò che lasciava.`],
 };
-/** The verdict, by how many seals have been won. */
-const VERDICTS = [
-  it`L’isola non ha retto`,
-  it`L’isola respira ancora`,
-  it`Un’isola nuova, quasi compiuta`,
-  it`L’età dell’ossigeno`,
-];
-export const verdict = seals => VERDICTS[seals.length];
-/** How it went, by the way the match ended and the seal that is missing. */
-export function epilogue({ over }, seals) {
-  if (over === 'lost')
-    return it`Viridia si è estinta, e nessuno produce più ossigeno. Il mare tornerà verde di ferro.`;
-  if (over === 'frozen')
-    return it`Bruciato il metano, mancava chi scaldasse l’aria. Il ghiaccio ha riflesso la luce ed è avanzato fino al mare.`;
-  if (over === 'burnt')
-    return it`Il carbonio si è accumulato più in fretta di quanto Viridia lo consumasse, e il calore ha superato ciò che la vita sopporta.`;
-  if (!seals.includes('air'))
-    return it`L’isola è abitabile, ma il ferro e il metano hanno consumato quasi tutto l’ossigeno. L’aria nuova dovrà attendere.`;
-  if (!seals.includes('first'))
-    return it`L’ossigeno di Viridia ha cambiato l’aria, e un’altra specie ne ha tratto più vantaggio di lei.`;
-  return it`Viridia ha cambiato l’aria senza rendere inabitabile l’isola, e la sua specie è la più diffusa. Nessuno l’aveva progettato.`;
+const ENDS = {
+  lost: law => it`${reader(law)} si è estinta, e l’isola prosegue senza di lei.`,
+  frozen: () =>
+    it`Nessuno ha più scaldato l’aria. Il ghiaccio ha riflesso la luce ed è avanzato fino al mare.`,
+  burnt: () =>
+    it`Il calore si è accumulato più in fretta di quanto l’isola potesse disperderlo, e ha superato ciò che la vita sopporta.`,
+};
+/** The verdict, by how many goals have been reached. */
+export const verdict = ({ law }, won) =>
+  [it`L’isola non ha retto`, it`L’isola respira ancora`, it`Un’isola quasi compiuta`][won.length] ??
+  HISTORY[law.id].triumph;
+/** How it went, by the way the match ended and the first goal that is missing. */
+export function epilogue({ over, law }, won) {
+  const { ends, won: told } = HISTORY[law.id];
+  if (over !== 'lasted') return ends?.[over] ?? ENDS[over](law);
+  const missing = law.goals.find(([name]) => !won.includes(name));
+  return missing ? GOAL_WORDS[missing[0]].missed(law, ...missing.slice(1)) : told;
 }
-export const EARTH = {
-  title: it`Dall’isola alla Terra`,
-  story: it`Sulla Terra l’ossigeno comparve stabilmente nell’aria circa 2.400 milioni di anni fa, per opera delle alghe azzurre. Secondo Robert Kopp e i suoi colleghi la perdita del metano avrebbe potuto coprire il pianeta di ghiaccio in circa un milione di anni. Chi non sopportava l’ossigeno sopravvisse nel fango, dove vive tuttora.`,
-};

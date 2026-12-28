@@ -1,10 +1,18 @@
 // The page of «Coabitanti»: the island, which fills the window, and under it the rules and the question of the game.
 import { both } from '../../site/assets/common/i18n.mjs';
+import { HISTORY } from '../../site/assets/game/history.mjs';
+import { SCENARIOS, lawOf } from '../../site/assets/game/laws.mjs';
 import { SPECIES } from '../../site/assets/game/rules.mjs';
+import { GOAL_WORDS } from '../../site/assets/game/tale.mjs';
 import { GAS_NAMES, GROUND_NAMES, PEOPLE } from '../../site/assets/game/words.mjs';
 import { scenePage, sections } from './unit.mjs';
 
 const cite = text => text.replace(/\*([^*]+)\*/g, '<cite>$1</cite>');
+const grid = (heads, rows) => `
+      <div class="wide" tabindex="0"><table>
+        <thead><tr>${heads.map(head => `<th scope="col">${both(...head)}</th>`).join('')}</tr></thead>
+        <tbody>${rows.join('')}</tbody>
+      </table></div>`;
 /** The six species, as the rules of the game describe them. */
 const table = () => {
   const heads = [
@@ -19,11 +27,24 @@ const table = () => {
     const cells = [GAS_NAMES[eats], GAS_NAMES[gives], GROUND_NAMES[ground].toLowerCase(), effect];
     return `<tr><th scope="row">${name}</th>${cells.map(cell => `<td>${cell}</td>`).join('')}</tr>`;
   });
-  return `
-      <div class="wide" tabindex="0"><table>
-        <thead><tr>${heads.map(head => `<th scope="col">${both(...head)}</th>`).join('')}</tr></thead>
-        <tbody>${rows.join('')}</tbody>
-      </table></div>`;
+  return grid(heads, rows);
+};
+/** The ten scenarios: when they happen, who is governed, what is asked on an uncertain island. */
+const agesTable = () => {
+  const heads = [
+    ['Età', 'Age'],
+    ['quando', 'when'],
+    ['si governa', 'you govern'],
+    ['sigilli', 'seals'],
+  ];
+  const rows = SCENARIOS.map(name => {
+    const { title, when } = HISTORY[name];
+    const { person, goals } = lawOf(name);
+    const asked = goals.map(([goal]) => GOAL_WORDS[goal].label.toLowerCase()).join(', ');
+    const cells = [when, PEOPLE[person].name, asked];
+    return `<tr><th scope="row">${title}</th>${cells.map(cell => `<td>${cell}</td>`).join('')}</tr>`;
+  });
+  return grid(heads, rows);
 };
 
 export const cohabitantsPage = () =>
@@ -63,19 +84,29 @@ export const cohabitantsPage = () =>
           table(),
         ],
         [
-          both('La Grande Ossidazione', 'The Great Oxidation'),
+          both('Le età dell’isola', 'The ages of the island'),
           [
             both(
-              'È il primo scenario del gioco. Il lettore governa Viridia per dieci turni, su un’isola che non ha ancora ossigeno. Quello che Viridia lascia nell’aria è trattenuto dal ferro del mare finché ce n’è, e soltanto dopo si accumula. Allora brucia il metano che teneva calda l’isola e avvelena Fermenta e Messoria, che trovano riparo nel fango. Tre sigilli premiano un’isola ancora abitabile, un’aria nuova e il primo posto fra le specie.',
-              'It is the first scenario of the game. The reader governs Viridia for ten turns, on an island that has no oxygen yet. What Viridia gives off is held back by the iron of the sea as long as there is some, and only then does it build up. It then burns the methane that kept the island warm and poisons Fermenta and Messoria, which find shelter in the mud. Three seals reward an island that is still habitable, a new air, and the first place among the species.',
+              'La campagna percorre in dieci scenari la storia della vita, dal Sole debole dei primi tempi a quello che un giorno sarà troppo forte. In ciascuno si governa una specie, su un’isola che ha regole proprie, e si cercano tre sigilli. Il primo è sempre un’isola ancora abitabile. Tre livelli cambiano le richieste e il carattere dei vicini, e il browser conserva i sigilli ottenuti.',
+              'The campaign goes through the history of life in ten scenarios, from the faint Sun of the first ages to the one that some day will be too strong. In each one you govern a species, on an island that has rules of its own, and look for three seals. The first is always an island that is still habitable. Three levels change what is asked and the character of the neighbours, and the browser keeps the seals that have been won.',
+            ),
+          ],
+          agesTable(),
+        ],
+        [
+          both('Che cosa cambia in uno scenario', 'What changes in a scenario'),
+          [
+            both(
+              'Le regole sono quelle della partita libera, con alcune aggiunte. Un territorio ospita quattro colonie. Ogni specie ha un talento, e in certi turni acquisisce una mutazione fra tre. Il segno di ogni turno è annunciato, e il territorio che sarà colpito dalla lava, dalla marea o dall’asteroide si illumina di viola.',
+              'The rules are those of the free match, with a few additions. A territory has room for four colonies. Every species has a talent, and at certain turns it acquires one mutation out of three. The sign of each turn is announced, and the territory that will be struck by the lava, by the tide or by the asteroid is lit in violet.',
             ),
             both(
-              'Le regole sono quelle della partita libera, con alcune aggiunte. Un territorio ospita quattro colonie. Ogni specie ha un talento, e al principio del secondo, del quinto e dell’ottavo turno acquisisce una mutazione fra tre. Il segno di ogni turno è annunciato, e dice che cosa faranno il Tifone e il mare. Sulle carte delle azioni si legge quante colonie e quale temperatura ne seguirebbero, se gli altri stessero fermi. I territori offerti sono verdi dove una nuova colonia fiorirebbe, gialli dove resisterebbe, rossi dove soffrirebbe.',
-              'The rules are those of the free match, with a few additions. A territory has room for four colonies. Every species has a talent, and at the beginning of the second, fifth and eighth turns it acquires one mutation out of three. The sign of each turn is announced, and tells what Typhon and the sea will do. The cards of the actions show how many colonies and what temperature would follow, if the others stood still. The territories on offer are green where a new colony would flourish, yellow where it would resist, red where it would suffer.',
+              'Sulle carte delle azioni si legge quante colonie e quale temperatura ne seguirebbero, se gli altri stessero fermi. I territori offerti sono verdi dove una nuova colonia fiorirebbe, gialli dove resisterebbe, rossi dove soffrirebbe.',
+              'The cards of the actions show how many colonies and what temperature would follow, if the others stood still. The territories on offer are green where a new colony would flourish, yellow where it would resist, red where it would suffer.',
             ),
             both(
-              'Chi si limita a riposare perde sempre l’isola, che si scalda troppo. Chi bada soltanto al turno presente ottiene i tre sigilli in poco più di un quarto delle partite di prova sull’isola incerta. Chi guarda lontano li ottiene quasi sempre, e spesso deve rinunciare a una crescita immediata.',
-              'Whoever only rests always loses the island, which grows too hot. Whoever minds only the present turn wins the three seals in little more than a quarter of the trial matches on the uncertain island. Whoever looks far ahead almost always wins them, and often has to give up an immediate growth.',
+              'Le leggi di ogni isola sono state cercate con migliaia di partite simulate. Chi riposa sempre non ottiene mai i tre sigilli. Chi bada soltanto al turno presente li ottiene qualche volta, e chi guarda lontano molto più spesso. A distinguerli è quasi sempre la rinuncia a una crescita immediata.',
+              'The laws of each island were sought with thousands of simulated matches. Whoever always rests never wins the three seals. Whoever minds only the present turn wins them now and then, and whoever looks far ahead much more often. What sets them apart is almost always giving up an immediate growth.',
             ),
           ],
         ],

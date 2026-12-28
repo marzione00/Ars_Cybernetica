@@ -13,8 +13,9 @@ export const MUTATIONS = [
   'division', // its colonies multiply more easily
   'builder', // the first territory where it spreads becomes its own ground
 ];
-/** The talents, which are not offered: 'bloom' spreads three colonies instead of two, 'spores' survive in the mud, 'mat'
- *  lives well on every ground, 'roaming' spreads two territories away. */
+/** The talents, which are not offered: 'bloom' spreads three colonies instead of two, 'roaming' spreads two territories
+ *  away, 'spores' survive in the mud, 'mat' lives well on every ground, 'roots' leave a colony more in the ground that
+ *  they transform, 'drift' reaches every territory. */
 export const OFFERED = 3;
 
 export const has = (match, species, trait) => match.traits?.[species].includes(trait) ?? false;
@@ -22,11 +23,13 @@ export const has = (match, species, trait) => match.traits?.[species].includes(t
 export function offers(match, species) {
   const random = generator(match.seed * 977 + match.turn * 31 + species);
   const useless = {
-    catalase: !match.law.poison.of.includes(species),
-    flagellum: has(match, species, 'roaming'),
+    catalase: !match.law.poison?.of.includes(species),
+    flagellum: has(match, species, 'roaming') || has(match, species, 'drift'),
+    builder: has(match, species, 'mat'),
   };
   const free = MUTATIONS.filter(one => !has(match, species, one) && !useless[one]);
-  return Array.from({ length: OFFERED }, () => free.splice(random.below(free.length), 1)[0]);
+  const many = Math.min(OFFERED, free.length);
+  return Array.from({ length: many }, () => free.splice(random.below(free.length), 1)[0]);
 }
 export const acquired = (match, species, trait) => ({
   ...match,

@@ -1,7 +1,9 @@
 // The end of a turn: everybody feeds and the air changes, who lives well multiplies and who lives badly withdraws, the
 // viruses find the densest population, the volcano breathes and the star grows.
+import { generator } from '../system/random.mjs';
 import { has } from './mutations.mjs';
 import {
+  AROUND,
   COLDEST,
   FALLS,
   GROWS,
@@ -57,19 +59,40 @@ function peopled(match) {
   }
   return { living, work };
 }
-/** The densest population of the island is halved, and its survivors remember the virus for a while. */
+/** The densest population of the island, among those that a virus can find: [how many, where], or nothing. */
+function densest(match, living, among) {
+  let [most, where] = [match.law.dense - 1, null];
+  living.forEach((many, i) => {
+    const species = i % MANY;
+    if (many > most && among(species) && !match.immune[species] && !has(match, species, 'biofilm'))
+      [most, where] = [many, i];
+  });
+  return where;
+}
+/** Where the virus of an age without rest strikes: the most widespread species, in the place where it is densest. */
+function hunted(match, living) {
+  const sums = SPECIES.map((_, species) => living.reduce((a, v, i) => a + (i % MANY === species ? v : 0), 0));
+  const most = Math.max(...sums);
+  const loose = { ...match, immune: match.immune.map(() => 0), law: { ...match.law, dense: 2 } };
+  return densest(loose, living, species => sums[species] === most);
+}
+/** The densest population of the island is halved, and its survivors remember the virus for a while. In an age without
+ *  rest it disappears, together with a colony in every place nearby. */
 function infected(match, living) {
   const immune = match.immune.map(turns => Math.max(0, turns - 1));
-  let [most, where] = [match.law.dense - 1, null];
-  if (match.rules.viruses)
-    living.forEach((many, i) => {
-      if (many > most && !match.immune[i % MANY] && !has(match, i % MANY, 'biofilm'))
-        [most, where] = [many, i];
-    });
+  const { hunts } = match.law;
+  const where = !match.rules.viruses
+    ? null
+    : hunts
+      ? hunted(match, living)
+      : densest(match, living, () => true);
   if (where === null) return { immune, sick: null };
-  living[where] = Math.floor(living[where] / 2);
-  immune[where % MANY] = MEMORY;
-  return { immune, sick: { place: Math.floor(where / MANY), species: where % MANY } };
+  const [place, species] = [Math.floor(where / MANY), where % MANY];
+  living[where] = hunts ? 0 : Math.floor(living[where] / 2);
+  if (hunts)
+    for (const next of NEAR[place]) if (living[next * MANY + species]) living[next * MANY + species] -= 1;
+  immune[species] = MEMORY;
+  return { immune, sick: { place, species } };
 }
 /** What passes through the air. When something is scarce, those who feed on it share it. */
 function exchanged(match, work) {
@@ -89,13 +112,13 @@ function exchanged(match, work) {
 }
 /** The iron of the sea takes the oxygen as long as it lasts; what is left burns the methane. It changes the air, and
  *  tells how much iron is left and how much oxygen it has bound. */
-function oxidized({ law, iron, air: before }, air, risen) {
-  if (!law.iron) return {};
+function oxidized({ law, iron = 0, air: before }, air, risen) {
+  if (!law.burning) return {};
   let left = iron + risen;
   // What rises from the bottom takes even the oxygen that was already in the air.
   const bound = Math.min(
     left,
-    Math.max(0, air.oxygen - before.oxygen) * law.binding + Math.min(risen, before.oxygen),
+    Math.max(0, air.oxygen - before.oxygen) * (law.binding ?? 0) + Math.min(risen, before.oxygen),
   );
   air.oxygen -= bound;
   left -= bound;
@@ -103,18 +126,56 @@ function oxidized({ law, iron, air: before }, air, risen) {
   air.methane -= burnt;
   air.carbon += burnt;
   air.oxygen -= Math.min(air.oxygen, burnt * 0.5);
-  return { iron: left, bound };
+  return law.iron ? { iron: left, bound } : {};
 }
-/** A tide: the driest territory beside most lagoons becomes a lagoon. */
-function flooded(match) {
+
+// ---- What strikes a territory
+/** The driest territory beside most lagoons, which a tide takes. */
+function lowest({ grounds }) {
   let [most, where] = [0, null];
   for (const place of LANDS) {
-    if (match.grounds[place] === 'water') continue;
-    const wet = NEAR[place].filter(one => match.grounds[one] === 'water').length;
+    if (grounds[place] === 'water') continue;
+    const wet = NEAR[place].filter(one => grounds[one] === 'water').length;
     if (wet > most) [most, where] = [wet, place];
   }
-  return where === null ? {} : { grounds: match.grounds.with(where, 'water'), wet: where };
+  return where;
 }
+const drawn = (match, places) =>
+  places[generator(match.seed * 613 + match.turn).below(places.length)] ?? null;
+/** The territory that each sign takes, or null where there is none. The next flow of lava finds a side of the Typhon that
+ *  is not stone yet; the asteroid falls far from the shore. */
+const AIMS = {
+  tide: lowest,
+  lava: match =>
+    drawn(
+      match,
+      AROUND.filter(place => match.grounds[place] !== 'stone'),
+    ),
+  impact: match =>
+    drawn(
+      match,
+      LANDS.filter(place => NEAR[place].length === 6),
+    ),
+};
+/** The territory that is threatened at the end of this turn: in a scenario everybody knows it. */
+export const threatened = match =>
+  match.law.signs && !match.over ? (AIMS[match.eruptions[match.turn]]?.(match) ?? null) : null;
+/** What a sign leaves of the territory that it takes, and of those nearby. It changes who lives there. */
+function struck(match, sign, living) {
+  const place = AIMS[sign]?.(match) ?? null;
+  if (place === null) return { struck: null };
+  if (sign !== 'tide') living.fill(0, place * MANY, (place + 1) * MANY);
+  if (sign === 'impact')
+    for (const next of NEAR[place])
+      for (let i = next * MANY; i < (next + 1) * MANY; i++) living[i] = Math.floor(living[i] / 2);
+  return { struck: place, grounds: match.grounds.with(place, sign === 'lava' ? 'stone' : 'water') };
+}
+/** Whether the island is covered with ice after a turn: it begins under a temperature, and ends only above a higher one. */
+function frozen({ ice }, next) {
+  if (!ice) return {};
+  return { iced: warmth({ ...next, iced: false }) < (next.iced ? ice.thaw : ice.below) };
+}
+
 /** What a reader knows of the end of this turn: in a scenario the signs are told, elsewhere nobody can foresee them. */
 export const awaited = match => (match.law.signs ? breathe(match) : breathe(match, null));
 /** eruption: what the volcano does; who looks ahead does not know it, and gives null. */
@@ -123,16 +184,20 @@ export function breathe(match, eruption = match.eruptions[match.turn]) {
   const { living, work } = peopled(match);
   const { air, clouds } = exchanged(match, work);
   const sea = oxidized(match, air, eruption === 'upwelling' ? DEEP : 0);
-  air.carbon += law.leak + (eruption === 'gas' ? GAS : 0);
+  air.carbon += law.leak + (law.rising ?? 0) * match.turn + (eruption === 'gas' ? GAS : 0);
+  if (eruption === 'lava') {
+    air.carbon += law.lava.carbon;
+    air.oxygen = Math.max(0, air.oxygen - law.lava.oxygen);
+  }
   const next = {
     ...match,
     ...infected(match, living),
+    ...struck(match, eruption, living),
     ...sea,
-    wet: null, // the territory that a tide has taken
-    ...(eruption === 'tide' && flooded(match)),
-    ...{ living, air, clouds, turn: match.turn + 1, ash: eruption === 'ash' },
+    ...{ living, air, clouds, turn: match.turn + 1, ash: eruption === 'ash' || eruption === 'impact' },
     resting: SPECIES.map(() => false),
   };
+  Object.assign(next, frozen(law, next));
   next.scores = match.scores.map((score, species) => score + total(next, species));
   const now = warmth(next);
   if (now < COLDEST) next.over = 'frozen';

@@ -16,21 +16,24 @@ import { held } from './goals.mjs';
 import { SEED as GUIDED } from './guide.mjs';
 import { Hand } from './hand.mjs';
 import { Herald } from './herald.mjs';
+import { HISTORY } from './history.mjs';
+import { SCENARIOS } from './laws.mjs';
 import { Meters } from './meters.mjs';
 import { People } from './people.mjs';
 import { Place } from './place.mjs';
+import { bestOf, record, won } from './record.mjs';
 import { Relief } from './relief.mjs';
 import { SPECIES, warmth } from './rules.mjs';
 import { resumed } from './saved.mjs';
 import * as score from './score.mjs';
 import { Session } from './session.mjs';
 import { Setup } from './setup.mjs';
-import { Finale, Opening } from './sheets.mjs';
+import { Ages, Finale, Opening } from './sheets.mjs';
 import { Story, ranking } from './story.mjs';
 import { Track } from './track.mjs';
 import { ENDINGS } from './words.mjs';
 
-const OXIDATION = '#ossidazione'; // the address that opens the scenario
+const ALL = '#eta'; // the address that opens the list of the ages; HISTORY has those of each one
 const scene = $('game');
 const chance = () => 1 + Math.floor(Math.random() * 1e6);
 let view = null;
@@ -99,28 +102,41 @@ function begin(options, guided) {
 const free = () => begin({ ...setup.options, seed: chance() });
 const guided = () =>
   begin({ seed: GUIDED, players: ['person', ...SPECIES.slice(1).map(() => 'selfish')] }, true);
-const scenario = (level, seed) => begin({ scenario: 'oxidation', level, seed });
-/** The opening of the scenario, over its island; whoever closes it finds the match that was there. */
-function opens() {
+const play = (scenario, level, seed) => begin({ scenario, level, seed });
+/** The island of a scenario behind a sheet; whoever leaves the sheet finds the match that was there. */
+function behind(scenario) {
   course.rest();
   herald.silent();
   finale.hide();
   scene.classList.remove('ended');
   view.fresh();
-  view.show(new Session({ scenario: 'oxidation' }).match);
+  view.show(new Session({ scenario }).match);
   view.wander(true);
-  opening.open([view.node, vista, tools.node, dock]);
+}
+const covered = () => [view.node, vista, tools.node, dock];
+function opens(scenario) {
+  behind(scenario);
+  opening.tell(scenario);
+  opening.open(covered());
+}
+/** The list of the ages, over the first island where there is still something to win. */
+function lists() {
+  const all = record();
+  behind(SCENARIOS.find(name => !bestOf(all[name]).seals) ?? SCENARIOS.at(-1));
+  ages.open(covered());
 }
 function returns() {
   view.wander(false);
   view.fresh();
   course.next();
 }
-const opening = new Opening({ begin: level => scenario(level), guided, free, returns });
+const ages = new Ages({ opens, guided, free, returns });
+const opening = new Opening({ begin: play, ages: lists, returns });
 const finale = new Finale({
-  again: () => scenario(course.session.level, course.session.seed),
-  other: () => scenario(course.session.level, chance()),
-  level: opens,
+  again: () => play(course.session.scenario, course.session.level, course.session.seed),
+  other: () => play(course.session.scenario, course.session.level, chance()),
+  next: opens,
+  ages: lists,
   look(match) {
     view.show(match);
     meters.show(match);
@@ -129,10 +145,17 @@ const finale = new Finale({
 const setup = new Setup({
   ...{ begin: free, guided, prefer },
   opens() {
-    opens();
-    opening.node.querySelector('.primary').focus({ preventScroll: true });
+    lists();
+    ages.node.querySelector('ol button').focus({ preventScroll: true });
   },
 });
+/** What the address asks for: a scenario, the list of all of them, or nothing. */
+function addressed() {
+  const scenario = SCENARIOS.find(name => location.hash === '#' + HISTORY[name].path);
+  if (scenario) opens(scenario);
+  else if (location.hash === ALL) lists();
+  return Boolean(scenario) || location.hash === ALL;
+}
 
 // ---- What is drawn
 /** Draws everything. told: the territories of the last move; seeds: from where its new colonies come. */
@@ -179,6 +202,7 @@ function ended() {
   say(`${ENDINGS[match.over]} ${it`Punti: ${ranking(match)}.`}`);
   score.ending(sound, match.law.id ? held(match).length : Number(match.over === 'lasted'));
   if (match.law.id) {
+    won(session.scenario, session.level ?? 'uncertain', held(match).length);
     scene.classList.add('ended');
     finale.show(session);
     overview(true);
@@ -266,7 +290,7 @@ const dock = el(
   hand.node,
   track.node,
 );
-lay('game-parts', herald.node, vista, tools.node, dock, finale.node, opening.node);
+lay('game-parts', herald.node, vista, tools.node, dock, finale.node, opening.node, ages.node);
 fill(scene);
 const { kind, forced } = preferred();
 look(kind, forced);
@@ -274,8 +298,8 @@ tools.open('air');
 if (innerWidth <= NARROW) scene.classList.add('closed');
 const kept = resumed();
 begin(kept ?? { ...setup.options, seed: chance() });
-if (!kept || location.hash === OXIDATION) opens();
-addEventListener('hashchange', () => location.hash === OXIDATION && opens());
+if (!addressed() && !kept) opens(SCENARIOS[0]);
+addEventListener('hashchange', addressed);
 attend({ dress: () => view.dress(), room: () => scene.clientWidth, renew: () => overview(false) });
 for (const event of ['resize', 'scroll']) addEventListener(event, () => view.awake(), { passive: true });
 document.documentElement.dataset.ready = 'true';

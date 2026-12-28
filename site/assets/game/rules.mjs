@@ -15,9 +15,9 @@ const FRUGAL = 0.6; // how much of the food is enough, for who is content with l
 const STRANGE = 0.7; // how well one lives on a ground that is not one's own
 const COMPANY = 1.25; // how much better, beside those with whom one exchanges something
 
-/** Every species transforms something into something else, and prefers a ground. */
+/** Every species transforms something into something else, and prefers a ground; light: it lives of the light. */
 export const SPECIES = [
-  { name: 'viridia', eats: 'carbon', gives: 'oxygen', ground: 'water' },
+  { name: 'viridia', eats: 'carbon', gives: 'oxygen', ground: 'water', light: true },
   { name: 'anhela', eats: 'oxygen', gives: 'carbon', ground: 'meadow' },
   { name: 'fermenta', eats: 'carbon', gives: 'methane', ground: 'mud' },
   { name: 'messoria', eats: 'methane', gives: 'carbon', ground: 'stone' },
@@ -37,6 +37,8 @@ export const VOLCANO = PLACES.findIndex(([q, r]) => !q && !r);
 export const LANDS = PLACES.map((_, place) => place).filter(place => place !== VOLCANO);
 const apart = ([q, r], [a, b]) => Math.max(Math.abs(a - q), Math.abs(b - r), Math.abs(a + b - q - r));
 export const NEAR = PLACES.map((one, i) => LANDS.filter(j => i !== VOLCANO && apart(one, PLACES[j]) === 1));
+/** The territories around the volcano. */
+export const AROUND = LANDS.filter(place => apart(PLACES[VOLCANO], PLACES[place]) === 1);
 const CORNERS = LANDS.filter(place => {
   const [q, r] = PLACES[place];
   return [q, r, -q - r].filter(far => Math.abs(far) === RADIUS).length === 2;
@@ -62,19 +64,19 @@ export const linked = (a, b) =>
   a !== b && (SPECIES[a].eats === SPECIES[b].gives || SPECIES[b].eats === SPECIES[a].gives);
 
 // ---- The climate, and the life that it allows
-export const warmth = ({ air, turn, clouds, ash, rules, law }) =>
+export const warmth = ({ air, turn, clouds, ash, iced, rules, law }) =>
   law.mild +
   WARMS.carbon * (air.carbon - law.start.carbon) +
   WARMS.methane * (air.methane - law.start.methane) +
   law.star * turn -
   (rules.clouds ? SHADE * clouds : 0) -
-  (ash ? ASH : 0);
+  (ash ? ASH : 0) -
+  (iced ? law.ice.chill : 0);
 const food = (match, species) => {
-  const { eats } = SPECIES[species];
-  return Math.min(
-    1,
-    match.air[eats] / (match.law.enough[eats] * (has(match, species, 'thrift') ? FRUGAL : 1)),
-  );
+  const { eats, light } = SPECIES[species];
+  const { enough, dark = 1 } = match.law;
+  const wanted = enough[eats] * (has(match, species, 'thrift') ? FRUGAL : 1);
+  return Math.min(1, match.air[eats] / wanted) * (light && match.ash ? dark : 1);
 };
 /** How well a species bears the temperature: one where it prefers it, zero at the limit of its tolerance. */
 function comfort(match, species, now = warmth(match)) {
@@ -82,10 +84,16 @@ function comfort(match, species, now = warmth(match)) {
   const limit = away < 0 && has(match, species, 'pigment') ? HARDY : TOLERANCE;
   return Math.max(0, 1 - (away / limit) ** 2);
 }
+/** Whether the oxygen harms a species: some have a remedy, and in some ages it is enough to merge with who breathes. */
+function poisoned(match, species) {
+  const { poison, refuge } = match.law;
+  if (!poison?.of.includes(species) || has(match, species, 'catalase')) return false;
+  return !(refuge && SPECIES[match.unions[species]]?.eats === 'oxygen');
+}
 /** What is left of the vigour of a species where the oxygen is a poison for it: the mud shelters from it. */
 function spared(match, species, place) {
   const { poison } = match.law;
-  if (!poison?.of.includes(species) || has(match, species, 'catalase')) return 1;
+  if (!poisoned(match, species)) return 1;
   const harm = Math.min(1, Math.max(0, (match.air.oxygen - poison.from) / (poison.to - poison.from)));
   return 1 - harm * (match.grounds[place] === poison.shelter ? poison.sheltered : 1);
 }
@@ -160,6 +168,8 @@ export function begin({ seed = 1, best, rules, law = CLASSIC } = {}) {
     immune: SPECIES.map(() => 0), // turns during which the survivors of an epidemic remember the virus
     sick: null, // where the last epidemic was, and of whom
     over: null,
-    ...(law.talents && { traits: law.talents, iron: law.iron }),
+    ...(law.talents && { traits: law.talents }),
+    ...(law.iron && { iron: law.iron }),
+    ...(law.ice && { iced: law.ice.begins }),
   };
 }

@@ -4,8 +4,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { awaited, breathe, fate } from '../../site/assets/game/breath.mjs';
 import { forecast, prospect } from '../../site/assets/game/forecast.mjs';
-import { SEALS, held } from '../../site/assets/game/goals.mjs';
-import { CLASSIC, LEVELS, SCENARIOS, lawOf } from '../../site/assets/game/laws.mjs';
+import { held } from '../../site/assets/game/goals.mjs';
+import { AGES } from '../../site/assets/game/ages.mjs';
+import { CLASSIC, LEVELS, lawOf } from '../../site/assets/game/laws.mjs';
 import { moments } from '../../site/assets/game/moments.mjs';
 import { between, moodOf, skyWith } from '../../site/assets/game/mood.mjs';
 import { allows, move, rival, seedsOf, targets } from '../../site/assets/game/moves.mjs';
@@ -25,13 +26,7 @@ import {
   warmth,
 } from '../../site/assets/game/rules.mjs';
 import { Session, replayed } from '../../site/assets/game/session.mjs';
-import {
-  LEVEL_WORDS,
-  MOMENT_WORDS,
-  SEAL_WORDS,
-  SIGN_WORDS,
-  TRAIT_WORDS,
-} from '../../site/assets/game/tale.mjs';
+import { MOMENT_WORDS, TRAIT_WORDS } from '../../site/assets/game/tale.mjs';
 import { skyOf } from '../../site/assets/relief/light.mjs';
 
 const [VIRIDIA, ANHELA, FERMENTA, MESSORIA] = [0, 1, 2, 3];
@@ -47,8 +42,7 @@ const vigourAt = (match, species, place) => vigour(match, species, place, lives(
 
 test('l’isola del Grande Ossidazione ha quattro specie, i terreni voluti e un livello fra tre', () => {
   assert.equal(lawOf(undefined), CLASSIC);
-  assert.deepEqual(Object.keys(SCENARIOS.oxidation.levels), LEVELS);
-  assert.deepEqual(Object.keys(LEVEL_WORDS), LEVELS);
+  assert.deepEqual(Object.keys(AGES.oxidation.levels), LEVELS);
   for (const level of LEVELS) {
     const session = new Session({ scenario: 'oxidation', level });
     assert.equal(session.players[VIRIDIA], 'person');
@@ -84,9 +78,9 @@ test('la marea fa di un territorio una laguna', () => {
   const match = start();
   const next = breathe(match, 'tide');
   const wet = match.grounds.flatMap((ground, place) => (ground === next.grounds[place] ? [] : [place]));
-  assert.deepEqual(wet, [next.wet]);
-  assert.equal(next.grounds[next.wet], 'water');
-  assert.ok(NEAR[next.wet].some(place => match.grounds[place] === 'water'));
+  assert.deepEqual(wet, [next.struck]);
+  assert.equal(next.grounds[next.struck], 'water');
+  assert.ok(NEAR[next.struck].some(place => match.grounds[place] === 'water'));
 });
 test('l’ossigeno avvelena Fermenta e Messoria, meno nel fango, e la catalasi le salva', () => {
   const before = start();
@@ -156,12 +150,13 @@ test('ogni mutazione e ogni talento cambiano qualcosa', () => {
   assert.equal(colonies(breathe(only(mud, [place, MESSORIA, 1]), 'quiet'), place, MESSORIA), 0);
 });
 test('i sigilli si tengono finché l’isola vive, e i momenti si annunciano una volta sola', () => {
-  assert.deepEqual(Object.keys(SEAL_WORDS), SEALS);
+  const ALL = ['alive', 'air', 'first'];
+  const [[, breathable]] = law.goals.filter(([name]) => name === 'air');
   const match = start();
   assert.deepEqual(held(match), ['alive']);
-  const best = { ...match, scores: [9, 4, 4, 9, 0, 0], air: { ...match.air, oxygen: law.breathable } };
-  assert.deepEqual(held(best), SEALS);
-  assert.deepEqual(held({ ...best, over: 'lasted' }), SEALS);
+  const best = { ...match, scores: [9, 4, 4, 9, 0, 0], air: { ...match.air, oxygen: breathable } };
+  assert.deepEqual(held(best), ALL);
+  assert.deepEqual(held({ ...best, over: 'lasted' }), ALL);
   assert.deepEqual(held({ ...best, over: 'frozen' }), []);
   const kinds = (a, b) => moments(a, b).map(({ kind }) => kind);
   assert.deepEqual(kinds(match, { ...match, iron: 0 }), ['iron']);
@@ -172,7 +167,6 @@ test('i sigilli si tengono finché l’isola vive, e i momenti si annunciano una
   const alone = only(match, [homes(match, VIRIDIA)[0], VIRIDIA, 2]);
   assert.deepEqual(kinds(match, alone), ['gone', 'gone', 'gone']);
   assert.ok(['iron', 'air', 'cold', 'hot', 'gone'].every(kind => kind in MOMENT_WORDS));
-  assert.ok(law.signs.every(sign => sign in SIGN_WORDS));
   assert.equal(breathe(only(match, [homes(match, ANHELA)[0], ANHELA, 2]), 'quiet').over, 'lost');
 });
 test('ciò che si prevede accade, se gli altri stanno fermi', () => {

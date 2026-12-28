@@ -2038,6 +2038,123 @@ export default {
   'Mutazioni offerte': 'Mutations on offer',
   // game/herald.mjs
   'Turno {0} di {1}': 'Turn {0} of {1}',
+  // game/history.mjs
+  'Il Sole debole': 'The faint Sun',
+  'Quattro miliardi di anni fa': 'Four billion years ago',
+  'Il Sole dà un quarto di luce in meno di oggi, e l’isola è quasi gelata. Il lettore governa Fermenta, un microbo del fango che prende il carbonio e lascia metano.':
+    'The Sun gives a quarter less light than today, and the island is almost frozen. The reader governs Fermenta, a microbe of the mud that takes carbon and gives off methane.',
+  'Un’unità di metano scalda quanto due di carbonio. Viridia intanto consuma carbonio, Messoria consuma metano, e l’aria si raffredda. L’isola vivrà se Fermenta saprà scaldarla in tempo.':
+    'A unit of methane warms as much as two of carbon. Meanwhile Viridia consumes carbon, Messoria consumes methane, and the air cools. The island will live if Fermenta can warm it in time.',
+  'L’isola è tiepida': 'The island is warm',
+  'Fermenta ha scaldato l’isola con ciò che abbandonava, e l’ha resa abitabile anche per le altre specie.':
+    'Fermenta has warmed the island with what it left behind, and has made it habitable for the other species too.',
+  'Quattro miliardi di anni fa la Terra riceveva un quarto di luce in meno, eppure aveva mari liquidi. Fra le spiegazioni vi è un’aria ricca di anidride carbonica e di metano. Secondo James Kasting microbi simili a Fermenta avrebbero potuto produrne abbastanza da impedire il gelo. La composizione di quell’aria resta incerta.':
+    'Four billion years ago the Earth received a quarter less light, and yet it had liquid seas. One explanation is an air rich in carbon dioxide and methane. According to James Kasting microbes similar to Fermenta could have produced enough of it to prevent the frost. The composition of that air remains uncertain.',
+  'La Grande Ossidazione': 'The Great Oxidation',
+  'Due miliardi e quattrocento milioni di anni fa': 'Two billion four hundred million years ago',
+  'Il lettore governa Viridia, un’alga che ha imparato a nutrirsi di luce e lascia ossigeno. Il mare è verde di ferro disciolto, e una foschia di metano tiene calda l’isola sotto un Sole ancora debole.':
+    'The reader governs Viridia, an alga that has learnt to feed on light and gives off oxygen. The sea is green with dissolved iron, and a haze of methane keeps the island warm under a Sun that is still faint.',
+  'Finché c’è ferro, il mare trattiene quell’ossigeno. Poi il metano comincerà a bruciare, e l’isola a raffreddarsi. Fermenta e Messoria non lo hanno mai incontrato, e ne saranno avvelenate.':
+    'As long as there is iron, the sea holds that oxygen back. Then the methane will begin to burn, and the island to cool. Fermenta and Messoria have never met oxygen, and it will poison them.',
+  'L’età dell’ossigeno': 'The age of oxygen',
+  'Viridia ha cambiato l’aria senza rendere inabitabile l’isola, e la sua specie è la più diffusa. Nessuno l’aveva progettato.':
+    'Viridia has changed the air without making the island uninhabitable, and no species is more widespread. Nobody had planned it.',
+  'Viridia si è estinta, e nessuno produce più ossigeno. Il mare tornerà verde di ferro.':
+    'Viridia is extinct, and nobody produces oxygen any more. The sea will turn green with iron again.',
+  'Bruciato il metano, mancava chi scaldasse l’aria. Il ghiaccio ha riflesso la luce ed è avanzato fino al mare.':
+    'Once the methane had burnt, nobody was left to warm the air. The ice reflected the light and advanced as far as the sea.',
+  'Il carbonio si è accumulato più in fretta di quanto Viridia lo consumasse, e il calore ha superato ciò che la vita sopporta.':
+    'Carbon built up faster than Viridia consumed it, and the heat went beyond what life can bear.',
+  'Sulla Terra l’ossigeno comparve stabilmente nell’aria circa 2.400 milioni di anni fa, per opera delle alghe azzurre. Secondo Robert Kopp e i suoi colleghi la perdita del metano avrebbe potuto coprire il pianeta di ghiaccio in circa un milione di anni. Chi non sopportava l’ossigeno sopravvisse nel fango, dove vive tuttora.':
+    'On Earth oxygen appeared in the air for good about 2,400 million years ago, through the work of the blue-green algae. According to Robert Kopp and his colleagues the loss of methane could have covered the planet with ice in about a million years. Those who could not bear oxygen survived in the mud, where they still live.',
+  'La vita in comune': 'Living together',
+  'Fra due e un miliardo di anni fa': 'Between two and one billion years ago',
+  'L’ossigeno si è diffuso ovunque, e avvelena chi non lo sa usare. Il lettore governa Anhela, che ha imparato a respirarlo. Fermenta vive nel fango, e ne è minacciata.':
+    'Oxygen has spread everywhere, and poisons those who cannot use it. The reader governs Anhela, which has learnt to breathe it. Fermenta lives in the mud, and is threatened by it.',
+  'Se le due specie si fondono, Anhela consuma l’ossigeno per entrambe e Fermenta smette di temerlo. Devono prima abitare lo stesso territorio, e qualcun altro potrebbe arrivare prima.':
+    'If the two species merge, Anhela consumes the oxygen for both and Fermenta no longer fears it. They must first live in the same territory, and someone else might get there before.',
+  'Una cellula nuova': 'A new cell',
+  'Due specie che si contendevano il fango vivono ormai come una sola, e ciascuna abita dove prima non avrebbe resistito.':
+    'Two species that contended for the mud now live as one, and each inhabits places where it could not have held out before.',
+  'I mitocondri, nei quali le nostre cellule bruciano il nutrimento, discendono da batteri accolti in un’altra cellula. Holly Betts e i suoi colleghi collocano quell’incontro fra 2.053 e 1.210 milioni di anni fa. Lynn Margulis ne scrisse nel 1967, dopo una quindicina di rifiuti.':
+    'The mitochondria, in which our cells burn their food, descend from bacteria taken into another cell. Holly Betts and her colleagues place that meeting between 2,053 and 1,210 million years ago. Lynn Margulis wrote about it in 1967, after some fifteen rejections.',
+  'La Terra ghiacciata': 'The frozen Earth',
+  'Settecento milioni di anni fa': 'Seven hundred million years ago',
+  'L’isola è fredda, e il ghiaccio riflette la luce. Quando si estende raffredda l’aria ancora di più, e si ritira soltanto se il Tifone ha accumulato abbastanza carbonio.':
+    'The island is cold, and ice reflects the light. When it spreads it cools the air still further, and it withdraws only if Typhon has built up enough carbon.',
+  'Il lettore governa Messoria, che consuma metano e lascia carbonio. La sua prosperità raffredda tutti, e qualche volta le converrà moderarsi.':
+    'The reader governs Messoria, which consumes methane and gives off carbon. Its prosperity cools everybody, and now and then it will do well to restrain itself.',
+  'Il disgelo': 'The thaw',
+  'Messoria ha saputo fermarsi in tempo. Il ghiaccio si è ritirato, e la specie che lo favoriva è la più diffusa.':
+    'Messoria was able to stop in time. The ice has withdrawn, and the species that favoured it is the most widespread.',
+  'Rocce che hanno fra i sei e i settecento milioni di anni conservano i massi lasciati dai ghiacciai vicino all’equatore. Secondo Joseph Kirschvink la Terra ne uscì grazie ai vulcani, che per milioni di anni versarono anidride carbonica in un’aria nella quale le rocce, coperte di ghiaccio, non la consumavano più.':
+    'Rocks between six and seven hundred million years old hold the boulders that glaciers left near the equator. According to Joseph Kirschvink the Earth came out of it thanks to the volcanoes, which for millions of years poured carbon dioxide into an air from which the rocks, covered with ice, no longer removed it.',
+  'Le prime foreste': 'The first forests',
+  'Trecentottanta milioni di anni fa': 'Three hundred and eighty million years ago',
+  'L’aria è calda e satura di carbonio. Il lettore governa Textoria, che scioglie le pietre con il carbonio e ne ricava sali.':
+    'The air is hot and full of carbon. The reader governs Textoria, which dissolves the stones with carbon and draws salts from them.',
+  'Togliere carbonio rinfresca l’isola, e per un tratto giova a tutti. Textoria può però spingersi troppo oltre, e Nubilia trasforma i suoi sali in nubi che raffreddano ancora.':
+    'Removing carbon refreshes the island, and for a while it benefits everybody. Textoria may however go too far, and Nubilia turns its salts into clouds that cool it further.',
+  'L’ombra delle foreste': 'The shade of the forests',
+  'Textoria ha rinfrescato l’isola, e si è fermata prima del gelo.':
+    'Textoria has refreshed the island, and has stopped before the frost.',
+  'Quando comparvero le prime foreste, circa trecentottanta milioni di anni fa, le radici attaccarono il suolo in profondità. L’anidride carbonica diminuì, e con ogni probabilità ciò contribuì a una lunga epoca glaciale. Gli alberi vi avevano guadagnato potassio.':
+    'When the first forests appeared, about three hundred and eighty million years ago, their roots attacked the soil in depth. Carbon dioxide fell, and in all likelihood this contributed to a long glacial age. The trees had gained potassium from it.',
+  'La grande moria': 'The great dying',
+  'Duecentocinquantadue milioni di anni fa': 'Two hundred and fifty-two million years ago',
+  'Il Tifone si è spaccato. Le colate coprono i territori che lo circondano, scaldano l’aria e ne tolgono ossigeno. Il territorio che ne sarà coperto si illumina di viola.':
+    'Typhon has split open. Its flows cover the territories that surround it, warm the air and take oxygen from it. The territory that will be covered is lit in violet.',
+  'Il lettore governa Anhela, che di quell’ossigeno vive. Sull’isola abitano sei specie, e nessuna deve andare perduta.':
+    'The reader governs Anhela, which lives on that oxygen. Six species inhabit the island, and none must be lost.',
+  'Nessuno è perduto': 'Nobody is lost',
+  'Le colate si sono fermate, e le sei specie sono ancora sull’isola. Sulla Terra andò molto peggio.':
+    'The flows have stopped, and the six species are still on the island. On Earth it went much worse.',
+  'Alla fine del Permiano, circa 252 milioni di anni fa, enormi eruzioni nell’attuale Siberia scaldarono la Terra. Justin Penn e i suoi colleghi hanno calcolato che gli oceani perdettero circa l’ottanta per cento dell’ossigeno. Si stima che sia scomparso il novantasei per cento delle specie marine.':
+    'At the end of the Permian, about 252 million years ago, enormous eruptions in what is now Siberia warmed the Earth. Justin Penn and his colleagues calculated that the oceans lost about eighty per cent of their oxygen. An estimated ninety-six per cent of marine species disappeared.',
+  'La notte dell’asteroide': 'The night of the asteroid',
+  'Sessantasei milioni di anni fa': 'Sixty-six million years ago',
+  'Alla fine del terzo turno un asteroide cadrà sull’isola. Distruggerà il territorio illuminato di viola, e dimezzerà la popolazione di quelli vicini.':
+    'At the end of the third turn an asteroid will fall on the island. It will destroy the territory lit in violet, and halve the population of those nearby.',
+  'Il lettore governa Viridia, che vive di luce. Per quattro turni la polvere le lascerà ben poco cibo. Conviene arrivarvi numerosi, e quando manca la luce può convenire moderarsi.':
+    'The reader governs Viridia, which lives on light. For four turns the dust will leave it very little food. It is best to reach that point in large numbers, and when light is lacking restraint may pay.',
+  'Il mattino dopo': 'The morning after',
+  'Viridia ha attraversato la notte, e al ritorno della luce era pronta a diffondersi.':
+    'Viridia has come through the night, and when the light returned it was ready to spread.',
+  'L’asteroide di Chicxulub cadde sessantasei milioni di anni fa. Secondo i calcoli di Cem Berk Senel e dei suoi colleghi la polvere finissima sollevata dall’urto sospese la fotosintesi per circa 620 giorni. Scomparvero tre quarti delle specie, e con esse tutti i dinosauri tranne gli uccelli.':
+    'The asteroid of Chicxulub fell sixty-six million years ago. According to the calculations of Cem Berk Senel and his colleagues the very fine dust raised by the impact halted photosynthesis for about 620 days. Three quarters of the species disappeared, and with them all the dinosaurs except the birds.',
+  'La corsa della Regina Rossa': 'The race of the Red Queen',
+  'In ogni tempo': 'At all times',
+  'A ogni turno un virus cerca la specie più diffusa, e la colpisce dove è più fitta. Vi distrugge tutte le sue colonie, e ne uccide una in ogni territorio vicino.':
+    'At every turn a virus looks for the most widespread species, and strikes it where it is densest. There it destroys all its colonies, and it kills one in every territory nearby.',
+  'Il lettore governa Fermenta. Chi è in testa ha più da perdere, e deve cambiare per restarvi. Le mutazioni sono quattro.':
+    'The reader governs Fermenta. Whoever leads has more to lose, and has to change to stay there. There are four mutations.',
+  'Di corsa, e ancora in testa': 'Running, and still ahead',
+  'Fermenta ha resistito a un virus che non smetteva di cercarla, e per restare dov’era ha dovuto cambiare quattro volte.':
+    'Fermenta has withstood a virus that never stopped looking for it, and to stay where it was it had to change four times.',
+  'Leigh Van Valen chiamò «Regina Rossa» la corsa di chi deve mutare senza sosta per non arretrare rispetto agli altri. Curtis Suttle stima che nei mari i virus uccidano ogni giorno circa un quinto della massa dei microbi. Si ritiene che colpiscano di preferenza le specie più numerose, e che così impediscano a una sola di occupare tutto.':
+    'Leigh Van Valen gave the name “Red Queen” to the race of those who must change without rest so as not to fall behind the others. Curtis Suttle estimates that in the seas viruses kill about a fifth of the mass of microbes every day. They are thought to strike the most numerous species first, and so to prevent any one of them from occupying everything.',
+  'L’età del fuoco': 'The age of fire',
+  Oggi: 'Today',
+  'Sulla riva qualcuno ha scoperto che le foreste sepolte bruciano. A ogni turno l’aria riceve più carbonio di prima, e l’isola si scalda.':
+    'On the shore someone has discovered that buried forests burn. At every turn the air receives more carbon than before, and the island warms.',
+  'Il lettore governa Textoria, che lega il carbonio alla pietra. Da sola non basterà, e dovrà lasciare spazio a chi raffredda l’aria con lei.':
+    'The reader governs Textoria, which binds carbon to stone. Alone it will not be enough, and it will have to leave room for those who cool the air with it.',
+  'Il fuoco sotto controllo': 'The fire under control',
+  'Il carbonio non cresce più come i fuochi vorrebbero. L’isola ha guadagnato tempo, e i fuochi sono ancora accesi.':
+    'Carbon no longer grows as the fires would have it. The island has gained time, and the fires are still burning.',
+  'Nel 1750 l’aria conteneva circa 278 parti per milione di anidride carbonica, nel 2025 circa 425. Le rocce la consumano, in tempi assai più lunghi dei nostri. Timothy Lenton e Bruno Latour hanno chiamato Gaia 2.0 una Terra nella quale una parte della regolazione sia consapevole.':
+    'In 1750 the air contained about 278 parts per million of carbon dioxide, in 2025 about 425. The rocks consume it, over times far longer than ours. Timothy Lenton and Bruno Latour gave the name Gaia 2.0 to an Earth in which part of the regulation is conscious.',
+  'La sera del Sole': 'The evening of the Sun',
+  'Fra un miliardo di anni': 'A billion years from now',
+  'Il Sole è cresciuto, e a ogni turno scalda di più. Togliere carbonio dall’aria rinfresca l’isola, e insieme affama chi se ne nutre.':
+    'The Sun has grown, and warms more at every turn. Removing carbon from the air refreshes the island, and at the same time starves those who feed on it.',
+  'Il lettore governa Nubilia, che trasforma i sali in nubi. Senza Textoria non avrebbe sali, e senza le altre specie Textoria non avrebbe carbonio.':
+    'The reader governs Nubilia, which turns salts into clouds. Without Textoria it would have no salts, and without the other species Textoria would have no carbon.',
+  'Una lunga sera': 'A long evening',
+  'L’isola ha retto per dodici turni un Sole che cresceva. La temperatura dipendeva da tutte le specie, e nessuna la governava.':
+    'For twelve turns the island has withstood a growing Sun. The temperature depended on every species, and none of them governed it.',
+  'Il Sole diventa lentamente più luminoso. Ken Caldeira e James Kasting calcolarono nel 1992 che una vita fondata sulle piante potrebbe durare ancora fra 900 e 1.500 milioni di anni, finché verrà meno l’anidride carbonica o il calore sarà eccessivo. Che le nubi possano rimediarvi, come fa Nubilia, è un’ipotesi che le misure non hanno confermato.':
+    'The Sun is slowly growing brighter. Ken Caldeira and James Kasting calculated in 1992 that a life founded on plants could last another 900 to 1,500 million years, until carbon dioxide fails or the heat is excessive. That clouds might remedy it, as Nubilia does, is a hypothesis that measurements have not confirmed.',
   // game/main.mjs
   Annulla: 'Undo',
   'Avanti veloce': 'Fast forward',
@@ -2053,8 +2170,6 @@ export default {
   'Isola intera': 'Whole island',
   // game/meters.mjs
   calore: 'heat',
-  ferro: 'iron',
-  metano: 'methane',
   Sigilli: 'Seals',
   'ora sì': 'held now',
   'non ancora': 'not yet',
@@ -2077,7 +2192,8 @@ export default {
   'Gli altri sono': 'The others are',
   'le nubi raffreddano': 'clouds cool',
   'i virus colpiscono chi è fitto': 'viruses strike whoever is dense',
-  Scenario: 'Scenario',
+  Scenari: 'Scenarios',
+  'Le età dell’isola': 'The ages of the island',
   'Partita libera': 'Free match',
   'Nuova isola': 'New island',
   'Partita guidata': 'Guided match',
@@ -2093,11 +2209,18 @@ export default {
   // game/sheets.mjs
   ottenuto: 'won',
   mancato: 'missed',
+  'Dieci scenari, dal primo Sole all’ultimo. In ciascuno si governa una specie, e si cercano tre sigilli.':
+    'Ten scenarios, from the first Sun to the last. In each one you govern a species, and look for three seals.',
+  'Sigilli: {0} di {1}': 'Seals: {0} of {1}',
+  'sigilli {0} su {1}, isola {2}': 'seals {0} out of {1}, {2} island',
+  'nessun sigillo': 'no seal',
+  'Tre sigilli, da avere alla fine del turno {0}': 'Three seals, to be held at the end of turn {0}',
   Comincia: 'Begin',
+  'Tutte le età': 'All the ages',
   'La temperatura alla fine di ogni turno': 'The temperature at the end of each turn',
-  'Ossigeno, ferro e metano alla fine di ogni turno': 'Oxygen, iron and methane at the end of every turn',
+  'Ciò che è nell’aria alla fine di ogni turno': 'What is in the air at the end of every turn',
+  'Dall’isola alla Terra': 'From the island to the Earth',
   Rigioca: 'Play again',
-  'Un altro livello': 'Another level',
   'fine del turno {0}': 'end of turn {0}',
   'l’inizio': 'the beginning',
   'Rivedere l’isola': 'See the island again',
@@ -2109,37 +2232,74 @@ export default {
   '{0} acquisisce «{1}»: {2}.': '{0} acquires “{1}”: {2}.',
   'Fine del turno {0}: {1}°.': 'End of turn {0}: {1}°.',
   // game/tale.mjs
-  'Due miliardi e quattrocento milioni di anni fa': 'Two billion four hundred million years ago',
-  'La Grande Ossidazione': 'The Great Oxidation',
-  'Il lettore governa Viridia, un’alga che ha imparato a nutrirsi di luce e lascia ossigeno. Il mare è verde di ferro disciolto, e una foschia di metano tiene calda l’isola sotto un Sole ancora debole.':
-    'The reader governs Viridia, an alga that has learnt to feed on light and gives off oxygen. The sea is green with dissolved iron, and a haze of methane keeps the island warm under a Sun that is still faint.',
-  'Finché c’è ferro, il mare trattiene quell’ossigeno. Poi il metano comincerà a bruciare, e l’isola a raffreddarsi. Fermenta e Messoria non lo hanno mai incontrato, e ne saranno avvelenate.':
-    'As long as there is iron, the sea holds that oxygen back. Then the methane will begin to burn, and the island to cool. Fermenta and Messoria have never met oxygen, and it will poison them.',
-  'Tre sigilli, da avere alla fine del decimo turno': 'Three seals, to be held at the end of the tenth turn',
   'Isola viva': 'Living island',
   'la temperatura resta fra zero e quaranta gradi': 'the temperature stays between zero and forty degrees',
+  'Prima fra tutte': 'First of all',
+  'nessuna specie ha più punti di {0}': 'no species has more points than {0}',
+  'L’isola è abitabile, e un’altra specie ne ha tratto più vantaggio di {0}.':
+    'The island is habitable, and another species has gained more from it than {0}.',
+  'Nessuno escluso': 'Nobody left out',
+  'tutte le specie sono ancora sull’isola': 'every species is still on the island',
+  'L’isola è abitabile, e ha perduto per sempre qualcuno dei suoi abitanti.':
+    'The island is habitable, and has lost some of its inhabitants for ever.',
+  'Popolo numeroso': 'A numerous people',
+  'almeno {0} colonie di {1}': 'at least {0} colonies of {1}',
+  '{0} è sopravvissuta con poche colonie, e il suo futuro è incerto.':
+    '{0} has survived with few colonies, and its future is uncertain.',
+  'Terre abitate': 'Inhabited lands',
+  'almeno {0} territori di {1} e di chi si è fuso con lei':
+    'at least {0} territories of {1} and of whoever has merged with it',
+  'L’isola è abitabile, e {0} ne occupa ancora poco.':
+    'The island is habitable, and {0} still occupies little of it.',
+  'Due in una': 'Two in one',
+  '{0} si è fusa con {1}': '{0} has merged with {1}',
+  '{0} e {1} sono rimaste separate, e l’ossigeno continua a dividerle.':
+    '{0} and {1} have remained apart, and oxygen goes on dividing them.',
   'Aria nuova': 'New air',
   'l’ossigeno arriva almeno a {0}': 'oxygen reaches at least {0}',
-  'Prima fra tutte': 'First of all',
-  'nessuna specie ha più punti di Viridia': 'no species has more points than Viridia',
+  'L’isola è abitabile, ma il ferro e il metano hanno consumato quasi tutto l’ossigeno. L’aria nuova dovrà attendere.':
+    'The island is habitable, but the iron and the methane have used up almost all the oxygen. The new air will have to wait.',
+  'Aria leggera': 'Light air',
+  'il carbonio non supera {0}': 'carbon does not exceed {0}',
+  'L’isola è abitabile, e la sua aria contiene ancora troppo carbonio.':
+    'The island is habitable, and its air still holds too much carbon.',
+  Tepore: 'Warmth',
+  'la temperatura è almeno di {0} gradi': 'the temperature is at least {0} degrees',
+  'L’isola non è gelata, e resta troppo fredda per chi verrà dopo.':
+    'The island has not frozen, and remains too cold for those who will come later.',
+  Frescura: 'Coolness',
+  'la temperatura non supera {0} gradi': 'the temperature does not exceed {0} degrees',
+  'L’isola resiste, e il calore è ormai vicino al limite.':
+    'The island holds, and the heat is by now close to the limit.',
+  'Clima mite': 'Mild climate',
+  'la temperatura è fra {0} e {1} gradi': 'the temperature is between {0} and {1} degrees',
+  'L’isola è abitabile, e il suo clima è ancora lontano dall’equilibrio.':
+    'The island is habitable, and its climate is still far from balance.',
+  'Senza ghiaccio': 'Free of ice',
+  'l’isola è libera dal ghiaccio': 'the island is free of ice',
+  'L’isola è viva sotto il ghiaccio, che continua a riflettere la luce.':
+    'The island is alive under the ice, which goes on reflecting the light.',
   clemente: 'mild',
-  'poco ferro nel mare, vicini prudenti': 'little iron in the sea, prudent neighbours',
   incerta: 'uncertain',
-  'Anhela egoista, Fermenta prudente, Messoria invidiosa':
-    'Anhela selfish, Fermenta prudent, Messoria envious',
   aspra: 'harsh',
-  'molto ferro, e tre vicini invidiosi che guardano lontano':
-    'much iron, and three envious neighbours who look far ahead',
+  egoista: 'selfish',
+  prudente: 'prudent',
+  invidiosa: 'envious',
+  '{0}. Guardano lontano.': '{0}. They look far ahead.',
   Quiete: 'Calm',
   'il Tifone tace': 'Typhon is silent',
   Gas: 'Gas',
   'il Tifone scalderà l’aria': 'Typhon will warm the air',
   Cenere: 'Ash',
-  'il Tifone oscurerà il Sole': 'Typhon will darken the Sun',
+  'l’aria si oscurerà': 'the air will darken',
   Ferro: 'Iron',
   'dal fondo salirà altro ferro': 'more iron will rise from the deep',
   Marea: 'Tide',
-  'un territorio diverrà laguna': 'a territory will become a lagoon',
+  'il territorio viola diverrà laguna': 'the violet territory will become a lagoon',
+  Lava: 'Lava',
+  'una colata coprirà il territorio viola': 'a flow will cover the violet territory',
+  Asteroide: 'Asteroid',
+  'cadrà sul territorio viola': 'it will fall on the violet territory',
   Catalasi: 'Catalase',
   'l’ossigeno non la avvelena': 'oxygen does not poison it',
   Pigmento: 'Pigment',
@@ -2164,36 +2324,33 @@ export default {
   'l’ultima colonia di un fango sopravvive': 'the last colony of a mud survives',
   Tappeto: 'Mat',
   'vive bene su ogni terreno': 'it lives well on every ground',
+  Radici: 'Roots',
+  'dove trasforma il terreno nasce una colonia': 'where it transforms the ground a colony is born',
+  Deriva: 'Drift',
+  'si diffonde ovunque sull’isola': 'it spreads anywhere on the island',
   'Il ferro è finito': 'The iron is over',
   'L’ossigeno resta nell’aria, e il metano comincia a bruciare.':
     'Oxygen stays in the air, and the methane begins to burn.',
   'L’aria è nuova': 'The air is new',
   'C’è ossigeno abbastanza per chi lo respira.': 'There is enough oxygen for those who breathe it.',
+  'Il ghiaccio avanza': 'The ice advances',
+  'Riflette la luce, e l’isola si raffredda da sé.': 'It reflects the light, and the island cools by itself.',
+  'Il ghiaccio si ritira': 'The ice withdraws',
+  'L’isola torna ad assorbire la luce.': 'The island absorbs the light again.',
   'L’isola si copre di ghiaccio': 'Ice covers the island',
   'Sotto zero gradi perdono tutti.': 'Below zero degrees everybody loses.',
   'L’isola brucia': 'The island burns',
   'Oltre quaranta gradi perdono tutti.': 'Above forty degrees everybody loses.',
   '{0} non c’è più': '{0} is no more',
   'L’aria perde ciò che lasciava.': 'The air loses what it used to give off.',
+  '{0} si è estinta, e l’isola prosegue senza di lei.': '{0} is extinct, and the island goes on without it.',
+  'Nessuno ha più scaldato l’aria. Il ghiaccio ha riflesso la luce ed è avanzato fino al mare.':
+    'Nobody warmed the air any more. The ice reflected the light and advanced as far as the sea.',
+  'Il calore si è accumulato più in fretta di quanto l’isola potesse disperderlo, e ha superato ciò che la vita sopporta.':
+    'Heat built up faster than the island could shed it, and went beyond what life can bear.',
   'L’isola non ha retto': 'The island has not held',
   'L’isola respira ancora': 'The island still breathes',
-  'Un’isola nuova, quasi compiuta': 'A new island, almost complete',
-  'L’età dell’ossigeno': 'The age of oxygen',
-  'Viridia si è estinta, e nessuno produce più ossigeno. Il mare tornerà verde di ferro.':
-    'Viridia is extinct, and nobody produces oxygen any more. The sea will turn green with iron again.',
-  'Bruciato il metano, mancava chi scaldasse l’aria. Il ghiaccio ha riflesso la luce ed è avanzato fino al mare.':
-    'Once the methane had burnt, nobody was left to warm the air. The ice reflected the light and advanced as far as the sea.',
-  'Il carbonio si è accumulato più in fretta di quanto Viridia lo consumasse, e il calore ha superato ciò che la vita sopporta.':
-    'Carbon built up faster than Viridia consumed it, and the heat went beyond what life can bear.',
-  'L’isola è abitabile, ma il ferro e il metano hanno consumato quasi tutto l’ossigeno. L’aria nuova dovrà attendere.':
-    'The island is habitable, but the iron and the methane have used up almost all the oxygen. The new air will have to wait.',
-  'L’ossigeno di Viridia ha cambiato l’aria, e un’altra specie ne ha tratto più vantaggio di lei.':
-    'The oxygen of Viridia has changed the air, and another species has gained more from it than Viridia itself.',
-  'Viridia ha cambiato l’aria senza rendere inabitabile l’isola, e la sua specie è la più diffusa. Nessuno l’aveva progettato.':
-    'Viridia has changed the air without making the island uninhabitable, and no species is more widespread. Nobody had planned it.',
-  'Dall’isola alla Terra': 'From the island to the Earth',
-  'Sulla Terra l’ossigeno comparve stabilmente nell’aria circa 2.400 milioni di anni fa, per opera delle alghe azzurre. Secondo Robert Kopp e i suoi colleghi la perdita del metano avrebbe potuto coprire il pianeta di ghiaccio in circa un milione di anni. Chi non sopportava l’ossigeno sopravvisse nel fango, dove vive tuttora.':
-    'On Earth oxygen appeared in the air for good about 2,400 million years ago, through the work of the blue-green algae. According to Robert Kopp and his colleagues the loss of methane could have covered the planet with ice in about a million years. Those who could not bear oxygen survived in the mud, where they still live.',
+  'Un’isola quasi compiuta': 'An island almost complete',
   // game/track.mjs
   'colonie a fine turno, con': 'colonies at the end of the turn, with',
   'Le azioni, nell’ordine in cui si compiono': 'The actions, in the order in which they are carried out',
@@ -2212,16 +2369,16 @@ export default {
   'medusa dell’aria: prende i sali, lascia nubi': 'jellyfish of the air: takes salts, leaves clouds',
   'raffredda, se le nubi contano': 'cools, if clouds count',
   carbonio: 'carbon',
+  metano: 'methane',
   sali: 'salts',
   nubi: 'clouds',
+  ferro: 'iron',
   Laguna: 'Lagoon',
   Prato: 'Meadow',
   Fango: 'Mud',
   Pietre: 'Stones',
   'Il Tifone': 'Typhon',
   'una persona': 'a person',
-  egoista: 'selfish',
-  prudente: 'prudent',
   invidioso: 'envious',
   distratti: 'careless',
   attenti: 'attentive',
@@ -2266,6 +2423,10 @@ export default {
     'More iron rises from the bottom of the sea, and holds back oxygen.',
   'La marea sommerge un territorio, che diventa laguna.':
     'The tide submerges a territory, which becomes a lagoon.',
+  'Una colata di lava copre un territorio, scalda l’aria e ne toglie ossigeno.':
+    'A flow of lava covers a territory, warms the air and takes oxygen from it.',
+  'Un asteroide distrugge un territorio, e la polvere copre il Sole.':
+    'An asteroid destroys a territory, and the dust covers the Sun.',
   'Un virus dimezza la popolazione più fitta, che è di {0}. Chi sopravvive lo ricorda per due turni.':
     'A virus halves the densest population, which is of {0}. The survivors remember it for two turns.',
   'Alla fine l’isola è ancora abitabile.': 'At the end the island is still habitable.',

@@ -1,4 +1,4 @@
-// How a match is prepared: the scenario, who governs each species, how well the others play, which rules are on, how the
+// How a match is prepared: the scenarios, who governs each species, how well the others play, which rules are on, how the
 // island is drawn; and what happens on a hundred islands without a reader.
 import { button, el } from '../common/dom.mjs';
 import { it } from '../common/i18n.mjs';
@@ -8,7 +8,6 @@ import { drawings } from '../play/scene.mjs';
 import { SKILLS } from './rivals.mjs';
 import { SPECIES } from './rules.mjs';
 import { PLAYERS } from './session.mjs';
-import { OPENING } from './tale.mjs';
 import { trials } from './trials.mjs';
 import { PEOPLE, PLAYER_NAMES, SKILL_NAMES } from './words.mjs';
 
@@ -19,7 +18,7 @@ const toggle = (label, checked) => {
   return [box, el('label', { class: 'toggle' }, box, label)];
 };
 export class Setup {
-  /** begin(options): a new match; guided(): the match that explains the rules; opens(): the opening of the scenario;
+  /** begin(options): a new match; guided(): the match that explains the rules; opens(): the list of the scenarios;
    *  prefer(kind): the drawing. */
   constructor({ begin, guided, opens, prefer }) {
     this.asked = 0;
@@ -45,8 +44,8 @@ export class Setup {
     this.node = el(
       'div',
       {},
-      el('h2', {}, it`Scenario`),
-      button(OPENING.title, opens, { class: 'primary' }),
+      el('h2', {}, it`Scenari`),
+      button(it`Le età dell’isola`, opens, { class: 'primary' }),
       el('h2', {}, it`Partita libera`),
       el(
         'div',

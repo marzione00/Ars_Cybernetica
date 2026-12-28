@@ -47,8 +47,14 @@ def main():
         read(page, 'game')
         page.locator('.proem').get_by_role('button', name='Begin', exact=True).click()
         play(page)
-        page.locator('.finale').get_by_role('button', name='Another level', exact=True).click()
-        page.locator('.proem').get_by_role('button', name='Free match', exact=True).click()
+        page.locator('.finale').get_by_role('button', name='All the ages', exact=True).click()
+        ages = page.locator('.ages')
+        for i in range(ages.locator('li button').count()):
+            read(page, 'ages')
+            ages.locator('li button').nth(i).click()
+            read(page, 'opening')
+            page.locator('.proem').get_by_role('button', name='All the ages', exact=True).click()
+        ages.get_by_role('button', name='Free match', exact=True).click()
         for name in ('Guided match', 'New island'):
             page.click('#tab-setup')
             page.locator('.drawer').get_by_role('button', name=name, exact=True).click()

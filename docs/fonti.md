@@ -230,6 +230,23 @@ I tentativi della figura sui costi, il confronto fra le condizioni e il rischio 
 
 Le regole di «Coabitanti», l’equilibrio fra le specie e i risultati delle tremila partite sono originali del sito. Dai due giochi che lo hanno preceduto, [Dominant Species](https://www.gmtgames.com) di Chad Jensen (GMT Games, 2010) e [Ursuppe](https://en.wikipedia.org/wiki/Primordial_Soup_(board_game)) di Doris Matthäus e Frank Nestel (1997), provengono due idee generali, dichiarate nella pagina: le azioni che si prenotano prima di compierle, e gli scarti di una specie che nutrono le altre. Nomi, testi, disegni, numeri e regole di quei giochi non vi compaiono. Le nubi di Nubilia si spengono perché l’ipotesi che imitano non ha avuto conferma: si veda il capitolo 13.
 
+## Fonti delle dieci età di «Coabitanti»
+
+Ogni scenario si chiude con un breve paragrafo su ciò che accadde sulla Terra. Le leggi, i numeri e gli eventi del gioco sono originali e semplificati, e servono al gioco. Gli articoli in rete sono stati letti attraverso riassunti ed estratti.
+
+| Età | Fonte | Che cosa se ne trae |
+|---|---|---|
+| Il Sole debole | [Kasting, 2004](https://www.as.wvu.edu/biology/bio463/Kasting%202004%20When%20methane%20made%20climate.pdf); [Haqq-Misra e altri, 2008](https://pure.psu.edu/en/publications/a-revised-hazy-methane-greenhouse-for-the-archean-earth/) | il metano dei microbi come riparo dal gelo, e l’incertezza sulla composizione dell’aria |
+| La Grande Ossidazione | Kopp e altri, 2005; Lyons, Reinhard e Planavsky, 2014 | si veda la tabella che segue |
+| La vita in comune | [Betts e altri, 2018](https://doi.org/10.1038/s41559-018-0644-x) | l’origine dei mitocondri fra 2.053 e 1.210 milioni di anni fa |
+| La Terra ghiacciata | le fonti del capitolo 14 | l’età delle rocce, i ghiacciai presso l’equatore, l’uscita proposta da Kirschvink |
+| Le prime foreste | le fonti del capitolo 13 | le radici e la diminuzione dell’anidride carbonica |
+| La grande moria | [Penn e altri, 2018](https://doi.org/10.1126/science.aat1327); [Università di Stanford](https://earth.stanford.edu/news/what-caused-earths-biggest-mass-extinction) | circa l’80% dell’ossigeno perduto dagli oceani, la stima del 96% delle specie marine |
+| La notte dell’asteroide | [Senel e altri, 2023](https://doi.org/10.1038/s41561-023-01290-4) | la fotosintesi sospesa per circa 620 giorni, tre quarti delle specie scomparse |
+| La Regina Rossa | [Suttle, 2007](https://doi.org/10.1038/nrmicro1750); le fonti del capitolo 9 | circa il 20% della massa dei microbi marini ucciso ogni giorno dai virus; l’idea che colpiscano i più numerosi è un modello ancora discusso |
+| L’età del fuoco | [Global Carbon Budget 2025](https://essd.copernicus.org/articles/18/3211/2026/); Lenton e Latour, 2018 | 278 parti per milione nel 1750, 425,6 stimate per il 2025; Gaia 2.0 |
+| La sera del Sole | [Caldeira e Kasting, 1992](https://doi.org/10.1038/360721a0) | da 900 a 1.500 milioni di anni per una biosfera fondata sulle piante; per le nubi si veda il capitolo 13 |
+
 ## Fonti delle sezioni «Dall’isola alla Terra»
 
 | Capitolo | Fonte | Che cosa se ne trae |

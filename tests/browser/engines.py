@@ -248,8 +248,8 @@ def laboratories(driver, base):
         press(driver, 'main', name)
     until(driver, text.format('.numbers') + '.startsWith("generazione 2 ")')
     clean(driver, 'Ludus Vitae')
-    ready(driver, base + 'gioco.html#ossidazione')
-    driver.find_element(By.CSS_SELECTOR, '.proem .keys button:last-child').click()
+    ready(driver, base + 'gioco.html#eta')
+    driver.find_element(By.CSS_SELECTOR, '.ages .keys button:last-child').click()
     driver.find_element(By.ID, 'tab-setup').click()
     # A territory is chosen on the flat drawing: the one in relief is only opened, among the pages.
     drawing = driver.find_element(By.XPATH, "//label[contains(., 'Disegno')]//select")

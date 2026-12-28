@@ -88,32 +88,56 @@ export function merging(island, posts, [a, b], t) {
     }),
   );
 }
-/** What the Typhon throws out when it gives off gas or ash, and the iron that rises around the island. */
-export function thrown(sign, t) {
-  if (sign === 'upwelling')
-    return Array.from({ length: 70 }, (_, k) => {
-      const [a, lot] = [k * 2.4, chance.at(k, 91)];
-      const far = 41 + 9 * lot;
-      const up = Math.max(0, t * 1.4 - 0.4 * chance.at(k, 92));
-      const at = [Math.cos(a) * far, 3.4 * up - 0.4, Math.sin(a) * far];
-      return { shape: 'bead', at, size: 0.75 * Math.sin(Math.PI * Math.min(1, up)), color: IRON, own: 0.12 };
-    });
-  if (sign !== 'gas' && sign !== 'ash') return [];
-  return Array.from({ length: 46 }, (_, k) => {
+const jumping = (many, from, { wide, high, color, size, own }, t) =>
+  Array.from({ length: many }, (_, k) => {
     const [a, lot] = [k * 2.4, chance.at(k, 81)];
     const s = Math.max(0, t * 1.3 - 0.3 * chance.at(k, 82));
-    const far = (3 + 9 * lot) * s;
-    const at = [Math.cos(a) * far, 9 + (15 + 8 * lot) * s - 26 * s * s, Math.sin(a) * far];
-    const [color, own] = sign === 'gas' ? [EMBER, 0.6] : [ASHEN, 0.04];
-    return {
-      shape: 'bead',
-      at,
-      size: (sign === 'gas' ? 0.3 : 0.55) * Math.min(1, 4 * s * (1 - s) + 0.1),
-      color,
-      own,
-    };
+    const far = (0.3 + 0.7 * lot) * wide * s;
+    const [x, y, z] = from;
+    const at = [x + Math.cos(a) * far, y + (15 + 8 * lot) * high * s - 26 * s * s, z + Math.sin(a) * far];
+    return { shape: 'bead', at, size: size * Math.min(1, 4 * s * (1 - s) + 0.1), color, own };
   });
-}
+const BURNING = { wide: 12, high: 1, color: EMBER, size: 0.3, own: 0.6 };
+/** The iron that rises around the island. */
+const rising = t =>
+  Array.from({ length: 70 }, (_, k) => {
+    const [a, lot] = [k * 2.4, chance.at(k, 91)];
+    const far = 41 + 9 * lot;
+    const up = Math.max(0, t * 1.4 - 0.4 * chance.at(k, 92));
+    const at = [Math.cos(a) * far, 3.4 * up - 0.4, Math.sin(a) * far];
+    return { shape: 'bead', at, size: 0.75 * Math.sin(Math.PI * Math.min(1, up)), color: IRON, own: 0.12 };
+  });
+const CRATER = [0, 9, 0];
+/** What is seen when each sign comes: what the Typhon throws out, the iron, the lava on a territory, the asteroid. */
+const SEEN = {
+  gas: t => jumping(46, CRATER, BURNING, t),
+  ash: t => jumping(46, CRATER, { ...BURNING, color: ASHEN, size: 0.55, own: 0.04 }, t),
+  upwelling: rising,
+  lava: (t, at) => [
+    ...jumping(46, CRATER, BURNING, t),
+    ...jumping(40, at, { ...BURNING, wide: 6, high: 0.7 }, t),
+  ],
+  impact(t, [x, y, z]) {
+    if (t < FALLS) {
+      const left = 1 - t / FALLS;
+      const at = [x + 40 * left, y + 60 * left, z - 34 * left];
+      return [{ shape: 'bead', at, size: 1.9, color: EMBER, own: 1 }];
+    }
+    return jumping(
+      90,
+      [x, y, z],
+      { wide: 17, high: 1.15, color: EMBER, size: 0.6, own: 0.5 },
+      (t - FALLS) / (1 - FALLS),
+    );
+  },
+};
+const FALLS = 0.28; // of the time of a sign, the part in which the asteroid falls
+/** sign: what has happened; t: how much of its time has passed; place: the territory that it has taken, if there is one. */
+export const thrown = (sign, t, place) =>
+  SEEN[sign]?.(
+    t,
+    place === null || place === undefined ? CRATER : [MIDDLES[place][0], 1, MIDDLES[place][1]],
+  ) ?? [];
 export const reeds = (island, grounds) =>
   LANDS.filter(place => grounds[place] === 'meadow').flatMap(place => {
     const [x, z] = MIDDLES[place];
