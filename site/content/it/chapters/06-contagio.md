@@ -301,6 +301,8 @@ Il numero medio di macchine colpite per ogni scheda sfuggita, in una popolazione
 
 Un segnale lento può tuttavia arrivare tardi. Raddoppiando il ritmo delle consegne, due controlli al giorno lasciano salire la quota media al 21%, e per riportarla al 4% ne occorrono otto. Alla difesa si richiede di essere più veloce di ciò che insegue. Nel 1997 Kephart, White e i loro colleghi descrissero su «Scientific American» un sistema progettato a questo scopo. Un programma sospetto viene inviato a una macchina centrale, che ne ricava una cura e la spedisce al calcolatore colpito e a quelli che gli stanno intorno. L’analisi richiedeva meno di cinque minuti. Già nel resoconto del 1995 si prevedeva che le difese future avrebbero dovuto agire più rapidamente di quanto possa fare una persona.
 
+Le piante, che non hanno cellule in circolazione, si servono di un avviso simile. Nel 1961 A. Frank Ross infettò alcune foglie di tabacco con un virus. Qualche giorno più tardi le altre foglie della stessa pianta, che non avevano incontrato nulla, gli resistevano meglio. Da allora si è trovato che una parte dell’avviso contiene la descrizione del nemico. La pianta taglia il messaggio del virus in frammenti di una ventina di lettere, e i frammenti che viaggiano verso le foglie sane vi fanno distruggere ogni messaggio che li contenga. Il segnale di Kephart diceva di controllarsi. Questo dice anche che cosa cercare.
+
 ## Una rete, un tessuto, una popolazione {#paragone}
 
 La teoria delle epidemie fu elaborata per gli organismi e trasferita ai calcolatori. Il segnale di arresto ha fatto in parte il cammino inverso, poiché gli organismi se ne servivano da tempo. Nel 1957 Alick Isaacs e Jean Lindenmann trovarono che cellule esposte a un virus inattivato rilasciano una sostanza capace di impedire la moltiplicazione di altri virus in cellule che non hanno avuto alcun contatto con il primo. La chiamarono interferone.
@@ -316,6 +318,8 @@ La teoria delle epidemie fu elaborata per gli organismi e trasferita ai calcolat
 La differenza più importante si trova nella quarta riga. Un tessuto non può ridisegnare le proprie connessioni quando un virus vi entra. Una rete può farlo, e chi la amministra ha nella forma dei collegamenti una difesa che la biologia non possiede. La stessa libertà opera in senso contrario ogni volta che, per comodità, si aggiunge un collegamento a lunga distanza.
 
 Il teorema di Kermack e McKendrick contiene inoltre un’indicazione che riguarda tutti i capitoli. Una popolazione la cui densità superi il valore critico viene riportata al di sotto dall’epidemia che essa stessa rende possibile. Se poi torna a crescere, il processo si ripete. La densità oscilla così intorno a un valore che nessuno ha fissato, e un osservatore ignaro della malattia potrebbe attribuirla a un regolatore. Il valore critico dipende dai ritmi del contagio e della guarigione. Nulla assicura che convenga alla popolazione regolata, che anzi lo subisce. Quando si tratterà della biosfera occorrerà distinguere con cura queste due affermazioni, la prima delle quali, che una grandezza si mantenga, viene spesso presa per una prova della seconda.
+
+Alcuni contagi non si limitano a copiarsi. Un verme lungo e sottile cresce dentro i grilli e ha bisogno dell’acqua per riprodursi. Giunto il verme a maturità il grillo, che di solito evita l’acqua, vi si getta. Un fungo costringe le mosche a salire in alto prima di morire, donde le spore cadono più lontano. Il corpo è rimasto lo stesso, e al timone vi è un altro. Le reti conoscono il medesimo caso. Un programma ostile può lasciare al suo posto tutto ciò che il proprietario usa, e servirsi della macchina quando gli occorre. Chi cercasse il danno guardando se la macchina funziona non troverebbe nulla.
 
 ## Dall’isola alla Terra {#terra}
 
@@ -472,3 +476,5 @@ show "macchine colpite" struck(outbreak(P, 1, 0.25, 0.25));
 - R. Pastor-Satorras, A. Vespignani, *Epidemic Spreading in Scale-Free Networks*, «Physical Review Letters» 86 (2001), pp. 3200-3203.
 - A. Isaacs, J. Lindenmann, *Virus Interference. I. The Interferon*, «Proceedings of the Royal Society of London B» 147 (1957), pp. 258-267.
 - T. W. Lyons, C. T. Reinhard, N. J. Planavsky, *The Rise of Oxygen in Earth’s Early Ocean and Atmosphere*, «Nature» 506 (2014), pp. 307-315.
+- A. F. Ross, *Systemic Acquired Resistance Induced by Localized Virus Infections in Plants*, «Virology» 14 (1961), pp. 340-358.
+- M. L. Cain, W. D. Bowman, S. D. Hacker, *Ecology*, seconda edizione, Sinauer, Sunderland 2011, capitolo 13. I parassiti che guidano l’ospite.

@@ -272,6 +272,8 @@ The twelfth loop of the island, Bellis, and what answers to it on the Earth.
 
 In each of these cases the colour or the breath of the plants alters the place in which they themselves live, and the first condition of the parable is respected. The second, that the advantage of the individual should go in the direction that is useful to the whole, must be checked case by case, and is often missing. The regulation of the daisies is therefore possible on the Earth by regions, and has not been demonstrated for the entire planet.
 
+The sign itself may depend on the place. Whoever fells a forest makes the ground lighter, so that it sends back more light, and takes from the air the water that the leaves poured into it. The first effect cools and the second warms. In the tropics the second prevails, and the drier climate may prevent the forest from growing again. In the north, where the trees would cover the snow, the first prevails. The same action, performed at two latitudes, pushes the temperature in two directions.
+
 ## The third greenhouse {#terza}
 
 In Hedera, where a single variety of plants of a dark green grew, the leaves had fallen by the ninth day. In Bellis the white ones were still holding. Alnus believed that he had understood, and went down to verify Bryum, the third, expecting to find it in the condition of the first. There were no flowers of any kind. There were tanks of water, a heap of dark stones that had come down from Typhon, mosses and algae, and in a corner the stove, which burned slowly and which nobody could reach any longer.
@@ -446,3 +448,4 @@ show "temperature of the greenhouse" T;
 - T. M. Lenton, J. E. Lovelock, *Daisyworld Is Darwinian: Constraints on Adaptation Are Important for Planetary Self-Regulation*, “Journal of Theoretical Biology” 206 (2000), pp. 109-114.
 - A. J. Wood, G. J. Ackland, J. G. Dyke, H. T. P. Williams, T. M. Lenton, *Daisyworld: A Review*, “Reviews of Geophysics” 46 (2008), RG1001.
 - T. Tyrrell, *On Gaia*, Princeton University Press, Princeton 2013, chapter 2, on the limits of the model.
+- J. A. Foley and others, *Green Surprise? How Terrestrial Ecosystems Could Affect Earth’s Climate*, “Frontiers in Ecology and the Environment” 1 (2003), pp. 38-44.

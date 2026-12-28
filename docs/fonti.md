@@ -1,12 +1,15 @@
 # Registro delle fonti
 
-I libri forniti come riferimento non sono nella repository. Per tre di essi una mappa indica, pagina per pagina, dove si trova ciascun argomento e a quale capitolo è utile. Le mappe riassumono con parole proprie e servono a ritrovare i passi sull’originale. La tabella dice quali capitoli usano davvero ciascuna opera.
+I libri forniti come riferimento non sono nella repository. Per sei di essi una mappa indica, pagina per pagina, dove si trova ciascun argomento e a quale capitolo è utile. Le mappe riassumono con parole proprie e servono a ritrovare i passi sull’originale. La tabella dice quali capitoli usano davvero ciascuna opera.
 
 | Opera | Capitoli che la usano | Mappa |
 |---|---|---|
 | G. M. Edelman, *Darwinismo neurale*, Einaudi, 1995 | 5, 15 | [edelman.md](fonti/edelman.md) |
 | S. A. Kauffman, *The Origins of Order*, Oxford University Press, 1993 | 2, 3, 5, 9, 10, 15 | [kauffman.md](fonti/kauffman.md) |
 | G. Nicolis, I. Prigogine, *La complessità*, Einaudi, 1991 | 3, 8, 14, 15 | [nicolis-prigogine.md](fonti/nicolis-prigogine.md) |
+| J. E. Lovelock, *Gaia. A New Look at Life on Earth*, Oxford University Press, 1979, nuova edizione 2000 | 1, 11, 13, 15 | [lovelock.md](fonti/lovelock.md) |
+| M. L. Cain, W. D. Bowman, S. D. Hacker, *Ecology*, seconda edizione, Sinauer, 2011 | 1, 2, 5, 6, 10-15 | [cain.md](fonti/cain.md) |
+| J. Morris e altri, *Biology: How Life Works*, seconda edizione, Freeman, 2016 | 5, 6, 7, 9, 10, 11 | [morris.md](fonti/morris.md) |
 | D. Floreano, C. Mattiussi, *Bio-Inspired Artificial Intelligence*, MIT Press, 2008 | 2, 5, 7 | nelle tabelle dei capitoli |
 | T. Tyrrell, *On Gaia*, Princeton University Press, 2013 | da 11 a 15 | nelle tabelle dei capitoli |
 | F. Jabr, *Una creatura chiamata Terra*, Aboca, 2025 | 11, 13 | nelle tabelle dei capitoli |
@@ -27,6 +30,9 @@ I libri forniti come riferimento non sono nella repository. Per tre di essi una 
 | [IEEE Control Systems Magazine, ottobre 2016](https://edisciplinas.usp.br/mod/resource/view.php?id=1214139) | la stima di circa 75.000 regolatori intorno al 1868 |
 | [Yi e altri, 2000](https://pmc.ncbi.nlm.nih.gov/articles/PMC18287) | il ritorno esatto dell’attività e la metilazione dei recettori come somma dello scarto |
 | [Documentazione di Kubernetes](https://www.kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale) | formula, intervallo di quindici secondi, tolleranza del 10%, attesa di cinque minuti |
+| Lovelock, 2000, p. 58 | il lago che si regola |
+| Cain, pp. 212-213, 226-229, 381-383 | determinare e regolare; il prodotto fra crescita e ritardo; le mosche di Nicholson; gli isolotti svuotati |
+| [Gurney, Blythe e Nisbet, 1980](https://doi.org/10.1038/287017a0) | la forma del modello delle mosche, semplificata nel banco con quattro età |
 
 I testi in rete sono stati letti attraverso estratti. La stima dei 75.000 regolatori è ripetuta in molti lavori, dei quali non si è trovata la fonte primaria. La macchina di Themis e i suoi numeri sono di Ars Cybernetica, come il modello del batterio, che conserva soltanto l’anello descritto da Yi e colleghi. Che il gestore di Kubernetes somma gli scarti è una lettura nostra della sua formula.
 
@@ -41,6 +47,7 @@ I testi in rete sono stati letti attraverso estratti. La stima dei 75.000 regola
 | [May, 1972](https://www.mit.edu/~kardar/research/seminars/Populations/papers/May1972.pdf) e [Somorjai e Goswami, 1972](https://www.nature.com/articles/236466a0.pdf) | il risultato di Gardner e Ashby sulla quota critica dei collegamenti, con 4, 7 e 10 variabili |
 | [Metcalfe e Boggs, 1976](https://www.cs.cornell.edu/courses/cs414/2004fa/ethernet.pdf); [lezione sullo standard 802.3](https://sites.ecse.rpi.edu/~koushik/shivkuma-teaching/fall99/ccn_4mac/tsld015.htm) | l’attesa casuale dopo una collisione, il raddoppio fino a 1.024, i sedici tentativi |
 | Kauffman, pp. 209-211; Floreano e Mattiussi, § 3.13 | l’adattamento come cammino fra i valori dei parametri |
+| Cain, pp. 88-94, 446-447 | zona termoneutra, letargo, legami deboli |
 
 I libri di Ashby non sono stati letti per intero. L’argomento delle mille parti è suo nella sostanza, mentre la formulazione con due alla millesima è nostra. L’omeostato della fucina semplifica l’originale: gli scostamenti ritornano a zero in un’ora, ogni unità cambia l’intero gruppo dei propri collegamenti e l’orologio scatta ogni ora.
 
@@ -81,6 +88,7 @@ Sono calcoli originali del sito, ripetuti in piccolo dalle prove: la quota delle
 | [Kephart, 1994](https://hed0x.github.io/vdat-2000.2-html/html/epimmune.htm) | firme, programmi esca, differenze fra organismo e calcolatore |
 | Edelman, pp. 12, 22, 55–64 | tre condizioni, degenerazione, Darwin I, tabella 2 |
 | Floreano e Mattiussi, cap. 5 | 95% dei linfociti, segnali di pericolo |
+| Morris, p. 922; Cain, pp. 319-320 | il nome del sistema immunitario; le formiche tagliafoglie e i loro batteri |
 
 Per Pauling, Jerne, Burnet, Billingham, Perelson e Oster, Matzinger il capitolo riporta il dato bibliografico; il contenuto è esposto secondo Edelman, Kauffman e Floreano e Mattiussi. Un controllo sugli originali è ancora da fare.
 
@@ -93,6 +101,7 @@ Per Pauling, Jerne, Burnet, Billingham, Perelson e Oster, Matzinger il capitolo 
 | [White, Kephart e Chess, 1995](https://hed0x.github.io/vdat-2000.2-html/html/epvirpr2.htm) | misure sulla popolazione osservata, simulazioni sopra e sotto la soglia, crescita quasi lineare con scambi locali |
 | [Kephart e altri, 1997](https://hed0x.github.io/vdat-2000.2-html/html/1197kep.htm) | analisi centrale in meno di cinque minuti, cura spedita anche alle macchine vicine |
 | [Pastor-Satorras e Vespignani, 2000](https://arxiv.org/pdf/cond-mat/0010317) | 814 virus fra il 1996 e il 2000, assenza di soglia nelle reti con nodi collegatissimi |
+| Morris, pp. 672-673; Cain, pp. 283-284, 301-302 | la resistenza delle foglie lontane e i frammenti di RNA; i parassiti che guidano l’ospite |
 
 Di Kephart e White, 1991 e 1993, sono stati consultati i riassunti e, per il segnale di arresto del 1991, la citazione in una pagina didattica di Stanford; il testo completo non era accessibile. Di Isaacs e Lindenmann, 1957, e di Barabási e Albert, 1999, si usa ciò che è riportato nei riassunti. Spafford, 1988, è indicato come lettura.
 
@@ -107,6 +116,7 @@ Di Kephart e White, 1991 e 1993, sono stati consultati i riassunti e, per il seg
 | [Forrest e Beauchemin, *Computer Immunology*](https://www.cs.unm.edu/~forrest/publications/computer-immunology) | la soglia come meccanismo più efficace contro i falsi allarmi |
 | [Kim e Bentley, 2001](https://homeostasis.scs.carleton.ca/~soma/biosec/readings/kim-bentley.pdf) | 643.775.165 rilevatori per l’80% delle intrusioni, 1.429 anni |
 | Floreano e Mattiussi, §§ 5.7 e 5.8 | descrizione di ARTIS e LISYS, meccanismi non realizzati |
+| Morris, p. 922; [Bradde e altri, 2020](https://doi.org/10.1073/pnas.1903666117) | CRISPR come memoria; il compromesso fra riconoscere e rispondere in tempo. Il banco è di Ars Cybernetica |
 
 I testi in rete sono stati letti attraverso estratti. In quello di Hofmeyr e Forrest alcuni valori erano illeggibili, e il capitolo non li riporta. Di Stibor, Timmis ed Eckert, 2005, si è consultato il riassunto; di Bretscher e Cohn, 1970, il resoconto che lo stesso Bretscher ne ha dato nel 2019.
 
@@ -144,6 +154,7 @@ Il modello di Nicolis e Prigogine riguarda cellule tumorali. L’applicazione a 
 | [Kerr e altri, 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3464225) | la mixomatosi liberata in Australia nel 1950 e la mortalità del 99,8% del primo ceppo |
 | [Nachenberg, 1997](https://css.csail.mit.edu/6.566/2015/readings/virus_antivirus_coevolution.pdf) | la successione delle mosse, i diecimila virus del novembre 1996 |
 | [AV-TEST](https://www.av-test.org/en/statistics/malware/) | oltre 450.000 programmi nuovi al giorno, pagina senza data letta nel dicembre 2026 |
+| Morris, pp. 936-939 | le sessanta ricette del parassita della malaria, gli otto pezzi dell’influenza |
 
 Gli articoli in rete sono stati letti attraverso estratti; di Bak, Flyvbjerg e Lautrup, 1992, si è consultato il riassunto. L’articolo di Van Valen del 1973 è citato attraverso Solé e Newman. Il ruolo attribuito a Hamilton e la revisione semestrale del vaccino antinfluenzale appartengono alla letteratura corrente e non sono stati ricontrollati su una fonte primaria.
 
@@ -166,6 +177,8 @@ Il calcolo delle versioni di una scheda, il modello dell’arcipelago e la formu
 | [Mills, Peterson e Spiegelman, 1967](https://doi.org/10.1073/pnas.58.1.217) | dopo 74 trasferimenti l’RNA aveva perduto l’83% della lunghezza |
 | [Maynard Smith, 1979](https://doi.org/10.1038/280445a0); [Boerlijst e Hogeweg, 1991](https://doi.org/10.1016/0167-2789(91)90049-F) | il parassita dell’anello; le onde a spirale che lo respingono |
 | [Vaidya e altri, 2012](https://doi.org/10.1038/nature11549); [Mizuuchi e altri, 2022](https://doi.org/10.1038/s41467-022-29113-x); [Szostak e altri, 2016](https://doi.org/10.1371/journal.pcbi.1004853) | reti cooperative di RNA, cinque varietà da una sola; assenza, fino al 2016, di un iperciclo dimostrato in laboratorio |
+| Morris, pp. 535-540, 559; [Coale e altri, 2024](https://doi.org/10.1126/science.adk1075) | il tappeto microbico, *Paulinella*, i mitocondri ridotti; il nitroplasto |
+| Cain, pp. 335-336, 452-453, 470-471 | i concorrenti in cerchio sulle barriere coralline; le croste del deserto |
 
 Di Eigen e Schuster, di Maynard Smith e di Boerlijst e Hogeweg sono stati consultati il dato bibliografico e le esposizioni di altri autori, fra i quali Kauffman, cap. 9. L’automa della figura è di Ars Cybernetica: ha gli stessi ingredienti di quello del 1991 e regole più semplici. I valori sui venti fogli sono calcolati dalla prova del capitolo.
 
@@ -178,6 +191,8 @@ Di Eigen e Schuster, di Maynard Smith e di Boerlijst e Hogeweg sono stati consul
 | [Lenton e altri, 2018](https://eprints.soton.ac.uk/422309); [Doolittle, 2014](https://doi.org/10.1007/s10539-013-9384-0) | la selezione sequenziale e quella per sola durata, dai riassunti |
 | [Lovelock, racconto registrato](https://www.webofstories.com/play/53330); [articolo del 1965](https://www.jameslovelock.org/?p=187) | il laboratorio, le misure del Pic du Midi, il nome proposto da Golding |
 | Jabr, introduzione e nota dell’autore | la fortuna dell’ipotesi e il senso largo di «vivente» |
+| Lovelock, 2000, pp. ix, 30-36, 94-98, 144 | la spiaggia, il viaggio del 1971, le correzioni |
+| Cain, pp. 8-14, 348-349, 411, 536; [Dagg, 2007](https://philarchive.org/archive/DAGAGT) | Clements, Gleason, Tansley; i boschi senza riscontro attuale; i passi del 1935 |
 
 La composizione delle arie, la quantità attuale di metano e la sua permanenza appartengono alla letteratura corrente. La battuta di Douglas Adams è riferita da Kirchner a memoria, secondo una nota di Tyrrell. Il modello della fucina è di Ars Cybernetica. Ne sono nostre anche la relazione fra il ripetersi del successo e la varianza delle probabilità, che è elementare, e la misura del termostato apparente.
 
@@ -188,6 +203,7 @@ La composizione delle arie, la quantità attuale di metano e la sua permanenza a
 | [Watson e Lovelock, 1983](https://www.jameslovelock.org/?p=122) | equazioni e costanti: 917 W/m², colori 0,75, 0,5 e 0,25, crescita nulla a 5 e a 40 °C, perdita 0,3, venti gradi fra i due estremi del colore |
 | Tyrrell, *On Gaia*, capitolo 2 | che cosa il modello dimostra, la condizione sull’effetto locale, la differenza fra il colore e i gas |
 | [Robertson e Robinson, 1998](https://researchportal.murdoch.edu.au/esploro/outputs/journalArticle/Darwinian-Daisyworld/991005540519607891); [Lenton e Lovelock, 2000](https://scilit.com/publications/4e9ccd2040bf1e838a2df7442368aa0c) | l’adattamento che toglie la regolazione, i vincoli che la restituiscono, dai riassunti |
+| Cain, pp. 36-37 | i due effetti di una foresta abbattuta, da Foley e altri, 2003 |
 
 I pochi semi che giungono sempre sono una nostra aggiunta, che evita la scomparsa definitiva di una varietà e fa le veci dell’area minima di Watson e Lovelock. I valori con il ventilatore, con l’effetto rovesciato e con i fiori grigi sono calcolati qui.
 
@@ -201,6 +217,8 @@ I pochi semi che giungono sempre sono una nostra aggiunta, che evita la scompars
 | [Quinn e Bates, 2011](https://ui.adsabs.harvard.edu/abs/2011Natur.480...51Q) | gli esiti delle misure sull’ipotesi CLAW |
 | Tyrrell, *On Gaia*, capitoli 6, 7 e 9 | la proporzione di Redfield, i microbi che fissano l’azoto, le foreste, i limiti del termostato delle rocce |
 | Jabr, capitoli 4 e 8 | il plancton, il dimetilsolfuro, le radici e le rocce |
+| Lovelock, 2000, pp. 78-90; Hay e altri, 2006 | il sale, il limite del sei per cento, le lagune; la salinità del passato |
+| Cain, pp. 422-423, 466 | la prova con il ferro del 1993; azoto e fosforo nei suoli delle Hawaii |
 
 La luce del Sole nel passato segue la formula di Gough del 1981. Tre gradi per raddoppio è il valore centrale della letteratura corrente. Il calcolo dello scarto residuo, il confronto con un regolatore integrale, il termostato con due posizioni e il modello del plancton sono di Ars Cybernetica. I tempi della figura sugli anelli sono ordini di grandezza.
 
@@ -214,6 +232,8 @@ La luce del Sole nel passato segue la formula di Gough del 1981. Tre gradi per r
 | [Yang e altri, 2012](https://www.atmosp.physics.utoronto.ca/%7epeltier/pubs_recent/Yang,%20J.,%20et%20al.,%20The%20initiation%20of%20soft%20snowball%20and%20hard%20snowball%20climates%20in%20CCSM3_part1,%20J.%20Climate%2025,%202711-2736,%202012.pdf); [Pierrehumbert, 2005](https://courses.seas.harvard.edu/climate/seminars/pdfs/pierrehumbert_05.pdf) | la soglia del 10-10,5% in un modello completo; la difficoltà di uscire dal ghiaccio |
 | [Benzi, 2010](https://npg.copernicus.org/articles/17/431/2010/npg-17-431-2010.pdf); [Hänggi e altri](https://www.physik.uni-augsburg.de/theo1/hanggi/Papers/551.pdf) | la notte del febbraio 1980, il lavoro parallelo di Catherine Nicolis, il giudizio successivo sui dati |
 | [Dakos e altri, 2008](https://pmc.ncbi.nlm.nih.gov/articles/PMC2567225) | il rallentamento prima di otto mutamenti bruschi |
+| Cain, pp. 177-178, 194-197, 487; [Ling e altri, 2015](https://doi.org/10.1098/rstb.2013.0269) | lontre, ricci e alghe; il rapporto di circa dieci fra le due soglie; il merluzzo nel 2011 |
+| [Pêches et Océans Canada, 2026](https://publications.gc.ca/collections/collection_2026/mpo-dfo/fs70-5/Fs70-5-2026-026-eng.pdf) e notizie del 2024-2026 | la riapertura della pesca e lo stato della popolazione, letti attraverso estratti |
 
 Il passaggio del ghiaccio è descritto con una curva logistica, scelta qui. L’incontro fra il ghiaccio e le rocce riduce a due grandezze un meccanismo noto in letteratura; i suoi tempi sono indicativi. Nel banco sul ritmo il disordine è una somma di tre onde, perché nel linguaggio una quantità casuale non può dipendere dal tempo; la figura sull’accordo usa invece un disordine casuale.
 
@@ -226,6 +246,8 @@ Il passaggio del ghiaccio è descritto con una curva logistica, scelta qui. L’
 | [Saggio di Wallace, trascritto da Smith](https://people.wku.edu/charles.smith/wallace/S043.htm); [nota sullo stesso passo](https://people.wku.edu/charles.smith/essays/ARWNotes18%20Balance.pdf) | il paragone fra la selezione naturale e il regolatore centrifugo, pp. 61-62 |
 | [Conant e Ashby, 1970](https://doi.org/10.1080/00207727008920220); [Virgo e altri, 2025](https://arxiv.org/pdf/2508.06326) | il teorema del buon regolatore e i limiti delle sue ipotesi |
 | [Ray, Tierra](https://faculty.cc.gatech.edu/~turk/bio_sim/articles/tierra_thomas_ray.pdf); [Levy, 1992](https://wiki.eecs.yorku.ca/course_archive/2009-10/W/4461/_media/levy92.pdf); [Kelly, *Out of Control*, cap. 15](https://kk.org/outofcontrol/ch15-a.html) | il programma di ottanta istruzioni, i parassiti di quarantacinque, il calcolatore immaginario |
+| Lovelock, 2000, pp. ix, 123-124, 139-140 | i gas contro il gelo, il ritiro, l’ingegnere del pianeta |
+| Cain, pp. 422-423, 518-520 | le prove con il ferro, la gestione adattativa |
 
 I tentativi della figura sui costi, il confronto fra le condizioni e il rischio dei pianeti secondo l’età sono calcoli originali del sito, ripetuti in piccolo dalle prove. I tre regolatori sottoposti allo stesso disturbo sono modelli scelti qui per mostrare tre specie di limite. La griglia dei dieci regolatori estende i criteri di Edelman a casi che egli non tratta.
 

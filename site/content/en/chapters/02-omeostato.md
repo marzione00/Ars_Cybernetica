@@ -167,6 +167,8 @@ show "greenhouses that have found rest" calm(H);
 
 With all the pipes open eight tanks require hundreds of jumps, and after ten days more than half of the greenhouses are still producing them. When three pipes out of four are closed a few jumps are enough, and rest arrives almost always. Alnus closed the pipes. He observed that in this way the tanks also helped one another less, and that a fault in one of them would no longer be made up for by the distant ones. A regulation by trial requires that the parts should be connected enough to correct one another and little enough to be able to search.
 
+Ecologists took some decades to find what was missing from the calculation. The relations of a wood or of a pond are not distributed at random. Where they have been measured, the species that influence one another strongly are few, and many others influence one another hardly at all. In models built with these proportions the weak links damp the oscillations produced by the strong ones. A great number of parts can therefore hold together, on condition that most of the connections count for little. It is Ashby’s solution, the groups almost separate, reached by another way.
+
 ## How many answers are needed {#varieta}
 
 The doctor Silene, who had come down to the greenhouse to examine some plants, asked a different question. It concerned the glass shutters, which one of the apprentices opened or closed according to the weather. The weather could present itself in many ways, and the shutters had few positions. She wished to know how far it was possible, with those positions, to keep a constant temperature, supposing the apprentice to be the ablest in the world.
@@ -217,6 +219,49 @@ show "variety that remains, in bits" e;
 The law explains a peculiarity of the homeostat. The twenty-five positions of every selector seemed a waste, since only one of them was needed. Each, however, is an answer to a different fault. A selector with two positions could have put right few mistakes of fitting. The combinations of four selectors are hundreds of thousands, and their variety covers that of the faults that a tired workman can commit in one night. Chance produces the answers without knowing which questions they will serve, and the limit selects among them.
 
 From the law there also follows a condition that does not concern number. A governor must receive information about the disturbance or about its effects. With a thousand positions of the shutters, a blindfolded apprentice would obtain as many different temperatures as there are conditions of the weather.
+
+## Thirty-seven degrees {#corpo}
+
+Silene knew a governor of temperature older than the shutters. A healthy man keeps his blood at about thirty-seven degrees, in the desert and on the snow. The physiologist Walter Cannon, who in 1929 described this capacity and others of the same kind, had given it the name of *homeostasis*, from which Ashby took that of his own machine.
+
+The body has several responses, and uses them in order of cost. By widening or narrowing the vessels of the skin it lets more or less heat through, and the operation costs almost nothing. If it is too cold it must produce more heat, tensing the muscles and then shivering. If it is too hot it must wet the skin, and it spends water.
+
+```figura nome=corpo
+The heat that a naked body at rest must produce, or lose by sweating, to stay at thirty-seven degrees. The values are those of a simple model.
+```
+
+The interval in which the vessels are enough is called the thermoneutral zone, and every warm-blooded animal has one. In an Arctic fox it reaches many degrees below zero, because the fur does most of the work. The bench allows one to take away a response and to see what is left.
+
+```banco nome=corpo titolo="One response fewer" vista=time
+// The temperature of the blood of a naked man who keeps still, for six hours.
+
+// The temperature of the air.
+param "temperature of the air" F = 0 in -30..60;
+// One if the man can shiver, zero if he cannot.
+param "shivering" b = 1 in 0..1;
+// One if he can sweat, zero if he cannot.
+param "sweat" s = 1 in 0..1;
+// The blood, in degrees.
+state T = 37;
+// How much heat the skin lets through: ten watts for each degree with the vessels closed, thirty with the vessels open.
+let K = 20 + 10 * max(-1, min(1, 10 * (T - 37)));
+// The heat of shivering, three hundred watts at most.
+let B = b * max(0, min(300, 600 * (36.8 - T)));
+// The heat that sweat carries away, six hundred watts at most.
+let S = s * max(0, min(600, 1200 * (T - 37.2)));
+// A hundred watts produced at rest, and a body of seventy kilograms to be warmed.
+T' = 3600 * (100 + B - S - K * (T - F)) / 245000;
+// Six hours.
+run 6;
+// The blood at the end.
+show "temperature of the blood" T;
+```
+
+At zero degrees the blood stays a little below thirty-seven. Without shivering it goes down in six hours to twenty-one. At forty degrees it is sweat that decides, and without it the blood almost reaches forty-three. Neither loss is noticed on a mild day. A governor that lacks a response seems whole until the disturbance arrives that requires it.
+
+The responses are four and the disturbances innumerable, and Ashby’s law seems to be broken. The account balances because each response can be measured out, and a response that can be measured out is worth many. The variety ends at the two extremes, where everything is already at its maximum and the blood begins to follow the air.
+
+The value to be maintained can itself change. A hibernating dormouse lets its blood go down to a few degrees, and saves almost all its energy. If the air comes near to freezing it produces heat again, enough not to freeze. The governor has stayed on, and has another limit.
 
 ## Others who search at random {#altrove}
 
@@ -382,3 +427,5 @@ show "final deviation" x;
 - R. M. Metcalfe, D. R. Boggs, *Ethernet: Distributed Packet Switching for Local Computer Networks*, “Communications of the ACM” 19 (1976), pp. 395-404.
 - S. A. Kauffman, *The Origins of Order*, Oxford University Press, New York 1993, pp. 209-211. The homeostat as a walk among the values of the parameters.
 - D. Floreano, C. Mattiussi, *Bio-Inspired Artificial Intelligence*, MIT Press, Cambridge (Massachusetts) 2008, section 3.13.
+- W. B. Cannon, *Organization for Physiological Homeostasis*, “Physiological Reviews” 9 (1929), pp. 399-431; M. L. Cain, W. D. Bowman, S. D. Hacker, *Ecology*, second edition, Sinauer, Sunderland 2011, pp. 88-94, for the thermoneutral zone and hibernation.
+- K. S. McCann, A. Hastings, G. R. Huxel, *Weak Trophic Interactions and the Balance of Nature*, “Nature” 395 (1998), pp. 794-798. The weak links.

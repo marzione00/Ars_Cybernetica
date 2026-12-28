@@ -30,7 +30,7 @@ Ogni capitolo comincia dalla domanda con cui si chiude il precedente, e prima de
 
 ## A che punto è
 
-La versione 1.2.0 contiene i quindici capitoli nelle due lingue. Ciascuno comprende una decina di figure, quattro esercizi e le prove sui numeri citati. Quattro laboratori permettono di giocare con i modelli: *Ludus Vitae* e *Le lampade di Kauffman* per la prima parte, *Costruisci un pianeta* per la terza, *Coabitanti* per la quarta. Il primo ha una campagna di sessanta sfide e un duello, l’ultimo una campagna di dieci scenari sulla storia della Terra.
+La versione 1.3.0 contiene i quindici capitoli nelle due lingue. Ciascuno comprende una decina di figure, quattro esercizi e le prove sui numeri citati. Quattro laboratori permettono di giocare con i modelli: *Ludus Vitae* e *Le lampade di Kauffman* per la prima parte, *Costruisci un pianeta* per la terza, *Coabitanti* per la quarta. Il primo ha una campagna di sessanta sfide e un duello, l’ultimo una campagna di dieci scenari sulla storia della Terra.
 
 Restano tre passi che nessuna prova automatica sostituisce: le osservazioni che nasceranno dall’uso, i controlli su un telefono e su un Mac descritti nel [protocollo](collaudo/protocollo.md), e la decisione sul deposito con DOI. Le correzioni cambiano l’ultima cifra del numero, un capitolo, un laboratorio o una campagna quella di mezzo.
 

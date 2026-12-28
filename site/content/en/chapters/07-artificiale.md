@@ -260,6 +260,45 @@ The reckoning can be checked without following any detector. Every memory that i
 
 A rule follows from this. The ten cards of the example come back each every fifty days on average. A memory that lasts eighty-five days usually witnesses the return, one that lasts seventeen has usually already disappeared. To keep a detector is useful when the threat comes back before the island has changed enough to make the detector dangerous. The memory of a defensive system therefore has a suitable duration, and what sets it is the speed at which the thing that is protected changes.
 
+## The archive of a bacterium {#archivio}
+
+Bacteria have solved in their own way the problem of how much to remember. In 2007 Rodolphe Barrangou and his colleagues, who were studying the ferments of yoghurt, exposed some bacteria to a virus and cultivated the few survivors. In their DNA they found a fragment of the DNA of the virus, inserted in a stretch where other fragments followed one another, separated by one word that was always the same. By adding the fragment to a sensitive bacterium they made it resistant. When it was removed the resistance disappeared. The stretch, which biologists call CRISPR, is an archive of the enemies encountered.
+
+The new entries are added at one end, and at the other the old ones are lost. Some proteins carry one copy each and travel through the cell. If they find a DNA that corresponds to it they cut it. The archive is written in the substance that the offspring inherit, and this distinguishes it from the memory of LISYS and from that of vertebrates. A bacterium born today knows an enemy that none of the living bacteria has encountered.
+
+Most archives contain a few dozen entries. A bacterium could keep thousands of them at little expense, and the bench proposes a reason not to.
+
+```banco nome=archivio titolo="How many entries to keep" vista=curve
+// The share of enemies stopped by an archive of a certain length.
+
+// The entries of the archive.
+param "entries in the archive" L = 30 in 1..200;
+// How many kinds of enemy are encountered.
+param "different enemies" K = 40 in 5..200;
+// The share of entries that become useless, because the enemy has changed, between one and the next.
+param "entries that grow old" u = 0.04 in 0.005..0.2;
+// The length at which half of the entries find a protein to carry them.
+param "proteins available" N = 50 in 5..200;
+// The entries that are still useful, counted from the most recent to the oldest.
+let V = (1 - (1 - u) ^ L) / u;
+// The probability that the enemy is in the archive.
+let m = 1 - exp(-V / K);
+// The probability that the right entry is ready in time.
+let d = N / (N + L);
+// Both things are needed.
+show "enemies stopped" m * d;
+// Recognition alone.
+show "enemies recognised" m;
+```
+
+```figura nome=archivio
+Three shares as the length of the archive varies, with the initial values of the bench.
+```
+
+With the initial values it is best to keep thirty-two entries. A longer archive recognises a few more enemies, and keeps the proteins busy with descriptions that have grown old while the right one waits. If the enemies change more quickly the maximum moves towards shorter archives. It is the rule of Silene’s office, and here nobody has stated it. The calculation reproduces the order of magnitude observed and does not prove that this is the cause, because other models arrive there by other roads.
+
+The enemy meanwhile replies. Among the viruses that succeed in infecting an immunised bacterium are those in which a single letter of the archived stretch has changed. The archive loses an entry, the bacterium adds another, and the race begins of which chapter 9 will treat.
+
 ## A point on a curve {#equilibrio}
 
 Silene gathered the results in a single drawing, taking an island that replaces one card in a hundred every day. An office is represented there by a point, which indicates how many foreign cards it discovers and how often it is wrong. When the number of copies required is changed the point moves along a curve.
@@ -471,3 +510,5 @@ show "false alarms per day" mistakes(W);
 - T. Stibor, J. Timmis, C. Eckert, *On the Appropriateness of Negative Selection Defined over Hamming Shape-Space as a Network Intrusion Detection System*, Proceedings of the 2005 IEEE Congress on Evolutionary Computation, pp. 995-1002.
 - D. Floreano, C. Mattiussi, *Bio-Inspired Artificial Intelligence*, MIT Press, Cambridge (Mass.) 2008, §§ 5.7 and 5.8.
 - P. G. Falkowski, T. Fenchel, E. F. Delong, *The Microbial Engines That Drive Earth’s Biogeochemical Cycles*, “Science” 320 (2008), pp. 1034-1039.
+- R. Barrangou and others, *CRISPR Provides Acquired Resistance against Viruses in Prokaryotes*, “Science” 315 (2007), pp. 1709-1712; H. Deveau and others, *Phage Response to CRISPR-Encoded Resistance in Streptococcus thermophilus*, “Journal of Bacteriology” 190 (2008), pp. 1390-1400.
+- S. Bradde, A. Nourmohammad, S. Goyal, V. Balasubramanian, *The Size of the Immune Repertoire of Bacteria*, “Proceedings of the National Academy of Sciences” 117 (2020), pp. 5144-5151. The compromise between recognising and responding in time.

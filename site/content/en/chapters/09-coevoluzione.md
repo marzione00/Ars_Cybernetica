@@ -32,6 +32,8 @@ The contemporary bacteria infected 65% of the hosts, those of the past 55%, thos
 
 In Australia the same story was brought about by men. In 1950 the myxoma virus was released in order to reduce the number of rabbits. The strain that was used killed nearly every animal infected, 99.8% in the experiments. Within a few years less lethal strains prevailed, which left the rabbit the time to pass them on, and later the rabbits became more resistant. Since then both the virus and the host have gone on changing.
 
+The parasite of malaria defends itself by changing masks. It lives in the red cells of the blood, from whose surface one of its proteins protrudes, and the defences learn to recognise it. It has some sixty different recipes for the same protein and uses one at a time. When the antibodies against the first abound, the few parasites that have passed to another multiply. The influenza virus does more. Its message is divided into eight pieces, and if two different viruses enter the same cell there come out of it offspring with pieces of the one and of the other. Besides the small changes of every year, a form that nobody has ever encountered can thus appear all at once.
+
 ## The rewritten card {#versioni}
 
 On Themis the doctor Silene began with that question of Ilex’s which could be calculated. A card has sixteen positions. The office keeps the memory of every harmful card that has been found, and a memory recognises any card that has eight positions in a row equal to its own. Whoever writes the card must therefore alter it so that it differs from all the versions already used in every group of eight positions. The question was how many times this can be done.
@@ -472,3 +474,4 @@ show "fitness of the second" fitness(R, 2);
 - S. Gandon and others, *Host-Parasite Coevolution and Patterns of Adaptation across Time and Space*, “Journal of Evolutionary Biology” 21 (2008), pp. 1861-1866.
 - C. Nachenberg, *Computer Virus-Antivirus Coevolution*, “Communications of the ACM” 40 (1997), no. 1, pp. 46-51.
 - R. M. Hazen and others, *Mineral Evolution*, “American Mineralogist” 93 (2008), pp. 1693-1720.
+- J. Morris and others, *Biology: How Life Works*, second edition, Freeman, New York 2016, pp. 936-939. The masks of malaria and the pieces of influenza.

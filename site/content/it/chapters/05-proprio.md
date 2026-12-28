@@ -259,6 +259,8 @@ L’ultima riga indica una differenza che Kephart sottolinea. Un organismo possi
 
 Il paragone è fecondo dove le due difese affrontano la stessa difficoltà logica, che consiste nel riconoscere un insieme illimitato di oggetti conoscendone soltanto il complemento. Diventa ingannevole quando se ne ricavano garanzie. Il fatto che i vertebrati sopravvivano non assicura che sopravviva un sistema informatico costruito a loro somiglianza, anche perché i vertebrati attuali discendono da quelli ai quali le cose sono andate bene.
 
+Il nome stesso di questa difesa è recente. I medici parlavano da secoli di immunità, e soltanto alla fine degli anni Sessanta del Novecento cominciarono a parlare di un *sistema* immunitario, quando fu chiaro che organi, cellule e molecole lavoravano a un solo compito. Vi sono inoltre difese che stanno fuori dai corpi. Le formiche tagliafoglie coltivano un fungo del quale si nutrono, e un secondo fungo, che infesta le coltivazioni, può distruggerle. Le formiche portano addosso colonie di batteri, i quali producono sostanze capaci di fermare il secondo senza danneggiare il primo. La distinzione fra ciò che va protetto e ciò che va eliminato è affidata a un terzo vivente, che la compie con la propria chimica.
+
 ## Dall’isola alla Terra {#terra}
 
 Il nome dell’ufficio è una coincidenza fortunata. Si chiama timo anche l’organo, situato dietro lo sterno, nel quale i linfociti vengono provati contro il proprio, e forse gli antichi medici lo battezzarono così perché la forma ricordava loro la pianta.
@@ -410,3 +412,5 @@ show "candidati generati" tries(D);
 - J. O. Kephart, *A Biologically Inspired Immune System for Computers*, in *Artificial Life IV*, MIT Press, 1994, pp. 130-139.
 - P. Matzinger, *Tolerance, Danger, and the Extended Family*, «Annual Review of Immunology» 12 (1994), pp. 991-1045.
 - D. Floreano, C. Mattiussi, *Bio-Inspired Artificial Intelligence*, MIT Press, 2008, cap. 5. I tipi di immunità, le lacune (§ 5.5), la selezione negativa (§ 5.6) e i sistemi ARTIS e LISYS (§ 5.8).
+- C. R. Currie, J. A. Scott, R. C. Summerbell, D. Malloch, *Fungus-Growing Ants Use Antibiotic-Producing Bacteria to Control Garden Parasites*, «Nature» 398 (1999), pp. 701-704.
+- J. Morris e altri, *Biology: How Life Works*, seconda edizione, Freeman, New York 2016, capitolo 43. Il nome del sistema immunitario è a p. 922.

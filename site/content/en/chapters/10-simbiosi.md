@@ -32,6 +32,8 @@ A third part of the hypothesis had a different fate. Margulis believed that the 
 
 There remains the question of who the other cell was, the one that played host. The hypothesis most widely followed today points to a group of microbes of the sea floor, the archaea called Asgard. In 2020 Hiroyuki Imachi and his colleagues reported that they had cultivated one, after more than ten years of attempts. It is very small, it grows extremely slowly and it lives only in the company of other microbes, to which it passes its own refuse.
 
+The passage from tenant to organ can be caught in the act even today. A freshwater amoeba, *Paulinella*, took in a blue-green alga long after the ancestors of plants had done so, perhaps a hundred million years ago, and the alga has already lost a great part of its own genes there. In 2024 Tyler Coale and his colleagues described in a marine alga a bacterium that takes nitrogen from the air. It divides together with the cell, and receives from it a part of the proteins that it can no longer make. The authors by now consider it an organ and call it a nitroplast. The opposite journey happens too. Some cells that live without oxygen keep mitochondria reduced to a few functions, which no longer serve for breathing and which the cells cannot do without.
+
 ## The water of the pond {#stagno_verde}
 
 On the window sill of the Thymus the doctor Silene kept a glass of water taken from the pond of the lower terrace. It was green. Through a lens she showed the steward Ilex that the colour was not suspended in the water. It lay inside certain animals of a single cell, which swam without rest, each with some hundreds of round algae in its body. The algae were alive. In the light they made sugar and oxygen, and yielded a part of both to whoever was carrying them about.
@@ -221,6 +223,8 @@ A ring ten times better, appearing when the other is widespread, begins to preva
 
 A hypercycle of free molecules has not yet been obtained in a laboratory. Something close to it has. In 2012 Nilesh Vaidya and his colleagues saw fragments of RNA arrange themselves in rings of mutual help, and outgrow those that helped only themselves. In 2022 Ryo Mizuuchi, Taro Furubayashi and Norikazu Ichihashi let a single RNA, which carried the recipe of its own copier, evolve for a long time. Out of it came five varieties, hosts and parasites, that sustained one another in different ways. The parasite, from which the calculation led one to fear ruin, had entered the network.
 
+The circle appears among rivals too. On the shaded walls of the coral reefs of Jamaica sponges, bryozoans and encrusting algae contend for every inch, and grow over one another. In 1979 Leo Buss and Jeremy Jackson found that there was no winner. One species covered a second, the second a third, and the third the first. Whoever eliminates an enemy then sets free the enemy of that enemy, and nobody succeeds in remaining alone. The closed chain preserves its parts both when they help one another and when they fight.
+
 ## The enemy in the house {#nemico}
 
 If a part of the body descends from bacteria, why do the defences not attack it? The simplest answer is that they do not see it. Mitochondria stay indoors, and the sentinels of the blood do not enter healthy cells. But the origin has not been cancelled.
@@ -293,6 +297,20 @@ The argument holds for the Earth. Volcanoes pour into the air about a tenth of a
 None of these trades works for the whole. The microbe that decomposes a leaf is hungry. The loop closes because abundant refuse is an opportunity, and sooner or later somebody profits from it. This is an important result for the question of Gaia, and it is as well not to ask too much of it. Recycling keeps matter in motion, and does not decide at what temperature nor with what air. The same rules would hold a warm jar or a cold one. The following chapters will look for a loop that chooses.
 
 The ring of trades recalls the hypercycle, and differs from it in one point. In a hypercycle whoever takes without giving breaks the circle. Here nobody can avoid giving, since to live means to produce refuse, and a profiteer is already the supplier of somebody else. The circle has not had to defend itself, and this perhaps explains why it is so ancient.
+
+## Five trades in a few millimetres {#tappeto}
+
+The jar exists in nature, and is among the most ancient things known. Where the water is too salty or too hot for the animals that would eat them, microbes cover the bottom with a mat a few millimetres thick. Whoever cuts it with a blade sees stripes of different colours, and every stripe is a trade.
+
+```figura nome=tappeto
+A microbial mat cut through. For each layer it is shown what it takes and what it leaves.
+```
+
+The order of the stripes has not been decided by anybody. Each finds itself where the refuse of the others arrives and their poisons do not. Light comes down from above, reduced sulfur rises from below, and those who need both live in the thin band in which they meet. Even the light is shared out. The cyanobacteria take some of its colours and let the others through, and lower down there are those who have specialised in these.
+
+The mat receives light and little else, and closes on its own almost all the cycles of chapter 13. The most ancient forms left by living things in the rocks, about three and a half billion years old, are mats like this one, turned to stone layer upon layer. On dry land they still exist. In the deserts of America a crust of cyanobacteria binds the sand and supplies it with nitrogen. Where cattle had trodden it, thirty years after they had gone the soil still contained from 60 to 70% less carbon and nitrogen.
+
+Whoever looked on the Earth for an organism composed of many species would do well to begin here. He would find an objection. Every microbe of the mat leaves descendants on its own account, and the whole mat leaves none. The order is there, and the selection that produced it has acted on the parts.
 
 ## What remains {#eredita}
 
@@ -510,3 +528,7 @@ show "mild lodgers, per cent" 100 * x;
 - N. Vaidya and others, *Spontaneous Network Formation among Cooperative RNA Replicators*, “Nature” 491 (2012), pp. 72-77; R. Mizuuchi, T. Furubayashi, N. Ichihashi, *Evolutionary Transition from a Single RNA Replicator to a Multiple Replicator Network*, “Nature Communications” 13 (2022), 1460.
 - Q. Zhang and others, *Circulating Mitochondrial DAMPs Cause Inflammatory Responses to Injury*, “Nature” 464 (2010), pp. 104-107.
 - R. Sender, S. Fuchs, R. Milo, *Revised Estimates for the Number of Human and Bacteria Cells in the Body*, “PLoS Biology” 14 (2016), e1002533.
+- T. H. Coale and others, *Nitrogen-Fixing Organelle in a Marine Alga*, “Science” 384 (2024), pp. 217-222.
+- L. W. Buss, J. B. C. Jackson, *Competitive Networks. Nontransitive Competitive Relationships in Cryptic Coral Reef Environments*, “The American Naturalist” 113 (1979), pp. 223-234.
+- J. Morris and others, *Biology: How Life Works*, second edition, Freeman, New York 2016, chapters 26 and 27. The microbial mat, *Paulinella*, the reduced mitochondria.
+- J. C. Neff, R. L. Reynolds, J. Belnap, P. Lamothe, *Multi-Decadal Impacts of Grazing on Soil Physical and Biogeochemical Properties in Southeast Utah*, “Ecological Applications” 15 (2005), pp. 87-95. The crusts of the desert.

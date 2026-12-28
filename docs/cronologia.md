@@ -2,6 +2,16 @@
 
 Ogni voce chiama i capitoli con il numero che avevano allora. La 0.15.0 ne ha aggiunto uno prima delle definizioni di Gaia e la 0.16.0 uno alla fine della prima parte, e i successivi sono avanzati.
 
+## 1.3.0
+
+28 dicembre 2026. Tre libri entrano nei capitoli: *Gaia* di Lovelock, *Ecology* di Cain, Bowman e Hacker, *Biology: How Life Works* di Morris e colleghi. Di ciascuno `docs/fonti/` contiene la mappa.
+
+- Dieci sezioni nuove. Un lago senza guardiano e una gabbia di mosche (capitolo 1), trentasette gradi (2), l’archivio di un batterio (7), cinque mestieri in pochi millimetri (10), un viaggio in cerca di zolfo e una disputa di sessant’anni prima (11), perché il mare non è più salato (13), un fondale di ricci (14), due proposte di governo (15).
+- Il capitolo 1 distingue ciò che determina una grandezza da ciò che la regola, con le parole dell’ecologia.
+- Il capitolo 11 confronta Gaia con la discussione sul bosco come organismo, dalla quale nacque la parola ecosistema, e misura che cosa dell’ipotesi sia entrato nei manuali.
+- Otto figure, sei banchi e aggiunte più brevi nei capitoli 2, 5, 6, 9, 10, 12 e 13, con le prove dei numeri citati e le bibliografie.
+- Dove un manuale è invecchiato il testo lo dice: il merluzzo di Terranova, dato per perduto nel 2011, è ritornato.
+
 ## 1.2.0
 
 28 dicembre 2026. «Ludus Vitae» diventa un gioco completo, con una campagna di sessanta sfide e un duello.

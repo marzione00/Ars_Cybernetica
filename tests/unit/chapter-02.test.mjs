@@ -8,6 +8,7 @@ import { GROUPS, JOINED, STABLE } from '../../site/assets/figures/search/measure
 import { chance } from '../../site/assets/figures/search/stability.mjs';
 import { waiting } from '../../site/assets/figures/search/trials.mjs';
 import { WEATHERS, least } from '../../site/assets/figures/search/variety.mjs';
+import { ENDS, lost, made } from '../../site/assets/figures/search/body.mjs';
 import { near } from '../support/numbers.mjs';
 import { quoted, rounded } from '../support/quoted.mjs';
 
@@ -82,4 +83,19 @@ test('gli esercizi a mano', () => {
   assert.equal(rounded(0.8 ** 10, 2), 0.11);
   assert.equal(rounded(Math.log2(30) - Math.log2(5), 2), 2.58);
   says('\\approx 0{,}11', '\\approx 2{,}58');
+});
+test('un corpo a cui manchi una risposta', () => {
+  const blood = params => shown('corpo', params)[0];
+  near(blood({ F: 0 }), 36.4, 0.1);
+  near(blood({ F: 0, b: 0 }), 21.2, 0.1);
+  near(blood({ F: 40, s: 0 }), 42.9, 0.1);
+  for (const F of [20, 27, 33]) near(blood({ F }), 37, 0.4);
+  near(blood({ F: 27, b: 0, s: 0 }), blood({ F: 27 }), 0.01);
+  assert.deepEqual(
+    Object.values(ENDS).map(v => rounded(v, 1)),
+    [-3, 27, 33.7, 53.7],
+  );
+  near(made(ENDS.shivering), 400, 1e-9);
+  near(lost(ENDS.sweating), 600, 1e-9);
+  says('scende in sei ore a ventuno', 'quasi a quarantatré');
 });

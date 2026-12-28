@@ -247,6 +247,35 @@ The three columns have in common a mathematical form and little else. The form m
 
 To the question that runs through the third part the chapter adds an element. An Earth that has frozen at least twice was not protected by a regulator worthy of trust. It returned by a way that depends on the volcanoes, which have no relation to life, and which life passed through in some corner that had remained liquid. Whoever maintains that the Earth is homeostatic must give the word a meaning that comprises this as well. Finally one clarification is needed. The thresholds that are discussed today, those of the ice sheets of Greenland and of Antarctica, of the tropical forests and of the currents of the Atlantic, are different from that of Budyko, concern a warming and are much closer. They have the figure in common with it.
 
+## A sea floor of urchins {#ricci}
+
+The figure does not belong only to the climate. Along the cold coasts of the Pacific there grow seaweeds as tall as trees, and sea urchins eat them. Otters eat the urchins. When the fur hunters reduced the otters to about a thousand, along many stretches the urchins multiplied, and where there had been a submerged wood bare rocks remained.
+
+```figura nome=ricci
+The seaweed of a sea floor while the urchins increase and while they decrease.
+```
+
+```banco nome=ricci titolo="The same number of urchins" vista=time
+// The seaweed of a sea floor, which grows and is grazed.
+
+// The urchins, in units of the model.
+param "urchins" H = 2 in 1..3;
+// The seaweed at the beginning, ten is the most that the floor sustains.
+param "seaweed at the beginning" v = 9 in 0.2..10;
+// The seaweed.
+state V = v;
+// It grows as long as there is room, and the urchins eat more of it where it abounds, until they are sated.
+V' = V * (1 - V / 10) - H * V ^ 2 / (1 + V ^ 2);
+// Long enough for it to stop.
+run 60;
+// The seaweed at the end.
+show "seaweed" V;
+```
+
+With two units of urchins a thick meadow is preserved, and stops at 7.3. A sparse one, starting from 1.5, is eaten down to 0.7. The number of urchins is the same, and it is the past that decides. In 2015 Scott Ling and many colleagues gathered the measurements of thirteen sea floors in eleven regions of the world. The urchins needed to destroy a submerged wood turned out to be about ten times as many as those below which the wood returns.
+
+Another marine population teaches caution. Fishing had reduced the cod of Newfoundland to a small part of what they had once been, and in 1992 it was closed. The fish did not return, and a textbook of 2011 still cites them as a population that has not recovered. In 2024 the fishery was reopened, and in 2026 the Canadian experts judged the population to be in good condition again. Thirty-two years of waiting can be explained by a different valley, out of which something in the end pushed the sphere, and also by a very slow return in the same valley. To those who were watching, for thirty years, the two cases looked the same.
+
 ## From the island to the Earth {#terra}
 
 The ash of Typhon stayed in the sky for ten days, and the frost of the panes did the rest. On the Earth too volcanoes darken the Sun, and they do so above all with the droplets that form from their sulphur. Those of Pinatubo, in 1991, cooled the planet by about half a degree for a couple of years, and the valley was deep enough to bring it back.
@@ -406,3 +435,6 @@ show "state at the end" x;
 - R. Benzi, G. Parisi, A. Sutera, A. Vulpiani, *Stochastic Resonance in Climatic Change*, “Tellus” 34 (1982), pp. 10-16; C. Nicolis, *Stochastic Aspects of Climatic Transitions. Response to a Periodic Forcing*, ibid., pp. 1-9.
 - V. Dakos and others, *Slowing Down as an Early Warning Signal for Abrupt Climate Change*, “Proceedings of the National Academy of Sciences” 105 (2008), pp. 14308-14312.
 - T. Tyrrell, *On Gaia*, Princeton University Press, Princeton 2013, chapter 8.
+- S. D. Ling and others, *Global Regime Shift Dynamics of Catastrophic Sea Urchin Overgrazing*, “Philosophical Transactions of the Royal Society B” 370 (2015), 20130269.
+- R. M. May, *Thresholds and Breakpoints in Ecosystems with a Multiplicity of Stable States*, “Nature” 269 (1977), pp. 471-477. The grazing model.
+- *Assessment of the Northern Cod (Gadus morhua) Stock in NAFO Divisions 2J3KL in 2025*, Fisheries and Oceans Canada, research document 2026/026. The textbook of 2011 is M. L. Cain, W. D. Bowman, S. D. Hacker, *Ecology*, second edition, Sinauer, Sunderland, p. 487.

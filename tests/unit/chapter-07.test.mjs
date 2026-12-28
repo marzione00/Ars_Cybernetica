@@ -10,6 +10,7 @@ import { generator } from '../../site/assets/system/random.mjs';
 import { holes, randomStrings, recognisable } from '../../site/assets/system/strings.mjs';
 import { measure } from '../support/office.mjs';
 import { quoted, rounded } from '../support/quoted.mjs';
+import { BEST, stopped } from '../../site/assets/figures/memory/archive.mjs';
 import { near } from '../support/numbers.mjs';
 
 const { shown, means, says } = quoted('07-artificiale.md');
@@ -180,4 +181,15 @@ test('i due esercizi a mano', () => {
     [30, 300].map(days => rounded(lasts / (lasts + days), 2)),
     [0.74, 0.22],
   );
+});
+test('quante voci conviene conservare', () => {
+  const best = params =>
+    Array.from({ length: 200 }, (_, i) => i + 1).reduce((a, b) =>
+      shown('archivio', { ...params, L: b })[0] > shown('archivio', { ...params, L: a })[0] ? b : a,
+    );
+  assert.equal(best({}), 32);
+  assert.equal(BEST, 32);
+  near(shown('archivio', { L: 32 })[0], stopped(32), 1e-9);
+  assert.ok(best({ u: 0.1 }) < 32);
+  says('conservare trentadue voci');
 });

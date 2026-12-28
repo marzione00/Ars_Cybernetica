@@ -297,6 +297,96 @@ L’attività finale è sempre il rapporto fra le due rapidità, e lo spostament
 
 Lo stesso schema governa molti servizi in rete. Un programma distribuito viene eseguito in più copie, e un gestore ne decide il numero in modo che ciascuna lavori, per esempio, a metà della propria capacità. Quello del sistema Kubernetes compie il conto ogni quindici secondi. Moltiplica il numero attuale delle copie per il rapporto fra il carico misurato e quello desiderato, e arrotonda per eccesso. Poiché parte dal numero attuale, il gestore conserva il risultato di tutte le correzioni precedenti, come la seconda ruota. Ne eredita anche il difetto. Una copia nuova impiega qualche tempo ad avviarsi, e nel frattempo il carico appare ancora eccessivo. I progettisti vi hanno posto rimedio con una tolleranza del dieci per cento, entro la quale il gestore non interviene, e con un’attesa di cinque minuti prima di ridurre le copie.
 
+## Un lago senza guardiano {#lago}
+
+Vi sono regolatori ancora più poveri. In un lago entra un fiume, e l’acqua ne esce da un varco nella riva. Dopo le piogge il fiume si ingrossa, il livello sale, e l’acqua che passa dal varco è più alta e più veloce. Durante la siccità accade l’opposto. Il livello cambia molto meno del fiume, benché nessuno abbia costruito nulla. James Lovelock, che il lettore incontrerà fra poco, lo portava a esempio di una costanza che non richiede né scopo né progetto.
+
+```banco nome=lago titolo="Un varco nella riva" vista=time
+// Il livello di un lago quando il fiume che lo riempie cambia all’improvviso.
+
+// Quante volte il fiume è più ricco di prima, dal decimo giorno.
+param "portata del fiume" q = 5 in 0.2..10;
+// Quanto l’uscita cresce con il livello: 1,5 per un varco largo e piano, 2,5 per uno che si allarga verso l’alto.
+param "forma del varco" n = 1.5 in 1..4;
+// Il livello, uno è quello ordinario.
+state h = 1;
+// Ciò che entra meno ciò che esce.
+h' = (1 + (q - 1) * (t >= 10) - h ^ n) / 5;
+// Due mesi.
+run 60;
+// Il livello dopo due mesi.
+show "livello finale" h;
+// Il livello al quale entrata e uscita sono uguali.
+show "livello di equilibrio" q ^ (1 / n);
+```
+
+Con un varco largo e piano un fiume raddoppiato alza il livello del 59%. Se il varco si allarga verso l’alto lo alza del 32%. Un fiume dieci volte più ricco porta il lago a 4,6 volte il livello ordinario nel primo caso, e a 2,5 nel secondo. Il lago possiede la prima ruota e non la seconda, e lo scarto rimane.
+
+```calcolo titolo="Quanto resiste un lago"
+Siano $h$ il livello e $Q$ l’acqua che entra, in rapporto ai valori ordinari. L’acqua esce come $h^n$, e l’equilibrio si trova in $h^* = Q^{1/n}$. Una piccola variazione del fiume si ritrova nel livello divisa per $n$,
+
+$$\frac{\delta h}{h} = \frac{1}{n} \, \frac{\delta Q}{Q}$$
+
+L’esponente ha il posto della forza $K$ nella prima ruota. Quanto più ripida è la risposta dell’uscita, tanto meno il livello si muove.
+```
+
+Un isolotto può fare lo stesso con i propri abitanti. Robert MacArthur ed Edward Wilson proposero negli anni Sessanta di considerare il numero delle sue specie come il livello di un lago. Le specie nuove entrano dal mare, e ne arrivano sempre meno quanto più l’isolotto è popolato. Quelle presenti possono scomparire, e ne scompaiono di più quando sono molte.
+
+```figura nome=isolotti
+Le specie di un isolotto. Il numero si ferma dove quelle che arrivano pareggiano quelle che scompaiono. I valori sono quelli del modello.
+```
+
+Daniel Simberloff e Wilson ne fecero una prova nelle lagune della Florida. Contarono gli insetti e i ragni di alcuni isolotti di mangrovie, li chiusero sotto un telone e li svuotarono con un insetticida. Dopo un anno il numero delle specie era di nuovo vicino a quello di prima, tranne che sull’isolotto più lontano dalla costa. Le specie erano in buona parte altre.
+
+L’ecologia ha ricavato da casi simili una distinzione che servirà fino all’ultimo capitolo. Un gelo può *determinare* quanti animali vivano in un luogo. A *regolarne* il numero è soltanto ciò che agisce con più forza quando sono molti e con meno quando sono pochi. Chi mostri che gli esseri viventi influiscono sull’aria ha mostrato la prima cosa, e per la seconda gli occorre un’altra prova.
+
+## Una gabbia di mosche {#mosche}
+
+Anche gli esseri viventi vanno a caccia, nel senso degli ingegneri. Negli anni Cinquanta l’entomologo Alexander Nicholson allevava in Australia la mosca che infesta le pecore. Agli adulti dava tutto il cibo che volevano, alle larve cinquanta grammi al giorno. Le mosche diventavano migliaia e deponevano una quantità enorme di uova. Le larve si contendevano il cibo e morivano quasi tutte. Un paio di settimane più tardi gli adulti invecchiavano senza che nessuno li sostituisse. Rimasti in pochi deponevano poche uova, le larve avevano di che nutrirsi, e la gabbia si riempiva di nuovo.
+
+```banco nome=mosche titolo="Due modi di essere troppi" vista=time
+// Le mosche di una gabbia, in migliaia, quando il cibo manca alle larve e quando manca anche agli adulti.
+
+// Quanto il cibo degli adulti scarseggia al crescere del loro numero: zero se ne hanno sempre a volontà.
+param "scarsità del cibo degli adulti" m = 0 in 0..1;
+// Le mosche adulte.
+state A = 1;
+// Quattro età fra l’uovo e l’adulto, che insieme durano quattordici giorni.
+state a = 0;
+// La seconda età.
+state b = 0;
+// La terza.
+state c = 0;
+// La quarta, dalla quale escono gli adulti.
+state d = 0;
+// Le uova di un giorno: sedici per mosca, di meno se gli adulti mangiano poco.
+let U = 16 * A / (1 + m * A);
+// Le larve che trovano cibo: con troppe uova non ne resta quasi nessuna.
+a' = (U * exp(-U / 8) - a) * 4 / 14;
+// Ogni età riceve dalla precedente.
+b' = (a - b) * 4 / 14;
+// E passa alla seguente.
+c' = (b - c) * 4 / 14;
+// Fino all’ultima.
+d' = (c - d) * 4 / 14;
+// Gli adulti nuovi, meno quelli che muoiono, quindici su cento al giorno.
+A' = d - 0.15 * A;
+// Più di un anno.
+run 400;
+// Le mosche alla fine.
+show "migliaia di mosche" A;
+```
+
+Nel banco le mosche oscillano fra 1,5 e 4 migliaia, con un picco ogni cinque settimane, mentre fuori dalla gabbia nulla cambia. La correzione ha il segno giusto, e arriva quando gli adulti che l’hanno provocata sono già morti. Nicholson rese scarso anche il cibo degli adulti. Chi mangia poco depone subito meno uova, e la correzione precede le larve. Le oscillazioni cessarono. Il cursore fa lo stesso, e a 0,5 il numero si ferma.
+
+```avanzato titolo="Quanto ritardo si può sopportare"
+Una popolazione cresca al ritmo $r$, e risenta del proprio numero con un ritardo $\tau$. Vicino all’equilibrio lo scarto $n$ segue
+
+$$n'(t) = -r \, n(t - \tau)$$
+
+Cercando soluzioni $e^{\lambda t}$ si ottiene $\lambda = -r e^{-\lambda \tau}$. L’equazione ha soluzioni reali soltanto se $r \tau \leq 1/e \approx 0{,}37$, e in tal caso il numero raggiunge l’equilibrio senza oltrepassarlo. Con $\lambda = i \omega$ si trova il confine fra le oscillazioni che si spengono e quelle che crescono, $\omega = r$ e $\omega \tau = \pi / 2$. Il ritardo è tollerato finché $r \tau < 1{,}57$. Una popolazione che risponda in fretta sopporta soltanto ritardi brevi, e la condizione ricorda quella di Maxwell.
+```
+
 ## Tre regolatori {#paragone}
 
 | Aspetto | La velocità di Themis | Il gestore delle copie | Il batterio |
@@ -487,3 +577,7 @@ show "velocità finale" v;
 - T.-M. Yi, Y. Huang, M. I. Simon, J. Doyle, *Robust Perfect Adaptation in Bacterial Chemotaxis through Integral Feedback Control*, «Proceedings of the National Academy of Sciences» 97 (2000), pp. 4649-4653.
 - *Horizontal Pod Autoscaling*, documentazione di Kubernetes, <https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/>.
 - *Climate Change 2021. The Physical Science Basis*, contributo del Gruppo di lavoro I al sesto rapporto dell’IPCC, Cambridge University Press, Cambridge 2021, capitolo 7. Le retroazioni del clima.
+- J. E. Lovelock, *Gaia. A New Look at Life on Earth*, Oxford University Press, Oxford 1979, nuova edizione 2000, capitolo 4. Il lago e altri regolatori senza progetto.
+- R. H. MacArthur, E. O. Wilson, *The Theory of Island Biogeography*, Princeton University Press, Princeton 1967; D. S. Simberloff, E. O. Wilson, *Experimental Zoogeography of Islands. The Colonization of Empty Islands*, «Ecology» 50 (1969), pp. 278-296.
+- A. J. Nicholson, *An Outline of the Dynamics of Animal Populations*, «Australian Journal of Zoology» 2 (1954), pp. 9-65; W. S. C. Gurney, S. P. Blythe, R. M. Nisbet, *Nicholson’s Blowflies Revisited*, «Nature» 287 (1980), pp. 17-21.
+- M. L. Cain, W. D. Bowman, S. D. Hacker, *Ecology*, seconda edizione, Sinauer, Sunderland 2011, capitoli 9, 10 e 17. Determinare e regolare, alle pp. 212-213.

@@ -301,6 +301,8 @@ The mean number of machines struck for each card that escapes, in a population w
 
 A slow signal can nevertheless arrive late. If the rate of the deliveries is doubled, two checks a day let the mean share rise to 21%, and eight are needed to bring it back to 4%. The defence has to be faster than what it pursues. In 1997 Kephart, White and their colleagues described in “Scientific American” a system designed for this purpose. A suspect program is sent to a central machine, which derives a cure from it and sends it to the computer that has been hit and to those around it. The analysis took less than five minutes. Already in the account of 1995 it was expected that the defences of the future would have to act more quickly than a person can.
 
+Plants, which have no cells in circulation, make use of a similar warning. In 1961 A. Frank Ross infected some leaves of tobacco with a virus. A few days later the other leaves of the same plant, which had met nothing, resisted it better. Since then it has been found that a part of the warning contains the description of the enemy. The plant cuts the message of the virus into fragments of some twenty letters, and the fragments that travel to the healthy leaves cause any message that contains them to be destroyed there. Kephart’s signal said to check oneself. This one also says what to look for.
+
 ## A network, a tissue, a population {#paragone}
 
 The theory of epidemics was worked out for organisms and transferred to computers. The kill signal has in part made the opposite journey, since organisms had been using it for a long time. In 1957 Alick Isaacs and Jean Lindenmann found that cells exposed to an inactivated virus release a substance able to prevent the multiplication of other viruses in cells that have had no contact with the first one. They called it interferon.
@@ -316,6 +318,8 @@ The theory of epidemics was worked out for organisms and transferred to computer
 The most important difference is in the fourth row. A tissue cannot redraw its own connections when a virus enters it. A network can, and whoever administers it has in the shape of the links a defence that biology does not possess. The same freedom works in the opposite direction every time that, for convenience, a link over a long distance is added.
 
 The theorem of Kermack and McKendrick also contains an indication that concerns all the chapters. A population whose density exceeds the critical value is brought back below it by the epidemic that the population itself makes possible. If it then grows again, the process is repeated. The density thus oscillates around a value that nobody has set, and an observer unaware of the disease could attribute it to a regulator. The critical value depends on the rates of contagion and of recovery. Nothing ensures that it suits the population that is regulated, which in fact undergoes it. When the biosphere is dealt with, two statements will have to be carefully distinguished, the first of which, that a quantity is maintained, is often taken as proof of the second.
+
+Some contagions do more than copy themselves. A long thin worm grows inside crickets and needs water in order to reproduce. When it is mature the cricket, which usually avoids water, throws itself in. A fungus forces flies to climb before they die, and from there the spores fall farther away. The body has remained the same, and somebody else is at the helm. Networks know the same case. A hostile program may leave in place everything that the owner uses, and make use of the machine when it needs to. Whoever looked for the damage by checking whether the machine works would find nothing.
 
 ## From the island to the Earth {#terra}
 
@@ -472,3 +476,5 @@ show "machines struck" struck(outbreak(P, 1, 0.25, 0.25));
 - R. Pastor-Satorras, A. Vespignani, *Epidemic Spreading in Scale-Free Networks*, “Physical Review Letters” 86 (2001), pp. 3200-3203.
 - A. Isaacs, J. Lindenmann, *Virus Interference. I. The Interferon*, “Proceedings of the Royal Society of London B” 147 (1957), pp. 258-267.
 - T. W. Lyons, C. T. Reinhard, N. J. Planavsky, *The Rise of Oxygen in Earth’s Early Ocean and Atmosphere*, “Nature” 506 (2014), pp. 307-315.
+- A. F. Ross, *Systemic Acquired Resistance Induced by Localized Virus Infections in Plants*, “Virology” 14 (1961), pp. 340-358.
+- M. L. Cain, W. D. Bowman, S. D. Hacker, *Ecology*, second edition, Sinauer, Sunderland 2011, chapter 13. The parasites that steer their host.

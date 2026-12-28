@@ -297,6 +297,96 @@ The final activity is always the ratio between the two speeds, and moving the fi
 
 The same scheme governs many services on the network. A distributed program is run in several copies, and a manager decides their number so that each works, for example, at half its capacity. That of the Kubernetes system makes the calculation every fifteen seconds. It multiplies the present number of copies by the ratio between the load measured and the load desired, and rounds up. Since it starts from the present number, the manager keeps the result of all the previous corrections, like the second wheel. It inherits its defect as well. A new copy takes some time to start, and in the meantime the load still appears excessive. The designers have remedied this with a tolerance of ten per cent, within which the manager does not act, and with a wait of five minutes before the copies are reduced.
 
+## A lake without a keeper {#lago}
+
+There are governors poorer still. A river enters a lake, and the water leaves it through a gap in the bank. After the rains the river swells, the level rises, and the water that passes through the gap is deeper and faster. During a drought the opposite happens. The level changes much less than the river does, although nobody has built anything. James Lovelock, whom the reader will meet shortly, gave it as an example of a constancy that requires neither purpose nor design.
+
+```banco nome=lago titolo="A gap in the bank" vista=time
+// The level of a lake when the river that fills it changes suddenly.
+
+// How many times richer the river is than before, from the tenth day.
+param "flow of the river" q = 5 in 0.2..10;
+// How much the outflow grows with the level: 1.5 for a broad flat gap, 2.5 for one that widens upwards.
+param "shape of the gap" n = 1.5 in 1..4;
+// The level, one is the ordinary one.
+state h = 1;
+// What enters minus what leaves.
+h' = (1 + (q - 1) * (t >= 10) - h ^ n) / 5;
+// Two months.
+run 60;
+// The level after two months.
+show "final level" h;
+// The level at which what enters and what leaves are equal.
+show "level of equilibrium" q ^ (1 / n);
+```
+
+With a broad flat gap a doubled river raises the level by 59%. If the gap widens upwards it raises it by 32%. A river ten times as rich takes the lake to 4.6 times the ordinary level in the first case, and to 2.5 in the second. The lake has the first wheel and lacks the second, and the deviation remains.
+
+```calcolo titolo="How well a lake resists"
+Let $h$ be the level and $Q$ the water that enters, in proportion to the ordinary values. The water leaves as $h^n$, and the equilibrium is at $h^* = Q^{1/n}$. A small change in the river is found again in the level divided by $n$,
+
+$$\frac{\delta h}{h} = \frac{1}{n} \, \frac{\delta Q}{Q}$$
+
+The exponent takes the place of the strength $K$ in the first wheel. The steeper the response of the outflow, the less the level moves.
+```
+
+An islet can do the same with its inhabitants. In the 1960s Robert MacArthur and Edward Wilson proposed to consider the number of its species as the level of a lake. New species enter from the sea, and fewer and fewer of them arrive the more populated the islet is. Those present may disappear, and more of them disappear when they are many.
+
+```figura nome=isolotti
+The species of an islet. The number stops where those that arrive balance those that disappear. The values are those of the model.
+```
+
+Daniel Simberloff and Wilson put it to the test in the lagoons of Florida. They counted the insects and the spiders of some mangrove islets, closed them under a tent and emptied them with an insecticide. After a year the number of species was again close to the previous one, except on the islet farthest from the coast. The species were in good part others.
+
+From cases like these ecology has drawn a distinction that will serve until the last chapter. A frost can *determine* how many animals live in a place. Their number is *regulated* only by what acts with more force when they are many and with less when they are few. Whoever shows that living things influence the air has shown the first thing, and for the second needs another proof.
+
+## A cage of flies {#mosche}
+
+Living things too can hunt, in the sense of the engineers. In the 1950s the entomologist Alexander Nicholson bred in Australia the fly that infests sheep. He gave the adults all the food they wanted, and the larvae fifty grams a day. The flies became thousands and laid an enormous quantity of eggs. The larvae contended for the food and almost all of them died. A couple of weeks later the adults were growing old with nobody to replace them. Once they were few they laid few eggs, the larvae had enough to eat, and the cage filled again.
+
+```banco nome=mosche titolo="Two ways of being too many" vista=time
+// The flies of a cage, in thousands, when food is short for the larvae and when it is short for the adults as well.
+
+// How scarce the food of the adults becomes as their number grows: zero if they always have plenty.
+param "scarcity of the food of the adults" m = 0 in 0..1;
+// The adult flies.
+state A = 1;
+// Four ages between the egg and the adult, which together last fourteen days.
+state a = 0;
+// The second age.
+state b = 0;
+// The third.
+state c = 0;
+// The fourth, from which the adults come out.
+state d = 0;
+// The eggs of a day: sixteen for each fly, fewer if the adults eat little.
+let U = 16 * A / (1 + m * A);
+// The larvae that find food: with too many eggs almost none is left.
+a' = (U * exp(-U / 8) - a) * 4 / 14;
+// Each age receives from the one before.
+b' = (a - b) * 4 / 14;
+// And passes on to the next.
+c' = (b - c) * 4 / 14;
+// Up to the last.
+d' = (c - d) * 4 / 14;
+// The new adults, minus those that die, fifteen in a hundred each day.
+A' = d - 0.15 * A;
+// More than a year.
+run 400;
+// The flies at the end.
+show "thousands of flies" A;
+```
+
+On the bench the flies swing between 1.5 and 4 thousand, with a peak every five weeks, while nothing changes outside the cage. The correction has the right sign, and arrives when the adults that provoked it are already dead. Nicholson made the food of the adults scarce as well. Those who eat little lay fewer eggs at once, and the correction comes before the larvae. The oscillations ceased. The slider does the same, and at 0.5 the number stops.
+
+```avanzato titolo="How much delay can be borne"
+Let a population grow at the rate $r$, and feel its own number with a delay $\tau$. Near the equilibrium the deviation $n$ follows
+
+$$n'(t) = -r \, n(t - \tau)$$
+
+Looking for solutions $e^{\lambda t}$ one obtains $\lambda = -r e^{-\lambda \tau}$. The equation has real solutions only if $r \tau \leq 1/e \approx 0.37$, and in that case the number reaches the equilibrium without overshooting it. With $\lambda = i \omega$ one finds the border between the oscillations that die out and those that grow, $\omega = r$ and $\omega \tau = \pi / 2$. The delay is tolerated as long as $r \tau < 1.57$. A population that responds quickly can bear only short delays, and the condition recalls that of Maxwell.
+```
+
 ## Three governors {#paragone}
 
 | Aspect | The speed of Themis | The manager of the copies | The bacterium |
@@ -487,3 +577,7 @@ show "final speed" v;
 - T.-M. Yi, Y. Huang, M. I. Simon, J. Doyle, *Robust Perfect Adaptation in Bacterial Chemotaxis through Integral Feedback Control*, “Proceedings of the National Academy of Sciences” 97 (2000), pp. 4649-4653.
 - *Horizontal Pod Autoscaling*, documentation of Kubernetes, <https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/>.
 - *Climate Change 2021. The Physical Science Basis*, contribution of Working Group I to the sixth report of the IPCC, Cambridge University Press, Cambridge 2021, chapter 7. The feedbacks of the climate.
+- J. E. Lovelock, *Gaia. A New Look at Life on Earth*, Oxford University Press, Oxford 1979, new edition 2000, chapter 4. The lake and other governors without a design.
+- R. H. MacArthur, E. O. Wilson, *The Theory of Island Biogeography*, Princeton University Press, Princeton 1967; D. S. Simberloff, E. O. Wilson, *Experimental Zoogeography of Islands. The Colonization of Empty Islands*, “Ecology” 50 (1969), pp. 278-296.
+- A. J. Nicholson, *An Outline of the Dynamics of Animal Populations*, “Australian Journal of Zoology” 2 (1954), pp. 9-65; W. S. C. Gurney, S. P. Blythe, R. M. Nisbet, *Nicholson’s Blowflies Revisited*, “Nature” 287 (1980), pp. 17-21.
+- M. L. Cain, W. D. Bowman, S. D. Hacker, *Ecology*, second edition, Sinauer, Sunderland 2011, chapters 9, 10 and 17. Determining and regulating, on pp. 212-213.

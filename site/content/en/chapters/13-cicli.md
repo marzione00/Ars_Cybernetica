@@ -238,6 +238,53 @@ To take nitrogen from the air costs much energy, and those who do so grow more s
 
 It is the mechanism of the daisies. Two species live together only when they grow equally fast, and this fixes the proportion, at a little less than sixteen. The part that is missing is the cost. Chapter 12 had shown that a loop of this type requires a condition, that the common benefit be a by-product of the private benefit. Here the condition is satisfied. Whoever takes nitrogen from the air keeps it for himself as long as he lives, and competition rewards him precisely when the others are short of it.
 
+Phosphorus and iron do not offer the same possibility, because in the air there is no reserve from which to take them. Hawaii gives a proof of it arranged by age. In the forests grown on lavas three hundred years old nitrogen is lacking, which the microbes have not yet gathered. In those of four million years phosphorus is lacking, which the rains have carried away or which has been locked into insoluble minerals. It will return there when the bottom of the sea is raised. In a part of the oceans iron is lacking. In 1993 an expedition dissolved 445 kilograms of it in 64 square kilometres of the Pacific, and in a few days the plankton began to grow four times as fast. A well arranged competition regulates what somebody knows how to produce, and can do nothing against what does not arrive.
+
+## Why the sea is not saltier {#sale}
+
+In 1715 the astronomer Edmond Halley proposed to measure the age of the world with salt. The rivers carry a little of it to the sea every year, the water evaporates and the salt remains. In 1899 the geologist John Joly carried out the calculation, and found about ninety million years. The Earth is fifty times older. Joly had carefully measured a different quantity, the residence time. The salt must have a way out.
+
+```figura nome=sale
+The salt of the sea with three hypotheses about the way out. The dashed line is the limit that almost no living thing crosses.
+```
+
+Lovelock made of it a question for Gaia. In water that contains more than six per cent of salt cells fall apart, and only a few microbes have found a remedy. The sea contains 3.4 per cent, and life has stayed in it for billions of years. He suggested that life itself saw to it, by building with the coral reefs the lagoons in which the salt is deposited. He presented this as a conjecture, and so far it has not been confirmed.
+
+The main way out is known. When an arm of the sea remains isolated in a dry climate the water evaporates, and the salt stays on the bottom in layers that may exceed a kilometre. It happened to the Mediterranean between 5.97 and 5.33 million years ago, and all the oceans lost between seven and ten per cent of theirs. The gulfs are closed by the continents, which move for reasons of their own.
+
+```banco nome=sale titolo="A way out that seldom opens" vista=time
+// The salt of the sea, one is that of today, with gulfs that dry up at regular intervals.
+
+// Every how many million years a gulf closes.
+param "million years between two gulfs" g = 20 in 8..80;
+// One if the gulfs close, zero if they never do.
+param "gulfs" b = 1 in 0..1;
+// The salt.
+state S = 1;
+// Each gulf stays closed for a seventh of the interval.
+let G = sin(2 * pi * t / g) > 0.9;
+// The rivers renew the salt in eighty million years, the gulfs take away a fraction of it.
+S' = 1 / 80 - 0.087 * b * G * S;
+// Six hundred million years.
+run 600;
+// The salt at the end.
+show "salt" S;
+```
+
+```calcolo titolo="How much the salt swings"
+Let the rivers bring in a time $T$ all the salt contained in the sea, and let the gulfs close at random, on average every $g$. If the mean level is to stay equal to one each must take away the fraction $f = g/T$. The mean square $m$ of the salt follows
+
+$$m' = \frac{2}{T} - \frac{1}{g} \left[ 1 - (1 - f)^2 \right] m$$
+
+and stops at $m = 1/(1 - f/2)$. The typical deviation around the mean is the root of $m - 1$, that is
+
+$$\sigma = \sqrt{\frac{g}{2T - g}}$$
+
+With $T = 80$ and a gulf every twenty million years it comes to 0.38. The limit of six per cent lies 0.76 above the level of today, twice as much.
+```
+
+Salt could have been the ideal case for Gaia, a vital quantity held within narrow margins. The examination shows a lake with a gap that seldom opens. If the gulfs are frequent the level swings little, and nobody is needed to watch over it. The reconstructions indicate in fact that it has changed. At the beginning of the age of animals the sea was saltier than today, perhaps close to five per cent. The limit was not reached, and the distance that remained was not chosen by anybody.
+
 ## Three loops {#paragone}
 
 | Aspect | The rocks and the volcanoes | The clouds of the plankton | The nitrogen of the sea |
@@ -428,3 +475,6 @@ show "atoms of nitrogen for each atom of phosphorus" R;
 - P. K. Quinn, T. S. Bates, *The Case Against Climate Regulation via Oceanic Phytoplankton Sulphur Emissions*, “Nature” 480 (2011), pp. 51-56.
 - T. Tyrrell, *On Gaia*, Princeton University Press, Princeton 2013, chapter 6 for nitrogen, chapter 7 for the forests, chapter 9 for the rocks.
 - F. Jabr, *Becoming Earth. How Our Planet Came to Life*, Random House, New York 2024, chapters 4 and 8.
+- W. W. Hay and others, *Evaporites and the Salinity of the Ocean during the Phanerozoic*, “Palaeogeography, Palaeoclimatology, Palaeoecology” 240 (2006), pp. 3-46; J. E. Lovelock, *Gaia. A New Look at Life on Earth*, Oxford University Press, Oxford 1979, new edition 2000, chapter 6.
+- J. H. Martin and others, *Testing the Iron Hypothesis in Ecosystems of the Equatorial Pacific Ocean*, “Nature” 371 (1994), pp. 123-129.
+- P. M. Vitousek, H. Farrington, *Nutrient Limitation and Soil Development. Experimental Test of a Biogeochemical Theory*, “Biogeochemistry” 37 (1997), pp. 63-75; M. L. Cain, W. D. Bowman, S. D. Hacker, *Ecology*, second edition, Sinauer, Sunderland 2011, pp. 422-423 and 466.

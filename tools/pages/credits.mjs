@@ -88,6 +88,9 @@ ${[
     both('Einaudi, 1991', 'Freeman, 1989'),
   ),
   book('T. Tyrrell', 'On Gaia', 'Princeton University Press, 2013'),
+  book('J. E. Lovelock', 'Gaia. A New Look at Life on Earth', 'Oxford University Press, 2000'),
+  book('M. L. Cain, W. D. Bowman, S. D. Hacker', 'Ecology', 'Sinauer, 2011'),
+  book('J. Morris, D. Hartl, A. Knoll, R. Lue', 'Biology: How Life Works', 'Freeman, 2016'),
   book(
     'F. Jabr',
     both('Una creatura chiamata Terra', 'Becoming Earth'),

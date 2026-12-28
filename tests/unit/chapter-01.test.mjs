@@ -7,6 +7,7 @@ import { RUNS } from '../../site/assets/figures/feedback/hunting.mjs';
 import { WANTED, course, offset, strongest } from '../../site/assets/figures/feedback/model.mjs';
 import { CAREFUL, HEEDLESS, when } from '../../site/assets/figures/feedback/stop.mjs';
 import { COURSE as TANK } from '../../site/assets/figures/feedback/tank.mjs';
+import { after, balance } from '../../site/assets/figures/feedback/islets.mjs';
 import { near } from '../support/numbers.mjs';
 import { quoted, rounded } from '../support/quoted.mjs';
 
@@ -96,4 +97,34 @@ test('gli esercizi a mano', () => {
   // The same condition gives the limit of the engine of the chapter.
   near(((5 + 2) * (1 + 4)) / (5 * 2 * 0.16), strongest(25), 1e-9);
   assert.ok(course({ K: 25, q: 22 }, 300).at(-1).t === 300);
+});
+test('un lago resiste al fiume secondo la forma del varco', () => {
+  const level = (q, n) => shown('lago', { q, n })[0];
+  assert.deepEqual(
+    [level(2, 1.5), level(2, 2.5), level(10, 1.5), level(10, 2.5)].map(v => rounded(v, 2)),
+    [1.59, 1.32, 4.64, 2.51],
+  );
+  near(level(5, 1.5), shown('lago')[1], 1e-3);
+  says('del 59%', 'del 32%', 'a 4,6 volte', 'e a 2,5');
+});
+test('il numero delle specie ritorna da entrambe le parti', () => {
+  near(after(0, 20), balance(), 0.05);
+  near(after(56, 20), balance(), 0.05);
+  assert.ok(balance(0.4) < balance());
+});
+test('le mosche oscillano finché il cibo manca soltanto alle larve', () => {
+  const flies = params => speeds('mosche', params, 'A').filter(({ t }) => t > 200);
+  const list = flies({});
+  const counts = list.map(({ x }) => x);
+  near(Math.min(...counts), 1.5, 0.06);
+  near(Math.max(...counts), 4, 0.06);
+  const peaks = list.filter(
+    ({ x }, i) => i && i < list.length - 1 && x > counts[i - 1] && x >= counts[i + 1],
+  );
+  near((peaks.at(-1).t - peaks[0].t) / (peaks.length - 1), 35, 1.5);
+  const calm = flies({ m: 0.5 }).map(({ x }) => x);
+  assert.ok(Math.max(...calm) - Math.min(...calm) < 0.01);
+  near(1 / Math.E, 0.37, 0.003);
+  near(Math.PI / 2, 1.57, 0.001);
+  says('fra 1,5 e 4 migliaia', 'ogni cinque settimane', 'a 0,5 il numero si ferma');
 });

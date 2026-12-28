@@ -32,6 +32,8 @@ I batteri contemporanei infettavano il 65% degli ospiti, quelli del passato il 5
 
 In Australia la stessa vicenda fu provocata dagli uomini. Nel 1950 il virus della mixomatosi venne liberato per ridurre il numero dei conigli. Il ceppo impiegato uccideva quasi ogni animale infettato, il 99,8% negli esperimenti. Nel giro di pochi anni prevalsero ceppi meno letali, che lasciavano al coniglio il tempo di trasmetterli, e in seguito i conigli divennero più resistenti. Da allora sia il virus sia l’ospite hanno continuato a cambiare.
 
+Il parassita della malaria si difende cambiando maschera. Vive nei globuli rossi, sulla cui superficie sporge una sua proteina, che le difese imparano a riconoscere. Possiede una sessantina di ricette diverse della stessa proteina e ne usa una alla volta. Quando gli anticorpi contro la prima abbondano, i pochi parassiti che sono passati a un’altra si moltiplicano. Il virus dell’influenza fa di più. Il suo messaggio è diviso in otto pezzi, e se due virus diversi entrano nella stessa cellula ne escono figli con pezzi dell’uno e dell’altro. Oltre ai piccoli cambiamenti di ogni anno può così comparire in una volta sola una forma che nessuno ha mai incontrato.
+
 ## La scheda riscritta {#versioni}
 
 Su Themis la dottoressa Silene cominciò dalla domanda di Ilex che si poteva calcolare. Una scheda ha sedici posizioni. L’ufficio conserva la memoria di ogni scheda dannosa scoperta, e una memoria riconosce qualunque scheda che abbia otto posizioni contigue uguali alla propria. Chi scrive la scheda deve dunque alterarla in modo che differisca da tutte le versioni già usate in ogni gruppo di otto posizioni. Occorreva sapere quante volte possa riuscirvi.
@@ -472,3 +474,4 @@ show "adattamento della seconda" fitness(R, 2);
 - S. Gandon e altri, *Host-Parasite Coevolution and Patterns of Adaptation across Time and Space*, «Journal of Evolutionary Biology» 21 (2008), pp. 1861-1866.
 - C. Nachenberg, *Computer Virus-Antivirus Coevolution*, «Communications of the ACM» 40 (1997), n. 1, pp. 46-51.
 - R. M. Hazen e altri, *Mineral Evolution*, «American Mineralogist» 93 (2008), pp. 1693-1720.
+- J. Morris e altri, *Biology: How Life Works*, seconda edizione, Freeman, New York 2016, pp. 936-939. Le maschere della malaria e i pezzi dell’influenza.

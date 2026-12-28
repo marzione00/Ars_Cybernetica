@@ -259,6 +259,8 @@ The last line points to a difference that Kephart stresses. An organism has bill
 
 The comparison is fruitful where the two defences face the same logical difficulty, which consists in recognising an unlimited set of objects while knowing only its complement. It becomes misleading when guarantees are drawn from it. The fact that vertebrates survive does not ensure the survival of a computer system built in their likeness, partly because the vertebrates of today descend from those for which things went well.
 
+The very name of this defence is recent. Physicians had spoken of immunity for centuries, and only at the end of the 1960s did they begin to speak of an immune *system*, when it became clear that organs, cells and molecules were working at a single task. There are moreover defences that stand outside the bodies. Leaf-cutter ants cultivate a fungus on which they feed, and a second fungus, which infests the cultivations, can destroy them. The ants carry on themselves colonies of bacteria, which produce substances able to stop the second without harming the first. The distinction between what is to be protected and what is to be eliminated is entrusted to a third living thing, which makes it with its own chemistry.
+
 ## From the island to the Earth {#terra}
 
 The name of the office is a fortunate coincidence. The thymus is also the organ, behind the breastbone, in which lymphocytes are tested against the self, and it may be that the ancient physicians gave it that name because its shape reminded them of the plant.
@@ -410,3 +412,5 @@ show "candidates generated" tries(D);
 - J. O. Kephart, *A Biologically Inspired Immune System for Computers*, in *Artificial Life IV*, MIT Press, 1994, pp. 130-139.
 - P. Matzinger, *Tolerance, Danger, and the Extended Family*, “Annual Review of Immunology” 12 (1994), pp. 991-1045.
 - D. Floreano, C. Mattiussi, *Bio-Inspired Artificial Intelligence*, MIT Press, 2008, ch. 5. The kinds of immunity, holes (§ 5.5), negative selection (§ 5.6) and the systems ARTIS and LISYS (§ 5.8).
+- C. R. Currie, J. A. Scott, R. C. Summerbell, D. Malloch, *Fungus-Growing Ants Use Antibiotic-Producing Bacteria to Control Garden Parasites*, “Nature” 398 (1999), pp. 701-704.
+- J. Morris and others, *Biology: How Life Works*, second edition, Freeman, New York 2016, chapter 43. The name of the immune system is on p. 922.

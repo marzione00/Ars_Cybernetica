@@ -102,3 +102,27 @@ L’indice manda la voce *feedback* a otto pagine, quasi tutte su retroazioni po
 - **Dati datati.** Anidride carbonica, temperatura, specie minacciate e popolazione sono fermi al 2010 e non vanno ripresi come attuali.
 - **Superorganismo.** Il manuale attribuisce la parola a Clements. Nel libro del 1916 Clements scrive *organism*.
 
+
+- **Krakatau.** Il manuale si ferma al censimento del 1934 e considera raggiunto l’equilibrio. I conteggi posteriori (Thornton e altri, 1988) trovano che gli uccelli e i rettili residenti si sono avvicinati a un equilibrio soltanto in seguito. Il capitolo 1 usa per questo gli isolotti della Florida, dove vi fu un esperimento.
+- **Merluzzo di Terranova.** A p. 487 non si è ripreso. La pesca commerciale è stata riaperta nel 2024, e la valutazione canadese del 2026 colloca la popolazione nella zona sana. Il capitolo 14 ne fa un esempio di prudenza.
+
+## 7. Dove Ars Cybernetica usa questo libro
+
+| Argomento | Capitolo | Figure |
+|---|---|---|
+| Determinare e regolare; gli isolotti svuotati; le mosche di Nicholson | 1 | `isolotti`, banco `mosche` |
+| La zona termoneutra, il letargo; i legami deboli | 2 | `corpo`, banco `corpo` |
+| Le formiche che portano la propria difesa | 5 | nel testo |
+| I parassiti che guidano l’ospite | 6 | nel testo |
+| I concorrenti in cerchio; le croste del deserto | 10 | nel testo |
+| Clements, Gleason e Tansley; il nome che manca | 11 | `bosco` |
+| Il doppio effetto di una foresta abbattuta | 12 | nel testo |
+| Hawaii; il ferro sparso nel mare | 13 | nel testo |
+| Ricci, lontre, merluzzi | 14 | `ricci`, banco `ricci` |
+| Il ferro come proposta di governo; la gestione adattativa | 15 | nel testo |
+
+Restano disponibili per un ampliamento la stella marina di Paine (pp. 444-445), la legge del più parsimonioso nelle risorse (pp. 243-245), l’effetto Allee (p. 232), le prede che si evolvono durante l’esperimento (p. 278), i laghi di Schindler (p. 421) e il lago Washington (p. 469).
+
+## 8. Stato della lettura
+
+Il PDF, di 680 pagine, contiene un testo riconosciuto automaticamente, con qualche errore nelle formule e nelle tabelle. Sono stati letti per intero i ventiquattro capitoli, i riquadri, le didascalie e il glossario. Dell’indice e della bibliografia sono state fatte ricerche. I grafici sono stati consultati attraverso le didascalie.

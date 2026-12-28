@@ -247,6 +247,35 @@ Le tre colonne hanno in comune una forma matematica e poco altro. La forma conse
 
 Alla domanda che percorre la terza parte il capitolo aggiunge un elemento. Una Terra che si è ghiacciata almeno due volte non è stata protetta da un regolatore degno di fiducia. È ritornata per una via che dipende dai vulcani, i quali non hanno alcun rapporto con la vita, e che la vita ha attraversato in qualche angolo rimasto liquido. Chi sostiene che la Terra sia omeostatica deve dare alla parola un significato che comprenda anche questo. Occorre infine una precisazione. Le soglie di cui si discute oggi, quelle delle calotte della Groenlandia e dell’Antartide, delle foreste tropicali e delle correnti dell’Atlantico, sono diverse da quella di Budyko, riguardano un riscaldamento e sono molto più vicine. Hanno in comune con essa la figura.
 
+## Un fondale di ricci {#ricci}
+
+La figura non appartiene soltanto al clima. Lungo le coste fredde del Pacifico crescono alghe alte come alberi, e i ricci di mare le mangiano. Le lontre mangiano i ricci. Quando i cacciatori di pellicce ridussero le lontre a un migliaio di esemplari, in molti tratti i ricci si moltiplicarono, e dove era stato un bosco sommerso rimasero rocce nude.
+
+```figura nome=ricci
+Le alghe di un fondale mentre i ricci aumentano e mentre diminuiscono.
+```
+
+```banco nome=ricci titolo="Lo stesso numero di ricci" vista=time
+// Le alghe di un fondale, che crescono e vengono brucate.
+
+// I ricci, in unità del modello.
+param "ricci" H = 2 in 1..3;
+// Le alghe all’inizio, dieci è il massimo che il fondale sostiene.
+param "alghe all’inizio" v = 9 in 0.2..10;
+// Le alghe.
+state V = v;
+// Crescono finché c’è posto, e i ricci ne mangiano di più dove abbondano, fino alla sazietà.
+V' = V * (1 - V / 10) - H * V ^ 2 / (1 + V ^ 2);
+// Quanto basta perché si fermino.
+run 60;
+// Le alghe alla fine.
+show "alghe" V;
+```
+
+Con due unità di ricci un prato fitto si conserva, e si ferma a 7,3. Uno rado, che parta da 1,5, viene mangiato fino a 0,7. Il numero dei ricci è lo stesso, e a decidere è il passato. Nel 2015 Scott Ling e molti colleghi raccolsero le misure di tredici fondali in undici regioni del mondo. I ricci che occorrono per distruggere un bosco sommerso risultarono circa dieci volte più numerosi di quelli sotto i quali il bosco ritorna.
+
+Un’altra popolazione marina insegna la cautela. La pesca aveva ridotto i merluzzi di Terranova a una piccola parte di quelli di un tempo, e nel 1992 fu chiusa. Il pesce non ritornava, e un manuale del 2011 lo cita ancora come una popolazione che non si è ripresa. Nel 2024 la pesca è stata riaperta, e nel 2026 gli esperti canadesi hanno giudicato la popolazione di nuovo in buone condizioni. Trentadue anni di attesa si spiegano con una valle diversa, dalla quale qualcosa ha infine spinto fuori la sfera, e anche con un ritorno lentissimo nella stessa valle. A chi osservava, per trent’anni, i due casi sono apparsi uguali.
+
 ## Dall’isola alla Terra {#terra}
 
 La cenere del Tifone rimase in cielo dieci giorni, e la brina dei vetri fece il resto. Anche sulla Terra i vulcani oscurano il Sole, e lo fanno soprattutto con le goccioline che si formano dal loro zolfo. Quelle del Pinatubo, nel 1991, raffreddarono il pianeta di circa mezzo grado per un paio d’anni, e la valle era abbastanza profonda da riportarlo indietro.
@@ -406,3 +435,6 @@ show "stato alla fine" x;
 - R. Benzi, G. Parisi, A. Sutera, A. Vulpiani, *Stochastic Resonance in Climatic Change*, «Tellus» 34 (1982), pp. 10-16; C. Nicolis, *Stochastic Aspects of Climatic Transitions. Response to a Periodic Forcing*, ivi, pp. 1-9.
 - V. Dakos e altri, *Slowing Down as an Early Warning Signal for Abrupt Climate Change*, «Proceedings of the National Academy of Sciences» 105 (2008), pp. 14308-14312.
 - T. Tyrrell, *On Gaia*, Princeton University Press, Princeton 2013, capitolo 8.
+- S. D. Ling e altri, *Global Regime Shift Dynamics of Catastrophic Sea Urchin Overgrazing*, «Philosophical Transactions of the Royal Society B» 370 (2015), 20130269.
+- R. M. May, *Thresholds and Breakpoints in Ecosystems with a Multiplicity of Stable States*, «Nature» 269 (1977), pp. 471-477. Il modello del pascolo.
+- *Assessment of the Northern Cod (Gadus morhua) Stock in NAFO Divisions 2J3KL in 2025*, Fisheries and Oceans Canada, documento di ricerca 2026/026. Il manuale del 2011 è M. L. Cain, W. D. Bowman, S. D. Hacker, *Ecology*, seconda edizione, Sinauer, Sunderland, p. 487.

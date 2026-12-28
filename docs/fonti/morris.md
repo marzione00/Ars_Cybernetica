@@ -85,13 +85,12 @@ Gli altri capitoli trattano argomenti estranei al percorso.
 
 | Argomento | Capitolo | Figure |
 |---|---|---|
-| I processi della temperatura corporea | 2 | `corpo` |
+| Il nome del sistema immunitario | 5 | nel testo |
 | L’allarme delle foglie | 6 | nel testo |
-| L’archivio di un batterio | 7 | `archivio` |
-| Le sessanta maschere della malaria | 9 | nel testo |
+| L’archivio di un batterio | 7 | `archivio`, banco `archivio` |
+| Le sessanta maschere della malaria, gli otto pezzi dell’influenza | 9 | nel testo |
 | *Paulinella*, organi senza mestiere, il tappeto | 10 | `tappeto` |
 | Il nome che manca | 11 | nel testo |
-| I flussi, il ferro | 13 | nel testo |
 
 ## 7. Cautele
 

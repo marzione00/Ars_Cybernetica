@@ -230,6 +230,16 @@ In 1970 Roger Conant and W. Ross Ashby, the inventor of the homeostat, proved a 
 
 This circumstance has a consequence that the reader will already have drawn. Human beings are today modifying the climate much faster than the rocks can correct it, and none of the fast loops that we know was selected to do so in their place. The Earth has overcome worse. It did so with other inhabitants, and over times in which a civilisation finds no shelter. Whoever trusts that the planet will govern itself mistakes the duration of life for his own. The entrance of the harbour is narrow, and for that stretch someone is needed who knows the ship.
 
+## Two proposals for governing {#proposte}
+
+Somebody has already proposed to take the helm. In 1979 Lovelock wrote that, if an ice age were approaching, it would be enough to pour into the air the gases of spray cans, each molecule of which holds back heat thousands of times better than one of carbon dioxide. In the preface of 2000 he judged his own idea foolish. In the meantime it had become known that those gases destroy the ozone. Some ten years later the oceanographer John Martin, who had found in iron the substance missing from some seas, jokingly promised an ice age in exchange for half a tanker of iron. The trials made from 1993 onwards have confirmed that the plankton grows, and have shown that the iron sinks in a few days and that a great part of the carbon dioxide absorbed returns to the air.
+
+In both cases the sign of the loop was right. What was missing was the model of all the rest, which in the first case included the ozone and in the second the fate of the dead plankton. This is precisely what the theorem of Conant and Ashby asks of a governor.
+
+Those who administer forests and parks have adopted a more modest rule, called adaptive management. Every decision is treated as an experiment. One declares beforehand what one expects, measures what happens, and corrects both the action and the model that had suggested it. It is a feedback loop in which the model learns too. It requires however that one be able to make mistakes without losing everything, and for this reason it suits a wood better than a planet.
+
+Lovelock added a warning that he has not had to withdraw. Whoever broke the loops that today work by themselves would have to replace them one by one, and take on for ever the office of engineer of the planet. There are reserves of air and of water that nobody has ever had to keep in order. The first task of whoever wished to govern the Earth would be to know what already governs it, and not to touch it.
+
 ## Six egoists on an island {#coabitanti}
 
 The reasoning of the daisies can be put to the test in a match. In the game *Cohabitants* six species contend for the thirty-six territories of an island. Each feeds on what another leaves in the air, and the temperature depends on all of them. The star grows at every turn, and the volcano emits gas or ash without warning. If the climate leaves its limits nobody wins. The reader can govern one species, or let all of them be governed by calculation and choose each time what will give them most colonies at the end of the turn.
@@ -430,3 +440,5 @@ show "angle at the entrance, in degrees" p;
 - T. M. Lenton and others, *Selection for Gaia across Multiple Scales*, “Trends in Ecology & Evolution” 33 (2018), pp. 633-645.
 - T. Tyrrell, *Chance Played a Role in Determining Whether Earth Stayed Habitable*, “Communications Earth & Environment” 1 (2020), 61.
 - T. M. Lenton, B. Latour, *Gaia 2.0*, “Science” 361 (2018), pp. 1066-1068.
+- J. E. Lovelock, *Gaia. A New Look at Life on Earth*, Oxford University Press, Oxford 1979, new edition 2000, pp. ix, 123-124 and 139-140. The proposal, the withdrawal and the warning.
+- M. L. Cain, W. D. Bowman, S. D. Hacker, *Ecology*, second edition, Sinauer, Sunderland 2011, pp. 422-423 for the trials with iron and 518-520 for adaptive management.

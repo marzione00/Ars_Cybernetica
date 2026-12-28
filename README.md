@@ -1,4 +1,4 @@
-# Ars Cybernetica 1.2.0
+# Ars Cybernetica 1.3.0
 
 *Regolazione, immunità e teoria di Gaia* · *sine gubernatore*
 

@@ -53,6 +53,14 @@ and the equilibrium is found at $M^* = F/k$. The residence time is $\tau = M^*/F
 Oxygen calls for caution. Its main consumption is respiration, which would stop together with photosynthesis, since whoever breathes consumes what the plants have produced. On an extinguished planet the remainder would be eliminated by the rocks and by the gases of the volcanoes, which are much slower, and the oxygen would take some millions of years to disappear.
 ```
 
+To teach how an improbable state is recognised Lovelock made use of a beach. Whoever arrives there and finds it smooth learns nothing from it. Whoever finds it rippled knows that the wind and the water are at work. Whoever finds a castle there knows that somebody has passed, even without seeing him.
+
+```figura nome=spiaggia
+Four states of the same sand, from the most probable to the one that requires a builder.
+```
+
+The fourth state is the one that matters. A castle that withstands many tides says that the builder is still on the spot. If the reactions of the air of the Earth came to their end there would remain almost only carbon dioxide, a little nitrogen and no trace of oxygen. The castle has been standing for hundreds of millions of years.
+
 That life has produced this air is nowadays beyond dispute. Lovelock’s assertion was wider. If the air has remained for hundreds of millions of years in a state so far from rest, and if that state is suited to the beings that produce it, perhaps these do more than produce it. They govern it. William Golding, the novelist, lived in the same English village. Lovelock explained the idea to him during a walk, and Golding said that a thing of that size needed a name, and proposed that of Gaia, the Greek goddess of the Earth.
 
 ## Five hypotheses with the same name {#cinque}
@@ -67,7 +75,29 @@ The five versions distinguished by Kirchner. As one climbs, the hypothesis says 
 
 The order has a consequence that concerns method. The first two versions are confirmed by a great number of observations, and nobody contests them. To maintain that life influences the environment amounts to remarking that the air contains oxygen. The last three affirm something new, and for each of them proofs of its own are needed. A line of reasoning that presents the proofs of the first and concludes in favour of the third has changed its subject along the way. The reader who meets the word Gaia will do well to ask, each time, on which step the person who uses it is standing.
 
-Lovelock corrected himself on two points. In the reprint of 1987 he acknowledged that he had used the word *optimum* too freely, and spoke from then on of a comfortable state. He also rejected the idea that organisms pursue a purpose. Regulation, if it exists, must be automatic, like that of chapter 1. There remains the central version, called homeostatic. It is the one that these chapters take seriously, because it uses a term whose meaning the preceding ones have made precise.
+Lovelock corrected himself on three points. In the reprint of 1987 he acknowledged that he had used the word *optimum* too freely, and spoke from then on of a comfortable state. He also rejected the idea that organisms pursue a purpose. Regulation, if it exists, must be automatic, like that of chapter 1. In the edition of 2000, finally, he declared wrong the hypothesis of the early years, according to which life regulates the planet on its own. What regulates itself would be the whole system, made of the living things, the air, the sea and the rocks. There remains the central version, called homeostatic. It is the one that these chapters take seriously, because it uses a term whose meaning the preceding ones have made precise.
+
+## A voyage in search of sulfur {#viaggio}
+
+A hypothesis is also worth what it leads one to look for. Sulfur is necessary to every living thing, and the rivers carry it continually from the land to the sea. If the land is not to be left without it something must bring it back through the air. The treatises pointed to hydrogen sulfide, the gas of rotten eggs. Lovelock doubted it, since sea water destroys it quickly and nobody smelt it on the open sea. He knew that certain algae produce dimethyl sulfide. In 1971 he embarked on the research ship *Shackleton*, which was going from Wales to Antarctica, with an instrument built at home, and found that gas in the water along the whole route.
+
+The same instrument saw something else. Wherever the ship passed the air contained traces of the gases used in spray cans and refrigerators, which no living thing produces and which nothing seemed to destroy. In 1974 Mario Molina and Sherwood Rowland showed where they ended up. They rise for decades, and high up they consume the ozone.
+
+The prediction about sulfur succeeded, and it is worth asking which rung it strengthened. That life closes the cycle of sulfur belongs to the second version, in which environment and living things modify each other. That the cycle keeps something at a value is a different statement, and chapter 13 will tell how it went when somebody tried to measure it.
+
+## A dispute of sixty years before {#bosco}
+
+To geologists the discussion about Gaia seemed new. Ecologists had already had it about a wood. In 1916 the American Frederic Clements maintained that a forest is an organism. It is born on bare ground, goes through ages that always follow in the same order, reaches an adult form, and if it is wounded it rebuilds itself. The following year Henry Gleason replied that these are plants that happen to be in the same place. Each species grows where it finds the conditions that suit it, and is indifferent to the companions it meets.
+
+```figura nome=bosco
+Six species of tree along a slope. The curves are invented, and show what each of the two opinions would lead one to expect.
+```
+
+The question could be examined because woods are many. If Clements had been right, on climbing a slope one would have seen all the species change together, as when one passes from one body to another. Robert Whittaker counted them on the Great Smoky Mountains, and in 1956 showed that they almost always change each on its own account. The pollen preserved in lakes tells the same about time. When the ice withdrew every tree moved at its own pace, and for millennia species grew together that today do not meet anywhere. The textbooks now judge both positions extreme, because among the plants of a wood there are aids and hindrances that Gleason neglected. Nobody, however, speaks any longer of the wood as of a body.
+
+The word that took its place was born of the same discussion. In 1935 the Englishman Arthur Tansley, impatient of a metaphor that some were beginning to take literally, proposed to call *ecosystem* the whole made of the organisms and of the physical conditions in which they live. The term keeps the relations that Clements had seen, and adds to them the air, the water and the soil. It drops the idea that the whole has a childhood, a health and a purpose.
+
+Gaia repeats the dispute on a larger scale, with a disadvantage that the ecologists did not have. Woods are compared by the hundred. Of inhabited planets one is known.
 
 ## Three clues and what they are worth {#indizi}
 
@@ -230,6 +260,8 @@ The second row distinguishes nothing, although it is the one most often quoted. 
 
 These pages will not decide the question with a definition. Chapter 3 had shown that stability is a clue to regulation and does not constitute a proof of it. It is now possible to say precisely what is missing. A loop is needed of which the parts, the sign and the speed are known, and one must be able to say what would happen if it were interrupted. A proof of this kind does not depend on who observes, because the working of a loop can be studied even on a planet destined to fail.
 
+Another measure comes from the textbooks. *Ecology* by Michael Cain, William Bowman and Sally Hacker and *Biology: How Life Works* by James Morris and colleagues, published in 2011 and in 2016, count together more than fifteen hundred pages. None contains the names of Lovelock and of Gaia. Both teach however, as something established, that the air is the work of living things, that forests modify the climate and that the cycles of the elements pass through microbes. The first two rungs of Kirchner have entered the textbooks without their name. The other three have stayed outside, and the two books do not explain why.
+
 ## From the island to the Earth {#terra}
 
 From this chapter on the direction is reversed. The Earth is the subject, and the island serves to understand it. The three sealed greenhouses have over the Earth an advantage that no geologist possesses. They are three, they start from different conditions and they can be opened again.
@@ -368,3 +400,8 @@ show "methane after a century" M;
 - W. F. Doolittle, *Natural Selection through Survival Alone, and the Possibility of Gaia*, “Biology & Philosophy” 29 (2014), pp. 415-423.
 - T. M. Lenton and others, *Selection for Gaia across Multiple Scales*, “Trends in Ecology & Evolution” 33 (2018), pp. 633-645.
 - F. Jabr, *Becoming Earth. How Our Planet Came to Life*, Random House, New York 2024, introduction and author’s note.
+- J. E. Lovelock, *Gaia. A New Look at Life on Earth*, Oxford University Press, Oxford 1979, new edition 2000. The beach is on pp. 30-36, the voyage on pp. 94-98, the corrections in the preface of 2000 and in the glossary.
+- J. E. Lovelock, R. J. Maggs, R. A. Rasmussen, *Atmospheric Dimethyl Sulphide and the Natural Sulphur Cycle*, “Nature” 237 (1972), pp. 452-453; M. J. Molina, F. S. Rowland, *Stratospheric Sink for Chlorofluoromethanes*, “Nature” 249 (1974), pp. 810-812.
+- F. E. Clements, *Plant Succession*, Carnegie Institution, Washington 1916; H. A. Gleason, *The Structure and Development of the Plant Association*, “Bulletin of the Torrey Botanical Club” 44 (1917), pp. 463-481; A. G. Tansley, *The Use and Abuse of Vegetational Concepts and Terms*, “Ecology” 16 (1935), pp. 284-307.
+- R. H. Whittaker, *Vegetation of the Great Smoky Mountains*, “Ecological Monographs” 26 (1956), pp. 1-80; J. T. Overpeck, R. S. Webb, T. Webb, *Mapping Eastern North American Vegetation Change of the Past 18 ka: No-Analogs and the Future*, “Geology” 20 (1992), pp. 1071-1074.
+- M. L. Cain, W. D. Bowman, S. D. Hacker, *Ecology*, second edition, Sinauer, Sunderland 2011, pp. 8-14, 348-349 and 536; J. Morris and others, *Biology: How Life Works*, second edition, Freeman, New York 2016.

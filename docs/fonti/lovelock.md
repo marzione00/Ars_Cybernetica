@@ -87,13 +87,12 @@ Con i dati di p. 80 (1,2 miliardi di chilometri cubi, 3,4% di sale, 540 milioni 
 
 | Argomento | Capitolo | Figure |
 |---|---|---|
-| Il lago che si regola | 1 | `lago` |
-| I processi della temperatura corporea | 2 | `corpo` |
+| Il lago che si regola | 1 | banco `lago` |
 | La spiaggia, il mondo in equilibrio, il viaggio dello *Shackleton*, la correzione del 2000 | 11 | `spiaggia` |
-| I tappeti scuri | 12 | nel testo |
-| Il sale del mare | 13 | `sale` |
-| Il tempo di risposta | 14 | nel testo |
-| L’ingegnere del pianeta | 15 | nel testo |
+| Il sale del mare | 13 | `sale`, banco `sale` |
+| La proposta del 1979, il ritiro, l’ingegnere del pianeta | 15 | nel testo |
+
+Restano disponibili per un ampliamento i processi della temperatura corporea (pp. 50-54), i tappeti che si scuriscono con il freddo (p. 23) e il tempo di risposta (p. 119).
 
 ## 7. Cautele
 

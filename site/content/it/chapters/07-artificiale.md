@@ -260,6 +260,45 @@ Il conto si può controllare senza seguire alcun rilevatore. Ogni memoria perdut
 
 Ne discende una regola. Le dieci schede dell’esempio ritornano ciascuna ogni cinquanta giorni in media. Un ricordo che dura ottantacinque giorni assiste di solito al ritorno, uno che ne dura diciassette di solito è già scomparso. Conservare un rilevatore è utile quando la minaccia ritorna prima che l’isola sia cambiata abbastanza da renderlo pericoloso. La memoria di un sistema difensivo ha dunque una durata conveniente, e a fissarla è la velocità con cui cambia ciò che viene protetto.
 
+## L’archivio di un batterio {#archivio}
+
+I batteri hanno risolto a modo loro il problema di quanto ricordare. Nel 2007 Rodolphe Barrangou e i suoi colleghi, che studiavano i fermenti dello yogurt, esposero alcuni batteri a un virus e coltivarono i pochi superstiti. Nel loro DNA trovarono un frammento del DNA del virus, inserito in un tratto dove altri frammenti si seguivano separati da una stessa parola, sempre uguale. Aggiungendo il frammento a un batterio sensibile lo resero resistente. Togliendolo la resistenza scompariva. Il tratto, che i biologi chiamano CRISPR, è un archivio di nemici incontrati.
+
+Le voci nuove si aggiungono a un capo, e all’altro le vecchie vanno perdute. Alcune proteine ne portano una copia ciascuna e percorrono la cellula. Se trovano un DNA che le corrisponde lo tagliano. L’archivio è scritto nella sostanza che i figli ereditano, e ciò lo distingue dalla memoria di LISYS e da quella dei vertebrati. Un batterio nato oggi conosce un nemico che nessuno dei batteri viventi ha incontrato.
+
+La maggior parte degli archivi contiene poche decine di voci. Un batterio potrebbe conservarne migliaia con poca spesa, e il banco propone una ragione per non farlo.
+
+```banco nome=archivio titolo="Quante voci conservare" vista=curve
+// La quota di nemici fermati da un archivio di una certa lunghezza.
+
+// Le voci dell’archivio.
+param "voci nell’archivio" L = 30 in 1..200;
+// Quante specie di nemici si incontrano.
+param "nemici diversi" K = 40 in 5..200;
+// La quota delle voci che diventano inutili, perché il nemico è cambiato, fra una e la seguente.
+param "voci che invecchiano" u = 0.04 in 0.005..0.2;
+// La lunghezza alla quale metà delle voci trova una proteina che la porti.
+param "proteine disponibili" N = 50 in 5..200;
+// Le voci ancora utili, contate dalla più recente alla più antica.
+let V = (1 - (1 - u) ^ L) / u;
+// La probabilità che il nemico sia nell’archivio.
+let m = 1 - exp(-V / K);
+// La probabilità che la voce giusta sia pronta in tempo.
+let d = N / (N + L);
+// Servono entrambe le cose.
+show "nemici fermati" m * d;
+// Il solo riconoscimento.
+show "nemici riconosciuti" m;
+```
+
+```figura nome=archivio
+Tre quote al variare della lunghezza dell’archivio, con i valori iniziali del banco.
+```
+
+Con i valori iniziali conviene conservare trentadue voci. Un archivio più lungo riconosce qualche nemico in più, e tiene occupate le proteine con descrizioni invecchiate mentre quella giusta attende. Se i nemici cambiano più in fretta il massimo si sposta verso archivi più corti. È la regola dell’ufficio di Silene, e qui nessuno l’ha enunciata. Il conto riproduce l’ordine di grandezza osservato e non dimostra che la causa sia questa, perché altri modelli vi arrivano per altre strade.
+
+Il nemico intanto risponde. Fra i virus che riescono a infettare un batterio immunizzato si trovano quelli nei quali una sola lettera del tratto archiviato è cambiata. L’archivio perde una voce, il batterio ne aggiunge un’altra, e comincia la corsa della quale tratterà il capitolo 9.
+
 ## Un punto su una curva {#equilibrio}
 
 Silene riunì i risultati in un solo disegno, prendendo un’isola che sostituisce una scheda su cento al giorno. Un ufficio vi è rappresentato da un punto, che indica quante schede estranee scopre e quante volte si sbaglia. Cambiando il numero di copie richieste il punto si sposta lungo una curva.
@@ -471,3 +510,5 @@ show "falsi allarmi al giorno" mistakes(W);
 - T. Stibor, J. Timmis, C. Eckert, *On the Appropriateness of Negative Selection Defined over Hamming Shape-Space as a Network Intrusion Detection System*, Proceedings of the 2005 IEEE Congress on Evolutionary Computation, pp. 995-1002.
 - D. Floreano, C. Mattiussi, *Bio-Inspired Artificial Intelligence*, MIT Press, Cambridge (Mass.) 2008, §§ 5.7 e 5.8.
 - P. G. Falkowski, T. Fenchel, E. F. Delong, *The Microbial Engines That Drive Earth’s Biogeochemical Cycles*, «Science» 320 (2008), pp. 1034-1039.
+- R. Barrangou e altri, *CRISPR Provides Acquired Resistance against Viruses in Prokaryotes*, «Science» 315 (2007), pp. 1709-1712; H. Deveau e altri, *Phage Response to CRISPR-Encoded Resistance in Streptococcus thermophilus*, «Journal of Bacteriology» 190 (2008), pp. 1390-1400.
+- S. Bradde, A. Nourmohammad, S. Goyal, V. Balasubramanian, *The Size of the Immune Repertoire of Bacteria*, «Proceedings of the National Academy of Sciences» 117 (2020), pp. 5144-5151. Il compromesso fra riconoscere e rispondere in tempo.

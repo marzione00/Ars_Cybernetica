@@ -17,6 +17,7 @@ import {
 } from '../../site/assets/figures/cycles/model.mjs';
 import { COST, NEEDED, settle } from '../../site/assets/figures/cycles/nitrogen.mjs';
 import { COURSE } from '../../site/assets/figures/cycles/slow.mjs';
+import { COURSE as SALT, LIMIT, REFILL, spread } from '../../site/assets/figures/cycles/salt.mjs';
 import { near } from '../support/numbers.mjs';
 import { quoted, rounded } from '../support/quoted.mjs';
 
@@ -84,4 +85,17 @@ test('gli esercizi a mano', () => {
   assert.equal(rounded(settled({ volcanoes: 0.5 }), 1), 10.1);
   assert.equal(rounded(settled({ star: 10 }), 1), 19.9);
   near(Math.exp((-LEFT * 10) / PER_FOLD), 0.5, 0.001);
+});
+test('il sale del mare con golfi che si chiudono a caso', () => {
+  const typical = g => Math.sqrt(g / (2 * REFILL - g));
+  for (const every of [20, 40]) near(spread({ every }), typical(every), 0.02);
+  assert.equal(rounded(typical(20), 2), 0.38);
+  assert.equal(rounded(LIMIT - 1, 2), 0.76);
+  assert.ok(SALT.every(([, salt]) => salt < LIMIT));
+  const levels = quoted('13-cicli.md')
+    .frames('sale')
+    .filter(({ t }) => t > 300)
+    .map(({ values }) => values.get('S'));
+  assert.ok(Math.min(...levels) > 0.85 && Math.max(...levels) < 1.15);
+  quoted('13-cicli.md').says('risulta 0,38', 'a 0,76 sopra', '445 chilogrammi in 64 chilometri quadrati');
 });

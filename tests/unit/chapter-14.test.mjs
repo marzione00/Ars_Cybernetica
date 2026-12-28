@@ -17,6 +17,7 @@ import { FOLLOWED } from '../../site/assets/figures/thresholds/tuned.mjs';
 import { ground } from '../../site/assets/figures/thresholds/valley.mjs';
 import { memory } from '../../site/assets/figures/thresholds/warning.mjs';
 import { generator } from '../../site/assets/system/random.mjs';
+import { FOLDS as GRAZING, rests } from '../../site/assets/figures/thresholds/grazing.mjs';
 import { near } from '../support/numbers.mjs';
 import { quoted, rounded } from '../support/quoted.mjs';
 
@@ -115,4 +116,18 @@ test('gli esercizi a mano', () => {
     [0.74, 0.89].map(ratio => rounded(-1 / Math.log(ratio), 1)),
     [3.3, 8.6],
   );
+});
+test('lo stesso numero di ricci e due fondali', () => {
+  const { shown: bench, says: tells } = quoted('14-instabilita.md');
+  assert.deepEqual(
+    [bench('ricci')[0], bench('ricci', { v: 1.5 })[0]].map(v => rounded(v, 1)),
+    [7.3, 0.7],
+  );
+  assert.deepEqual(
+    rests(2).map(v => rounded(v, 1)),
+    [0.7, 2, 7.3],
+  );
+  near(GRAZING.lost, 2.6, 0.05);
+  near(GRAZING.regained, 1.8, 0.05);
+  tells('si ferma a 7,3', 'fino a 0,7');
 });

@@ -53,6 +53,14 @@ e l’equilibrio si trova in $M^* = F/k$. Il tempo di permanenza è $\tau = M^*/
 L’ossigeno richiede una cautela. Il suo principale consumo è la respirazione, che si arresterebbe insieme alla fotosintesi, poiché chi respira consuma ciò che le piante hanno prodotto. Su un pianeta spento il residuo verrebbe eliminato dalle rocce e dai gas dei vulcani, che sono molto più lenti, e l’ossigeno impiegherebbe alcuni milioni di anni a scomparire.
 ```
 
+Per insegnare a riconoscere uno stato improbabile Lovelock si serviva di una spiaggia. Chi vi arrivi e la trovi liscia non ne impara nulla. Chi la trovi increspata sa che il vento e l’acqua sono al lavoro. Chi vi trovi un castello sa che è passato qualcuno, anche se non lo vede.
+
+```figura nome=spiaggia
+Quattro stati della stessa sabbia, dal più probabile a quello che richiede un costruttore.
+```
+
+Il quarto stato è quello che interessa. Un castello che resista a molte maree dice che il costruttore è ancora sul posto. Se le reazioni dell’aria della Terra giungessero al termine vi resterebbero quasi soltanto anidride carbonica, un poco di azoto e nessuna traccia di ossigeno. Il castello è in piedi da centinaia di milioni di anni.
+
 Che la vita abbia prodotto quest’aria è oggi fuori discussione. L’affermazione di Lovelock era più ampia. Se l’aria rimane da centinaia di milioni di anni in uno stato così lontano dalla quiete, e se tale stato è adatto agli esseri che la producono, forse essi non si limitano a produrla. La governano. William Golding, il romanziere, abitava nello stesso villaggio inglese. Lovelock gli espose l’idea durante una passeggiata, e Golding disse che per una cosa di quella grandezza occorreva un nome, e propose quello di Gaia, la dea greca della Terra.
 
 ## Cinque ipotesi con lo stesso nome {#cinque}
@@ -67,7 +75,29 @@ Le cinque versioni distinte da Kirchner. Salendo l’ipotesi dice di più, e cor
 
 L’ordine ha una conseguenza che riguarda il metodo. Le prime due versioni sono confermate da un gran numero di osservazioni, e nessuno le contesta. Sostenere che la vita influisce sull’ambiente equivale a constatare che l’aria contiene ossigeno. Le ultime tre affermano qualcosa di nuovo, e per ciascuna occorrono prove proprie. Un ragionamento che presenti le prove della prima e concluda per la terza ha cambiato argomento lungo la via. Il lettore che incontri la parola Gaia farà bene a domandarsi, ogni volta, su quale gradino si trovi chi la usa.
 
-Lovelock si corresse su due punti. Nella ristampa del 1987 riconobbe di avere usato con troppa libertà la parola *ottimo*, e parlò da allora di uno stato confortevole. Respinse inoltre l’idea che gli organismi perseguano uno scopo. La regolazione, se esiste, deve essere automatica, come quella del capitolo 1. Resta la versione centrale, detta omeostatica. È quella che questi capitoli prendono sul serio, perché usa un termine del quale i precedenti hanno precisato il significato.
+Lovelock si corresse su tre punti. Nella ristampa del 1987 riconobbe di avere usato con troppa libertà la parola *ottimo*, e parlò da allora di uno stato confortevole. Respinse inoltre l’idea che gli organismi perseguano uno scopo. La regolazione, se esiste, deve essere automatica, come quella del capitolo 1. Nell’edizione del 2000 dichiarò infine sbagliata l’ipotesi dei primi anni, secondo la quale la vita regola il pianeta per proprio conto. A regolarsi sarebbe l’intero sistema, formato dai viventi, dall’aria, dal mare e dalle rocce. Resta la versione centrale, detta omeostatica. È quella che questi capitoli prendono sul serio, perché usa un termine del quale i precedenti hanno precisato il significato.
+
+## Un viaggio in cerca di zolfo {#viaggio}
+
+Un’ipotesi vale anche per ciò che induce a cercare. Lo zolfo è necessario a ogni vivente, e i fiumi lo portano di continuo dalla terra al mare. Perché la terra non ne rimanga priva qualcosa deve riportarlo indietro attraverso l’aria. I trattati indicavano l’idrogeno solforato, il gas delle uova guaste. Lovelock ne dubitava, poiché l’acqua del mare lo distrugge in fretta e nessuno ne sentiva l’odore al largo. Sapeva che certe alghe producono dimetilsolfuro. Nel 1971 si imbarcò sulla nave oceanografica *Shackleton*, che dal Galles andava in Antartide, con uno strumento costruito in casa, e trovò quel gas nell’acqua lungo tutto il percorso.
+
+Lo stesso strumento vide un’altra cosa. Dovunque la nave passasse l’aria conteneva tracce dei gas usati nelle bombolette e nei frigoriferi, che nessun vivente produce e che nulla sembrava distruggere. Nel 1974 Mario Molina e Sherwood Rowland mostrarono dove andassero a finire. Salgono per decenni, e in alto consumano l’ozono.
+
+La previsione sullo zolfo riuscì, e conviene chiedersi quale gradino abbia rafforzato. Che la vita chiuda il ciclo dello zolfo appartiene alla seconda versione, nella quale ambiente e viventi si modificano a vicenda. Che il ciclo mantenga qualcosa a un valore è un’affermazione diversa, e il capitolo 13 racconterà come sia andata quando si provò a misurarla.
+
+## Una disputa di sessant’anni prima {#bosco}
+
+Ai geologi la discussione su Gaia sembrò nuova. Gli ecologi l’avevano già avuta a proposito di un bosco. Nel 1916 l’americano Frederic Clements sostenne che una foresta è un organismo. Nasce su un terreno nudo, attraversa età che si succedono sempre nello stesso ordine, raggiunge una forma adulta, e se viene ferita si ricostruisce. L’anno seguente Henry Gleason rispose che si tratta di piante capitate nello stesso luogo. Ogni specie cresce dove trova le condizioni che le convengono, e le compagne che incontra le sono indifferenti.
+
+```figura nome=bosco
+Sei specie di alberi lungo un pendio. Le curve sono inventate, e mostrano che cosa ciascuna delle due opinioni farebbe attendere.
+```
+
+La questione si poté esaminare perché i boschi sono molti. Se Clements avesse avuto ragione, salendo un pendio si sarebbero viste cambiare tutte le specie insieme, come quando si passa da un corpo a un altro. Robert Whittaker le contò sulle Great Smoky Mountains, e nel 1956 mostrò che cambiano quasi sempre ciascuna per conto proprio. Il polline conservato nei laghi racconta lo stesso per il tempo. Al ritirarsi dei ghiacci ogni albero si spostò con la propria andatura, e per millenni crebbero insieme specie che oggi non si incontrano in nessun luogo. I manuali giudicano ormai estreme entrambe le posizioni, perché fra le piante di un bosco vi sono aiuti e impedimenti che Gleason trascurava. Nessuno però parla più del bosco come di un corpo.
+
+La parola che ne prese il posto nacque dalla stessa discussione. Nel 1935 l’inglese Arthur Tansley, insofferente di una metafora che alcuni cominciavano a prendere alla lettera, propose di chiamare *ecosistema* l’insieme degli organismi e delle condizioni fisiche in cui vivono. Il termine conserva le relazioni che Clements aveva veduto, e vi aggiunge l’aria, l’acqua e il suolo. Lascia cadere l’idea che l’insieme abbia un’infanzia, una salute e uno scopo.
+
+Gaia ripete la disputa su una scala più grande, con uno svantaggio che gli ecologi non avevano. Di boschi se ne confrontano a centinaia. Di pianeti abitati se ne conosce uno.
 
 ## Tre indizi e ciò che valgono {#indizi}
 
@@ -230,6 +260,8 @@ La seconda riga non distingue nulla, benché sia quella citata più spesso. La p
 
 Queste pagine non decideranno la questione con una definizione. Il capitolo 3 aveva mostrato che la stabilità è un indizio di regolazione e che non ne costituisce una prova. Ora si può precisare che cosa manchi. Occorre un anello di cui si conoscano le parti, il segno e la velocità, e si deve poter dire che cosa accadrebbe se venisse interrotto. Una prova di questo genere non dipende da chi osserva, perché il funzionamento di un anello si può studiare anche in un pianeta destinato a fallire.
 
+Un’altra misura viene dai manuali. *Ecology* di Michael Cain, William Bowman e Sally Hacker e *Biology: How Life Works* di James Morris e colleghi, usciti nel 2011 e nel 2016, contano insieme più di millecinquecento pagine. Nessuna contiene i nomi di Lovelock e di Gaia. Entrambi insegnano però, come cosa acquisita, che l’aria è opera dei viventi, che le foreste modificano il clima e che i cicli degli elementi passano per i microbi. I primi due gradini di Kirchner sono entrati nei manuali senza il loro nome. Gli altri tre ne sono rimasti fuori, e i due libri non spiegano perché.
+
 ## Dall’isola alla Terra {#terra}
 
 Da questo capitolo in poi il percorso si inverte. La Terra è l’argomento, e l’isola serve a capirla. Le tre serre sigillate hanno su di essa un vantaggio che nessun geologo possiede. Sono tre, partono da condizioni diverse e si possono riaprire.
@@ -368,3 +400,8 @@ show "metano dopo un secolo" M;
 - W. F. Doolittle, *Natural Selection through Survival Alone, and the Possibility of Gaia*, «Biology & Philosophy» 29 (2014), pp. 415-423.
 - T. M. Lenton e altri, *Selection for Gaia across Multiple Scales*, «Trends in Ecology & Evolution» 33 (2018), pp. 633-645.
 - F. Jabr, *Una creatura chiamata Terra*, traduzione di T. Albanese, Aboca, Sansepolcro 2025, introduzione e nota dell’autore.
+- J. E. Lovelock, *Gaia. A New Look at Life on Earth*, Oxford University Press, Oxford 1979, nuova edizione 2000. La spiaggia è alle pp. 30-36, il viaggio alle pp. 94-98, le correzioni nella prefazione del 2000 e nel glossario.
+- J. E. Lovelock, R. J. Maggs, R. A. Rasmussen, *Atmospheric Dimethyl Sulphide and the Natural Sulphur Cycle*, «Nature» 237 (1972), pp. 452-453; M. J. Molina, F. S. Rowland, *Stratospheric Sink for Chlorofluoromethanes*, «Nature» 249 (1974), pp. 810-812.
+- F. E. Clements, *Plant Succession*, Carnegie Institution, Washington 1916; H. A. Gleason, *The Structure and Development of the Plant Association*, «Bulletin of the Torrey Botanical Club» 44 (1917), pp. 463-481; A. G. Tansley, *The Use and Abuse of Vegetational Concepts and Terms*, «Ecology» 16 (1935), pp. 284-307.
+- R. H. Whittaker, *Vegetation of the Great Smoky Mountains*, «Ecological Monographs» 26 (1956), pp. 1-80; J. T. Overpeck, R. S. Webb, T. Webb, *Mapping Eastern North American Vegetation Change of the Past 18 ka: No-Analogs and the Future*, «Geology» 20 (1992), pp. 1071-1074.
+- M. L. Cain, W. D. Bowman, S. D. Hacker, *Ecology*, seconda edizione, Sinauer, Sunderland 2011, pp. 8-14, 348-349 e 536; J. Morris e altri, *Biology: How Life Works*, seconda edizione, Freeman, New York 2016.

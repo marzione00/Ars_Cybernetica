@@ -623,6 +623,21 @@ export default {
     'The rivers carry to the sea what has been dissolved. There it becomes limestone, almost always in the shells of organisms, and settles on the bottom.',
   'Il fondo del mare si muove e in milioni di anni sprofonda. Il calcare si scompone nel calore e il gas ritorna ai vulcani.':
     'The bottom of the sea moves and in millions of years it sinks. The limestone breaks down in the heat and the gas returns to the volcanoes.',
+  // figures/cycles/salt.mjs
+  'Il sale del mare in seicento milioni di anni, uno è quello di oggi: senza uscita oltrepassa in poco tempo il limite che i viventi sopportano, con un’uscita costante si ferma, con golfi che si prosciugano di tanto in tanto sale e scende':
+    'The salt of the sea in six hundred million years, one is that of today: without a way out it soon crosses the limit that living things can bear, with a constant way out it stops, with gulfs that dry up now and then it rises and falls',
+  'milioni di anni': 'millions of years',
+  'sale, uno è quello di oggi': 'salt, one is that of today',
+  'sei per cento': 'six per cent',
+  'nessuna uscita': 'no way out',
+  'un’uscita costante': 'a constant way out',
+  'golfi che si prosciugano': 'gulfs that dry up',
+  'I fiumi portano in {0} milioni di anni tutto il sale che il mare contiene. Se nulla lo togliesse il limite sarebbe raggiunto in {1}.':
+    'In {0} million years the rivers bring all the salt that the sea contains. If nothing took it away the limit would be reached in {1}.',
+  'Se ogni anno ne esce una frazione fissa il sale cresce fino a un livello, e vi resta. È il lago del capitolo 1, con il sale al posto dell’acqua.':
+    'If every year a fixed fraction of it leaves, the salt grows up to a level and stays there. It is the lake of chapter 1, with salt in the place of water.',
+  'Il sale lascia davvero il mare quando un golfo si chiude e si prosciuga. Sono avvenimenti rari, e il livello oscilla intorno al valore medio senza che nulla ve lo richiami in fretta.':
+    'Salt really leaves the sea when a gulf closes and dries up. These are rare events, and the level swings around the mean value with nothing to call it back there quickly.',
   // figures/cycles/shifted.mjs
   'Tre rette parallele: la temperatura della Terra secondo il calore ricevuto dal Sole, con la vita di oggi, con un decimo e con un centesimo della sua azione sulle rocce; le rette hanno la stessa pendenza e distano sedici gradi':
     'Three parallel straight lines: the temperature of the Earth according to the heat received from the Sun, with the life of today, with a tenth and with a hundredth of its action on the rocks; the lines have the same slope and are sixteen degrees apart',
@@ -637,7 +652,6 @@ export default {
   // figures/cycles/slow.mjs
   'La temperatura dopo un raddoppio improvviso dell’anidride carbonica: parte da diciotto gradi e ritorna a quindici in tre milioni di anni, con metà del cammino compiuto dopo settecentomila':
     'The temperature after a sudden doubling of the carbon dioxide: it starts from eighteen degrees and returns to fifteen in three million years, with half of the way covered after seven hundred thousand',
-  'milioni di anni': 'millions of years',
   'L’anidride carbonica raddoppia in un istante e le rocce cominciano a consumarla. Dopo tre milioni di anni il disturbo è quasi scomparso.':
     'The carbon dioxide doubles in an instant and the rocks begin to consume it. After three million years the disturbance has almost disappeared.',
   'Metà del cammino richiede {0} milioni di anni, e i disturbi più piccoli si dimezzano in {1}. L’intera storia scritta dell’uomo, cinquemila anni, non esce dal cerchio rosso.':
@@ -943,6 +957,20 @@ export default {
     'Turning five times more quickly the wheel passes the right position before the engine has answered it, has to turn back, and passes it again.',
   'Oltre {0} ogni oscillazione è più ampia della precedente. Il regolatore è diventato la causa del moto che dovrebbe correggere.':
     'Beyond {0} every oscillation is wider than the one before. The governor has become the cause of the motion that it should correct.',
+  // figures/feedback/islets.mjs
+  'Specie che arrivano e specie che scompaiono in un anno, secondo quante ne vivono già sull’isolotto: la prima linea scende, la seconda sale, e si incrociano a {0} specie':
+    'Species that arrive and species that disappear in a year, against how many already live on the islet: the first line falls, the second rises, and they cross at {0} species',
+  'specie presenti sull’isolotto': 'species present on the islet',
+  'specie all’anno': 'species a year',
+  'specie che arrivano': 'species that arrive',
+  'specie che scompaiono': 'species that disappear',
+  'le specie presenti': 'the species present',
+  'Un isolotto svuotato riceve molte specie nuove. Quante più ne ospita, tanto più spesso chi arriva è di una specie già presente, e la linea scende.':
+    'An emptied islet receives many new species. The more it hosts, the more often a newcomer is of a species already present, and the line falls.',
+  'Ogni specie ha una probabilità di scomparire, e con molte specie ne scompaiono di più. Dove le due linee si incrociano il numero smette di cambiare, a {0}.':
+    'Every species has a probability of disappearing, and with many species more of them disappear. Where the two lines cross the number stops changing, at {0}.',
+  'Partendo da un numero troppo alto si ritorna allo stesso punto. Anche nel punto di arrivo ogni anno scompaiono {0} specie, e altrettante ne prendono il posto.':
+    'Starting from too high a number one returns to the same point. Even at the point of arrival {0} species disappear every year, and as many take their place.',
   // figures/feedback/offset.mjs
   'Lo scarto che rimane diminuisce al crescere della forza del regolatore, da tre giri verso zero, sempre più lentamente e senza raggiungerlo':
     'The deviation that remains decreases as the strength of the governor grows, from three turns towards zero, more and more slowly and without reaching it',
@@ -1016,6 +1044,18 @@ export default {
     'Venus and Mars. The air is made of the most stable gas among those that these elements can compose. Nothing reacts any longer, and nothing changes.',
   'Fra i due la Terra. L’ossigeno è un quinto dell’aria, benché reagisca con le rocce, con i gas dei vulcani e con ogni cosa che brucia. Qualcosa lo produce senza interruzione.':
     'Between the two, the Earth. Oxygen is a fifth of the air, although it reacts with the rocks, with the gases of the volcanoes and with everything that burns. Something produces it without interruption.',
+  // figures/gaia/beach.mjs
+  'Una spiaggia in sezione, in quattro stati: liscia, increspata dalle onde, con un castello di sabbia, e con il castello che la marea consuma e qualcuno ricostruisce':
+    'A beach cut through, in four states: smooth, rippled by the waves, with a sandcastle, and with the castle that the tide wears away and somebody rebuilds',
+  sabbia: 'sand',
+  'Una spiaggia liscia non racconta nulla. La sabbia ha raggiunto lo stato in cui nessun granello ha motivo di muoversi.':
+    'A smooth beach tells nothing. The sand has reached the state in which no grain has a reason to move.',
+  'Le increspature sono regolari, e si formano da sole. Le mantengono il vento e l’acqua finché si muovono, come il calore mantiene le celle nella padella del capitolo 3.':
+    'The ripples are regular, and form by themselves. The wind and the water maintain them as long as they move, as heat maintains the cells in the pan of chapter 3.',
+  'Un castello non si forma da solo. Chi lo trova sa che qualcuno è passato di lì, anche se la spiaggia è deserta.':
+    'A castle does not form by itself. Whoever finds it knows that somebody has passed there, even if the beach is deserted.',
+  'La marea lo consuma. Se dopo molte maree è ancora in piedi, chi lo costruisce non se n’è andato. L’aria della Terra è in questo stato.':
+    'The tide wears it away. If after many tides it is still standing, whoever builds it has not gone away. The air of the Earth is in this state.',
   // figures/gaia/coins.mjs
   'La probabilità di non fallire mai, su scala logaritmica, contro i milioni di anni trascorsi: una retta che scende da uno a meno di un miliardesimo di miliardesimo in cento milioni di anni':
     'The probability of never failing, on a logarithmic scale, against the millions of years elapsed: a straight line that descends from one to less than a millionth of a millionth of a millionth in a hundred million years',
@@ -1106,6 +1146,17 @@ export default {
     'The durable arrangements are {0}, and nothing has favoured them. They occupy however {1} of the time.',
   'Chi osserva il pianeta in un istante preso a caso lo trova quasi certamente in uno di essi. È una selezione senza discendenti, compiuta dalla sola durata.':
     'Whoever observes the planet at an instant taken at random almost certainly finds it in one of them. It is a selection without descendants, carried out by duration alone.',
+  // figures/gaia/wood.mjs
+  'Sei specie di alberi lungo un pendio, dal fondo umido alla cima asciutta: prima riunite in due gruppi che cambiano insieme, poi ciascuna con il proprio posto, poi spostate ciascuna di una quantità diversa':
+    'Six species of tree along a slope, from the damp bottom to the dry top: first gathered in two groups that change together, then each with its own place, then moved each by a different amount',
+  'dal fondo umido alla cima asciutta': 'from the damp bottom to the dry top',
+  abbondanza: 'abundance',
+  'Il bosco secondo Clements. Le specie formano due comunità, ciascuna con il proprio territorio, e al confine cambiano tutte insieme.':
+    'The wood according to Clements. The species form two communities, each with its own territory, and at the border they all change together.',
+  'Il bosco secondo Gleason. Ogni specie cresce dove trova l’acqua che le occorre, e le compagne che incontra dipendono dal luogo.':
+    'The wood according to Gleason. Each species grows where it finds the water it needs, and the companions it meets depend on the place.',
+  'Dopo un mutamento del clima ciascuna si sposta per conto proprio. I pollini dell’ultima glaciazione mostrano boschi composti di specie che oggi non vivono insieme in nessun luogo.':
+    'After a change in the climate each moves on its own account. The pollen of the last ice age shows woods composed of species that today do not live together anywhere.',
   // figures/immunity/contradiction.mjs
   'Il programma P interroga il verificatore su sé stesso: se la risposta è «virus» non fa nulla, se è «innocuo» si propaga':
     'Program P asks the verifier about itself: if the answer is “virus” it does nothing, if it is “harmless” it spreads',
@@ -1383,6 +1434,20 @@ export default {
     'One square is inverted, among those that it occupies and those that touch it, and {0} generations go by. In {1} cases out of {2} nothing is left.',
   'Negli altri {0} restano forme diverse. In nessun caso l’aliante riprende il cammino. La sua figura si conserva finché nulla la tocca, e non si ripara.':
     'In the other {0} different shapes remain. In no case does the glider resume its journey. Its shape is preserved as long as nothing touches it, and it does not repair itself.',
+  // figures/memory/archive.mjs
+  'Quota dei nemici riconosciuti, prontezza della risposta e nemici fermati, secondo la lunghezza dell’archivio: la prima sale e si appiattisce, la seconda scende, la terza ha un massimo intorno a {0} voci':
+    'Share of the enemies recognised, readiness of the response and enemies stopped, against the length of the archive: the first rises and flattens, the second falls, the third has a maximum around {0} entries',
+  'voci nell’archivio': 'entries in the archive',
+  quota: 'share',
+  'nemici presenti nell’archivio': 'enemies present in the archive',
+  'voci pronte in tempo': 'entries ready in time',
+  'nemici fermati': 'enemies stopped',
+  'Ogni voce in più aiuta meno della precedente. Le più antiche descrivono nemici che nel frattempo sono cambiati, e con {0} voci se ne riconosce ancora meno della metà.':
+    'Every further entry helps less than the one before. The oldest describe enemies that have changed in the meantime, and with {0} entries less than half of them are still recognised.',
+  'Le proteine che portano in giro le voci sono in numero limitato. Quanto più l’archivio è lungo, tanto più a lungo la voce giusta aspetta il proprio turno.':
+    'The proteins that carry the entries around are limited in number. The longer the archive is, the longer the right entry waits for its turn.',
+  'Il prodotto delle due quote ha un massimo a {0} voci, e vale {1}. Oltre quel punto ricordare di più difende di meno.':
+    'The product of the two shares has a maximum at {0} entries, and is worth {1}. Beyond that point remembering more defends less.',
   // figures/memory/cycle.mjs
   'Il ciclo di un rilevatore: fabbricato a caso, messo in prova, in servizio, in allarme, conservato come memoria oppure sostituito':
     'The cycle of a detector: made at random, put on trial, on duty, raising the alarm, kept as memory or replaced',
@@ -1620,6 +1685,22 @@ export default {
     'When the tanks are separated into two groups each keeps its own solution while the other searches. {0} are enough, or {1} if they search at the same time.',
   'Con quattro coppie ne occorrono {0} una dopo l’altra, e {1} insieme.':
     'With four pairs {0} are needed one after another, and {1} together.',
+  // figures/search/body.mjs
+  'Il calore che un corpo deve produrre e quello che deve perdere sudando secondo la temperatura dell’aria: fra {0} e {1} gradi bastano i vasi della pelle, al di sotto cresce il primo, al di sopra il secondo':
+    'The heat that a body must produce and the heat that it must lose by sweating against the temperature of the air: between {0} and {1} degrees the vessels of the skin are enough, below them the first grows, above them the second',
+  'temperatura dell’aria, in gradi': 'temperature of the air, in degrees',
+  watt: 'watts',
+  'calore prodotto': 'heat produced',
+  'calore portato via dal sudore': 'heat carried away by sweat',
+  'bastano i vasi della pelle': 'the vessels of the skin are enough',
+  'Fra {0} e {1} gradi il corpo regola soltanto il sangue che arriva alla pelle. Produce sempre gli stessi {2} watt, e l’operazione non costa quasi nulla.':
+    'Between {0} and {1} degrees the body regulates only the blood that reaches the skin. It always produces the same {2} watts, and the operation costs almost nothing.',
+  'Con l’aria più fredda i vasi sono già chiusi, e il calore va prodotto. Il brivido arriva a {0} watt, che bastano fino a {1} gradi.':
+    'With colder air the vessels are already closed, and the heat must be produced. Shivering reaches {0} watts, which are enough down to {1} degrees.',
+  'Con l’aria più calda i vasi sono già aperti, e il calore va portato via con l’acqua. Se l’aria è asciutta il sudore basta fino a {0} gradi.':
+    'With warmer air the vessels are already open, and the heat must be carried away with water. If the air is dry sweat is enough up to {0} degrees.',
+  'Oltre le due linee tratteggiate ogni risposta è già al massimo. Il sangue segue l’aria, e nessuna precisione del regolatore può impedirlo.':
+    'Beyond the two dashed lines every response is already at its maximum. The blood follows the air, and no precision of the governor can prevent it.',
   // figures/search/course.mjs
   ore: 'hours',
   'scostamento dei livelli': 'deviation of the levels',
@@ -1865,6 +1946,25 @@ export default {
     'If each favours the copying of the next, and the third that of the first, all three remain. Whoever slows down also holds back the others, and none can prevail.',
   'Un messaggio riceve dal primo una volta e mezza l’aiuto che ne riceve il secondo, e non ne dà ad alcuno. Il secondo viene soppiantato, e con esso il terzo che ne dipendeva. Il parassita occupa il {0} del posto.':
     'A message receives from the first one and a half times the help that the second receives from it, and gives none to anybody. The second is supplanted, and with it the third, which depended on it. The parasite occupies {0} of the room.',
+  // figures/symbiosis/mat.mjs
+  cianobatteri: 'cyanobacteria',
+  'prendono luce e acqua, lasciano ossigeno': 'take light and water, leave oxygen',
+  'batteri che respirano': 'bacteria that breathe',
+  'prendono ossigeno e resti, lasciano anidride carbonica': 'take oxygen and remains, leave carbon dioxide',
+  'batteri purpurei': 'purple bacteria',
+  'prendono la luce rimasta e lo zolfo ridotto': 'take the light that is left and reduced sulfur',
+  'batteri del solfato': 'sulfate bacteria',
+  'prendono solfato e resti, lasciano zolfo ridotto': 'take sulfate and remains, leave reduced sulfur',
+  'produttori di metano': 'methane makers',
+  'prendono idrogeno e anidride carbonica': 'take hydrogen and carbon dioxide',
+  'Un tappeto microbico in sezione, spesso pochi millimetri: dall’alto cianobatteri, batteri che respirano, batteri purpurei, batteri del solfato e produttori di metano, con il confine dell’ossigeno che di giorno scende e di notte risale':
+    'A microbial mat cut through, a few millimetres thick: from the top cyanobacteria, bacteria that breathe, purple bacteria, sulfate bacteria and methane makers, with the border of the oxygen that goes down by day and rises by night',
+  'In cima la luce è intera. I cianobatteri scompongono l’acqua, e l’ossigeno che ne buttano via scende di un paio di millimetri.':
+    'At the top the light is whole. The cyanobacteria split water, and the oxygen that they throw away goes down a couple of millimetres.',
+  'Sotto arriva soltanto la luce che i primi non hanno usato, di un colore diverso, e altri batteri sanno servirsene. Più in basso non vi è luce né ossigeno, e si vive dei resti di chi sta sopra.':
+    'Below there arrives only the light that the first have not used, of a different colour, and other bacteria know how to make use of it. Lower down there is neither light nor oxygen, and one lives on the remains of those above.',
+  'Di notte nessuno produce ossigeno, e il confine risale quasi fino alla superficie. Lo zolfo ridotto lo segue, e chi non può muoversi deve sopportarlo.':
+    'At night nobody produces oxygen, and the border rises almost to the surface. The reduced sulfur follows it, and those who cannot move must bear it.',
   // figures/symbiosis/mildness.mjs
   'Tre curve con una cima ciascuna: quanto più spesso l’inquilino viene ereditato, tanto più la cima si sposta verso una pressione debole; una linea verticale segna la pressione oltre la quale chi ospita perde':
     'Three curves with one summit each: the more often the lodger is inherited, the more the summit moves towards a weak pressure; a vertical line marks the pressure beyond which the host loses',
@@ -1979,6 +2079,17 @@ export default {
     'In chapter 12 the flowers held out against a star stronger than the one under which they could have been born again.',
   'La Terra si comporta allo stesso modo. In tutti e tre i casi un anello che aggrava è compreso fra due che correggono, e la storia decide fra due stati possibili.':
     'The Earth behaves in the same way. In all three cases a loop that aggravates is enclosed between two that correct, and history decides between two possible states.',
+  // figures/thresholds/grazing.mjs
+  'Le alghe di un fondale secondo il numero dei ricci: aumentando i ricci il prato resiste fino a {0} e poi scompare, diminuendoli ritorna soltanto sotto {1}':
+    'The seaweed of a sea floor against the number of urchins: as the urchins increase the meadow resists up to {0} and then disappears, as they decrease it returns only below {1}',
+  'ricci, in unità del modello': 'urchins, in units of the model',
+  'alghe, in unità del modello': 'seaweed, in units of the model',
+  'i ricci aumentano': 'the urchins increase',
+  'i ricci diminuiscono': 'the urchins decrease',
+  'I ricci aumentano, e il prato si dirada poco alla volta. A {0} il pascolo supera la crescita a ogni altezza, e in breve restano le rocce.':
+    'The urchins increase, and the meadow thins out little by little. At {0} grazing exceeds growth at every height, and in a short time the rocks are left.',
+  'Togliendo i ricci in soprannumero non accade nulla. Quelli rimasti bastano a mangiare ogni germoglio, e il prato ritorna soltanto quando sono scesi a {0}.':
+    'When the urchins in excess are removed nothing happens. Those left are enough to eat every shoot, and the meadow returns only when they have gone down to {0}.',
   // figures/thresholds/panes.mjs
   'La terza serra di Themis: una casa di vetro la cui parte inferiore è coperta di brina, con un sole pallido basso sull’orizzonte':
     'The third greenhouse of Themis: a house of glass whose lower part is covered with frost, with a pale sun low on the horizon',
@@ -2507,7 +2618,6 @@ export default {
   // lamps/crowd.mjs
   'Per ogni numero di lampade osservate, la quota di lampade ferme e la quota di errori che si diffondono; una linea verticale segna la soglia':
     'For every number of lamps watched, the share of lamps at rest and the share of errors that spread; a vertical line marks the threshold',
-  quota: 'share',
   'errori che si diffondono': 'errors that spread',
   '{0} reti di cento lampade per ogni valore, nelle quali la risposta «accesa» ha frequenza {1}. Secondo il calcolo la soglia si trova a {2} lampade osservate.':
     '{0} networks of a hundred lamps for each value, in which the answer “lit” has frequency {1}. According to the calculation the threshold lies at {2} lamps watched.',

@@ -32,6 +32,8 @@ Una terza parte dell’ipotesi ebbe un’altra sorte. Margulis riteneva che anch
 
 Rimane aperta la domanda su chi fosse l’altra cellula, quella che ospitò. L’ipotesi oggi più seguita indica un gruppo di microbi del fondo marino, gli archei detti di Asgard. Nel 2020 Hiroyuki Imachi e i suoi colleghi riferirono di averne coltivato uno, dopo più di dieci anni di tentativi. È piccolissimo, cresce con estrema lentezza e vive soltanto in compagnia di altri microbi, ai quali cede i propri scarti.
 
+Il passaggio da inquilino a organo si può sorprendere anche oggi. Un’ameba d’acqua dolce, *Paulinella*, ha accolto un’alga azzurra molto dopo gli antenati delle piante, forse cento milioni di anni fa, e l’alga vi ha già perduto gran parte dei propri geni. Nel 2024 Tyler Coale e i suoi colleghi descrissero in un’alga marina un batterio che prende l’azoto dall’aria. Si divide insieme alla cellula, e riceve da essa una parte delle proteine che non sa più fabbricare. Gli autori lo considerano ormai un organo e lo chiamano nitroplasto. Avviene anche il cammino opposto. Alcune cellule che vivono senza ossigeno conservano mitocondri ridotti a poche funzioni, che non servono più a respirare e dei quali non possono fare a meno.
+
 ## L’acqua dello stagno {#stagno_verde}
 
 La dottoressa Silene conservava sul davanzale del Timo un bicchiere d’acqua presa dallo stagno della terrazza inferiore. Era verde. Mostrò al provveditore Ilex, attraverso una lente, che il colore non era sospeso nell’acqua. Stava dentro certi animali di una sola cellula, che nuotavano senza sosta, ciascuno con qualche centinaio di alghe rotonde nel corpo. Le alghe erano vive. Alla luce fabbricavano zucchero e ossigeno, e ne cedevano una parte a chi le portava in giro.
@@ -221,6 +223,8 @@ Un anello dieci volte migliore, che compaia quando l’altro è diffuso, cominci
 
 Un iperciclo di molecole libere non è stato ancora ottenuto in laboratorio. Qualcosa di vicino sì. Nel 2012 Nilesh Vaidya e i suoi colleghi videro frammenti di RNA disporsi in anelli di aiuto reciproco, e superare quelli che aiutavano soltanto sé stessi. Nel 2022 Ryo Mizuuchi, Taro Furubayashi e Norikazu Ichihashi lasciarono evolvere a lungo un solo RNA, che portava la ricetta del proprio copiatore. Ne uscirono cinque varietà, ospiti e parassiti, che si sostenevano in modi diversi. Il parassita, dal quale il calcolo faceva temere la rovina, era entrato nella rete.
 
+Il cerchio compare anche fra rivali. Sulle pareti in ombra delle barriere coralline della Giamaica spugne, briozoi e alghe incrostanti si contendono ogni palmo, e crescono gli uni sugli altri. Nel 1979 Leo Buss e Jeremy Jackson trovarono che non vi era un vincitore. Una specie ne copriva una seconda, la seconda una terza, e la terza la prima. Chi elimina il proprio nemico libera allora il nemico del proprio nemico, e nessuno riesce a restare solo. La catena chiusa conserva le parti sia quando esse si aiutano sia quando si combattono.
+
 ## Il nemico in casa {#nemico}
 
 Se una parte del corpo discende da batteri, come mai le difese non la attaccano? La risposta più semplice è che non la vedono. I mitocondri stanno al chiuso, e le sentinelle del sangue non entrano nelle cellule sane. Ma l’origine non è stata cancellata.
@@ -293,6 +297,20 @@ Il ragionamento vale per la Terra. I vulcani riversano nell’aria circa un deci
 Nessuno di questi mestieri lavora per l’insieme. Il microbo che decompone una foglia ha fame. L’anello si chiude perché uno scarto abbondante è un’occasione, e prima o poi qualcuno ne approfitta. È un risultato importante per la questione di Gaia, e conviene non chiedergli troppo. Il riciclo tiene in movimento la materia, e non decide a quale temperatura né con quale aria. Le stesse regole reggerebbero un vaso caldo o uno freddo. I capitoli seguenti cercheranno un anello che scelga.
 
 L’anello dei mestieri ricorda l’iperciclo, e ne differisce in un punto. In un iperciclo chi prende senza dare rompe il cerchio. Qui nessuno può evitare di dare, poiché vivere significa produrre scarti, e un approfittatore è già il fornitore di qualcun altro. Il cerchio non ha dovuto difendersi, e questo spiega forse perché sia tanto antico.
+
+## Cinque mestieri in pochi millimetri {#tappeto}
+
+Il vaso esiste in natura, ed è fra le cose più antiche che si conoscano. Dove l’acqua è troppo salata o troppo calda per gli animali che li mangerebbero, i microbi ricoprono il fondo di un tappeto spesso pochi millimetri. Chi lo taglia con una lama vede strisce di colori diversi, e ogni striscia è un mestiere.
+
+```figura nome=tappeto
+Un tappeto microbico in sezione. Per ogni strato è indicato che cosa prende e che cosa lascia.
+```
+
+L’ordine delle strisce non è stato deciso da nessuno. Ciascuno si trova dove gli scarti degli altri arrivano e i loro veleni no. Dall’alto scende la luce, dal basso sale lo zolfo ridotto, e chi ha bisogno di entrambi vive nella fascia sottile in cui si incontrano. Perfino la luce viene spartita. I cianobatteri ne prendono alcuni colori e lasciano passare gli altri, e più in basso vi è chi si è specializzato in quelli.
+
+Il tappeto riceve luce e poco altro, e chiude da solo quasi tutti i cicli del capitolo 13. Le più antiche forme lasciate dai viventi nelle rocce, vecchie di circa tre miliardi e mezzo di anni, sono tappeti come questo, pietrificati strato su strato. Sulla terraferma ne esistono ancora. Nei deserti americani una crosta di cianobatteri lega la sabbia e la rifornisce di azoto. Dove il bestiame l’aveva calpestata, trent’anni dopo la sua partenza il suolo conteneva ancora dal 60 al 70% in meno di carbonio e di azoto.
+
+Chi cercasse sulla Terra un organismo composto di molte specie farebbe bene a cominciare da qui. Troverebbe un’obiezione. Ogni microbo del tappeto lascia discendenti per conto proprio, e il tappeto intero non ne lascia nessuno. L’ordine c’è, e la selezione che lo ha prodotto ha agito sulle parti.
 
 ## Che cosa resta {#eredita}
 
@@ -510,3 +528,7 @@ show "inquilini miti, in percento" 100 * x;
 - N. Vaidya e altri, *Spontaneous Network Formation among Cooperative RNA Replicators*, «Nature» 491 (2012), pp. 72-77; R. Mizuuchi, T. Furubayashi, N. Ichihashi, *Evolutionary Transition from a Single RNA Replicator to a Multiple Replicator Network*, «Nature Communications» 13 (2022), 1460.
 - Q. Zhang e altri, *Circulating Mitochondrial DAMPs Cause Inflammatory Responses to Injury*, «Nature» 464 (2010), pp. 104-107.
 - R. Sender, S. Fuchs, R. Milo, *Revised Estimates for the Number of Human and Bacteria Cells in the Body*, «PLoS Biology» 14 (2016), e1002533.
+- T. H. Coale e altri, *Nitrogen-Fixing Organelle in a Marine Alga*, «Science» 384 (2024), pp. 217-222.
+- L. W. Buss, J. B. C. Jackson, *Competitive Networks. Nontransitive Competitive Relationships in Cryptic Coral Reef Environments*, «The American Naturalist» 113 (1979), pp. 223-234.
+- J. Morris e altri, *Biology: How Life Works*, seconda edizione, Freeman, New York 2016, capitoli 26 e 27. Il tappeto microbico, *Paulinella*, i mitocondri ridotti.
+- J. C. Neff, R. L. Reynolds, J. Belnap, P. Lamothe, *Multi-Decadal Impacts of Grazing on Soil Physical and Biogeochemical Properties in Southeast Utah*, «Ecological Applications» 15 (2005), pp. 87-95. Le croste del deserto.

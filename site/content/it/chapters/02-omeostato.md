@@ -167,6 +167,8 @@ show "serre che hanno trovato la quiete" calm(H);
 
 Con tutti i tubi aperti otto vasche richiedono centinaia di scatti, e dopo dieci giorni oltre metà delle serre li sta ancora producendo. Chiudendo tre tubi su quattro bastano pochi scatti, e la quiete arriva quasi sempre. Alnus chiuse i tubi. Osservò che in questo modo le vasche si aiutavano anche meno, e che un guasto in una di esse non sarebbe più stato compensato dalle lontane. Una regolazione per tentativi richiede che le parti siano collegate abbastanza da correggersi e abbastanza poco da poter cercare.
 
+Gli ecologi hanno impiegato alcuni decenni a trovare che cosa mancasse al calcolo. Le relazioni di un bosco o di uno stagno non sono distribuite a caso. Dove si è riusciti a misurarle, le specie che si influenzano con forza sono poche, e molte altre si influenzano appena. Nei modelli costruiti con queste proporzioni i legami deboli smorzano le oscillazioni prodotte da quelli forti. Un numero grande di parti può dunque reggersi, a condizione che la maggioranza dei collegamenti conti poco. È la soluzione di Ashby, i gruppi quasi separati, raggiunta per un’altra via.
+
 ## Quante risposte occorrono {#varieta}
 
 La dottoressa Silene, che era scesa nella serra per esaminare alcune piante, pose una domanda diversa. Riguardava le persiane di vetro, che uno degli apprendisti apriva o chiudeva secondo il tempo. Il tempo poteva presentarsi in molti modi, e le persiane avevano poche posizioni. Volle sapere quanto fosse possibile, con quelle posizioni, mantenere una temperatura costante, supponendo che l’apprendista fosse il più abile del mondo.
@@ -217,6 +219,49 @@ show "varietà che rimane, in bit" e;
 La legge spiega una particolarità dell’omeostato. Le venticinque posizioni di ogni selettore sembravano uno spreco, dal momento che ne serviva una sola. Ciascuna è però una risposta a un guasto diverso. Un selettore con due posizioni avrebbe potuto rimediare a pochi errori di montaggio. Le combinazioni di quattro selettori sono centinaia di migliaia, e la loro varietà copre quella dei guasti che un operaio stanco può commettere in una notte. Il caso produce le risposte senza sapere a quali domande serviranno, e il limite seleziona fra di esse.
 
 Dalla legge discende anche una condizione che non riguarda il numero. Un regolatore deve ricevere informazione sul disturbo o sui suoi effetti. Con mille posizioni delle persiane, un apprendista bendato otterrebbe tante temperature diverse quante sono le condizioni del tempo.
+
+## Trentasette gradi {#corpo}
+
+Silene conosceva un regolatore di temperatura più antico delle persiane. Un uomo in salute mantiene il sangue a circa trentasette gradi, nel deserto e sulla neve. Il fisiologo Walter Cannon, che nel 1929 descrisse questa capacità e altre dello stesso genere, le aveva dato il nome di *omeostasi*, dal quale Ashby ricavò quello della propria macchina.
+
+Il corpo dispone di più risposte, e le impiega in ordine di costo. Allargando o restringendo i vasi della pelle lascia passare più o meno calore, e l’operazione non costa quasi nulla. Se fa troppo freddo deve produrre altro calore, tendendo i muscoli e poi tremando. Se fa troppo caldo deve bagnare la pelle, e spende acqua.
+
+```figura nome=corpo
+Il calore che un corpo nudo e a riposo deve produrre, o perdere sudando, per mantenersi a trentasette gradi. I valori sono quelli di un modello semplice.
+```
+
+L’intervallo nel quale bastano i vasi si chiama zona termoneutra, e ogni animale a sangue caldo ne possiede una. In una volpe artica si estende fino a molti gradi sotto lo zero, perché la pelliccia fa gran parte del lavoro. Il banco permette di togliere una risposta e di vedere che cosa resta.
+
+```banco nome=corpo titolo="Una risposta in meno" vista=time
+// La temperatura del sangue di un uomo nudo e fermo, per sei ore.
+
+// La temperatura dell’aria.
+param "temperatura dell’aria" F = 0 in -30..60;
+// Uno se l’uomo può tremare, zero se non può.
+param "brivido" b = 1 in 0..1;
+// Uno se può sudare, zero se non può.
+param "sudore" s = 1 in 0..1;
+// Il sangue, in gradi.
+state T = 37;
+// Quanto calore lascia passare la pelle: dieci watt per grado con i vasi chiusi, trenta con i vasi aperti.
+let K = 20 + 10 * max(-1, min(1, 10 * (T - 37)));
+// Il calore del brivido, trecento watt al massimo.
+let B = b * max(0, min(300, 600 * (36.8 - T)));
+// Il calore che il sudore porta via, seicento watt al massimo.
+let S = s * max(0, min(600, 1200 * (T - 37.2)));
+// Cento watt prodotti a riposo, e un corpo di settanta chilogrammi da scaldare.
+T' = 3600 * (100 + B - S - K * (T - F)) / 245000;
+// Sei ore.
+run 6;
+// Il sangue alla fine.
+show "temperatura del sangue" T;
+```
+
+A zero gradi il sangue resta poco sotto i trentasette. Togliendo il brivido scende in sei ore a ventuno. A quaranta gradi è il sudore a decidere, e senza di esso si arriva quasi a quarantatré. Nessuna delle due perdite si avverte in una giornata mite. Un regolatore a cui manchi una risposta sembra intero finché non arriva il disturbo che la richiede.
+
+Le risposte sono quattro e i disturbi innumerevoli, e la legge di Ashby pare violata. Il conto torna perché ciascuna risposta si può dosare, e una risposta che si dosa ne vale molte. La varietà finisce ai due estremi, dove tutto è già al massimo e il sangue comincia a seguire l’aria.
+
+Il valore da mantenere può a sua volta cambiare. Un ghiro in letargo lascia scendere il proprio sangue fino a pochi gradi, e risparmia quasi tutta l’energia. Se l’aria si avvicina al gelo produce di nuovo calore, quanto basta a non congelare. Il regolatore è rimasto acceso, e ha un altro limite.
 
 ## Altri che cercano a caso {#altrove}
 
@@ -382,3 +427,5 @@ show "scostamento finale" x;
 - R. M. Metcalfe, D. R. Boggs, *Ethernet: Distributed Packet Switching for Local Computer Networks*, «Communications of the ACM» 19 (1976), pp. 395-404.
 - S. A. Kauffman, *The Origins of Order*, Oxford University Press, New York 1993, pp. 209-211. L’omeostato come cammino fra i valori dei parametri.
 - D. Floreano, C. Mattiussi, *Bio-Inspired Artificial Intelligence*, MIT Press, Cambridge (Massachusetts) 2008, paragrafo 3.13.
+- W. B. Cannon, *Organization for Physiological Homeostasis*, «Physiological Reviews» 9 (1929), pp. 399-431; M. L. Cain, W. D. Bowman, S. D. Hacker, *Ecology*, seconda edizione, Sinauer, Sunderland 2011, pp. 88-94, per la zona termoneutra e il letargo.
+- K. S. McCann, A. Hastings, G. R. Huxel, *Weak Trophic Interactions and the Balance of Nature*, «Nature» 395 (1998), pp. 794-798. I legami deboli.

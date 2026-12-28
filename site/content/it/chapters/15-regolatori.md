@@ -230,6 +230,16 @@ Nel 1970 Roger Conant e W. Ross Ashby, l’inventore dell’omeostato, dimostrar
 
 Questa circostanza ha una conseguenza che il lettore avrà già tratta. Gli esseri umani modificano oggi il clima molto più in fretta di quanto le rocce possano correggerlo, e nessuno degli anelli rapidi che conosciamo è stato selezionato per farlo al loro posto. La Terra ha superato di peggio. Lo ha fatto con altri abitanti, e in tempi nei quali una civiltà non trova riparo. Chi confida che il pianeta si governi da sé confonde la durata della vita con la propria. L’ingresso del porto è stretto, e per quel tratto occorre qualcuno che conosca la nave.
 
+## Due proposte di governo {#proposte}
+
+Qualcuno ha già proposto di mettersi al timone. Nel 1979 Lovelock scrisse che, se una glaciazione si avvicinasse, basterebbe versare nell’aria i gas delle bombolette, ciascuna molecola dei quali trattiene il calore migliaia di volte meglio di una di anidride carbonica. Nella prefazione del 2000 giudicò sciocca la propria idea. Nel frattempo si era saputo che quei gas distruggono l’ozono. Una decina d’anni dopo l’oceanografo John Martin, che aveva trovato nel ferro la sostanza mancante di alcuni mari, promise per scherzo un’era glaciale in cambio di mezza petroliera di ferro. Le prove compiute dal 1993 in poi hanno confermato che il plancton cresce, e hanno mostrato che il ferro affonda in pochi giorni e che molta parte dell’anidride carbonica assorbita ritorna nell’aria.
+
+In entrambi i casi il segno dell’anello era giusto. A mancare era il modello di tutto il resto, che nel primo caso comprendeva l’ozono e nel secondo il destino del plancton morto. Il teorema di Conant e Ashby chiede al regolatore proprio questo.
+
+Chi amministra foreste e parchi ha adottato una regola più modesta, detta gestione adattativa. Ogni decisione è trattata come un esperimento. Si dichiara in anticipo che cosa ci si attende, si misura che cosa accade, e si corregge sia l’azione sia il modello che l’aveva suggerita. È un anello di retroazione nel quale anche il modello impara. Richiede però di potere sbagliare senza perdere tutto, e per questo si addice a un bosco meglio che a un pianeta.
+
+Lovelock aggiunse un avvertimento che non ha dovuto ritirare. Chi rompesse gli anelli che oggi funzionano da soli dovrebbe sostituirli uno per uno, e assumere per sempre l’incarico di ingegnere del pianeta. Vi sono riserve di aria e di acqua che nessuno ha mai dovuto tenere in ordine. Il primo compito di chi volesse governare la Terra sarebbe di conoscere ciò che già la governa, e di non toccarlo.
+
 ## Sei egoisti su un’isola {#coabitanti}
 
 Il ragionamento delle margherite si può mettere alla prova in una partita. Nel gioco *Coabitanti* sei specie si contendono i trentasei territori di un’isola. Ciascuna si nutre di ciò che un’altra abbandona nell’aria, e la temperatura dipende da tutte. La stella cresce a ogni turno, e il vulcano emette gas o cenere senza preavviso. Se il clima esce dai limiti nessuno vince. Il lettore può governare una specie, oppure lasciare che tutte siano governate dal calcolo e scelgano ogni volta ciò che darà loro più colonie alla fine del turno.
@@ -430,3 +440,5 @@ show "angolo all’ingresso, in gradi" p;
 - T. M. Lenton e altri, *Selection for Gaia across Multiple Scales*, «Trends in Ecology & Evolution» 33 (2018), pp. 633-645.
 - T. Tyrrell, *Chance Played a Role in Determining Whether Earth Stayed Habitable*, «Communications Earth & Environment» 1 (2020), 61.
 - T. M. Lenton, B. Latour, *Gaia 2.0*, «Science» 361 (2018), pp. 1066-1068.
+- J. E. Lovelock, *Gaia. A New Look at Life on Earth*, Oxford University Press, Oxford 1979, nuova edizione 2000, pp. ix, 123-124 e 139-140. La proposta, il ritiro e l’avvertimento.
+- M. L. Cain, W. D. Bowman, S. D. Hacker, *Ecology*, seconda edizione, Sinauer, Sunderland 2011, pp. 422-423 per le prove con il ferro e 518-520 per la gestione adattativa.

@@ -29,6 +29,7 @@ const FIGURES = {
   tempi: () => import('./feedback/tenses.mjs'),
   burrasca: () => import('./feedback/stop.mjs'),
   batterio: () => import('./feedback/bacterium.mjs'),
+  isolotti: () => import('./feedback/islets.mjs'),
   // Searching without knowing
   vasche: () => import('./search/tanks.mjs'),
   due_anelli: () => import('./search/loops.mjs'),
@@ -40,6 +41,7 @@ const FIGURES = {
   connessi: () => import('./search/joined.mjs'),
   gioco: () => import('./search/game.mjs'),
   varieta: () => import('./search/variety.mjs'),
+  corpo: () => import('./search/body.mjs'),
   // Order without selection
   sentieri: () => import('./order/paths.mjs'),
   regole: () => import('./order/rules.mjs'),
@@ -83,6 +85,7 @@ const FIGURES = {
   pazienza: () => import('./memory/patience.mjs'),
   vite: () => import('./memory/lives.mjs'),
   ricordo: () => import('./memory/recall.mjs'),
+  archivio: () => import('./memory/archive.mjs'),
   equilibrio: () => import('./memory/frontier.mjs'),
   incursioni: () => import('./memory/incidents.mjs'),
   // The defence that wounds
@@ -133,9 +136,11 @@ const FIGURES = {
   spirali: () => import('./symbiosis/spirals.mjs'),
   dentro: () => import('./symbiosis/within.mjs'),
   scarti: () => import('./symbiosis/refuse.mjs'),
+  tappeto: () => import('./symbiosis/mat.mjs'),
   // The definitions of Gaia
   serre: () => import('./gaia/greenhouses.mjs'),
   arie: () => import('./gaia/airs.mjs'),
+  spiaggia: () => import('./gaia/beach.mjs'),
   gradini: () => import('./gaia/ladder.mjs'),
   adattamento: () => import('./gaia/fitting.mjs'),
   monete: () => import('./gaia/coins.mjs'),
@@ -143,6 +148,7 @@ const FIGURES = {
   apparenza: () => import('./gaia/semblance.mjs'),
   ripetizioni: () => import('./gaia/repeats.mjs'),
   setaccio: () => import('./gaia/sieve.mjs'),
+  bosco: () => import('./gaia/wood.mjs'),
   // The world of daisies
   margherite: () => import('./daisies/ground.mjs'),
   crescita: () => import('./daisies/growing.mjs'),
@@ -162,6 +168,7 @@ const FIGURES = {
   gobba: () => import('./cycles/hump.mjs'),
   nuvole: () => import('./cycles/clouds.mjs'),
   azoto: () => import('./cycles/nitrogen.mjs'),
+  sale: () => import('./cycles/salt.mjs'),
   rapidita: () => import('./cycles/speeds.mjs'),
   // The thresholds of the climate
   brina: () => import('./thresholds/panes.mjs'),
@@ -174,6 +181,7 @@ const FIGURES = {
   accordo: () => import('./thresholds/tuned.mjs'),
   memoria_lunga: () => import('./thresholds/warning.mjs'),
   famiglia: () => import('./thresholds/family.mjs'),
+  ricci: () => import('./thresholds/grazing.mjs'),
   // Regulators compared
   registro: () => import('./comparison/roll.mjs'),
   tracciati: () => import('./comparison/traces.mjs'),

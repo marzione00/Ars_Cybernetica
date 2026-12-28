@@ -272,6 +272,8 @@ Il dodicesimo anello dell’isola, Bellis, e ciò che vi corrisponde sulla Terra
 
 In ciascuno di questi casi il colore o il respiro delle piante modifica il luogo in cui esse stesse vivono, e la prima condizione della parabola è rispettata. La seconda, che il vantaggio dell’individuo vada nella direzione utile all’insieme, va controllata caso per caso, e spesso manca. La regolazione delle margherite è dunque possibile sulla Terra per regioni, e non è stata dimostrata per il pianeta intero.
 
+Il segno stesso può dipendere dal luogo. Chi abbatte una foresta schiarisce il suolo, che rimanda più luce, e toglie all’aria l’acqua che le foglie vi versavano. Il primo effetto raffredda e il secondo riscalda. Ai tropici prevale il secondo, e il clima più asciutto può impedire alla foresta di ricrescere. Nel nord, dove la neve sarebbe coperta dagli alberi, prevale il primo. La stessa azione, compiuta a due latitudini, spinge la temperatura in due direzioni.
+
 ## La terza serra {#terza}
 
 In Hedera, dove cresceva una sola varietà di piante di un verde scuro, le foglie erano cadute al nono giorno. In Bellis le bianche tenevano ancora. Alnus credette di avere capito, e scese a verificare Bryum, la terza, aspettandosi di trovarla nelle condizioni della prima. Non vi erano fiori di alcun genere. Vi erano vasche d’acqua, un mucchio di pietre scure scese dal Tifone, muschi e alghe, e in un angolo la stufa, che bruciava lentamente e che nessuno poteva più raggiungere.
@@ -446,3 +448,4 @@ show "temperatura della serra" T;
 - T. M. Lenton, J. E. Lovelock, *Daisyworld Is Darwinian: Constraints on Adaptation Are Important for Planetary Self-Regulation*, «Journal of Theoretical Biology» 206 (2000), pp. 109-114.
 - A. J. Wood, G. J. Ackland, J. G. Dyke, H. T. P. Williams, T. M. Lenton, *Daisyworld: A Review*, «Reviews of Geophysics» 46 (2008), RG1001.
 - T. Tyrrell, *On Gaia*, Princeton University Press, Princeton 2013, capitolo 2, sui limiti del modello.
+- J. A. Foley e altri, *Green Surprise? How Terrestrial Ecosystems Could Affect Earth’s Climate*, «Frontiers in Ecology and the Environment» 1 (2003), pp. 38-44.

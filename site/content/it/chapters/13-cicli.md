@@ -238,6 +238,53 @@ Prendere l’azoto dall’aria costa molta energia, e chi lo fa cresce più lent
 
 È il meccanismo delle margherite. Due specie convivono soltanto quando crescono con la stessa rapidità, e ciò fissa la proporzione, a poco meno di sedici. La parte che manca è il costo. Il capitolo 12 aveva mostrato che un anello di questo tipo richiede una condizione, che il beneficio comune sia un sottoprodotto del beneficio proprio. Qui la condizione è soddisfatta. Chi prende l’azoto dall’aria lo tiene per sé finché vive, e la concorrenza lo premia proprio quando agli altri manca.
 
+Il fosforo e il ferro non offrono la stessa possibilità, perché nell’aria non ne esiste una riserva da cui prenderli. Le Hawaii ne danno una prova ordinata per età. Nelle foreste cresciute su lave di trecento anni manca l’azoto, che i microbi non hanno ancora raccolto. In quelle di quattro milioni di anni manca il fosforo, che le piogge hanno portato via o che si è chiuso in minerali insolubili. Vi ritornerà quando il fondo del mare sarà sollevato. In una parte degli oceani manca il ferro. Nel 1993 una spedizione ne sciolse 445 chilogrammi in 64 chilometri quadrati di Pacifico, e in pochi giorni il plancton cominciò a crescere quattro volte più in fretta. Una concorrenza ben disposta regola ciò che qualcuno sa produrre, e nulla può contro ciò che non arriva.
+
+## Perché il mare non è più salato {#sale}
+
+Nel 1715 l’astronomo Edmond Halley propose di misurare l’età del mondo con il sale. I fiumi ne portano al mare un poco ogni anno, l’acqua evapora e il sale rimane. Nel 1899 il geologo John Joly eseguì il calcolo, e trovò circa novanta milioni di anni. La Terra ne ha cinquanta volte di più. Joly aveva misurato con cura una grandezza diversa, il tempo di permanenza. Il sale deve avere un’uscita.
+
+```figura nome=sale
+Il sale del mare con tre ipotesi sull’uscita. La linea tratteggiata è il limite che quasi nessun vivente oltrepassa.
+```
+
+Lovelock ne fece una questione per Gaia. In un’acqua che contenga più del sei per cento di sale le cellule si disfano, e soltanto pochi microbi hanno trovato un rimedio. Il mare ne contiene il 3,4, e la vita vi è rimasta per miliardi di anni. Egli suggerì che fosse la vita stessa a provvedere, costruendo con le barriere coralline le lagune nelle quali il sale si deposita. La presentò come una congettura, e finora non ha trovato conferme.
+
+L’uscita principale si conosce. Quando un braccio di mare rimane isolato in un clima asciutto l’acqua evapora, e il sale resta sul fondo in strati che possono superare il chilometro. Accadde al Mediterraneo fra 5,97 e 5,33 milioni di anni fa, e tutti gli oceani ne persero fra il sette e il dieci per cento. A chiudere i golfi sono i continenti, che si muovono per ragioni proprie.
+
+```banco nome=sale titolo="Un’uscita che si apre di rado" vista=time
+// Il sale del mare, uno è quello di oggi, con golfi che si prosciugano a intervalli regolari.
+
+// Ogni quanti milioni di anni un golfo si chiude.
+param "milioni di anni fra due golfi" g = 20 in 8..80;
+// Uno se i golfi si chiudono, zero se non si chiudono mai.
+param "golfi" b = 1 in 0..1;
+// Il sale.
+state S = 1;
+// Ogni golfo resta chiuso per un settimo dell’intervallo.
+let G = sin(2 * pi * t / g) > 0.9;
+// I fiumi rinnovano il sale in ottanta milioni di anni, i golfi ne tolgono una frazione.
+S' = 1 / 80 - 0.087 * b * G * S;
+// Seicento milioni di anni.
+run 600;
+// Il sale alla fine.
+show "sale" S;
+```
+
+```calcolo titolo="Quanto oscilla il sale"
+I fiumi portino in un tempo $T$ tutto il sale contenuto nel mare, e i golfi si chiudano a caso, in media ogni $g$. Perché il livello medio resti uguale a uno ciascuno deve toglierne la frazione $f = g/T$. Il quadrato medio $m$ del sale segue
+
+$$m' = \frac{2}{T} - \frac{1}{g} \left[ 1 - (1 - f)^2 \right] m$$
+
+e si ferma in $m = 1/(1 - f/2)$. Lo scarto tipico intorno alla media è la radice di $m - 1$, ossia
+
+$$\sigma = \sqrt{\frac{g}{2T - g}}$$
+
+Con $T = 80$ e un golfo ogni venti milioni di anni risulta 0,38. Il limite del sei per cento si trova a 0,76 sopra il livello di oggi, due volte tanto.
+```
+
+Il sale avrebbe potuto essere il caso ideale per Gaia, una grandezza vitale trattenuta entro margini stretti. L’esame mostra un lago con un varco che si apre di rado. Se i golfi sono frequenti il livello oscilla poco, e non occorre che qualcuno lo sorvegli. Le ricostruzioni indicano infatti che è cambiato. All’inizio dell’era degli animali il mare era più salato di oggi, forse vicino al cinque per cento. Il limite non è stato raggiunto, e la distanza che ne rimase non è stata scelta da nessuno.
+
 ## Tre anelli {#paragone}
 
 | Aspetto | Le rocce e i vulcani | Le nuvole del plancton | L’azoto del mare |
@@ -428,3 +475,6 @@ show "atomi di azoto per atomo di fosforo" R;
 - P. K. Quinn, T. S. Bates, *The Case Against Climate Regulation via Oceanic Phytoplankton Sulphur Emissions*, «Nature» 480 (2011), pp. 51-56.
 - T. Tyrrell, *On Gaia*, Princeton University Press, Princeton 2013, capitolo 6 per l’azoto, capitolo 7 per le foreste, capitolo 9 per le rocce.
 - F. Jabr, *Una creatura chiamata Terra*, traduzione di T. Albanese, Aboca, Sansepolcro 2025, capitoli 4 e 8.
+- W. W. Hay e altri, *Evaporites and the Salinity of the Ocean during the Phanerozoic*, «Palaeogeography, Palaeoclimatology, Palaeoecology» 240 (2006), pp. 3-46; J. E. Lovelock, *Gaia. A New Look at Life on Earth*, Oxford University Press, Oxford 1979, nuova edizione 2000, capitolo 6.
+- J. H. Martin e altri, *Testing the Iron Hypothesis in Ecosystems of the Equatorial Pacific Ocean*, «Nature» 371 (1994), pp. 123-129.
+- P. M. Vitousek, H. Farrington, *Nutrient Limitation and Soil Development. Experimental Test of a Biogeochemical Theory*, «Biogeochemistry» 37 (1997), pp. 63-75; M. L. Cain, W. D. Bowman, S. D. Hacker, *Ecology*, seconda edizione, Sinauer, Sunderland 2011, pp. 422-423 e 466.
