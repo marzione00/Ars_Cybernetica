@@ -1,4 +1,4 @@
-"""The English pages: the same book and the same workshop, with no Italian left on the screen."""
+"""The English pages: the same book and the same forge, with no Italian left on the screen."""
 
 import re
 
@@ -119,7 +119,7 @@ def main():
             page.locator('textarea').fill(wrong)
             page.click('#run')
             read(page, wrong)
-        report('officina: esempi, esercizi, guida ed errori in inglese')
+        report('fucina: esempi, esercizi, guida ed errori in inglese')
         assert not page.wrong, page.wrong
     print('SUPERATA: english')
 

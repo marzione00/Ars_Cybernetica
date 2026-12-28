@@ -1,4 +1,4 @@
-/* The first page: the island, the parts of the book with their chapters, the workshop and the laboratories. */
+/* The first page: the island, the four parts with their chapters, the forge and the laboratories. */
 .motto {
   margin-top: 10px;
   padding-left: 17px;
@@ -39,7 +39,7 @@
   max-width: 80ch;
   color: var(--soft);
 }
-/* A row for each chapter, with its cover, and a door for the workshop and for each laboratory. */
+/* A row for each chapter, with its cover, and a door for the forge and for each laboratory. */
 .choices {
   display: grid;
   gap: 12px;

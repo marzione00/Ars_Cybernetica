@@ -120,7 +120,7 @@ $$p_k \propto \binom{16}{k} \left( \sqrt{2} \right)^k$$
 
 ## Le difese e gli intrusi {#difese}
 
-Con le tre condizioni si può rileggere la storia che occupa la seconda parte del libro, quella delle schede e dell’ufficio di sanità. La tavola che segue la mette accanto ai regolatori delle altre parti.
+Con le tre condizioni si può rileggere la storia che occupa la seconda parte, quella delle schede e dell’ufficio di sanità. La tavola che segue la mette accanto ai regolatori delle altre parti.
 
 ```figura nome=griglia
 Dieci regolatori e le tre condizioni. Una casella gialla indica che la condizione è soddisfatta perché qualcuno se ne incarica.
@@ -151,7 +151,7 @@ La parola è la stessa con cui Lovelock descriveva la salute della Terra. Nel pr
 | Che cosa segue a un fallimento | Una riparazione | Una morte, e altri continuano | Un altro assetto, con altri abitanti |
 | Come migliora | Quando qualcuno corregge il disegno | Di generazione in generazione | Non migliora, e può durare |
 
-L’ultima colonna riassume la terza parte del libro. La biosfera contiene regolatori prodotti dalla selezione, come i microbi che riportano l’azoto del mare in rapporto con il fosforo, e ciascuno di loro agisce per sé. Contiene regolatori che nessuno ha selezionato, come le rocce. Può essere stata favorita dalla durata, perché gli assetti instabili sono scomparsi e un osservatore non avrebbe potuto assistervi. Come insieme non possiede discendenti, e nessuna delle sue proprietà può essere stata affinata per il bene dell’insieme.
+L’ultima colonna riassume la terza parte. La biosfera contiene regolatori prodotti dalla selezione, come i microbi che riportano l’azoto del mare in rapporto con il fosforo, e ciascuno di loro agisce per sé. Contiene regolatori che nessuno ha selezionato, come le rocce. Può essere stata favorita dalla durata, perché gli assetti instabili sono scomparsi e un osservatore non avrebbe potuto assistervi. Come insieme non possiede discendenti, e nessuna delle sue proprietà può essere stata affinata per il bene dell’insieme.
 
 Si può quindi rispondere, per la Terra, alla domanda che la riga in bianco poneva a Ilex. La Terra è governata in molti luoghi e in molti modi, e non è governata come una cosa sola. L’affermazione è più debole di quella di Lovelock e più forte di quella secondo cui la vita sarebbe un passeggero. Ha inoltre il vantaggio di potere essere smentita. La smentirebbe la scoperta di un anello che attraversi molte specie, che costi a ciascuna di esse, che giovi soltanto all’insieme, e che si sia mantenuto senza che vi sia stato un modo di escludere chi non contribuisce.
 
@@ -254,7 +254,7 @@ La mappa di Themis è completa. Quindici anelli, incontrati uno per capitolo, te
 Il quindicesimo anello dell’isola, l’isola intera, e ciò che vi corrisponde sulla Terra.
 ```
 
-Lovelock vide nella Terra una mappa simile, e la chiamò con un nome solo. Fu un’intuizione feconda, dalla quale è nato un modo di studiare insieme l’aria, le rocce e i viventi che oggi nessuno contesta. Il nome suggeriva anche un’unità che gli anelli non mostrano. Margulis preferiva parlare di molti ecosistemi che ne formano uno grandissimo, e i conti di questo libro le danno ragione.
+Lovelock vide nella Terra una mappa simile, e la chiamò con un nome solo. Fu un’intuizione feconda, dalla quale è nato un modo di studiare insieme l’aria, le rocce e i viventi che oggi nessuno contesta. Il nome suggeriva anche un’unità che gli anelli non mostrano. Margulis preferiva parlare di molti ecosistemi che ne formano uno grandissimo, e i conti di queste pagine le danno ragione.
 
 Nel 2018 Tim Lenton e il filosofo Bruno Latour hanno aggiunto un’ultima osservazione. Fino a ieri gli anelli si chiudevano senza che nessuno lo sapesse. Ora una specie li conosce, ne modifica alcuni e potrebbe costruirne di nuovi. Hanno chiamato Gaia 2.0 una Terra nella quale una parte della regolazione fosse consapevole. Sarebbe la prima volta che la riga del governatore viene riempita, e il capitolo suggerisce di riflettere, prima di prendere la penna, su quanto sia stretto l’ingresso del porto.
 

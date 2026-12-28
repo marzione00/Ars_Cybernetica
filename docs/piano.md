@@ -1,6 +1,6 @@
-# Piano del libro
+# Piano dell’opera
 
-Il filo del libro è l’origine della regolazione. Un sistema può mantenere uno stato perché qualcuno lo ha progettato a tale scopo, perché è stato selezionato fra molti che non lo facevano, oppure perché la sua composizione rende stabile quello stato senza che nulla lo abbia scelto. Le tre origini lasciano tracce diverse. Le prime due parti insegnano a riconoscerle in casi in cui la risposta è nota, la terza le cerca nella biosfera, la quarta le confronta.
+Il filo dei quindici capitoli è l’origine della regolazione. Un sistema può mantenere uno stato perché qualcuno lo ha progettato a tale scopo, perché è stato selezionato fra molti che non lo facevano, oppure perché la sua composizione rende stabile quello stato senza che nulla lo abbia scelto. Le tre origini lasciano tracce diverse. Le prime due parti insegnano a riconoscerle in casi in cui la risposta è nota, la terza le cerca nella biosfera, la quarta le confronta.
 
 Edelman riassume in tre condizioni i sistemi selettivi: una sorgente di varietà, l’incontro con un ambiente indipendente, la moltiplicazione differenziale di ciò che riesce. Tyrrell osserva che alla biosfera manca una popolazione di pianeti fra i quali scegliere. Il confronto fra le due pagine regge l’ultimo capitolo.
 
@@ -30,8 +30,8 @@ Ogni capitolo comincia dalla domanda con cui si chiude il precedente, e prima de
 
 ## A che punto è
 
-I quindici capitoli sono completi nelle due lingue. Ciascuno comprende una decina di figure, quattro esercizi e le prove sui numeri citati. Quattro laboratori permettono di giocare con i modelli: *Ludus Vitae* e *Le lampade di Kauffman* per la prima parte, *Costruisci un pianeta* per la terza, *Coabitanti* per la quarta.
+La versione 1.0.0 contiene i quindici capitoli nelle due lingue. Ciascuno comprende una decina di figure, quattro esercizi e le prove sui numeri citati. Quattro laboratori permettono di giocare con i modelli: *Ludus Vitae* e *Le lampade di Kauffman* per la prima parte, *Costruisci un pianeta* per la terza, *Coabitanti* per la quarta.
 
-Restano da compiere la lettura integrale da parte dell’autore, i controlli su Safari e sul telefono descritti nel [protocollo](collaudo/protocollo.md), e la decisione sul deposito con DOI. Poi la versione 1.0.0.
+Dopo la 1.0.0 restano tre passi, che nessuna prova automatica sostituisce: le osservazioni che nasceranno dall’uso, i controlli su un telefono e su un Mac descritti nel [protocollo](collaudo/protocollo.md), e la decisione sul deposito con DOI. Le correzioni porteranno il numero a 1.0.1 e seguenti, un capitolo o un laboratorio nuovo a 1.1.0.
 
-Il linguaggio dell’officina descrive omeostati dal capitolo 2, lampade dal 3, il gioco della vita dal 4, reti di macchine dal 6, uffici di rilevatori dal 7, specie in corsa dal 9 e pianeti dall’11.
+Il linguaggio della fucina descrive omeostati dal capitolo 2, lampade dal 3, il gioco della vita dal 4, reti di macchine dal 6, uffici di rilevatori dal 7, specie in corsa dal 9 e pianeti dall’11.

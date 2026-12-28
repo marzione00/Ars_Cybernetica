@@ -210,7 +210,7 @@ L’altezza media delle cime raggiunte da una specie, secondo i legami fra i suo
 
 Se ogni carattere dipende da tutti gli altri la situazione peggiora al crescere del loro numero. L’altezza delle cime raggiunte scende verso un mezzo, e una specie molto complicata finisce per trovarsi, dopo tutta la sua storia, poco sopra una combinazione estratta a sorte. Kauffman parla di una catastrofe della complessità. A essa si aggiunge un secondo limite. Ogni generazione introduce errori di copiatura, e oltre una certa quantità di informazione la selezione non riesce più a eliminarli con la rapidità con cui si producono. Manfred Eigen lo calcolò nel 1971, e il capitolo 10 mostrerà come alcuni messaggi brevi possano aggirarlo aiutandosi in cerchio. In entrambi i casi l’organismo possiede le proprietà tipiche dell’insieme da cui proviene, e la selezione non basta ad allontanarlo da esse.
 
-Da qui la sua conclusione, che è una delle tesi più discusse del libro. Quando un carattere ordinato si trova in quasi tutti gli esseri viventi vi sono due spiegazioni. La selezione può averlo prodotto, oppure può non essere stata capace di evitarlo. Per distinguerle occorre sapere quale ordine si troverebbe comunque, e per saperlo si deve costruire un insieme di sistemi a caso e misurarlo.
+Da qui la sua conclusione, che è fra le sue tesi più discusse. Quando un carattere ordinato si trova in quasi tutti gli esseri viventi vi sono due spiegazioni. La selezione può averlo prodotto, oppure può non essere stata capace di evitarlo. Per distinguerle occorre sapere quale ordine si troverebbe comunque, e per saperlo si deve costruire un insieme di sistemi a caso e misurarlo.
 
 ## Quanto vale un regalo {#limiti}
 

@@ -10,7 +10,7 @@ import { parse } from 'acorn';
 import { full } from 'acorn-walk';
 import { ROOT, SITE, read } from '../support/files.mjs';
 import { written } from '../../tools/version.mjs';
-import { CHAPTERS } from '../../site/assets/book/chapters.mjs';
+import { CHAPTERS } from '../../site/assets/chapters/chapters.mjs';
 
 const chapters = CHAPTERS.map(({ path }) => path + '/index.html');
 const PAIRS = [
@@ -131,14 +131,14 @@ test('ogni classe dei fogli di stile serve a qualcosa', () => {
   const learn = text => (text.match(/[A-Za-z][\w-]*/g) ?? []).forEach(word => words.add(word));
   const sources = [
     ...all.filter(name => /\.m?js$/.test(name) && !name.endsWith('texts-en.mjs')),
-    ...readdirSync(new URL('tools/book/', ROOT)).map(name => 'tools/book/' + name),
+    ...readdirSync(new URL('tools/pages/', ROOT)).map(name => 'tools/pages/' + name),
   ];
   for (const name of sources)
     full(parse(read(name), { ecmaVersion: 'latest', sourceType: 'module' }), node => {
       if (node.type === 'Literal' && typeof node.value === 'string') learn(node.value);
       if (node.type === 'TemplateElement') learn(node.value.raw);
     });
-  const made = one => /^(?:k|basin)-/.test(one); // from the kind of a word, in book/colours.mjs, and from a number
+  const made = one => /^(?:k|basin)-/.test(one); // from the kind of a word, in chapters/colours.mjs, and from a number
   for (const name of all.filter(name => name.endsWith('.css')))
     for (const [, selector] of read(name)
       .replace(/\/\*[\s\S]*?\*\//g, '')
@@ -195,6 +195,13 @@ test('autore e licenza sono gli stessi in ogni pagina e in ogni documento', () =
   for (const [, id] of read('REUSE.toml').matchAll(/SPDX-License-Identifier = "([^"]+)"/g))
     assert.ok(existsSync(new URL('LICENSES/' + id + '.txt', ROOT)), id);
 });
+test('Ars Cybernetica è un percorso, e i programmi si scrivono nella fucina', () => {
+  // «Libro» is said of the works that are cited, «officina» of the factories in the story: docs/stile.md.
+  const old =
+    /quest[oi] libr[oi]|libro online|th(?:is|e) book has|this book|online book|nell’officina|in the workshop/i;
+  for (const page of PAGES) assert.doesNotMatch(read(page), old, page);
+});
+
 test('ogni pagina porta alla stessa pagina nell’altra lingua', () => {
   const at = (address, from) =>
     new URL(address, 'https://lab.example/sito/' + from).pathname.replace(/index\.html$/, '');

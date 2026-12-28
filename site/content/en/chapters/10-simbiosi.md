@@ -16,7 +16,7 @@ The history of the cell with a nucleus as a tree whose branches meet again. Time
 
 The idea had had some precursors. The Russian Konstantin Merezhkovsky had proposed it for the chloroplasts in 1905, the American Ivan Wallin for the mitochondria in the nineteen-twenties. They had been laughed at or forgotten, and Margulis did not know of the first when she wrote. Her merit was to restate the idea in the language of cell biology, so that one could establish whether it was false. If mitochondria are ancient bacteria they must have kept something of that condition, and the article said where to look for it.
 
-For the part of the book that has just ended the consequence is awkward. For five chapters self and nonself have been two separate sets, to be told apart with the greatest care. According to Margulis a part of the self is a stranger that never went away.
+For the part that has just ended the consequence is awkward. For five chapters self and nonself have been two separate sets, to be told apart with the greatest care. According to Margulis a part of the self is a stranger that never went away.
 
 ## What had to be found {#prove}
 

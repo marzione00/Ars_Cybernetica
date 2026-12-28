@@ -1,4 +1,4 @@
-// Which pages may show the workshop inside themselves: only the author's site, at its two addresses.
+// Which pages may show the forge inside themselves: only the author's site, at its two addresses.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { admitted } from '../../site/assets/common/portal.mjs';

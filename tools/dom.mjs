@@ -1,4 +1,4 @@
-// The little of a document that the drawings need, so that the pages of the book are written once, by Node.js, with
+// The little of a document that the drawings need, so that the pages of the chapters are written once, by Node.js, with
 // their figures already in place. There is no parsing here: a node is a name, its attributes and its children.
 const VOID = new Set(['br', 'hr', 'img', 'input', 'link', 'meta', 'col']);
 const escape = text =>

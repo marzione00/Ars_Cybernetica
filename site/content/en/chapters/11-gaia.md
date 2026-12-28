@@ -67,7 +67,7 @@ The five versions distinguished by Kirchner. As one climbs, the hypothesis says 
 
 The order has a consequence that concerns method. The first two versions are confirmed by a great number of observations, and nobody contests them. To maintain that life influences the environment amounts to remarking that the air contains oxygen. The last three affirm something new, and for each of them proofs of its own are needed. A line of reasoning that presents the proofs of the first and concludes in favour of the third has changed its subject along the way. The reader who meets the word Gaia will do well to ask, each time, on which step the person who uses it is standing.
 
-Lovelock corrected himself on two points. In the reprint of 1987 he acknowledged that he had used the word *optimum* too freely, and spoke from then on of a comfortable state. He also rejected the idea that organisms pursue a purpose. Regulation, if it exists, must be automatic, like that of chapter 1. There remains the central version, called homeostatic. It is the one that this book takes seriously, because it uses a term whose meaning the preceding chapters have made precise.
+Lovelock corrected himself on two points. In the reprint of 1987 he acknowledged that he had used the word *optimum* too freely, and spoke from then on of a comfortable state. He also rejected the idea that organisms pursue a purpose. Regulation, if it exists, must be automatic, like that of chapter 1. There remains the central version, called homeostatic. It is the one that these chapters take seriously, because it uses a term whose meaning the preceding ones have made precise.
 
 ## Three clues and what they are worth {#indizi}
 
@@ -228,7 +228,7 @@ The reader will recognise the homeostat. Chapter 2 had listed what is needed by 
 
 The second row distinguishes nothing, although it is the one most often quoted. The first eliminates the hypothesis according to which life would be a passenger. The last favours the third hypothesis, and favours it less after the observer has been taken into account. Tyrrell draws from this a verdict contrary to Gaia in the homeostatic form, and favourable to a coevolution without a guaranteed outcome. Others, among them Lenton, hold that regulation is real in some cycles and that the problem is to explain its origin. The writer Ferris Jabr, who has gathered many examples of the action of life on the planet, prefers to speak of the Earth as a living being, and understands the word in a wider sense than that of the biologists.
 
-This book will not decide the question with a definition. Chapter 3 had shown that stability is a clue to regulation and does not constitute a proof of it. It is now possible to say precisely what is missing. A loop is needed of which the parts, the sign and the speed are known, and one must be able to say what would happen if it were interrupted. A proof of this kind does not depend on who observes, because the working of a loop can be studied even on a planet destined to fail.
+These pages will not decide the question with a definition. Chapter 3 had shown that stability is a clue to regulation and does not constitute a proof of it. It is now possible to say precisely what is missing. A loop is needed of which the parts, the sign and the speed are known, and one must be able to say what would happen if it were interrupted. A proof of this kind does not depend on who observes, because the working of a loop can be studied even on a planet destined to fail.
 
 ## From the island to the Earth {#terra}
 

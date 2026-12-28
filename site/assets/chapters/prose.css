@@ -1,4 +1,4 @@
-/* The prose of the book, the programs and their colours. From Ars Programmandi and Ars Computandi Quantica. */
+/* The prose of the chapters, the programs and their colours. From Ars Programmandi and Ars Computandi Quantica. */
 .prose {
   max-width: 70ch;
   font-size: 1.06rem;
@@ -172,7 +172,7 @@
 .k-error {
   color: var(--red);
 }
-/* Exercises, in the chapters and in the workshop */
+/* Exercises, in the chapters and in the forge */
 .exercise {
   margin-top: 28px;
   padding: 20px 22px;

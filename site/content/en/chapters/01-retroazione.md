@@ -209,7 +209,7 @@ Maxwell obtained the condition for the third degree and declared that he had not
 The two settings as the coordinates of a plane. The straight line is the limit calculated in the box.
 ```
 
-Maxwell listed four ways in which an engine can behave after a disturbance. The departure always grows, always decreases, oscillates with a growing amplitude, oscillates with a decreasing one. Only the second and the fourth suit a governor. The list contains an observation that will be of use throughout the book. A loop with the right sign can be unstable, if the delay is long and the correction is energetic. Knowing the sign of a feedback is not enough to know what it will do.
+Maxwell listed four ways in which an engine can behave after a disturbance. The departure always grows, always decreases, oscillates with a growing amplitude, oscillates with a decreasing one. Only the second and the fourth suit a governor. The list contains an observation that will be of use in all the following chapters. A loop with the right sign can be unstable, if the delay is long and the correction is energetic. Knowing the sign of a feedback is not enough to know what it will do.
 
 ## The valve fully open {#burrasca}
 
@@ -313,7 +313,7 @@ A caution follows for the biosphere. A quantity that returns to its value after 
 
 ## From the island to the Earth {#terra}
 
-In this book every chapter carries to the planet the result that it has just obtained. The reason is a hypothesis of 1972. The chemist James Lovelock maintained that the Earth and its inhabitants form a single system, able to keep conditions suited to life, and gave it the name of Gaia, the Greek goddess of the Earth. The hypothesis has been defended and rejected with equal energy. To judge it one must know what a regulator can do, and this is the purpose of the first ten chapters.
+Every chapter of Ars Cybernetica carries to the planet the result that it has just obtained. The reason is a hypothesis of 1972. The chemist James Lovelock maintained that the Earth and its inhabitants form a single system, able to keep conditions suited to life, and gave it the name of Gaia, the Greek goddess of the Earth. The hypothesis has been defended and rejected with equal energy. To judge it one must know what a regulator can do, and this is the purpose of the first ten chapters.
 
 ```figura nome=isola_1
 The first loop of the island, the engine, and what answers to it on the Earth.

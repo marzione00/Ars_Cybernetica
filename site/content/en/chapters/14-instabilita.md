@@ -190,7 +190,7 @@ The agreement between the climate and the rhythm, according to the intensity of 
 
 The result is surprising because it reverses a habit. Disorder is usually what hides a signal. Here, in the right measure, it is what reveals it. With too little the rhythm leaves no trace, with too much it is lost. The phenomenon has been observed in electrical circuits, in lasers and in the sense organs of some animals, which perceive signals that are too weak thanks to the noise of the water in which they swim.
 
-For the glaciations, out of which it was born, the explanation has not held. The measurements carried out later in the ice of Antarctica show that the cold accumulates slowly and ends suddenly, with a form that stochastic resonance does not reproduce. The idea was right elsewhere. This book has already met the opposite case, a model that reproduced a number for the wrong reason, and it is as well to keep both in mind.
+For the glaciations, out of which it was born, the explanation has not held. The measurements carried out later in the ice of Antarctica show that the cold accumulates slowly and ends suddenly, with a form that stochastic resonance does not reproduce. The idea was right elsewhere. The opposite case has already been met, a model that reproduced a number for the wrong reason, and it is as well to keep both in mind.
 
 ## Before the leap {#segnale}
 
@@ -245,7 +245,7 @@ Three systems of a different nature. In each of them the way out does not coinci
 
 The three columns have in common a mathematical form and little else. The form makes it possible to transfer some predictions, for example that the way back will require more than the way out and that near the threshold the system will slow down. It does not make it possible to transfer the values, nor to conclude that the Earth is ill. An analogy of this kind suggests what to look for, and leaves the whole of the work of finding it to be done.
 
-To the question that runs through this part of the book the chapter adds an element. An Earth that has frozen at least twice was not protected by a regulator worthy of trust. It returned by a way that depends on the volcanoes, which have no relation to life, and which life passed through in some corner that had remained liquid. Whoever maintains that the Earth is homeostatic must give the word a meaning that comprises this as well. Finally one clarification is needed. The thresholds that are discussed today, those of the ice sheets of Greenland and of Antarctica, of the tropical forests and of the currents of the Atlantic, are different from that of Budyko, concern a warming and are much closer. They have the figure in common with it.
+To the question that runs through the third part the chapter adds an element. An Earth that has frozen at least twice was not protected by a regulator worthy of trust. It returned by a way that depends on the volcanoes, which have no relation to life, and which life passed through in some corner that had remained liquid. Whoever maintains that the Earth is homeostatic must give the word a meaning that comprises this as well. Finally one clarification is needed. The thresholds that are discussed today, those of the ice sheets of Greenland and of Antarctica, of the tropical forests and of the currents of the Atlantic, are different from that of Budyko, concern a warming and are much closer. They have the figure in common with it.
 
 ## From the island to the Earth {#terra}
 

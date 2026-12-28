@@ -1,7 +1,7 @@
 // What every page has: the policy, the style sheets, the header, the signature. The two languages stand side by side,
 // as both('testo', 'text'); a page is written in the language that tools/dom.mjs has prepared.
 import { EN, LANG, both } from '../../site/assets/common/i18n.mjs';
-import { CHAPTERS, PARTS, titleOf } from '../../site/assets/book/chapters.mjs';
+import { CHAPTERS, PARTS, titleOf } from '../../site/assets/chapters/chapters.mjs';
 import { importMap } from './modules.mjs';
 
 export const NAME = 'Ars Cybernetica';
@@ -18,8 +18,8 @@ const POLICY =
 export const escape = text =>
   String(text).replace(/[&<>"]/g, one => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[one]);
 
-export const ROMAN = ['I', 'II', 'III', 'IV']; // the parts of the book
-/** What «write» makes of each part of the book with its chapters, one after the other. */
+export const ROMAN = ['I', 'II', 'III', 'IV']; // the four parts
+/** What «write» makes of each part with its chapters, one after the other. */
 export const byPart = write =>
   PARTS.map((part, i) =>
     write(
@@ -143,7 +143,7 @@ export const labLink = (where, query = '') => `${where.home}lab.html${query}`;
 export const creditsLink = where => where.home + both('crediti.html', 'credits.html');
 
 /**
- * A page. part: the part of the book, from 0, for the background; styles and script: paths under assets/, without their
+ * A page. part: the part, from 0, for the background; styles and script: paths under assets/, without their
  * extension; figures: the names of those it shows; bar: what stands at the foot of a narrow screen.
  */
 export function page({
@@ -160,8 +160,8 @@ export function page({
   bar = '',
 }) {
   const assets = where.root + 'assets/';
-  const [workshop, credits] = [
-    [labLink(where), both('Officina', 'Workshop'), 'lab'],
+  const [forge, credits] = [
+    [labLink(where), both('Fucina', 'Forge'), 'lab'],
     [creditsLink(where), both('Crediti', 'Credits'), 'credits'],
   ];
   const link = ([href, text, name]) =>
@@ -203,7 +203,7 @@ ${['common/fonts', 'common/theme', 'common/signature', ...styles].map(one => `  
     </a>
     <nav class="modules" aria-label="${both('Pagine', 'Pages')}">
 ${chapterList(where, current)}
-${link(workshop)}
+${link(forge)}
 ${labList(where, current)}
 ${link(credits)}
     </nav>
@@ -221,7 +221,7 @@ ${main}
     </div>
   </footer>
 ${bar}  <noscript>
-    <p class="notice">${both('Il testo si legge anche senza JavaScript, che serve per le figure animate, i banchi di prova e l’officina.', 'The text can be read without JavaScript, which is needed for the animated figures, the benches and the workshop.')}</p>
+    <p class="notice">${both('Il testo si legge anche senza JavaScript, che serve per le figure animate, i banchi di prova e la fucina.', 'The text can be read without JavaScript, which is needed for the animated figures, the benches and the forge.')}</p>
   </noscript>
 </body>
 </html>

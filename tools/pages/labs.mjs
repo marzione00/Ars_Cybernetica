@@ -6,7 +6,7 @@ import { SILENT, chapterOf, labOf } from './unit.mjs';
 
 /**
  * The page of a laboratory. name: that of LABS; lead: the first paragraph; text: given a function that writes the link to
- * a chapter, the sections that follow the moving part; part: the part of the book it belongs to, from 0.
+ * a chapter, the sections that follow the moving part; part: the part it belongs to, from 0.
  */
 function laboratory({ name, lead, text, description, styles = [], part }) {
   const { files, title } = labOf(name);

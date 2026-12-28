@@ -2,6 +2,16 @@
 
 Ogni voce chiama i capitoli con il numero che avevano allora. La 0.15.0 ne ha aggiunto uno prima delle definizioni di Gaia e la 0.16.0 uno alla fine della prima parte, e i successivi sono avanzati.
 
+## 1.0.0
+
+28 dicembre 2026. Prima versione completa: quindici capitoli in quattro parti, una fucina con il proprio linguaggio e quattro laboratori, in italiano e in inglese.
+
+- Ars Cybernetica si presenta come percorso interattivo, come gli altri moduli della raccolta. «Libro» indica soltanto le opere citate, e i capitoli parlano di sé senza quella parola.
+- L’ambiente nel quale si scrivono i programmi si chiama fucina, in inglese *forge*. Nel *Prometeo incatenato* Efesto batte il metallo sulla cima dell’Etna, sotto la quale giace Tifone, che dà il nome al vulcano di Themis. Gli indirizzi delle pagine non cambiano, e i collegamenti già condivisi restano validi. Le voci seguenti usano il nome nuovo.
+- Le cartelle seguono i nomi: `assets/chapters`, `tools/pages`, `docs/fucina`. Una prova controlla che le vecchie parole non tornino.
+- WebKit, il motore di Safari, si aggiunge a Chromium e Firefox: `tests/browser/engines.py` apre ogni pagina, percorre ogni figura e ogni banco, usa la fucina e i quattro laboratori, e riapre il sito senza rete.
+- La citazione proposta nei crediti comprende il numero di versione.
+
 ## 0.18.2
 
 27 dicembre 2026. Rilettura del codice e di tutti i testi, nelle due lingue, alla ricerca di incoerenze e stratificazioni.
@@ -14,7 +24,7 @@ Ogni voce chiama i capitoli con il numero che avevano allora. La 0.15.0 ne ha ag
 - Ludus Vitae: le dodici sfide si concludono davvero con la porta logica, e le figure degli esagoni si misurano in generazioni, come quelle dei quadrati.
 - Crediti: l’elenco di ciò che resta nel browser comprende le figure, le sfide e la partita in corso.
 - Codice: le due unità a tutto schermo condividono `play/scene.mjs` e i propri stili; ciò che sta sull’isola di «Coabitanti» è separato dal suo disegno; la tavola delle specie viene dalle regole del gioco. `tools/periods.c` è riscritto in forma leggibile, e `tools/periods.mjs` ne porta i risultati nel museo.
-- Prove e documenti: `browser/play` è distribuita fra `book` e `labs`; le istruzioni di [Sviluppo](sviluppo.md) sono state seguite su una copia pulita aggiungendo una funzione, una figura e un laboratorio, e completate dove non bastavano; la tabella delle fonti dice quali capitoli usano davvero ciascun libro.
+- Prove e documenti: `browser/play` è distribuita fra `reading` e `labs`; le istruzioni di [Sviluppo](sviluppo.md) sono state seguite su una copia pulita aggiungendo una funzione, una figura e un laboratorio, e completate dove non bastavano; la tabella delle fonti dice quali capitoli usano davvero ciascun libro.
 
 ## 0.18.1
 
@@ -29,7 +39,7 @@ Ogni voce chiama i capitoli con il numero che avevano allora. La 0.15.0 ne ha ag
 - Una partita guidata spiega le sei azioni in tre turni. Si gioca da una a quattro persone allo stesso schermo, la mossa si annulla, e la partita si riprende alla visita seguente.
 - L’equilibrio fra le specie è stato cercato con partite simulate, e una prova lo controlla.
 - Capitolo 15: la sezione sul gioco riporta i risultati di tremila partite con le regole nuove. Chi si modera ne trae un vantaggio, e gli altri il doppio.
-- Le pagine a tutto schermo hanno una parte comune, `play/drawer` e `tools/book/unit.mjs`, e la scheda grafica si ferma quando l’isola esce dallo schermo.
+- Le pagine a tutto schermo hanno una parte comune, `play/drawer` e `tools/pages/unit.mjs`, e la scheda grafica si ferma quando l’isola esce dallo schermo.
 
 ## 0.17.0
 
@@ -43,11 +53,11 @@ Ogni voce chiama i capitoli con il numero che avevano allora. La 0.15.0 ne ha ag
 
 ## 0.16.1
 
-27 dicembre 2026. Revisione del libro, del codice e dei documenti, alla ricerca di incoerenze e di residui delle versioni precedenti.
+27 dicembre 2026. Revisione dei testi, del codice e dei documenti, alla ricerca di incoerenze e di residui delle versioni precedenti.
 
 - Vicenda: i tubi delle prime due serre sono stati rifatti la notte prima dello sbarco di Ilex, e il secondo capitolo comincia cinque giorni dopo; le pietre di Bryum scendono dal Tifone, dove una frase le chiamava ancora zavorra; le date del gelo tornano; fra i registri dell’ultimo capitolo compare quello dei sassi.
 - Contenuto: il carbonio che passa ogni anno per i viventi è circa mille volte quello dei vulcani in entrambi i capitoli che ne parlano; il capitolo 1 annuncia i dieci capitoli che precedono le definizioni di Gaia; il capitolo 15 risponde alla domanda della riga in bianco e presenta per ciò che è la griglia dei dieci regolatori.
-- Fonti: corretti i numeri dei capitoli in due opere e nelle sezioni «Dall’isola alla Terra»; le mappe di Edelman, Kauffman, Nicolis e Prigogine dicono dove il libro usa ciascun modello, al posto delle figure che si progettava di disegnare.
+- Fonti: corretti i numeri dei capitoli in due opere e nelle sezioni «Dall’isola alla Terra»; le mappe di Edelman, Kauffman, Nicolis e Prigogine dicono dove i capitoli usano ciascun modello, al posto delle figure che si progettava di disegnare.
 - Codice: i quattro laboratori hanno una parte comune in `play/`; gli esagoni si disegnano con una sola geometria; gli stili di ogni pagina sono separati da quelli della pagina di ingresso; lo sfondo è diviso in alveare e micelio. Tolti i capitoli in preparazione, le regole degli esercizi mai usate, le classi senza impiego e i nomi della vecchia ambientazione.
 - Prove: le funzioni ripetute sono raccolte in `tests/support/`, e il controllo sulle classi degli stili è più severo.
 
@@ -55,15 +65,15 @@ Ogni voce chiama i capitoli con il numero che avevano allora. La 0.15.0 ne ha ag
 
 27 dicembre 2026. Il gioco della vita e le lampade di Kauffman.
 
-- Capitolo 4, «Il gioco della vita»: il gioco di Conway e la regola di Bays sulle colonne di basalto di Themis, le forme che camminano, la quota che ritorna dopo ogni colpo, il cannone di Gosper, la macchina di von Neumann che costruisce sé stessa. Undici figure e la copertina, tre banchi di prova, quattro esercizi. I capitoli successivi avanzano di un numero, e il libro ne ha quindici.
-- Nell’officina le funzioni `life`, `hexlife`, `alive`, `quiet` e `same`, con la vista «Reticolo».
+- Capitolo 4, «Il gioco della vita»: il gioco di Conway e la regola di Bays sulle colonne di basalto di Themis, le forme che camminano, la quota che ritorna dopo ogni colpo, il cannone di Gosper, la macchina di von Neumann che costruisce sé stessa. Undici figure e la copertina, tre banchi di prova, quattro esercizi. I capitoli successivi avanzano di un numero, e il totale sale a quindici.
+- Nella fucina le funzioni `life`, `hexlife`, `alive`, `quiet` e `same`, con la vista «Reticolo».
 - Laboratorio «Il gioco della vita»: un selciato isometrico di esagoni o di quadrati da disegnare con il mouse, con il dito o con la tastiera; la regola che si cambia, le figure da posare, il censimento di chi rimane.
 - Laboratorio «Le lampade di Kauffman»: una rete da accendere lampada per lampada, le regole da riscrivere, il registro, le figure, la mappa di tutti gli stati con i suoi bacini, la soglia misurata su molte reti.
 - I quattro laboratori sono riuniti in un menu dell’intestazione, e i capitoli vi rimandano nel punto in cui servono.
 
 ## 0.15.0
 
-27 dicembre 2026. Il libro cambia ambientazione, acquista un capitolo e si avvicina alla teoria di Gaia.
+27 dicembre 2026. Ars Cybernetica cambia ambientazione, acquista un capitolo e si avvicina alla teoria di Gaia.
 
 - La vicenda si svolge su Themis, un’isola vulcanica senza governatore, che prende il posto della nave. I personaggi hanno un nome, preso dalle piante. Nomi, luoghi e calendario sono fissati in [La vicenda](vicenda.md).
 - Capitolo 9, «La vita in comune»: Lynn Margulis e la simbiosi, le amebe di Jeon, la soglia fra inquilini miti e aggressivi, gli ipercicli di Eigen e Schuster con i loro parassiti, le onde a spirale di Boerlijst e Hogeweg, il carteggio con Lovelock. I capitoli successivi avanzano di un numero.
@@ -75,7 +85,7 @@ Ogni voce chiama i capitoli con il numero che avevano allora. La 0.15.0 ne ha ag
 
 ## 0.14.0
 
-27 dicembre 2026. Rilettura integrale del libro nelle due lingue, in vista della versione 1.0.0.
+27 dicembre 2026. Rilettura integrale dei capitoli nelle due lingue, in vista della versione 1.0.0.
 
 - Corretti alcuni rinvii fra capitoli e alcune incoerenze della vicenda: gli stati della nave nel capitolo 7 ricordati come malattia di un organismo, i registri del capitolo 13, la durata del viaggio, il cielo sereno durante la tempesta.
 - Corretto il quadro della risposta immunitaria nel capitolo 12, che riguarda un tumore.
@@ -86,7 +96,7 @@ Ogni voce chiama i capitoli con il numero che avevano allora. La 0.15.0 ne ha ag
 
 ## 0.13.0
 
-26 dicembre 2026. Capitolo 13, «Regolatori a confronto», in italiano e in inglese. Con esso il libro è completo.
+26 dicembre 2026. Capitolo 13, «Regolatori a confronto», in italiano e in inglese. Con esso il percorso è completo.
 
 - Sei figure e la copertina, quattro banchi di prova, quattro esercizi.
 - Un confronto calcolato fra le tre origini della regolazione: i tentativi necessari per ottenere un apparato stabile a caso, per copie successive e con pochi collegamenti.
@@ -101,21 +111,21 @@ Ogni voce chiama i capitoli con il numero che avevano allora. La 0.15.0 ne ha ag
 26 dicembre 2026. Capitolo 12, «Le soglie del clima», in italiano e in inglese. Con esso la terza parte è completa.
 
 - Nove figure e la copertina, cinque banchi di prova, quattro esercizi.
-- Il bilancio del calore con il ghiaccio, il suo incontro con il termostato delle rocce e la risonanza stocastica, scritti nel linguaggio dell’officina senza aggiunte.
+- Il bilancio del calore con il ghiaccio, il suo incontro con il termostato delle rocce e la risonanza stocastica, scritti nel linguaggio della fucina senza aggiunte.
 
 ## 0.11.0
 
 26 dicembre 2026. Capitolo 11, «I cicli della Terra», in italiano e in inglese.
 
 - Nove figure e la copertina, quattro banchi di prova, quattro esercizi.
-- Il termostato delle rocce, l’anello delle nuvole e il ciclo dell’azoto marino, scritti nel linguaggio dell’officina senza aggiunte.
+- Il termostato delle rocce, l’anello delle nuvole e il ciclo dell’azoto marino, scritti nel linguaggio della fucina senza aggiunte.
 
 ## 0.10.0
 
 26 dicembre 2026. Capitolo 10, «Il mondo delle margherite», in italiano e in inglese.
 
 - Sette figure e la copertina, quattro banchi di prova, quattro esercizi.
-- Il modello di Watson e Lovelock è scritto per intero nel linguaggio dell’officina, che non ha richiesto alcuna aggiunta.
+- Il modello di Watson e Lovelock è scritto per intero nel linguaggio della fucina, che non ha richiesto alcuna aggiunta.
 - Una prova delle figure controlla che nel primo momento ogni parola sia leggibile oppure nascosta.
 
 ## 0.9.0
@@ -123,14 +133,14 @@ Ogni voce chiama i capitoli con il numero che avevano allora. La 0.15.0 ne ha ag
 26 dicembre 2026. Capitolo 9, «Le definizioni di Gaia», in italiano e in inglese. Con esso comincia la terza parte.
 
 - Otto figure e la copertina, quattro banchi di prova, quattro esercizi.
-- Pianeti con retroazioni estratte a sorte nel linguaggio dell’officina (`worlds`, `lived`, `again`), con la vista «Pianeti». È una riduzione del modello di Tyrrell del 2020, e segue due volte la storia di ciascun pianeta per distinguere il meccanismo dalla fortuna.
+- Pianeti con retroazioni estratte a sorte nel linguaggio della fucina (`worlds`, `lived`, `again`), con la vista «Pianeti». È una riduzione del modello di Tyrrell del 2020, e segue due volte la storia di ciascun pianeta per distinguere il meccanismo dalla fortuna.
 
 ## 0.8.0
 
 26 dicembre 2026. Capitolo 3, «L’ordine senza selezione», in italiano e in inglese. Con esso la prima parte è completa.
 
 - Nove figure e la copertina, quattro banchi di prova, quattro esercizi.
-- Le reti booleane casuali di Kauffman nel linguaggio dell’officina (`lamps`, `still`, `cycle`, `touched`), con la vista «Lampade»: una riga per ogni rintocco, e l’effetto di una sola inversione.
+- Le reti booleane casuali di Kauffman nel linguaggio della fucina (`lamps`, `still`, `cycle`, `touched`), con la vista «Lampade»: una riga per ogni rintocco, e l’effetto di una sola inversione.
 - La prova dei banchi nel browser sposta i cursori di più tacche, perché i risultati che contano eventi possono non cambiare alla prima.
 
 ## 0.7.0
@@ -138,19 +148,19 @@ Ogni voce chiama i capitoli con il numero che avevano allora. La 0.15.0 ne ha ag
 26 dicembre 2026. Capitolo 2, «Cercare senza conoscere», in italiano e in inglese.
 
 - Nove figure e la copertina, quattro banchi di prova, quattro esercizi.
-- L’omeostato di Ashby nel linguaggio dell’officina (`homeostat`, `jumps`, `calm`), con la vista «Unità»: scostamenti, limiti e cambiamenti dei collegamenti, ora per ora.
+- L’omeostato di Ashby nel linguaggio della fucina (`homeostat`, `jumps`, `calm`), con la vista «Unità»: scostamenti, limiti e cambiamenti dei collegamenti, ora per ora.
 - Le viste con molte grandezze affiancate condividono un solo modulo, `machine/columns.mjs`.
 
 ## 0.6.0
 
 26 dicembre 2026. Capitolo 1, «Correggere dopo l’errore», in italiano e in inglese.
 
-- Nove figure e la copertina, cinque banchi di prova, quattro esercizi. Il linguaggio dell’officina è rimasto quello della versione precedente.
-- `figures/engine/solve.mjs` integra le equazioni delle figure con il metodo dell’officina, e servirà ai capitoli sul clima.
+- Nove figure e la copertina, cinque banchi di prova, quattro esercizi. Il linguaggio della fucina è rimasto quello della versione precedente.
+- `figures/engine/solve.mjs` integra le equazioni delle figure con il metodo della fucina, e servirà ai capitoli sul clima.
 
 ## 0.5.1
 
-26 dicembre 2026. L’officina si apre anche nella finestra del sito dell’autore, Topological Manifolds.
+26 dicembre 2026. La fucina si apre anche nella finestra del sito dell’autore, Topological Manifolds.
 
 - Dentro ogni altra pagina continua a non avviarsi: `site/assets/common/portal.mjs` interroga i due soli indirizzi di quel sito e controlla l’origine della risposta.
 
@@ -159,7 +169,7 @@ Ogni voce chiama i capitoli con il numero che avevano allora. La 0.15.0 ne ha ag
 26 dicembre 2026. Capitolo 8, «Correre per restare fermi», in italiano e in inglese. Con esso la parte sull’immunità è completa.
 
 - Undici figure e la copertina, cinque banchi di prova, quattro esercizi.
-- Specie che si adattano l’una all’altra nel linguaggio dell’officina (`species`, `race`, `fitness`, `settled`), con la vista «Corsa»: è il modello a paesaggi accoppiati di Kauffman.
+- Specie che si adattano l’una all’altra nel linguaggio della fucina (`species`, `race`, `fitness`, `settled`), con la vista «Corsa»: è il modello a paesaggi accoppiati di Kauffman.
 - Versioni successive di una scheda (`versions`), con il limite imposto dalla finestra che ha meno posizioni libere.
 - Calcolo dell’adattamento medio di specie in corsa, confrontato con le simulazioni e con i valori della figura 6.4 di Kauffman in una prova automatica.
 
@@ -167,7 +177,7 @@ Ogni voce chiama i capitoli con il numero che avevano allora. La 0.15.0 ne ha ag
 
 26 dicembre 2026. Capitolo 7, «La difesa che ferisce», in italiano e in inglese.
 
-- Dieci figure, cinque banchi di prova, quattro esercizi. Il linguaggio dell’officina è rimasto quello della versione precedente.
+- Dieci figure, cinque banchi di prova, quattro esercizi. Il linguaggio della fucina è rimasto quello della versione precedente.
 - Un solo modulo, `figures/excess/model.mjs`, contiene i due modelli del capitolo, confrontati con i banchi in una prova automatica.
 
 ## 0.3.0
@@ -175,7 +185,7 @@ Ogni voce chiama i capitoli con il numero che avevano allora. La 0.15.0 ne ha ag
 26 dicembre 2026. Capitolo 6, «Un’immunità costruita», in italiano e in inglese.
 
 - Dieci figure, quattro banchi di prova, quattro esercizi.
-- Uffici di rilevatori nel linguaggio dell’officina, con la vista «Ufficio»: prova, servizio, allarmi, memoria e sostituzione, giorno per giorno.
+- Uffici di rilevatori nel linguaggio della fucina, con la vista «Ufficio»: prova, servizio, allarmi, memoria e sostituzione, giorno per giorno.
 - Teoria dell’ufficio in regime, confrontata con le simulazioni in una prova automatica.
 
 ## 0.2.0
@@ -183,7 +193,7 @@ Ogni voce chiama i capitoli con il numero che avevano allora. La 0.15.0 ne ha ag
 26 dicembre 2026. Capitolo 5, «La soglia del contagio», in italiano e in inglese.
 
 - Dieci figure, cinque banchi di prova, quattro esercizi.
-- Reti di macchine nel linguaggio dell’officina, con la vista «Rete» e il corso di un contagio giorno per giorno.
+- Reti di macchine nel linguaggio della fucina, con la vista «Rete» e il corso di un contagio giorno per giorno.
 - Corretta la vista delle fasi, che poteva contenere frecce di lunghezza infinita.
 
 ## 0.1.0
@@ -191,8 +201,8 @@ Ogni voce chiama i capitoli con il numero che avevano allora. La 0.15.0 ne ha ag
 26 dicembre 2026. Prima versione, con il capitolo 4 come campione.
 
 - Capitolo «Proprio ed estraneo» in italiano e in inglese: dieci figure, quattro banchi di prova, quattro esercizi.
-- Linguaggio dell’officina per insiemi di stringhe ed equazioni differenziali, con viste per stringhe, andamenti, fasi, anelli causali e curve.
+- Linguaggio della fucina per insiemi di stringhe ed equazioni differenziali, con viste per stringhe, andamenti, fasi, anelli causali e curve.
 - Pagine statiche scritte dai manoscritti, con tre livelli di lettura e versione per la stampa.
-- Menu dei capitoli in ogni pagina; nell’officina si passa da un capitolo all’altro conservando il programma dell’editor.
-- Impronta di ogni modulo nella pagina, costo dichiarato per ogni operazione dell’officina, programmi ricevuti con un collegamento eseguiti soltanto su richiesta.
+- Menu dei capitoli in ogni pagina; nella fucina si passa da un capitolo all’altro conservando il programma dell’editor.
+- Impronta di ogni modulo nella pagina, costo dichiarato per ogni operazione della fucina, programmi ricevuti con un collegamento eseguiti soltanto su richiesta.
 - Struttura e motore delle figure da Ars Computandi Quantica 1.5.0, impostazione dei capitoli da Ars Inferendi.

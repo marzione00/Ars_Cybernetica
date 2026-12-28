@@ -1,7 +1,7 @@
-// The mycelium that grows on the honeycomb of the background: a few threads in the first part of the book, many in the
+// The mycelium that grows on the honeycomb of the background: a few threads in the first part, many in the
 // third and in the fourth. A thread is a list of points, with the moment at which it leaves the first.
 
-const SPORES = [3, 5, 8, 8]; // the places from which it grows, for each part of the book
+const SPORES = [3, 5, 8, 8]; // the places from which it grows, for each part
 const LENGTHS = [9, 15, 24, 24]; // hexagons that a thread crosses
 const GROWTH = 1.6; // hexagons a second
 const THREADS = 3; // from each spore
@@ -24,7 +24,7 @@ function trace(pen, points, reached) {
   pen.lineTo(...points[n]);
 }
 export class Mycelium {
-  /** part: the part of the book, from 1; step: the distance between two neighbouring hexagons. */
+  /** part: the part of the chapters, from 1; step: the distance between two neighbouring hexagons. */
   constructor(part, step) {
     this.part = part;
     this.step = step;

@@ -1,5 +1,5 @@
 // A program at work: its sliders, its instructions one after the other, the drawing of the step, the values that it
-// shows. The pages of the book have one for each experiment; the workshop has one beside the editor.
+// shows. The chapters have one for each experiment; the forge has one beside the editor.
 import { button, el, still, tabs } from '../common/dom.mjs';
 import { it } from '../common/i18n.mjs';
 import { compile } from '../system/compile.mjs';

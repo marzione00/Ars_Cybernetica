@@ -1,5 +1,5 @@
 // How often some units connected at random are stable: each one goes back to rest by itself, and is pushed by the
-// others through connections drawn between −strength and strength, as in the homeostat of the workshop.
+// others through connections drawn between −strength and strength, as in the homeostat of the forge.
 import { generator } from '../../system/random.mjs';
 
 const times = (a, b) => a.map(row => b[0].map((_, j) => row.reduce((sum, v, k) => sum + v * b[k][j], 0)));

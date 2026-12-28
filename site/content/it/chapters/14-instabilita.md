@@ -190,7 +190,7 @@ L’accordo fra il clima e il ritmo, secondo l’intensità di un disordine del 
 
 Il risultato è sorprendente perché inverte un’abitudine. Il disordine è di solito ciò che nasconde un segnale. Qui, nella giusta misura, è ciò che lo rivela. Con troppo poco il ritmo non lascia traccia, con troppo si perde. Il fenomeno è stato osservato in circuiti elettrici, in laser e negli organi di senso di alcuni animali, che percepiscono segnali troppo deboli grazie al rumore dell’acqua in cui nuotano.
 
-Per le glaciazioni, dalle quali era nato, la spiegazione non ha retto. Le misure compiute più tardi nei ghiacci dell’Antartide mostrano che il freddo si accumula lentamente e finisce all’improvviso, con una forma che la risonanza stocastica non riproduce. L’idea era giusta altrove. Questo libro ha già incontrato il caso opposto, un modello che riproduceva un numero per la ragione sbagliata, e conviene tenerli entrambi presenti.
+Per le glaciazioni, dalle quali era nato, la spiegazione non ha retto. Le misure compiute più tardi nei ghiacci dell’Antartide mostrano che il freddo si accumula lentamente e finisce all’improvviso, con una forma che la risonanza stocastica non riproduce. L’idea era giusta altrove. Si è già incontrato il caso opposto, un modello che riproduceva un numero per la ragione sbagliata, e conviene tenerli entrambi presenti.
 
 ## Prima del salto {#segnale}
 
@@ -245,7 +245,7 @@ Tre sistemi di natura diversa. In ciascuno la via dell’andata non coincide con
 
 Le tre colonne hanno in comune una forma matematica e poco altro. La forma consente di trasferire alcune previsioni, per esempio che il ritorno richiederà più dell’andata e che vicino alla soglia il sistema rallenterà. Non consente di trasferire i valori, né di concludere che la Terra sia malata. Un’analogia di questo genere suggerisce che cosa cercare, e lascia da fare per intero il lavoro di trovarlo.
 
-Per la domanda che percorre questa parte del libro il capitolo aggiunge un elemento. Una Terra che si è ghiacciata almeno due volte non è stata protetta da un regolatore degno di fiducia. È ritornata per una via che dipende dai vulcani, i quali non hanno alcun rapporto con la vita, e che la vita ha attraversato in qualche angolo rimasto liquido. Chi sostiene che la Terra sia omeostatica deve dare alla parola un significato che comprenda anche questo. Occorre infine una precisazione. Le soglie di cui si discute oggi, quelle delle calotte della Groenlandia e dell’Antartide, delle foreste tropicali e delle correnti dell’Atlantico, sono diverse da quella di Budyko, riguardano un riscaldamento e sono molto più vicine. Hanno in comune con essa la figura.
+Alla domanda che percorre la terza parte il capitolo aggiunge un elemento. Una Terra che si è ghiacciata almeno due volte non è stata protetta da un regolatore degno di fiducia. È ritornata per una via che dipende dai vulcani, i quali non hanno alcun rapporto con la vita, e che la vita ha attraversato in qualche angolo rimasto liquido. Chi sostiene che la Terra sia omeostatica deve dare alla parola un significato che comprenda anche questo. Occorre infine una precisazione. Le soglie di cui si discute oggi, quelle delle calotte della Groenlandia e dell’Antartide, delle foreste tropicali e delle correnti dell’Atlantico, sono diverse da quella di Budyko, riguardano un riscaldamento e sono molto più vicine. Hanno in comune con essa la figura.
 
 ## Dall’isola alla Terra {#terra}
 

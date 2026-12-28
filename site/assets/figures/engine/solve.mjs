@@ -1,4 +1,4 @@
-// The course of a system of equations, for the figures: the method of the workshop (fourth order, fixed step) without
+// The course of a system of equations, for the figures: the method of the forge (fourth order, fixed step) without
 // the language. rate(x, t) gives the speeds; the answer is a list of { t, x }.
 export function solve(rate, start, { time, steps = 400, fine = 5 }) {
   const h = time / (steps * fine);

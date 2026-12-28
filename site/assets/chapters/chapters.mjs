@@ -1,4 +1,4 @@
-// The fifteen chapters, in the order of the book, and the four parts that hold them. The text of a chapter is in
+// The fifteen chapters, in the order in which they are read, and the four parts that hold them. The text of a chapter is in
 // content/<language>/chapters/<number>-<path>.md.
 import { it } from '../common/i18n.mjs';
 

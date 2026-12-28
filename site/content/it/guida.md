@@ -1,6 +1,8 @@
-## L’officina
+## La fucina
 
-A sinistra si trovano gli esempi, gli esercizi e questa guida, al centro il programma, a destra il sistema che esso descrive. Il pulsante **Esegui** porta il programma alla fine e ne mostra i valori. **Al rallentatore** e **Passo** lo seguono un’istruzione alla volta, e una frase dice ogni volta che cosa è stato calcolato.
+Il vulcano di Themis porta il nome di Tifone, il figlio di Gaia che Zeus schiacciò sotto l’Etna. Nel *Prometeo incatenato* Efesto siede sulla cima dello stesso monte e vi batte il metallo incandescente. Da quella fucina prende il nome questa pagina, nella quale si costruiscono e si modificano i sistemi dei capitoli.
+
+La pagina ha tre parti: gli esempi con gli esercizi e questa guida, il programma, il sistema che esso descrive. Su uno schermo stretto se ne vede una alla volta. Il pulsante **Esegui** porta il programma alla fine e ne mostra i valori. **Al rallentatore** e **Passo** lo seguono un’istruzione alla volta, e una frase dice ogni volta che cosa è stato calcolato.
 
 - **Stringhe**: gli insiemi di stringhe, una riga per ciascuna. Dopo un confronto sono segnate quelle riconosciute e i bit che hanno deciso il riconoscimento.
 - **Rete**: le macchine con i loro collegamenti e il corso di una scheda che passa dall’una all’altra. Il cursore del giorno lo ripercorre.
@@ -35,4 +37,4 @@ Ogni istruzione termina con un punto e virgola. I due segni `//` introducono un 
 
 Le operazioni sono `+ - * / ^` e i confronti `< <= > >= == !=`, che valgono 1 quando sono veri e 0 quando sono falsi. Il tempo si scrive `t`. Le equazioni vengono integrate con il metodo di Runge e Kutta del quarto ordine, a passo costante.
 
-Le stringhe sono sequenze astratte di bit, lunghe da 2 a 32. L’officina non legge file e non esegue il contenuto delle stringhe.
+Le stringhe sono sequenze astratte di bit, lunghe da 2 a 32. La fucina non legge file e non esegue il contenuto delle stringhe.

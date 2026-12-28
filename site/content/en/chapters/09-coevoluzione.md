@@ -234,7 +234,7 @@ where $\varphi$ and $\Phi$ are the normal density and distribution function. If 
 
 $$(S - 1) \, C \, x = g(x)$$
 
-With $K = 10$ and $C = 2$ the solution gives $F = 0.620$ for four species, 0.562 for eight and 0.532 for sixteen. The simulations give 0.62, 0.56 and 0.53. The calculation belongs to this book, and does not come from the text of Kauffman, who reports simulations alone. It supposes that the contributions of a running species are distributed almost uniformly and that the race does not stop. For $C$ small in comparison with $K$ the second hypothesis is false, and the formula ceases to hold.
+With $K = 10$ and $C = 2$ the solution gives $F = 0.620$ for four species, 0.562 for eight and 0.532 for sixteen. The simulations give 0.62, 0.56 and 0.53. The calculation was made for these pages, and does not come from the text of Kauffman, who reports simulations alone. It supposes that the contributions of a running species are distributed almost uniformly and that the race does not stop. For $C$ small in comparison with $K$ the second hypothesis is false, and the formula ceases to hold.
 ```
 
 Kauffman’s values, read in two hundred races for each case, exceed ours by about two hundredths. It has not been possible to establish the cause, because the text does not describe every detail of the procedure. The dependence on $K$ and on $C$ is the same.

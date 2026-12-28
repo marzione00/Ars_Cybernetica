@@ -209,7 +209,7 @@ Maxwell ottenne la condizione per il terzo grado e dichiarò di non averla trova
 Le due regolazioni come coordinate di un piano. La retta è il limite calcolato nel riquadro.
 ```
 
-Maxwell elencò quattro modi nei quali una macchina può comportarsi dopo un disturbo. Lo scostamento cresce sempre, diminuisce sempre, oscilla con ampiezza crescente, oscilla con ampiezza calante. Soltanto il secondo e il quarto convengono a un regolatore. L’elenco contiene un’osservazione che servirà in tutto il libro. Un anello con il segno giusto può essere instabile, se il ritardo è lungo e la correzione è energica. Conoscere il segno di una retroazione non basta a sapere che cosa essa farà.
+Maxwell elencò quattro modi nei quali una macchina può comportarsi dopo un disturbo. Lo scostamento cresce sempre, diminuisce sempre, oscilla con ampiezza crescente, oscilla con ampiezza calante. Soltanto il secondo e il quarto convengono a un regolatore. L’elenco contiene un’osservazione che servirà in tutti i capitoli seguenti. Un anello con il segno giusto può essere instabile, se il ritardo è lungo e la correzione è energica. Conoscere il segno di una retroazione non basta a sapere che cosa essa farà.
 
 ## La valvola tutta aperta {#burrasca}
 
@@ -313,7 +313,7 @@ Per la biosfera ne deriva una cautela. Una grandezza che ritorna al proprio valo
 
 ## Dall’isola alla Terra {#terra}
 
-In questo libro ogni capitolo porta sul pianeta il risultato appena ricavato. La ragione è un’ipotesi del 1972. Il chimico James Lovelock sostenne che la Terra e i suoi abitanti formino un solo sistema, capace di mantenere condizioni adatte alla vita, e gli diede il nome di Gaia, la dea greca della Terra. L’ipotesi è stata difesa e respinta con uguale energia. Per giudicarla occorre sapere che cosa può fare un regolatore, e a questo servono i primi dieci capitoli.
+Ogni capitolo di Ars Cybernetica porta sul pianeta il risultato appena ricavato. La ragione è un’ipotesi del 1972. Il chimico James Lovelock sostenne che la Terra e i suoi abitanti formino un solo sistema, capace di mantenere condizioni adatte alla vita, e gli diede il nome di Gaia, la dea greca della Terra. L’ipotesi è stata difesa e respinta con uguale energia. Per giudicarla occorre sapere che cosa può fare un regolatore, e a questo servono i primi dieci capitoli.
 
 ```figura nome=isola_1
 Il primo anello dell’isola, la macchina, e ciò che vi corrisponde sulla Terra.

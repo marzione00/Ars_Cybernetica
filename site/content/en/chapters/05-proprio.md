@@ -52,7 +52,7 @@ Instruction and selection. On the left the shape of the antibody comes from the 
 
 The two hypotheses predict the same conclusion, blood rich in the required antibody, and part ways over how the information got there. In the first it passes from the antigen to the protein. In the second the antigen teaches nothing, and the information results from the comparison between a large number of attempts already made and a single occasion to put them to the test. It was the second that prevailed, and in 1960 Burnet shared with Peter Medawar the Nobel Prize for the discovery of acquired immunological tolerance.
 
-Gerald Edelman, who had worked on the structure of antibodies before turning to the nervous system, gathered into three conditions what systems of this kind have in common. First there must be a source of variety, which produces different forms without knowing which will be of use. The forms must then meet an environment that does not depend on them. Finally those that succeed must be multiplied more than the others. The evolution of species satisfies all three over millions of years, an immune response in a few days. In the last part of the book the same conditions will serve to ask whether the biosphere, which has no other planets to be compared with, can be regulated by selection.
+Gerald Edelman, who had worked on the structure of antibodies before turning to the nervous system, gathered into three conditions what systems of this kind have in common. First there must be a source of variety, which produces different forms without knowing which will be of use. The forms must then meet an environment that does not depend on them. Finally those that succeed must be multiplied more than the others. The evolution of species satisfies all three over millions of years, an immune response in a few days. In the last part the same conditions will serve to ask whether the biosphere, which has no other planets to be compared with, can be regulated by selection.
 
 ## A repertoire of shapes {#repertorio}
 
@@ -70,7 +70,7 @@ The cards of Themis lent themselves well to reasoning of this kind. With sixteen
 Two matching rules applied to the same pair. One counts all the positions that agree, the other only those in a row.
 ```
 
-The rule that asks for a certain number of equal positions, anywhere in the string, is the one that Edelman and George Reeke adopted in 1981 in a program named Darwin I. A repertoire of ten thousand random strings of 32 bits is confronted with four hundred unknown stimuli, and recognition requires at least 27 equal positions. In the table printed in the book 44% of the stimuli find at least one recogniser. The bench below repeats the test with other strings. The first sample gives 41.8%, and thirty samples give 42.9% on average, with values between 36.8 and 49.3%.
+The rule that asks for a certain number of equal positions, anywhere in the string, is the one that Edelman and George Reeke adopted in 1981 in a program named Darwin I. A repertoire of ten thousand random strings of 32 bits is confronted with four hundred unknown stimuli, and recognition requires at least 27 equal positions. In Edelman’s table 44% of the stimuli find at least one recogniser. The bench below repeats the test with other strings. The first sample gives 41.8%, and thirty samples give 42.9% on average, with values between 36.8 and 49.3%.
 
 ```banco nome=darwin titolo="The repertoire of Darwin I" vista=strings
 // A repertoire of random strings and the share of unknown strings that it recognises.

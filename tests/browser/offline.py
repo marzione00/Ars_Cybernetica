@@ -71,7 +71,7 @@ def main():
             context.set_offline(False)
             page.evaluate("""async () => {
               const cache = await caches.open((await caches.keys())[0]);
-              await cache.put(new URL('assets/book/chapters.mjs', location.origin + '/').href, new Response('window.__preso = 1;'));
+              await cache.put(new URL('assets/chapters/chapters.mjs', location.origin + '/').href, new Response('window.__preso = 1;'));
               await cache.delete(new URL('assets/common/theme.css', location.origin + '/').href);
             }""")
             page.goto(base + 'lab.html')

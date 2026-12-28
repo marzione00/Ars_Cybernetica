@@ -1,7 +1,7 @@
 // What the pages that fill the window with a scene have in common, and the rooms that go with them. As in the other
 // laboratories the moving parts are made in the browser, and the text can be read without them.
 import { both } from '../../site/assets/common/i18n.mjs';
-import { CHAPTERS } from '../../site/assets/book/chapters.mjs';
+import { CHAPTERS } from '../../site/assets/chapters/chapters.mjs';
 import { LABS, NAME, labAddress, page, place } from './frame.mjs';
 
 export const SILENT = both('La parte animata richiede JavaScript.', 'The animated part requires JavaScript.');

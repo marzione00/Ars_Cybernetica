@@ -50,7 +50,7 @@ ${h2('ambito')}
         </thead>
         <tbody>
 ${row(both('Capitoli, programmi, esercizi e figure', 'Chapters, programs, exercises and figures'), 'Marzio De Corato', OWN)}
-${row(both('Linguaggio, simulatore e officina', 'Language, simulator and workshop'), 'Marzio De Corato', OWN)}
+${row(both('Linguaggio, simulatore e fucina', 'Language, simulator and forge'), 'Marzio De Corato', OWN)}
 ${row(both('Struttura delle pagine e motore delle figure, da Ars Programmandi e Ars Computandi Quantica', 'Structure of the pages and engine of the figures, from Ars Programmandi and Ars Computandi Quantica'), 'Marzio De Corato', OWN)}
 ${row(both('Impostazione dei capitoli, da Ars Inferendi', 'Layout of the chapters, from Ars Inferendi'), 'Marzio De Corato', OWN)}
 ${row(both('Sfondo a esagoni, da SistemiLab', 'Hexagonal background, from SistemiLab'), both('Marzio De Corato e Danilo Bruschi', 'Marzio De Corato and Danilo Bruschi'), OWN)}
@@ -65,13 +65,13 @@ ${h2('usi')}
     )}</p>
     <p>${both('I programmi scritti nell’editor appartengono a chi li scrive.', 'The programs written in the editor belong to whoever writes them.')}</p>
 ${h2('citare')}
-    <pre tabindex="0">Marzio De Corato, ${NAME}, 2026.
+    <pre tabindex="0">Marzio De Corato, ${NAME}, ${both('versione', 'version')} ${version}, 2026.
 ${SITE}
 ${OWN}</pre>
 ${h2('libri')}
     <p>${both(
-      'Il libro espone con parole proprie argomenti trattati nelle opere seguenti. Ogni capitolo elenca in fondo gli articoli da cui provengono i dati storici e i risultati, che i programmi ricalcolano.',
-      'The book sets out in its own words subjects treated in the following works. Each chapter lists at its end the articles from which the historical data and the results come; the programs compute the results again.',
+      'Ars Cybernetica espone con parole proprie argomenti trattati nelle opere seguenti. Ogni capitolo elenca in fondo gli articoli da cui provengono i dati storici e i risultati, che i programmi ricalcolano.',
+      'Ars Cybernetica sets out in its own words subjects treated in the following works. Each chapter lists at its end the articles from which the historical data and the results come; the programs compute the results again.',
     )}</p>
     <ul>
 ${[
@@ -96,8 +96,8 @@ ${[
 ].join('\n')}
     </ul>
     <p>${both(
-      'L’isola di Themis, i suoi abitanti e i suoi registri sono invenzioni di questo libro. I nomi, le date e le misure delle parti storiche provengono dalle fonti citate.',
-      'The island of Themis, its inhabitants and its registers are inventions of this book. The names, dates and measurements of the historical parts come from the sources cited.',
+      'L’isola di Themis, i suoi abitanti e i suoi registri sono invenzioni di Ars Cybernetica. I nomi, le date e le misure delle parti storiche provengono dalle fonti citate.',
+      'The island of Themis, its inhabitants and its registers are inventions of Ars Cybernetica. The names, dates and measurements of the historical parts come from the sources cited.',
     )}</p>
 ${h2('calcolo')}
     <p>${both(

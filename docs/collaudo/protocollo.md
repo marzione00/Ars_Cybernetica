@@ -1,11 +1,11 @@
 # Collaudo manuale
 
-Le prove automatiche usano Chromium e Firefox. Prima di dare il sito a una classe conviene ripetere sui dispositivi veri i passi seguenti e annotare data, dispositivo, sistema, browser ed esito. Una verifica che manca resta segnata come mancante.
+Le prove automatiche usano Chromium, Firefox e WebKit, il motore di Safari, sempre su Linux e con un mouse simulato. Prima di dare il sito a una classe conviene ripetere sui dispositivi veri i passi seguenti e annotare data, dispositivo, sistema, browser ed esito. Una verifica che manca resta segnata come mancante.
 
 ## Sul sito pubblicato
 
 1. Aprire la pagina di ingresso e un capitolo; nella console del browser non devono comparire errori o violazioni della politica.
-2. Leggere un capitolo dall’inizio alla fine: figure, banchi di prova, livelli di lettura, un esercizio nell’officina, sbagliato e poi giusto.
+2. Leggere un capitolo dall’inizio alla fine: figure, banchi di prova, livelli di lettura, un esercizio nella fucina, sbagliato e poi giusto.
 3. Copiare il collegamento di un programma e aprirlo su un altro dispositivo.
 4. Stampare il capitolo, o salvarlo in PDF, e controllare che figure, calcoli e risultati siano presenti.
 5. Dopo una prima visita togliere la rete e riaprire il sito.
@@ -34,10 +34,10 @@ Da ripetere su un iPhone, o su un Mac con Safari, e su un telefono Android. Si a
 | 4. Nel banco «Il suolo della seconda serra» trascinare il cursore verso destra | Curva e numeri cambiano; la pagina non scorre insieme al dito |
 | 5. Aprire il riquadro «La temperatura di due varietà che convivono» | Le formule sono leggibili, con frazioni e indici al loro posto |
 | 6. Toccare «EN» | La stessa sezione in inglese |
-| 7. Aprire l’officina, premere «Esegui» sul primo esempio, poi modificare un numero nell’editor | Il risultato compare; la tastiera non copre la riga che si scrive |
+| 7. Aprire la fucina, premere «Esegui» sul primo esempio, poi modificare un numero nell’editor | Il risultato compare; la tastiera non copre la riga che si scrive |
 | 8. Ruotare il telefono e tornare in verticale | La pagina si dispone di nuovo, senza parti tagliate |
 | 9. Attivare la modalità aereo e aprire il capitolo 15 | Il capitolo si apre con le sue figure |
-| 10. Aprire il libro dal sito personale | Si apre nella finestra del sito, e «Torna al sito» la chiude |
+| 10. Aprire Ars Cybernetica dal sito personale | Si apre nella finestra del sito, e «Torna al sito» la chiude |
 | 11. Aprire «Laboratori», poi «Coabitanti», e nel pannello «Partita» toccare «Partita guidata». Seguire i consigli per tre turni | L’isola in rilievo si gira con un dito, i territori illuminati si scelgono al tocco, le altre specie rispondono, le colonie nascono e l’aria sale quando il turno finisce |
 | 12. Aprire «Laboratori», poi «Costruisci un pianeta», e toccare «Con i microbi» | Il pianeta entra nello schermo, la storia scorre per nove secondi, poi compare il giudizio |
 | 13. Aprire «Ludus Vitae», girare l’isola con un dito e avvicinarla con due, toccare «Svuota», posare alcuni sassi, poi un aliante scelto fra le figure, e toccare «Avvia» | L’isola si muove senza scatti, un tocco posa un sasso dove cade, l’aliante cammina, il cursore del tempo lo riporta indietro |

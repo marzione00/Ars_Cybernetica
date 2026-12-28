@@ -60,7 +60,7 @@ La quota di allarmi fondati quando le intrusioni sono due su centomila eventi e 
 
 Per comprendere come un sistema possa rimanere in uno stato dopo che ne è scomparsa la causa Silene partì da un caso più semplice, nel quale la difesa non commette errori. Il meccanico Alnus disponeva di una squadra che ripuliva le macchine colpite. Quando erano poche le trovava e le ripuliva in proporzione al loro numero. Quando erano molte ogni uomo era occupato, e il lavoro compiuto in un giorno non poteva superare un massimo.
 
-Grégoire Nicolis e Ilya Prigogine presentano lo stesso modello per la risposta immunitaria contro le cellule di un tumore. L’idea proviene da un lavoro del 1978 di Ricardo Garay e René Lefever. Le cellule citotossiche si legano a un bersaglio, lo distruggono e tornano libere. Finché i bersagli sono rari le cellule restano in attesa, quando abbondano sono tutte impegnate e la distruzione procede a ritmo costante. L’applicazione alle macchine è una scelta di questo libro, e conserva la forma delle equazioni.
+Grégoire Nicolis e Ilya Prigogine presentano lo stesso modello per la risposta immunitaria contro le cellule di un tumore. L’idea proviene da un lavoro del 1978 di Ricardo Garay e René Lefever. Le cellule citotossiche si legano a un bersaglio, lo distruggono e tornano libere. Finché i bersagli sono rari le cellule restano in attesa, quando abbondano sono tutte impegnate e la distruzione procede a ritmo costante. L’applicazione alle macchine è una scelta di queste pagine, e conserva la forma delle equazioni.
 
 ```figura nome=squadra
 Le macchine che vengono colpite e quelle che vengono ripulite in un giorno. Il cerchio acceso segna l’equilibrio stabile, l’altro la soglia.

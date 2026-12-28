@@ -1,20 +1,25 @@
-"""The site in Firefox: pages, figures, benches, workshop, narrow screen and use without a network.
+"""The site in the engines of Firefox and of Safari: pages, figures, benches, forge, narrow screen and use without
+a network. python3 tests/browser/engines.py firefox, or webkit.
 
-It is not among the suites of check.py, because it needs Selenium (python3 -m pip install selenium),
-Firefox and geckodriver. FIREFOX and GECKODRIVER select the executables."""
+It is not among the suites of check.py, because it needs Selenium (python3 -m pip install selenium) and
+- for Firefox, geckodriver; FIREFOX and GECKODRIVER select the executables;
+- for WebKit, the package webkit2gtk-driver of Debian and Ubuntu, and a screen: xvfb-run -a makes one."""
 
+import argparse
 import os
 import shutil
+import tempfile
 import time
 from contextlib import contextmanager, suppress
+from pathlib import Path
 
 from figures import FAULTS
 from selenium import webdriver
 from selenium.common.exceptions import StaleElementReferenceException
 from selenium.webdriver.common.by import By
 from selenium.webdriver.common.keys import Keys
-from selenium.webdriver.support.ui import WebDriverWait
-from served import CHAPTERS, PAGES, report, serve
+from selenium.webdriver.support.ui import Select, WebDriverWait
+from served import CHAPTERS, PAGES, Quiet, report, serve
 
 # What goes wrong in a page, from its first instant.
 WATCH = """() => {
@@ -65,8 +70,32 @@ TABS = '.bench [role=tab]'
 NUMBERS = "return [...document.querySelectorAll('.bench .results')].map(r => r.innerText)"
 
 
+class Watched(Quiet):
+    """The pages with WATCH before everything else, for an engine that cannot be asked to run it by itself."""
+
+    def do_GET(self):
+        file = Path(self.translate_path(self.path))
+        file = file / 'index.html' if file.is_dir() else file
+        if self.path == '/watch.js':
+            self.answer('text/javascript', f'({WATCH})();')
+        elif file.suffix == '.html' and file.is_file():
+            self.answer(
+                'text/html', file.read_text().replace('<head>', '<head><script src="/watch.js"></script>', 1)
+            )
+        else:
+            super().do_GET()
+
+    def answer(self, kind, text):
+        body = text.encode()
+        self.send_response(200)
+        self.send_header('Content-Type', f'{kind}; charset=utf-8')
+        self.send_header('Content-Length', str(len(body)))
+        self.end_headers()
+        self.wfile.write(body)
+
+
 @contextmanager
-def firefox(width=1440, height=900, calm=True):
+def firefox(width=1440, height=900):
     options = webdriver.FirefoxOptions()
     options.add_argument('-headless')
     options.add_argument(f'--width={width}')
@@ -74,19 +103,43 @@ def firefox(width=1440, height=900, calm=True):
     options.accept_insecure_certs = True
     options.web_socket_url = True
     options.set_preference('intl.accept_languages', 'it-IT')
-    options.set_preference('ui.prefersReducedMotion', int(calm))
+    options.set_preference('ui.prefersReducedMotion', 1)
     if found := os.environ.get('FIREFOX') or shutil.which('firefox'):
         options.binary_location = found
     service = webdriver.FirefoxService(
         executable_path=os.environ.get('GECKODRIVER') or shutil.which('geckodriver')
     )
     driver = webdriver.Firefox(options=options, service=service)
-    driver.set_script_timeout(120)
-    driver.script.pin(WATCH)
     try:
+        driver.set_script_timeout(120)
+        driver.script.pin(WATCH)
         yield driver
     finally:
         driver.quit()
+
+
+@contextmanager
+def webkit(width=1440, height=900):
+    options = webdriver.WebKitGTKOptions()
+    options.binary_location = str(next(Path('/usr/lib').glob('*/webkit2gtk-4.*/MiniBrowser')))
+    options.add_argument('--automation')
+    options.accept_insecure_certs = True
+    with tempfile.TemporaryDirectory() as config:
+        (Path(config) / 'gtk-3.0').mkdir()
+        (Path(config) / 'gtk-3.0/settings.ini').write_text('[Settings]\ngtk-enable-animations=0\n')
+        environment = {**os.environ, 'XDG_CONFIG_HOME': config, 'LANGUAGE': 'it'}
+        service = webdriver.WebKitGTKService(executable_path=shutil.which('WebKitWebDriver'), env=environment)
+        driver = webdriver.WebKitGTK(options=options, service=service)
+        try:
+            driver.set_script_timeout(120)
+            driver.set_window_size(width, height)
+            yield driver
+        finally:
+            driver.quit()
+
+
+# How each engine is opened, and what serves the pages to it.
+ENGINES = {'firefox': (firefox, Quiet), 'webkit': (webkit, Watched)}
 
 
 def until(driver, script, seconds=20):
@@ -99,7 +152,7 @@ def ready(driver, address):
 
 
 def clean(driver, where):
-    assert (wrong := driver.execute_script('return window.__wrong')) == [], (where, wrong)
+    assert (wrong := driver.execute_script('return window.__wrong ?? []')) == [], (where, wrong)
 
 
 def touch(driver, selector, i, action):
@@ -126,7 +179,7 @@ def pages(driver, base):
     for address in PAGES:
         driver.get(base + address)
         time.sleep(0.3)
-        assert driver.find_element(By.TAG_NAME, 'h1').text, address
+        assert driver.execute_script("return document.querySelector('h1').textContent"), address
         clean(driver, address)
     report(f'{len(PAGES)} pagine aperte senza errori')
 
@@ -159,7 +212,7 @@ def chapters(driver, base):
         report(f'{folder or "it/"}: {figures} figure, {steps} momenti, {benches} banchi')
 
 
-def workshop(driver, base):
+def forge(driver, base):
     ready(driver, base + 'lab.html')
     typed = driver.find_element(By.TAG_NAME, 'textarea')
     typed.clear()
@@ -170,7 +223,7 @@ def workshop(driver, base):
         if tab.is_displayed():
             tab.click()
             until(driver, "!!document.querySelector('.machine .view svg, .machine .view table')")
-    clean(driver, 'officina')
+    clean(driver, 'fucina')
     ready(driver, base + 'lab.html?capitolo=5&esercizio=impazienti')
     driver.find_element(By.ID, 'check').click()
     until(driver, "!!document.querySelector('#impazienti .failed')")
@@ -184,11 +237,50 @@ def workshop(driver, base):
     press(driver, '#impazienti', 'Verifica')
     until(driver, "!!document.querySelector('#impazienti .passed')")
     clean(driver, 'esercizio')
-    report('officina: programma scritto a mano, viste, esercizio respinto e poi accettato')
+    report('fucina: programma scritto a mano, viste, esercizio respinto e poi accettato')
 
 
-def narrow(base):
-    with firefox(width=500, height=800) as driver:
+def laboratories(driver, base):
+    """The four laboratories, a few steps each; the first match of Cohabitants is the guided one, up to its end."""
+    text = 'document.querySelector("{}").innerText'
+    ready(driver, base + 'gioco-della-vita.html')
+    for name in ('Svuota', 'Riempi a caso', 'Un passo', 'Un passo'):
+        press(driver, 'main', name)
+    until(driver, text.format('.numbers') + '.startsWith("generazione 2 ")')
+    clean(driver, 'Ludus Vitae')
+    ready(driver, base + 'gioco.html')
+    driver.find_element(By.ID, 'tab-setup').click()
+    # A territory is chosen on the flat drawing: the one in relief is only opened, among the pages.
+    drawing = driver.find_element(By.XPATH, "//label[contains(., 'Disegno')]//select")
+    Select(drawing).select_by_visible_text('piano')
+    press(driver, 'main', 'Partita guidata')
+    deadline = time.monotonic() + 180
+    while 'Da qui si gioca liberi' not in driver.execute_script('return ' + text.format('.said')):
+        assert time.monotonic() < deadline, driver.execute_script('return ' + text.format('.said'))
+        # The others who are still playing, or else what the guide advises, a territory, another choice.
+        driver.execute_script("""
+          const fast = [...document.querySelectorAll('.dock button')].find(one => one.textContent === 'Avanti veloce');
+          if (!fast.hidden) return fast.click();
+          const choice = ['.card.advised', '.place.offered', '.choices-of-turn button:enabled'];
+          const found = choice.map(one => document.querySelector(one)).find(Boolean);
+          found?.dispatchEvent(new MouseEvent('click', { bubbles: true }));
+        """)
+        time.sleep(0.2)
+    clean(driver, 'Coabitanti')
+    ready(driver, base + 'lampade.html')
+    for _ in range(9):
+        press(driver, 'main', 'Un rintocco')
+    until(driver, text.format('.said') + '.includes("La figura si ripete ogni 3 rintocchi")')
+    clean(driver, 'lampade')
+    ready(driver, base + 'pianeta.html')
+    press(driver, 'main', 'Con i microbi')
+    until(driver, text.format('.verdict') + ' !== ""')
+    clean(driver, 'pianeta')
+    report('laboratori: Ludus Vitae, la partita guidata di Coabitanti, le lampade, il pianeta')
+
+
+def narrow(engine, base):
+    with engine(width=500, height=800) as driver:
         labs = (
             'lab.html',
             'gioco-della-vita.html',
@@ -209,9 +301,9 @@ def narrow(base):
     report('schermo stretto: nessuno scorrimento laterale della pagina')
 
 
-def alone():
+def alone(engine):
     """The server is closed after the first visit: only the copy kept by sw.js is left."""
-    with firefox() as driver:
+    with engine() as driver:
         with serve(secure=True) as base:
             driver.get(base)
             driver.execute_async_script('navigator.serviceWorker.ready.then(() => arguments[0]())')
@@ -224,21 +316,26 @@ def alone():
                     driver,
                     "(document.querySelector('[data-figure]')?.scrollIntoView(), !!document.querySelector('.figure .count'))",
                 )
-            assert driver.find_element(By.TAG_NAME, 'h1').text, address
+            assert driver.execute_script("return document.querySelector('h1').textContent"), address
             clean(driver, address)
     report('senza rete: le pagine si aprono dalla copia conservata')
 
 
 def main():
-    with serve() as base:
-        with firefox() as driver:
-            print('Firefox', driver.capabilities['browserVersion'])
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('engine', choices=ENGINES)
+    name = parser.parse_args().engine
+    engine, handler = ENGINES[name]
+    with serve(handler=handler) as base:
+        with engine() as driver:
+            print(name, driver.capabilities['browserVersion'])
             pages(driver, base)
             chapters(driver, base)
-            workshop(driver, base)
-        narrow(base)
-    alone()
-    print('SUPERATA: firefox')
+            forge(driver, base)
+            laboratories(driver, base)
+        narrow(engine, base)
+    alone(engine)
+    print('SUPERATA:', name)
 
 
 if __name__ == '__main__':

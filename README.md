@@ -1,14 +1,14 @@
-# Ars Cybernetica 0.18.2
+# Ars Cybernetica 1.0.0
 
 *Regolazione, immunità e teoria di Gaia* · *sine gubernatore*
 
 **Sito: <https://marzione00.github.io/Ars_Cybernetica/>** · **In English: <https://marzione00.github.io/Ars_Cybernetica/en/>**
 
-Libro online sui sistemi che si regolano, con un’officina per costruirli. La prima parte tratta delle macchine che correggono un errore e dell’ordine che si forma da sé, la seconda dei sistemi immunitari e dei virus informatici, la terza della biosfera e della teoria di Gaia, la quarta mette a confronto i regolatori incontrati. Ogni capitolo muove da un problema storico documentato, lo ritrova a Themis, un’isola vulcanica che nessuno governa, e porta sulla Terra il risultato. Il sito è in italiano e in inglese.
+Percorso interattivo sui sistemi che si regolano, con una fucina per costruirli. La prima parte tratta delle macchine che correggono un errore e dell’ordine che si forma da sé, la seconda dei sistemi immunitari e dei virus informatici, la terza della biosfera e della teoria di Gaia, la quarta mette a confronto i regolatori incontrati. Ogni capitolo muove da un problema storico documentato, lo ritrova a Themis, un’isola vulcanica che nessuno governa, e porta sulla Terra il risultato. Il sito è in italiano e in inglese.
 
-*Ars Cybernetica is an online book on systems that regulate themselves: control machines, immune systems and computer viruses, the biosphere and Gaia theory. It comes with a workshop in which every experiment is a program of a few lines. Text, programs and pages are available in Italian and in English. The documents of the project are in Italian.*
+*Ars Cybernetica is an interactive path through systems that regulate themselves: control machines, immune systems and computer viruses, the biosphere and Gaia theory. It comes with a forge in which every experiment is a program of a few lines. Text, programs and pages are available in Italian and in English. The documents of the project are in Italian.*
 
-**Stato.** Tutti i quindici capitoli sono completi, in italiano e in inglese. Ciò che resta da fare è descritto nel [piano](docs/piano.md).
+**Stato.** Versione 1.0.0: quindici capitoli, una fucina e quattro laboratori, in italiano e in inglese. I passi successivi sono nel [piano](docs/piano.md).
 
 | Parte | Capitoli |
 |---|---|
@@ -20,7 +20,7 @@ Libro online sui sistemi che si regolano, con un’officina per costruirli. La p
 - **Capitoli.** Pagine statiche, leggibili anche senza JavaScript e su carta. Tre livelli di lettura regolano l’apertura dei calcoli e delle dimostrazioni.
 - **Figure.** Isometriche dove occorre vedere un meccanismo, piane dove occorre contare. Si seguono un momento alla volta.
 - **Banchi di prova.** Esperimenti nel testo, con cursori, ripetizione su altri campioni e curva al variare di un parametro. I numeri citati nella prosa sono quelli che i banchi calcolano, e una prova automatica lo controlla.
-- **Officina.** Un editor con un piccolo linguaggio per descrivere insiemi di stringhe, reti di macchine, uffici di rilevatori, specie in competizione, reti di lampade, reticoli del gioco della vita, equazioni e anelli causali.
+- **Fucina.** Un editor con un piccolo linguaggio per descrivere insiemi di stringhe, reti di macchine, uffici di rilevatori, specie in competizione, reti di lampade, reticoli del gioco della vita, equazioni e anelli causali.
 - **Ludus Vitae.** Il gioco della vita in rilievo, sulle colonne di basalto di Themis e sui quadrati di Conway, fino a un’isola con più di un milione di colonne. Si posano sassi e figure, si torna indietro nel tempo, si seguono dodici sfide fino a una porta logica. Un atlante raccoglie tutte le 8.192 regole degli esagoni, e un museo una figura per ogni periodo conosciuto.
 - **Le lampade di Kauffman.** Una rete di lampade che si osservano a vicenda. Si accendono una per una, si riscrivono le loro regole, e per le reti piccole si vede la mappa di tutti gli stati con i suoi bacini.
 - **Costruisci un pianeta.** Vulcani, rocce, ghiaccio, microbi e margherite, con le equazioni della terza parte. Si osserva per quanto tempo un pianeta resta abitabile.
@@ -35,7 +35,7 @@ Libro online sui sistemi che si regolano, con un’officina per costruirli. La p
 | [`tests/`](tests) | prove automatiche |
 | [`tools/`](tools) | comandi per costruire, controllare e aggiornare |
 
-[Piano](docs/piano.md) · [Guida di stile](docs/stile.md) · [Scrivere un capitolo](docs/scrivere-un-capitolo.md) · [Fonti](docs/fonti.md) · [Il linguaggio](docs/officina/linguaggio.md) · [Che cosa calcola l’officina](docs/officina/calcoli.md) · [Struttura del codice](docs/struttura.md) · [Sviluppo](docs/sviluppo.md) · [Pubblicazione](docs/pubblicazione.md) · [Cronologia](docs/cronologia.md) · [Collaudo](docs/collaudo/rapporto.md)
+[Piano](docs/piano.md) · [Guida di stile](docs/stile.md) · [Scrivere un capitolo](docs/scrivere-un-capitolo.md) · [Fonti](docs/fonti.md) · [Il linguaggio](docs/fucina/linguaggio.md) · [Che cosa calcola la fucina](docs/fucina/calcoli.md) · [Struttura del codice](docs/struttura.md) · [Sviluppo](docs/sviluppo.md) · [Pubblicazione](docs/pubblicazione.md) · [Cronologia](docs/cronologia.md) · [Collaudo](docs/collaudo/rapporto.md)
 
 Per provarlo sul proprio computer:
 

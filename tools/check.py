@@ -17,7 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 # In this order: the short ones, which find the commonest mistakes, come first.
 SUITES = [
-    'book',
+    'reading',
     'figures',
     'labs',
     'ludus',

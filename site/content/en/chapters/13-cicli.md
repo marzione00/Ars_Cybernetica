@@ -181,7 +181,7 @@ show "temperature" T;
 
 On the cold side the plants strengthen the thermostat. A warming favours them, they consume more rock and the correction is more energetic than the one that the rocks would carry out by themselves. On the warm side the effect is reversed, and a warming that harms them weakens the correction until it turns it into its contrary. With very active volcanoes the Earth may find itself in two states. In one it is green, at twenty-seven degrees. In the other it is almost bare, at forty-three. The figure of the bench marks with an empty circle the point that separates them.
 
-It is the third time that the book meets two stable states and a threshold between them, after the island overrun by the card and the garden of the daisies. The next chapter will look for them in the climate of the Earth, where one of the two has already been visited.
+It is the third time that two stable states and a threshold between them are met, after the island overrun by the card and the garden of the daisies. The next chapter will look for them in the climate of the Earth, where one of the two has already been visited.
 
 ## The clouds of the plankton {#nuvole}
 

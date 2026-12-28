@@ -79,7 +79,7 @@ Con la stessa soglia, un repertorio di 1.000 stringhe riconosce il 5,9% degli st
 | Repertorio e soglia | 5 | `forme`, il banco `darwin` |
 | I tre requisiti | 15 | `condizioni`, `griglia` |
 
-Darwin I riconosce ciò che somiglia a uno stimolo già incontrato, la selezione negativa ciò che differisce dal proprio. Entrambi operano su stringhe di bit, e l’officina li descrive con le stesse funzioni.
+Darwin I riconosce ciò che somiglia a uno stimolo già incontrato, la selezione negativa ciò che differisce dal proprio. Entrambi operano su stringhe di bit, e la fucina li descrive con le stesse funzioni.
 
 ## 7. Cautele
 

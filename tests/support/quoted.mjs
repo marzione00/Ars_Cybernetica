@@ -1,13 +1,13 @@
 // The numbers of a chapter: what its benches give, and whether the text quotes them.
 import assert from 'node:assert/strict';
-import { blocksOf } from '../../site/assets/book/read.mjs';
+import { blocksOf } from '../../site/assets/chapters/read.mjs';
 import { compile } from '../../site/assets/system/compile.mjs';
 import { run, samples, summary } from '../../site/assets/system/run.mjs';
-import { book, source } from './books.mjs';
+import { manuscript, source } from './manuscripts.mjs';
 
 /** The tools for a file: params is an object with other values for the parameters. */
 export function quoted(file) {
-  const benches = blocksOf(book('it', file), 'bench');
+  const benches = blocksOf(manuscript('it', file), 'bench');
   const program = name => compile(benches.find(one => one.name === name).text);
   const given = params => new Map(Object.entries(params));
   const many = (name, params, times) =>

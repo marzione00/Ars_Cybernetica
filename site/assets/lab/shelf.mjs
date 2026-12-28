@@ -1,10 +1,10 @@
-// The panels on the left of the workshop: the programs of a chapter and its exercises.
+// The panels on the left of the forge: the programs of a chapter and its exercises.
 import { button, el, markup } from '../common/dom.mjs';
 import { LANG, it } from '../common/i18n.mjs';
-import { check } from '../book/check.mjs';
-import { titleOf } from '../book/chapters.mjs';
-import { program } from '../book/program.mjs';
-import { blocksOf, readChapter } from '../book/read.mjs';
+import { check } from '../chapters/check.mjs';
+import { titleOf } from '../chapters/chapters.mjs';
+import { program } from '../chapters/program.mjs';
+import { blocksOf, readChapter } from '../chapters/read.mjs';
 
 const CONTENT = new URL(`../../content/${LANG}/chapters/`, import.meta.url);
 const fileOf = ({ number, path }) => `${String(number).padStart(2, '0')}-${path}.md`;

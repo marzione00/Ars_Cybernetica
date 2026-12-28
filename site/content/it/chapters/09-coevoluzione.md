@@ -234,7 +234,7 @@ dove $\varphi$ e $\Phi$ sono la densità e la funzione di ripartizione normali. 
 
 $$(S - 1) \, C \, x = g(x)$$
 
-Con $K = 10$ e $C = 2$ la soluzione dà $F = 0{,}620$ per quattro specie, 0,562 per otto e 0,532 per sedici. Le simulazioni danno 0,62, 0,56 e 0,53. Il calcolo è di questo libro, e non proviene dal testo di Kauffman, il quale riporta le sole simulazioni. Esso suppone che i contributi di una specie in corsa siano distribuiti quasi uniformemente e che la corsa non si arresti. Per $C$ piccolo rispetto a $K$ la seconda ipotesi è falsa, e la formula cessa di valere.
+Con $K = 10$ e $C = 2$ la soluzione dà $F = 0{,}620$ per quattro specie, 0,562 per otto e 0,532 per sedici. Le simulazioni danno 0,62, 0,56 e 0,53. Il calcolo è stato svolto per queste pagine, e non proviene dal testo di Kauffman, il quale riporta le sole simulazioni. Esso suppone che i contributi di una specie in corsa siano distribuiti quasi uniformemente e che la corsa non si arresti. Per $C$ piccolo rispetto a $K$ la seconda ipotesi è falsa, e la formula cessa di valere.
 ```
 
 I valori di Kauffman, letti in duecento corse per ogni caso, superano i nostri di circa due centesimi. Non è stato possibile stabilirne la causa, poiché il testo non descrive ogni particolare del procedimento. La dipendenza da $K$ e da $C$ è la stessa.

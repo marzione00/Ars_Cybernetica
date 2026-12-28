@@ -1,8 +1,8 @@
 // The editor: a text field with transparent text over the same text in colours.
 import { el } from '../common/dom.mjs';
 import { it } from '../common/i18n.mjs';
-import { colours } from '../book/colours.mjs';
-import { fit } from '../book/notes.mjs';
+import { colours } from '../chapters/colours.mjs';
+import { fit } from '../chapters/notes.mjs';
 
 const LINE = 24;
 const PAD = 10;

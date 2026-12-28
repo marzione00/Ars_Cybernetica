@@ -159,7 +159,7 @@ def in_window(context, name):
 
 
 def frames(context, base):
-    """The workshop refuses to work inside another page."""
+    """The forge refuses to work inside another page."""
     with tempfile.TemporaryDirectory() as temp:
         (Path(temp) / 'index.html').write_text(
             f'<iframe src="{base}lab.html" width="900" height="700"></iframe>'
@@ -168,7 +168,7 @@ def frames(context, base):
             page = context.new_page()
             page.goto(other)
             frame = page.frame_locator('iframe')
-            expect(frame.locator('body')).to_have_text('Apri l’officina in una scheda propria.')
+            expect(frame.locator('body')).to_have_text('Apri la fucina in una scheda propria.')
             page.close()
     page = in_window(context, 'lab.html')
     expect(page.frame_locator('iframe').locator('html')).to_have_attribute(
@@ -176,7 +176,7 @@ def frames(context, base):
     )
     page.close()
     report(
-        'cornici: dentro un’altra pagina l’officina non si avvia, tranne che nella finestra del sito dell’autore'
+        'cornici: dentro un’altra pagina la fucina non si avvia, tranne che nella finestra del sito dell’autore'
     )
 
 

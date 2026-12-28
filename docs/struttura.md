@@ -17,14 +17,14 @@ package.json, *.toml    strumenti di chi modifica il codice: il sito non ne dipe
 ## Il sito
 
 ```
-site/index.html, lab.html, crediti.html    ingresso, officina, crediti
+site/index.html, lab.html, crediti.html    ingresso, fucina, crediti
 site/gioco-della-vita.html                 Ludus Vitae, con atlante-delle-regole.html e museo-dei-periodi.html
 site/lampade.html                          «Le lampade di Kauffman»
 site/pianeta.html                          «Costruisci un pianeta»
 site/gioco.html                            «Coabitanti»
 site/proprio/index.html                    un capitolo, con il suo percorso
 site/en/                                   le stesse pagine in inglese
-site/content/it/, en/                      chapters/, i manoscritti; la guida dell’officina
+site/content/it/, en/                      chapters/, i manoscritti; la guida della fucina
 site/assets/                               il codice delle pagine
 site/sw.js                                 uso senza rete e impronte dei file conservati
 site/SHA256SUMS                            impronte di tutti i file pubblicati
@@ -34,12 +34,12 @@ Ogni cartella di `site/assets/` conosce soltanto quelle che la precedono in ques
 
 | Cartella | Contenuto |
 |---|---|
-| `common/` | lingue, elementi della pagina, numeri, Markdown e formule, uso senza rete, regola sulle pagine che possono mostrare l’officina, tema, intestazione con i menu dei capitoli e dei laboratori; gli stili di ogni pagina, in `theme.css`, e quelli delle pagine con un titolo e un testo, in `page.css` |
+| `common/` | lingue, elementi della pagina, numeri, Markdown e formule, uso senza rete, regola sulle pagine che possono mostrare la fucina, tema, intestazione con i menu dei capitoli e dei laboratori; gli stili di ogni pagina, in `theme.css`, e quelli delle pagine con un titolo e un testo, in `page.css` |
 | `system/` | il linguaggio e i calcoli: `words`, `expressions`, `compile`, `functions` (con `string-functions`, `network-functions`, `office-functions`, `race-functions`, `search-functions`, `lamp-functions`, `life-functions` e `world-functions`), `strings`, `network`, `outbreak`, `office`, `race`, `versions`, `homeostat`, `lamps`, `life`, `forms`, `noise`, `worlds`, `values`, `demands`, `random`, `budget`, `run`, `loop` |
 | `figures/` | le figure, una cartella per capitolo; `engine/` contiene ciò che hanno in comune: la scena isometrica, il foglio piano, gli assi, la cornice con i comandi |
-| `machine/` | un programma al lavoro: cursori, passi, viste, valori. È lo stesso componente nei capitoli e nell’officina |
-| `book/` | elenco dei capitoli, lettura dei manoscritti, pagina di un capitolo, commenti, verifica degli esercizi |
-| `lab/` | l’officina: scelta del capitolo, editor, esempi, esercizi, guida, condivisione |
+| `machine/` | un programma al lavoro: cursori, passi, viste, valori. È lo stesso componente nei capitoli e nella fucina |
+| `chapters/` | elenco dei capitoli, lettura dei manoscritti, pagina di un capitolo, commenti, verifica degli esercizi |
+| `lab/` | la fucina: scelta del capitolo, editor, esempi, esercizi, guida, condivisione |
 | `play/` | ciò che i laboratori hanno in comune: come si apre una pagina, i menu, i pannelli, le tavole, il movimento, la misura e i colori delle tele; `scene.mjs` e `scene.css`, le pagine a tutto schermo |
 | `relief/` | il disegno in rilievo con WebGL 2: `gl`, la scheda grafica; `space`, vettori e matrici; `light`, la notte e il giorno; `ground`, le colonne e il tappeto che le sostituisce da lontano; `sea`, `smoke` e `clouds`; `shapes` e `bodies`, ciò che sta sul terreno; `finish`, l’ultima mano; `camera`, l’occhio del lettore; `stage`, l’ordine del disegno |
 | `life/` | Ludus Vitae. L’isola: `main` unisce le parti, `island` è la forma della riva, `relief` e `tiles` i due disegni, `course` il tempo, `timeline` la sua linea, `hand` e `collection` le figure in mano, `rule` e `people` la regola e gli abitanti (contati da `census`), `path` e `trail` le sfide, `address` la condivisione. Le altre stanze: `atlas` con `rules.json`, `museum` con `periods`. `picture` e `alive` disegnano in piccolo |
@@ -51,8 +51,8 @@ Ogni cartella di `site/assets/` conosce soltanto quelle che la precedono in ques
 ## Come nasce la pagina di un capitolo
 
 1. `tools/pages.mjs` avvia un processo per lingua e prepara con `tools/dom.mjs` il poco di documento che serve ai disegni.
-2. `tools/book/chapter.mjs` legge il manoscritto, disegna le figure nel loro ultimo momento, esegue i programmi e scrive risultati e testo nella pagina. A questo punto il capitolo si legge per intero, anche senza JavaScript.
-3. Nel browser `book/chapter.mjs` sostituisce una figura con la sua versione animata, e un banco con la sua macchina, quando si avvicinano alla parte visibile.
+2. `tools/pages/chapter.mjs` legge il manoscritto, disegna le figure nel loro ultimo momento, esegue i programmi e scrive risultati e testo nella pagina. A questo punto il capitolo si legge per intero, anche senza JavaScript.
+3. Nel browser `chapters/chapter.mjs` sostituisce una figura con la sua versione animata, e un banco con la sua macchina, quando si avvicinano alla parte visibile.
 
 ## Che cosa succede quando si esegue un programma
 
@@ -65,8 +65,8 @@ Ogni cartella di `site/assets/` conosce soltanto quelle che la precedono in ques
 
 | Che cosa | Italiano | Inglese |
 |---|---|---|
-| Pagine | `tools/book/`, con le due versioni accanto: `both('testo', 'text')` | |
+| Pagine | `tools/pages/`, con le due versioni accanto: `both('testo', 'text')` | |
 | Testi del codice | nel codice, segnati con `` it`…` `` | `site/assets/common/texts-en.mjs` |
 | Capitoli e guida | `site/content/it/` | `site/content/en/`, con gli stessi nomi di file |
 
-I parametri dell’officina si leggono in entrambe le lingue: `capitolo` o `chapter`, `banco` o `bench`, `esercizio` o `exercise`.
+I parametri della fucina si leggono in entrambe le lingue: `capitolo` o `chapter`, `banco` o `bench`, `esercizio` o `exercise`.

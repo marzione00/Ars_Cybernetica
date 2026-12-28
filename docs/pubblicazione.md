@@ -29,7 +29,7 @@ Il comando esegue le prove unitarie e controlla le impronte SHA-256 e SRI; con `
 1. Modificare manoscritti, modelli o codice, in tutte e due le [lingue](struttura.md#le-due-lingue).
 2. Scrivere il numero nuovo in tutti i file che lo contengono: `node tools/version.mjs 0.2.0`. Aggiungere una voce alla [cronologia](cronologia.md).
 3. Eseguire `npm run format` e `npm run refresh`: senza il secondo il browser rifiuta i file modificati.
-4. Eseguire `python3 tools/check.py --style --browser` e annotare l’esito in `docs/collaudo/rapporto.md`.
+4. Eseguire `python3 tools/check.py --style --browser` e le prove in Firefox e in WebKit descritte in [Sviluppo](sviluppo.md#comandi), e annotare l’esito in `docs/collaudo/rapporto.md`.
 5. Proporre la modifica con una pull request. Quando entra in `main` il sito viene pubblicato.
 
 Chi ha già aperto il sito vede la versione nuova quando ha chiuso tutte le sue pagine: fino ad allora continua a usare quella che aveva, completa.

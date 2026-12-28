@@ -67,7 +67,7 @@ Le cinque versioni distinte da Kirchner. Salendo l’ipotesi dice di più, e cor
 
 L’ordine ha una conseguenza che riguarda il metodo. Le prime due versioni sono confermate da un gran numero di osservazioni, e nessuno le contesta. Sostenere che la vita influisce sull’ambiente equivale a constatare che l’aria contiene ossigeno. Le ultime tre affermano qualcosa di nuovo, e per ciascuna occorrono prove proprie. Un ragionamento che presenti le prove della prima e concluda per la terza ha cambiato argomento lungo la via. Il lettore che incontri la parola Gaia farà bene a domandarsi, ogni volta, su quale gradino si trovi chi la usa.
 
-Lovelock si corresse su due punti. Nella ristampa del 1987 riconobbe di avere usato con troppa libertà la parola *ottimo*, e parlò da allora di uno stato confortevole. Respinse inoltre l’idea che gli organismi perseguano uno scopo. La regolazione, se esiste, deve essere automatica, come quella del capitolo 1. Resta la versione centrale, detta omeostatica. È quella che questo libro prende sul serio, perché usa un termine del quale i capitoli precedenti hanno precisato il significato.
+Lovelock si corresse su due punti. Nella ristampa del 1987 riconobbe di avere usato con troppa libertà la parola *ottimo*, e parlò da allora di uno stato confortevole. Respinse inoltre l’idea che gli organismi perseguano uno scopo. La regolazione, se esiste, deve essere automatica, come quella del capitolo 1. Resta la versione centrale, detta omeostatica. È quella che questi capitoli prendono sul serio, perché usa un termine del quale i precedenti hanno precisato il significato.
 
 ## Tre indizi e ciò che valgono {#indizi}
 
@@ -228,7 +228,7 @@ Il lettore riconoscerà l’omeostato. Il capitolo 2 aveva elencato ciò che occ
 
 La seconda riga non distingue nulla, benché sia quella citata più spesso. La prima elimina l’ipotesi secondo la quale la vita sarebbe un passeggero. L’ultima favorisce la terza ipotesi, e la favorisce di meno dopo che si è tenuto conto dell’osservatore. Tyrrell ne ricava un verdetto contrario a Gaia nella forma omeostatica, e favorevole a una coevoluzione senza esito garantito. Altri, fra i quali Lenton, ritengono che la regolazione sia reale in alcuni cicli e che il problema sia di spiegarne l’origine. Lo scrittore Ferris Jabr, che ha raccolto molti esempi dell’azione della vita sul pianeta, preferisce parlare della Terra come di un essere vivente, e intende la parola in un senso più largo di quello dei biologi.
 
-Questo libro non deciderà la questione con una definizione. Il capitolo 3 aveva mostrato che la stabilità è un indizio di regolazione e che non ne costituisce una prova. Ora si può precisare che cosa manchi. Occorre un anello di cui si conoscano le parti, il segno e la velocità, e si deve poter dire che cosa accadrebbe se venisse interrotto. Una prova di questo genere non dipende da chi osserva, perché il funzionamento di un anello si può studiare anche in un pianeta destinato a fallire.
+Queste pagine non decideranno la questione con una definizione. Il capitolo 3 aveva mostrato che la stabilità è un indizio di regolazione e che non ne costituisce una prova. Ora si può precisare che cosa manchi. Occorre un anello di cui si conoscano le parti, il segno e la velocità, e si deve poter dire che cosa accadrebbe se venisse interrotto. Una prova di questo genere non dipende da chi osserva, perché il funzionamento di un anello si può studiare anche in un pianeta destinato a fallire.
 
 ## Dall’isola alla Terra {#terra}
 

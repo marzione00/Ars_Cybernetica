@@ -60,7 +60,7 @@ The share of well-founded alarms when the intrusions are two in a hundred thousa
 
 To understand how a system can remain in a state after its cause has disappeared, Silene started from a simpler case, in which the defence makes no mistakes. The mechanic Alnus had a crew that cleaned the machines that were struck. When these were few the crew found and cleaned them in proportion to their number. When they were many every man was busy, and the work done in a day could not exceed a maximum.
 
-Grégoire Nicolis and Ilya Prigogine present the same model for the immune response against the cells of a tumour. The idea comes from a work of 1978 by Ricardo Garay and René Lefever. The cytotoxic cells bind to a target, destroy it and become free again. As long as targets are rare the cells are left waiting, when they abound all the cells are engaged and the destruction proceeds at a constant rate. The application to machines is a choice of this book, and keeps the form of the equations.
+Grégoire Nicolis and Ilya Prigogine present the same model for the immune response against the cells of a tumour. The idea comes from a work of 1978 by Ricardo Garay and René Lefever. The cytotoxic cells bind to a target, destroy it and become free again. As long as targets are rare the cells are left waiting, when they abound all the cells are engaged and the destruction proceeds at a constant rate. The application to machines is a choice made in these pages, and keeps the form of the equations.
 
 ```figura nome=squadra
 The machines that are struck and those that are cleaned in a day. The circle that is lit marks the stable equilibrium, the other the threshold.

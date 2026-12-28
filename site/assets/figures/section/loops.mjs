@@ -1,4 +1,4 @@
-// The loops of the book, one for each chapter: where each one runs on the island, what answers to it on the Earth.
+// The loops of the island, one for each chapter: where each one runs on the island, what answers to it on the Earth.
 import { it } from '../../common/i18n.mjs';
 
 /** place: the centre of the loop in the section; wide: the half axes of the ring that marks it. */

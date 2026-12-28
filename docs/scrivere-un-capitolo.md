@@ -12,7 +12,7 @@ copertina: porto
 ---
 ```
 
-`copertina` è il nome di una figura. Titolo, parte, simbolo e domanda del capitolo stanno in `site/assets/book/chapters.mjs`.
+`copertina` è il nome di una figura. Titolo, parte, simbolo e domanda del capitolo stanno in `site/assets/chapters/chapters.mjs`.
 
 ## Sezioni e testo
 
@@ -24,7 +24,7 @@ Una sezione comincia con `## Titolo {#nome}`; i nomi sono uguali nelle due lingu
 |---|---|
 | ` ```figura nome=stampo ` | la didascalia; la figura è una di `site/assets/figures/index.mjs` e riceve il numero dalla posizione |
 | ` ```banco nome=lacune titolo="…" vista=strings ` | un programma, che nella pagina diventa un esperimento con i suoi cursori |
-| ` ```laboratorio nome=life ` | un rimando a una delle pagine interattive elencate in `tools/book/frame.mjs`; il testo dice che cosa vi si può fare |
+| ` ```laboratorio nome=life ` | un rimando a una delle pagine interattive elencate in `tools/pages/frame.mjs`; il testo dice che cosa vi si può fare |
 | ` ```calcolo titolo="…" ` | testo aperto dal livello matematico |
 | ` ```avanzato titolo="…" ` | testo aperto dal livello avanzato |
 
@@ -38,7 +38,7 @@ Un esercizio comincia con `### Esercizio: Titolo {#nome}`, in inglese `### Exerc
 |---|---|
 | `suggerimento` | uno o più, mostrati uno alla volta |
 | `risposta` | la soluzione ragionata di un esercizio da svolgere a mano |
-| `inizio`, `soluzione`, `sbagliata` | i programmi di un esercizio dell’officina; `sbagliata` è una risposta plausibile che la verifica deve respingere |
+| `inizio`, `soluzione`, `sbagliata` | i programmi di un esercizio della fucina; `sbagliata` è una risposta plausibile che la verifica deve respingere |
 
 La verifica confronta ciò che i due programmi calcolano: con `confronta=valori`, che è il caso ordinario, le medie dei valori mostrati su ventiquattro campioni; con `confronta=andamento` il corso degli stati.
 

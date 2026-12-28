@@ -1,6 +1,6 @@
 # Guida di stile
 
-Il libro segue l’impostazione di [Ars Inferendi](https://github.com/marzione00/Ars_Inferendi): capitoli lunghi, un problema storico come punto di partenza, una vicenda che attraversa i capitoli, esperimenti collocati nel punto in cui il ragionamento li richiede. Il [capitolo 5](../site/content/it/chapters/05-proprio.md), scritto per primo, ne è un esempio. Il formato dei file è descritto in [Scrivere un capitolo](scrivere-un-capitolo.md).
+Ars Cybernetica segue l’impostazione di [Ars Inferendi](https://github.com/marzione00/Ars_Inferendi): capitoli lunghi, un problema storico come punto di partenza, una vicenda che attraversa i capitoli, esperimenti collocati nel punto in cui il ragionamento li richiede. Il [capitolo 5](../site/content/it/chapters/05-proprio.md), scritto per primo, ne è un esempio. Il formato dei file è descritto in [Scrivere un capitolo](scrivere-un-capitolo.md).
 
 ## Il lavoro del testo
 
@@ -10,7 +10,9 @@ Il lettore deve comprendere una difficoltà prima che compaia il nome della teor
 
 - Registro accademico, con periodi articolati che rendono esplicito il rapporto di causa, condizione o conseguenza. Un paragrafo segue un ragionamento.
 - Ogni affermazione è dimostrata, calcolata in un caso esplicito oppure attribuita a una fonte.
-- Un termine tecnico è definito prima di essere usato e conserva lo stesso nome in tutto il libro.
+- Un termine tecnico è definito prima di essere usato e conserva lo stesso nome in tutti i capitoli.
+- Ars Cybernetica è un percorso interattivo, in inglese *interactive path*, come gli altri moduli della raccolta. «Libro» si dice soltanto delle opere citate; nel testo si scrive «questi capitoli», «queste pagine», «la seconda parte».
+- L’ambiente nel quale si scrivono i programmi è la fucina, in inglese *forge*: nel mito quella di Efesto sta sopra Tifone, che dà il nome al vulcano di Themis. «Officina» compare soltanto nella vicenda, per le fabbriche del continente.
 - Sono escluse le antitesi ornamentali del tipo «non A, ma B», le domande retoriche, le frasi nominali, le chiuse sentenziose, le serie ternarie a effetto, i trattini lunghi, gli annunci di ciò che il testo sta per fare.
 - Le domande trovano posto negli esercizi, nella pagina di ingresso e in bocca ai personaggi.
 - La media attesa è di circa venti parole per periodo, con forti oscillazioni. Le frasi brevi servono a fissare un fatto.
@@ -39,7 +41,7 @@ I nomi sono quelli di piante mediterranee. Alla prima comparsa in un capitolo il
 5. Un confronto esplicito fra organismo, macchina e biosfera, con ciò che non si trasferisce dall’uno all’altra.
 6. La sezione *Dall’isola alla Terra*, con lo spaccato di Themis e l’anello del capitolo. Vi si dice che cosa il risultato permette di affermare del pianeta, e che cosa no.
 7. La domanda che apre il capitolo successivo.
-8. Quattro esercizi, due da svolgere a mano e due nell’officina, e le letture.
+8. Quattro esercizi, due da svolgere a mano e due nella fucina, e le letture.
 
 Un capitolo comprende da 3.300 a 5.500 parole, esercizi compresi, e una decina di figure.
 
@@ -51,7 +53,7 @@ Il testo sempre visibile si regge da solo e contiene le cautele che cambiano il 
 
 - Isometria per i luoghi, gli apparecchi e le trasformazioni. Disegno piano per contare, misurare e confrontare.
 - Ogni momento ha una frase compiuta, comprensibile anche senza guardare il disegno. La didascalia dice che cosa la figura rappresenta e quali convenzioni usa.
-- I valori mostrati sono calcolati dalle stesse funzioni dell’officina.
+- I valori mostrati sono calcolati dalle stesse funzioni della fucina.
 - Menta per il sistema in esame, ambra per ciò che è stato riconosciuto o scelto, azzurro per il proprio e per i riferimenti, rosso per l’errore e lo scarto. Nessuna informazione è affidata al solo colore.
 
 ## Numeri
@@ -75,4 +77,4 @@ Dove una fonte usa simboli diversi si adottano quelli di questa tabella e lo si 
 
 ## Le due lingue
 
-La versione inglese espone lo stesso argomento e gli stessi calcoli, e rispetta la sintassi della lingua d’arrivo. I programmi coincidono salvo i commenti e le etichette. L’isola si chiama *Themis* e il vulcano *Typhon*, i nomi delle persone e delle serre restano gli stessi, il Timo diventa *the Thymus*; il proprio è *self*, l’estraneo *nonself* o *foreign*, le lacune sono *holes*, il banco è *bench*, l’officina *workshop*.
+La versione inglese espone lo stesso argomento e gli stessi calcoli, e rispetta la sintassi della lingua d’arrivo. I programmi coincidono salvo i commenti e le etichette. L’isola si chiama *Themis* e il vulcano *Typhon*, i nomi delle persone e delle serre restano gli stessi, il Timo diventa *the Thymus*; il proprio è *self*, l’estraneo *nonself* o *foreign*, le lacune sono *holes*, il banco è *bench*, la fucina *forge*.

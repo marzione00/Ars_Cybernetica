@@ -1,9 +1,9 @@
-// The page of the workshop: the parts are empty, lab/main.mjs fills them.
+// The page of the forge: the parts are empty, lab/main.mjs fills them.
 import { both } from '../../site/assets/common/i18n.mjs';
-import { titleOf } from '../../site/assets/book/chapters.mjs';
+import { titleOf } from '../../site/assets/chapters/chapters.mjs';
 import { NAME, byPart, escape, page, place } from './frame.mjs';
 
-export function workshopPage() {
+export function forgePage() {
   const where = place('lab.html', 'lab.html');
   const [study, code, result] = both(['Studio', 'Programma', 'Sistema'], ['Study', 'Program', 'System']);
   const tab = (name, text, first) =>
@@ -20,7 +20,7 @@ export function workshopPage() {
     ].join('\n'),
   );
   const main = `  <main id="lab" data-area="study">
-    <h1 class="sr-only">${both('Officina', 'Workshop')}</h1>
+    <h1 class="sr-only">${both('Fucina', 'Forge')}</h1>
     <section id="study" class="area" aria-label="${study}">
       <p class="which"><label for="chapter">${both('Capitolo', 'Chapter')}</label>
         <select id="chapter">
@@ -54,7 +54,7 @@ ${panel('guide', false)}
       <div id="panel-machine" class="panel"></div>
     </section>
   </main>`;
-  const bar = `  <nav class="areas-bar" aria-label="${both('Parti dell’officina', 'Parts of the workshop')}">
+  const bar = `  <nav class="areas-bar" aria-label="${both('Parti della fucina', 'Parts of the forge')}">
     <button type="button" data-area="study" aria-pressed="true">${study}</button>
     <button type="button" data-area="code" aria-pressed="false">${code}</button>
     <button type="button" data-area="result" aria-pressed="false">${result}</button>
@@ -64,12 +64,12 @@ ${panel('guide', false)}
     where.file,
     page({
       where,
-      title: `${both('Officina', 'Workshop')} · ${NAME}`,
+      title: `${both('Fucina', 'Forge')} · ${NAME}`,
       description: both(
         'Un editor per descrivere sistemi regolati e sistemi immunitari artificiali, ed eseguirli un’istruzione alla volta.',
         'An editor to describe regulated systems and artificial immune systems, and to run them one instruction at a time.',
       ),
-      styles: ['book/prose', 'machine/machine', 'lab/lab'],
+      styles: ['chapters/prose', 'machine/machine', 'lab/lab'],
       script: 'lab/main',
       background: false,
       current: 'lab',

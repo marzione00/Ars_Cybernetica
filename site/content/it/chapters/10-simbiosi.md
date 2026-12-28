@@ -16,7 +16,7 @@ La storia della cellula con nucleo come un albero i cui rami si ricongiungono. I
 
 L’idea aveva avuto alcuni precursori. Il russo Konstantin Merezhkovsky l’aveva proposta per i cloroplasti nel 1905, l’americano Ivan Wallin per i mitocondri negli anni Venti. Erano stati derisi o dimenticati, e Margulis non conosceva il primo quando scrisse. Il suo merito fu di riformularla nella lingua della biologia cellulare, in modo che si potesse stabilire se era falsa. Se i mitocondri sono antichi batteri devono avere conservato qualcosa di quella condizione, e l’articolo indicava dove cercarlo.
 
-Per la parte del libro che si è appena conclusa la conseguenza è imbarazzante. Per cinque capitoli il proprio e l’estraneo sono stati due insiemi separati, da distinguere con la massima cura. Secondo Margulis una parte del proprio è un estraneo che non se n’è mai andato.
+Per la parte che si è appena conclusa la conseguenza è imbarazzante. Per cinque capitoli il proprio e l’estraneo sono stati due insiemi separati, da distinguere con la massima cura. Secondo Margulis una parte del proprio è un estraneo che non se n’è mai andato.
 
 ## Che cosa si doveva trovare {#prove}
 

@@ -3,11 +3,11 @@
 // node tools/translations.mjs puts it in order and says which translations are missing.
 
 export default {
-  // book/chapter.mjs
+  // chapters/chapter.mjs
   'Restano aperti il racconto, le figure e i banchi.': 'The story, the figures and the benches stay open.',
   'Si aprono anche i calcoli.': 'The calculations are opened too.',
   'Si aprono i calcoli e le dimostrazioni.': 'The calculations and the proofs are opened.',
-  // book/chapters.mjs
+  // chapters/chapters.mjs
   Regolazione: 'Regulation',
   'Come un sistema mantiene uno stato: per correzione, per tentativi, per la sua stessa composizione.':
     'How a system keeps a state: by correction, by trial, by its very composition.',
@@ -101,7 +101,7 @@ export default {
   'Chi governa un’isola senza governatore?': 'Who governs an island without a governor?',
   'Le tre origini della regolazione, che sono la selezione, il progetto e l’ordine spontaneo, applicate alla macchina, all’organismo e alla biosfera.':
     'The three origins of regulation, which are selection, design and spontaneous order, applied to the machine, the organism and the biosphere.',
-  // book/check.mjs
+  // chapters/check.mjs
   'Corretto.': 'Correct.',
   'Riga {0}. ': 'Line {0}. ',
   'Il programma mostra {0} valori, mentre ne sono richiesti {1}.':
@@ -2164,8 +2164,8 @@ export default {
   'Il programma non è ancora stato eseguito.': 'The program has not been run yet.',
   'Questo programma proviene da un collegamento. Conviene leggerlo prima di premere Esegui.':
     'This program comes from a link. It is best read before pressing Run.',
-  'Apri l’officina in una scheda propria.': 'Open the workshop in a tab of its own.',
-  'L’officina non si apre dentro un’altra pagina.': 'The workshop does not open inside another page.',
+  'Apri la fucina in una scheda propria.': 'Open the forge in a tab of its own.',
+  'La fucina non si apre dentro un’altra pagina.': 'The forge does not open inside another page.',
   // lab/sharing.mjs
   'sistema.txt': 'system.txt',
   'Il programma è troppo lungo per un collegamento. Si può scaricare il file.':

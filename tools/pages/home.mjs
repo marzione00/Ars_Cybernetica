@@ -1,6 +1,6 @@
-// The first page: the parts of the book with their chapters.
+// The first page: the four parts with their chapters.
 import { EN, both } from '../../site/assets/common/i18n.mjs';
-import { CHAPTERS, titleOf } from '../../site/assets/book/chapters.mjs';
+import { CHAPTERS, titleOf } from '../../site/assets/chapters/chapters.mjs';
 import { drawn } from '../../site/assets/figures/index.mjs';
 import { drawing, manuscript } from './chapter.mjs';
 import { LABS, NAME, ROMAN, SUBTITLE, byPart, escape, labAddress, labLink, page, place } from './frame.mjs';
@@ -31,7 +31,7 @@ export async function homePage() {
 ${chapters.map(card).join('\n')}
       </ol>
     </section>`;
-  /** A place where one works on a model: the workshop, or a laboratory. */
+  /** A place where one works on a model: the forge, or a laboratory. */
   const door = (symbol, address, name, about) => `    <section class="door">
       ${stand(symbol)}
       <div>
@@ -45,11 +45,11 @@ ${chapters.map(card).join('\n')}
         <h1>Ars <em>Cybernetica</em></h1>
         <p class="ask">${SUBTITLE}</p>
         <p class="motto" lang="la">sine gubernatore</p>
-        <p class="tools"><a class="button primary" href="${where.home}${CHAPTERS[0].path}/">${both('Comincia dal capitolo 1', 'Begin with chapter 1')}</a> <a class="button" href="${labLink(where)}">${both('Apri l’officina', 'Open the workshop')}</a></p>
+        <p class="tools"><a class="button primary" href="${where.home}${CHAPTERS[0].path}/">${both('Comincia dal capitolo 1', 'Begin with chapter 1')}</a> <a class="button" href="${labLink(where)}">${both('Apri la fucina', 'Open the forge')}</a></p>
       </div>
       <p class="lead">${both(
-        'Un libro online sui sistemi che si regolano, con un’officina per costruirli. La prima parte tratta delle macchine che correggono un errore e dell’ordine che si forma da sé, la seconda dei sistemi immunitari e dei virus informatici, la terza della biosfera e della teoria di Gaia, la quarta mette a confronto i regolatori incontrati. Il filo che le unisce è una domanda antica, chi governi quando il posto del governatore è vuoto. La accompagna la vicenda di Themis, un’isola vulcanica nella quale quel posto non è mai stato occupato. I calcoli si svolgono nel browser, senza registrazione né installazioni.',
-        'An online book about systems that regulate themselves, with a workshop to build them. The first part deals with machines that correct an error and with order that forms by itself, the second with immune systems and computer viruses, the third with the biosphere and Gaia theory, and the fourth compares the regulators met along the way. The thread that joins them is an ancient question, who governs when the governor’s place is empty. It is accompanied by the story of Themis, a volcanic island where that place has never been filled. The calculations take place in the browser, with no registration and nothing to install.',
+        'Un percorso interattivo sui sistemi che si regolano, con una fucina per costruirli. La prima parte tratta delle macchine che correggono un errore e dell’ordine che si forma da sé, la seconda dei sistemi immunitari e dei virus informatici, la terza della biosfera e della teoria di Gaia, la quarta mette a confronto i regolatori incontrati. Il filo che le unisce è una domanda antica, chi governi quando il posto del governatore è vuoto. La accompagna la vicenda di Themis, un’isola vulcanica nella quale quel posto non è mai stato occupato. I calcoli si svolgono nel browser, senza registrazione né installazioni.',
+        'An interactive path through systems that regulate themselves, with a forge to build them. The first part deals with machines that correct an error and with order that forms by itself, the second with immune systems and computer viruses, the third with the biosphere and Gaia theory, and the fourth compares the regulators met along the way. The thread that joins them is an ancient question, who governs when the governor’s place is empty. It is accompanied by the story of Themis, a volcanic island where that place has never been filled. The calculations take place in the browser, with no registration and nothing to install.',
       )}</p>
     </div>
 ${EN ? '' : '    <p id="english" class="again" lang="en" hidden><a class="button" href="en/" hreflang="en">This site is also available in English</a></p>\n'}    <section class="isle" aria-label="${both('L’isola di Themis', 'The island of Themis')}">
@@ -67,10 +67,10 @@ ${byPart(part)}
 ${door(
   'omeostato',
   labLink(where),
-  both('L’officina', 'The workshop'),
+  both('La fucina', 'The forge'),
   both(
-    'Ogni esperimento del libro è un programma di poche righe. L’officina lo apre in un editor, lo esegue un’istruzione alla volta e disegna le stringhe, gli andamenti e gli anelli causali che ne risultano.',
-    'Every experiment in the book is a program of a few lines. The workshop opens it in an editor, runs it one instruction at a time and draws the strings, the courses and the causal loops that result.',
+    'Ogni esperimento dei capitoli è un programma di poche righe. La fucina lo apre in un editor, lo esegue un’istruzione alla volta e disegna le stringhe, gli andamenti e gli anelli causali che ne risultano.',
+    'Every experiment in the chapters is a program of a few lines. The forge opens it in an editor, runs it one instruction at a time and draws the strings, the courses and the causal loops that result.',
   ),
 )}
 ${LABS.map(one => door(one.symbol, labAddress(where, one), one.title, one.about)).join('\n')}
@@ -81,8 +81,8 @@ ${LABS.map(one => door(one.symbol, labAddress(where, one), one.title, one.about)
       where,
       title: `${NAME} · ${SUBTITLE}`,
       description: both(
-        'Un libro online con officina su cibernetica, sistemi immunitari, virus informatici e teoria di Gaia.',
-        'An online book with a workshop on cybernetics, immune systems, computer viruses and Gaia theory.',
+        'Un percorso interattivo su cibernetica, sistemi immunitari, virus informatici e teoria di Gaia, con una fucina di esperimenti.',
+        'An interactive path on cybernetics, immune systems, computer viruses and Gaia theory, with a forge of experiments.',
       ),
       styles: ['common/page', 'home/home', 'figures/figures'],
       script: 'home/home',

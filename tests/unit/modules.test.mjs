@@ -84,7 +84,7 @@ test('le parti del sito dipendono l’una dall’altra in una sola direzione', (
     'system',
     'figures',
     'machine',
-    'book',
+    'chapters',
     'lab',
     'play',
     'relief',

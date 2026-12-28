@@ -1,4 +1,4 @@
-// Matches without a reader, to see how often the island is still habitable at the end. The question is that of the book:
+// Matches without a reader, to see how often the island is still habitable at the end. The question is that of the chapters:
 // whether a regulation can arise among players who mind only themselves.
 import { proceed } from './rivals.mjs';
 import { SPECIES } from './rules.mjs';

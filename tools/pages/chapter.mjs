@@ -3,9 +3,9 @@ import { readFileSync } from 'node:fs';
 import { LANG, both } from '../../site/assets/common/i18n.mjs';
 import { el, svg } from '../../site/assets/common/dom.mjs';
 import { markdownMarkup } from '../../site/assets/common/markdown.mjs';
-import { CHAPTERS, PARTS, titleOf } from '../../site/assets/book/chapters.mjs';
-import { program } from '../../site/assets/book/program.mjs';
-import { blocksOf, readChapter } from '../../site/assets/book/read.mjs';
+import { CHAPTERS, PARTS, titleOf } from '../../site/assets/chapters/chapters.mjs';
+import { program } from '../../site/assets/chapters/program.mjs';
+import { blocksOf, readChapter } from '../../site/assets/chapters/read.mjs';
 import { drawn } from '../../site/assets/figures/index.mjs';
 import { grid, reasons } from '../../site/assets/machine/repertoire.mjs';
 import { chart, states } from '../../site/assets/machine/map.mjs';
@@ -135,7 +135,7 @@ function writers(number, lab, where) {
 ${program(text)
   .toString()
   .replace('class="explained"', `class="explained" data-program="${escape(text)}"`)}
-<p class="tools"><a class="button" href="${lab(`${both('banco', 'bench')}=${name}`)}">${both('Modificalo nell’officina', 'Change it in the workshop')}</a></p>
+<p class="tools"><a class="button" href="${lab(`${both('banco', 'bench')}=${name}`)}">${both('Modificalo nella fucina', 'Change it in the forge')}</a></p>
 </details>
 </section>`,
     exercise: one => exercise(one, lab),
@@ -149,13 +149,13 @@ async function sectionMarkup({ id, title, blocks }, write) {
 ${inside.join('\n')}
 </section>`;
 }
-const opening = ({ number, part, title }, book, cover, workshop) => `    <header class="opening">
+const opening = ({ number, part, title }, book, cover, forge) => `    <header class="opening">
       <div>
         <p class="eyebrow">${both('Parte', 'Part')} ${ROMAN[part]} · ${escape(PARTS[part].name)} / ${both('Capitolo', 'Chapter')} ${number}</p>
         <h1>${escape(title[0])} <em>${escape(title[1])}</em></h1>
         <p class="ask">${inline(book.sottotitolo)}</p>
         <p class="lead">${inline(book.apertura)}</p>
-        <p class="tools"><a class="button primary" href="#testo">${both('Inizia a leggere', 'Start reading')}</a> <a class="button" href="${workshop}">${both('Vai all’officina', 'Go to the workshop')}</a></p>
+        <p class="tools"><a class="button primary" href="#testo">${both('Inizia a leggere', 'Start reading')}</a> <a class="button" href="${forge}">${both('Vai alla fucina', 'Go to the forge')}</a></p>
       </div>
       <div class="cover">${cover}</div>
     </header>`;
@@ -187,13 +187,13 @@ export async function chapterPage(chapter) {
   const { number, path } = chapter;
   const where = place(`${path}/index.html`, `${path}/index.html`);
   const book = manuscript(chapter);
-  const workshop = labLink(where, `?${both('capitolo', 'chapter')}=${number}`);
-  const write = writers(number, query => `${workshop}&amp;${query}`, where);
+  const forge = labLink(where, `?${both('capitolo', 'chapter')}=${number}`);
+  const write = writers(number, query => `${forge}&amp;${query}`, where);
   const sections = [];
   for (const section of book.sections) sections.push(await sectionMarkup(section, write));
   const main = `  <div id="progress" aria-hidden="true"></div>
   <main class="page book">
-${opening(chapter, book, await drawing(book.copertina), workshop)}
+${opening(chapter, book, await drawing(book.copertina), forge)}
     <div class="columns">
 ${aside(book)}
       <article class="prose" id="testo">
@@ -208,8 +208,8 @@ ${onward(chapter, where.home)}
       where,
       title: `${titleOf(chapter)} · ${NAME}`,
       description: chapter.about,
-      styles: ['common/page', 'book/prose', 'figures/figures', 'machine/machine', 'book/book'],
-      script: 'book/chapter',
+      styles: ['common/page', 'chapters/prose', 'figures/figures', 'machine/machine', 'chapters/chapter'],
+      script: 'chapters/chapter',
       figures: blocksOf(book, 'figure').map(({ name }) => name),
       part: chapter.part,
       current: path,
@@ -220,14 +220,14 @@ ${onward(chapter, where.home)}
 function exercise(one, lab) {
   const { id, title, text, hints, answer, start } = one;
   return `<section class="exercise" id="${id}">
-<p class="eyebrow">${start ? both('Esercizio nell’officina', 'Exercise in the workshop') : both('Esercizio', 'Exercise')}</p>
+<p class="eyebrow">${start ? both('Esercizio nella fucina', 'Exercise in the forge') : both('Esercizio', 'Exercise')}</p>
 <h3>${escape(title)}</h3>
 ${prose(text)}
 <ol class="hints">
 ${hints.map(hint => `<li>${inline(hint)}</li>`).join('\n')}
 </ol>
 <div class="tools">
-${start ? `<a class="button primary" href="${lab(`${both('esercizio', 'exercise')}=${id}`)}">${both('Svolgilo nell’officina', 'Do it in the workshop')}</a>` : ''}<button type="button" class="hint" hidden>${both('Suggerimento', 'Hint')}</button>
+${start ? `<a class="button primary" href="${lab(`${both('esercizio', 'exercise')}=${id}`)}">${both('Svolgilo nella fucina', 'Do it in the forge')}</a>` : ''}<button type="button" class="hint" hidden>${both('Suggerimento', 'Hint')}</button>
 </div>
 ${answer ? `<details class="answer"><summary>${both('Soluzione', 'Solution')}</summary><div>${prose(answer)}</div></details>` : ''}
 </section>`;

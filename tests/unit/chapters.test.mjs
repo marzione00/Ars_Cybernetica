@@ -2,10 +2,10 @@
 // the same structure. The numbers quoted in the text are checked chapter by chapter, in chapter-05 and the others.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { ENGLISH_FILES, FILES, book, source } from '../support/books.mjs';
-import { check } from '../../site/assets/book/check.mjs';
-import { CHAPTERS, PARTS } from '../../site/assets/book/chapters.mjs';
-import { blocksOf } from '../../site/assets/book/read.mjs';
+import { ENGLISH_FILES, FILES, manuscript, source } from '../support/manuscripts.mjs';
+import { check } from '../../site/assets/chapters/check.mjs';
+import { CHAPTERS, PARTS } from '../../site/assets/chapters/chapters.mjs';
+import { blocksOf } from '../../site/assets/chapters/read.mjs';
 import { NAMES, drawn } from '../../site/assets/figures/index.mjs';
 import { mathMarkup } from '../../site/assets/common/math.mjs';
 import { compile } from '../../site/assets/system/compile.mjs';
@@ -43,7 +43,7 @@ test('l’elenco dei capitoli e i manoscritti si corrispondono', () => {
   for (const { part, title } of CHAPTERS) assert.ok(PARTS[part] && title.length === 2);
 });
 for (const file of FILES) {
-  const [here, there] = LANGUAGES.map(lang => book(lang, file));
+  const [here, there] = LANGUAGES.map(lang => manuscript(lang, file));
   test(`${file}: le due lingue hanno la stessa struttura`, () => {
     const shape = chapter =>
       chapter.sections.map(({ id, blocks }) => [
@@ -69,7 +69,7 @@ for (const file of FILES) {
   });
   test(`${file}: ogni programma si esegue e ogni esercizio distingue le risposte`, () => {
     for (const lang of LANGUAGES) {
-      const chapter = book(lang, file);
+      const chapter = manuscript(lang, file);
       for (const [name, text] of programs(chapter))
         assert.ok(run(compile(text)).shown.length, `${lang} ${name}`);
       const names = blocksOf(chapter, 'bench').map(({ name }) => name);
@@ -105,7 +105,7 @@ for (const file of FILES) {
 }
 test('ogni banco è abbastanza leggero per la curva, che ne calcola otto campioni per punto', () => {
   for (const file of FILES)
-    for (const { name, text } of blocksOf(book('it', file), 'bench')) {
+    for (const { name, text } of blocksOf(manuscript('it', file), 'bench')) {
       const program = compile(text);
       const times = program.chance ? 8 : 1;
       assert.equal(samples(program, { times, work: WORK }).length, times, `${file} ${name}`);

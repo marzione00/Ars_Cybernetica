@@ -210,7 +210,7 @@ The average height of the summits reached by a species, according to the links b
 
 If every trait depends on all the others the situation grows worse as their number increases. The height of the summits reached falls towards one half, and a very complicated species ends up, after the whole of its history, a little above a combination drawn by lot. Kauffman speaks of a complexity catastrophe. To this a second limit is added. Every generation introduces copying errors, and beyond a certain quantity of information selection can no longer eliminate them as rapidly as they are produced. Manfred Eigen calculated it in 1971, and chapter 10 will show how some short messages can get round it by helping one another in a circle. In both cases the organism possesses the typical properties of the set from which it comes, and selection is not enough to take it away from them.
 
-Hence his conclusion, which is one of the most debated theses of the book. When an ordered trait is found in almost all living beings there are two explanations. Selection may have produced it, or it may have been unable to avoid it. To distinguish them one needs to know what order would be found in any case, and to know that one must build a set of systems at random and measure it.
+Hence his conclusion, which is among his most debated theses. When an ordered trait is found in almost all living beings there are two explanations. Selection may have produced it, or it may have been unable to avoid it. To distinguish them one needs to know what order would be found in any case, and to know that one must build a set of systems at random and measure it.
 
 ## What a gift is worth {#limiti}
 

@@ -1,4 +1,4 @@
-// The regulators of the book against the three conditions: done by themselves, done by someone else, or missing.
+// The regulators of the chapters against the three conditions: done by themselves, done by someone else, or missing.
 import { it } from '../../common/i18n.mjs';
 import { Sheet } from '../engine/sheet.mjs';
 

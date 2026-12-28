@@ -22,7 +22,7 @@ import { FUNCTIONS } from '../../site/assets/system/functions.mjs';
 import { links, loops } from '../../site/assets/system/loop.mjs';
 import { generator } from '../../site/assets/system/random.mjs';
 import { run, samples } from '../../site/assets/system/run.mjs';
-import { check } from '../../site/assets/book/check.mjs';
+import { check } from '../../site/assets/chapters/check.mjs';
 import { prepare } from '../../tools/dom.mjs';
 
 prepare('it');

@@ -1,4 +1,4 @@
-# Il linguaggio dell’officina
+# Il linguaggio della fucina
 
 Un programma descrive un sistema con poche istruzioni, ciascuna chiusa da un punto e virgola. Le parole sono le stesse nelle due lingue. Due barre `//` introducono un commento, `/* … */` ne racchiude uno più lungo.
 
@@ -16,7 +16,7 @@ Un nome si dichiara prima di usarlo e una volta sola. Un parametro con estremi e
 
 **Operazioni**, dalla più forte: `^` (da destra), il segno `-`, `*` e `/`, `+` e `-`, i confronti `< <= > >= == !=`, che valgono 1 o 0. `t` è il tempo, `pi` è π.
 
-**Stringhe.** Un insieme di stringhe ha una lunghezza comune, da 2 a 32 bit. L’elenco delle funzioni, con un esempio per ciascuna, è nella guida dell’officina e in `site/assets/system/functions.mjs`. Il lavoro sulle stringhe non può comparire in una velocità né in un valore che cambia nel tempo: si calcola prima, con `let`.
+**Stringhe.** Un insieme di stringhe ha una lunghezza comune, da 2 a 32 bit. L’elenco delle funzioni, con un esempio per ciascuna, è nella guida della fucina e in `site/assets/system/functions.mjs`. Il lavoro sulle stringhe non può comparire in una velocità né in un valore che cambia nel tempo: si calcola prima, con `let`.
 
 **Reti.** `grid`, `web` e `hubs` costruiscono una rete di macchine, `rewire`, `protect` e `protecthubs` la modificano. `outbreak` e `alarm` vi fanno correre una scheda e ne danno il corso, che `struck`, `peak` e `lasts` misurano. Una rete ha da 4 a 2.000 macchine.
 

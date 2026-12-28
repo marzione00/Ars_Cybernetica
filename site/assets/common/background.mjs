@@ -1,7 +1,7 @@
 // The background of the pages: a honeycomb crossed by waves of activity, on a canvas that stays still behind the text.
 // From SistemiLab, © 2026 Marzio De Corato and Danilo Bruschi, CC BY-NC-SA 4.0 (sl/js/sfondo.js in
 // https://github.com/marzione00/Archittetura_PUB_), written again with the colours of this site and with a mycelium that
-// grows on the honeycomb. The page says to which part of the book it belongs in the attribute data-part of this script.
+// grows on the honeycomb. The page says to which part it belongs in the attribute data-part of this script.
 // Only on wide screens. Where less motion is preferred, and during the automatic tests, a single frame is drawn.
 import { Mycelium, chance } from './mycelium.mjs';
 

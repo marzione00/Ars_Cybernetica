@@ -1,4 +1,4 @@
-// Formulas: from the notation of LaTeX, for the part used in the book, to MathML. The text is escaped before it becomes
+// Formulas: from the notation of LaTeX, for the part used in the chapters, to MathML. The text is escaped before it becomes
 // markup. From Ars Programmandi, with the matrices added.
 export const escapeHTML = text =>
   String(text).replace(

@@ -1,4 +1,4 @@
-"""The book and its workshop as a reader uses them: first page, chapter, benches, editor, exercises, phone, paper."""
+"""The chapters and the forge as a reader uses them: first page, chapter, benches, editor, exercises, phone, paper."""
 
 import re
 from pathlib import Path
@@ -126,7 +126,7 @@ def reading(page, base):
     report('esercizi a mano: suggerimenti uno alla volta, soluzione')
 
 
-def workshop(page, base):
+def forge(page, base):
     ready(page, base + 'lab.html')
     typed = page.locator('textarea')
     status = page.locator('.machine .status')
@@ -178,8 +178,8 @@ def workshop(page, base):
     page.reload()
     page.wait_for_selector('html[data-ready=true]')
     expect(choice).to_have_value(number)
-    report('officina: un capitolo dopo l’altro, senza perdere il programma dell’editor')
-    report('officina: esempi, errori sulla riga, viste, file, collegamento, guida')
+    report('fucina: un capitolo dopo l’altro, senza perdere il programma dell’editor')
+    report('fucina: esempi, errori sulla riga, viste, file, collegamento, guida')
 
 
 def exercises(page, base):
@@ -196,7 +196,7 @@ def exercises(page, base):
         card.get_by_role('button', name='Verifica').click()
         expect(card.locator('.passed')).to_be_visible()
         count += 1
-    report(f'esercizi dell’officina: {count} respinti all’inizio e accettati con la soluzione')
+    report(f'esercizi della fucina: {count} respinti all’inizio e accettati con la soluzione')
 
 
 def phone(base):
@@ -238,7 +238,7 @@ def phone(base):
             ).click()
             expect(page.locator('#result')).to_be_visible()
             assert not page.wrong, page.wrong
-    report('telefono: nessuno scorrimento laterale della pagina, officina una parte alla volta')
+    report('telefono: nessuno scorrimento laterale della pagina, fucina una parte alla volta')
 
 
 def plain(base):
@@ -272,13 +272,13 @@ def main():
     with serve() as base:
         with chromium(permissions=['clipboard-read', 'clipboard-write'], reduced_motion='reduce') as context:
             page = watched(context, base)
-            for part in (entry, chapter, reading, workshop, exercises, paper):
+            for part in (entry, chapter, reading, forge, exercises, paper):
                 part(page, base)
                 assert not page.wrong, (part.__name__, page.wrong)
         island(base)
         phone(base)
         plain(base)
-    print('SUPERATA: book')
+    print('SUPERATA: reading')
 
 
 if __name__ == '__main__':

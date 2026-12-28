@@ -1,5 +1,5 @@
 /* What the pages with a title and a text have in common: the first page, the chapters, the laboratories, the credits. The
-   workshop, which fills the whole window, does without it. */
+   forge, which fills the whole window, does without it. */
 .page {
   max-width: 1240px;
   margin: 0 auto;

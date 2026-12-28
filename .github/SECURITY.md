@@ -2,7 +2,7 @@
 
 La versione verificata e i risultati sono in `docs/collaudo/rapporto.md`. Riceve correzioni soltanto la versione pubblicata sul sito.
 
-L’officina è un ambiente didattico. Il sistema immunitario artificiale lavora su stringhe astratte di 32 bit al massimo: non esamina file o processi, non riconosce virus reali e non sostituisce un antivirus. Il generatore di numeri casuali è inadatto a proteggere dati.
+La fucina è un ambiente didattico. Il sistema immunitario artificiale lavora su stringhe astratte di 32 bit al massimo: non esamina file o processi, non riconosce virus reali e non sostituisce un antivirus. Il generatore di numeri casuali è inadatto a proteggere dati.
 
 ## Segnalazioni
 

@@ -181,7 +181,7 @@ show "temperatura" T;
 
 Dal lato freddo le piante rafforzano il termostato. Un riscaldamento le favorisce, esse consumano altra roccia e la correzione è più energica di quella che le rocce compirebbero da sole. Dal lato caldo l’effetto si rovescia, e un riscaldamento che le danneggi indebolisce la correzione fino a mutarla nel suo contrario. Con vulcani molto attivi la Terra può trovarsi in due stati. In uno è verde e ha ventisette gradi. Nell’altro è quasi nuda e ne ha quarantatré. La figura del banco segna con un cerchio vuoto il punto che li separa.
 
-È la terza volta che il libro incontra due stati stabili e una soglia fra di essi, dopo l’isola invasa dalla scheda e il giardino delle margherite. Il prossimo capitolo li cercherà nel clima della Terra, dove uno dei due è già stato visitato.
+È la terza volta che si incontrano due stati stabili e una soglia fra di essi, dopo l’isola invasa dalla scheda e il giardino delle margherite. Il prossimo capitolo li cercherà nel clima della Terra, dove uno dei due è già stato visitato.
 
 ## Le nuvole del plancton {#nuvole}
 

@@ -1,4 +1,4 @@
-// The workshop runs in a page of its own, or in the window of the author's site. Any other page that shows it inside
+// The forge runs in a page of its own, or in the window of the author's site. Any other page that shows it inside
 // itself is refused: it could lead the reader to press something without knowing it.
 //
 // The question is sent to the two addresses of the site, and the browser delivers a message only to the origin it is

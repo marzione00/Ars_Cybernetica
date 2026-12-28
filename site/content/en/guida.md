@@ -1,6 +1,8 @@
-## The workshop
+## The forge
 
-On the left are the examples, the exercises and this guide, in the middle the program, on the right the system that it describes. The **Run** button takes the program to its end and shows its values. **Slow motion** and **Step** follow it one instruction at a time, and each time a sentence says what has been computed.
+The volcano of Themis bears the name of Typhon, the son of Gaia whom Zeus crushed under Etna. In *Prometheus Bound* Hephaestus sits on the top of the same mountain and beats the glowing metal there. From that forge this page takes its name: here the systems of the chapters are built and modified.
+
+The page has three parts: the examples with the exercises and this guide, the program, the system that it describes. On a narrow screen they are seen one at a time. The **Run** button takes the program to its end and shows its values. **Slow motion** and **Step** follow it one instruction at a time, and each time a sentence says what has been computed.
 
 - **Strings**: the sets of strings, one row for each. After a comparison the strings that are recognised are marked, with the bits that decided the recognition.
 - **Network**: the machines with their links, and the course of a card that passes from one to another. The slider of the day goes through it again.
@@ -35,4 +37,4 @@ Every instruction ends with a semicolon. The two signs `//` begin a comment.
 
 The operations are `+ - * / ^` and the comparisons `< <= > >= == !=`, which are 1 when true and 0 when false. Time is written `t`. The equations are integrated with the fourth-order Runge–Kutta method, at constant step.
 
-The strings are abstract sequences of bits, from 2 to 32 long. The workshop does not read files and does not execute the content of the strings.
+The strings are abstract sequences of bits, from 2 to 32 long. The forge does not read files and does not execute the content of the strings.

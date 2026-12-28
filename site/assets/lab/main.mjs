@@ -1,11 +1,11 @@
-// The workshop: the programs of the chapters, the editor, the machine that runs them. The address may ask for a chapter
+// The forge: the programs of the chapters, the editor, the machine that runs them. The address may ask for a chapter
 // (capitolo or chapter), for one of its exercises (esercizio or exercise), or carry a program after the #.
 import { $, tabs } from '../common/dom.mjs';
 import { it } from '../common/i18n.mjs';
 import { header } from '../common/header.mjs';
 import { offline } from '../common/offline.mjs';
 import { admitted } from '../common/portal.mjs';
-import { CHAPTERS } from '../book/chapters.mjs';
+import { CHAPTERS } from '../chapters/chapters.mjs';
 import { Machine } from '../machine/machine.mjs';
 import { Editor } from './editor.mjs';
 import { showGuide } from './guide.mjs';
@@ -137,7 +137,7 @@ async function start() {
 }
 
 if (!(await admitted())) {
-  document.body.replaceChildren(it`Apri l’officina in una scheda propria.`);
-  throw Error(it`L’officina non si apre dentro un’altra pagina.`);
+  document.body.replaceChildren(it`Apri la fucina in una scheda propria.`);
+  throw Error(it`La fucina non si apre dentro un’altra pagina.`);
 }
 await start();

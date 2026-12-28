@@ -15,17 +15,17 @@ const checking = asked === '--check';
 /** Every file of a language: [path, text]. */
 async function pages(lang) {
   prepare(lang);
-  const { CHAPTERS } = await import('../site/assets/book/chapters.mjs');
-  const { homePage } = await import('./book/home.mjs');
-  const { chapterPage } = await import('./book/chapter.mjs');
-  const { workshopPage } = await import('./book/workshop.mjs');
-  const { creditsPage } = await import('./book/credits.mjs');
-  const { laboratoryPages } = await import('./book/labs.mjs');
-  const { ludusPages } = await import('./book/ludus.mjs');
-  const { cohabitantsPage } = await import('./book/cohabitants.mjs');
+  const { CHAPTERS } = await import('../site/assets/chapters/chapters.mjs');
+  const { homePage } = await import('./pages/home.mjs');
+  const { chapterPage } = await import('./pages/chapter.mjs');
+  const { forgePage } = await import('./pages/forge.mjs');
+  const { creditsPage } = await import('./pages/credits.mjs');
+  const { laboratoryPages } = await import('./pages/labs.mjs');
+  const { ludusPages } = await import('./pages/ludus.mjs');
+  const { cohabitantsPage } = await import('./pages/cohabitants.mjs');
   const out = [
     await homePage(),
-    workshopPage(),
+    forgePage(),
     ...ludusPages(),
     ...laboratoryPages(),
     cohabitantsPage(),

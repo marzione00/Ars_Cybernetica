@@ -1,4 +1,4 @@
-// The section of the island, which every chapter shows: the loops that the book has already met, the one of the chapter,
+// The section of the island, which every chapter shows: the loops that have already been met, the one of the chapter,
 // and what answers to it on the Earth. On the first page the loops light up one after another.
 import { it } from '../../common/i18n.mjs';
 import { Sheet } from '../engine/sheet.mjs';

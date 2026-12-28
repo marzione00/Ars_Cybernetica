@@ -1,4 +1,4 @@
-// The guide: how to use the workshop, the language, the table of the functions.
+// The guide: how to use the forge, the language, the table of the functions.
 import { button, el, markup } from '../common/dom.mjs';
 import { LANG, it } from '../common/i18n.mjs';
 import { FUNCTIONS } from '../system/functions.mjs';

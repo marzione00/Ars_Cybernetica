@@ -1,4 +1,4 @@
-// The drawing of a network of machines, for the figures and for the workshop: each machine in its state on a given day,
+// The drawing of a network of machines, for the figures and for the forge: each machine in its state on a given day,
 // with the links along which the card has passed.
 import { svg } from '../../common/dom.mjs';
 import { round } from './space.mjs';

@@ -1,4 +1,4 @@
-// The calculations of chapter 4 that are not in the workshop: what would happen if every place chose its neighbours at
+// The calculations of chapter 4 that are not in the forge: what would happen if every place chose its neighbours at
 // random, and the results of many boards.
 import { LATTICES } from '../../system/life.mjs';
 

@@ -1,11 +1,11 @@
 // The manuscript of a chapter: the heading, then the sections with their blocks. The format is described in
-// docs/scrivere-un-capitolo.md. The pages of the book are written from it, and the workshop reads its exercises.
+// docs/scrivere-un-capitolo.md. The pages of the chapters are written from it, and the forge reads its exercises.
 //
 // A section is { id, title, blocks }. The blocks are:
 //   { kind: 'text', text }
 //   { kind: 'figure', name, text }             text: the caption
 //   { kind: 'bench', name, title, view, text } text: the program
-//   { kind: 'lab', name, text }                name: a page of LABS in tools/book/frame.mjs; text: what one can do there
+//   { kind: 'lab', name, text }                name: a page of LABS in tools/pages/frame.mjs; text: what one can do there
 //   { kind: 'detail', depth, title, text }     depth: 2 for a calculation, 3 for a proof
 //   { kind: 'exercise', id, title, text, hints, answer, start, solution, compare, wrong }
 const FENCE = /^```(\w+)(.*)$/;

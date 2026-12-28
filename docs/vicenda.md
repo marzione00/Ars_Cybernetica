@@ -43,4 +43,4 @@ Il primo capitolo comincia la sera in cui Ilex sbarca, e il secondo cinque giorn
 
 ## Dall’isola alla Terra
 
-Prima della conclusione ogni capitolo porta sul pianeta il risultato appena ricavato, in una sezione con lo stesso nome e con la stessa figura, uno spaccato dell’isola nel quale si accende un anello per volta. La domanda su Gaia accompagna così il libro dall’inizio; le prove si discutono dal capitolo 11 in poi.
+Prima della conclusione ogni capitolo porta sul pianeta il risultato appena ricavato, in una sezione con lo stesso nome e con la stessa figura, uno spaccato dell’isola nel quale si accende un anello per volta. La domanda su Gaia accompagna così il lettore dall’inizio; le prove si discutono dal capitolo 11 in poi.

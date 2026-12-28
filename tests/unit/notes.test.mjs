@@ -2,9 +2,9 @@
 // instructions.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { FILES, book } from '../support/books.mjs';
-import { explained, fit, rows } from '../../site/assets/book/notes.mjs';
-import { blocksOf } from '../../site/assets/book/read.mjs';
+import { FILES, manuscript } from '../support/manuscripts.mjs';
+import { explained, fit, rows } from '../../site/assets/chapters/notes.mjs';
+import { blocksOf } from '../../site/assets/chapters/read.mjs';
 
 const PROGRAM =
   '// Prepara due insiemi.\n// Poi li confronta.\n\n// Il primo.\nlet S = strings(9, 8);\nlet T = strings(9, 8); // il secondo\n// Confronta\n// entrambi.\nshow seen(S, T, 4);\n';
@@ -40,7 +40,7 @@ function unexplained(code) {
 for (const language of ['it', 'en'])
   test(`${language}: ogni programma è spiegato, nell’insieme e riga per riga`, () => {
     for (const file of FILES) {
-      const chapter = book(language, file);
+      const chapter = manuscript(language, file);
       const benches = blocksOf(chapter, 'bench').map(({ name, text }) => [name, text]);
       const tasks = blocksOf(chapter, 'exercise')
         .filter(({ start }) => start)

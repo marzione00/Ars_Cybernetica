@@ -1,4 +1,4 @@
-# Come è protetta l’officina
+# Come è protetta la fucina
 
 Un programma scritto nell’editor è letto da un compilatore del sito, che ne ricava un elenco di istruzioni. Nessuna parte del testo diventa codice JavaScript, marcatura o richiesta alla rete. Un programma ricevuto con un collegamento viene mostrato nell’editor e non viene calcolato finché non si preme **Esegui**.
 
@@ -8,7 +8,7 @@ Un programma scritto nell’editor è letto da un compilatore del sito, che ne r
 - **Copie nel browser.** `site/sw.js` conserva i file del sito e ne controlla l’impronta ogni volta che li usa: una copia alterata viene scaricata di nuovo.
 - **Limiti.** Testo, istruzioni, stringhe, numeri, annidamento e lunghezza dei collegamenti hanno un massimo. Ogni operazione dichiara il proprio costo prima di cominciare (`site/assets/system/budget.mjs`), e un programma che supera il totale termina con un messaggio. Ripetizioni e curve procedono un campione o un punto alla volta, così la pagina risponde ai comandi.
 - **Nomi.** Parametri, valori e stati sono conservati in oggetti `Map`: un nome come `__proto__` o `constructor` non raggiunge gli oggetti di JavaScript.
-- **Cornici.** Dentro la pagina di un altro sito l’officina non si avvia. Fa eccezione il sito dell’autore, riconosciuto dai suoi due indirizzi (`site/assets/common/portal.mjs`).
+- **Cornici.** Dentro la pagina di un altro sito la fucina non si avvia. Fa eccezione il sito dell’autore, riconosciuto dai suoi due indirizzi (`site/assets/common/portal.mjs`).
 
 La mappa delle importazioni con le impronte è stata provata in Chromium; gli altri browser che non la conoscono la ignorano e caricano i moduli dal sito senza questo controllo.
 

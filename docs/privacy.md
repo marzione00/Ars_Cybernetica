@@ -11,7 +11,7 @@ Il sito è statico: non richiede account, non contiene un database remoto, non u
 
 - **Programmi.** Restano nella pagina finché è aperta. Per conservarli si scarica il file o si copia il collegamento.
 - **Collegamenti.** «Copia collegamento» scrive il programma nell’indirizzo, dopo il segno `#`. Lo stesso fa «Condividi» di Ludus Vitae con una figura e la sua regola. Questa parte non viene inviata al server; chi riceve l’indirizzo la può leggere.
-- **Origine condivisa.** Le pagine pubblicate sotto lo stesso dominio `marzione00.github.io` condividono l’archivio del browser: la scelta del tema vale anche per gli altri libri della collana.
+- **Origine condivisa.** Le pagine pubblicate sotto lo stesso dominio `marzione00.github.io` condividono l’archivio del browser: la scelta del tema vale anche per gli altri siti della raccolta.
 - **Collegamenti esterni.** Le pagine citate si aprono su altri siti, che seguono le proprie regole. Il sito non comunica loro la pagina di provenienza (`no-referrer`).
 
 Queste sono informazioni tecniche. L’informativa dell’università, se il sito viene usato in un corso, spetta al titolare del trattamento.
