@@ -2,6 +2,15 @@
 
 Ogni voce chiama i capitoli con il numero che avevano allora. La 0.15.0 ne ha aggiunto uno prima delle definizioni di Gaia e la 0.16.0 uno alla fine della prima parte, e i successivi sono avanzati.
 
+## 1.3.1
+
+28 dicembre 2026. Il registro dei testi, in tutto il sito e nelle due lingue.
+
+- I titoli in forma di frase colloquiale o di interrogativa indiretta sono diventati nominali: più di novanta fra sezioni, riquadri, banchi ed esercizi. «Quanti tentativi» si chiama ora «Il numero dei tentativi», «La valvola tutta aperta» «La saturazione della valvola».
+- La stessa regola vale per le intestazioni delle tabelle, per le didascalie, per le domande della pagina di ingresso e per i titoli di sette sfide di «Ludus Vitae». Gli indirizzi delle sezioni e delle pagine non cambiano.
+- «Costruisci un pianeta» si chiama «Laboratorio planetario».
+- La regola è scritta in `docs/stile.md`.
+
 ## 1.3.0
 
 28 dicembre 2026. Tre libri entrano nei capitoli: *Gaia* di Lovelock, *Ecology* di Cain, Bowman e Hacker, *Biology: How Life Works* di Morris e colleghi. Di ciascuno `docs/fonti/` contiene la mappa.
