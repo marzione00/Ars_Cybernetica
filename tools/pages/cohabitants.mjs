@@ -51,13 +51,14 @@ export const cohabitantsPage = () =>
   scenePage({
     name: 'game',
     styles: [],
+    own: ['game/scenario'],
     description: both(
       'Un gioco in rilievo di sei specie che si contendono un’isola e ne condividono l’aria: se il clima si guasta perdono tutti.',
       'A game in relief of six species that contend for an island and share its air: if the climate is ruined everybody loses.',
     ),
     lead: both(
-      'Sei specie abitano i trentasei territori di un’isola, e ciascuna si nutre di ciò che un’altra abbandona. Vince chi in dodici turni raccoglie più punti, purché alla fine l’isola sia ancora abitabile. Se gela o si scalda troppo perdono tutti.',
-      'Six species live on the thirty-six territories of an island, and each feeds on what another leaves behind. Whoever collects most points in twelve turns wins, provided that at the end the island is still habitable. If it freezes or grows too hot everybody loses.',
+      'Sei specie abitano i trentasei territori di un’isola, e ciascuna si nutre di ciò che un’altra abbandona. Vince chi in dodici turni raccoglie più punti, purché alla fine l’isola sia ancora abitabile. Se gela o si scalda troppo perdono tutti. Dieci scenari portano le stesse specie attraverso la storia della Terra.',
+      'Six species live on the thirty-six territories of an island, and each feeds on what another leaves behind. Whoever collects most points in twelve turns wins, provided that at the end the island is still habitable. If it freezes or grows too hot everybody loses. Ten scenarios take the same species through the history of the Earth.',
     ),
     text: of =>
       sections([

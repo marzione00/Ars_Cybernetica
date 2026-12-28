@@ -24,7 +24,9 @@ const HIGHEST = 14; // of the island, in columns
 const CLOUDY = 7; // units of clouds that cover the sky
 const TONES = { young: [1, 1, 1], grown: [1, 1, 1], old: [1, 1, 1], ember: rgb('#f2b648') };
 const [MORPH, SHIFT] = [900, 2200]; // milliseconds: a ground that changes, a sky that changes
-const { BREATH, FLIGHT, GESTURE, GROWTH } = scenery;
+const { BREATH, FLIGHT, GESTURE, GROWTH, SIGN } = scenery;
+const NO_GESTURE = { at: -Infinity, lasts: 1 };
+const SHAKE = 0.9; // columns, when the island trembles as much as it can
 /** The light of the paths. An offered territory tells how a colony would live there. */
 const OFFERED = { 1: rgb('#7dff9e'), 0: rgb('#f2b648'), [-1]: rgb('#ff5a46') };
 const LIGHTS = {
@@ -52,7 +54,7 @@ export class Relief {
       posts: deserted(),
       flights: [],
       breath: -Infinity,
-      gesture: { at: -Infinity },
+      gesture: NO_GESTURE,
     });
     this.camera = new Camera(SEEN, LIMITS, ANGLE);
     this.stage = new Stage(this.node, this.camera, TONES, forced);
@@ -109,7 +111,7 @@ export class Relief {
   /** Another match begins: nobody is on the island yet. */
   fresh() {
     Object.assign(this, { posts: deserted(), match: null, cursor: null, breath: -Infinity });
-    this.gesture = { at: -Infinity };
+    this.gesture = NO_GESTURE;
   }
   /** The view turns slowly around the island, while the reader does something else. */
   wander(on) {
@@ -119,7 +121,7 @@ export class Relief {
   /** Something that a species does, or the Typhon, and that is seen for a moment: { kind, species, to, sign }. */
   gestures(what) {
     if (still()) return;
-    this.gesture = { ...what, at: performance.now() };
+    this.gesture = { ...what, at: performance.now(), lasts: what.kind === 'sign' ? SIGN : GESTURE };
     this.awake();
   }
   /** The ground with the lights of the paths; slowly: it changes under the eyes. */
@@ -160,8 +162,8 @@ export class Relief {
   }
   /** What the gesture of this moment adds to the island: bodies, and how much brighter a species is. */
   gesturing(now) {
-    const { kind, species, to, sign, at } = this.gesture;
-    const t = (now - at) / GESTURE;
+    const { kind, species, to, sign, at, lasts } = this.gesture;
+    const t = (now - at) / lasts;
     if (t < 0 || t >= 1) return { bright: {}, more: [] };
     if (kind === 'sign') return { bright: {}, more: scenery.thrown(sign, t, this.match.struck) };
     const pulse = Math.sin(Math.PI * t);
@@ -191,7 +193,7 @@ export class Relief {
       cleared(posts, now, GROWTH),
       flights.some(({ at }) => now - at < FLIGHT + GROWTH),
       breathing,
-      now - this.gesture.at < GESTURE,
+      now - this.gesture.at < this.gesture.lasts,
       changing,
     ].some(Boolean);
     if (this.changed || moving || this.busy) {
@@ -209,12 +211,22 @@ export class Relief {
     this.changed = false;
     return moving;
   }
+  /** Draws while the island trembles, and leaves the view where it was. */
+  tremble(now, draw) {
+    const { sign, at, lasts } = this.gesture;
+    const t = (now - at) / lasts;
+    const much = t >= 0 && t < 1 ? scenery.tremor(sign, t) * SHAKE : 0;
+    const { target } = this.camera;
+    this.camera.target = target.map((v, i) => v + much * Math.sin(now * (0.061 + 0.017 * i)));
+    draw();
+    this.camera.target = target;
+  }
   frame() {
     const now = performance.now();
     const moving = this.inhabit(now);
     if (this.wandering && !this.camera.going) this.camera.turn(0.0011, 0);
     const travels = this.camera.move(now);
-    this.stage.draw(still() ? 0 : now / 1000);
+    this.tremble(now, () => this.stage.draw(still() ? 0 : now / 1000));
     return inSight(this.node) && (travels || moving || !still());
   }
 

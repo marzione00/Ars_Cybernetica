@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-k/Vu6VN44uOaX/XuqAu9Y/qflMvmgX50/HpJ1UwCtMM='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-jz/CiFJolzB+aKudsXrOFduC1iEMRAcxnHsOEEZNY/s='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="author" content="Marzio De Corato">
@@ -24,7 +24,8 @@
   <link rel="stylesheet" href="assets/common/page.css" integrity="sha384-rvlSZj0m5PPnKkLTrbCiruxitrpcrnOFH4TzwA8iiSWIDDW6Os/OWD1hvzH9zmdP">
   <link rel="stylesheet" href="assets/play/play.css" integrity="sha384-L7sgJCDcOElQeTWltuHam7HxKQtnQFJIYGF8J20GsvebC3wVxuuKhLJ43vp20yN/">
   <link rel="stylesheet" href="assets/play/scene.css" integrity="sha384-oEfI/K8aemD9RMLzalVMErQdQoYI/vLuysqVF2MfeohYQAzPrnK1YSJ+khB0jNae">
-  <link rel="stylesheet" href="assets/game/game.css" integrity="sha384-6pLTRw+nkGu+5cMr65HSBexjL/CL/Nl1pwUAQyQnX4FcAa2zZiQuZkACAZjzISNr">
+  <link rel="stylesheet" href="assets/game/game.css" integrity="sha384-NDiKXSE4VRbFNV3n8srHUy+uW6WGZN8yLi+82CnRNZfWK1JlxBtsBH7a0Mgh29is">
+  <link rel="stylesheet" href="assets/game/scenario.css" integrity="sha384-fe3lkqtkClAvC4YtwhkfingnhJ2FNufsQo2ES7M+m1eBLm/kS6FGnX7PBhuftD/B">
   <script type="importmap">{
  "integrity": {
   "./assets/common/dom.mjs": "sha384-EHlUihYb+B6aZk+0CMTZADnruE1o5JePYC8DPUnZts3ALl7UMDFsNbGVwADWn6dN",
@@ -61,16 +62,16 @@
   "./assets/game/people.mjs": "sha384-w3j4eo2/5f6dtPjLT8vEtTNIVYF56gub0IGz+Ii1L3GLZr3cKAeOAOdEDpJhFUR/",
   "./assets/game/place.mjs": "sha384-OAWH0Mf4cBbdouAVM/FjmUwzqf/dycIx/2pVPB3AMJx2sv78/3vakafAmy1Hrsry",
   "./assets/game/record.mjs": "sha384-Rm+SgxauUR58z750EH/OCbxsD5DTu4C4gT1T/EZpn4HOlpcAEOXT+n5sj/xPbNvv",
-  "./assets/game/relief.mjs": "sha384-E8pXmliQ0VbZR+OcNJopeD1HsnQhrHu/wgYmi2Zp4RkDlrrIagiyojQ8c9fYx1J7",
+  "./assets/game/relief.mjs": "sha384-p9+0/hMQ4X5GdJJiliMnKcpPYeFqMRYZOVBoeWe0XLhEHvhEENC+VinDhd0e9+XA",
   "./assets/game/rivals.mjs": "sha384-b8N7OtIe09jilXHkIjurXkro/Cq1ZEQN1jTCpGCAz0TFL/pHuIHRfJTFt14JpnrA",
   "./assets/game/rules.mjs": "sha384-MmPo+CiFgzOIwq8KIaREg/qHZnmN57/zkaBCxjBvorWi/5o5ngg0BnJoghhkJC7H",
   "./assets/game/saved.mjs": "sha384-7WzS6T6G5ptct0JRa/qb0Ix2uusVUx8KJf/OoRMRcdRJ6ECa6QVLTZAYOio9891v",
-  "./assets/game/scenery.mjs": "sha384-siXY2BowqdAWmpjeZ52h03UNW9g5fL7CzsCn4J+sCuPy+Zy5bvEMf30RtBbq/7hF",
+  "./assets/game/scenery.mjs": "sha384-Wncc4ivYXXJS0njbcpBNoNCTTz/XZQxDkFsRYQSoqDh2E3PQLF/2iuh2GvTfVWGf",
   "./assets/game/score.mjs": "sha384-Imd3j2zLp40zC/EDcFA5KVw8wqHuG+1gHBu13+TN5k5ZZ/vP0tso5G0XpTAqImQz",
   "./assets/game/session.mjs": "sha384-3ozK8lf4Qk9HXRAnVg7k2jfMtVJrovsw8oQr82yKbAiCj7pJlGy/rAj708j+F/pM",
   "./assets/game/settlers.mjs": "sha384-D0p+Vo9YLCD7gNCYBr3xv32TC9v/9rxPiUklGxwUfJcv99CALPBUXabhxh91lHxk",
   "./assets/game/setup.mjs": "sha384-A5JgUfFEc3v9etCbHv+t0yg7FSkt2YcaJ4zrbs3QUytmO/rZh1C8EKteRzk8aEmQ",
-  "./assets/game/sheets.mjs": "sha384-F0rCGJodavnBUZkjeJJVEMl+/L9e9cDX4WSM6nZwd6yLsLsZ7oOhCpBhgzin1dkQ",
+  "./assets/game/sheets.mjs": "sha384-e1gA1jpyYyKoEsmTU6zmIB3Z+VqU2s9mJv6QRW1ZCaZAMax7NDh7gstsVlWEX4Ye",
   "./assets/game/story.mjs": "sha384-4nLFymnrFL6oUa9BQ1jjcwAd67Qn7N3qpRA7m3EMH3DX5xpfhwjCCelKM5PF2MHM",
   "./assets/game/tale.mjs": "sha384-RR5QDADJG+UmMQ2PlO02gW5LjpW/1Ayf3lqFG6FDKD/kAYW6gRJnOkOyHepyh95Q",
   "./assets/game/track.mjs": "sha384-/b9HVcuw55VeOK2bHdLvvzqHJv8Hx3l26/mg0pr8U+pzSyRxghPu3Q8bROFUFVim",
@@ -166,7 +167,7 @@
       <div id="game-parts"><p>La parte animata richiede JavaScript.</p></div>
     </section>
     <div class="page play">
-      <p class="lead">Sei specie abitano i trentasei territori di un’isola, e ciascuna si nutre di ciò che un’altra abbandona. Vince chi in dodici turni raccoglie più punti, purché alla fine l’isola sia ancora abitabile. Se gela o si scalda troppo perdono tutti.</p>
+      <p class="lead">Sei specie abitano i trentasei territori di un’isola, e ciascuna si nutre di ciò che un’altra abbandona. Vince chi in dodici turni raccoglie più punti, purché alla fine l’isola sia ancora abitabile. Se gela o si scalda troppo perdono tutti. Dieci scenari portano le stesse specie attraverso la storia della Terra.</p>
       <h2>Come si gioca</h2>
     <p>La partita guidata, che si trova nel pannello «Partita», spiega le regole mentre si gioca. Ogni specie può essere governata da una persona o dal calcolo, e le persone si alternano allo stesso schermo. Un giocatore egoista sceglie ciò che gli dà più colonie alla fine del turno. Uno prudente considera anche quanto la temperatura si allontana dai venti gradi.</p>
     <p>Il turno ha tre tempi. Prima ogni specie prenota due azioni, una alla volta e cominciando da chi ha meno punti, e i posti sono contati. Poi le azioni si compiono nell’ordine della pista, da «Moderarsi» a «Diffondersi». Infine l’isola respira. Ogni specie trasforma ciò che trova nell’aria, le colonie che vivono bene ne generano un’altra nello stesso territorio, e di quelle che vivono male una scompare. Ogni colonia viva vale allora un punto.</p>

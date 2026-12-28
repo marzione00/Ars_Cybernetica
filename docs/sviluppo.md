@@ -71,7 +71,7 @@ Le ultime due righe servono per le prove nel browser e per controllare il codice
 | `unit/chapter-01` … `unit/chapter-15` | i numeri citati nella prosa di ciascun capitolo |
 | `unit/life`, `unit/lamps` | il censimento delle figure e la memoria degli stati; i bacini, le regole e gli errori delle reti di lampade |
 | `unit/ludus`, `unit/path` | gli indirizzi, anche guasti, il tempo che torna indietro, i numeri dell’atlante e del museo; una soluzione per ogni sfida |
-| `unit/game`, `unit/guide`, `unit/matches` | le regole di «Coabitanti» e le mosse più insensate; la partita guidata, che accade come è scritta; le partite senza lettore citate nel capitolo 15 |
+| `unit/game`, `unit/scenario`, `unit/ages`, `unit/guide`, `unit/matches` | le regole di «Coabitanti» e le mosse più insensate; le leggi, i sigilli e l’equilibrio delle dieci età; la partita guidata, che accade come è scritta; le partite senza lettore citate nel capitolo 15 |
 | `unit/planet` | il modello di «Costruisci un pianeta» |
 | `unit/chapters` | programmi, esercizi, corrispondenza fra le due lingue, figure in ogni momento |
 | `unit/notes` | un commento per ogni istruzione |
@@ -79,7 +79,7 @@ Le ultime due righe servono per le prove nel browser e per controllare il codice
 | `unit/portal` | le pagine che possono mostrare la fucina in una finestra |
 | `browser/reading` | la pagina di ingresso, i capitoli e la fucina usati come fa chi legge, anche sul telefono e senza JavaScript |
 | `browser/figures` | ogni figura percorsa per intero nelle due lingue, dentro la propria cornice |
-| `browser/cohabitants` | «Coabitanti»: la partita guidata con la tastiera, partite intere con una e con quattro persone, quella ripresa, le copie guaste, il disegno in rilievo |
+| `browser/cohabitants` | «Coabitanti»: le dieci età giocate fino in fondo, la partita guidata con la tastiera, partite intere con una e con quattro persone, quella ripresa, le copie guaste, il disegno in rilievo |
 | `browser/ludus` | Ludus Vitae: sassi e figure con la tastiera e con il mouse, il tempo nei due sensi, l’indirizzo da condividere, le dodici sfide risolte, l’atlante, il museo, il disegno in rilievo, il dito |
 | `browser/labs` | le lampade di Kauffman, con la tastiera, il mouse e il dito; il pianeta da costruire e le sue storie |
 | `browser/english` | nessuna parola italiana nelle pagine inglesi |

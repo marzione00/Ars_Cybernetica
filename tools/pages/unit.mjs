@@ -29,9 +29,9 @@ export const paragraphs = list => list.map(text => `    <p>${text}</p>`).join('\
 export const sections = list =>
   list.map(([title, texts, more = '']) => `      <h2>${title}</h2>\n${paragraphs(texts)}${more}`).join('\n');
 
-/** The page of a scene. name: that of LABS; text: given the function that writes the way to a chapter, what stands under
+/** The page of a scene. name: that of LABS; own: its style sheets, after the first; text: given the function that writes the way to a chapter, what stands under
  *  the scene. */
-export function scenePage({ name, lead, text, description, styles }) {
+export function scenePage({ name, lead, text, description, styles, own = [] }) {
   const lab = labOf(name);
   const where = place(...lab.files);
   const main = `  <main class="unit" id="testo">
@@ -53,7 +53,7 @@ ${text(chapterOf(where))}
       where,
       title: `${lab.title} · ${NAME}`,
       description,
-      styles: ['common/page', ...styles, 'play/play', 'play/scene', `${name}/${name}`],
+      styles: ['common/page', ...styles, 'play/play', 'play/scene', `${name}/${name}`, ...own],
       script: name + '/main',
       background: false,
       current: name,

@@ -7,8 +7,9 @@ import { COLORS, colony, swarm } from './creatures.mjs';
 import { MIDDLES, columnAt } from './land.mjs';
 import { LANDS, SPECIES } from './rules.mjs';
 
-/** Milliseconds: a birth, the way of a seed, the breath of the island, the sign that a species has done something. */
-export const [GROWTH, FLIGHT, BREATH, GESTURE] = [620, 520, 1700, 1300];
+/** Milliseconds: a birth, the way of a seed, the breath of the island, the sign that a species has done something, what the
+ *  volcano and the sky do. */
+export const [GROWTH, FLIGHT, BREATH, GESTURE, SIGN] = [620, 520, 1700, 1300, 2300];
 const REEDS = 40; // in a meadow
 const [GREEN, DRY] = [rgb('#3f6f3a'), rgb('#9ac06a')];
 /** What a species leaves in the air, as a colour. */
@@ -107,6 +108,15 @@ const rising = t =>
     const at = [Math.cos(a) * far, 3.4 * up - 0.4, Math.sin(a) * far];
     return { shape: 'bead', at, size: 0.75 * Math.sin(Math.PI * Math.min(1, up)), color: IRON, own: 0.12 };
   });
+/** A ring of embers that runs along the ground from a point, and dies out. */
+const wave = ([x, , z], far, t) =>
+  t >= 1
+    ? []
+    : Array.from({ length: 72 }, (_, k) => {
+        const [a, r] = [(k / 72) * Math.PI * 2, far * Math.sqrt(t)];
+        const at = [x + Math.cos(a) * r, 1.5 + 1.2 * chance.at(k, 71), z + Math.sin(a) * r];
+        return { shape: 'bead', at, size: 0.75 * (1 - t), color: EMBER, own: 0.8 * (1 - t) };
+      });
 const CRATER = [0, 9, 0];
 /** What is seen when each sign comes: what the Typhon throws out, the iron, the lava on a territory, the asteroid. */
 const SEEN = {
@@ -121,17 +131,21 @@ const SEEN = {
     if (t < FALLS) {
       const left = 1 - t / FALLS;
       const at = [x + 40 * left, y + 60 * left, z - 34 * left];
-      return [{ shape: 'bead', at, size: 1.9, color: EMBER, own: 1 }];
+      const tail = Array.from({ length: 9 }, (_, k) => ({
+        ...{ shape: 'bead', at: [at[0] + 1.8 * k, at[1] + 2.7 * k, at[2] - 1.5 * k] },
+        ...{ size: 1.7 - 0.17 * k, color: EMBER, own: 0.8 - 0.08 * k },
+      }));
+      return [{ shape: 'bead', at, size: 2.3, color: EMBER, own: 1 }, ...tail];
     }
-    return jumping(
-      90,
-      [x, y, z],
-      { wide: 17, high: 1.15, color: EMBER, size: 0.6, own: 0.5 },
-      (t - FALLS) / (1 - FALLS),
-    );
+    const after = (t - FALLS) / (1 - FALLS);
+    const sparks = { wide: 20, high: 1.3, color: EMBER, size: 0.85, own: 0.7 };
+    return [...jumping(110, [x, y, z], sparks, after), ...wave([x, y, z], 26, after * 1.6)];
   },
 };
 const FALLS = 0.28; // of the time of a sign, the part in which the asteroid falls
+/** How much the island trembles, from 0 to 1. */
+export const tremor = (sign, t) =>
+  sign === 'impact' ? (t < FALLS ? 0 : (1 - t) ** 3 * 1.6) : sign === 'lava' ? 0.35 * (1 - t) ** 2 : 0;
 /** sign: what has happened; t: how much of its time has passed; place: the territory that it has taken, if there is one. */
 export const thrown = (sign, t, place) =>
   SEEN[sign]?.(

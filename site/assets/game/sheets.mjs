@@ -118,10 +118,13 @@ export class Opening extends Sheet {
   /** begin(scenario, level): the reader begins; ages(): looks at the others; returns(): goes back. */
   constructor({ begin, ages, returns }) {
     super('proem', returns, 'opening');
-    Object.assign(this, { begin, ages, level: 'uncertain' });
+    Object.assign(this, { begin, ages, level: null });
   }
   /** Prepares the sheet of a scenario. */
   tell(scenario) {
+    // Whoever has not won anything yet is offered the easiest island.
+    const beginner = Object.values(record()).every(won => !bestOf(won).seals);
+    this.level ??= beginner ? 'clement' : 'uncertain';
     const { title, when, story } = HISTORY[scenario];
     const { turns } = lawOf(scenario);
     const [goals, about] = [el('div'), el('p', { class: 'about', role: 'status' })];
