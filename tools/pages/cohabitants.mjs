@@ -63,6 +63,23 @@ export const cohabitantsPage = () =>
           table(),
         ],
         [
+          both('La Grande Ossidazione', 'The Great Oxidation'),
+          [
+            both(
+              'È il primo scenario del gioco. Il lettore governa Viridia per dieci turni, su un’isola che non ha ancora ossigeno. Quello che Viridia lascia nell’aria è trattenuto dal ferro del mare finché ce n’è, e soltanto dopo si accumula. Allora brucia il metano che teneva calda l’isola e avvelena Fermenta e Messoria, che trovano riparo nel fango. Tre sigilli premiano un’isola ancora abitabile, un’aria nuova e il primo posto fra le specie.',
+              'It is the first scenario of the game. The reader governs Viridia for ten turns, on an island that has no oxygen yet. What Viridia gives off is held back by the iron of the sea as long as there is some, and only then does it build up. It then burns the methane that kept the island warm and poisons Fermenta and Messoria, which find shelter in the mud. Three seals reward an island that is still habitable, a new air, and the first place among the species.',
+            ),
+            both(
+              'Le regole sono quelle della partita libera, con alcune aggiunte. Un territorio ospita quattro colonie. Ogni specie ha un talento, e al principio del secondo, del quinto e dell’ottavo turno acquisisce una mutazione fra tre. Il segno di ogni turno è annunciato, e dice che cosa faranno il Tifone e il mare. Sulle carte delle azioni si legge quante colonie e quale temperatura ne seguirebbero, se gli altri stessero fermi. I territori offerti sono verdi dove una nuova colonia fiorirebbe, gialli dove resisterebbe, rossi dove soffrirebbe.',
+              'The rules are those of the free match, with a few additions. A territory has room for four colonies. Every species has a talent, and at the beginning of the second, fifth and eighth turns it acquires one mutation out of three. The sign of each turn is announced, and tells what Typhon and the sea will do. The cards of the actions show how many colonies and what temperature would follow, if the others stood still. The territories on offer are green where a new colony would flourish, yellow where it would resist, red where it would suffer.',
+            ),
+            both(
+              'Chi si limita a riposare perde sempre l’isola, che si scalda troppo. Chi bada soltanto al turno presente ottiene i tre sigilli in poco più di un quarto delle partite di prova sull’isola incerta. Chi guarda lontano li ottiene quasi sempre, e spesso deve rinunciare a una crescita immediata.',
+              'Whoever only rests always loses the island, which grows too hot. Whoever minds only the present turn wins the three seals in little more than a quarter of the trial matches on the uncertain island. Whoever looks far ahead almost always wins them, and often has to give up an immediate growth.',
+            ),
+          ],
+        ],
+        [
           both('La domanda', 'The question'),
           [
             both(

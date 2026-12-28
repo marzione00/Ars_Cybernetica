@@ -19,7 +19,9 @@ const tones = Object.fromEntries(
   }).map(([name, color]) => [name, rgb(color)]),
 );
 const LAVA = [1, 0.27, 0.04];
-const SMOKE = { mouth: [0, 9.5, 0], wind: [16, 5, -10], column: [20, 2.7] };
+const MOUTH = [0, 9.5, 0];
+/** The smoke of the Typhon; ash: from 0 to 1, how much more of it there is. */
+export const smoke = ash => ({ mouth: MOUTH, wind: [16, 5, -10], column: [20 + 9 * ash, 2.7 + 2.4 * ash] });
 
 /** The middle of each territory. */
 export const MIDDLES = PLACES.map(([q, r]) => [ACROSS * ROW * q, ACROSS * (r + q / 2)]);
@@ -104,7 +106,12 @@ export function land(grounds, marks) {
         i * 4,
       );
   });
-  return { lattice: 'hexagon', wide: WIDE, high: HIGH, heights, paints, shine, smoke: SMOKE };
+  return { lattice: 'hexagon', wide: WIDE, high: HIGH, heights, paints, shine, smoke: smoke(0) };
+}
+/** Between two islands, column by column: for a ground that changes under the eyes of the reader. */
+export function changing(from, to, t) {
+  const mixed = name => to[name].map((v, i) => from[name][i] + (v - from[name][i]) * t);
+  return { ...to, heights: mixed('heights'), paints: mixed('paints'), shine: mixed('shine') };
 }
 /** The column of a point of the plane, or nothing outside the sheet. */
 export function columnAt(x, z) {

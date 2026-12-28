@@ -16,10 +16,24 @@ const WATER = `
 in vec3 at;
 uniform sampler2D coast;
 uniform vec3 deep, shallow, foam;
+uniform vec4 stain;                        // what colours the water in streaks, and how much of it
 out vec4 color;
 float swell(vec2 p) {
   return fbm(p * 0.35 + vec2(time * 0.10, time * 0.06)) + 0.55 * fbm(p * 1.1 - vec2(time * 0.16, -time * 0.09))
     + 0.2 * noise(p * 4.0 + time * 0.5);
+}
+/** Floes of ice: how much of a point they cover, more with the cold and near the coast. */
+float floes(vec2 p, float near) {
+  vec2 cell = floor(p * 0.55), inside = fract(p * 0.55);
+  float first = 9.0, second = 9.0;
+  for (int i = -1; i <= 1; i++)
+    for (int j = -1; j <= 1; j++) {
+      vec2 one = vec2(i, j);
+      float d = length(one + 0.2 + 0.6 * vec2(hash(cell + one), hash(cell + one + 17.0)) - inside);
+      if (d < first) { second = first; first = d; } else second = min(second, d);
+    }
+  float crack = smoothstep(0.04, 0.1, second - first);
+  return crack * smoothstep(0.02, 0.14, frost * 1.25 - 0.95 + 0.55 * near + 0.45 * (fbm(p * 0.16) - 0.25));
 }
 void main() {
   vec2 p = at.xz, uv = onField(p);
@@ -31,6 +45,11 @@ void main() {
   vec3 v = normalize(eye - at), r = reflect(-v, n);
   float glance = 0.03 + 0.97 * pow(1.0 - max(dot(n, v), 0.0), 5.0), s = shadowed(at + vec3(0, 0.05, 0), 0.0);
   vec3 body = mix(shallow, deep, smoothstep(0.0, 2.6, depth)) * (0.55 + 0.45 * s);
+  // The streaks follow the currents, wind around the island and fade away from it.
+  vec2 bent = p + 7.0 * vec2(fbm(p * 0.045 + time * 0.006), fbm(p * 0.045 + 9.0));
+  float streak = fbm(bent * vec2(0.05, 0.19)) + 0.45 * fbm(bent * vec2(0.22, 0.8) - time * 0.02);
+  float far = smoothstep(0.55, 1.5, length((uv - 0.5) * 2.0));
+  body = mix(body, stain.rgb * (0.55 + 0.45 * s), stain.a * mix(0.85, 0.3, far) * smoothstep(0.5, 0.86, streak + 0.12));
   vec3 seen = mix(body, mix(haze * 1.1, skyColor * 1.6, clamp(r.y * 1.4, 0.0, 1.0)), glance);
   float star = max(dot(r, sun), 0.0);
   seen += sunColor * s * vec3(1.0, 0.78, 0.55) * (0.42 * pow(star, 190.0) + 0.03 * pow(star, 14.0));
@@ -40,8 +59,14 @@ void main() {
   float wave = sin(depth * 5.0 - time * 0.6 + fbm(p * 0.9) * 5.0);
   float line = smoothstep(0.62, 0.95, wave * 0.5 + 0.5 * fbm(p * 2.4 + time * 0.05) + 0.15);
   seen += foam * (shore * line * 0.55 + pow(shore, 5.0) * 0.18);
+  float ice = 0.0;
+  if (frost > 0.0) {
+    ice = floes(p, exp(-0.45 * depth) * step(-5.9, bottom));
+    vec3 white = vec3(0.74, 0.87, 0.94) * (0.86 + 0.28 * noise(p * 3.0));
+    seen = mix(seen, white * (sunColor * max(sun.y, 0.0) * s * 0.8 + skyColor * 1.5 + around(p, 0.0) * 0.4), ice);
+  }
   float solid = clamp(0.5 + depth * 0.55 + glance * 0.5 + shore * line * 0.4, 0.0, 1.0);
-  color = vec4(distant(seen, at), solid);
+  color = vec4(distant(seen, at), max(solid, ice));
 }`;
 const BEHIND = `
 layout(location = 0) in vec2 corner;

@@ -1,14 +1,16 @@
-// How a match is prepared: who governs each species, which rules are on, how the island is drawn; and what happens on a
-// hundred islands without a reader.
+// How a match is prepared: the scenario, who governs each species, how well the others play, which rules are on, how the
+// island is drawn; and what happens on a hundred islands without a reader.
 import { button, el } from '../common/dom.mjs';
 import { it } from '../common/i18n.mjs';
 import { number, percent, whole } from '../common/numbers.mjs';
 import { heads, menu } from '../play/page.mjs';
 import { drawings } from '../play/scene.mjs';
+import { SKILLS } from './rivals.mjs';
 import { SPECIES } from './rules.mjs';
 import { PLAYERS } from './session.mjs';
+import { OPENING } from './tale.mjs';
 import { trials } from './trials.mjs';
-import { PEOPLE, PLAYER_NAMES } from './words.mjs';
+import { PEOPLE, PLAYER_NAMES, SKILL_NAMES } from './words.mjs';
 
 const MATCHES = 100;
 
@@ -17,8 +19,9 @@ const toggle = (label, checked) => {
   return [box, el('label', { class: 'toggle' }, box, label)];
 };
 export class Setup {
-  /** begin(options): a new match; guided(): the match that explains the rules; prefer(kind): the drawing. */
-  constructor({ begin, guided, prefer }) {
+  /** begin(options): a new match; guided(): the match that explains the rules; opens(): the opening of the scenario;
+   *  prefer(kind): the drawing. */
+  constructor({ begin, guided, opens, prefer }) {
     this.asked = 0;
     this.players = PEOPLE.map(({ name }) =>
       menu(
@@ -26,6 +29,12 @@ export class Setup {
         PLAYERS.map(one => [one, PLAYER_NAMES[one]]),
         () => {},
       ),
+    );
+    this.skill = menu(
+      it`Gli altri sono`,
+      Object.keys(SKILLS).map(one => [one, SKILL_NAMES[one]]),
+      () => {},
+      'keen',
     );
     const [clouds, cloudy] = toggle(it`le nubi raffreddano`, true);
     const [viruses, ill] = toggle(it`i virus colpiscono chi è fitto`, true);
@@ -36,14 +45,17 @@ export class Setup {
     this.node = el(
       'div',
       {},
+      el('h2', {}, it`Scenario`),
+      button(OPENING.title, opens, { class: 'primary' }),
+      el('h2', {}, it`Partita libera`),
       el(
         'div',
         { class: 'tools' },
-        button(it`Nuova isola`, () => begin(this.options), { class: 'primary' }),
+        button(it`Nuova isola`, () => begin(this.options)),
         button(it`Partita guidata`, guided),
       ),
       el('h2', {}, it`Chi governa`),
-      el('div', { class: 'choices' }, this.players),
+      el('div', { class: 'choices' }, this.players, this.skill),
       el('h2', {}, it`Regole`),
       cloudy,
       ill,
@@ -58,14 +70,16 @@ export class Setup {
       this.told,
       el('table', {}, heads([it`Specie`, it`punti in media`, it`vittorie`]), this.rows),
     );
-    this.write(SPECIES.map((_, species) => (species ? 'selfish' : 'person')));
+    this.write({ players: SPECIES.map((_, species) => (species ? 'selfish' : 'person')), skill: 'keen' });
   }
-  write(players) {
+  write({ players, skill }) {
     this.players.forEach((one, species) => (one.querySelector('select').value = players[species]));
+    this.skill.querySelector('select').value = skill;
   }
   get options() {
     const players = this.players.map(one => one.querySelector('select').value);
-    return { players, rules: { clouds: this.clouds.checked, viruses: this.viruses.checked } };
+    const skill = this.skill.querySelector('select').value;
+    return { players, skill, rules: { clouds: this.clouds.checked, viruses: this.viruses.checked } };
   }
   experiment() {
     const ask = ++this.asked;

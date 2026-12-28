@@ -1,4 +1,5 @@
-"""«Coabitanti» as a reader uses it: the guided match, a whole match, several people, the match that is resumed, the relief."""
+"""«Coabitanti» as a reader uses it: the scenario, the guided match, a whole match, several people, the match that is
+resumed, the relief."""
 
 import json
 import re
@@ -22,6 +23,13 @@ def hurry(page):
       const fast = [...document.querySelectorAll('.dock button')].find(one => one.textContent === 'Avanti veloce');
       if (!fast.hidden) fast.click();
     }""")
+
+
+def enter(page, base):
+    """The page, and a free match where the scenario would open."""
+    ready(page, base + PAGE)
+    if page.locator('.proem').is_visible():
+        page.locator('.proem').get_by_role('button', name='Partita libera').click()
 
 
 def begin(page, *people, guided=False):
@@ -108,6 +116,87 @@ def whole_match(page, *people):
     return turns
 
 
+def to_the_end(page):
+    """The scenario until its last sheet: always the action that brings most colonies."""
+    for _ in range(200):
+        hurry(page)
+        if page.locator('.finale').is_visible():
+            return
+        if page.locator('.mutation').count():
+            page.locator('.mutation').first.click()
+            continue
+        gains = page.locator('.card:enabled:not(.mutation)').evaluate_all(
+            """cards => cards.map(card => {
+              const text = card.querySelector('.hint > span')?.textContent ?? '';
+              return [Number(text.replace('−', '-')) || 0, card.dataset.action];
+            })"""
+        )
+        if gains:
+            page.locator(f'.card[data-action={max(gains)[1]}]').click()
+        else:
+            answer(page)
+    raise AssertionError('the scenario does not end')
+
+
+def scenario(page, base):
+    """The Great Oxidation: its opening, its meters, the mutations, the forecast, the finale and the way back."""
+    ready(page, base + PAGE)
+    opening = page.locator('.proem')
+    expect(opening).to_be_visible()
+    opening.get_by_role('button', name='Comincia').focus()
+    page.keyboard.press('Escape')
+    expect(opening).to_be_hidden()
+    expect(page.locator('.numbers')).to_contain_text('di 12')
+    ready(page, base + PAGE + '#ossidazione')
+    expect(opening).to_be_visible()
+    opening.locator('label', has_text='aspra').click()
+    expect(opening.locator('.goals')).to_contain_text('almeno a 17')
+    opening.locator('label', has_text='clemente').click()
+    expect(opening.locator('.goals')).to_contain_text('almeno a 11')
+    opening.get_by_role('button', name='Comincia').click()
+    expect(page.locator('.numbers')).to_have_text('turno 1 di 10')
+    expect(page.locator('.meters')).to_be_visible()
+    expect(page.locator('.meter')).to_have_count(4)
+    expect(page.locator('.seals .held')).to_have_count(1)
+    hurry(page)
+    expect(page.locator('.hint .more').first).to_be_visible()
+    page.click('#tab-people')
+    expect(page.locator('.species > li')).to_have_count(4)
+    expect(page.locator('.traits').first).to_contain_text('Fioritura')
+    page.click('#tab-air')
+    page.locator('.card[data-action=spread]').click()
+    page.locator('.card:enabled').first.click() if page.locator('.card:enabled').count() else None
+    to_the_end(page)
+    sound(page)
+    finale = page.locator('.finale')
+    expect(finale.locator('.goals li')).to_have_count(3)
+    expect(page.locator('.track')).to_be_hidden()
+    heat = page.locator('.meter.heat b').inner_text()
+    slider = finale.locator('input[type=range]')
+    slider.focus()
+    page.keyboard.press('Home')
+    expect(finale.locator('output')).to_have_text('l’inizio')
+    expect(page.locator('.meter.heat b')).to_have_text('24°')
+    page.keyboard.press('End')
+    expect(page.locator('.meter.heat b')).to_have_text(heat)
+    finale.get_by_role('button', name='Rigioca').click()
+    expect(finale).to_be_hidden()
+    expect(page.locator('.numbers')).to_have_text('turno 1 di 10')
+    page.click('#tab-setup')
+    page.get_by_role('button', name='La Grande Ossidazione').click()
+    expect(opening).to_be_visible()
+    opening.get_by_role('button', name='Partita libera').click()
+    expect(page.locator('.meters')).to_be_hidden()
+    page.evaluate('localStorage.clear()')
+    report('scenario: apertura, livelli, indicatori, mutazioni, finale e ritorno all’isola iniziale')
+
+
+def opening_fits(page):
+    """On a telephone the button that begins is reached without scrolling."""
+    box = page.locator('.proem').get_by_role('button', name='Comincia').bounding_box()
+    assert box['y'] + box['height'] <= 844, box
+
+
 def take_back(page, base):
     begin(page, 'Viridia')
     hurry(page)
@@ -121,7 +210,7 @@ def take_back(page, base):
     answer(page)
     hurry(page)
     numbers = page.locator('.numbers').inner_text()
-    ready(page, base + PAGE)
+    enter(page, base)
     expect(page.locator('.numbers')).to_have_text(numbers)
     # What is kept is read with distrust: a damaged match is as if there were none.
     kept = page.evaluate('name => JSON.parse(localStorage.getItem(name))', KEPT)
@@ -132,14 +221,17 @@ def take_back(page, base):
         {'players': ['person']},
         {'rules': None},
         {'players': ['person', 'x', 'person', 'person', 'person', 'person']},
+        {'scenario': 'constructor'},
+        {'scenario': 'oxidation', 'level': '__proto__'},
+        {'skill': 'toString'},
     ):
         page.evaluate(
             '([name, text]) => localStorage.setItem(name, text)', [KEPT, json.dumps({**kept, **change})]
         )
-        ready(page, base + PAGE)
+        enter(page, base)
         expect(page.locator('.numbers')).to_contain_text('turno 1 di 12')
     page.evaluate("name => localStorage.setItem(name, '{')", KEPT)
-    ready(page, base + PAGE)
+    enter(page, base)
     report('partita: si annulla, si riprende dopo una visita, e una copia guasta non fa nulla')
 
 
@@ -201,7 +293,8 @@ def main():
     with serve() as base:
         with chromium(reduced_motion='reduce') as context:
             page = watched(context, base)
-            ready(page, base + PAGE)
+            scenario(page, base)
+            enter(page, base)
             expect(page.locator('#game.flat')).to_have_count(1)
             follow(page)
             turns = whole_match(page, 'Viridia')
@@ -216,6 +309,8 @@ def main():
         with chromium(viewport={'width': 390, 'height': 844}, has_touch=True, is_mobile=True) as context:
             page = watched(context, base)
             ready(page, base + PAGE)
+            opening_fits(page)
+            page.locator('.proem').get_by_role('button', name='Comincia').tap()
             # Without haste, as it is seen by who does not touch anything: the others choose one after the other.
             expect(page.locator('.card:enabled').first).to_be_visible(timeout=15000)
             page.locator('.card:enabled').first.tap()
@@ -224,9 +319,12 @@ def main():
             expect(page.locator('#panel-people')).to_be_visible()
             page.locator('#tab-people').tap()
             expect(page.locator('#panel-people')).to_be_hidden()
+            to_the_end(page)
+            box = page.locator('.finale').bounding_box()
+            assert box['x'] >= 0 and box['x'] + box['width'] <= 390 and box['y'] > 300, box
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
             assert not page.wrong, page.wrong
-            report('telefono: si prenota con un tocco, e i pannelli si aprono e si chiudono')
+            report('telefono: l’apertura e il finale stanno nello schermo, si prenota con un tocco')
     print('SUPERATA: cohabitants')
 
 

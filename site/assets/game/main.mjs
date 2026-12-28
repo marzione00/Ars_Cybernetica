@@ -1,258 +1,211 @@
-// «Coabitanti»: the page of the game. The species that a person governs wait for the reader, the others choose by
-// themselves; the board, the track, the air and the story are drawn from the same match.
-import { $, button, el, still } from '../common/dom.mjs';
+// «Coabitanti»: the page of the game. The island, the track, the panels and the sheets are drawn from the same match,
+// whose course is in course.mjs.
+import { $, button, el } from '../common/dom.mjs';
 import { it } from '../common/i18n.mjs';
 import { number, whole } from '../common/numbers.mjs';
 import { drawer } from '../play/drawer.mjs';
 import { attend, fill, lay } from '../play/page.mjs';
 import { NARROW, preferred, shownIn, views } from '../play/scene.mjs';
+import { Sound } from '../play/sound.mjs';
 import { Air, foreseen } from './air.mjs';
+import { Asking } from './asking.mjs';
+import { Course } from './course.mjs';
 import { Flat, described } from './flat.mjs';
-import { GUIDE, SEED as GUIDED } from './guide.mjs';
-import { EACH, SEEDS, SHIFT, targets } from './moves.mjs';
+import { forecast } from './forecast.mjs';
+import { held } from './goals.mjs';
+import { SEED as GUIDED } from './guide.mjs';
+import { Hand } from './hand.mjs';
+import { Herald } from './herald.mjs';
+import { Meters } from './meters.mjs';
 import { People } from './people.mjs';
 import { Place } from './place.mjs';
 import { Relief } from './relief.mjs';
-import { choose, proceed } from './rivals.mjs';
-import { NEAR, SPECIES, TURNS, colonies, warmth } from './rules.mjs';
-import { keep, resumed } from './saved.mjs';
+import { SPECIES, warmth } from './rules.mjs';
+import { resumed } from './saved.mjs';
+import * as score from './score.mjs';
 import { Session } from './session.mjs';
 import { Setup } from './setup.mjs';
-import { Story, last, ranking } from './story.mjs';
+import { Finale, Opening } from './sheets.mjs';
+import { Story, ranking } from './story.mjs';
 import { Track } from './track.mjs';
-import { ACTION_WORDS, ENDINGS, PEOPLE } from './words.mjs';
+import { ENDINGS } from './words.mjs';
 
-const PAUSES = { book: 260, act: 1200, breath: 700 }; // milliseconds before what a species decides by itself
-const EXHALED = 900; // milliseconds from the breath of the colonies to what follows from it
-const PLACED = ['till', 'contend', 'spread']; // the actions that are applied to a territory
-
+const OXIDATION = '#ossidazione'; // the address that opens the scenario
 const scene = $('game');
-const state = { session: null, picked: [], offered: [], shown: null, timer: 0, guided: false };
+const chance = () => 1 + Math.floor(Math.random() * 1e6);
 let view = null;
+let shown = null; // the territory of which something is told
 
-// ---- What is written
+// ---- What the page is made of
 const count = el('p', { class: 'numbers' });
 const said = el('p', { class: 'said', role: 'status' });
-const choices = el('div', {
-  class: 'keys choices-of-turn',
-  role: 'group',
-  'aria-label': it`Scelte del turno`,
-});
-const track = new Track(action => act(action));
+const say = text => (said.textContent = text);
+const sound = new Sound();
 const [air, people, story, place] = [new Air(), new People(), new Story(), new Place()];
-const setup = new Setup({
-  begin: options => begin(new Session({ ...options, seed: chance() })),
-  guided: () =>
-    begin(new Session({ seed: GUIDED, players: ['person', ...SPECIES.slice(1).map(() => 'selfish')] }), true),
-  prefer,
+const [meters, herald] = [new Meters(), new Herald()];
+const course = new Course({
+  draw(told, seeds) {
+    asking.clear();
+    draw(told, seeds);
+  },
+  ask(told, seeds) {
+    asking.ask();
+    draw(told, seeds);
+  },
+  say,
+  done({ kind, species, action, to }) {
+    shown = null;
+    if (kind === 'book') return score.booked(sound, species);
+    view.gestures({ kind: action ?? kind, species, to });
+    return kind === 'evolve' ? score.evolved(sound, species) : score.done(sound, species, action, to);
+  },
+  exhale(sign) {
+    view.exhale();
+    score.breath(sound, sign);
+  },
+  breathed(sign, found) {
+    view.gestures({ kind: 'sign', sign });
+    for (const one of found) herald.moment(one);
+    if (found.length) score.moment(sound, found[0].kind);
+  },
+  opened() {
+    if (course.session.match.law.id) herald.turn(course.session.match);
+  },
+  ended,
 });
-const undo = button(it`Annulla`, back);
-const jump = button(it`Avanti veloce`, hurry);
+const asking = new Asking(course, { changed: () => draw(), say });
+const track = new Track(action => course.act(action));
+const hand = new Hand(mutation => course.act(mutation));
+const undo = button(it`Annulla`, () => course.back());
+const jump = button(it`Avanti veloce`, () => {
+  herald.silent();
+  course.hurry();
+});
 
-/** Who is asked to choose now, if it is a person. Who restrains itself has nothing more to choose. */
-const asked = () => {
-  const { players, now } = state.session;
-  return players[now?.species] === 'person' && now.action !== 'rest' ? now.species : null;
-};
+// ---- The matches
+function begin(options, guided) {
+  const session = options instanceof Session ? options : new Session(options);
+  shown = null;
+  view.fresh();
+  view.wander(false);
+  finale.hide();
+  herald.silent();
+  scene.classList.remove('ended');
+  scene.classList.toggle('scenario', Boolean(session.scenario));
+  if (!session.scenario) setup.write(session);
+  course.begin(session, guided);
+  overview(false);
+}
+const free = () => begin({ ...setup.options, seed: chance() });
+const guided = () =>
+  begin({ seed: GUIDED, players: ['person', ...SPECIES.slice(1).map(() => 'selfish')] }, true);
+const scenario = (level, seed) => begin({ scenario: 'oxidation', level, seed });
+/** The opening of the scenario, over its island; whoever closes it finds the match that was there. */
+function opens() {
+  course.rest();
+  herald.silent();
+  finale.hide();
+  scene.classList.remove('ended');
+  view.fresh();
+  view.show(new Session({ scenario: 'oxidation' }).match);
+  view.wander(true);
+  opening.open([view.node, vista, tools.node, dock]);
+}
+function returns() {
+  view.wander(false);
+  view.fresh();
+  course.next();
+}
+const opening = new Opening({ begin: level => scenario(level), guided, free, returns });
+const finale = new Finale({
+  again: () => scenario(course.session.level, course.session.seed),
+  other: () => scenario(course.session.level, chance()),
+  level: opens,
+  look(match) {
+    view.show(match);
+    meters.show(match);
+  },
+});
+const setup = new Setup({
+  ...{ begin: free, guided, prefer },
+  opens() {
+    opens();
+    opening.node.querySelector('.primary').focus({ preventScroll: true });
+  },
+});
+
+// ---- What is drawn
 /** Draws everything. told: the territories of the last move; seeds: from where its new colonies come. */
 function draw(told = [], seeds = []) {
-  const { session, picked, offered } = state;
+  const { session, asked } = course;
   const { match, now } = session;
-  view.show(
-    match,
-    { offered, chosen: picked, told: state.shown === null ? told : [...told, state.shown] },
-    seeds,
-  );
-  air.show(match, asked() ?? firstPerson());
+  const { offered, picked: chosen } = asking;
+  view.show(match, { offered, chosen, told: shown === null ? told : [...told, shown] }, seeds);
+  air.show(match, asked ?? firstPerson(session));
   people.show(session);
   story.show(session);
-  place.show(match, state.shown);
-  const booking = now?.kind === 'book' && asked() !== null;
-  track.show(session, booking ? session.bookable : [], booking ? (advice()?.choice ?? null) : null);
+  place.show(match, shown);
+  meters.show(match);
+  const mine = kind => now?.kind === kind && asked !== null;
+  hand.show(mine('evolve') ? session.offers : []);
+  track.node.hidden = mine('evolve');
+  const booking = mine('book');
+  track.show(
+    session,
+    booking ? session.bookable : [],
+    booking ? (course.advice?.choice ?? null) : null,
+    booking ? forecast(session) : {},
+  );
+  write(match);
+  undo.disabled = course.undone < 0;
+  jump.hidden = asked !== null || Boolean(match.over);
+}
+function write(match) {
   const [degrees, then] = [warmth(match), foreseen(match)].map(v => number(v, 1));
-  count.textContent = match.over
-    ? it`partita conclusa · ${degrees}°`
-    : it`turno ${whole(match.turn + 1)} di ${whole(TURNS)} · ${degrees}° · a fine turno ${then}°`;
-  undo.disabled = lastOwn() < 0;
-  jump.hidden = asked() !== null || Boolean(match.over);
+  const [turn, turns] = [whole(Math.min(match.turn + 1, match.law.turns)), whole(match.law.turns)];
+  if (match.over) count.textContent = it`partita conclusa · ${degrees}°`;
+  else if (match.law.id) count.textContent = it`turno ${turn} di ${turns}`;
+  else count.textContent = it`turno ${turn} di ${turns} · ${degrees}° · a fine turno ${then}°`;
 }
-const firstPerson = () => {
-  const found = state.session.players.indexOf('person');
+function firstPerson({ players }) {
+  const found = players.indexOf('person');
   return found < 0 ? null : found;
-};
-const offer = (...buttons) => choices.replaceChildren(...buttons);
-
-// ---- The course of a match
-const later = (does, pause) => {
-  clearTimeout(state.timer);
-  state.timer = setTimeout(does, pause);
-};
-function begin(session, guided = false) {
-  Object.assign(state, { session, guided, shown: null });
-  view.fresh();
-  setup.write(session.players);
-  keep(session);
-  next();
 }
-/** What comes now: a person is asked, a species decides by itself, the island breathes. */
-function next() {
-  clearTimeout(state.timer);
-  const { session } = state;
-  Object.assign(state, { picked: [], offered: [] });
-  const { now } = session;
-  if (!now) return end();
-  if (asked() !== null) return ask();
-  offer();
-  draw(state.told, state.seeds);
-  Object.assign(state, { told: [], seeds: [] });
-  if (now.kind === 'breath') return later(breathe, PAUSES.breath);
-  return later(() => act(choose(session)), PAUSES[now.kind]);
-}
-/** Carries out a decision, of a person or of a species that chooses by itself. */
-function act(choice) {
-  const { session } = state;
-  if (!session.accepts(choice)) return;
-  const { kind, species, action } = session.now;
-  const places = kind === 'act' && PLACED.includes(action) && choice !== null ? [choice].flat() : [];
-  state.seeds =
-    action === 'spread' ? places.map(to => ({ species, from: nursery(session.match, species, to), to })) : [];
-  state.told = places;
-  state.shown = null;
-  session.decide(choice);
-  if (kind === 'act') said.textContent = last(session);
-  keep(session);
-  next();
-}
-/** The territory from which a new colony comes. */
-function nursery(match, species, to) {
-  const many = from => colonies(match, from, species);
-  return many(to) ? to : NEAR[to].reduce((a, b) => (many(b) > many(a) ? b : a));
-}
-function breathe() {
-  const { session } = state;
-  view.exhale();
-  later(
-    () => {
-      session.breathe();
-      said.textContent = last(session);
-      keep(session);
-      draw();
-      later(next, PAUSES.act * 1.6);
-    },
-    still() ? 0 : EXHALED,
-  );
-}
-/** Everything that does not need a person, at once. */
-function hurry() {
-  clearTimeout(state.timer);
-  const { session } = state;
-  while (session.now && asked() === null) proceed(session);
-  keep(session);
-  next();
-}
-function end() {
-  const { session } = state;
-  offer(
-    button(it`Un’altra isola`, () => begin(new Session({ ...session.kept, seed: chance() })), {
-      class: 'primary',
-    }),
-  );
+function ended() {
+  const { session } = course;
+  const { match } = session;
+  asking.clear();
   draw();
-  said.textContent = `${ENDINGS[session.match.over]} ${it`Punti: ${ranking(session.match)}.`}`;
+  say(`${ENDINGS[match.over]} ${it`Punti: ${ranking(match)}.`}`);
+  score.ending(sound, match.law.id ? held(match).length : Number(match.over === 'lasted'));
+  if (match.law.id) {
+    scene.classList.add('ended');
+    finale.show(session);
+    overview(true);
+    return;
+  }
+  asking.node.replaceChildren(
+    button(it`Un’altra isola`, () => begin({ ...session.kept, seed: chance() }), { class: 'primary' }),
+  );
   tools.open('story');
-}
-/** Takes back the last decision of a person; what follows from it is forgotten. */
-const lastOwn = () => {
-  const { log, who, players } = state.session;
-  return who.findLastIndex((species, i) => players[species] === 'person' && log[i] !== true);
-};
-function back() {
-  const i = lastOwn();
-  if (i < 0) return;
-  clearTimeout(state.timer);
-  state.session = state.session.back(i);
-  while (state.session.now?.kind === 'breath') state.session.breathe();
-  Object.assign(state, { shown: null, told: [], seeds: [] });
-  keep(state.session);
-  next();
-}
-const chance = () => 1 + Math.floor(Math.random() * 1e6);
-
-// ---- The choices of a person
-/** What the guide says now, if the match is the guided one: { choice, text }; the last step leaves the choice free. */
-function advice() {
-  if (!state.guided) return null;
-  const { log, who, players } = state.session;
-  return GUIDE[who.filter((species, i) => players[species] === 'person' && log[i] !== true).length] ?? null;
-}
-/** Whether the guide leaves no choice. */
-const bound = () => advice()?.choice !== undefined;
-function ask() {
-  const { session } = state;
-  const { kind, species, action } = session.now;
-  const { name } = PEOPLE[species];
-  const { choice, text } = advice() ?? {};
-  if (kind === 'book') {
-    offer();
-    const which = session.booked(species).length + 1;
-    said.textContent = text ?? it`${name} prenota un’azione, ${whole(which)} di ${whole(EACH)}.`;
-  } else {
-    const { ask: question, none } = ACTION_WORDS[action];
-    const free = targets(session.match, species, action);
-    if (PLACED.includes(action)) state.offered = choice === undefined ? free : [choice].flat();
-    said.textContent = text ?? `${name}. ${free.length ? question : none}`;
-    offer(...options(species, action, free), giveUp(free.length));
-  }
-  draw(state.told, state.seeds);
-  Object.assign(state, { told: [], seeds: [] });
-  return undefined;
-}
-const giveUp = some => button(some ? it`Rinuncia` : it`Continua`, () => act(null), { disabled: bound() });
-/** The buttons of the choices that are not places. */
-function options(species, action, free) {
-  const { match } = state.session;
-  const one = (label, to) => button(label, () => act(to), { disabled: bound() && advice().choice !== to });
-  if (action === 'adapt') {
-    const warmer = match.best[species] + SHIFT;
-    const colder = match.best[species] - SHIFT;
-    return [
-      one(it`Più caldo, ${number(warmer, 0)}°`, SHIFT),
-      one(it`Più freddo, ${number(colder, 0)}°`, -SHIFT),
-    ];
-  }
-  return action === 'join' ? free.map(other => one(it`Con ${PEOPLE[other].name}`, other)) : [];
-}
-/** A territory has been touched: it is chosen, if it is among those that are offered, or it is told what is there. */
-function pick(where) {
-  const { session, offered, picked } = state;
-  const wanted = [...picked, where];
-  if (offered.includes(where)) {
-    if (session.now.action !== 'spread') return act(where);
-    if (session.accepts(wanted)) {
-      if (wanted.length === SEEDS) return act(wanted);
-      state.picked = wanted;
-      if (bound()) state.offered = offered.filter(one => one !== where);
-      offer(
-        button(it`Basta una`, () => act(wanted), { disabled: bound() }),
-        button(it`Cambia`, () => next()),
-      );
-      said.textContent = it`Si tocchi il secondo territorio, oppure lo stesso.`;
-      return draw();
-    }
-  }
-  state.shown = state.shown === where ? null : where;
-  return draw();
-}
-/** The keyboard has reached a territory. */
-function point(where) {
-  said.textContent = described(state.session.match, where);
-  place.show(state.session.match, where);
 }
 
 // ---- The view
+const hands = {
+  /** A territory has been touched: it is chosen, if it is among those that are offered, or it is told what is there. */
+  pick(where) {
+    if (asking.takes(where)) return;
+    shown = shown === where ? null : where;
+    draw();
+  },
+  /** The keyboard has reached a territory. */
+  point(where) {
+    say(described(course.session.match, where));
+    place.show(course.session.match, where);
+  },
+};
 /** In relief where the browser can, or where the reader asks for it. */
 function look(kind, forced = false) {
-  const hands = { pick, point };
   try {
     view = kind === 'flat' ? new Flat(hands) : new Relief(hands, forced);
   } catch {
@@ -268,15 +221,27 @@ function prefer(kind) {
   draw();
   overview(false);
 }
-
 /** The whole island, in the part of the page that nothing covers. */
 function overview(softly) {
   if (view.flat) return;
   const [wide, high] = [scene.clientWidth, scene.clientHeight];
   const narrow = wide <= NARROW;
-  const covered = narrow ? 0 : scene.querySelector('.drawer').offsetWidth + 18;
-  const foot = high - scene.querySelector('.dock').offsetHeight - (narrow ? 60 : 20);
-  view.whole({ left: 0, right: wide - covered, top: narrow ? 70 : 20, foot }, softly);
+  const over = !finale.node.hidden;
+  const [side, foot] = [over ? finale.node : tools.node, over ? finale.node : dock];
+  const room = narrow
+    ? {
+        ...{ left: 0, right: wide, top: scene.querySelector('.titles').offsetHeight + 8 },
+        // The commands of the view stand over the sea, where the island has no corner.
+        foot: high - foot.offsetHeight - (over ? 6 : 34),
+      }
+    : {
+        // The meters of a scenario stand over the corner of the sea that the island leaves free.
+        left: meters.node.hidden ? 0 : 220,
+        right: wide - side.offsetWidth - 18,
+        top: 20,
+        foot: high - (over ? 0 : foot.offsetHeight) - 20,
+      };
+  view.whole({ ...room, foot: Math.max(room.foot, room.top + 120) }, softly);
 }
 
 // ---- The page
@@ -286,23 +251,31 @@ const tools = drawer(scene, [
   ['story', it`Storia`, story.node],
   ['setup', it`Partita`, setup.node],
 ]);
-scene.querySelector('.titles').append(count, place.node);
-lay(
-  'game-parts',
-  views(
-    button(it`Isola intera`, () => overview()),
-    by => view.approach(by),
-  ),
-  tools.node,
-  el('div', { class: 'dock' }, said, el('div', { class: 'keys' }, jump, undo), choices, track.node),
+scene.querySelector('.titles').append(count, meters.node, place.node);
+const vista = views(
+  button(it`Isola intera`, () => overview()),
+  by => view.approach(by),
 );
+vista.append(sound.button);
+const dock = el(
+  'div',
+  { class: 'dock' },
+  said,
+  el('div', { class: 'keys' }, jump, undo),
+  asking.node,
+  hand.node,
+  track.node,
+);
+lay('game-parts', herald.node, vista, tools.node, dock, finale.node, opening.node);
 fill(scene);
 const { kind, forced } = preferred();
 look(kind, forced);
 tools.open('air');
 if (innerWidth <= NARROW) scene.classList.add('closed');
-begin(resumed() ?? new Session({ ...setup.options, seed: chance() }));
-overview(false);
+const kept = resumed();
+begin(kept ?? { ...setup.options, seed: chance() });
+if (!kept || location.hash === OXIDATION) opens();
+addEventListener('hashchange', () => location.hash === OXIDATION && opens());
 attend({ dress: () => view.dress(), room: () => scene.clientWidth, renew: () => overview(false) });
 for (const event of ['resize', 'scroll']) addEventListener(event, () => view.awake(), { passive: true });
 document.documentElement.dataset.ready = 'true';

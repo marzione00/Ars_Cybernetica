@@ -41,6 +41,7 @@ export const GAS_NAMES = {
   methane: it`metano`,
   salts: it`sali`,
   clouds: it`nubi`,
+  iron: it`ferro`,
 };
 export const GROUND_NAMES = {
   water: it`Laguna`,
@@ -49,7 +50,17 @@ export const GROUND_NAMES = {
   stone: it`Pietre`,
   volcano: it`Il Tifone`,
 };
-export const PLAYER_NAMES = { person: it`una persona`, selfish: it`egoista`, prudent: it`prudente` };
+export const PLAYER_NAMES = {
+  person: it`una persona`,
+  selfish: it`egoista`,
+  prudent: it`prudente`,
+  envious: it`invidioso`,
+};
+export const SKILL_NAMES = {
+  careless: it`distratti`,
+  keen: it`attenti`,
+  farsighted: it`lungimiranti`,
+};
 const nameOf = species => PEOPLE[species].name;
 
 /** The actions in the order of the track: their name, what they do, what the reader is asked, what is told afterwards. */
@@ -90,8 +101,8 @@ export const ACTION_WORDS = {
   },
   spread: {
     label: it`Diffondersi`,
-    about: it`due nuove colonie, qui o nei territori vicini`,
-    ask: it`Si tocchino due territori, oppure due volte lo stesso.`,
+    about: it`nuove colonie, qui o nei territori vicini`,
+    ask: it`Si tocchino i territori delle nuove colonie, anche più volte lo stesso.`,
     none: it`Non c’è più posto, né qui né accanto.`,
     done: (species, to) =>
       to.length === 1
@@ -104,13 +115,16 @@ export const lostAction = (species, action) =>
 export const ERUPTIONS = {
   gas: it`Il Tifone emette gas, e l’aria si scalda.`,
   ash: it`La cenere del Tifone copre il Sole per un turno.`,
+  upwelling: it`Dal fondo del mare sale altro ferro, che trattiene ossigeno.`,
+  tide: it`La marea sommerge un territorio, che diventa laguna.`,
 };
 export const epidemic = ({ species }) =>
   it`Un virus dimezza la popolazione più fitta, che è di ${nameOf(species)}. Chi sopravvive lo ricorda per due turni.`;
 export const ENDINGS = {
-  lasted: it`Dopo dodici turni l’isola è ancora abitabile.`,
+  lasted: it`Alla fine l’isola è ancora abitabile.`,
   frozen: it`L’isola è gelata, e hanno perduto tutti.`,
   burnt: it`L’isola è troppo calda per chiunque, e hanno perduto tutti.`,
+  lost: it`La specie del lettore si è estinta.`,
 };
 /** How a species lives in a place: what will happen to it at the end of the turn. */
 export const FATES = { 1: it`fiorisce`, 0: it`resiste`, [-1]: it`soffre` };

@@ -5,7 +5,7 @@ import { whole } from '../common/numbers.mjs';
 import { fate } from './breath.mjs';
 import { dwellers } from './flat.mjs';
 import { icon } from './icons.mjs';
-import { ROOM, VOLCANO, crowd, lives, vigour } from './rules.mjs';
+import { VOLCANO, lives, roomIn, vigour } from './rules.mjs';
 import { FATES, GROUND_NAMES, PEOPLE } from './words.mjs';
 
 export class Place {
@@ -17,7 +17,7 @@ export class Place {
     this.node.hidden = place === null;
     if (place === null) return;
     const life = lives(match);
-    const free = ROOM - crowd(match, place);
+    const free = roomIn(match, place);
     const about =
       place === VOLCANO
         ? it`Nessuno vi abita. Emette gas oppure cenere.`
@@ -31,7 +31,7 @@ export class Place {
           'p',
           {},
           icon(species, 22),
-          ` ${PEOPLE[species].name} ${whole(many)}, ${FATES[fate(vigour(match, species, place, life[species]))]}`,
+          ` ${PEOPLE[species].name} ${whole(many)}, ${FATES[fate(vigour(match, species, place, life[species]), match, species)]}`,
         ),
       ),
       el('p', {}, about),

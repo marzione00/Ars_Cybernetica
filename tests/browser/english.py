@@ -1,4 +1,4 @@
-"""The English pages: the same book and the same forge, with no Italian left on the screen."""
+"""The English pages: the same path and the same forge, with no Italian left on the screen."""
 
 import re
 
@@ -44,9 +44,14 @@ def main():
             model.click()
             read(page, 'planet')
         ready(page, base + 'en/game.html')
+        read(page, 'game')
+        page.locator('.proem').get_by_role('button', name='Begin', exact=True).click()
+        play(page)
+        page.locator('.finale').get_by_role('button', name='Another level', exact=True).click()
+        page.locator('.proem').get_by_role('button', name='Free match', exact=True).click()
         for name in ('Guided match', 'New island'):
             page.click('#tab-setup')
-            page.get_by_role('button', name=name, exact=True).click()
+            page.locator('.drawer').get_by_role('button', name=name, exact=True).click()
             play(page)
         ready(page, base + 'en/game-of-life.html')
         for lattice in ('squares', 'hexagons'):

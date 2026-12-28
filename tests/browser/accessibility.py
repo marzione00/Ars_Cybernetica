@@ -24,9 +24,11 @@ PLACES = [
     ('pianeta.html', '.models button:last-child'),
     ('en/planet.html', None),
     ('gioco.html', None),
-    ('gioco.html', '#tab-people'),
-    ('gioco.html', '#tab-story'),
-    ('gioco.html', '#tab-setup'),
+    ('gioco.html#ossidazione', '.proem .primary'),
+    ('gioco.html#ossidazione', '.proem .primary', '#tab-people'),
+    ('gioco.html#ossidazione', '.proem .primary', '#tab-story'),
+    ('gioco.html#ossidazione', '.proem .primary', '#tab-setup'),
+    ('gioco.html#ossidazione', '.proem .keys button:last-child', '#tab-air'),
     ('en/game.html', None),
     *((path + '/', None) for path in CHAPTERS),
     *((f'en/{path}/', None) for path in CHAPTERS),
@@ -97,12 +99,12 @@ def main():
                     context.add_init_script(f"localStorage.setItem('lab-tema', '{theme}')")
                     page = watched(context, base)
                     found = []
-                    for address, control in PLACES:
+                    for address, *controls in PLACES:
                         page.goto(base + address)
                         chapter = address.removeprefix('en/').rstrip('/') in CHAPTERS
                         if chapter or any(name in address for name in WORKING):
                             page.wait_for_selector('html[data-ready=true]')
-                        if control:
+                        for control in filter(None, controls):
                             page.evaluate('s => document.querySelector(s).click()', control)
                         if chapter:
                             page.select_option('#depth', '3')
@@ -110,7 +112,7 @@ def main():
                             # At the end of a chapter the side panel leaves with it, under the header.
                             page.evaluate('scrollTo(0, 0)')
                         page.wait_for_timeout(150)
-                        found += judge(page, (theme, size, address, control))
+                        found += judge(page, (theme, size, address, *controls))
                     assert not found, '\n'.join(map(str, found))
                     if size[0] > 1000:
                         keyboard(page, base)

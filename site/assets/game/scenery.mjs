@@ -7,8 +7,8 @@ import { COLORS, colony, swarm } from './creatures.mjs';
 import { MIDDLES, columnAt } from './land.mjs';
 import { LANDS, SPECIES } from './rules.mjs';
 
-/** Milliseconds: a birth, the way of a seed, the breath of the island. */
-export const [GROWTH, FLIGHT, BREATH] = [620, 520, 1700];
+/** Milliseconds: a birth, the way of a seed, the breath of the island, the sign that a species has done something. */
+export const [GROWTH, FLIGHT, BREATH, GESTURE] = [620, 520, 1700, 1300];
 const REEDS = 40; // in a meadow
 const [GREEN, DRY] = [rgb('#3f6f3a'), rgb('#9ac06a')];
 /** What a species leaves in the air, as a colour. */
@@ -19,6 +19,9 @@ const GIVEN = {
   salts: '#c7a6ff',
   clouds: '#f5faf6',
 };
+const EMBER = rgb('#ff6a2a');
+const ASHEN = rgb('#8a8580');
+const IRON = rgb('#c8541f');
 const chance = smoothChance(4);
 const eased = t => t * t * (3 - 2 * t);
 
@@ -33,8 +36,16 @@ function spot(island, place, post) {
   const far = 2.5 + 0.8 * chance.at(place, post + 10);
   return onGround(island, x + Math.cos(a) * far, z + Math.sin(a) * far);
 }
-/** posts: for each territory who stands on its posts, as settlers.mjs keeps them. */
-export const colonies = (island, posts, now) =>
+/** Who stands on the posts of a species: a point for each colony. */
+const standing = (island, posts, species) =>
+  posts.flatMap((list, place) =>
+    list.flatMap((one, post) =>
+      one?.species === species && one.dead === null ? [spot(island, place, post)] : [],
+    ),
+  );
+/** posts: for each territory who stands on its posts, as settlers.mjs keeps them; bright: how much brighter a species is
+ *  for a moment, by its number. */
+export const colonies = (island, posts, now, bright = {}) =>
   posts.flatMap((list, place) =>
     list.flatMap((one, post) => {
       if (!one) return [];
@@ -42,9 +53,67 @@ export const colonies = (island, posts, now) =>
       const grown = eased(Math.min(1, Math.max(0, age)));
       if (!grown) return [];
       const { name } = SPECIES[one.species];
-      return colony(name, spot(island, place, post), grown, k => chance.at(place * 7 + post, k));
+      const more = bright[one.species] ?? 0;
+      return colony(name, spot(island, place, post), grown * (1 + 0.12 * more), k =>
+        chance.at(place * 7 + post, k),
+      ).map(body => ({ ...body, own: body.own + 0.3 * more }));
     }),
   );
+/** Beads that turn around the colonies of a species while they rise: it has changed something of itself. */
+export const changed = (island, posts, species, t) =>
+  standing(island, posts, species).flatMap(([x, y, z], i) =>
+    Array.from({ length: 5 }, (_, k) => {
+      const [a, up] = [k * 1.257 + t * 7 + i, Math.max(0, t * 1.3 - k * 0.06)];
+      const far = 1.5 * (1 - 0.45 * t);
+      return {
+        ...{ shape: 'bead', at: [x + Math.cos(a) * far, y + 0.3 + 3.2 * up, z + Math.sin(a) * far] },
+        ...{ size: 0.3 * Math.sin(Math.PI * Math.min(1, t)), color: COLORS[SPECIES[species].name], own: 0.4 },
+      };
+    }),
+  );
+/** Two species that merge: beads go from the colonies of each to the nearest of the other. */
+export function merging(island, posts, [a, b], t) {
+  const ends = [a, b].map(species => standing(island, posts, species));
+  return ends.flatMap((mine, which) =>
+    mine.map(([x, y, z], i) => {
+      const other = ends[1 - which].reduce(
+        (near, one) =>
+          Math.hypot(one[0] - x, one[2] - z) < Math.hypot(near[0] - x, near[2] - z) ? one : near,
+        ends[1 - which][0] ?? [x, y, z],
+      );
+      const way = eased(Math.min(1, t * 1.15));
+      const at = [x + (other[0] - x) * way, y + 1.2 + 5 * way * (1 - way), z + (other[2] - z) * way];
+      const color = COLORS[SPECIES[[a, b][which]].name];
+      return { shape: 'bead', at, size: 0.3 + 0.08 * Math.sin(i), color, own: 0.45 };
+    }),
+  );
+}
+/** What the Typhon throws out when it gives off gas or ash, and the iron that rises around the island. */
+export function thrown(sign, t) {
+  if (sign === 'upwelling')
+    return Array.from({ length: 70 }, (_, k) => {
+      const [a, lot] = [k * 2.4, chance.at(k, 91)];
+      const far = 41 + 9 * lot;
+      const up = Math.max(0, t * 1.4 - 0.4 * chance.at(k, 92));
+      const at = [Math.cos(a) * far, 3.4 * up - 0.4, Math.sin(a) * far];
+      return { shape: 'bead', at, size: 0.75 * Math.sin(Math.PI * Math.min(1, up)), color: IRON, own: 0.12 };
+    });
+  if (sign !== 'gas' && sign !== 'ash') return [];
+  return Array.from({ length: 46 }, (_, k) => {
+    const [a, lot] = [k * 2.4, chance.at(k, 81)];
+    const s = Math.max(0, t * 1.3 - 0.3 * chance.at(k, 82));
+    const far = (3 + 9 * lot) * s;
+    const at = [Math.cos(a) * far, 9 + (15 + 8 * lot) * s - 26 * s * s, Math.sin(a) * far];
+    const [color, own] = sign === 'gas' ? [EMBER, 0.6] : [ASHEN, 0.04];
+    return {
+      shape: 'bead',
+      at,
+      size: (sign === 'gas' ? 0.3 : 0.55) * Math.min(1, 4 * s * (1 - s) + 0.1),
+      color,
+      own,
+    };
+  });
+}
 export const reeds = (island, grounds) =>
   LANDS.filter(place => grounds[place] === 'meadow').flatMap(place => {
     const [x, z] = MIDDLES[place];

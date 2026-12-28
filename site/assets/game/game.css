@@ -130,6 +130,419 @@
   grid-column: 1 / -1;
 }
 
+/* What an action would bring at the end of the turn. */
+.hint {
+  display: flex;
+  gap: 8px;
+  min-height: 1.3em;
+  font: 500 0.82rem var(--mono);
+  color: var(--soft);
+}
+.hint .more {
+  color: var(--accent-2);
+}
+.hint .fewer {
+  color: var(--red);
+}
+.hint .peril {
+  padding: 0 4px;
+  background: var(--red);
+  color: var(--bg);
+}
+:root[data-theme='chiaro'] .hint .more {
+  color: var(--accent);
+}
+
+/* The mutations that are offered, in the place of the track. */
+.hand {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: repeat(3, minmax(0, 220px));
+  gap: 8px;
+  pointer-events: auto;
+}
+.hand[hidden],
+.track[hidden] {
+  display: none;
+}
+.scene .mutation {
+  align-content: start;
+  min-height: 132px;
+  border-color: var(--second);
+}
+.mutation svg {
+  width: 38px;
+  height: 38px;
+}
+.mutation path,
+.seals path,
+.goals path {
+  fill: none;
+  stroke: currentcolor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.mutation path {
+  stroke: var(--second);
+}
+
+/* What a scenario keeps in sight. */
+.scenario .titles {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 18px;
+  width: min(470px, calc(100% - 28px));
+}
+.scenario .titles > .numbers {
+  margin: 0;
+}
+.meters {
+  width: 100%;
+  margin-top: 8px;
+  padding: 9px 12px 10px;
+  border: 1px solid var(--line);
+  background: var(--glass);
+  text-shadow: none;
+}
+.gauges {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+.meter {
+  --fill: var(--accent);
+  display: grid;
+  gap: 2px;
+}
+.meter.oxygen,
+.key .oxygen {
+  --fill: #5fb8d4;
+}
+.meter.iron,
+.key .iron {
+  --fill: #d0693a;
+}
+.meter.methane,
+.key .methane {
+  --fill: #f2b648;
+}
+.meter small {
+  font-size: 0.78rem;
+  line-height: 1.2;
+  color: var(--soft);
+}
+.meter .value {
+  font: 500 0.8rem var(--mono);
+  color: var(--soft);
+  white-space: nowrap;
+}
+.meter b {
+  margin-right: 0.3em;
+  font-size: 1.12rem;
+  font-weight: 600;
+  color: var(--bright);
+}
+.meter .bar {
+  position: relative;
+  height: 5px;
+  background: var(--line-2);
+}
+.meter .bar i {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  transition: width 0.6s ease;
+}
+.meter .level {
+  background: var(--fill);
+}
+.meter .ghost {
+  background: color-mix(in srgb, var(--fill) 45%, transparent);
+}
+.meter .limits i {
+  top: -3px;
+  bottom: -3px;
+  width: 2px;
+  background: var(--bright);
+}
+.signs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2px 14px;
+  margin-top: 8px;
+}
+.titles .sign {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--soft);
+}
+.sign b {
+  color: var(--second);
+}
+.seals,
+.goals {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.seals {
+  display: flex;
+  gap: 12px;
+  margin-left: auto;
+}
+.seals li {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+.seals svg,
+.goals svg {
+  width: 24px;
+  height: 24px;
+}
+.seals .held {
+  color: var(--accent-2);
+}
+:root[data-theme='chiaro'] .seals .held {
+  color: var(--accent);
+}
+
+/* The words that appear over the island for a moment. */
+.herald {
+  position: absolute;
+  z-index: 1;
+  top: 34%;
+  right: 0;
+  left: 0;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+.cry {
+  display: grid;
+  gap: 2px;
+  padding: 26px 80px 28px;
+  background: radial-gradient(
+    closest-side,
+    color-mix(in srgb, var(--bg) 94%, transparent),
+    color-mix(in srgb, var(--bg) 80%, transparent) 62%,
+    transparent
+  );
+  text-align: center;
+  color: var(--ink);
+  animation: cry 2.6s ease both;
+}
+.cry b {
+  font: 600 clamp(1.5rem, 4.6vw, 2.4rem) / 1.15 var(--title);
+  color: var(--bright);
+}
+@keyframes cry {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  14%,
+  80% {
+    opacity: 1;
+    transform: none;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cry {
+    animation: none;
+  }
+}
+
+/* The sheets that open and close a scenario. */
+.sheet {
+  border: 1px solid var(--line-2);
+  background: color-mix(in srgb, var(--bg) 94%, transparent);
+  color: var(--ink);
+}
+.sheet h2 {
+  margin: 2px 0 10px;
+  font: 600 clamp(1.7rem, 5vw, 2.4rem) / 1.12 var(--title);
+  color: var(--bright);
+}
+.sheet h3 {
+  margin: 20px 0 4px;
+  font: 600 1.12rem var(--title);
+  color: var(--bright);
+}
+.sheet p + p {
+  margin-top: 8px;
+}
+.sheet .when {
+  color: var(--second);
+}
+.sheet .about {
+  color: var(--soft);
+}
+.sheet .keys {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+.proem {
+  position: absolute;
+  z-index: 4;
+  inset: 0;
+  width: min(600px, calc(100% - 24px));
+  height: fit-content;
+  max-height: calc(100% - 24px);
+  margin: auto;
+  padding: clamp(18px, 4vw, 32px);
+  overflow: auto;
+}
+.sheet[hidden] {
+  display: none;
+}
+.scene:has(.proem:not([hidden])) :is(.titles, .drawer, .dock, .views) {
+  opacity: 0.35;
+}
+.goals {
+  display: grid;
+  gap: 8px;
+  margin: 10px 0 14px;
+}
+.goals li {
+  display: grid;
+  grid-template-columns: 34px auto 1fr;
+  align-items: center;
+  gap: 0 10px;
+}
+.goals b {
+  color: var(--bright);
+}
+.goals span {
+  font-size: 0.92rem;
+  line-height: 1.35;
+  color: var(--soft);
+}
+.goals svg {
+  width: 30px;
+  height: 30px;
+  color: var(--second);
+}
+.goals .missed :is(svg, b) {
+  color: var(--muted);
+}
+.goals .held svg {
+  color: var(--accent);
+}
+.levels {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.levels legend {
+  margin-bottom: 6px;
+  color: var(--soft);
+}
+.levels input {
+  position: absolute;
+  opacity: 0;
+}
+.levels span {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  border: 1px solid var(--line-3);
+  cursor: pointer;
+}
+.levels :checked + span {
+  border-color: var(--accent);
+  background: var(--accent-bg);
+  color: var(--accent-2);
+}
+.levels :focus-visible + span {
+  outline: 2px solid var(--second);
+  outline-offset: 2px;
+}
+:root[data-theme='chiaro'] .levels :checked + span {
+  color: var(--accent);
+}
+.proem .about {
+  min-height: 3em;
+  margin-top: 8px;
+  font-size: 0.92rem;
+}
+.finale {
+  position: absolute;
+  z-index: 3;
+  top: 18px;
+  right: 18px;
+  bottom: 18px;
+  width: 420px;
+  padding: 22px 24px;
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-2) transparent;
+}
+.finale .goals li {
+  grid-template-columns: 34px 1fr;
+}
+.finale .goals svg {
+  grid-row: span 2;
+}
+.finale h2:focus {
+  outline: none;
+}
+.replay {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 2px 12px;
+  margin: 14px 0;
+}
+.replay input {
+  width: 100%;
+  min-height: 36px;
+  accent-color: var(--accent);
+}
+.replay output {
+  grid-column: 2;
+  font-size: 0.88rem;
+  color: var(--soft);
+}
+.key {
+  display: flex;
+  gap: 16px;
+  font-size: 0.88rem;
+  color: var(--soft);
+}
+.key span::before {
+  content: '';
+  display: inline-block;
+  width: 14px;
+  height: 3px;
+  margin-right: 6px;
+  background: var(--fill);
+  vertical-align: middle;
+}
+.ended :is(.drawer, .dock, .place-card, .sign) {
+  display: none;
+}
+.ended .views {
+  right: 456px;
+  bottom: 18px;
+}
+
 /* The panels. */
 .drawer h2 {
   margin: 16px 0 6px;
@@ -177,6 +590,26 @@
   font-size: 0.88rem;
   line-height: 1.4;
   color: var(--soft);
+}
+.species .traits {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.species .traits li {
+  display: inline;
+  padding: 0;
+  border: 0;
+  font-size: 0.88rem;
+  line-height: 1.4;
+  color: var(--soft);
+}
+.species .traits li + li::before {
+  content: ' · ';
+}
+.traits b {
+  color: var(--second);
 }
 .log {
   margin: 0;
@@ -250,6 +683,9 @@
 .air-of-game .methane {
   fill: var(--second);
 }
+.air-of-game .iron {
+  fill: #d0693a;
+}
 .air-of-game .salts {
   fill: #a583e6;
 }
@@ -260,6 +696,15 @@
   fill: none;
   stroke: var(--line-3);
   stroke-dasharray: 3 4;
+}
+.chart .oxygen {
+  --being: #5fb8d4;
+}
+.chart .iron {
+  --being: #d0693a;
+}
+.chart .methane {
+  --being: #f2b648;
 }
 .chart .trace {
   fill: none;
@@ -326,6 +771,12 @@
   stroke-width: 2.6;
   stroke-dasharray: 6 4;
 }
+.place.good .ground {
+  stroke: var(--accent);
+}
+.place.poor .ground {
+  stroke: var(--red);
+}
 .place.chosen .ground {
   stroke: var(--bright);
   stroke-dasharray: none;
@@ -348,7 +799,94 @@
     padding: 6px 8px;
     font-size: 0.92rem;
   }
-  .card small {
+  .card:not(.mutation) small {
+    display: none;
+  }
+  .hand {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 5px;
+  }
+  .scene .mutation {
+    min-height: 118px;
+  }
+  .mutation svg {
+    width: 30px;
+    height: 30px;
+  }
+  /* Two fingers bring the island nearer. */
+  #game .zoom {
+    display: none;
+  }
+  .meters {
+    padding: 6px 10px 8px;
+  }
+  .meter {
+    grid-template-columns: 1fr auto;
+    align-items: baseline;
+  }
+  .meter small {
+    font-size: 0.72rem;
+  }
+  .meter b {
+    margin: 0;
+    font-size: 0.98rem;
+  }
+  .meter .bar {
+    grid-column: 1 / -1;
+  }
+  .meter .next {
+    display: none;
+  }
+  .scenario .titles h1 {
+    font-size: 1.3rem;
+  }
+  .scenario .drawer {
+    max-height: 40%;
+  }
+  .proem {
+    padding: 16px 18px 0;
+  }
+  /* The button that begins is always in sight. */
+  .sheet {
+    background: var(--bg);
+  }
+  .proem .keys {
+    position: sticky;
+    bottom: 0;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    margin: 10px -18px 0;
+    padding: 12px 18px;
+    border-top: 1px solid var(--line);
+    background: var(--bg);
+  }
+  .proem .keys button {
+    padding: 6px 9px;
+    font-size: 0.92rem;
+  }
+  .seals span {
+    display: none;
+  }
+  .herald {
+    top: 38%;
+  }
+  .goals li {
+    grid-template-columns: 34px 1fr;
+  }
+  .goals svg {
+    grid-row: span 2;
+  }
+  .finale {
+    top: auto;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    width: auto;
+    max-height: 47%;
+    padding: 16px 18px;
+    border-width: 1px 0 0;
+  }
+  .ended .views {
     display: none;
   }
   .slots {

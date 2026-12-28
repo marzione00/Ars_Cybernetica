@@ -1994,6 +1994,19 @@ export default {
   'La temperatura è di {0} gradi.': 'The temperature is {0} degrees.',
   'La temperatura è di {0} gradi. Se il turno finisse ora cambierebbe di {1}.':
     'The temperature is {0} degrees. If the turn ended now it would change by {1}.',
+  // game/asking.mjs
+  'Scelte del turno': 'Choices of the turn',
+  '{0} può acquisire una di queste mutazioni.': '{0} may acquire one of these mutations.',
+  '{0} prenota un’azione, {1} di {2}.': '{0} books an action, {1} of {2}.',
+  Rinuncia: 'Give up',
+  Continua: 'Go on',
+  'Più caldo, {0}°': 'Warmer, {0}°',
+  'Più freddo, {0}°': 'Colder, {0}°',
+  'Con {0}': 'With {0}',
+  'Basta una': 'One is enough',
+  'Bastano due': 'Two are enough',
+  Cambia: 'Change',
+  'Si tocchi un altro territorio, oppure lo stesso.': 'Touch another territory, or the same one.',
   // game/flat.mjs
   'L’isola': 'The island',
   // game/guide.mjs
@@ -2021,28 +2034,30 @@ export default {
     'Choose Anhela. From now on each will live well on the other’s ground too, as if it always had the other beside it.',
   'Il virus ha trovato Textoria, che era la più fitta. Da qui si gioca liberi. Si tenga d’occhio la temperatura: sotto zero e sopra quaranta gradi perdono tutti.':
     'The virus has found Textoria, which was the densest. From here on the match is free. Keep an eye on the temperature: below zero and above forty degrees everybody loses.',
+  // game/hand.mjs
+  'Mutazioni offerte': 'Mutations on offer',
+  // game/herald.mjs
+  'Turno {0} di {1}': 'Turn {0} of {1}',
   // game/main.mjs
-  'Scelte del turno': 'Choices of the turn',
   Annulla: 'Undo',
   'Avanti veloce': 'Fast forward',
   'partita conclusa · {0}°': 'match over · {0}°',
+  'turno {0} di {1}': 'turn {0} of {1}',
   'turno {0} di {1} · {2}° · a fine turno {3}°': 'turn {0} of {1} · {2}° · at the end of the turn {3}°',
-  'Un’altra isola': 'Another island',
   'Punti: {0}.': 'Points: {0}.',
-  '{0} prenota un’azione, {1} di {2}.': '{0} books an action, {1} of {2}.',
-  Rinuncia: 'Give up',
-  Continua: 'Go on',
-  'Più caldo, {0}°': 'Warmer, {0}°',
-  'Più freddo, {0}°': 'Colder, {0}°',
-  'Con {0}': 'With {0}',
-  'Basta una': 'One is enough',
-  Cambia: 'Change',
-  'Si tocchi il secondo territorio, oppure lo stesso.': 'Touch the second territory, or the same one.',
+  'Un’altra isola': 'Another island',
   Aria: 'Air',
   Specie: 'Species',
   Storia: 'Story',
   Partita: 'Match',
   'Isola intera': 'Whole island',
+  // game/meters.mjs
+  calore: 'heat',
+  ferro: 'iron',
+  metano: 'methane',
+  Sigilli: 'Seals',
+  'ora sì': 'held now',
+  'non ancora': 'not yet',
   // game/people.mjs
   'in {0}': 'in {0}',
   'Preferisce {0}°. Colonie {1}, territori {2}': 'It prefers {0}°. Colonies {1}, territories {2}',
@@ -2059,8 +2074,11 @@ export default {
   'L’isola. Le frecce spostano il segno da un territorio all’altro, Invio lo sceglie, le frecce con Maiuscole girano la vista':
     'The island. The arrows move the mark from one territory to another, Enter chooses it, the arrows with Shift turn the view',
   // game/setup.mjs
+  'Gli altri sono': 'The others are',
   'le nubi raffreddano': 'clouds cool',
   'i virus colpiscono chi è fitto': 'viruses strike whoever is dense',
+  Scenario: 'Scenario',
+  'Partita libera': 'Free match',
   'Nuova isola': 'New island',
   'Partita guidata': 'Guided match',
   'Chi governa': 'Who governs',
@@ -2072,14 +2090,112 @@ export default {
   'punti in media': 'mean points',
   vittorie: 'wins',
   'Isole ancora abitabili: {0} di {1}.': 'Islands still habitable: {0} of {1}.',
-  // game/story.mjs
+  // game/sheets.mjs
+  ottenuto: 'won',
+  mancato: 'missed',
+  Comincia: 'Begin',
   'La temperatura alla fine di ogni turno': 'The temperature at the end of each turn',
+  'Ossigeno, ferro e metano alla fine di ogni turno': 'Oxygen, iron and methane at the end of every turn',
+  Rigioca: 'Play again',
+  'Un altro livello': 'Another level',
+  'fine del turno {0}': 'end of turn {0}',
+  'l’inizio': 'the beginning',
+  'Rivedere l’isola': 'See the island again',
+  // game/story.mjs
   'Le colonie di ogni specie alla fine di ogni turno': 'The colonies of each species at the end of each turn',
   Temperatura: 'Temperature',
   Colonie: 'Colonies',
   'Che cosa è accaduto': 'What has happened',
+  '{0} acquisisce «{1}»: {2}.': '{0} acquires “{1}”: {2}.',
   'Fine del turno {0}: {1}°.': 'End of turn {0}: {1}°.',
+  // game/tale.mjs
+  'Due miliardi e quattrocento milioni di anni fa': 'Two billion four hundred million years ago',
+  'La Grande Ossidazione': 'The Great Oxidation',
+  'Il lettore governa Viridia, un’alga che ha imparato a nutrirsi di luce e lascia ossigeno. Il mare è verde di ferro disciolto, e una foschia di metano tiene calda l’isola sotto un Sole ancora debole.':
+    'The reader governs Viridia, an alga that has learnt to feed on light and gives off oxygen. The sea is green with dissolved iron, and a haze of methane keeps the island warm under a Sun that is still faint.',
+  'Finché c’è ferro, il mare trattiene quell’ossigeno. Poi il metano comincerà a bruciare, e l’isola a raffreddarsi. Fermenta e Messoria non lo hanno mai incontrato, e ne saranno avvelenate.':
+    'As long as there is iron, the sea holds that oxygen back. Then the methane will begin to burn, and the island to cool. Fermenta and Messoria have never met oxygen, and it will poison them.',
+  'Tre sigilli, da avere alla fine del decimo turno': 'Three seals, to be held at the end of the tenth turn',
+  'Isola viva': 'Living island',
+  'la temperatura resta fra zero e quaranta gradi': 'the temperature stays between zero and forty degrees',
+  'Aria nuova': 'New air',
+  'l’ossigeno arriva almeno a {0}': 'oxygen reaches at least {0}',
+  'Prima fra tutte': 'First of all',
+  'nessuna specie ha più punti di Viridia': 'no species has more points than Viridia',
+  clemente: 'mild',
+  'poco ferro nel mare, vicini prudenti': 'little iron in the sea, prudent neighbours',
+  incerta: 'uncertain',
+  'Anhela egoista, Fermenta prudente, Messoria invidiosa':
+    'Anhela selfish, Fermenta prudent, Messoria envious',
+  aspra: 'harsh',
+  'molto ferro, e tre vicini invidiosi che guardano lontano':
+    'much iron, and three envious neighbours who look far ahead',
+  Quiete: 'Calm',
+  'il Tifone tace': 'Typhon is silent',
+  Gas: 'Gas',
+  'il Tifone scalderà l’aria': 'Typhon will warm the air',
+  Cenere: 'Ash',
+  'il Tifone oscurerà il Sole': 'Typhon will darken the Sun',
+  Ferro: 'Iron',
+  'dal fondo salirà altro ferro': 'more iron will rise from the deep',
+  Marea: 'Tide',
+  'un territorio diverrà laguna': 'a territory will become a lagoon',
+  Catalasi: 'Catalase',
+  'l’ossigeno non la avvelena': 'oxygen does not poison it',
+  Pigmento: 'Pigment',
+  'sopporta il freddo': 'it bears the cold',
+  Parsimonia: 'Thrift',
+  'le basta poco cibo': 'little food is enough',
+  Pellicola: 'Biofilm',
+  'i virus non la trovano': 'viruses do not find it',
+  Flagello: 'Flagellum',
+  'si diffonde anche due territori più in là': 'it also spreads two territories away',
+  Ancora: 'Anchor',
+  'nessuno può prenderne il posto': 'nobody can take its place',
+  Scissione: 'Fission',
+  'nasce una colonia anche dove vive meno bene': 'a colony is born even where it lives less well',
+  Scogliera: 'Reef',
+  'il primo territorio in cui si diffonde diventa il suo terreno':
+    'the first territory where it spreads becomes its own ground',
+  Fioritura: 'Bloom',
+  'fonda tre colonie invece di due': 'it founds three colonies instead of two',
+  Migrazione: 'Migration',
+  Spore: 'Spores',
+  'l’ultima colonia di un fango sopravvive': 'the last colony of a mud survives',
+  Tappeto: 'Mat',
+  'vive bene su ogni terreno': 'it lives well on every ground',
+  'Il ferro è finito': 'The iron is over',
+  'L’ossigeno resta nell’aria, e il metano comincia a bruciare.':
+    'Oxygen stays in the air, and the methane begins to burn.',
+  'L’aria è nuova': 'The air is new',
+  'C’è ossigeno abbastanza per chi lo respira.': 'There is enough oxygen for those who breathe it.',
+  'L’isola si copre di ghiaccio': 'Ice covers the island',
+  'Sotto zero gradi perdono tutti.': 'Below zero degrees everybody loses.',
+  'L’isola brucia': 'The island burns',
+  'Oltre quaranta gradi perdono tutti.': 'Above forty degrees everybody loses.',
+  '{0} non c’è più': '{0} is no more',
+  'L’aria perde ciò che lasciava.': 'The air loses what it used to give off.',
+  'L’isola non ha retto': 'The island has not held',
+  'L’isola respira ancora': 'The island still breathes',
+  'Un’isola nuova, quasi compiuta': 'A new island, almost complete',
+  'L’età dell’ossigeno': 'The age of oxygen',
+  'Viridia si è estinta, e nessuno produce più ossigeno. Il mare tornerà verde di ferro.':
+    'Viridia is extinct, and nobody produces oxygen any more. The sea will turn green with iron again.',
+  'Bruciato il metano, mancava chi scaldasse l’aria. Il ghiaccio ha riflesso la luce ed è avanzato fino al mare.':
+    'Once the methane had burnt, nobody was left to warm the air. The ice reflected the light and advanced as far as the sea.',
+  'Il carbonio si è accumulato più in fretta di quanto Viridia lo consumasse, e il calore ha superato ciò che la vita sopporta.':
+    'Carbon built up faster than Viridia consumed it, and the heat went beyond what life can bear.',
+  'L’isola è abitabile, ma il ferro e il metano hanno consumato quasi tutto l’ossigeno. L’aria nuova dovrà attendere.':
+    'The island is habitable, but the iron and the methane have used up almost all the oxygen. The new air will have to wait.',
+  'L’ossigeno di Viridia ha cambiato l’aria, e un’altra specie ne ha tratto più vantaggio di lei.':
+    'The oxygen of Viridia has changed the air, and another species has gained more from it than Viridia itself.',
+  'Viridia ha cambiato l’aria senza rendere inabitabile l’isola, e la sua specie è la più diffusa. Nessuno l’aveva progettato.':
+    'Viridia has changed the air without making the island uninhabitable, and no species is more widespread. Nobody had planned it.',
+  'Dall’isola alla Terra': 'From the island to the Earth',
+  'Sulla Terra l’ossigeno comparve stabilmente nell’aria circa 2.400 milioni di anni fa, per opera delle alghe azzurre. Secondo Robert Kopp e i suoi colleghi la perdita del metano avrebbe potuto coprire il pianeta di ghiaccio in circa un milione di anni. Chi non sopportava l’ossigeno sopravvisse nel fango, dove vive tuttora.':
+    'On Earth oxygen appeared in the air for good about 2,400 million years ago, through the work of the blue-green algae. According to Robert Kopp and his colleagues the loss of methane could have covered the planet with ice in about a million years. Those who could not bear oxygen survived in the mud, where they still live.',
   // game/track.mjs
+  'colonie a fine turno, con': 'colonies at the end of the turn, with',
   'Le azioni, nell’ordine in cui si compiono': 'The actions, in the order in which they are carried out',
   'posti liberi {0}': 'free places {0}',
   // game/words.mjs
@@ -2096,7 +2212,6 @@ export default {
   'medusa dell’aria: prende i sali, lascia nubi': 'jellyfish of the air: takes salts, leaves clouds',
   'raffredda, se le nubi contano': 'cools, if clouds count',
   carbonio: 'carbon',
-  metano: 'methane',
   sali: 'salts',
   nubi: 'clouds',
   Laguna: 'Lagoon',
@@ -2107,6 +2222,10 @@ export default {
   'una persona': 'a person',
   egoista: 'selfish',
   prudente: 'prudent',
+  invidioso: 'envious',
+  distratti: 'careless',
+  attenti: 'attentive',
+  lungimiranti: 'far-sighted',
   Moderarsi: 'Restrain',
   'per un turno mangia un terzo, e resta com’è': 'for a turn eats a third, and stays as it is',
   '{0} si modera.': '{0} restrains itself.',
@@ -2134,20 +2253,26 @@ export default {
   'Nei suoi territori nessuno vive peggio.': 'In its territories nobody lives worse.',
   '{0} prende il posto di un’altra colonia.': '{0} takes the place of another colony.',
   Diffondersi: 'Spread',
-  'due nuove colonie, qui o nei territori vicini': 'two new colonies, here or in the territories nearby',
-  'Si tocchino due territori, oppure due volte lo stesso.': 'Touch two territories, or the same one twice.',
+  'nuove colonie, qui o nei territori vicini': 'new colonies, here or in the territories nearby',
+  'Si tocchino i territori delle nuove colonie, anche più volte lo stesso.':
+    'Touch the territories of the new colonies, even the same one more than once.',
   'Non c’è più posto, né qui né accanto.': 'There is no more room, neither here nor nearby.',
   '{0} fonda una colonia.': '{0} founds a colony.',
   '{0} fonda {1} colonie.': '{0} founds {1} colonies.',
   '{0} rinuncia a «{1}».': '{0} gives up “{1}”.',
   'Il Tifone emette gas, e l’aria si scalda.': 'Typhon emits gas, and the air grows warmer.',
   'La cenere del Tifone copre il Sole per un turno.': 'The ash of Typhon covers the Sun for a turn.',
+  'Dal fondo del mare sale altro ferro, che trattiene ossigeno.':
+    'More iron rises from the bottom of the sea, and holds back oxygen.',
+  'La marea sommerge un territorio, che diventa laguna.':
+    'The tide submerges a territory, which becomes a lagoon.',
   'Un virus dimezza la popolazione più fitta, che è di {0}. Chi sopravvive lo ricorda per due turni.':
     'A virus halves the densest population, which is of {0}. The survivors remember it for two turns.',
-  'Dopo dodici turni l’isola è ancora abitabile.': 'After twelve turns the island is still habitable.',
+  'Alla fine l’isola è ancora abitabile.': 'At the end the island is still habitable.',
   'L’isola è gelata, e hanno perduto tutti.': 'The island is frozen, and everybody has lost.',
   'L’isola è troppo calda per chiunque, e hanno perduto tutti.':
     'The island is too hot for anybody, and everybody has lost.',
+  'La specie del lettore si è estinta.': 'The species of the reader is extinct.',
   fiorisce: 'flourishes',
   resiste: 'holds out',
   soffre: 'suffers',
@@ -2180,7 +2305,6 @@ export default {
   Suggerimento: 'Hint',
   'Mostra la soluzione': 'Show the solution',
   'Nascondi la soluzione': 'Hide the solution',
-  Comincia: 'Begin',
   Verifica: 'Check',
   // lamps/crowd.mjs
   'Per ogni numero di lampade osservate, la quota di lampade ferme e la quota di errori che si diffondono; una linea verticale segna la soglia':
@@ -2725,6 +2849,8 @@ export default {
   Vista: 'View',
   Avvicina: 'Approach',
   Allontana: 'Move away',
+  // play/sound.mjs
+  Suoni: 'Sounds',
   // system/budget.mjs
   'Il programma richiede troppi calcoli.': 'The program asks for too much work.',
   // system/compile.mjs

@@ -44,6 +44,7 @@ in vec2 uv;
 uniform sampler2D from, halo, soft;
 uniform vec2 shape;
 uniform float blur, bloom, dim;
+uniform vec3 tint;                         // the colour of the air, over everything
 out vec4 color;
 vec3 film(vec3 x) { return clamp((x * (2.51 * x + 0.03)) / (x * (2.43 * x + 0.59) + 0.14), 0.0, 1.0); }
 float grain(vec2 p) { return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453); }
@@ -51,6 +52,7 @@ void main() {
   float away = smoothstep(0.2, 0.58, abs(uv.y - 0.5)) * blur;
   vec3 c = mix(textureLod(from, uv, 0.0).rgb, textureLod(soft, uv, 0.0).rgb, away);
   c += textureLod(halo, uv, 0.0).rgb * bloom;
+  c *= tint;
   c *= 1.0 - dim * smoothstep(0.25, 0.95, length((uv - 0.5) * vec2(1.05, 0.95)) * 1.25);
   c = pow(film(c * 0.92), vec3(1.0 / 2.2));
   color = vec4(c + (grain(uv * shape) - 0.5) * 0.012, 1.0);
@@ -133,7 +135,7 @@ export class Finish {
     by.set({ from: { unit: 0, texture: from.texture }, one: [1 / from.wide, 1 / from.high], ...values });
     gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
   }
-  /** values: blur, bloom, dim. */
+  /** values: blur, bloom, dim, tint. */
   end(values) {
     const { gl, scene, glow, wide, high } = this;
     gl.bindFramebuffer(gl.READ_FRAMEBUFFER, this.first);

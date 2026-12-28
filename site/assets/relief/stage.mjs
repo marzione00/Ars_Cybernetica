@@ -96,13 +96,14 @@ export class Stage {
     this.island = island;
     if (!this.grounds.has(lattice)) this.grounds.set(lattice, new Ground(gl, lattice));
     this.ground = this.grounds.get(lattice);
-    for (const one of Object.values(kept)) one.drop();
-    const soft = { smooth: true, mips: true };
-    kept.ground = texture(gl, wide, high, { kind: 'floats' });
-    kept.colors = texture(gl, wide, high);
-    kept.states = texture(gl, wide, high);
-    kept.glow = texture(gl, wide, high, soft);
-    kept.coast = texture(gl, wide, high, { kind: 'heights', smooth: true });
+    if (kept.ground?.wide !== wide || kept.ground.high !== high) {
+      for (const one of Object.values(kept)) one.drop();
+      kept.ground = texture(gl, wide, high, { kind: 'floats' });
+      kept.colors = texture(gl, wide, high);
+      kept.states = texture(gl, wide, high);
+      kept.glow = texture(gl, wide, high, { smooth: true, mips: true });
+      kept.coast = texture(gl, wide, high, { kind: 'heights', smooth: true });
+    }
     kept.ground.fill(heights);
     kept.colors.fill(paints);
     kept.coast.fill(Float32Array.from({ length: wide * high }, (_, i) => heights[i * 4]));
@@ -200,6 +201,6 @@ export class Stage {
     this.sea.draw(values);
     if (this.island.smoke) this.smoke.draw(values, this.island.smoke);
     for (const one of this.veils) one(values);
-    this.finish.end({ blur: this.blur, bloom: sky.bloom, dim: sky.dim });
+    this.finish.end({ blur: this.blur, bloom: sky.bloom, dim: sky.dim, tint: sky.tint });
   }
 }

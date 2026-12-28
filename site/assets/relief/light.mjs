@@ -18,6 +18,7 @@ const NIGHT = {
   glowing: 1.5,
   bloom: 0.55,
   dim: 0.5,
+  tint: [1, 1, 1],
 };
 const DAY = {
   sun: unit([-0.5, 0.62, -0.32]),
@@ -33,6 +34,7 @@ const DAY = {
   glowing: 0.6,
   bloom: 0.22,
   dim: 0.1,
+  tint: [1, 1, 1],
 };
 /** The light of a theme of the site. */
 export const skyOf = light => (light ? DAY : NIGHT);
@@ -40,6 +42,7 @@ export const skyOf = light => (light ? DAY : NIGHT);
 export const LIGHT = `
 uniform vec3 eye, sun, sunColor, skyColor, groundColor, haze;
 uniform float hazeFrom, hazeTo, time, glowing, slack;
+uniform float frost;           // from 0, where nobody asks for it, to 1: snow on the ground, ice on the water
 uniform vec4 field;            // width and height of the board, and one over them
 uniform vec2 lattice;          // how much the odd rows are shifted, and how far a row is from the next
 uniform mat4 shade;
@@ -59,6 +62,11 @@ float noise(vec2 p) {
 }
 float fbm(vec2 p) {
   return 0.5 * noise(p) + 0.25 * noise(p * 2.03 + 7.1) + 0.125 * noise(p * 4.1 + 3.7) + 0.0625 * noise(p * 8.2);
+}
+/** A ground under the snow, that begins from the highest and roughest places. */
+vec3 snowed(vec3 color, vec2 p, float height) {
+  float lies = smoothstep(0.0, 0.35, frost * 1.35 - 0.62 + 0.09 * height + 0.75 * (fbm(p * 0.7) - 0.3));
+  return mix(color, vec3(0.86, 0.96, 1.04) * (0.8 + 0.3 * noise(p * 2.1)), 0.72 * lies);
 }
 /** How much of the star arrives at a point; slope: 1 where its light only grazes. */
 float shadowed(vec3 at, float slope) {

@@ -4,7 +4,7 @@ import { svg } from '../common/dom.mjs';
 import { it } from '../common/i18n.mjs';
 import { inset } from './icons.mjs';
 import { LANDS, PLACES, SPECIES, VOLCANO, colonies } from './rules.mjs';
-import { GROUND_NAMES, PEOPLE } from './words.mjs';
+import { FATES, GROUND_NAMES, PEOPLE } from './words.mjs';
 
 const SIDE = 34;
 const CENTRES = PLACES.map(([q, r]) => [SIDE * 1.5 * q, SIDE * Math.sqrt(3) * (r + q / 2)]);
@@ -42,6 +42,8 @@ const POSTS = {
   6: [LEFT, RIGHT].flatMap(x => [UP, MID + 1, DOWN + 2].map(y => [x, y])),
 };
 POSTS[5] = POSTS[6];
+/** How a colony would live in a territory that is offered. */
+const PROSPECTS = { 1: 'good', 0: 'fair', [-1]: 'poor' };
 
 /** Who lives in a territory: [species, how many]. */
 export const dwellers = (match, place) =>
@@ -76,18 +78,20 @@ export class Flat {
     );
     this.volcano(this.cells[VOLCANO]);
   }
-  /** marks: { offered, chosen, told }, lists of territories. */
+  /** marks: as in relief.mjs. */
   show(match, marks = {}) {
     for (const place of LANDS) {
       const cell = this.cells[place];
       const here = dwellers(match, place);
-      const states = ['offered', 'chosen', 'told'].filter(kind => marks[kind]?.includes(place));
+      const states = ['chosen', 'told'].filter(kind => marks[kind]?.includes(place));
+      const fate = marks.offered?.get(place);
+      if (fate !== undefined) states.push('offered', PROSPECTS[fate]);
       if (match.sick?.place === place) states.push('sick');
       cell.setAttribute('class', ['place', match.grounds[place], ...states].join(' '));
       for (const [name, value] of Object.entries({
         role: 'button',
         tabindex: 0,
-        'aria-label': described(match, place),
+        'aria-label': described(match, place) + (fate === undefined ? '' : `: ${FATES[fate]}`),
         'aria-pressed': String(states.includes('chosen')),
       }))
         cell.setAttribute(name, value);
@@ -119,4 +123,6 @@ export class Flat {
   fresh() {}
   dress() {}
   exhale() {}
+  gestures() {}
+  wander() {}
 }

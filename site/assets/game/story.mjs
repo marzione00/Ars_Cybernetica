@@ -2,18 +2,21 @@
 import { el, svg } from '../common/dom.mjs';
 import { it } from '../common/i18n.mjs';
 import { number, whole } from '../common/numbers.mjs';
-import { COLDEST, HOTTEST, SPECIES, TURNS, warmth } from './rules.mjs';
+import { COLDEST, HOTTEST, SPECIES, warmth } from './rules.mjs';
+import { TRAIT_WORDS } from './tale.mjs';
 import { ACTION_WORDS, ENDINGS, ERUPTIONS, PEOPLE, epidemic, lostAction } from './words.mjs';
 
 const [WIDE, HIGH, LEFT, FOOT] = [290, 84, 26, 16];
-const x = turn => LEFT + ((WIDE - LEFT - 6) * turn) / TURNS;
-const path = (values, y) =>
-  values.length > 1 ? `M${values.map((v, i) => `${x(i).toFixed(1)} ${y(v).toFixed(1)}`).join('L')}` : '';
+const x = (turn, turns) => LEFT + ((WIDE - LEFT - 9) * turn) / turns;
+const path = (values, y, turns) =>
+  values.length > 1
+    ? `M${values.map((v, i) => `${x(i, turns).toFixed(1)} ${y(v).toFixed(1)}`).join('L')}`
+    : '';
 
 /** A small chart: the turns along the foot, two values on the side. */
-function chart(label, [low, high], unit) {
+export function chart(label, [low, high], unit) {
   const y = value => HIGH - ((HIGH - 6) * (Math.min(high, Math.max(low, value)) - low)) / (high - low);
-  const lines = svg('g');
+  const [lines, marks] = [svg('g'), svg('g')];
   const node = svg(
     'svg',
     { class: 'chart', viewBox: `0 0 ${WIDE} ${HIGH + FOOT}`, role: 'img', 'aria-label': label },
@@ -21,15 +24,21 @@ function chart(label, [low, high], unit) {
       svg('path', { class: 'level', d: `M${LEFT} ${y(value)}H${WIDE}` }),
       svg('text', { class: 'end', x: LEFT - 4, y: y(value) + 4 }, `${value}${unit}`),
     ]),
-    [0, 4, 8, 12].map(turn => svg('text', { x: x(turn), y: HIGH + 13 }, String(turn))),
+    marks,
     lines,
   );
   return {
     node,
-    draw: list =>
+    /** list: [values, class]; turns: how many a whole match has. */
+    draw(list, turns) {
+      const ticks = [0, 1, 2, 3].map(i => Math.round((turns * i) / 3));
+      marks.replaceChildren(
+        ...ticks.map(turn => svg('text', { x: x(turn, turns), y: HIGH + 13 }, String(turn))),
+      );
       lines.replaceChildren(
-        ...list.map(([values, name]) => svg('path', { class: `trace ${name}`, d: path(values, y) })),
-      ),
+        ...list.map(([values, name]) => svg('path', { class: `trace ${name}`, d: path(values, y, turns) })),
+      );
+    },
   };
 }
 export class Story {
@@ -50,8 +59,12 @@ export class Story {
     );
   }
   show({ records, events, match }) {
-    this.warmth.draw([[records.map(one => one.warmth), 'heat']]);
-    this.crowds.draw(SPECIES.map(({ name }, species) => [records.map(one => one.living[species]), name]));
+    const { turns, present } = match.law;
+    this.warmth.draw([[records.map(one => one.warmth), 'heat']], turns);
+    this.crowds.draw(
+      present.map(species => [records.map(one => one.living[species]), SPECIES[species].name]),
+      turns,
+    );
     const lines = events.flatMap(told);
     if (match.over) lines.push([ENDINGS[match.over], 'end']);
     this.list.replaceChildren(...lines.reverse().map(([text, kind]) => el('li', { class: kind }, text)));
@@ -60,13 +73,17 @@ export class Story {
 /** What an event of a match is in words: a list of [text, kind]. */
 function told(event) {
   const { kind, species, action, to, match, eruption } = event;
+  if (kind === 'evolve')
+    return [
+      [it`${PEOPLE[species].name} acquisisce «${TRAIT_WORDS[to].label}»: ${TRAIT_WORDS[to].about}.`, null],
+    ];
   if (kind === 'act')
     return [
       [to === null ? lostAction(species, action) : ACTION_WORDS[action].done(species, to, match), null],
     ];
   const { turn, sick } = match;
   return [
-    ...(eruption ? [[ERUPTIONS[eruption], null]] : []),
+    ...(ERUPTIONS[eruption] ? [[ERUPTIONS[eruption], null]] : []),
     ...(sick ? [[epidemic(sick), 'sick']] : []),
     [it`Fine del turno ${whole(turn)}: ${number(warmth(match), 1)}°.`, 'turn'],
   ];
@@ -81,9 +98,9 @@ export const last = ({ events }) => {
     : '';
 };
 /** The species in the order of their points. */
-export const ranking = ({ scores }) =>
-  scores
-    .map((score, species) => [score, species])
+export const ranking = ({ scores, law }) =>
+  law.present
+    .map(species => [scores[species], species])
     .sort(([a], [b]) => b - a)
     .map(([score, species]) => `${PEOPLE[species].name} ${whole(score)}`)
     .join(', ');

@@ -9,9 +9,10 @@ import { Clouds } from '../relief/clouds.mjs';
 import { rgb, skyOf } from '../relief/light.mjs';
 import { Stage } from '../relief/stage.mjs';
 import { SHAPES } from './creatures.mjs';
-import { MIDDLES, columnAt, land, territory } from './land.mjs';
+import { MIDDLES, changing, columnAt, land, smoke, territory } from './land.mjs';
+import { between, moodOf, skyWith } from './mood.mjs';
 import { PLACES, VOLCANO } from './rules.mjs';
-import { BREATH, FLIGHT, GROWTH, colonies, epidemic, exhaled, reeds, seeds } from './scenery.mjs';
+import * as scenery from './scenery.mjs';
 import { cleared, deserted, settle } from './settlers.mjs';
 
 const SEEN = { target: [0, 0, 0], away: 150, yaw: 0.36, pitch: 0.8 };
@@ -21,8 +22,11 @@ const [ANGLE, NARROWER] = [0.5, 0.625]; // of the eye, on a wide picture and on 
 const HIGHEST = 14; // of the island, in columns
 const CLOUDY = 7; // units of clouds that cover the sky
 const TONES = { young: [1, 1, 1], grown: [1, 1, 1], old: [1, 1, 1], ember: rgb('#f2b648') };
+const [MORPH, SHIFT] = [900, 2200]; // milliseconds: a ground that changes, a sky that changes
+const { BREATH, FLIGHT, GESTURE, GROWTH } = scenery;
+/** The light of the paths. An offered territory tells how a colony would live there. */
+const OFFERED = { 1: rgb('#7dff9e'), 0: rgb('#f2b648'), [-1]: rgb('#ff5a46') };
 const LIGHTS = {
-  offered: { color: rgb('#f2b648'), share: 0.9, own: 0.2 },
   chosen: { color: rgb('#f5faf6'), share: 0.9, own: 0.22, raised: true },
   told: { color: rgb('#9ff5c4'), share: 0.8, own: 0.14, raised: true },
   sick: { color: rgb('#ff4a36'), share: 0.9, own: 0.26 },
@@ -46,6 +50,7 @@ export class Relief {
       posts: deserted(),
       flights: [],
       breath: -Infinity,
+      gesture: { at: -Infinity },
     });
     this.camera = new Camera(SEEN, LIMITS, ANGLE);
     this.stage = new Stage(this.node, this.camera, TONES, forced);
@@ -80,17 +85,19 @@ export class Relief {
     this.changed = true;
   }
   dress() {
-    this.stage.sky = { ...skyOf(document.documentElement.dataset.theme === 'chiaro') };
+    this.theme = skyOf(document.documentElement.dataset.theme === 'chiaro');
+    this.stage.sky = this.theme;
     if (this.match) this.awake();
   }
-  /** Shows a match. marks: { offered, chosen, told }, lists of territories; seeds: from which territory each new colony
-   *  comes, { from, to }. */
+  /** Shows a match. marks: { chosen, told }, lists of territories, and { offered }, a map from the territories that are
+   *  offered to how one would live there; seeds: from which territory each new colony comes, { from, to }. */
   show(match, marks = {}, seeds = []) {
     const now = performance.now();
     const start = !this.match;
     const moves = !still() && !start;
     Object.assign(this, { match, marks });
-    this.paint();
+    this.mood = { from: this.seen, to: moodOf(match), at: moves ? now : -Infinity };
+    this.paint(moves);
     this.flights = moves ? seeds.map(seed => ({ ...seed, at: now })) : [];
     const late = this.flights.length ? FLIGHT : 0;
     settle(this.posts, match, moves ? now + late : -Infinity);
@@ -100,18 +107,68 @@ export class Relief {
   /** Another match begins: nobody is on the island yet. */
   fresh() {
     Object.assign(this, { posts: deserted(), match: null, cursor: null, breath: -Infinity });
+    this.gesture = { at: -Infinity };
   }
-  /** The ground with the lights of the paths. */
-  paint() {
+  /** The view turns slowly around the island, while the reader does something else. */
+  wander(on) {
+    this.wandering = on && !still();
+    this.awake();
+  }
+  /** Something that a species does, or the Typhon, and that is seen for a moment: { kind, species, to, sign }. */
+  gestures(what) {
+    if (still()) return;
+    this.gesture = { ...what, at: performance.now() };
+    this.awake();
+  }
+  /** The ground with the lights of the paths; slowly: it changes under the eyes. */
+  paint(slowly = false) {
     const { match, marks, cursor } = this;
     const lights = PLACES.map(() => null);
     if (match.sick) lights[match.sick.place] = LIGHTS.sick;
-    for (const kind of ['told', 'offered', 'chosen'])
-      for (const place of marks[kind] ?? []) lights[place] = LIGHTS[kind];
+    for (const place of marks.told ?? []) lights[place] = LIGHTS.told;
+    for (const [place, fate] of marks.offered ?? [])
+      lights[place] = { color: OFFERED[fate], share: 0.95, own: 0.3 };
+    for (const place of marks.chosen ?? []) lights[place] = LIGHTS.chosen;
     if (cursor !== null) lights[cursor] = { ...(lights[cursor] ?? LIGHTS.told), raised: true };
-    this.island = land(match.grounds, lights);
-    this.stage.lay(this.island);
-    this.stage.show(new Uint8Array(this.island.shine.length), this.island.shine);
+    const next = land(match.grounds, lights);
+    this.turning = slowly && this.island ? { from: this.island, to: next, at: performance.now() } : null;
+    if (!this.turning) this.lay(next);
+  }
+  lay(island) {
+    this.island = island;
+    this.stage.lay(island);
+    this.stage.show(new Uint8Array(island.shine.length), island.shine);
+  }
+  /** Brings the ground and the sky on their way; it says whether they have still some to go. */
+  weather(now) {
+    if (this.turning) {
+      const { from, to, at } = this.turning;
+      const t = Math.min(1, (now - at) / MORPH);
+      this.lay(t < 1 ? changing(from, to, t * t * (3 - 2 * t)) : to);
+      if (t === 1) this.turning = null;
+    }
+    const { from, to, at } = this.mood;
+    const t = from ? Math.min(1, (now - at) / SHIFT) : 1;
+    this.seen = t < 1 ? between(from, to, t) : to;
+    this.stage.sky = skyWith(this.theme, this.seen);
+    this.stage.island.smoke = smoke(this.seen.ash);
+    return Boolean(this.turning) || t < 1;
+  }
+  /** What the gesture of this moment adds to the island: bodies, and how much brighter a species is. */
+  gesturing(now) {
+    const { kind, species, to, sign, at } = this.gesture;
+    const t = (now - at) / GESTURE;
+    if (t < 0 || t >= 1) return { bright: {}, more: [] };
+    if (kind === 'sign') return { bright: {}, more: scenery.thrown(sign, t) };
+    const pulse = Math.sin(Math.PI * t);
+    const { island, posts } = this;
+    if (kind === 'join')
+      return {
+        bright: { [species]: pulse, [to]: pulse },
+        more: scenery.merging(island, posts, [species, to], t),
+      };
+    const own = kind === 'evolve' || kind === 'adapt';
+    return { bright: { [species]: pulse }, more: own ? scenery.changed(island, posts, species, t) : [] };
   }
   /** The end of a turn: every colony gives off what it leaves in the air. */
   exhale() {
@@ -121,26 +178,40 @@ export class Relief {
     this.awake();
   }
 
-  frame() {
-    const now = performance.now();
-    const moving =
-      cleared(this.posts, now, GROWTH) || this.flights.some(({ at }) => now - at < FLIGHT + GROWTH);
-    const breathing = now - this.breath < BREATH;
-    if (this.changed || moving || breathing || this.busy) {
-      const { island, match } = this;
+  /** What stands on the island at this moment, and what passes in its air; it says whether something is moving. */
+  inhabit(now) {
+    const changing = this.weather(now);
+    const { island, match, posts, flights, breath } = this;
+    const breathing = now - breath < BREATH;
+    const moving = [
+      cleared(posts, now, GROWTH),
+      flights.some(({ at }) => now - at < FLIGHT + GROWTH),
+      breathing,
+      now - this.gesture.at < GESTURE,
+      changing,
+    ].some(Boolean);
+    if (this.changed || moving || this.busy) {
+      const { bright, more } = this.gesturing(now);
       this.bodies.place([
-        ...colonies(island, this.posts, now),
-        ...reeds(island, match.grounds),
-        ...seeds(this.flights, now),
-        ...(breathing ? exhaled(island, this.exhaling, (now - this.breath) / BREATH) : []),
-        ...epidemic(island, match.sick),
+        ...scenery.colonies(island, posts, now, bright),
+        ...scenery.reeds(island, match.grounds),
+        ...scenery.seeds(flights, now),
+        ...(breathing ? scenery.exhaled(island, this.exhaling, (now - breath) / BREATH) : []),
+        ...scenery.epidemic(island, match.sick),
+        ...more,
       ]);
     }
-    this.busy = moving || breathing;
+    this.busy = moving;
     this.changed = false;
+    return moving;
+  }
+  frame() {
+    const now = performance.now();
+    const moving = this.inhabit(now);
+    if (this.wandering && !this.camera.going) this.camera.turn(0.0011, 0);
     const travels = this.camera.move(now);
     this.stage.draw(still() ? 0 : now / 1000);
-    return inSight(this.node) && (travels || this.busy || !still());
+    return inSight(this.node) && (travels || moving || !still());
   }
 
   // ---- The hands of the reader

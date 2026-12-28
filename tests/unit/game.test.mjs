@@ -12,7 +12,6 @@ import {
   PLACES,
   ROOM,
   SPECIES,
-  TURNS,
   VOLCANO,
   begin,
   colonies,
@@ -154,7 +153,7 @@ test('ogni mossa rispetta le regole, anche la più insensata', () => {
       }
       sound(session);
     }
-    assert.ok(session.match.turn <= TURNS);
+    assert.ok(session.match.turn <= session.match.law.turns);
   }
 });
 test('ciò che viene da fuori è accettato soltanto se è una mossa', () => {

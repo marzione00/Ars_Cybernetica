@@ -1,15 +1,19 @@
 // What a species may do in a turn. The actions are carried out in this order, and each has a few places on the track.
-import { LANDS, MANY, NEAR, ROOM, SPECIES, colonies, crowd, homes, linked, lives, vigour } from './rules.mjs';
+import { has } from './mutations.mjs';
+import { LANDS, MANY, NEAR, SPECIES, colonies, homes, linked, lives, roomIn, vigour } from './rules.mjs';
 
 export const TRACK = { rest: 3, adapt: 2, join: 1, till: 2, contend: 2, spread: 3 };
 export const ACTIONS = Object.keys(TRACK);
-export const [EACH, SHIFT, SEEDS] = [2, 3, 2]; // actions for each species, degrees of an adaptation, colonies that spread
+export const [EACH, SHIFT] = [2, 3]; // actions for each species, degrees of an adaptation
+/** The colonies that a species spreads. */
+export const seedsOf = (match, species) => (has(match, species, 'bloom') ? 3 : 2);
 
 /** The one that lives worst among the others in a place, if it lives worse than the species. */
 export function rival(match, species, place, life = lives(match)) {
   let [found, least] = [null, vigour(match, species, place, life[species])];
   for (let other = 0; other < MANY; other++) {
     if (other === species || other === match.unions[species] || !colonies(match, place, other)) continue;
+    if (has(match, other, 'anchor')) continue;
     const lived = vigour(match, other, place, life[other]);
     if (lived < least) [found, least] = [other, lived];
   }
@@ -37,7 +41,9 @@ const TARGETS = {
   },
   spread(match, species) {
     const reached = new Set(homes(match, species).flatMap(place => [place, ...NEAR[place]]));
-    return LANDS.filter(place => reached.has(place) && crowd(match, place) < ROOM);
+    if (['flagellum', 'roaming'].some(one => has(match, species, one)))
+      for (const place of [...reached]) for (const next of NEAR[place]) reached.add(next);
+    return LANDS.filter(place => reached.has(place) && roomIn(match, place) > 0);
   },
 };
 export const targets = (match, species, action) => TARGETS[action](match, species);
@@ -59,7 +65,8 @@ const EFFECTS = {
   spread(match, species, to) {
     const living = match.living.slice();
     for (const place of to) living[place * MANY + species] += 1;
-    return { living };
+    if (!has(match, species, 'builder')) return { living };
+    return { living, grounds: changed(match.grounds, to[0], SPECIES[species].ground) };
   },
 };
 export const move = (match, species, action, to) => ({ ...match, ...EFFECTS[action](match, species, to) });
@@ -70,9 +77,9 @@ export function allows(match, species, action, to) {
   const free = new Set(targets(match, species, action));
   if (action === 'adapt') return Number.isInteger(to) && to !== 0 && Math.abs(to) <= SHIFT;
   if (action !== 'spread') return free.has(to);
-  if (!Array.isArray(to) || !to.length || to.length > SEEDS) return false;
+  if (!Array.isArray(to) || !to.length || to.length > seedsOf(match, species)) return false;
   return to.every(
     (place, i) =>
-      free.has(place) && crowd(match, place) + to.slice(0, i).filter(one => one === place).length < ROOM,
+      free.has(place) && to.slice(0, i).filter(one => one === place).length < roomIn(match, place),
   );
 }

@@ -104,6 +104,7 @@ void main() {
   float band = abs(fract(at.y * 1.3 + chance * 7.0 + grain * 0.5) - 0.5);
   if (part == 1) base *= 1.0 - 0.28 * smoothstep(0.35, 0.5, band);
   if (part == 2) base *= 1.15;
+  if (part != 1 && frost > 0.0) base = snowed(base, at.xz, at.y);
   float out1 = length(inside) / 0.88, edge = smoothstep(0.95, 0.62, out1);
   vec3 body = mix(base, own * 0.42 + 0.05, living * (part == 1 ? 0.3 : 0.85));
   vec3 seen = lit(body, n, at, shut, mix(0.16, 0.9, wet), mix(26.0, 90.0, wet));
