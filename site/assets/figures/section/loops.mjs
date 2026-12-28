@@ -104,7 +104,7 @@ export const LOOPS = [
     wide: [28, 20],
     island: it`Bryum`,
     earth: it`le rocce e i vulcani`,
-    here: it`In Bryum la stufa emette anidride carbonica e le pietre la consumano, più in fretta quando fa caldo.`,
+    here: it`In Bryum la stufa emette anidride carbonica e le pietre la consumano, più rapidamente quando fa caldo.`,
     there: it`I vulcani e le rocce della Terra fanno lo stesso, in centinaia di migliaia di anni.`,
   },
   {

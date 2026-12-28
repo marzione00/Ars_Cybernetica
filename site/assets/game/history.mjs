@@ -29,7 +29,7 @@ export const HISTORY = {
     ends: {
       lost: it`Viridia si è estinta, e nessuno produce più ossigeno. Il mare tornerà verde di ferro.`,
       frozen: it`Bruciato il metano, mancava chi scaldasse l’aria. Il ghiaccio ha riflesso la luce ed è avanzato fino al mare.`,
-      burnt: it`Il carbonio si è accumulato più in fretta di quanto Viridia lo consumasse, e il calore ha superato ciò che la vita sopporta.`,
+      burnt: it`Il carbonio si è accumulato più rapidamente di quanto Viridia lo consumasse, e il calore ha superato ciò che la vita sopporta.`,
     },
     earth: it`Sulla Terra l’ossigeno comparve stabilmente nell’aria circa 2.400 milioni di anni fa, per opera delle alghe azzurre. Secondo Robert Kopp e i suoi colleghi la perdita del metano avrebbe potuto coprire il pianeta di ghiaccio in circa un milione di anni. Chi non sopportava l’ossigeno sopravvisse nel fango, dove vive tuttora.`,
   },

@@ -39,7 +39,7 @@ export function figure() {
   const wheel = scene.wire([below([0, 0])], 'curve blue');
   const steps = [
     it`Il mare è calmo. Lo scarto è zero e la seconda ruota non gira.`,
-    it`Si leva il vento. La ruota gira tanto più in fretta quanto maggiore è lo scarto, e a ogni giro apre la valvola di un tratto.`,
+    it`Si leva il vento. La ruota gira tanto più rapidamente quanto maggiore è lo scarto, e a ogni giro apre la valvola di un tratto.`,
     it`La macchina recupera, e la ruota rallenta. Il vapore che essa ha aggiunto è proporzionale all’area compresa fra la curva dello scarto e lo zero.`,
     it`Lo scarto è scomparso e la ruota è ferma dove si trovava, con ${number(COURSE.at(-1).w, 1)} parti di vapore in più. Ricorda il vento anche quando la velocità non ne porta più traccia.`,
   ];

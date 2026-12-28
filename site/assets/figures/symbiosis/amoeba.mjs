@@ -9,7 +9,7 @@ const [EARLY, LATE, END] = [80, 200, 260];
 
 export function figure() {
   const scene = new Sheet(
-    it`La quota delle amebe che non saprebbero più vivere senza batteri resta vicina a zero per cento generazioni, poi sale in fretta e dopo duecento è quasi completa`,
+    it`La quota delle amebe che non saprebbero più vivere senza batteri resta vicina a zero per cento generazioni, poi sale rapidamente e dopo duecento è quasi completa`,
   );
   const at = plot(
     scene,

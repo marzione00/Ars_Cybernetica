@@ -22,7 +22,7 @@ Ilex observed that each of them was right about a part of the island. He asked h
 
 ## Three identical lines {#tracciati}
 
-The first answer is discouraging. As long as things go well one cannot know.
+The first answer is discouraging. As long as conditions remain ordinary the distinction is impossible.
 
 ```figura nome=tracciati
 The deviation of three regulators under the same disturbance: a valve with a stop, a body that tires, a chemical reaction.
@@ -61,7 +61,7 @@ With the ordinary disturbance the three deviations at the end are 0.30, 0.30 and
 
 The limits tell the origin. The stop of the valve is where a builder judged that no storm would arrive. The reserves of a body are enough for the difficulties that its ancestors overcame most often. The limits of the reaction are where the laws of chemistry place them, and those laws were not written to protect anyone. To know a regulator one must therefore question its failures, or its history.
 
-## What a regulator costs {#fatica}
+## The cost of a regulator {#fatica}
 
 History can be measured in attempts. Chapter 2 considered apparatuses like Ashby’s, formed of units connected to one another with strengths taken at random, and found that most of them are unstable. Let us suppose that a stable one is needed. A designer who knows the theory builds it at the first attempt. Whoever does not know it has three other possibilities.
 
@@ -110,7 +110,7 @@ In the program each of the three sliders can be brought to zero. Without variety
 
 The last case deserves attention, because it is that of chapter 11. What lasts longer becomes more frequent, and when it disappears it takes with it what made it lasting. The next one begins again from the start. Duration selects, and does not accumulate.
 
-```calcolo titolo="The ceiling of those who leave no copies"
+```calcolo titolo="The limit of a search without copies"
 In the figure a detector with $k$ correct positions lives on average for a time proportional to $2^{k/2}$. When the vacant places go to detectors taken at random, the share of those with $k$ correct positions is proportional to the frequency with which they arrive multiplied by the length of their life,
 
 $$p_k \propto \binom{16}{k} \left( \sqrt{2} \right)^k$$
@@ -145,17 +145,17 @@ The word is the same with which Lovelock described the health of the Earth. In t
 | Question | The machine | The organism | The biosphere |
 | --- | --- | --- | --- |
 | Where the rule comes from | From a design | From a long selection | From many origins, one loop at a time |
-| Where it is kept | In a drawing | In the genes | Nowhere |
-| What it maintains | A value chosen by others | What made it possible to leave descendants | Some quantities, none of which is a purpose |
+| Seat | In a drawing | In the genes | Nowhere |
+| Object of the regulation | A value chosen by others | What made it possible to leave descendants | Some quantities, none of which is a purpose |
 | Which disturbances it knows | Those foreseen | Those met by the ancestors | Those slow enough |
-| What follows a failure | A repair | A death, and others continue | Another arrangement, with other inhabitants |
-| How it improves | When someone corrects the drawing | From generation to generation | It does not improve, and it may last |
+| Consequence of a failure | A repair | A death, and others continue | Another arrangement, with other inhabitants |
+| Path of improvement | When someone corrects the drawing | From generation to generation | It does not improve, and it may last |
 
 The last column sums up the third part. The biosphere contains regulators produced by selection, such as the microbes that bring the nitrogen of the sea back into proportion with phosphorus, and each of them acts for itself. It contains regulators that nobody has selected, such as the rocks. It may have been favoured by duration, because the unstable arrangements have disappeared and no observer could have witnessed them. As a whole it has no descendants, and none of its properties can have been refined for the good of the whole.
 
 One can thus answer, for the Earth, the question that the blank line put to Ilex. The Earth is governed in many places and in many ways, and it is not governed as a single thing. The statement is weaker than Lovelock’s and stronger than the one according to which life is a passenger. It also has the advantage that it can be refuted. It would be refuted by the discovery of a loop that runs through many species, that costs each of them something, that benefits the whole alone, and that has been maintained without any way of excluding those who do not contribute.
 
-## What we ought to see {#eta}
+## The observable predictions {#eta}
 
 A single planet does not allow luck to be told from stability. Chapter 11 showed it by beginning again a hundred times the history of each planet, and no astronomer can do that. If many planets of different ages could be observed, however, a measurement would be possible.
 
@@ -165,7 +165,7 @@ The part of the planets still habitable that is lost in three hundred million ye
 
 The two populations are chosen so that after three billion years the same part of them is left, seven in a hundred. If only luck counts, the risk of an elderly planet is equal to that of a young one. If some planets possess better loops than others the risk diminishes with age, because the worst have already disappeared. It is selection by duration alone made visible. Demographers know this effect, and know that it can deceive. The risk of each planet has remained what it was. The list of those present has changed.
 
-```banco nome=censimento titolo="How many planets are needed" vista=curve
+```banco nome=censimento titolo="The number of planets needed" vista=curve
 // Two censuses of habitable planets, and how far their difference exceeds the error of sampling.
 
 // The habitable planets observed at each age.
@@ -218,7 +218,7 @@ show "turning, in degrees a minute" r;
 
 A pilot who looks only at the angle makes the ship oscillate more and more. He is the regulator of chapter 1 with an excessive delay. Posidonia asked two questions, how much the ship weighed and how much coal was left to her, and then gave orders that seemed wrong, making the tugs pull the opposite way while the bow was still far from the route.
 
-```calcolo titolo="Why eight minutes"
+```calcolo titolo="The origin of the eight minutes"
 Let $p$ be the angle, $r$ the turning and $f$ the pull. The ship obeys according to $r' = (f - r)/M$. The pilot considers the foreseen angle $q = p + a r$, which changes with speed
 
 $$q' = r + \frac{a}{M} (f - r)$$
@@ -293,7 +293,7 @@ In an average cycle there are forty-nine short arrangements and one lasting one.
 ```
 
 ```risposta
-Fifty arrangements are needed on average, that is, forty-nine failures that occupy forty-nine million years. The time spent in lasting arrangements is $1000/1049 \approx 95\%$. In the second cycle nothing changes, and the probability of success is still one in fifty, since no copy of the lasting arrangement has remained. A lymphocyte that recognises an invader leaves instead many descendants, which start from what it had reached. The planet is almost always in good condition, and has never become better at finding it.
+Fifty arrangements are needed on average, that is, forty-nine failures that occupy forty-nine million years. The time spent in lasting arrangements is $1000/1049 \approx 95\%$. In the second cycle nothing changes, and the probability of success is still one in fifty, since no copy of the lasting arrangement has remained. A lymphocyte that recognises an invader leaves instead many descendants, which start from what it had reached. The planet is almost always in good condition, and has never become more skilful at finding it.
 ```
 
 ### Exercise: Three censuses {#censimenti}

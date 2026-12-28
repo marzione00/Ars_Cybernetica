@@ -20,7 +20,7 @@ Budyko’s calculation can be reduced to a single line. The temperature increase
 The heat absorbed and the heat emitted, according to the average temperature. Where the curves meet the temperature does not change.
 ```
 
-```banco nome=bilancio titolo="The Earth in one line" vista=phase
+```banco nome=bilancio titolo="The Earth in one equation" vista=phase
 // The balance of heat of a planet that is covered with ice when it is cold.
 
 // The light of the Sun; one is that of today.
@@ -41,7 +41,7 @@ show "temperature after a century" T;
 
 With the present light there are three equilibria. At fifteen degrees lies the climate that we know, at forty below zero a frozen Earth. The third, at eight degrees below zero, is unstable, and the reader can make sure of this by starting from −7 and from −9. In both cases the temperature moves away from it, towards two different worlds. Grégoire Nicolis and Ilya Prigogine placed this equation beside the one that describes the immune response against a tumour, a few pages apart, and it was no accident. Chapter 8 used the other.
 
-```calcolo titolo="The coefficient that decides"
+```calcolo titolo="The decisive coefficient"
 Near an equilibrium a deviation $u$ of the temperature changes with a speed proportional to itself,
 
 $$C u' = \left( \frac{Q}{4} \, b - 4 \varepsilon \sigma T^3 \right) u$$
@@ -240,7 +240,7 @@ Three systems of a different nature. In each of them the way out does not coinci
 | The two states | Clean island, invaded island | Garden, desert | Temperate climate, frost |
 | The loop that aggravates | Every machine struck strikes others | Fewer flowers, less shade for the flowers | More ice, less heat |
 | The loop that restrains | The work of the crew | The competition between the colours | The heat emitted |
-| What shifts the threshold | The number of men in the crew | The light of the star | The light of the Sun, the gases of the air |
+| Cause of the shift of the threshold | The number of men in the crew | The light of the star | The light of the Sun, the gases of the air |
 | The way back | A much larger crew | A much weaker star | Millions of years of volcanoes |
 
 The three columns have in common a mathematical form and little else. The form makes it possible to transfer some predictions, for example that the way back will require more than the way out and that near the threshold the system will slow down. It does not make it possible to transfer the values, nor to conclude that the Earth is ill. An analogy of this kind suggests what to look for, and leaves the whole of the work of finding it to be done.
@@ -286,7 +286,7 @@ The fourteenth loop of the island, the ash, and what answers to it on the Earth.
 
 The same volcano that cools in a year warms over millions of years, with the gas that the rocks covered by ice no longer consume. Bryum went through the whole story in forty days, and came out of it with a green patch as wide as a hand. From a similar patch, in some sea that had remained open, all animals and all plants descend. That the patch remained is a fact. That it had to remain is not written in any of the equations of this chapter.
 
-Whoever wishes to repeat the story for six billion years can do so in the laboratory *Build a planet*, which brings together the equations of the third part. With volcanoes and rocks, without any inhabitant, the planet remains habitable from beginning to end. When microbes that hasten the wearing of the stones are added it freezes many times, and the habitable time is reduced to less than half. When the volcanoes are doubled the same microbes leave almost no trace.
+Whoever wishes to repeat the story for six billion years can do so in the *Planetary laboratory*, which brings together the equations of the third part. With volcanoes and rocks, without any inhabitant, the planet remains habitable from beginning to end. When microbes that hasten the wearing of the stones are added it freezes many times, and the habitable time is reduced to less than half. When the volcanoes are doubled the same microbes leave almost no trace.
 
 ```laboratorio nome=planet
 Volcanoes, rocks, ice, microbes and daisies. The story of a planet chosen by the reader, from the birth of the star to the present day and beyond.

@@ -2,14 +2,14 @@
 <html lang="it">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-0EuLPpL32MSdSVZo2lgzVoeZBD+ds5qZy7xv9Szaxto='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-+Rgydad+kQr6i7pqclb1qdJ+IHqt+Rsn6Mxe8tgCkyA='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="author" content="Marzio De Corato">
   <meta name="theme-color" content="#090b0a">
   <meta name="color-scheme" content="dark light">
   <meta name="description" content="Vulcani, rocce, ghiaccio, microbi e margherite: per quanto tempo un pianeta resta abitabile.">
-  <title>Costruisci un pianeta · Ars Cybernetica</title>
+  <title>Laboratorio planetario · Ars Cybernetica</title>
   <link rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
   <link rel="alternate" hreflang="it" href="pianeta.html">
   <link rel="alternate" hreflang="en" href="en/planet.html">
@@ -25,7 +25,7 @@
   <link rel="stylesheet" href="assets/figures/figures.css" integrity="sha384-YHgnK8BtW4B2B7A6RG0psQY+tuxzQKlr20SLq45EYMYqlh+06wmvtBia/OOY1Hf7">
   <link rel="stylesheet" href="assets/machine/machine.css" integrity="sha384-I8GRU5ZPVbdmP46LJPYPUl8CiqTZMnEkOY14u4D6EUZ233eT0HI1jF/NEY1sTiwy">
   <link rel="stylesheet" href="assets/play/play.css" integrity="sha384-L7sgJCDcOElQeTWltuHam7HxKQtnQFJIYGF8J20GsvebC3wVxuuKhLJ43vp20yN/">
-  <link rel="stylesheet" href="assets/planet/planet.css" integrity="sha384-P2VJ6JykwZhMEHqgbv/YwrDdqlq2LVzUOc9Brh6xBIunMUqOsV2cz/psQD1avodc">
+  <link rel="stylesheet" href="assets/planet/planet.css" integrity="sha384-ZrRHTYn43nwwwz78kVyBJ9WKNbPeKZHSFyGo5BoWXt1XMtRt0SBoOGYNZgHxIrW+">
   <script type="importmap">{
  "integrity": {
   "./assets/common/background.mjs": "sha384-jXFJn/YGS7jBSe1PbNy7RrEwggyo0LU9WMwpPhUdE7l6zqL7QXxcOugwFpqwU9/v",
@@ -44,14 +44,14 @@
   "./assets/figures/engine/space.mjs": "sha384-sh21tSEw51FjCV6GjdRiXxin+Q4kY9gs+ieDHH2Rpp7oyXhw0cY517IBaORyXq7G",
   "./assets/machine/controls.mjs": "sha384-UNGHh3ibAEuHbPyA7n8lu8DtfV9tKjHTndXCeAtKbrnS56p6dQl3iOnUh8VpFoqL",
   "./assets/planet/globe.mjs": "sha384-oD26dF7F5XXfUvGxWUxNf0eWJ28XFefmifrS2gHYHvR2w3GNvvJNy4n7O9/AeU3f",
-  "./assets/planet/main.mjs": "sha384-o2x2dFWX8ty6oKK5w9Lso9n3C/mrieupxy9rxRAmRVyVGmjBq00Xj1eOFVZnLXUf",
+  "./assets/planet/main.mjs": "sha384-YU3+LhjGisQs3dAIMWQpgQmkmwb1YElZt9p/gjb8tu9ATnWXiVl0TN7F2WEQT+Or",
   "./assets/planet/model.mjs": "sha384-Rx+q6mbI44+fsbIJkZ/3Lcf1x/L/jeDGlt74EKs+/aAJD+rIS2TEPE9gCY/TYxeT",
   "./assets/planet/verdict.mjs": "sha384-ukCerQ70NLO7Yc1ZoT91z/kdDdBI3brjQBhGEh8n5aw1yzaw+KVlIW1TBqURVJ7q",
   "./assets/play/page.mjs": "sha384-kEvJkhLGUifOszDgzcZyW/G5/SMm22HcTu6Dsms7NViIWBYr5bR3zEjbWadXjaxs",
   "./assets/system/random.mjs": "sha384-YUrNUgVTTv1ZvGsFFX5LwoV9oWAwPVb1t/iL2MiH5OE0fqM6VhqgK1FMD76nvKKm"
  }
 }</script>
-  <script type="module" src="assets/planet/main.mjs" integrity="sha384-o2x2dFWX8ty6oKK5w9Lso9n3C/mrieupxy9rxRAmRVyVGmjBq00Xj1eOFVZnLXUf"></script>
+  <script type="module" src="assets/planet/main.mjs" integrity="sha384-YU3+LhjGisQs3dAIMWQpgQmkmwb1YElZt9p/gjb8tu9ATnWXiVl0TN7F2WEQT+Or"></script>
   <script type="module" src="assets/common/background.mjs" data-part="3" integrity="sha384-jXFJn/YGS7jBSe1PbNy7RrEwggyo0LU9WMwpPhUdE7l6zqL7QXxcOugwFpqwU9/v"></script>
 </head>
 <body>
@@ -104,7 +104,7 @@
             <li class="room"><a href="./museo-dei-periodi.html">Museo dei periodi</a></li>
             <li class="room"><a href="./duello.html">Il duello</a></li>
             <li><a href="./lampade.html">Le lampade di Kauffman</a></li>
-            <li><a href="./pianeta.html" aria-current="page">Costruisci un pianeta</a></li>
+            <li><a href="./pianeta.html" aria-current="page">Laboratorio planetario</a></li>
             <li><a href="./gioco.html">Coabitanti</a></li>
           </ul>
         </div>
@@ -115,14 +115,14 @@
     <button type="button" id="theme" class="quiet">Tema chiaro</button>
   </header>
   <main class="page play" id="testo">
-    <h1>Costruisci un pianeta</h1>
+    <h1>Laboratorio planetario</h1>
     <p class="lead">Un pianeta grande come la Terra gira intorno a una stella che in sei miliardi di anni accresce la propria luce di più della metà. Si scelga che cosa vi si trova, e si guardi per quanto tempo rimane abitabile.</p>
     <div id="planet"><p>La parte animata richiede JavaScript.</p></div>
-    <h2>Che cosa si può cercare</h2>
+    <h2>Spunti di ricerca</h2>
     <p>Con i soli vulcani e le sole rocce il pianeta resta abitabile per l’intera storia, sebbene nessuno vi abiti. È l’anello del <a href="./cicli/">capitolo 13</a>. Chi volesse attribuire alla vita la buona temperatura della Terra deve prima fare i conti con questo risultato.</p>
     <p>Aggiungendo i microbi le rocce si consumano più in fretta, e il pianeta gela molte volte. La vita ha peggiorato la propria casa, come nell’ipotesi di Medea del <a href="./autoimmunita/">capitolo 8</a>. Raddoppiando i vulcani la stessa vita diventa innocua. Il suo effetto non è buono né cattivo in sé, e dipende da dove si trova il pianeta rispetto alla soglia del <a href="./instabilita/">capitolo 14</a>.</p>
     <p>Le margherite del <a href="./daisyworld/">capitolo 12</a> attenuano le variazioni finché la temperatura resta vicina a quella che preferiscono, e muoiono quando servirebbero di più. Gli accidenti raddoppiano o dimezzano più volte il gas dell’aria a intervalli regolari, e ripetendo la storia con altri accidenti si ritrova la domanda del <a href="./gaia/">capitolo 11</a>, quanto debba alla fortuna un pianeta che è durato.</p>
-    <h2>Che cosa manca</h2>
+    <h2>Limiti del modello</h2>
     <p>Il modello unisce le equazioni dei capitoli da 11 a 14, e ne conserva le semplificazioni. Il pianeta ha una sola temperatura. Mancano l’ossigeno, il metano, la deriva dei continenti e la perdita dell’acqua verso lo spazio, che metterebbe fine alla storia prima di quanto risulti qui. L’effetto dei microbi sulle rocce è fissato a quattro volte, un valore plausibile e incerto. I tempi servono dunque a confrontare un pianeta con un altro, e non sono previsioni.</p>
   </main>
   <footer class="signature">

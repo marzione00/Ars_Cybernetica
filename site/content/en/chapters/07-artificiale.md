@@ -73,7 +73,7 @@ To each length of the trial corresponds a point. The line is the prediction of t
 
 The article of 2000 makes it possible to check the reckoning on a real case. A trial of four days followed by fourteen on duty takes up four days out of eighteen, 22% of the time. The share of immature detectors measured by Hofmeyr and Forrest was 23%, with an uncertainty of one point. On the island it is larger because the sixty cards rule out many candidates, and on average almost three candidates are needed for one to pass the trial.
 
-```calcolo titolo="How many false alarms to expect"
+```calcolo titolo="The expected number of false alarms"
 Two random cards have eight equal contiguous positions with probability $P_M = 5/256$. A candidate therefore recognises on average $\lambda = 60 \, P_M \approx 1.17$ cards of the island. A card that passes in $a$ copies a day on average, with a Poisson law, does not appear at all in $T$ days with probability $e^{-a T}$. The candidate passes the trial if it meets none of them, that is, with probability
 
 $$\pi(T) = e^{-\lambda (1 - e^{-a T})}$$
@@ -85,7 +85,7 @@ Every further day of trial reduces the unknown cards by a factor $e^{-a} \approx
 
 A longer trial then seems always advisable, provided that the office has enough places. Silene set it at four days, and postponed the final decision until she had understood what happens to foreign cards.
 
-## Why replace what works {#ricambio}
+## The turnover of the detectors {#ricambio}
 
 A detector that has passed the trial and has given no false alarms shows no defect. Alnus, who would have kept a pump in that condition running until it wore out, asked for what reason it should be replaced after two weeks.
 
@@ -118,7 +118,7 @@ The two values shown move in opposite directions. Taking the mean life from four
 The share of cards still unknown after one, two, three arrivals. At first the turnover is a disadvantage, from the second arrival on it prevails.
 ```
 
-```avanzato titolo="Why the fall is not faster"
+```avanzato titolo="The slowness of the descent"
 After the first arrival 35.5% of the cards remain unknown. If at each return the card found an entirely new office, and if all the cards were equally recognisable, after the second the square of it would remain, that is, 12.6%. What is observed is 23.8%.
 
 Between one arrival and the next twenty days pass on average, and one detector in four is still in its place, since $e^{-20/14} \approx 0.24$. There is then a cause that time does not remove. A foreign card similar to many cards of the island can be recognised only by a few detectors, since almost all the suitable ones are discarded during the trial. The easy cards are discovered at the first or at the second arrival, and among those that remain the difficult ones are more and more numerous. At the limit stand the holes of chapter 5, which no admissible detector recognises.
@@ -132,7 +132,7 @@ Suppose that each office reads the sixteen positions in an order fixed at random
 When all the 65,536 strings are examined, the register of the island has 258 holes in the natural order. The cards that are holes for all four offices, in four orders chosen at random, are two. Repeating the calculation on thirty registers, the holes of one office are 253 on average, and those common to four offices are sixteen in all, one for every two registers. In the article of 2000 the diversity of the readings improves up to three times the recognition of the strings most similar to the self. In the study of 2005, on different data, the same device did not produce a measurable improvement.
 ```
 
-## A card that passes every day {#abitudine}
+## A habitual card {#abitudine}
 
 Cyperus, who kept count of the arrivals, noticed an exception. A card of unknown origin passed almost every morning through the office of the lower terrace, and had never been flagged. It belonged to a fan brought by the last boat, and Alnus confirmed that he had never entered it in the register.
 
@@ -156,7 +156,7 @@ In the four offices the count began again every morning. A card of the island pa
 The number of copies that pass in one day. The dimmed bars stay below the threshold and produce no alarms.
 ```
 
-```banco nome=soglia titolo="How many copies to wait for" vista=office
+```banco nome=soglia titolo="The activation threshold" vista=office
 // A detector raises the alarm when it recognises enough copies on the same day.
 
 // How many copies are needed for an alarm.
@@ -187,7 +187,7 @@ The second slider shows to which adversary the defence remains exposed. A card t
 
 When a detector raised the alarm, Silene went to look. If the card belonged to the island the detector ended up in the stove, if it was foreign it was praised. The check cost time, and it had an effect that can be grasped by imagining it abolished. A detector that recognises a card of the island flags it on 39% of the days, and without the check it would do so for all the two weeks of its life, about five times. With the check it does so only once.
 
-In 1970 Peter Bretscher and Melvin Cohn had attributed to the immune system a control of the same kind. A lymphocyte that recognises its antigen receives a first signal. If it also receives a second one, of a different origin, it is activated. If the first remains alone, the lymphocyte is put out of action. The dangerous lymphocytes that have escaped the thymus would thus eliminate themselves, at the first opportunity on which they recognise something that nobody else has found suspicious.
+In 1970 Peter Bretscher and Melvin Cohn had attributed to the immune system a control of the same kind. A lymphocyte that recognises its antigen receives a first signal. If it also receives a second one, of a different origin, it is activated. If the first remains alone, the lymphocyte is made inactive. The dangerous lymphocytes that have escaped the thymus would thus eliminate themselves, at the first opportunity on which they recognise something that nobody else has found suspicious.
 
 LISYS imitates the mechanism, and entrusts the second signal to a person. The operator is not asked to reply to the false alarms. If no confirmation comes within a day, the detector dies. In the measurements of 2000 the device divides the false alarms by three. It conceals an assumption that the calculations of this chapter share, namely that whoever checks is never wrong and is always there.
 
@@ -248,7 +248,7 @@ When the share of cards replaced every day is taken to one in a hundred, the ret
 The value of memory as the island changes more or less quickly. The lower line is not affected, because ordinary detectors are replaced more quickly than the cards.
 ```
 
-```calcolo titolo="How long a memory lasts"
+```calcolo titolo="The lifetime of a memory"
 Every day $c N_S$ new cards go into service, and each of them is recognised by a given memory with probability $P_M$. Since a single copy is enough, the memory is lost soon after the first recognition. Its mean duration is therefore
 
 $$L \approx \frac{1}{c \, N_S \, P_M}$$
@@ -268,7 +268,7 @@ The new entries are added at one end, and at the other the old ones are lost. So
 
 Most archives contain a few dozen entries. A bacterium could keep thousands of them at little expense, and the bench proposes a reason not to.
 
-```banco nome=archivio titolo="How many entries to keep" vista=curve
+```banco nome=archivio titolo="The size of the archive" vista=curve
 // The share of enemies stopped by an archive of a certain length.
 
 // The entries of the archive.
@@ -335,9 +335,9 @@ The judgement should be set beside what the calculations have shown. LISYS works
 
 | Function | The office of Themis | LISYS | Vertebrate |
 | --- | --- | --- | --- |
-| What is recognised | A card with sixteen holes | A connection, 49 bits | A fragment of a molecule |
-| Where the trial takes place | In a tray, among the cards that pass | In the network, among ordinary traffic | In the thymus, before entering the circulation |
-| Who confirms | Silene | The operator, within a day | A second signal from other cells |
+| Object recognised | A card with sixteen holes | A connection, 49 bits | A fragment of a molecule |
+| Place of the trial | In a tray, among the cards that pass | In the network, among ordinary traffic | In the thymus, before entering the circulation |
+| Source of the confirmation | Silene | The operator, within a day | A second signal from other cells |
 | Life of an ordinary element | Two weeks | Two weeks | Variable, from days to years |
 | Form of the memory | A detector that is kept | A detector that is kept, copied into the neighbouring nodes | A population of cells and antibodies that is renewed |
 
@@ -397,7 +397,7 @@ Of two events without memory, the first with rate $1/R$ and the second with rate
 One has $L = 1 / (0.005 \cdot 120 \cdot 5/256) \approx 85$ days, as in the example of the chapter, because twice as many cards change at half the rate. The memory is still present with probability $85 / 115 \approx 0.74$ in the first case and $85 / 385 \approx 0.22$ in the second. In the second case the place is occupied to no purpose almost four times out of five, and in exchange it sooner or later produces a false alarm.
 ```
 
-### Exercise: Who remembers the sixth card {#sesta_scheda}
+### Exercise: The memory of the sixth card {#sesta_scheda}
 
 The office of the program discovers the cards that come back a little more than one time out of two. Change it so that the detectors that have discovered them are kept, up to a maximum of ten. The rest must remain unchanged.
 
@@ -448,7 +448,7 @@ let W = serve(U, P, 300);
 show "returns discovered" found(W, K);
 ```
 
-### Exercise: Too many alarms {#troppi_allarmi}
+### Exercise: An excess of alarms {#troppi_allarmi}
 
 The office of the program keeps the detectors on trial for one day, and gives about five false alarms per day. Without touching the length of the trial or that of the duty, change it so that the alarm requires four copies on the same day.
 

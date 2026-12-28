@@ -4,7 +4,7 @@ apertura: Quattro vasche erano state collegate in una notte da un operaio che no
 copertina: vasche
 ---
 
-## Una macchina che non serve a nulla {#gloucester}
+## Una macchina priva di scopo {#gloucester}
 
 Nel marzo del 1948, nell’ospedale psichiatrico di Barnwood House, alla periferia di Gloucester, William Ross Ashby finì di costruire un apparecchio al quale lavorava da due anni. Era fatto di quattro cassette metalliche, ricavate da comandi per lo sgancio delle bombe che la Royal Air Force non usava più. Sopra ciascuna un ago magnetico poteva ruotare a destra e a sinistra. Quando tutto era in ordine i quattro aghi stavano al centro. Se qualcuno ne spostava uno, tutti si agitavano per qualche istante e poi ritornavano al centro.
 
@@ -41,7 +41,7 @@ Le prime dieci ore di una serra. Ogni curva è il livello di una vasca, i cerchi
 
 Il provveditore Ilex chiese quale delle venticinque posizioni fosse quella giusta. Alnus rispose che la domanda non aveva risposta. Una posizione è adatta soltanto insieme a quelle scelte dalle altre tre vasche, e la stessa combinazione diventerebbe disastrosa se un tubo venisse spostato. Le combinazioni possibili sono venticinque alla quarta, cioè 390.625. L’apparecchio non le aveva esaminate, e si era fermato alla prima che gli permetteva di fermarsi.
 
-## Un anello dentro un altro {#anelli}
+## Due ordini di retroazione {#anelli}
 
 Un regolatore come quello della macchina possiede un solo anello, e l’anello ha il segno giusto perché qualcuno lo ha montato con cura. Nella serra gli anelli erano molti, i loro segni erano ignoti e qualcuno era sicuramente sbagliato. A rimediare era un secondo anello, più lento, che agiva sui collegamenti del primo.
 
@@ -61,7 +61,7 @@ Per sette ore nulla cambiò. I livelli erano vicini all’ordinario, e un piccol
 
 Alnus rimise allora i tubi nella posizione originaria, e scoprì un limite che la prova precedente aveva nascosto. La soluzione delle prime ore era perduta. I selettori non conservano alcuna traccia delle posizioni abbandonate, e una serra che ritorna in condizioni già incontrate può dover ricominciare la ricerca come se non le avesse mai conosciute. Un organismo che alternasse ogni giorno due ambienti con questo solo mezzo passerebbe la vita a cercare. Ashby lo riconobbe, e dedicò gli anni seguenti ad apparecchi più complicati, nei quali le soluzioni trovate potessero accumularsi. L’omeostato si adatta e non impara, e la differenza fra le due cose occuperà la seconda parte, dove l’ufficio di sanità dovrà decidere quali rilevatori conservare.
 
-## Quanti tentativi {#tentativi}
+## Il numero dei tentativi {#tentativi}
 
 La durata della ricerca dipende da una sola quantità, la probabilità che una combinazione presa a caso sia stabile. Con due vasche la si può calcolare per intero, e il calcolo mostra che cosa renda instabile un insieme di parti ciascuna delle quali, da sola, sarebbe tranquilla.
 
@@ -133,7 +133,7 @@ Nella stessa notte erano stati rifatti anche i tubi di Bellis, la seconda serra,
 La medesima quantità di parti può essere messa in ordine molto più rapidamente se le parti sono in gran misura indipendenti. Chi apre una serratura a combinazione provando tutte le cifre insieme impiega un tempo enorme. Se la serratura lasciasse udire uno scatto per ogni cifra giusta, si potrebbe trovarle una alla volta. In una serra lo scatto corrisponde alla separazione. Un gruppo di vasche che ha raggiunto la quiete la conserva mentre l’altro cerca ancora.
 
 ```figura nome=gruppi
-Otto vasche, da mettere in quiete insieme oppure a gruppi separati. Ogni barra è il numero medio dei tentativi, su scala logaritmica.
+Otto vasche, da portare alla quiete insieme oppure a gruppi separati. Ogni barra è il numero medio dei tentativi, su scala logaritmica.
 ```
 
 ```avanzato titolo="Gruppi che cercano insieme"
@@ -169,7 +169,7 @@ Con tutti i tubi aperti otto vasche richiedono centinaia di scatti, e dopo dieci
 
 Gli ecologi hanno impiegato alcuni decenni a trovare che cosa mancasse al calcolo. Le relazioni di un bosco o di uno stagno non sono distribuite a caso. Dove si è riusciti a misurarle, le specie che si influenzano con forza sono poche, e molte altre si influenzano appena. Nei modelli costruiti con queste proporzioni i legami deboli smorzano le oscillazioni prodotte da quelli forti. Un numero grande di parti può dunque reggersi, a condizione che la maggioranza dei collegamenti conti poco. È la soluzione di Ashby, i gruppi quasi separati, raggiunta per un’altra via.
 
-## Quante risposte occorrono {#varieta}
+## La varietà delle risposte {#varieta}
 
 La dottoressa Silene, che era scesa nella serra per esaminare alcune piante, pose una domanda diversa. Riguardava le persiane di vetro, che uno degli apprendisti apriva o chiudeva secondo il tempo. Il tempo poteva presentarsi in molti modi, e le persiane avevano poche posizioni. Volle sapere quanto fosse possibile, con quelle posizioni, mantenere una temperatura costante, supponendo che l’apprendista fosse il più abile del mondo.
 
@@ -263,9 +263,9 @@ Le risposte sono quattro e i disturbi innumerevoli, e la legge di Ashby pare vio
 
 Il valore da mantenere può a sua volta cambiare. Un ghiro in letargo lascia scendere il proprio sangue fino a pochi gradi, e risparmia quasi tutta l’energia. Se l’aria si avvicina al gelo produce di nuovo calore, quanto basta a non congelare. Il regolatore è rimasto acceso, e ha un altro limite.
 
-## Altri che cercano a caso {#altrove}
+## Altre ricerche casuali {#altrove}
 
-Il batterio del capitolo precedente nuota diritto finché le condizioni migliorano, e quando peggiorano compie una capovolta che lo orienta in una direzione qualunque. Non misura quale direzione sia la migliore. Cambia a caso quando le cose vanno male e conserva ciò che ha quando vanno bene. È la regola dell’anello lento di Ashby, con la direzione del moto al posto dei collegamenti.
+Il batterio del capitolo precedente nuota diritto finché le condizioni migliorano, e quando peggiorano compie una capovolta che lo orienta in una direzione qualunque. Non misura quale direzione sia la migliore. Cambia a caso quando le condizioni peggiorano e conserva il proprio assetto quando migliorano. È la regola dell’anello lento di Ashby, con la direzione del moto al posto dei collegamenti.
 
 Una regola simile permise negli anni Settanta di far comunicare molti calcolatori su un unico cavo. Nell’Ethernet di Robert Metcalfe e David Boggs nessuno assegna i turni. Quando due macchine trasmettono insieme i segnali si sovrappongono, entrambe se ne accorgono e tacciono, e ciascuna attende un tempo estratto a caso prima di riprovare. Se attendessero lo stesso tempo si scontrerebbero di nuovo. Dopo ogni collisione l’intervallo fra i tempi possibili raddoppia, da due valori a quattro, a otto, fino a 1.024, e dopo sedici tentativi falliti la macchina rinuncia. L’ampliamento dell’intervallo è un modo di acquistare varietà. Quante più macchine si contendono il cavo, tanti più tempi diversi occorrono perché due di esse non scelgano lo stesso.
 
@@ -273,11 +273,11 @@ Una regola simile permise negli anni Settanta di far comunicare molti calcolator
 
 | Aspetto | La serra di Themis | La rete su un solo cavo | Il batterio che nuota |
 | --- | --- | --- | --- |
-| Che cosa segnala l’insuccesso | Un livello oltre il limite | Una collisione | Un peggioramento dell’ambiente |
-| Che cosa viene cambiato a caso | I collegamenti di una vasca | Il tempo di attesa | La direzione |
-| Che cosa pone fine alla ricerca | L’assenza di altri segnali | Una trasmissione riuscita | Nulla, la ricerca riprende di continuo |
-| Quanta varietà è disponibile | Venticinque contatti per vasca | Fino a 1.024 tempi | Tutte le direzioni |
-| Chi ha stabilito il limite | Il costruttore della cassetta | Chi ha scritto il protocollo | La selezione naturale |
+| Segnale d’insuccesso | Un livello oltre il limite | Una collisione | Un peggioramento dell’ambiente |
+| Oggetto del cambiamento casuale | I collegamenti di una vasca | Il tempo di attesa | La direzione |
+| Fine della ricerca | L’assenza di altri segnali | Una trasmissione riuscita | Nulla, la ricerca riprende di continuo |
+| Varietà disponibile | Venticinque contatti per vasca | Fino a 1.024 tempi | Tutte le direzioni |
+| Origine del limite | Il costruttore della cassetta | Chi ha scritto il protocollo | La selezione naturale |
 
 L’ultima riga impedisce di considerare l’omeostato un sistema che si regola da sé in ogni senso. I collegamenti li trova per tentativi. Il limite, l’orologio, il selettore e la regola secondo cui si scatta quando il limite è superato sono stati progettati. Ashby ne era consapevole, e distingueva le variabili essenziali di un organismo, come la temperatura del sangue o la quantità di zucchero, da tutte le altre. Un animale può modificare il proprio comportamento a caso quando ha fame, a condizione che qualcosa abbia già stabilito che la fame va evitata.
 
@@ -303,7 +303,7 @@ Domandò ad Alnus dove si trovasse, in quel caso, la cassetta con i contatti. Al
 
 ## Esercizi {#esercizi}
 
-### Esercizio: Ogni quanto si riprova {#ogni_quanto}
+### Esercizio: L’intervallo fra i tentativi {#ogni_quanto}
 
 In una serra la probabilità che una combinazione presa a caso sia stabile è un quinto, e ogni tentativo richiede tre ore. Si calcoli l’attesa media prima della quiete e la probabilità che dopo trenta ore essa non sia stata ancora trovata. Una seconda serra è formata da due reparti indipendenti, ciascuno dei quali riesce con probabilità un quinto. Si confronti il numero medio di tentativi che occorrono se i due reparti vengono trattati come un solo insieme e se vengono messi in quiete uno dopo l’altro.
 
@@ -335,7 +335,7 @@ In bit la varietà che manca è $\log_2 30 - \log_2 5$.
 I risultati sono almeno $30 / 5 = 6$. Per ridurli a due occorrono $30 / 2 = 15$ interventi, per ridurli a uno ne occorrono trenta. In bit si ha $\log_2 30 - \log_2 5 = \log_2 6 \approx 2{,}58$. Alnus può scegliere fra aumentare il numero dei propri interventi e ridurre quello dei guasti possibili, per esempio con una pompa più semplice. Le due strade hanno lo stesso effetto sul risultato.
 ```
 
-### Esercizio: Troppi tubi {#troppi_tubi}
+### Esercizio: Un eccesso di tubi {#troppi_tubi}
 
 Una serra ha dieci vasche, ciascuna collegata a tutte le altre, e i selettori non smettono di scattare. Si modifichi il programma in modo che ogni collegamento sia presente con probabilità due decimi. Il resto deve rimanere invariato.
 

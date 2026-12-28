@@ -11,7 +11,7 @@ Nel secondo libro di Alice la Regina Rossa prende la bambina per mano e la trasc
 Van Valen aveva raccolto le date di comparsa e di scomparsa di oltre venticinquemila gruppi di organismi fossili. Per ciascun gruppo si era chiesto quanti dei suoi generi fossero ancora presenti dopo un milione di anni dalla comparsa, dopo due, dopo dieci. Una specie che esiste da molto tempo ha superato molte prove, e ci si aspetterebbe che la sua probabilità di estinguersi diminuisca con l’età. I conti dicevano altro. Dei 1.585 generi di mammiferi ne restava la metà dopo tre milioni di anni, la metà della metà dopo sei, e così di seguito. L’età non recava alcun vantaggio.
 
 ```figura nome=sopravvivenza
-Quanti generi di mammiferi sopravvivono a una data età. La scala verticale è logaritmica, e una probabilità di estinzione costante vi appare come una retta.
+Il numero dei generi di mammiferi che sopravvivono a una data età. La scala verticale è logaritmica, e una probabilità di estinzione costante vi appare come una retta.
 ```
 
 L’articolo uscì nel 1973 nel primo volume di una rivista che Van Valen aveva fondato da sé. La spiegazione che vi si propone attribuisce il risultato agli altri organismi. Se una specie migliora, l’ambiente delle specie con cui interagisce peggiora di altrettanto. Ciascuna deve cambiare di continuo per conservare le stesse probabilità di sopravvivere, e il tempo trascorso non si accumula in alcun vantaggio.
@@ -46,7 +46,7 @@ Le versioni della scheda della terza serra. Le posizioni dalla quinta alla decim
 
 Le versioni possibili sono quattro. Il risultato sembra incompatibile con le dieci posizioni libere, che consentono 1.024 scritture diverse. A limitarlo è una sola finestra di otto posizioni, quella che va dalla quinta alla dodicesima. Sei delle sue posizioni sono obbligate, e le due rimanenti ammettono quattro combinazioni. Alla quinta versione una di esse si ripete, e la memoria corrispondente riconosce la scheda. Si comprende anche perché due fori fossero bastati la prima volta. Uno precedeva la parte dannosa e uno la seguiva, e ogni finestra di otto posizioni ne conteneva almeno uno.
 
-```calcolo titolo="Quante versioni ha una scheda"
+```calcolo titolo="Il numero delle versioni"
 Sia $\ell$ il numero delle posizioni, $r$ la soglia di riconoscimento e $f_i$ il numero delle posizioni che si possono cambiare nella finestra di $r$ posizioni che comincia dalla $i$. Due versioni non si riconoscono a vicenda soltanto se differiscono in ogni finestra. Nella finestra $i$ si possono scrivere $2^{f_i}$ combinazioni diverse, e ciascuna può essere usata una volta. Il numero $V$ delle versioni soddisfa perciò
 
 $$V \leq 2^{f}, \qquad f = \min_i f_i$$
@@ -62,7 +62,7 @@ Tre schede. La croce indica una posizione dalla quale dipende il danno, il punto
 
 La figura mostra ciò che conta per il risultato. Se le sei posizioni necessarie fossero sparse lungo la scheda le versioni salirebbero a trentadue, benché le posizioni libere siano sempre dieci. Se il danno non dipendesse da alcuna posizione in particolare sarebbero 256. Una difesa che ricorda trova un termine alla corsa quando può osservare per intero ciò che all’avversario è impossibile cambiare.
 
-```banco nome=versioni titolo="Riscrivere una scheda finché è possibile" vista=strings
+```banco nome=versioni titolo="Le riscritture possibili di una scheda" vista=strings
 // Una scheda viene riscritta finché ogni altra versione sarebbe riconosciuta dalle memorie delle precedenti.
 
 // Le posizioni contigue uguali che bastano a una memoria per riconoscere una scheda.
@@ -77,7 +77,7 @@ show "versioni possibili" size(V);
 
 Abbassando la soglia a sei la scheda ha una sola versione, poiché una finestra può contenere la parte dannosa e nient’altro. A dieci le versioni diventano sedici. Una soglia bassa sembrerebbe quindi preferibile, e il capitolo 5 ne ha già mostrato il prezzo. Con sei posizioni contigue ogni memoria riconoscerebbe anche una scheda dell’isola su undici, e i falsi allarmi sarebbero continui.
 
-```avanzato titolo="Perché chi scrive non resta bloccato prima del tempo"
+```avanzato titolo="L’accessibilità delle versioni"
 Si supponga che ogni posizione sia libera e che siano già state scritte $v < 2^r$ versioni, scelte comunque purché nessuna riconosca un’altra. Ne esiste sempre una ulteriore. Si associ a ogni combinazione di $r - 1$ posizioni un nodo e a ogni combinazione di $r$ un arco, che conduce dal nodo formato dalle prime $r - 1$ a quello formato dalle ultime. In una scheda le finestre successive formano un cammino di $\ell - r + 1$ archi, uno per ciascuna finestra.
 
 Nella finestra $i$ gli archi già percorsi sono $v$, tutti diversi. In ogni nodo entrano due archi della finestra $i$ ed escono due archi della finestra $i + 1$, e le versioni già scritte ne usano altrettanti in entrata e in uscita. Se un arco libero entra in un nodo, un arco libero ne esce. Un arco libero della prima finestra si può quindi prolungare fino all’ultima, e il cammino ottenuto è una nuova versione.
@@ -85,7 +85,7 @@ Nella finestra $i$ gli archi già percorsi sono $v$, tutti diversi. In ogni nodo
 Le versioni sono esattamente $2^r$, qualunque sia l’ordine in cui chi scrive le sceglie. Con alcune posizioni obbligate l’argomento cade, perché un nodo può avere due archi in entrata e uno in uscita, e chi sceglie male può fermarsi prima di $2^f$.
 ```
 
-La previsione fu confermata. La scheda della terza serra ricomparve altre due volte su battelli diversi, sempre riscritta, e ogni volta l’ufficio impiegò alcuni giorni a scoprirla. Dopo la quarta versione non si ripresentò. Silene ricordò a Ilex che il calcolo valeva con una riserva. L’ufficio dispone di dieci posti per la memoria, e quattro versioni vi trovavano posto. Con una scheda da 256 versioni le prime sarebbero state dimenticate prima che le ultime venissero usate, e chi scrive avrebbe potuto ricominciare da capo.
+La previsione fu confermata. La scheda della terza serra ricomparve altre due volte su battelli diversi, sempre riscritta, e ogni volta l’ufficio impiegò alcuni giorni a scoprirla. Dopo la quarta versione non si ripresentò. Silene ricordò a Ilex che il calcolo valeva con una riserva. L’ufficio dispone di dieci posti per la memoria, e quattro versioni vi trovavano posto. Con una scheda da 256 versioni le prime sarebbero state dimenticate prima che le ultime venissero usate, e chi scrive avrebbe potuto ricominciare dall’inizio.
 
 ## Un arcipelago che cambia metodo {#inseguimento}
 
@@ -99,7 +99,7 @@ Sia $h$ la quota degli uffici che guardano a sinistra, e $p$ quella delle schede
 Le due quote nel corso del tempo. Il cerchio azzurro segna il punto in cui valgono entrambe la metà.
 ```
 
-```banco nome=inseguimento titolo="Uffici e schede si inseguono" vista=phase
+```banco nome=inseguimento titolo="L’inseguimento fra uffici e schede" vista=phase
 // Le isole abbandonano il metodo più colpito, chi scrive le schede si rivolge contro quello più comune.
 
 // La rapidità con cui le isole cambiano metodo.
@@ -144,7 +144,7 @@ $$q = h p + (1 - h)(1 - p) = \frac{1}{2} + \frac{(2 h - 1)(2 p - 1)}{2}$$
 Dalla seconda equazione $2 h - 1$ è la derivata di $\frac{1}{b} \ln \frac{p}{1 - p}$. Il prodotto $(2 h - 1)(2 p - 1)$ è quindi la derivata di una funzione della sola $p$, e il suo integrale su un giro è zero. La media di $q$ vale $1/2$ qualunque siano $a$, $b$ e il punto di partenza.
 ```
 
-Il risultato è più forte di quanto richieda la metafora della Regina. Correre più in fretta non procura alcun vantaggio medio, neppure a chi corre da solo a una velocità maggiore dell’altro. Fermarsi sarebbe invece dannoso. Se le isole conservassero il metodo di sinistra, con $h = 0{,}8$, tutte le schede finirebbero per essere scritte contro di esso, e ne passerebbero otto su dieci.
+Il risultato è più forte di quanto richieda la metafora della Regina. Correre più rapidamente non procura alcun vantaggio medio, neppure a chi corre da solo a una velocità maggiore dell’altro. Fermarsi sarebbe invece dannoso. Se le isole conservassero il metodo di sinistra, con $h = 0{,}8$, tutte le schede finirebbero per essere scritte contro di esso, e ne passerebbero otto su dieci.
 
 ```avanzato titolo="Gli avversari di ieri e di domani"
 La quantità $b \ln [h (1 - h)] + a \ln [p (1 - p)]$ resta costante lungo ogni orbita, come si verifica derivandola. Le orbite sono perciò chiuse e la loro ampiezza dipende dal punto di partenza. Vicino al centro il periodo è $4 \pi / \sqrt{a b}$, cioè 126 giorni con $a = b = 0{,}1$. A distanza maggiore è più lungo.
@@ -172,7 +172,7 @@ I legami fra i caratteri di due specie, con sei caratteri, K uguale a due e C ug
 
 A turno ciascuna specie prova a cambiare un carattere, e conserva il cambiamento se il proprio adattamento cresce. Quello dell’altra può allora aumentare o diminuire. La corsa termina quando nessuna delle due può migliorare con un solo cambiamento. Kauffman paragona questo stato all’equilibrio di Nash della teoria dei giochi, con l’avvertenza che le mosse esaminate sono soltanto quelle vicine.
 
-```banco nome=coppia titolo="Due specie, e quanto ciascuna pesa sull’altra" vista=race
+```banco nome=coppia titolo="L’influenza reciproca di due specie" vista=race
 // Due specie con ventiquattro caratteri si adattano l’una all’altra per 250 generazioni.
 
 // Da quanti altri caratteri della stessa specie dipende l’effetto di ciascun carattere.
@@ -201,7 +201,7 @@ Tre corse di due specie, che differiscono soltanto per il numero dei legami fra 
 
 Ogni cambiamento conservato era vantaggioso per chi lo ha compiuto. L’adattamento medio rimane basso nonostante ciò, giacché il guadagno di una specie altera il terreno dell’altra, che si trovava in alto e ne viene spostata verso la media. La sezione seguente calcola il punto in cui i due effetti si compensano.
 
-## A quale altezza ci si ferma {#altezza}
+## L’altezza di equilibrio {#altezza}
 
 Il conto richiede due quantità, il guadagno di un proprio cambiamento e la perdita dovuta a uno altrui. La seconda si ottiene in poche righe. Un contributo che dipende dal carattere cambiato dall’avversario viene estratto di nuovo. Prima valeva in media quanto l’adattamento della specie, dopo vale in media un mezzo. Quanto più una specie è adattata, tanto più ha da perdere.
 
@@ -241,7 +241,7 @@ Con $K = 10$ e $C = 2$ la soluzione dà $F = 0{,}620$ per quattro specie, 0,562 
 
 I valori di Kauffman, letti in duecento corse per ogni caso, superano i nostri di circa due centesimi. Non è stato possibile stabilirne la causa, poiché il testo non descrive ogni particolare del procedimento. La dipendenza da $K$ e da $C$ è la stessa.
 
-## Quando la corsa finisce {#arresto}
+## La fine della corsa {#arresto}
 
 L’altezza calcolata riguarda chi corre. Alcune corse si arrestano, e allora l’adattamento è maggiore, perché ogni specie si trova su una cima del proprio paesaggio e nessuno sposta il terreno dell’altro.
 
@@ -317,11 +317,11 @@ L’evoluzione biologica ha prodotto soluzioni che hanno la medesima logica. I v
 
 | Aspetto | Themis e chi scrive le schede | Antivirus e virus informatici | Ospite e parassita |
 | --- | --- | --- | --- |
-| Che cosa varia nell’attacco | Le posizioni libere della scheda | La forma del programma | Le molecole esposte |
-| Che cosa non può variare | Le sei posizioni che producono il danno | Il lavoro che il programma deve compiere | Le parti necessarie a infettare |
-| Come varia la difesa | Nuove memorie, un altro metodo di esame | Aggiornamenti preparati da persone | Selezione dei linfociti, rimescolamento dei geni |
-| Chi compie la mossa | Qualcuno che osserva e progetta | Qualcuno che osserva e progetta | Nessuno, la variazione è casuale |
-| Quanto dura una mossa | Una stagione | Ore o giorni | Da giorni a molte generazioni |
+| Parte variabile dell’attacco | Le posizioni libere della scheda | La forma del programma | Le molecole esposte |
+| Parte costante dell’attacco | Le sei posizioni che producono il danno | Il lavoro che il programma deve compiere | Le parti necessarie a infettare |
+| Variazione della difesa | Nuove memorie, un altro metodo di esame | Aggiornamenti preparati da persone | Selezione dei linfociti, rimescolamento dei geni |
+| Autore della mossa | Qualcuno che osserva e progetta | Qualcuno che osserva e progetta | Nessuno, la variazione è casuale |
+| Durata di una mossa | Una stagione | Ore o giorni | Da giorni a molte generazioni |
 
 La quarta riga separa l’ultima colonna dalle altre due. Chi scrive un virus informatico studia l’antivirus prima di agire, e può compiere un cambiamento che nessuna successione di piccoli miglioramenti avrebbe prodotto. Il modello dei paesaggi descrive mosse cieche, provate una per volta. Applicato ai calcolatori vale come termine di paragone, e la sua conclusione sull’altezza media non può esservi trasferita senza prove.
 
@@ -381,7 +381,7 @@ Con tre specie, fra due cambiamenti di una ne avvengono in media due delle altre
 L’altezza sopra un mezzo è $0{,}33 \cdot 2{,}45 / 12 \approx 0{,}067$, e l’adattamento medio vale circa 0,567. Un cambiamento dell’altra specie ne sottrae in media $(C / N) \, x = 0{,}5 \cdot 0{,}067 \approx 0{,}034$, cioè la metà di quanto la specie aveva ottenuto rispetto al caso. Con tre specie l’altezza si dimezza, e l’adattamento medio scende a circa 0,534.
 ```
 
-### Esercizio: Dove si trova il danno {#posizioni_danno}
+### Esercizio: La posizione del danno {#posizioni_danno}
 
 Il programma suppone che tutta la scheda si possa cambiare. Lo si corregga per una scheda nella quale il danno dipende dalle posizioni dalla terza alla sesta. Il resto deve rimanere invariato.
 

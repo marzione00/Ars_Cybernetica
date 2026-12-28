@@ -20,7 +20,7 @@ const islandPage = () =>
     text: of =>
       sections([
         [
-          both('Come si gioca', 'How to play'),
+          both('Regole del gioco', 'Rules of the game'),
           [
             both(
               'Trascinando si gira intorno all’isola, e con due dita o con la rotella ci si avvicina. Un tocco posa un sasso, o lo toglie. Una figura scelta dalla raccolta resta in mano, si gira, si riflette e si posa quante volte si vuole. La linea in basso è il tempo, e il cursore riporta il selciato a una generazione passata. L’anteprima segna i posti che stanno per cambiare.',
@@ -50,7 +50,7 @@ const islandPage = () =>
           ],
         ],
         [
-          both('Che cosa si può cercare', 'What one can look for'),
+          both('Spunti di ricerca', 'Suggestions for inquiry'),
           [
             both(
               `Si riempia il selciato a caso e si attenda che si calmi. La quota finale è quasi sempre la stessa, da qualunque inizio si parta, e fra gli abitanti ritornano le stesse poche figure. Si colpisca poi il selciato con il comando apposito. Il numero ritorna, e le figure sono altre. È l’esperimento centrale del ${of('vita')}, e la domanda è se quel numero meriti il nome di regolazione.`,
@@ -67,7 +67,7 @@ const islandPage = () =>
           ],
         ],
         [
-          both('Che cosa manca', 'What is missing'),
+          both('Limiti del modello', 'Limits of the model'),
           [
             both(
               'Sull’isola la riva resta sempre vuota, e un aliante che la raggiunge si disfa. Nel disegno piano il reticolo si richiude invece su sé stesso, e ciò che esce da un lato rientra dall’altro. La materia non si conserva, perché un sasso nasce e scompare senza provenire da alcun luogo, e nessuna figura consuma qualcosa per durare. Manca infine la selezione. Le figure più comuni sono quelle che nascono più facilmente e che nessuno urta, e non discendono l’una dall’altra.',
@@ -94,7 +94,7 @@ const duelPage = () =>
     text: of =>
       sections([
         [
-          both('Come si gioca', 'How to play'),
+          both('Regole del gioco', 'Rules of the game'),
           [
             both(
               'I due inizi sono uguali, a mezzo giro l’uno dall’altro. A ogni mossa si posano non più di due sassi su posti vuoti, poi passa una generazione. Dopo dieci mosse per parte il selciato prosegue da solo per altre dieci generazioni, e vince chi ha più sassi. Chi muove per ultimo dispone di un sasso solo. Si vince prima se l’altro colore scompare.',
@@ -116,7 +116,7 @@ const duelPage = () =>
           ],
         ],
         [
-          both('Che cosa c’è da osservare', 'What there is to observe'),
+          both('Elementi da osservare', 'Elements to observe'),
           [
             both(
               `Il colore non cambia nulla della regola, che conta i sassi senza guardarli. Eppure chi è in minoranza in un luogo vi scompare, e il suo colore si perde senza che alcun sasso sia stato tolto. L’identità dipende qui dai vicini, come nei riconoscimenti del ${of('proprio')}. Il ${of('coevoluzione')} mostra lo stesso fatto da un altro lato: ciascuno dei due cambia l’ambiente dell’altro, e una mossa buona dieci generazioni fa può non esserlo più.`,
@@ -162,7 +162,7 @@ const atlasPage = () =>
       'Ogni esagono della mappa è una regola. Da sinistra a destra cambia il numero di vicini accanto ai quali un sasso resta, dall’alto in basso quello accanto al quale nasce. Il colore dice che cosa ne segue. Si tocchi una regola per vederla all’opera, e la si porti sull’isola.',
       'Every hexagon of the map is a rule. From left to right the number of neighbours beside which a stone stays changes, from top to bottom the number beside which it is born. The colour tells what follows. Touch a rule to see it at work, and take it to the island.',
     ),
-    text: of => `    <h2>${both('Come è stata calcolata', 'How it was calculated')}</h2>
+    text: of => `    <h2>${both('Metodo di calcolo', 'Method of calculation')}</h2>
 ${paragraphs([
   both(
     'Le regole nelle quali nulla nasce dal nulla sono 8.192. Ciascuna è partita dagli stessi tre reticoli di 64 posti per 64, riempiti a caso per quattro decimi e richiusi su sé stessi, ed è stata seguita finché uno stato non è ritornato, oppure per seimila generazioni. La mappa riporta il caso di mezzo fra i tre.',
@@ -185,7 +185,7 @@ const museumPage = () =>
       'Una figura che dopo un certo numero di generazioni ritorna uguale ha quel numero per periodo. Qui sono raccolte quelle del selciato, una per ogni periodo che si conosce. I posti vuoti attendono qualcuno che li riempia.',
       'A shape that comes back equal to itself after a certain number of generations has that number as its period. Those of the pavement are collected here, one for each period that is known. The empty places are waiting for somebody to fill them.',
     ),
-    text: of => `    <h2>${both('Come è stata fatta la raccolta', 'How the collection was made')}</h2>
+    text: of => `    <h2>${both('Criteri della raccolta', 'Criteria of the collection')}</h2>
 ${paragraphs([
   both(
     'Un programma ha riempito a caso molti milioni di piccole regioni, per lo più con una simmetria, ha atteso che si calmassero e ha separato le figure rimaste. Di ogni periodo il museo espone la più piccola che è stata trovata. Nulla garantisce che non ne esista una minore, e un periodo assente può essere soltanto raro.',

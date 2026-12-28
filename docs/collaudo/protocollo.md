@@ -39,7 +39,7 @@ Da ripetere su un iPhone, o su un Mac con Safari, e su un telefono Android. Si a
 | 9. Attivare la modalità aereo e aprire il capitolo 15 | Il capitolo si apre con le sue figure |
 | 10. Aprire Ars Cybernetica dal sito personale | Si apre nella finestra del sito, e «Torna al sito» la chiude |
 | 11. Aprire «Laboratori», poi «Coabitanti», e nel pannello «Partita» toccare «Partita guidata». Seguire i consigli per tre turni | L’isola in rilievo si gira con un dito, i territori illuminati si scelgono al tocco, le altre specie rispondono, le colonie nascono e l’aria sale quando il turno finisce |
-| 12. Aprire «Laboratori», poi «Costruisci un pianeta», e toccare «Con i microbi» | Il pianeta entra nello schermo, la storia scorre per nove secondi, poi compare il giudizio |
+| 12. Aprire «Laboratori», poi «Laboratorio planetario», e toccare «Con i microbi» | Il pianeta entra nello schermo, la storia scorre per nove secondi, poi compare il giudizio |
 | 13. Aprire «Ludus Vitae», girare l’isola con un dito e avvicinarla con due, toccare «Svuota», posare alcuni sassi, poi un aliante scelto fra le figure, e toccare «Avvia» | L’isola si muove senza scatti, un tocco posa un sasso dove cade, l’aliante cammina, il cursore del tempo lo riporta indietro |
 | 14. Nel pannello «Sfide» aprire la prima delle pozze, posare tre sassi ad angolo e toccare «Fino in fondo»; aprire poi «Il duello» e giocare tre turni | La radura si vede per intero sopra il testo, la sfida è riuscita e mostra le misure; nel duello un tocco posa un sasso verde dove cade |
 | 15. Aprire «Le lampade di Kauffman», toccare una lampada e poi «Un rintocco» più volte | In rosso le lampade alterate; la mappa degli stati segna il cammino della rete |

@@ -14,7 +14,7 @@ Nella memoria che ne riferisce, Cohen chiama virus un programma capace di infett
 L’argomento di Cohen. Qualunque risposta il verificatore dia sul programma P, il comportamento di P la smentisce.
 ```
 
-```avanzato titolo="Che cosa è stato dimostrato"
+```avanzato titolo="La portata della dimostrazione"
 Si indichi con $D$ una procedura che, ricevuto il testo di un programma, termina sempre e risponde «virus» quando il programma si propaga, «innocuo» quando non lo fa. Se $D$ esiste, si può scrivere il programma $P$ che la richiama sul proprio testo e si propaga soltanto dopo la risposta «innocuo». Ne segue
 
 $$P \text{ si propaga} \iff D(P) = \text{innocuo} \iff P \text{ non si propaga}$$
@@ -89,7 +89,7 @@ show "stringhe riconosciute" alike(D, X, m);
 show "riconoscitori per stringa" hits(D, X, m);
 ```
 
-```calcolo titolo="Quanti riconoscitori occorrono"
+```calcolo titolo="Il numero dei riconoscitori"
 Due stringhe casuali di 32 bit hanno almeno 27 posizioni uguali con probabilità
 
 $$p = \sum_{k=27}^{32} \binom{32}{k} 2^{-32} \approx 5{,}65 \cdot 10^{-5}$$
@@ -171,10 +171,10 @@ Alcune risultarono assai simili a quelle del registro, pur senza farne parte. Pe
 Patrik D’haeseleer, Forrest e Paul Helman studiarono il fenomeno nel 1996 e chiamarono lacune le stringhe estranee che nessun rilevatore ammissibile può riconoscere. Esse nascono dal proprio stesso. Se due stringhe del registro coincidono in $r - 1$ posizioni contigue, si può passare dall’una all’altra in quel punto e ottenere una stringa nuova, le cui finestre di $r$ bit appartengono tutte al registro.
 
 ```figura nome=lacuna
-Come si forma una lacuna. La terza stringa prende l’inizio di A e la fine di B, e ogni sua finestra è già presente nel registro.
+La formazione di una lacuna. La terza stringa prende l’inizio di A e la fine di B, e ogni sua finestra è già presente nel registro.
 ```
 
-```banco nome=lacune titolo="Quante schede restano fuori portata"
+```banco nome=lacune titolo="Le schede irriconoscibili"
 // Le lacune di un registro, contate esaminando tutte le 65.536 stringhe di 16 bit.
 
 // Il numero delle stringhe del registro.
@@ -193,7 +193,7 @@ show "quota sulle schede estranee" size(H) / (2^16 - s);
 
 Con la soglia di otto posizioni le lacune del registro dell’isola sono 258, quattro ogni mille schede estranee. A sei posizioni diventano 22.729, più di un terzo del totale. Si comprende così il calo osservato in precedenza. Una soglia bassa fa sì che ogni scheda del registro escluda un gran numero di rilevatori, e insieme ad essi va perduta la possibilità di sorvegliare le schede vicine.
 
-```avanzato titolo="Perché la terza stringa è una lacuna"
+```avanzato titolo="La terza stringa come lacuna"
 Si dica finestra $i$ di una stringa il blocco di $r$ bit che comincia nella posizione $i$. Un rilevatore $d$ riconosce $x$ quando esiste una posizione $i$ nella quale le finestre di $d$ e di $x$ coincidono. Si supponga che per ogni $i$ la finestra $i$ di $x$ sia anche la finestra $i$ di qualche stringa del registro. Allora un rilevatore che riconosca $x$ riconosce, nella stessa posizione, quella stringa del registro, ed è stato eliminato. La stringa $x$ è quindi una lacuna.
 
 La condizione è sufficiente, e in generale non è necessaria. Una finestra di $x$ può essere assente dal registro e tuttavia inutilizzabile, perché ogni rilevatore che la contenga è costretto a riconoscere una stringa del proprio nelle posizioni vicine. Il programma del banco ne tiene conto. Costruisce per ogni posizione l’insieme delle finestre ammesse, elimina quelle che non si possono prolungare fino ai due estremi della stringa e ripete la verifica nei due sensi, secondo il metodo dei modelli di D’haeseleer, Forrest e Helman.
@@ -242,7 +242,7 @@ Per il programma di posta sendmail gli autori registrarono 112 messaggi, per un 
 
 Rimangono i limiti dichiarati nell’articolo. Un’intrusione che si serva soltanto di successioni abituali passa inosservata, e i parametri delle chiamate vengono ignorati. Ogni definizione del proprio decide che cosa verrà osservato, e insieme che cosa resterà invisibile.
 
-## Fin dove arriva il paragone {#paragone}
+## I limiti del paragone {#paragone}
 
 I due sistemi si possono ora accostare voce per voce, tenendo distinto ciò che è stato trasferito dall’uno all’altro da ciò che è rimasto da una parte sola.
 

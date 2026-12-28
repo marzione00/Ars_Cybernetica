@@ -38,11 +38,11 @@ Lo scrivano Cyperus ricostruì l’accaduto attraverso i fogli delle consegne. U
 
 Ilex chiese un confronto. Secondo i calcoli del capitolo 6 una scheda ostile, con l’allarme in funzione, colpiva in media tredici macchine, e ciascuna veniva scoperta entro quattro giorni circa. Il danno medio ammontava quindi a una cinquantina di giornate di macchina, e probabilmente a meno. L’errore della difesa ne era costato fino a quel momento 528. Una scheda ostile, dovette ammettere Silene, non avrebbe saputo fare di meglio.
 
-## Perché l’errore costa più della minaccia {#diffusione}
+## Il costo dell’errore e quello della minaccia {#diffusione}
 
 La sproporzione ha una prima causa che non riguarda la durata. Una scheda dannosa scoperta presto si trova in poche macchine. Una scheda dell’isola scambiata per dannosa si trova in tutte quelle che la usano, e quanto più è utile tanto più è diffusa. Le ventiquattro macchine delle cucine erano state fermate insieme perché obbedivano alla medesima scheda. Per la stessa ragione l’errore del 2010 fu disastroso. Il componente messo in quarantena era presente in ogni installazione di quel sistema.
 
-```calcolo titolo="Fermare subito o verificare prima"
+```calcolo titolo="Arresto immediato o verifica preventiva"
 Sia $p$ la probabilità che un allarme sia fondato. Fermare subito costa $C$ quando l’allarme è falso. Attendere la verifica costa $D$ quando è fondato, perché nel frattempo la scheda si propaga. Conviene fermare subito se
 
 $$p \, D > (1 - p) \, C \qquad \text{cioè} \qquad \frac{D}{C} > \frac{1 - p}{p}$$
@@ -66,7 +66,7 @@ Grégoire Nicolis e Ilya Prigogine presentano lo stesso modello per la risposta 
 Le macchine che vengono colpite e quelle che vengono ripulite in un giorno. Il cerchio acceso segna l’equilibrio stabile, l’altro la soglia.
 ```
 
-```banco nome=risposta titolo="Il numero dal quale si comincia" vista=phase
+```banco nome=risposta titolo="Il peso del numero iniziale" vista=phase
 // Una scheda che si diffonde e una squadra che può ripulire soltanto un certo numero di macchine al giorno.
 
 // Il lavoro massimo della squadra: metà di questo quando le macchine colpite sono quaranta.
@@ -111,7 +111,7 @@ Le due condizioni rispondono a domande diverse. Una squadra che può ripulire pi
 Il modello rappresentato come un pendio. Il numero delle macchine colpite scende verso il fondo di una delle due valli, e la partenza decide quale.
 ```
 
-```avanzato titolo="Da dove viene la saturazione"
+```avanzato titolo="L’origine della saturazione"
 Siano $E$ gli uomini liberi e $E_1$ quelli occupati, con $E + E_1 = E_t$ costante. Un uomo libero trova una macchina colpita con ritmo $k_1 x$ e la ripulisce con ritmo $k_2$. Il numero degli occupati segue l’equazione
 
 $$E_1' = k_1 (E_t - E_1) \, x - k_2 E_1$$
@@ -154,7 +154,7 @@ La traiettoria racchiude un’area. Quando la squadra può ripulire venti macchi
 
 Questa dipendenza dal percorso si chiama isteresi. Si osserva in un metallo magnetizzato e, come si vedrà nel capitolo 14, in un pianeta coperto di ghiaccio, il cui bilancio di energia ha la stessa forma. La sua conseguenza pratica riguarda i confronti. Due isole con squadre identiche possono trovarsi in condizioni opposte, e l’esame della squadra non rivelerebbe alcuna differenza. Una diagnosi richiede di conoscere la storia.
 
-## Quando la difesa si alimenta da sola {#innesco}
+## Una difesa che si autoalimenta {#innesco}
 
 Il modello della squadra spiega per quale motivo una malattia possa persistere. Silene lo riscrisse scambiando le parti. La grandezza che si mantiene è adesso il numero delle macchine ferme, e a farla crescere sono gli allarmi.
 
@@ -189,7 +189,7 @@ show "giornate di macchina perdute" 10 * c;
 
 Con le ventiquattro macchine delle cucine il numero sale a 52 in meno di una settimana, e le giornate perdute in undici giorni sono 528. Se l’errore ne avesse fermate sette tutto si sarebbe concluso da sé. La soglia si trova a 7,6. Il rilevatore responsabile era stato tolto dal servizio la prima mattina, e il provvedimento, per quanto giusto, era ormai privo di effetto. Gli allarmi avevano trovato in sé stessi la propria causa.
 
-```calcolo titolo="La verifica più lenta che si può tollerare"
+```calcolo titolo="La durata massima di una verifica"
 Sia $y$ il numero di macchine ferme, $A$ il massimo numero di arresti al giorno, $H$ il numero di macchine ferme che ne provoca la metà. Il modello è
 
 $$y' = \frac{A \, y^2}{H^2 + y^2} - \frac{y}{T}$$
@@ -208,12 +208,12 @@ cioè quando una verifica dura meno di sedici ore.
 Il cursore della verifica indica il rimedio. Portandolo a mezza giornata le cinquantadue macchine ferme tornano a zero in meno di cinque giorni, senza che occorra scoprire quale allarme abbia causato quale altro. Nel 2010 la durata di una verifica era diventata lunghissima, giacché ogni calcolatore doveva essere raggiunto da una persona. Un errore che danneggia la via della correzione agisce proprio sulla grandezza dalla quale dipende la guarigione.
 
 ```figura nome=scintilla
-Quanto deve durare un errore perché gli allarmi si mantengano dopo la sua correzione, con verifiche di un giorno.
+La durata minima di un errore perché gli allarmi si mantengano dopo la sua correzione, con verifiche di un giorno.
 ```
 
 La figura considera un errore che continua a fermare macchine finché non viene corretto. Un errore da tre macchine al giorno può durare quattro giorni senza conseguenze permanenti, uno da venti deve essere corretto in meno di dieci ore. Al di sotto di 1,7 macchine al giorno nessuna durata è sufficiente a innescare gli allarmi.
 
-```avanzato titolo="Perché due anomalie e non una"
+```avanzato titolo="La necessità di due anomalie"
 Se per un allarme bastasse una sola anomalia, gli arresti sarebbero $A y / (H + y)$, e vicino allo zero varrebbero $(A / H) \, y$. Lo zero sarebbe allora stabile per $A T < H$ e instabile per $A T > H$. Nel primo caso ogni errore si spegnerebbe, nel secondo ogni errore, anche di una macchina sola, porterebbe allo stato con molte macchine ferme. Una soglia sul numero iniziale non esisterebbe.
 
 Con due anomalie lo zero resta stabile per ogni $T$. La richiesta di una conferma, introdotta nel capitolo 7 per ridurre i falsi allarmi, protegge dagli errori piccoli e crea la possibilità di uno stato acceso, raggiungibile soltanto con un errore grande. Nel modello della squadra i due stati nascono invece dalla saturazione di ciò che riporta verso lo zero. Le due strade conducono alla medesima struttura.
@@ -256,7 +256,7 @@ Senza freno le macchine ferme rimangono 52. Con un’intensità di 0,02 si stabi
 
 Il secondo cursore mostra il prezzo. Se una vera epidemia richiede quaranta arresti al giorno, l’ufficio senza freno mantiene ferme 98 macchine, quello con il freno 35. La regola non distingue gli arresti necessari da quelli superflui, e attenua entrambi. I tumori si avvantaggiano di questa cecità. Alcuni attirano i linfociti regolatori in gran numero, e se ne servono come di una protezione. La ricerca di terapie procede perciò in due direzioni opposte, rafforzare il freno nelle malattie autoimmuni e indebolirlo intorno ai tumori.
 
-```avanzato titolo="Quanto deve essere forte il freno"
+```avanzato titolo="L’intensità minima del freno"
 In uno stato permanente $z = y$. Senza arresti necessari e con $T = 1$ un equilibrio diverso da zero soddisfa
 
 $$\frac{A \, y}{H^2 + y^2} = 1 + g \, y \qquad \text{cioè} \qquad g = \frac{A}{H^2 + y^2} - \frac{1}{y}$$
@@ -264,7 +264,7 @@ $$\frac{A \, y}{H^2 + y^2} = 1 + g \, y \qquad \text{cioè} \qquad g = \frac{A}{
 Il freno elimina lo stato acceso quando $g$ supera il massimo del secondo membro. Con $A = 60$ e $H = 20$ il massimo si trova a $y \approx 14{,}7$ e vale $0{,}029$. Il ritardo non compare nel risultato, perché riguarda soltanto la rapidità con cui lo stato viene raggiunto. Un ritardo lungo rispetto alle verifiche lascia tuttavia crescere di più il numero delle macchine ferme prima che il freno intervenga.
 ```
 
-## Distribuire un poco per volta {#scaglioni}
+## La distribuzione graduale {#scaglioni}
 
 Il freno interviene quando l’errore è già avvenuto. Una seconda regola ne limita l’ampiezza in anticipo. Nei due aggiornamenti descritti all’inizio la difesa agiva su tutte le macchine nello stesso momento, e il danno era già completo quando qualcuno se ne accorse. Se la medesima correzione fosse stata distribuita a gruppi, l’errore si sarebbe manifestato nei primi, e gli altri non l’avrebbero ricevuta.
 
@@ -313,15 +313,15 @@ Con $q = 0{,}02$, $T_d = 1/4$ e $i = 0{,}0004$ si ha $W^* = \sqrt{25} = 5$ giorn
 
 La radice quadrata rende la scelta meno delicata di quanto sembri. Una minaccia quattro volte più frequente dimezza il tempo conveniente, e chi sbagliasse la durata di un fattore due aumenterebbe la perdita di un quarto soltanto. Durante un’epidemia la situazione cambia. Se le macchine esposte vengono colpite cento volte più spesso, il tempo si riduce a mezza giornata, e la fretta diventa ragionevole. Il torto di una distribuzione immediata sta nel trattare come un’emergenza ciascun giorno ordinario.
 
-## Tre modi di ferirsi {#paragone}
+## Tre danni prodotti dalla difesa {#paragone}
 
 | Aspetto | L’ufficio di Themis | Rete di calcolatori | Vertebrato |
 | --- | --- | --- | --- |
-| Che cosa viene scambiato per una minaccia | La scheda delle cucine | Un componente del sistema | Una molecola dei propri tessuti |
-| Quanto è diffuso | In ventiquattro macchine | In ogni installazione | In un organo, o in tutto il corpo |
-| Che cosa prolunga la reazione | Le macchine ferme rendono sospette le altre | La correzione non raggiunge le macchine spente | Il danno espone nuove molecole |
-| Che cosa la frena | Il conto delle macchine ferme | Arresto della distribuzione, ritorno alla versione precedente | Linfociti regolatori |
-| Che cosa la previene | Distribuzione a gruppi | Distribuzione a gruppi, elenchi di file da non toccare | Selezione nel timo, tolleranza acquisita |
+| Falsa minaccia | La scheda delle cucine | Un componente del sistema | Una molecola dei propri tessuti |
+| Diffusione | In ventiquattro macchine | In ogni installazione | In un organo, o in tutto il corpo |
+| Causa del prolungamento | Le macchine ferme rendono sospette le altre | La correzione non raggiunge le macchine spente | Il danno espone nuove molecole |
+| Freno | Il conto delle macchine ferme | Arresto della distribuzione, ritorno alla versione precedente | Linfociti regolatori |
+| Prevenzione | Distribuzione a gruppi | Distribuzione a gruppi, elenchi di file da non toccare | Selezione nel timo, tolleranza acquisita |
 
 La penultima riga segnala una differenza importante. Chi amministra una rete può annullare un ordine e riportare le macchine allo stato del giorno prima. Un organismo non dispone di una versione precedente. Può soltanto frenare, e attendere che i tessuti si riparino.
 
@@ -365,7 +365,7 @@ Per la seconda parte $\beta = 2$, e occorre risolvere $\theta u^2 - (1 - \theta)
 Si ha $\theta = 30 / 300 = 0{,}1$ e $g K = 6$. Per prevenire bastano più di 6 macchine al giorno, per curare ne occorrono più di $3{,}025 \cdot 6 \approx 18{,}2$. Il rapporto è lo stesso di Themis, perché $\theta$ è uguale. Con dodici macchine al giorno $\beta = 2$ e l’equazione ha le soluzioni $u = (0{,}9 \pm \sqrt{0{,}41}) / 0{,}2$, cioè 1,30 e 7,70. La soglia si trova a 39 macchine, lo stato permanente a 231.
 ```
 
-### Esercizio: Quanto può durare una verifica {#durata_verifica}
+### Esercizio: Il tempo disponibile per una verifica {#durata_verifica}
 
 In un ufficio gli allarmi possono fermare al massimo 48 macchine al giorno, e ne fermano la metà quando le macchine ferme sono dodici. Si trovi la durata massima di una verifica con la quale ogni errore si spegne da sé. Si calcolino poi, per verifiche di un giorno, il numero di macchine ferme oltre il quale gli allarmi si mantengono e quello al quale si stabilizzano.
 
@@ -422,7 +422,7 @@ run 100;
 show "macchine colpite" x;
 ```
 
-### Esercizio: Il conto che nessuno legge {#conto_ignorato}
+### Esercizio: Un conteggio ignorato {#conto_ignorato}
 
 L’ufficio del programma tiene già il conto delle macchine ferme nei giorni precedenti, `z`, e non ne fa alcun uso. Lo si modifichi in modo che le macchine ripartano a un ritmo aggiuntivo uguale a `0.05 * y * z`. Il resto deve rimanere invariato.
 

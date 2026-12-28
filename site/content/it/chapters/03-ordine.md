@@ -43,7 +43,7 @@ Gli stati di tre lampade. Un’altra scelta delle regole darebbe altre frecce, e
 
 La sorpresa riguarda la lunghezza. Cento lampade possono trovarsi in $2^{100}$ stati, un numero di trentuno cifre. Una rete che li percorresse a caso dovrebbe attendere moltissimo prima di incontrarne uno già visto.
 
-```calcolo titolo="Quanto durerebbe il disordine"
+```calcolo titolo="La durata attesa del disordine"
 Se ogni stato conducesse a un altro scelto a caso fra tutti, il ciclo avrebbe una lunghezza mediana di circa
 
 $$\frac{1}{2} \cdot 2^{N/2}$$
@@ -51,7 +51,7 @@ $$\frac{1}{2} \cdot 2^{N/2}$$
 con $N$ lampade. Per $N = 100$ si ottengono $2^{49} \approx 5{,}6 \cdot 10^{14}$ rintocchi. A due rintocchi per ora sono trentadue miliardi di anni, più del doppio dell’età dell’universo. Una rete nella quale ogni apprendista osservasse tutte le lampade si comporterebbe in questo modo. Osservandone due il ciclo tipico è di cinque rintocchi.
 ```
 
-## Perché si fermano {#gelo}
+## L’origine del gelo {#gelo}
 
 Cyperus, lo scrivano dell’ufficio di sanità, che amava gli elenchi, propose di scrivere tutte le regole possibili. Chi osserva due lampade può vederle in quattro stati, e a ciascuno risponde in due modi. Le regole sono sedici.
 
@@ -69,7 +69,7 @@ Una rete di cento lampade. A ogni passaggio si fermano quelle che osservano solt
 
 Il processo lascia dietro di sé una regione immobile che attraversa tutta l’isola, e dentro di essa alcuni gruppi di lampade ancora libere. Questi gruppi non comunicano più, perché ogni via fra l’uno e l’altro passa per lampade che non cambiano. Ciascuno ripete il proprio breve ciclo per conto suo. Il capitolo precedente aveva mostrato che una ricerca riesce soltanto se il sistema è diviso in parti indipendenti. Qui la divisione si produce da sola.
 
-```avanzato titolo="Quante lampade raggiunge il gelo"
+```avanzato titolo="L’estensione del gelo"
 Sia $f$ la quota di lampade che si sanno ferme. Una lampada osservata è ferma con probabilità $f$. Se fra le $K$ osservate ve ne sono $k$ ferme, la regola si riduce a una funzione delle altre $K - k$, con $2^{K-k}$ risposte indipendenti, ed è costante con probabilità $2 \cdot 2^{-2^{K-k}}$. In una rete molto grande la quota al passaggio seguente è
 
 $$f' = \sum_{k=0}^{K} \binom{K}{k} f^{k} (1 - f)^{K-k} \, 2^{\,1 - 2^{K-k}}$$
@@ -181,7 +181,7 @@ Un disturbo di due centesimi, positivo oppure negativo, porta a due stati finali
 
 La padella e i sentieri differiscono in un punto essenziale. Gli apprendisti seguono regole fisse e il loro ordine non richiede altro. Le celle durano finché il fuoco è acceso. Appena lo si spegne il calore si distribuisce e il disegno svanisce. Prigogine chiamò dissipative le strutture di questo genere, che esistono a spese di un flusso di energia. Un organismo appartiene alla stessa famiglia, e vi appartiene anche l’atmosfera di un pianeta riscaldato da una stella.
 
-## Dove la selezione si ferma {#selezione}
+## I limiti della selezione {#selezione}
 
 Silene non era del tutto convinta. Concedeva che le lampade si fermassero da sole, e osservava che sull’isola molte cose erano state migliorate con pazienza, un tentativo dopo l’altro. Se la selezione è capace di conservare ogni miglioramento, potrebbe togliere di mezzo l’ordine spontaneo quando è inutile e sostituirlo con qualcosa di meglio.
 
@@ -212,7 +212,7 @@ Se ogni carattere dipende da tutti gli altri la situazione peggiora al crescere 
 
 Da qui la sua conclusione, che è fra le sue tesi più discusse. Quando un carattere ordinato si trova in quasi tutti gli esseri viventi vi sono due spiegazioni. La selezione può averlo prodotto, oppure può non essere stata capace di evitarlo. Per distinguerle occorre sapere quale ordine si troverebbe comunque, e per saperlo si deve costruire un insieme di sistemi a caso e misurarlo.
 
-## Quanto vale un regalo {#limiti}
+## Il valore di un ordine gratuito {#limiti}
 
 Kauffman aveva trovato nella propria rete un secondo dono. Una rete ha di solito più cicli diversi, e quale si raggiunge dipende dallo stato iniziale. Egli propose che ciascun ciclo corrispondesse a un tipo di cellula. Una cellula del fegato e una della pelle hanno gli stessi geni e ne tengono accesi alcuni diversi, come due cicli della stessa rete. Nelle sue simulazioni il numero dei cicli cresceva all’incirca come la radice quadrata del numero dei geni. Per l’uomo si stimavano allora centomila geni, la cui radice è 316, e si contavano circa duecentocinquanta tipi di cellula. Il lievito e i batteri sembravano disporsi sulla stessa linea.
 
@@ -224,11 +224,11 @@ La vicenda contiene un avvertimento che ritornerà per la Terra. Un modello semp
 
 | Aspetto | La macchina | Le vasche | I sentieri | La padella |
 | --- | --- | --- | --- | --- |
-| Chi lo ha prodotto | Un progetto | Una ricerca per tentativi | Le proprietà tipiche di una rete | Un flusso di calore oltre una soglia |
+| Origine | Un progetto | Una ricerca per tentativi | Le proprietà tipiche di una rete | Un flusso di calore oltre una soglia |
 | Esiste un valore da mantenere | Sì, la velocità richiesta | Sì, il limite del livello | No | No |
-| Che cosa fa il caso | Disturba | Fornisce le alternative | Costruisce la rete | Sceglie il verso |
-| Che cosa accade a un disturbo piccolo | Viene corretto | Si spegne, o provoca un nuovo scatto | Si spegne quasi sempre | Si spegne, dopo la scelta |
-| Che cosa lo distrugge | Un ritardo eccessivo | Troppi collegamenti | Troppe lampade osservate | L’interruzione del flusso |
+| Ruolo del caso | Disturba | Fornisce le alternative | Costruisce la rete | Sceglie il verso |
+| Esito di un disturbo piccolo | Viene corretto | Si spegne, o provoca un nuovo scatto | Si spegne quasi sempre | Si spegne, dopo la scelta |
+| Causa di distruzione | Un ritardo eccessivo | Troppi collegamenti | Troppe lampade osservate | L’interruzione del flusso |
 
 La seconda riga separa i primi due casi dagli altri. Le lampade ritornano alla propria figura dopo quasi ogni errore, e si potrebbe dire che la mantengono. Non vi è però alcuna misura di quanto se ne siano allontanate, e nessuna azione rivolta a ridurre la distanza. Un osservatore che conoscesse soltanto il comportamento potrebbe attribuire ai sentieri un regolatore che non hanno. La stabilità è un indizio di regolazione, e non ne costituisce una prova.
 

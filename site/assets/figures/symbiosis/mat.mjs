@@ -35,7 +35,7 @@ export function figure() {
   );
   const name = scene.text([-22, 5], it`ossigeno`, 'end');
   const steps = [
-    it`In cima la luce è intera. I cianobatteri scompongono l’acqua, e l’ossigeno che ne buttano via scende di un paio di millimetri.`,
+    it`In cima la luce è intera. I cianobatteri scompongono l’acqua, e l’ossigeno che ne eliminano scende di un paio di millimetri.`,
     it`Sotto arriva soltanto la luce che i primi non hanno usato, di un colore diverso, e altri batteri sanno servirsene. Più in basso non vi è luce né ossigeno, e si vive dei resti di chi sta sopra.`,
     it`Di notte nessuno produce ossigeno, e il confine risale quasi fino alla superficie. Lo zolfo ridotto lo segue, e chi non può muoversi deve sopportarlo.`,
   ];

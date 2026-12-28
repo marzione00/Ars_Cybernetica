@@ -97,7 +97,7 @@ export const LABS = [
     name: 'planet',
     files: ['pianeta.html', 'planet.html'],
     symbol: 'pianeta',
-    title: both('Costruisci un pianeta', 'Build a planet'),
+    title: both('Laboratorio planetario', 'Planetary laboratory'),
     about: both(
       'Vulcani, rocce, ghiaccio, microbi e margherite. Per quanto tempo un pianeta resta abitabile dipende da chi vi si trova, e da quando.',
       'Volcanoes, rocks, ice, microbes and daisies. For how long a planet remains habitable depends on who is found there, and when.',

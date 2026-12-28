@@ -74,7 +74,7 @@ Le ultime due righe servono per le prove nel browser e per controllare il codice
 | `unit/life`, `unit/lamps` | il censimento delle figure e la memoria degli stati; i bacini, le regole e gli errori delle reti di lampade |
 | `unit/ludus`, `unit/trail`, `unit/duel` | gli indirizzi, anche guasti, il tempo che torna indietro, i numeri dell’atlante e del museo; le soluzioni di ogni sfida con le loro misure, la sfida del giorno, quelle composte; le regole e l’equilibrio del duello |
 | `unit/game`, `unit/scenario`, `unit/ages`, `unit/guide`, `unit/matches` | le regole di «Coabitanti» e le mosse più insensate; le leggi, i sigilli e l’equilibrio delle dieci età; la partita guidata, che accade come è scritta; le partite senza lettore citate nel capitolo 15 |
-| `unit/planet` | il modello di «Costruisci un pianeta» |
+| `unit/planet` | il modello di «Laboratorio planetario» |
 | `unit/chapters` | programmi, esercizi, corrispondenza fra le due lingue, figure in ogni momento |
 | `unit/notes` | un commento per ogni istruzione |
 | `unit/i18n`, `unit/pages`, `unit/modules` | traduzioni, politica delle pagine, collegamenti, classi degli stili, dipendenze |

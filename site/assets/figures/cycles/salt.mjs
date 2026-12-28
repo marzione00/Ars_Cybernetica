@@ -59,7 +59,7 @@ export function figure() {
   const steps = [
     it`I fiumi portano in ${whole(REFILL)} milioni di anni tutto il sale che il mare contiene. Se nulla lo togliesse il limite sarebbe raggiunto in ${whole(LIMIT * REFILL)}.`,
     it`Se ogni anno ne esce una frazione fissa il sale cresce fino a un livello, e vi resta. È il lago del capitolo 1, con il sale al posto dell’acqua.`,
-    it`Il sale lascia davvero il mare quando un golfo si chiude e si prosciuga. Sono avvenimenti rari, e il livello oscilla intorno al valore medio senza che nulla ve lo richiami in fretta.`,
+    it`Il sale lascia davvero il mare quando un golfo si chiude e si prosciuga. Sono avvenimenti rari, e il livello oscilla intorno al valore medio senza che nulla ve lo richiami rapidamente.`,
   ];
   return { scene, steps, show: inTurn(lines) };
 }

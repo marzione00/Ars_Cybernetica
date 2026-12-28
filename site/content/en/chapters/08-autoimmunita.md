@@ -38,11 +38,11 @@ The clerk Cyperus reconstructed what had happened from the delivery sheets. A co
 
 Ilex asked for a comparison. According to the calculations of chapter 6 a hostile card, with the alarm in operation, struck thirteen machines on average, and each of them was found out within about four days. The mean damage thus amounted to some fifty machine-days, and probably to fewer. The mistake of the defence had cost 528 of them so far. A hostile card, Silene had to admit, would not have been able to do better.
 
-## Why the mistake costs more than the threat {#diffusione}
+## The cost of the error and that of the threat {#diffusione}
 
 The disproportion has a first cause that does not concern the duration. A harmful card that is discovered early is in few machines. A card of the island that is taken for a harmful one is in all those that use it, and the more useful it is the more widespread it is. The twenty-four machines of the kitchens had been stopped together because they obeyed the same card. For the same reason the mistake of 2010 was disastrous. The component put in quarantine was present in every installation of that system.
 
-```calcolo titolo="To stop at once or to check first"
+```calcolo titolo="Immediate stop or prior check"
 Let $p$ be the probability that an alarm is well founded. Stopping at once costs $C$ when the alarm is false. Waiting for the check costs $D$ when it is well founded, because in the meantime the card spreads. It is best to stop at once if
 
 $$p \, D > (1 - p) \, C \qquad \text{that is} \qquad \frac{D}{C} > \frac{1 - p}{p}$$
@@ -66,7 +66,7 @@ Grégoire Nicolis and Ilya Prigogine present the same model for the immune respo
 The machines that are struck and those that are cleaned in a day. The circle that is lit marks the stable equilibrium, the other the threshold.
 ```
 
-```banco nome=risposta titolo="The number from which one begins" vista=phase
+```banco nome=risposta titolo="The weight of the initial number" vista=phase
 // A card that spreads and a crew that can clean only a certain number of machines per day.
 
 // The greatest work of the crew: half of this when forty machines are struck.
@@ -111,7 +111,7 @@ The two conditions answer different questions. A crew that can clean more than t
 The model represented as a slope. The number of machines struck goes down towards the bottom of one of the two valleys, and the starting point decides which.
 ```
 
-```avanzato titolo="Where the saturation comes from"
+```avanzato titolo="The origin of the saturation"
 Let $E$ be the men who are free and $E_1$ those who are busy, with $E + E_1 = E_t$ constant. A free man finds a struck machine at the rate $k_1 x$ and cleans it at the rate $k_2$. The number of those who are busy follows the equation
 
 $$E_1' = k_1 (E_t - E_1) \, x - k_2 E_1$$
@@ -154,7 +154,7 @@ The path encloses an area. When the crew can clean twenty machines per day those
 
 This dependence on the path is called hysteresis. It is observed in a magnetised metal and, as will be seen in chapter 14, in a planet covered with ice, whose energy balance has the same form. Its practical consequence concerns comparisons. Two islands with identical crews can be in opposite conditions, and an examination of the crew would reveal no difference. A diagnosis requires knowledge of the history.
 
-## When the defence feeds on itself {#innesco}
+## A defence that feeds itself {#innesco}
 
 The model of the crew explains for what reason a disease can persist. Silene rewrote it with the parts exchanged. The quantity that is maintained is now the number of stopped machines, and what makes it grow are the alarms.
 
@@ -189,7 +189,7 @@ show "machine-days lost" 10 * c;
 
 With the twenty-four machines of the kitchens the number rises to 52 in less than a week, and the days lost in eleven days are 528. If the mistake had stopped seven of them everything would have ended by itself. The threshold is at 7.6. The detector responsible had been removed from duty on the first morning, and the measure, right as it was, no longer had any effect. The alarms had found their own cause in themselves.
 
-```calcolo titolo="The slowest check that can be tolerated"
+```calcolo titolo="The greatest duration of a check"
 Let $y$ be the number of stopped machines, $A$ the greatest number of stops per day, $H$ the number of stopped machines that provokes half of them. The model is
 
 $$y' = \frac{A \, y^2}{H^2 + y^2} - \frac{y}{T}$$
@@ -208,12 +208,12 @@ that is, when a check lasts less than sixteen hours.
 The slider of the check indicates the remedy. When it is taken to half a day the fifty-two stopped machines go back to zero in less than five days, without any need to find out which alarm caused which other. In 2010 the length of a check had become very great, since every computer had to be reached by a person. A mistake that damages the road by which the repair must arrive acts precisely on the quantity on which recovery depends.
 
 ```figura nome=scintilla
-How long a mistake must last for the alarms to be maintained after it has been corrected, with checks of one day.
+The least duration of an error for the alarms to persist after its correction, with checks that take a day.
 ```
 
 The figure considers a mistake that goes on stopping machines until it is corrected. A mistake of three machines per day can last four days without permanent consequences, one of twenty has to be corrected in less than ten hours. Below 1.7 machines per day no duration is enough to kindle the alarms.
 
-```avanzato titolo="Why two anomalies and not one"
+```avanzato titolo="The need for two anomalies"
 If a single anomaly were enough for an alarm, the stops would be $A y / (H + y)$, and near zero they would be $(A / H) \, y$. Zero would then be stable for $A T < H$ and unstable for $A T > H$. In the first case every mistake would die out, in the second every mistake, even of a single machine, would lead to the state with many stopped machines. A threshold on the initial number would not exist.
 
 With two anomalies zero remains stable for every $T$. The demand for a confirmation, introduced in chapter 7 to reduce the false alarms, protects from small mistakes and creates the possibility of a state that stays lit, which only a large mistake can reach. In the model of the crew the two states arise instead from the saturation of what brings the system back towards zero. The two roads lead to the same structure.
@@ -256,7 +256,7 @@ Without a brake the stopped machines remain 52. With a strength of 0.02 they set
 
 The second slider shows the price. If a real epidemic requires forty stops per day, the office without a brake keeps 98 machines stopped, the one with the brake 35. The rule does not distinguish the stops that are needed from those that are superfluous, and attenuates both. Tumours take advantage of this blindness. Some of them attract regulatory lymphocytes in great numbers, and use them as a protection. The search for treatments therefore proceeds in two opposite directions, strengthening the brake in autoimmune diseases and weakening it around tumours.
 
-```avanzato titolo="How strong the brake must be"
+```avanzato titolo="The least strength of the brake"
 In a permanent state $z = y$. Without stops that are needed and with $T = 1$ an equilibrium other than zero satisfies
 
 $$\frac{A \, y}{H^2 + y^2} = 1 + g \, y \qquad \text{that is} \qquad g = \frac{A}{H^2 + y^2} - \frac{1}{y}$$
@@ -264,7 +264,7 @@ $$\frac{A \, y}{H^2 + y^2} = 1 + g \, y \qquad \text{that is} \qquad g = \frac{A
 The brake removes the state that stays lit when $g$ exceeds the maximum of the right-hand side. With $A = 60$ and $H = 20$ the maximum is at $y \approx 14.7$ and is $0.029$. The delay does not appear in the result, because it concerns only how quickly the state is reached. A delay that is long in comparison with the checks nevertheless lets the number of stopped machines grow further before the brake comes in.
 ```
 
-## Giving out a little at a time {#scaglioni}
+## Gradual distribution {#scaglioni}
 
 The brake comes in when the mistake has already been made. A second rule limits its size in advance. In the two updates described at the beginning the defence acted on all the machines at the same moment, and the damage was already complete when somebody noticed. If the same correction had been given out in groups, the mistake would have shown itself in the first ones, and the others would not have received it.
 
@@ -313,15 +313,15 @@ With $q = 0.02$, $T_d = 1/4$ and $i = 0.0004$ one has $W^* = \sqrt{25} = 5$ days
 
 The square root makes the choice less delicate than it seems. A threat four times as frequent halves the suitable time, and whoever got the length wrong by a factor of two would increase the loss by only a quarter. During an epidemic the situation changes. If the exposed machines are struck a hundred times as often, the time is reduced to half a day, and haste becomes reasonable. The fault of an immediate distribution lies in treating every ordinary day as an emergency.
 
-## Three ways of wounding oneself {#paragone}
+## Three kinds of harm done by a defence {#paragone}
 
 | Aspect | The office of Themis | Computer network | Vertebrate |
 | --- | --- | --- | --- |
-| What is taken for a threat | The card of the kitchens | A component of the system | A molecule of its own tissues |
-| How widespread it is | In twenty-four machines | In every installation | In one organ, or in the whole body |
-| What prolongs the reaction | The stopped machines make the others look suspect | The correction does not reach the machines that are off | The damage exposes new molecules |
-| What holds it back | The count of the stopped machines | Halting the distribution, going back to the previous version | Regulatory lymphocytes |
-| What prevents it | Distribution in groups | Distribution in groups, lists of files not to be touched | Selection in the thymus, acquired tolerance |
+| False threat | The card of the kitchens | A component of the system | A molecule of its own tissues |
+| Extent | In twenty-four machines | In every installation | In one organ, or in the whole body |
+| Cause of the prolongation | The stopped machines make the others look suspect | The correction does not reach the machines that are off | The damage exposes new molecules |
+| Brake | The count of the stopped machines | Halting the distribution, going back to the previous version | Regulatory lymphocytes |
+| Prevention | Distribution in groups | Distribution in groups, lists of files not to be touched | Selection in the thymus, acquired tolerance |
 
 The last row but one points to an important difference. Whoever administers a network can cancel an order and bring the machines back to the state of the day before. An organism has no previous version. It can only hold back, and wait for the tissues to repair themselves.
 
@@ -365,7 +365,7 @@ For the second part $\beta = 2$, and one has to solve $\theta u^2 - (1 - \theta)
 One has $\theta = 30 / 300 = 0.1$ and $g K = 6$. To prevent, more than 6 machines per day are enough; to cure, more than $3.025 \cdot 6 \approx 18.2$ are needed. The ratio is the same as on Themis, because $\theta$ is the same. With twelve machines per day $\beta = 2$ and the equation has the solutions $u = (0.9 \pm \sqrt{0.41}) / 0.2$, that is, 1.30 and 7.70. The threshold is at 39 machines, the permanent state at 231.
 ```
 
-### Exercise: How long a check can last {#durata_verifica}
+### Exercise: The time available for a check {#durata_verifica}
 
 In an office the alarms can stop at most 48 machines per day, and they stop half as many when the stopped machines are twelve. Find the greatest length of a check with which every mistake dies out by itself. Then calculate, for checks of one day, the number of stopped machines beyond which the alarms are maintained and the one at which they settle.
 
@@ -422,7 +422,7 @@ run 100;
 show "machines struck" x;
 ```
 
-### Exercise: The count that nobody reads {#conto_ignorato}
+### Exercise: A count that is ignored {#conto_ignorato}
 
 The office of the program already keeps count of the machines stopped in the previous days, `z`, and makes no use of it. Change it so that the machines start again at an additional rate equal to `0.05 * y * z`. The rest must remain unchanged.
 

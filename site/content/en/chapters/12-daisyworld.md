@@ -61,7 +61,7 @@ With the ordinary light the greenhouse settles at about twenty-two degrees, five
 
 The last two rows contain the explanation, for whoever observes them while the slider is moving. The temperature of the greenhouse changes. That of the white patches always remains close to 17.5 degrees, that of the dark ones to 27.5.
 
-## Why the temperature stops {#equilibrio}
+## The equilibrium of the temperature {#equilibrio}
 
 Two varieties that contend for the same ground live together only if they grow equally fast. Otherwise the faster takes from the other the places that become free. Since their preferences are the same, to grow equally fast means to be at the same height on the arch of the preceding figure, one on one side of the summit and one on the other. And since the difference in temperature between the two is fixed by their colour, the possible positions are a single pair.
 
@@ -96,7 +96,7 @@ The ground covered by the two varieties during the same history.
 Ilex wished to compare the flowers with the balls of the engine. In the governor of chapter 1 a single quantity, the height of the balls, corrects in both directions. Alnus looked for its counterpart in the greenhouse and found two correctors, each of which worked on one side only.
 
 ```figura nome=segni
-What each variety does when the temperature moves away from the preferred one. “Bring back” indicates a loop that corrects, “push away” one that aggravates.
+The effect of each variety when the temperature moves away from the preferred one. “Bring back” indicates a loop that corrects, “push away” one that aggravates.
 ```
 
 A greenhouse of dark flowers alone, under a weak star, is unstable. A cooling reduces them, the ground grows lighter and the cooling goes on. A greenhouse of white flowers alone is unstable under a strong star. The two varieties together restrain each other like the reins of a horse, each of which can only pull. When they live together the white ones are too cold and the dark ones too warm, which for both is the side of the arch on which their effect corrects.
@@ -160,7 +160,7 @@ The temperature of the greenhouse in three worlds, which differ only in the effe
 
 If every flower has the temperature of the greenhouse, the white ones and the dark ones always grow in the same measure. None prevails, the proportion between the colours remains the initial one, and the temperature follows the star. The regulation existed because a white flower cooled itself first of all. When it was too hot this gave it an advantage over its neighbours, and by spreading it also cooled the greenhouse. The common benefit was a by-product of the private benefit. If the second is removed, the first disappears.
 
-```banco nome=vicino titolo="How much a flower benefits itself" vista=time
+```banco nome=vicino titolo="A flower’s own advantage" vista=time
 // The same greenhouse, where the effect of a flower on its own temperature can be changed.
 
 // By how many degrees the colour changes the temperature of the patch: zero when the air is stirred.
@@ -203,7 +203,7 @@ In 1998 David Robertson and Jennifer Robinson carried out the calculation. They 
 The temperature of the planet with daisies that change their preference, at three different speeds.
 ```
 
-```banco nome=adattarsi titolo="Flowers that resign themselves" vista=time
+```banco nome=adattarsi titolo="Flowers that adapt" vista=time
 // Daisies whose preferred temperature moves towards the present one, under a star that grows warmer.
 
 // How rapidly the preference moves; zero gives the daisies of 1983.
@@ -240,7 +240,7 @@ The result deserves attention because it opposes two meanings of the word succes
 
 Lenton and Lovelock replied in 2000 that no organism can adapt without limits. Water freezes and boils, proteins come apart, and every shift of the preference has a cost. When these constraints are introduced the regulation returns. The dispute was thus transformed into a precise and more useful question, which concerns speeds. Where adaptation is rapid compared with competition organisms follow the environment, where it is slow they restrain it. The bacteria of the hot springs suggest that over millions of years adaptation has few limits between zero and eighty degrees.
 
-```avanzato titolo="Grey flowers, which do nothing"
+```avanzato titolo="Grey flowers, without effect"
 A third objection concerns the opportunists. To produce a pigment costs something, and a flower of the same colour as the ground might save this expense and enjoy the temperature produced by the others. Let a grey variety be added, which sends back half of the light, and let the other two be made to pay a fraction $c$ of their growth.
 
 If $c = 0$ the grey ones have the temperature of the average patch. They live together with the white ones when the two temperatures are equally far from 22.5, and since the difference is now five degrees one has $T_w = 20$ and $T_g = 25$. The temperature of the greenhouse remains confined, within a still narrower range. With the light 1.2 the calculation gives 22.9 degrees.
@@ -248,15 +248,15 @@ If $c = 0$ the grey ones have the temperature of the average patch. They live to
 If $c$ is positive the white ones can live together with the grey ones only where these grow less well, that is where it is warmer. With $c = 0.1$ the greenhouse settles at 26.3 degrees, with $c = 0.2$ at 29.5. The regulation withstands the opportunists and becomes less exact, and suffers the more, the more it costs to contribute to it. The reason is once again that of the fan. The white flower receives a part of the benefit that the grey ones do not receive.
 ```
 
-## What an invented world teaches {#paragone}
+## The value of an invented world {#paragone}
 
 | Aspect | The flyball governor | The homeostat | The greenhouse of the daisies |
 | --- | --- | --- | --- |
-| Where the reference value is found | In the position of the balls | In the limit of the selector | In the temperature that every flower prefers |
-| Who measures the deviation | The balls | The float | Nobody, every flower grows according to its own warmth |
-| What acts | A valve | A change at random | The ground covered by each colour |
+| Place of the reference value | In the position of the balls | In the limit of the selector | In the temperature that every flower prefers |
+| Measurement of the deviation | The balls | The float | Nobody, every flower grows according to its own warmth |
+| Acting element | A valve | A change at random | The ground covered by each colour |
 | What deviation remains | Of the same sign as the disturbance | None, once the search is over | Of the opposite sign to the disturbance |
-| What destroys it | A delay | Too many connections | The stirring of the air, adaptation, too strong a star |
+| Cause of destruction | A delay | Too many connections | The stirring of the air, adaptation, too strong a star |
 
 The first row is the one that matters for the Gaia hypothesis. A regulator needs a reference, and whoever asserts that the Earth regulates itself must say where it is written. In the parable it is written in the flowers, repeated millions of times, and the greenhouse contains no copy of it. A regulation without a regulator is therefore possible, and violates no law of biology.
 

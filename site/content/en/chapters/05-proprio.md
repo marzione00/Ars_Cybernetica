@@ -14,7 +14,7 @@ In the paper that reports the experiments, Cohen calls a virus a program that ca
 Cohen’s argument. Whatever answer the verifier gives about program P, the behaviour of P contradicts it.
 ```
 
-```avanzato titolo="What has been proved"
+```avanzato titolo="The scope of the proof"
 Let $D$ be a procedure that receives the text of a program, always terminates, and answers “virus” when the program spreads and “harmless” when it does not. If $D$ exists, one can write a program $P$ that calls it on its own text and spreads only after the answer “harmless”. It follows that
 
 $$P \text{ spreads} \iff D(P) = \text{harmless} \iff P \text{ does not spread}$$
@@ -89,7 +89,7 @@ show "strings recognised" alike(D, X, m);
 show "recognisers per string" hits(D, X, m);
 ```
 
-```calcolo titolo="How many recognisers are needed"
+```calcolo titolo="The number of recognisers"
 Two random strings of 32 bits have at least 27 equal positions with probability
 
 $$p = \sum_{k=27}^{32} \binom{32}{k} 2^{-32} \approx 5.65 \cdot 10^{-5}$$
@@ -171,10 +171,10 @@ Some of them turned out to be very similar to those of the register, without bel
 Patrik D’haeseleer, Forrest and Paul Helman studied the phenomenon in 1996 and called holes the foreign strings that no admissible detector can recognise. They arise from self. If two strings of the register agree in $r - 1$ positions in a row, one can cross from one to the other at that point and obtain a new string, all of whose windows of $r$ bits belong to the register.
 
 ```figura nome=lacuna
-How a hole is formed. The third string takes the beginning of A and the end of B, and each of its windows is already present in the register.
+The formation of a hole. The third string takes the beginning of A and the end of B, and each of its windows is already present in the register.
 ```
 
-```banco nome=lacune titolo="How many cards remain out of reach"
+```banco nome=lacune titolo="The unrecognisable cards"
 // The holes of a register, counted by examining all the 65,536 strings of 16 bits.
 
 // The number of strings in the register.
@@ -193,7 +193,7 @@ show "share of the foreign cards" size(H) / (2^16 - s);
 
 With the threshold of eight positions the holes of the island’s register are 258, four in every thousand foreign cards. At six positions they become 22,729, more than a third of the total. This explains the fall observed earlier. A low threshold makes every card of the register exclude a large number of detectors, and with them goes the possibility of watching over the cards nearby.
 
-```avanzato titolo="Why the third string is a hole"
+```avanzato titolo="The third string as a hole"
 Call window $i$ of a string the block of $r$ bits that begins in position $i$. A detector $d$ recognises $x$ when there is a position $i$ in which the windows of $d$ and of $x$ coincide. Suppose that for every $i$ window $i$ of $x$ is also window $i$ of some string of the register. Then a detector that recognises $x$ recognises, in the same position, that string of the register, and has been eliminated. The string $x$ is therefore a hole.
 
 The condition is sufficient, and in general it is not necessary. A window of $x$ may be absent from the register and still be unusable, because every detector that contains it is forced to recognise a string of self in the positions nearby. The program of the bench takes this into account. For each position it builds the set of admissible windows, removes those that cannot be extended to both ends of the string and repeats the check in the two directions, following the method of templates of D’haeseleer, Forrest and Helman.
@@ -242,7 +242,7 @@ For the mail program sendmail the authors recorded 112 messages, for a total of 
 
 The limits stated in the article remain. An intrusion that uses only habitual sequences goes unnoticed, and the parameters of the calls are ignored. Every definition of self decides what will be observed, and with it what will remain invisible.
 
-## How far the comparison goes {#paragone}
+## The limits of the comparison {#paragone}
 
 The two systems can now be set side by side, item by item, keeping what has been transferred from one to the other distinct from what has remained on one side only.
 

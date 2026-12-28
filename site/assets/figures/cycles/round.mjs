@@ -38,7 +38,7 @@ export function figure() {
   ].map(([from, to], i) => scene.arrow(from, to, `arrow ${HUES[i]}`));
   const steps = [
     it`I vulcani versano anidride carbonica nell’aria, più o meno nella stessa misura ogni anno. Se nulla la togliesse, la quantità aumenterebbe senza fine.`,
-    it`L’anidride carbonica si scioglie nella pioggia e la rende leggermente acida. L’acqua scioglie le rocce, tanto più in fretta quanto più fa caldo.`,
+    it`L’anidride carbonica si scioglie nella pioggia e la rende leggermente acida. L’acqua scioglie le rocce, tanto più rapidamente quanto più fa caldo.`,
     it`I fiumi portano al mare ciò che si è sciolto. Là diventa calcare, quasi sempre nei gusci di organismi, e si deposita sul fondo.`,
     it`Il fondo del mare si muove e in milioni di anni sprofonda. Il calcare si scompone nel calore e il gas ritorna ai vulcani.`,
   ];
