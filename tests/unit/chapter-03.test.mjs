@@ -30,6 +30,26 @@ test('le cento lampade', () => {
   assert.equal(rounded(2 ** 49 / 2 / 24 / 365.25 / 1e9), 32);
   says('un numero di trentuno cifre', 'trentadue miliardi di anni', 'ottantotto volte su cento');
 });
+test('i foglietti estratti a sorte', () => {
+  /** The probability that every one of the steps leads to a slip not yet seen. */
+  const allNew = (steps, slips) =>
+    Array.from({ length: steps }, (_, i) => 1 - (i + 1) / slips).reduce((a, b) => a * b, 1);
+  assert.equal(rounded(allNew(3, 8), 2), 0.41);
+  assert.ok(allNew(21, 365) > 0.5 && allNew(22, 365) < 0.5);
+  // The median length of the cycle: after r new slips the path comes back to any one of them.
+  const slips = 2 ** 20;
+  const back = [];
+  for (let r = 1, left = 1; left > 1e-12; r++) {
+    back.push((left * r) / slips);
+    left *= 1 - r / slips;
+  }
+  const lengths = new Array(back.length + 1).fill(0);
+  for (let r = back.length, tail = 0; r > 0; r--) lengths[r] = tail += back[r - 1] / r;
+  let [length, sum] = [0, 0];
+  while (sum < 0.5) sum += lengths[++length];
+  near(length / Math.sqrt(slips), 0.5, 0.01, 'mediana del ciclo');
+  says('Il prodotto è 0,41', 'in una stanza con ventitré persone');
+});
 test('perché si fermano', () => {
   assert.deepEqual(['constant', 'settled', 'open'].map(count), [2, 12, 2]);
   const upTo = pass => WHEN.filter(when => when <= pass).length;
@@ -47,12 +67,22 @@ test('perché si fermano', () => {
   near(frozen(0.3, 2), 0.7 ** 2 / 8 + 0.3 * 0.7 + 0.3 ** 2, 1e-12);
   assert.equal(RING.length, 5);
   assert.equal(LEADS.size, 8);
-  says('ne fermano in media 59', 'si arresta a 0,012');
+  const passes = [0];
+  for (let i = 0; i < 3; i++) passes.push(frozen(passes[i], 2));
+  assert.deepEqual(
+    passes.slice(1).map(share => rounded(share, 3)),
+    [0.125, 0.221, 0.297],
+  );
+  for (const share of passes) near(frozen(share, 2), share + (1 - share) ** 2 / 8, 1e-12);
+  assert.equal(frozen(0, 3), 1 / 128);
+  says('ne fermano in media 59', 'si arresta a 0,012', 'diventa 0,125, poi 0,221, poi 0,297');
 });
 test('la differenza fra due isole', () => {
   assert.equal(rounded(remains(3), 3), 0.382);
   near(remains(3), (3 - Math.sqrt(5)) / 2, 1e-9);
   assert.ok(after(1e-6, 3) > 1.4e-6 && after(0.2, 2) < 0.2);
+  near(after(0.2, 2), 0.2 - 0.2 ** 2 / 2, 1e-12);
+  near(after(1, 100), 0.5, 1e-12);
   // Sixty networks for each number of lamps watched: the figure rests on four hundred.
   for (const K of [2, 3, 4]) {
     const left = [];

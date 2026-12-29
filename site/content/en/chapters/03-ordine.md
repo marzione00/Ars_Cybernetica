@@ -44,11 +44,17 @@ The states of three lamps. Another choice of the rules would give other arrows, 
 The surprise concerns the length. A hundred lamps can be in $2^{100}$ states, a number of thirty-one digits. A network that ran through them at random would have to wait a very long time before meeting one already seen.
 
 ```calcolo titolo="The expected duration of disorder"
-If every state led to another chosen at random among them all, the cycle would have a median length of about
+Take eight slips of paper, and write on each of them a number from one to eight. On the back write another, drawn by lot among the same eight, without excluding that the same one comes out again. The game has a single rule: one reads the back of a slip and passes to the slip that bears the number read. Sooner or later one returns to a slip already seen, and from then on the path repeats itself. It remains to be known after how many steps.
+
+The first step leads to a new slip with probability $7/8$, the second with probability $6/8$, the third with probability $5/8$. The product is 0.41, and the repetition comes more often within the third step than after it. The same count explains why in a room with twenty-three people it is more likely to find two equal birthdays than to find none, although the days of the year are 365. The steps correspond to the people, the slips to the days. In both cases the repetition becomes likely when the steps are about as many as the square root of the possibilities.
+
+The eight slips are the eight states of the preceding figure, which has three lamps. With $N$ lamps the slips are $2^N$, and the square root is $2^{N/2}$. The path usually comes back into itself at a point along the way, and the cycle comprises only the steps made from that point on. When this is taken into account, its median length is about
 
 $$\frac{1}{2} \cdot 2^{N/2}$$
 
-with $N$ lamps. For $N = 100$ this gives $2^{49} \approx 5.6 \cdot 10^{14}$ strokes. At two strokes an hour this makes thirty-two billion years, more than twice the age of the universe. A network in which every apprentice watched all the lamps would behave in this way. If he watches two the typical cycle is five strokes long.
+For $N = 100$ this gives $2^{49} \approx 5.6 \cdot 10^{14}$ strokes. At two strokes an hour this makes thirty-two billion years, more than twice the age of the universe.
+
+The slips describe faithfully a network in which every apprentice watches all the lamps. Two states that differ by a single lamp present him with two different lines of his rule, and the back of one slip has no relation to the back of another. The analogy ceases when the lamps watched are two. The apprentice then answers in the same way to all the states in which those two are alike, similar slips bear similar numbers on the back, and the typical cycle is five strokes long.
 ```
 
 ## The origin of the frost {#gelo}
@@ -70,11 +76,21 @@ A network of a hundred lamps. At every pass those stop that watch only lamps whi
 The process leaves behind it a motionless region that crosses the whole island, and within it a few groups of lamps that are still free. These groups no longer communicate, because every road between one and another passes through lamps that do not change. Each repeats its own short cycle on its own account. The previous chapter had shown that a search succeeds only if the system is divided into independent parts. Here the division comes about by itself.
 
 ```avanzato titolo="The extent of the frost"
-Let $f$ be the share of lamps that are known to be still. A watched lamp is still with probability $f$. If among the $K$ watched there are $k$ that are still, the rule is reduced to a function of the other $K - k$, with $2^{K-k}$ independent answers, and it is constant with probability $2 \cdot 2^{-2^{K-k}}$. In a very large network the share at the next pass is
+An apprentice watches two lamps, and lights his own when at least one of the two is lit. Suppose it is known that the first will never change. If it is still and lit, the second no longer counts: the answer is always the same, and this apprentice too is still. If it is still and out, he must go on watching the second, and he copies its state.
+
+With other rules one reasons in the same way. When one of the two lamps is still, two boxes of the rule remain in use, one for each state of the other, and each contains “lit” or “out” with equal probability: the two answers coincide once in two times. When neither is still the boxes are four, and all of them coincide once in eight times. When both are still there is a single box, and the answer is decided. In general, if among the $K$ lamps watched there are $k$ that are still, there remain $2^{K-k}$ boxes, which contain the same answer with probability $2 \cdot 2^{-2^{K-k}}$.
+
+So far only one apprentice has been spoken of. Let us now pass to the multitude, and let $f$ be the share of the lamps that are known to be still. In a very large network a watched lamp is still with probability $f$, and the share at the next pass is the mean of the preceding cases, each with its own weight:
 
 $$f' = \sum_{k=0}^{K} \binom{K}{k} f^{k} (1 - f)^{K-k} \, 2^{\,1 - 2^{K-k}}$$
 
-With $K = 2$ one obtains $f' = \frac{1}{8}(1-f)^2 + f(1-f) + f^2$, and starting from zero the share rises, ever more slowly, up to one. With $K = 3$ the sequence stops at 0.012. The frost starts from a few lamps and finds no others to bring to a stop. In a network of a hundred lamps with $K = 2$ the passes stop on average 59, and others stop because the group to which they belong reaches a state that does not change.
+With $K = 2$ the weights are $(1-f)^2$, $2f(1-f)$ and $f^2$, the probabilities $\frac{1}{8}$, $\frac{1}{2}$ and $1$, and the sum is reduced to
+
+$$f' = f + \frac{1}{8} (1-f)^2$$
+
+At every pass the share gains an eighth of the square of what it lacks to reach one. Starting from zero it becomes 0.125, then 0.221, then 0.297. It rises ever more slowly, and no value less than one can bring it to a stop. With $K = 3$ the initial probability is $1/128$, and the sequence stops at 0.012. The frost starts from a few lamps and finds no others to bring to a stop.
+
+The formula concerns the multitude, and of no single lamp does it say whether it will stop. In a network of a hundred lamps with $K = 2$ the passes stop on average 59. Others stop for a reason that the calculation does not contain, because the group to which they belong reaches a state that does not change.
 ```
 
 ## A lamp lit by mistake {#errore}
@@ -84,15 +100,19 @@ On the sixth evening an apprentice fell asleep, and his lamp stayed lit when it 
 In 1986 Bernard Derrida and Yves Pomeau found a simple calculation. They supposed that at every stroke the apprentices exchanged places and rules. No real network behaves like this; and yet in a very large network the hypothesis leads to the right result, because two distinct histories almost always meet different lamps.
 
 ```calcolo titolo="The difference after a stroke"
-Let $d$ be the share of lamps that differ between the two islands. An apprentice who watches $K$ of them sees them all alike with probability $(1 - d)^K$, and in that case he acts in the same way on the two islands. If at least one is different he consults two different lines of his own rule, and the answers differ once in two times. At the next stroke
+The two islands are alike in everything, except for one lamp. If every apprentice watches three of them, a hundred apprentices cast three hundred glances at a hundred lamps, and the wrong one receives three on average. Whoever watches it reads on the two islands two different lines of his own rule, and the two answers, drawn by lot, coincide once in two times. At the next stroke the lamps that differ are on average one and a half. With two glances for each apprentice they would be one, with a single glance half of one.
+
+This is the coefficient $K/2$, and it is enough as long as the lamps that differ are few. When they are many the glances overlap: an apprentice who sees two different ones still consults two lines of the rule, and changes his answer once in two times, as if he had seen one. It is then convenient to count those who see none. If the share of the lamps that differ is $d$, a glance falls on a lamp that is alike with probability $1 - d$, and all the $K$ glances fall on such lamps with probability $(1 - d)^K$. The other apprentices answer differently once in two times, and at the next stroke
 
 $$d' = \frac{1}{2} \left[ 1 - (1 - d)^K \right]$$
 
-When $d$ is small one has $d' \approx \frac{K}{2} \, d$. With $K = 1$ the difference is halved. With $K = 2$ the terms that follow make it decrease, slowly. With $K = 3$ at the beginning it grows by half at every stroke, until
+With $K = 1$ the difference is halved. With $K = 2$ one has $d' = d - d^2/2$: at every stroke the difference loses half of its own square, and decreases ever more slowly. With $K = 3$ at the beginning it grows by half at every stroke, then the overlapping glances hold it back, until $d'$ and $d$ are equal. When the cube is expanded and everything is divided by $d$ there remains
 
-$$d = \frac{1}{2} \left( 3d - 3d^2 + d^3 \right) \quad \to \quad d^2 - 3d + 1 = 0$$
+$$d^2 - 3d + 1 = 0$$
 
-and the solution between zero and one is $d = (3 - \sqrt{5})/2 \approx 0.382$.
+and the solution between zero and one is $d = (3 - \sqrt{5})/2 \approx 0.382$. Two islands without any relation would differ in half of the lamps. These resemble each other more, because an apprentice who sees the same lamps gives the same answer on both.
+
+The count supposes that at every stroke the lamps that differ are scattered at random again, and this is what the exchange of places ensures. It says how many they will be, and is silent about which.
 ```
 
 ```figura nome=differenza
@@ -265,7 +285,9 @@ One obtains the quadratic equation $8p^2 - 8p + 1 = 0$.
 ```
 
 ```risposta
-On the border $8p(1-p) = 1$, that is $p = \left( 1 \pm \sqrt{1/2} \right)/2$. The solutions are 0.854 and 0.146. The most common answer must have a frequency greater than 0.854. The second solution describes the same situation with the names exchanged. If the lamps that are lit are 14.6 per cent, those that are out are 85.4 per cent, and only the product of the two frequencies appears in the calculation. To order it is indifferent which answer is preferred.
+The symmetry can be seen before the calculation. Imagine that one evening all the apprentices decide to call “lit” the lamp that is out, and “out” the one that is lit. No flame has changed, and a mistake spreads as much as before. In the rules, however, the frequency $p$ has become $1 - p$. The calculation must therefore treat the two numbers in the same way, and in fact they appear in it only in the product $p(1-p)$.
+
+On the border $8p(1-p) = 1$, that is $p = \left( 1 \pm \sqrt{1/2} \right)/2$. The solutions are 0.854 and 0.146, and their sum is one: they describe the same border with the names exchanged. Rules that answer “lit” in 14.6 per cent of the cases answer “out” in 85.4 per cent. The most common answer must have a frequency greater than 0.854, and to order it is indifferent which one it is.
 ```
 
 ### Exercise: Three lamps and three destinies {#tre_lampade}
@@ -281,7 +303,13 @@ A state that leads to itself is a cycle of length one.
 ```
 
 ```risposta
-One has 000 → 000, 001 → 000, 010 → 101, 011 → 101, 100 → 011, 101 → 011, 110 → 111, 111 → 111. There are three cycles. Two have length one, 000 and 111, and the third alternates 101 and 011. If C is lit in the dark path one obtains 001, which at the next stroke returns to 000. The mistake has been absorbed. If A is lit one obtains 100, which leads to the alternating cycle, and the path will never be dark again. The same network corrects one disturbance and preserves another as a memory. It is the difference that Kauffman had in mind when he compared the cycles to the types of cell.
+Take the state 100, in which only A is lit. At the next stroke A takes the state that B had, and goes out. B takes the one that A had, and is lit. C finds A lit, and is lit. One arrives at 011.
+
+If the reasoning is repeated for every state one has 000 → 000, 001 → 000, 010 → 101, 011 → 101, 100 → 011, 101 → 011, 110 → 111, 111 → 111. There are three cycles. Two have length one, 000 and 111, and the third alternates 101 and 011.
+
+The two mistakes have opposite outcomes. If C is lit in the dark path one obtains 001, which at the next stroke returns to 000, and the mistake has been absorbed. If A is lit one obtains 100, which leads to the alternating cycle, and the path will never be dark again.
+
+The same network corrects one disturbance and preserves another as a memory. None of the three lamps remembers the mistake, since each answers only to the last state of those that it watches. The memory lies at another level, in the cycle that the whole path runs through. It is the difference that Kauffman had in mind when he compared the cycles to the types of cell.
 ```
 
 ### Exercise: Paths too attentive {#troppo_attenti}

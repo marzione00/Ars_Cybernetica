@@ -44,11 +44,17 @@ Gli stati di tre lampade. Un’altra scelta delle regole darebbe altre frecce, e
 La sorpresa riguarda la lunghezza. Cento lampade possono trovarsi in $2^{100}$ stati, un numero di trentuno cifre. Una rete che li percorresse a caso dovrebbe attendere moltissimo prima di incontrarne uno già visto.
 
 ```calcolo titolo="La durata attesa del disordine"
-Se ogni stato conducesse a un altro scelto a caso fra tutti, il ciclo avrebbe una lunghezza mediana di circa
+Si prendano otto foglietti, e si scriva su ciascuno un numero da uno a otto. Sul retro se ne scriva un altro, estratto a sorte fra gli stessi otto, senza escludere che esca di nuovo il medesimo. Il gioco ha una regola sola: si legge il retro di un foglietto e si passa a quello che porta il numero letto. Prima o poi si ritorna su un foglietto già visto, e da allora il percorso si ripete. Resta da sapere dopo quanti passi.
+
+Il primo passo conduce a un foglietto nuovo con probabilità $7/8$, il secondo con probabilità $6/8$, il terzo con probabilità $5/8$. Il prodotto è 0,41, e la ripetizione giunge più spesso entro il terzo passo che dopo. Lo stesso conto spiega perché in una stanza con ventitré persone sia più probabile trovare due compleanni uguali che non trovarne, sebbene i giorni dell’anno siano 365. I passi corrispondono alle persone, i foglietti ai giorni. In entrambi i casi la ripetizione diventa probabile quando i passi sono all’incirca quanti la radice quadrata delle possibilità.
+
+Gli otto foglietti sono gli otto stati della figura precedente, che ha tre lampade. Con $N$ lampade i foglietti sono $2^N$, e la radice quadrata è $2^{N/2}$. Il percorso rientra di solito in un punto intermedio, e il ciclo comprende soltanto i passi compiuti da quel punto in poi. Tenendone conto, la sua lunghezza mediana è circa
 
 $$\frac{1}{2} \cdot 2^{N/2}$$
 
-con $N$ lampade. Per $N = 100$ si ottengono $2^{49} \approx 5{,}6 \cdot 10^{14}$ rintocchi. A due rintocchi per ora sono trentadue miliardi di anni, più del doppio dell’età dell’universo. Una rete nella quale ogni apprendista osservasse tutte le lampade si comporterebbe in questo modo. Osservandone due il ciclo tipico è di cinque rintocchi.
+Per $N = 100$ si ottengono $2^{49} \approx 5{,}6 \cdot 10^{14}$ rintocchi. A due rintocchi per ora sono trentadue miliardi di anni, più del doppio dell’età dell’universo.
+
+I foglietti descrivono fedelmente una rete nella quale ogni apprendista osserva tutte le lampade. Due stati che differiscono per una lampada sola gli presentano due righe diverse della sua regola, e il retro di un foglietto non ha alcun rapporto con il retro di un altro. L’analogia cessa quando le lampade osservate sono due. L’apprendista risponde allora nello stesso modo a tutti gli stati nei quali quelle due sono uguali, foglietti simili portano sul retro numeri simili, e il ciclo tipico è di cinque rintocchi.
 ```
 
 ## L’origine del gelo {#gelo}
@@ -70,11 +76,21 @@ Una rete di cento lampade. A ogni passaggio si fermano quelle che osservano solt
 Il processo lascia dietro di sé una regione immobile che attraversa tutta l’isola, e dentro di essa alcuni gruppi di lampade ancora libere. Questi gruppi non comunicano più, perché ogni via fra l’uno e l’altro passa per lampade che non cambiano. Ciascuno ripete il proprio breve ciclo per conto suo. Il capitolo precedente aveva mostrato che una ricerca riesce soltanto se il sistema è diviso in parti indipendenti. Qui la divisione si produce da sola.
 
 ```avanzato titolo="L’estensione del gelo"
-Sia $f$ la quota di lampade che si sanno ferme. Una lampada osservata è ferma con probabilità $f$. Se fra le $K$ osservate ve ne sono $k$ ferme, la regola si riduce a una funzione delle altre $K - k$, con $2^{K-k}$ risposte indipendenti, ed è costante con probabilità $2 \cdot 2^{-2^{K-k}}$. In una rete molto grande la quota al passaggio seguente è
+Un apprendista osserva due lampade, e accende la propria quando almeno una delle due è accesa. Si supponga di sapere che la prima non cambierà mai. Se è ferma da accesa, la seconda non conta più: la risposta è sempre la stessa, e anche quest’apprendista è fermo. Se è ferma da spenta, egli deve continuare a guardare la seconda, e ne copia lo stato.
+
+Con altre regole si ragiona nello stesso modo. Quando una delle due lampade è ferma restano in uso due caselle della regola, una per ogni stato dell’altra, e ciascuna contiene «accesa» o «spenta» con uguale probabilità: le due risposte coincidono una volta su due. Quando nessuna è ferma le caselle sono quattro, e coincidono tutte una volta su otto. Quando sono ferme entrambe la casella è una sola, e la risposta è decisa. In generale, se fra le $K$ lampade osservate ve ne sono $k$ ferme, restano $2^{K-k}$ caselle, che contengono la stessa risposta con probabilità $2 \cdot 2^{-2^{K-k}}$.
+
+Fin qui si è parlato di un solo apprendista. Si passi ora alla moltitudine, e sia $f$ la quota delle lampade che si sanno ferme. In una rete molto grande una lampada osservata è ferma con probabilità $f$, e la quota al passaggio seguente è la media dei casi precedenti, ciascuno con il proprio peso:
 
 $$f' = \sum_{k=0}^{K} \binom{K}{k} f^{k} (1 - f)^{K-k} \, 2^{\,1 - 2^{K-k}}$$
 
-Con $K = 2$ si ottiene $f' = \frac{1}{8}(1-f)^2 + f(1-f) + f^2$, e partendo da zero la quota sale, con lentezza crescente, fino a uno. Con $K = 3$ la successione si arresta a 0,012. Il gelo parte da poche lampade e non trova altri da fermare. In una rete di cento lampade con $K = 2$ i passaggi ne fermano in media 59, e altre si fermano perché il gruppo al quale appartengono raggiunge uno stato che non cambia.
+Con $K = 2$ i pesi sono $(1-f)^2$, $2f(1-f)$ e $f^2$, le probabilità $\frac{1}{8}$, $\frac{1}{2}$ e $1$, e la somma si riduce a
+
+$$f' = f + \frac{1}{8} (1-f)^2$$
+
+A ogni passaggio la quota guadagna un ottavo del quadrato di ciò che le manca per giungere a uno. Partendo da zero diventa 0,125, poi 0,221, poi 0,297. Sale con lentezza crescente, e nessun valore minore di uno può arrestarla. Con $K = 3$ la probabilità di partenza è $1/128$, e la successione si arresta a 0,012. Il gelo parte da poche lampade e non trova altri da fermare.
+
+La formula riguarda la moltitudine, e di nessuna lampada dice se si fermerà. In una rete di cento lampade con $K = 2$ i passaggi ne fermano in media 59. Altre si fermano per una ragione che il calcolo non contiene, perché il gruppo al quale appartengono raggiunge uno stato che non cambia.
 ```
 
 ## Una lampada accesa per errore {#errore}
@@ -84,15 +100,19 @@ La sesta sera un apprendista si addormentò, e la sua lampada rimase accesa quan
 Nel 1986 Bernard Derrida e Yves Pomeau trovarono un calcolo semplice. Supposero che a ogni rintocco gli apprendisti si scambiassero di posto e di regole. Nessuna rete reale si comporta così; eppure in una rete molto grande l’ipotesi conduce al risultato giusto, perché due storie distinte incontrano quasi sempre lampade diverse.
 
 ```calcolo titolo="La differenza dopo un rintocco"
-Sia $d$ la quota di lampade diverse fra le due isole. Un apprendista che ne osserva $K$ le vede tutte uguali con probabilità $(1 - d)^K$, e in tal caso agisce nello stesso modo sulle due isole. Se almeno una è diversa consulta due righe differenti della propria regola, e le risposte sono diverse una volta su due. Al rintocco seguente
+Le due isole sono uguali in tutto, tranne che per una lampada. Se ogni apprendista ne osserva tre, cento apprendisti rivolgono trecento sguardi a cento lampade, e quella sbagliata ne riceve in media tre. Chi la osserva legge sulle due isole due righe diverse della propria regola, e le due risposte, estratte a sorte, coincidono una volta su due. Al rintocco seguente le lampade diverse sono in media una e mezza. Con due sguardi per apprendista sarebbero una, con uno solo la metà di una.
+
+È il coefficiente $K/2$, e basta finché le lampade diverse sono poche. Quando sono molte gli sguardi si sovrappongono: un apprendista che ne vede due diverse consulta ugualmente due righe della regola, e cambia risposta una volta su due, come se ne avesse vista una. Conviene allora contare chi non ne vede alcuna. Se la quota delle lampade diverse è $d$, uno sguardo cade su una lampada uguale con probabilità $1 - d$, e tutti i $K$ sguardi vi cadono con probabilità $(1 - d)^K$. Gli altri apprendisti rispondono in modo diverso una volta su due, e al rintocco seguente
 
 $$d' = \frac{1}{2} \left[ 1 - (1 - d)^K \right]$$
 
-Quando $d$ è piccolo si ha $d' \approx \frac{K}{2} \, d$. Con $K = 1$ la differenza si dimezza. Con $K = 2$ i termini successivi la fanno diminuire, lentamente. Con $K = 3$ all’inizio aumenta della metà a ogni rintocco, finché
+Con $K = 1$ la differenza si dimezza. Con $K = 2$ si ha $d' = d - d^2/2$: a ogni rintocco la differenza perde la metà del proprio quadrato, e diminuisce sempre più lentamente. Con $K = 3$ all’inizio aumenta della metà a ogni rintocco, poi gli sguardi sovrapposti la trattengono, finché $d'$ e $d$ sono uguali. Sviluppando il cubo e dividendo per $d$ resta
 
-$$d = \frac{1}{2} \left( 3d - 3d^2 + d^3 \right) \quad \to \quad d^2 - 3d + 1 = 0$$
+$$d^2 - 3d + 1 = 0$$
 
-e la soluzione compresa fra zero e uno è $d = (3 - \sqrt{5})/2 \approx 0{,}382$.
+e la soluzione compresa fra zero e uno è $d = (3 - \sqrt{5})/2 \approx 0{,}382$. Due isole senza alcun rapporto sarebbero diverse in metà delle lampade. Queste si somigliano di più, perché un apprendista che vede le stesse lampade dà su entrambe la stessa risposta.
+
+Il conto suppone che a ogni rintocco le lampade diverse siano sparse di nuovo a caso, ed è questo che lo scambio dei posti assicura. Dice quante saranno, e tace su quali.
 ```
 
 ```figura nome=differenza
@@ -265,7 +285,9 @@ Si ottiene l’equazione di secondo grado $8p^2 - 8p + 1 = 0$.
 ```
 
 ```risposta
-Sul confine $8p(1-p) = 1$, cioè $p = \left( 1 \pm \sqrt{1/2} \right)/2$. Le soluzioni sono 0,854 e 0,146. La risposta più comune deve avere una frequenza superiore a 0,854. La seconda soluzione descrive la stessa situazione con i nomi scambiati. Se le lampade accese sono il 14,6 per cento, quelle spente sono l’85,4 per cento, e nel calcolo compare soltanto il prodotto delle due frequenze. All’ordine è indifferente quale sia la risposta preferita.
+La simmetria si vede prima del calcolo. Si immagini che una sera tutti gli apprendisti decidano di chiamare «accesa» la lampada spenta, e «spenta» quella accesa. Nessuna fiamma è cambiata, e un errore si diffonde quanto prima. Nelle regole, però, la frequenza $p$ è diventata $1 - p$. Il calcolo deve quindi trattare i due numeri allo stesso modo, e infatti essi vi compaiono soltanto nel prodotto $p(1-p)$.
+
+Sul confine $8p(1-p) = 1$, cioè $p = \left( 1 \pm \sqrt{1/2} \right)/2$. Le soluzioni sono 0,854 e 0,146, e la loro somma è uno: descrivono lo stesso confine con i nomi scambiati. Regole che rispondono «accesa» nel 14,6 per cento dei casi rispondono «spenta» nell’85,4 per cento. La risposta più comune deve avere una frequenza superiore a 0,854, e all’ordine è indifferente quale sia.
 ```
 
 ### Esercizio: Tre lampade e tre destini {#tre_lampade}
@@ -281,7 +303,13 @@ Uno stato che conduce a sé stesso è un ciclo di lunghezza uno.
 ```
 
 ```risposta
-Si ha 000 → 000, 001 → 000, 010 → 101, 011 → 101, 100 → 011, 101 → 011, 110 → 111, 111 → 111. I cicli sono tre. Due hanno lunghezza uno, 000 e 111, e il terzo alterna 101 e 011. Accendendo C nel sentiero spento si ottiene 001, che al rintocco seguente ritorna a 000. L’errore è stato assorbito. Accendendo A si ottiene 100, che conduce al ciclo alternato, e il sentiero non ritornerà più spento. La stessa rete corregge un disturbo e ne conserva un altro come una memoria. È la differenza che Kauffman aveva in mente quando paragonava i cicli ai tipi di cellula.
+Si prenda lo stato 100, nel quale è accesa soltanto A. Al rintocco seguente A assume lo stato che aveva B, e si spegne. B assume quello che aveva A, e si accende. C trova accesa A, e si accende. Si giunge a 011.
+
+Ripetendo il ragionamento per ogni stato si ha 000 → 000, 001 → 000, 010 → 101, 011 → 101, 100 → 011, 101 → 011, 110 → 111, 111 → 111. I cicli sono tre. Due hanno lunghezza uno, 000 e 111, e il terzo alterna 101 e 011.
+
+I due errori hanno esiti opposti. Accendendo C nel sentiero spento si ottiene 001, che al rintocco seguente ritorna a 000, e l’errore è stato assorbito. Accendendo A si ottiene 100, che conduce al ciclo alternato, e il sentiero non ritornerà più spento.
+
+La stessa rete corregge un disturbo e ne conserva un altro come una memoria. Nessuna delle tre lampade ricorda l’errore, poiché ciascuna risponde soltanto all’ultimo stato di quelle che osserva. Il ricordo si trova a un altro livello, nel ciclo che il sentiero intero percorre. È la differenza che Kauffman aveva in mente quando paragonava i cicli ai tipi di cellula.
 ```
 
 ### Esercizio: Sentieri troppo attenti {#troppo_attenti}
