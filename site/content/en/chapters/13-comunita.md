@@ -1,30 +1,30 @@
 ---
 sottotitolo: Chronicles of Themis · The wood on the lava
-apertura: Above the pastures three lava flows came down, one beside the other. On the most recent there were some lichens, on the second some ferns, on the oldest a wood. The steward Ilex asked who had planted the trees, and the clerk Cyperus answered that according to the registers of the island nobody had.
+apertura: Three lava flows came down to the edge of the pastures, side by side: lichens on the most recent, ferns on the second, on the oldest a wood. The steward Ilex asked who had planted the trees. The clerk Cyperus had the island’s registers with him, and answered that no one was recorded.
 copertina: lava
 ---
 
 ## The recolonisation of Krakatoa {#krakatoa}
 
-On 27 August 1883 two thirds of Krakatoa, a volcanic island in the strait between Java and Sumatra, sank into the sea. What remained of it was covered by tens of metres of scorching ash. The geologist Rogier Verbeek, who landed there in October, found no living thing. In May of the following year the traveller Edmond Cotteau searched for a long time, and discovered a single animal, a very small spider engaged in weaving its web.
+The first animal to return, as far as anyone knows, was a spider. The traveller Edmond Cotteau found it in May 1884, after a long search over what was left of Krakatoa: very small, and busy weaving its web. On 27 August 1883 two thirds of that volcanic island in the strait between Java and Sumatra had sunk into the sea, and tens of metres of scorching ash had covered the rest. In October the geologist Rogier Verbeek had landed there and found no living thing. Now the web was spread. Nothing that Cotteau had seen could fall into it.
 
-In June 1886 Melchior Treub, director of the botanical garden of Buitenzorg, arrived there. A slippery film of green and blue microbes covered the ash. Above it grew eleven species of ferns, and on the beaches some plants with flowers, born from seeds that the sea had carried. Treub drew an order from it. The microbes had made the ash habitable for the ferns, and the ferns would make it habitable for the other plants.
+In June 1886 came Melchior Treub, director of the botanical garden of Buitenzorg. A slippery film of green and blue microbes covered the ash; above the film grew eleven species of fern, and along the beaches a few flowering plants, sprung from seeds that the sea had carried. In those layers Treub saw an order, and he read it from the bottom. The microbes had made the ash habitable for the ferns, and the ferns would make it habitable for the other plants.
 
 ```figura nome=krakatoa
 What remained of Krakatoa, in four visits. The red line follows the coast of the part that collapsed.
 ```
 
-Eleven years after that visit the interior was a prairie of tall grasses, and towards 1930 a wood. It was long discussed whether the eruption had really extinguished every form of life. The botanist Cornelis Backer maintained in 1929 that nobody had searched enough, and that some seed or some root might have survived under the ash. The objection is well founded, and leaves intact the three questions that the island raised. They concern the order in which the species appear, the number at which they stop, and the possibility that from a different beginning a different community is born.
+Eleven years after that visit the interior was a prairie of tall grasses, and by about 1930 a wood. One suspicion remained, and was long debated: that the eruption had not extinguished every form of life. In 1929 the botanist Cornelis Backer maintained that nobody had searched well enough, and that some seed or some root might have survived under the ash. The objection is well founded. The questions that the island raised survive it, and there are three of them: in what order the species appear, at what number they stop, whether a different beginning can give rise to a different community.
 
 ## The lava flows of Typhon {#colata}
 
-On the morning after the reading of the list the doctor Silene climbed to the lava flows with Ilex, Cyperus and the mechanic Alnus. According to the registers the lava had come down from Typhon thirty, ninety and two hundred years before, always from the same side. Alnus carried a spade. On the first flow the spade scraped the rock, under a crust of lichens and a dust four millimetres thick. On the second it sank by three centimetres, among ferns that reached the knee. In the wood it sank by twelve.
+The mechanic Alnus was carrying a spade. It was the morning after the reading of the list, and with him the doctor Silene, Ilex and Cyperus were climbing to the lava flows. According to the registers the lava had come down from Typhon thirty, ninety and two hundred years before, always on the same side. On the first flow the spade scraped the rock, under a crust of lichens and a dust four millimetres deep. On the second it sank three centimetres, among ferns that reached to the knee. In the wood it sank twelve.
 
 ```figura nome=colate
 The cover of a lava flow of Themis according to its age, calculated with the rules of the next bench. The dashed lines mark the three flows that were visited.
 ```
 
-None of them could have observed the same rock for two hundred years. The three flows offered in exchange three moments of the same history, provided that the one of thirty years was destined to become like the one of ninety. The method dates from 1899, when Henry Cowles read in this way the dunes of Lake Michigan, which are the older the farther they lie from the shore. A series of places of different ages is called a *chronosequence*, and the succession of the species in a place born without life is called *primary succession*. The rules that Cyperus wrote that evening contain the hypothesis of Treub. Every plant forms soil, and each species requires a different amount of it.
+None of them could have watched the same rock for two hundred years. What the three flows offered instead was three moments of a single story, provided that the one of thirty years was destined to become like the one of ninety. This is how Henry Cowles, in 1899, had read the dunes of Lake Michigan, which are older the farther they lie from the shore: he walked inland, and climbed back through the centuries. A series of places of different ages is called a *chronosequence*, and the succession of species in a place born without life is called *primary succession*. The rules that Cyperus wrote that evening contain Treub’s hypothesis: every plant forms soil, and each species needs a different amount of it.
 
 ```banco nome=colata titolo="A lava flow through the centuries" vista=time
 // Lichens, ferns and trees on a lava flow, and the soil that forms there.
@@ -57,33 +57,33 @@ show "trees" A;
 show "soil" S;
 ```
 
-The lichens prevail for eighty years and the ferns for another sixty. The trees cover half of the flow after 145 years, and 93% after two hundred. If the soil formed at half of the speed they would cover 66% of it. If it did not form at all the lichens would remain. Bringing fifty times as many trees at the beginning advances the wood by half a century, and the lichens arrive first all the same. The order does not depend on the calendar of the arrivals, because each species creates the condition that the next one needs.
+For eighty years the lichens prevail, for another sixty the ferns. The trees cover half of the flow after 145 years, and 93% after two hundred; if the soil formed at half the speed they would cover 66% of it, and if it did not form at all the lichens would remain the only inhabitants of the rock. The beginning can be forced, by bringing in fifty times as many trees. The wood comes half a century earlier, and the lichens still arrive first, because each species creates the condition that the next one needs. Over the order the calendar of arrivals has no power.
 
-Reading a slope as if it were a history can deceive. At Glacier Bay, in Alaska, the glaciers have been retreating since the end of the eighteenth century, and have uncovered grounds whose age is known almost year by year. Mosses are seen there, shrubs, then alders and finally spruces, and the place became the example of every textbook. In 1995 Christopher Fastie counted the rings of the oldest trees. On the grounds uncovered first the spruces had arrived almost at once, without the long period of alders that is observed on the recent ones. The different stretches of the valley were not moments of a common history, and a part of the difference depended on the distance from the woods that supplied the seeds.
+A slope read as a story can deceive. At Glacier Bay, in Alaska, the glaciers have been retreating since the end of the eighteenth century, and have uncovered ground whose age is known almost to the year; there one meets mosses, shrubs, then alders and finally spruces, and the place became every textbook’s example. In 1995 Christopher Fastie counted the rings of the oldest trees. On the ground uncovered first the spruces had arrived almost at once, without waiting for the long dominion of the alders that is observed on more recent ground. Each stretch of the valley had had a story of its own, which depended in part on the distance from the woods that supplied the seeds.
 
 ## Facilitation, tolerance, inhibition {#meccanismi}
 
-Succession already had its theorist. Frederic Clements saw in it the growth of an organism, which passes from childhood to maturity through established ages. The dispute that arose from it with Henry Gleason concerns the nature of the whole, and chapter 14 will tell it with regard to the Earth. In these pages the mechanism is of interest, which for half a century was almost always supposed equal to that of Treub. Each species prepares the place for the following one, and by preparing it condemns itself to be replaced by it.
+In succession Frederic Clements saw the growth of an organism, passing from childhood to maturity through established ages. It led to a dispute with Henry Gleason over the nature of the whole, which chapter 14 will recount with regard to the Earth. The mechanism, for half a century, was almost always assumed to be Treub’s: each species prepares the place for the next, and in preparing it condemns itself to be replaced.
 
-In 1977 Joseph Connell and Ralph Slatyer examined the evidence again, and found it scarce. The observed order is compatible with three different relations between who precedes and who follows.
+In 1977 Joseph Connell and Ralph Slatyer went back to the evidence, and found it scarce. The order that is observed can arise from three different relations between those that come before and those that come after.
 
 ```figura nome=meccanismi
 The three possible relations between a species already present and one that arrives later. The curves are calculated with a simple model.
 ```
 
-In *facilitation* who precedes improves the conditions of who follows. In *tolerance* it does not modify them, and the species follow one another only because some grow early and live little, others grow slowly and live long. In *inhibition* who has arrived first prevents the others from entering, and the succession advances when it dies. The three cases cannot be told apart by looking at the order of the species. One must remove the first and observe what happens to the second.
+In *facilitation* the earlier species improve the conditions of the later ones. In *tolerance* they leave them as they are, and the species follow one another only because some grow quickly and live briefly, while others grow slowly and live long. In *inhibition* the first to arrive keep the others out, and the succession advances when they die. To anyone watching the order of the species the three cases are identical. To tell them apart one must remove the first and observe what happens to the second.
 
-At Glacier Bay the experiment was carried out by Terry Chapin and his collaborators. The roots of the alder host microbes that take nitrogen from the air, and the young spruces transplanted under the alders grew more rapidly than on the bare ground. The seeds of spruce scattered in the same place germinated with greater difficulty than where nothing grew, and in the adult wood the competition of the roots held back the young. Facilitation and inhibition acted together, on different ages of the same plant. In 1994 the authors concluded that no mechanism was sufficient by itself, and that the order depended in large measure on the length of the life, on the height and on the times of arrival of each species.
+At Glacier Bay the experiment was carried out by Terry Chapin and his collaborators. The roots of the alder house microbes that take nitrogen from the air, and young spruces transplanted under the alders grew more rapidly than on bare ground; but spruce seeds scattered in the same place germinated with greater difficulty than where nothing grew, and in the mature wood competition from the roots held back the young. Facilitation and inhibition were acting together, on different ages of the same plant. In 1994 the authors concluded that no mechanism was sufficient by itself. The order depended in large measure on how long each species lives, how tall it grows and when it arrives.
 
 ## Convergence and apparent purpose {#horn}
 
-In the same period Henry Horn, of Princeton University, carried out an unusual census in a wood of two hundred hectares. Under each adult tree he counted the young ones, species by species. Under the grey birches forty-seven young trees out of a hundred were sassafras, and none was a birch. Under the beeches eighty were beeches. If every tree, on dying, is replaced by one at random among those that grow under it, the table of the counts makes it possible to calculate the wood of the next generation, and from that one the following.
+Under the grey birches of a wood in Princeton forty-seven young trees out of a hundred were sassafras, and none was a birch. Under the beeches eighty were beeches. These are the results of an unusual census, carried out in those years over two hundred hectares by Henry Horn, of the university of the same town, who counted the young trees under each adult, species by species. A table of this kind already contains a future: if every tree, on dying, is replaced by one taken at random from those growing beneath it, the counts allow the wood of the next generation to be calculated, and from that one the wood that follows.
 
 ```figura nome=horn
 The wood of Princeton according to the table of Horn, generation after generation, from two opposite beginnings. For simplicity all the species live equally long.
 ```
 
-After eight generations a wood born from birches alone and one born from beeches alone differ by four trees in a hundred. Horn compared the final composition with that of the oldest corner of the wood, where the beeches were two and a half centuries old, and found a good agreement. He drew from it an observation that deserves to be reported in his words. The convergence, he wrote, is “a statistical property rather than a biological one”. It belongs to every table in which from any species one can reach any other in the same number of passages.
+A wood born of birches alone and one born of beeches alone differ, after eight generations, by four trees in a hundred. Horn compared the final composition with that of the oldest corner of the wood, where the beeches were two and a half centuries old, and found a good agreement. He drew from it an observation best reported in his own words. The convergence, he wrote, is “a statistical property rather than a biological one”. It belongs to every table in which any species can be reached from any other in the same number of steps.
 
 ```banco nome=sostituzione titolo="Three generations of plants and the wind" vista=time
 // The oldest flow, divided among ferns, shrubs and trees.
@@ -114,7 +114,7 @@ show "shrubs" B;
 show "trees" A;
 ```
 
-If the wind frees five thousandths of the surface every year, the flow comes to host 11% of ferns, 18% of shrubs and 71% of trees. The slider of the beginning moves the path and leaves the arrival unchanged. Without wind only trees remain. With damage four times as frequent the three groups share the surface in equal parts. The species of the first years survive in a mature community thanks to what damages it, as the algae of chapter 12 survived thanks to the starfish.
+If the wind clears five thousandths of the surface every year, the flow comes to hold 11% of ferns, 18% of shrubs and 71% of trees. The slider for the beginning moves the path and leaves the arrival unchanged. Without wind only trees remain. With damage four times as frequent the three groups divide the surface into equal parts. In a mature community the species of the first years survive thanks to what damages it, as the algae of chapter 12 survived thanks to the starfish.
 
 ```calcolo titolo="An arrival that does not depend on the departure"
 Let $F$, $B$ and $A$ be the three shares, with sum one. Since $B + A = 1 - F$, the first two equations become
@@ -128,17 +128,17 @@ $$F^* = \frac{d}{a + d}, \qquad B^* = \frac{a \, F^*}{b + d}, \qquad A^* = 1 - F
 The difference between any two histories follows the same equations without the constant term, and dies away with the rates $a + d$ and $b + d$. With $d = 0.005$ the slower is $0.025$ a year, and the difference is halved every $\log 2 / 0.025 \approx 28$ years.
 ```
 
-An observer who saw woods born from different beginnings all reach the same composition would easily draw from it the idea of a goal. Ludwig von Bertalanffy called this property *equifinality*, and in 1950 indicated it as the trait that makes living things appear guided by a purpose. The table of Horn possesses it without containing any measure of the error, any reference value or any comparison. The regulator of chapter 1 corrects an error, while a wood of this kind forgets its own beginning. The visible effect is the same, and to tell the two cases apart one must know the links.
+Anyone who saw woods with different beginnings all reach the same composition would think of a goal. Ludwig von Bertalanffy called this property *equifinality*, and in 1950 pointed to it as the trait that makes living things seem guided by a purpose. Horn’s table possesses it, and one would search the table in vain for a measure of the error, a reference value, a comparison. The regulator of chapter 1 corrects an error. A wood of this kind forgets its own beginning. The visible effect is the same, and to tell the two cases apart one must know the links.
 
 ## The equilibrium of the species on an island {#numero}
 
-Silene by now possessed an order, from the mosses to the trees, and lacked a measure. A greenhouse can host only a certain number of species, and to estimate it the best guide was another theory born on islands. In chapter 1 a lake keeps its own level without any device, because the water leaves it the faster the higher it is. In 1963 Robert MacArthur and Edward Wilson proposed to consider in the same way the number of the species of an island. New species arrive from the sea, and fewer and fewer of them arrive the more populated the island is. Those present may disappear, and more of them disappear when they are many.
+Silene lacked a measure. By now she had an order, from the mosses to the trees; but a greenhouse can hold only a certain number of species, and the best guide for estimating it was another theory born on islands. In chapter 1 a lake keeps its own level without any device, because the higher the water stands the faster it flows out. In 1963 Robert MacArthur and Edward Wilson proposed looking in the same way at the number of species on an island: new ones arrive from the sea, ever fewer as the island fills, while those already present may disappear, and more of them disappear when they are many.
 
 ```figura nome=isolotti
 The species of an islet. The number stops where those that arrive balance those that disappear. The values are those of the model.
 ```
 
-In the language of chapter 11 the number of the species is *regulated*, because what modifies it acts with more force when it is far from its own value. The list of the species is not regulated at all.
+In the language of chapter 11 the number of species is *regulated*, because what changes it acts with more force when it is far from its own value. The list of the species is not regulated at all.
 
 ```banco nome=isolotto titolo="An island in front of the coast" vista=roll
 // An empty island, and a coast from which sixty species can arrive.
@@ -155,7 +155,7 @@ show "species on the island" richness(N);
 show "new species in half a century" newcomers(N);
 ```
 
-Each line of the drawing is a species, and the strokes mark the years in which it is present. The curve below them rises for about thirty years and then oscillates around 22, as expected. In the same period the lines go on lighting up and going out. In thirty repetitions the average is 22 species, and 63% of those present at the end were absent fifty years before. On a more distant island, where the arrivals are a third, the species are 10. On a smaller one, where the disappearances are double, they are 14.
+Each line of the drawing is a species, and the strokes mark the years in which it is present. The curve below them rises for about thirty years and then oscillates around 22, as expected, while the lines go on lighting up and going out as if nothing had been reached. In thirty repetitions the average is 22 species, and 63% of those present at the end were absent fifty years before. On a more distant island, where arrivals are a third as frequent, there are 10 species. On a smaller one, where disappearances are twice as frequent, there are 14.
 
 ```calcolo titolo="The number and the turnover"
 On the coast there are $P$ species. Each one, if it is absent, arrives with probability $i$ a year, and if it is present disappears with probability $e$. On average the number $S$ changes every year by $i (P - S) - e S$, and stops at
@@ -165,39 +165,39 @@ $$S^* = P \, \frac{i}{i + e}$$
 With $P = 60$, $i = 0.03$ and $e = 0.05$ one obtains $22.5$. At equilibrium $e S^* \approx 1.1$ species disappear every year, and as many arrive. A deviation is reduced every year by the fraction $i + e$, and the return time is $1/(i + e) = 12.5$ years. The species are independent, and their number follows a binomial distribution with variance $P \, i e / (i + e)^2 \approx 14$, which corresponds to oscillations of about four species.
 ```
 
-Daniel Simberloff and Wilson put it to the test in the lagoons of Florida. They counted the insects and the spiders of some mangrove islets, closed them under a tent and emptied them with an insecticide. After 250 days the number of species was again close to the previous one, except on the islet farthest from the coast. The species were in good part others.
+In the lagoons of Florida there are mangrove islets small enough to be enclosed under a tent. Daniel Simberloff and Wilson counted the insects and the spiders on them, then emptied them with an insecticide and waited. After 250 days the number of species was again close to what it had been, except on the islet farthest from the coast. The species were for the most part different.
 
-Krakatoa gave a less clear answer. The land birds were 13 species in 1908, 31 around 1920 and 30 towards 1933, and MacArthur and Wilson recognised in them an equilibrium already reached. The visits made half a century later found that the number had gone on growing, and that the disappearances were about ten times rarer than the theory required. The island was still changing. In the place of the prairie a wood had grown, and the level at which the number should have stopped moved together with the vegetation.
+Krakatoa gave a less clear answer. The land birds were 13 species in 1908, 31 around 1920 and 30 towards 1933, and MacArthur and Wilson recognised in them an equilibrium already reached. Those who went back half a century later found that the number had gone on growing, and that disappearances were about ten times rarer than the theory required. The island was still changing. Where the prairie had been there was now a wood, and together with the vegetation the level at which the number should have stopped was moving too.
 
 ## The relation between species and area {#area}
 
-A larger island hosts more species, because the populations there are more numerous and disappear more rarely, and because it contains more varied environments. In many archipelagos the number grows as a power of the area, with an exponent close to three tenths. An area ten times as great then hosts twice the species.
+A larger island holds more species, because its populations are more numerous and disappear more rarely, and because it contains more varied environments. In many archipelagos the number grows as a power of the area, with an exponent close to three tenths. An area ten times as great then holds twice the species.
 
 ```figura nome=area
 The number of species and the area, with the exponent for which ten times the surface corresponds to twice the species. The numbers are an example.
 ```
 
-The relation is used in the opposite direction for the woods reduced to fragments by roads and fields. To keep a tenth of them means to keep about half of the species. The disappearance of the others is not immediate, because the number falls towards the new level with the slowness of the return time, and for decades a fragment can contain species already destined to be missing.
+The relation can be travelled backwards, and it then becomes the story of the woods that roads and fields reduce to fragments. To keep a tenth of a wood means to keep about half of its species. The others do not disappear at once: the number falls towards the new level with the slowness of the return time, and for decades a fragment may shelter species already destined to be missing.
 
-The level itself can be moved by who arrives. The island of Surtsey emerged from the sea south of Iceland in November 1963, and since then the researchers have recorded every plant there.
+The level, too, can be moved by those that arrive. In November 1963 the island of Surtsey emerged from the sea south of Iceland, and since then researchers have recorded every plant on it.
 
 ```figura nome=surtsey
 The species of plants of Surtsey according to the reports of the Icelandic researchers. Up to 1984 those established permanently are counted, then those present in the year.
 ```
 
-For twenty years the lava and the sand, devoid of nitrogen, hosted about ten species. In 1985 a colony of gulls began to nest there. The guano brings to the ground about forty times the nitrogen that would arrive from the air. Inside the colony the plants cover 90% of the ground, outside it 7%. A single species has modified the island for almost all the others, as the starfish of Paine had done on the rock. The history has a sequel, which the theory allowed one to expect. The waves have halved Surtsey, the nests favour a few luxuriant grasses, and the researchers expect that a grassland poor in species will remain there, as on the neighbouring islands.
+For twenty years the lava and the sand, devoid of nitrogen, held about ten species. Then came the gulls. A colony began to nest there in 1985, and its guano brings to the ground about forty times the nitrogen that would reach it from the air; inside the colony plants cover 90% of the soil, outside it 7%. A single species has changed the island for almost all the others, as Paine’s starfish had done on the rock. The story has a sequel, which the theory allowed one to expect. The waves have halved Surtsey, the nests favour a few luxuriant grasses, and the researchers foresee that what will remain is a grassland poor in species, as on the neighbouring islands.
 
 ## The priority effect {#ordine}
 
-There remained the third question of Krakatoa. In 1974 John Sutherland described an experiment carried out on a dock in North Carolina. He had hung some ceramic tiles in the water, and had left them to the animals that encrust piles and hulls.
+There remained the third question of Krakatoa. One answer hung from a dock in North Carolina: some ceramic tiles that John Sutherland had left in the water to the animals that encrust piles and hulls, and on which he reported in 1974.
 
 ```figura nome=mattonelle
 Two tiles hung from the same dock in different seasons. Each cell is a place, and the circles at the top are the larvae of the other species, which find nowhere to settle.
 ```
 
-Those immersed in spring were covered by an ascidian, an animal shaped like a sac. Those immersed at the end of summer were covered by a bryozoan, which forms crusts. The larvae of both went on arriving on all of them, and neither of the two communities gave way to the other. The effect by which who arrives first determines the fate of who arrives later is called the *priority effect*. In 2015 Tadashi Fukami distinguished two ways in which it acts. The first arrival can consume what the second needs, or modify the place to its own advantage.
+Those immersed in spring were covered by an ascidian, an animal shaped like a sac; those immersed at the end of summer by a bryozoan, which forms crusts. The larvae of both went on arriving on all of them, and neither community gave way to the other. Whoever had come first held the place. When the arrival of one species determines the fate of those that arrive later one speaks of a *priority effect*, and in 2015 Tadashi Fukami distinguished two ways in which it works: the first arrival can consume what the second needs, or alter the place to its own advantage.
 
-Chapter 12 already contained an example of it, the fourth outcome of competition, in which each species harms the other more than it harms itself and the one that is more numerous at the beginning prevails. With many species the possible outcomes multiply. In 1991 James Drake poured into equal vessels the same species of algae and of minute animals, changing only the order, and obtained different communities.
+Chapter 12 already contained an example. It was the fourth outcome of competition, in which each species harms the other more than it harms itself and the one that is more numerous at the beginning prevails. With many species the possible outcomes multiply. In 1991 James Drake poured the same species of algae and of minute animals into identical vessels, changing only the order, and obtained different communities.
 
 ```banco nome=precedenza titolo="Twenty-four equal islands" vista=roll
 // The same species reach twenty-four equal islands, each island in a different order.
@@ -214,15 +214,15 @@ show "final communities" outcomes(O);
 show "species per island" company(O);
 ```
 
-When the competition is weak the twenty-four islands become equal. With an average harm of two tenths all eight species are found there, whatever the order was. When the average harm between two species is equal to that which each does to itself four different communities are formed on average, with two or three species per island. None of them accepts new arrivals any longer, and none is better than the others. From the final composition of an island alone one could not establish whether it was the only one possible.
+When competition is weak the twenty-four islands become alike. With an average harm of two tenths all eight species are found there, in whatever order they came. When the average harm between two species equals the harm that each does to itself, four different communities form on average, with two or three species per island; none of them accepts new arrivals any longer, and none is better than the others. To anyone who saw only one of them, nothing would say that the others had been possible.
 
-Clements and Gleason were both right in part, in a measure that the strength of the competition establishes. With weak links the outcome is written in the conditions of the place, with strong links it depends on the history.
+Clements and Gleason were both right, in part, and the share of each is assigned by the strength of the competition. With weak links the outcome is written in the conditions of the place. With strong links it depends on the story.
 
 ## Savanna and forest {#assetti}
 
-Two communities that exclude one another can also follow one another in the same place, and the passage from the one to the other may not be reversible. In the tropical regions where from one to two and a half metres of rain fall in a year there are savannas and forests, sometimes side by side. The intermediate covers are rare. In 2011 Carla Staver, Sally Archibald and Simon Levin showed on satellite images that in that interval neither the rain nor the soil distinguishes the two landscapes, and that they are distinguished by fire.
+In the tropical regions where between one and two and a half metres of rain fall in a year, savanna and forest are sometimes found side by side, and between the two a gradual passage is almost always missing: intermediate covers are rare. Two communities that exclude one another can also succeed one another in the same place, and the passage from one to the other may not be reversible. In 2011 Carla Staver, Sally Archibald and Simon Levin searched satellite images for what separates the two landscapes. Within that interval the rain and the soil of the one cannot be told from those of the other. The difference lies in fire.
 
-The grass of the savanna dries and burns, and the flames kill the young trees before they cast a shade. Where the trees cover more than four tenths of the ground the grass becomes discontinuous, and the fire cannot cross it. Each of the two landscapes maintains the condition on which it depends.
+The grass of the savanna dries out and burns, and the flames kill the young trees before they cast a shade. Where trees cover more than four tenths of the ground the grass becomes discontinuous, and the fire cannot cross it. Each of the two landscapes maintains the condition on which it depends.
 
 ```figura nome=savana
 The cover of the trees while the rain increases and while it diminishes, according to the rules of the next bench.
@@ -249,9 +249,9 @@ run 300;
 show "trees" A;
 ```
 
-With one and a half metres of rain a ground covered by trees for 20% remains a savanna, and stops at 16%. One covered for half becomes a forest, and reaches 79%. The values of the equations were chosen so that the interval would coincide with the observed one, and the confirmation of the mechanism can come only from the observations. It is the same hysteresis as in chapter 8. If the rain diminishes the forest resists down to one metre a year. Once the forest has disappeared, almost three would be needed to have it back.
+With a metre and a half of rain, ground of which trees cover 20% remains a savanna, and settles at 16%. Ground half covered becomes a forest, and reaches 79%. It is the same hysteresis as in chapter 8. If the rain diminishes the forest resists down to one metre a year; once it has disappeared, almost three would be needed to have it back. The values of the equations were chosen so that the interval would coincide with the one observed, and confirmation of the mechanism can come only from observation.
 
-In 1983 Connell and Wayne Sousa asked for more severe evidence from those who spoke of alternative states. The two communities must be in the same environment, and each must last longer than the life of its members. A wood of hundred-year-old trees that after eighty years has not yet been replaced shows only that the trees are long-lived. Many famous cases do not pass the examination, and between a state from which there is no return and a very slow return the distinction often requires more time than a researcher has available.
+In 1983 Connell and Wayne Sousa asked for stricter evidence from those who spoke of alternative states. The two communities must be in the same environment, and each must last longer than the life of its members. A wood of hundred-year-old trees that after eighty years has not yet been replaced shows only that trees are long-lived. Many famous cases do not pass the examination. To tell a state without return from a very slow return often takes more time than a researcher has.
 
 ```laboratorio nome=insula
 An island of bare rock, populated by what arrives from the coast. On it one repeats the observations of Krakatoa and Surtsey, the experiment of Simberloff and Wilson and the passage between savanna and forest.
@@ -259,7 +259,7 @@ An island of bare rock, populated by what arrives from the coast. On it one repe
 
 ## The variety and the constancy of the whole {#varieta}
 
-Chapter 12 left open the disagreement between Elton, for whom variety makes a community stable, and May, who had obtained the opposite result. A part of the solution came from a meadow in Minnesota. David Tilman and John Downing had been following there for years more than two hundred plots when the drought of 1987 and 1988, the most severe in half a century, put them to the test. In the plots with more species the harvest fell less, and the recovery was more complete.
+In 1987 and 1988 Minnesota was struck by its most severe drought in half a century. In one of its meadows David Tilman and John Downing had been following more than two hundred plots for years, and where the species were more numerous the harvest fell less and the recovery was more complete. Chapter 12 had left open the disagreement between Elton, for whom variety makes a community stable, and May, who had obtained the opposite result. Part of the solution lay in that meadow.
 
 In 1996 Tilman separated two quantities that the discussion had confused. In the richer plots the total harvest varied less, while the number of each species varied as much or more.
 
@@ -277,15 +277,15 @@ $$\sigma \sqrt{\frac{1}{n} + \left(1 - \frac{1}{n}\right) \rho}$$
 and for great $n$ the deviation does not fall below $\sigma \sqrt{\rho}$. Variety protects from the disturbances that strike the species in different ways, and not from those that strike them all.
 ```
 
-The effect is in part arithmetic, and Michael Huston pointed out in 1997 that in that meadow the plots poor in species were those that had received more fertiliser, so that two causes were mixed. A second experiment, in which the number of the species had been assigned at random to 168 sown plots, confirmed the result. The whole can therefore be more constant than its own parts. The theorem of May concerns the single populations, the experiment of Tilman their sum, and the two results are compatible. The island of MacArthur and Wilson and the meadow of Tilman show the same fact at two levels. What is conserved is a sum, and its addends change.
+The effect is in part arithmetic. In 1997 Michael Huston raised an objection: in that meadow the plots poor in species were those that had received more fertiliser, and two causes were mixed. A second experiment, in which the number of species had been assigned at random to 168 sown plots, confirmed the result. The whole can therefore be more constant than its own parts. May’s theorem concerns the single populations, Tilman’s experiment their sum, and the two results are compatible. In the meadow, as on the island of MacArthur and Wilson, what is conserved is a sum, and its addends change.
 
 ## Start-ups and contests among programs {#paragone}
 
-A computer too goes through a succession, and repeats it every time it is switched on. In its permanent memory there is a program of a few instructions, sufficient to look on the disk for a larger program. This one loads another, which prepares the memory and the devices for the operating system. When the start-up is over, the system frees the space occupied by its predecessors. It is a perfect facilitation. Every stage exists for the next, and the order was established by a designer.
+Every computer repeats a succession when it is switched on. In its permanent memory there is a program of a few instructions, sufficient to look on the disk for a larger one; this loads another, which prepares the memory and the devices for the operating system; and the system, once the start-up is over, frees the space that its predecessors occupied. It is a perfect facilitation. Every stage exists for the next, and the order was established by a designer.
 
-Among hostile programs inhibition is found. In August 2016 Mirai infected in twenty hours almost 65,000 devices connected to the network, among them many cameras and many video recorders, by trying a short list of factory passwords. First of all, after its entry, it eliminated the programs of the same kind that it found already settled, and closed the services through which it had passed. The place remained occupied. Since it resided only in temporary memory it was enough to restart the device to delete it, and the empty device belonged to the first program that reached it. In the following months dozens of variants contended for the same devices by the same means.
+Among hostile programs one finds inhibition. In August 2016 Mirai infected almost 65,000 devices connected to the network in twenty hours, among them many cameras and many video recorders, by trying a short list of factory passwords. As soon as it had entered it eliminated the programs of the same kind that it found already settled, then closed the services through which it had passed. The place remained occupied. Mirai resided only in temporary memory, and restarting the device was enough to delete it; but the empty device belonged to the first program that reached it, and in the following months dozens of variants contended for the same machines by the same means.
 
-A priority effect is found in defences too. In 1960 the physician Thomas Francis observed that among the antibodies against influenza those directed at the first virus met in childhood prevail for the whole of life, even when the present infection is due to another. The memory cells, on which the detectors kept as memory in chapter 7 are modelled, respond before the new ones and occupy their place. Francis called the phenomenon *original antigenic sin*. Two people exposed to the same viruses in a different order possess different defences.
+Defences, too, keep the memory of whoever arrived first. In 1960 the physician Thomas Francis observed that among the antibodies against influenza those directed at the first virus met in childhood prevail for the whole of life, even when the present infection is due to another. The memory cells, on which the detectors kept as memory in chapter 7 are modelled, respond before the new ones and occupy their place. To name the phenomenon Francis turned to theology. He called it *original antigenic sin*. Two people exposed to the same viruses in a different order possess different defences.
 
 | Aspect | A clean tooth | A computer being switched on | A lava flow |
 | --- | --- | --- | --- |
@@ -296,7 +296,7 @@ A priority effect is found in defences too. In 1960 the physician Thomas Francis
 | Absence of a stage | Another species takes its place | The start-up stops | Another species takes its place |
 | Origin of the order | The relations among the species | The design | The relations among the species |
 
-The first column concerns an observation within everyone’s reach. In the four hours that follow the cleaning of a tooth the streptococci are from 60 to 90% of the bacteria that settle on it. Others adhere to them, then there arrives a species with an elongated shape to which the last ones attach themselves, and the succession begins again at every brushing. The last two rows contain the main difference. In a start-up the sequence is written, and if a link is missing everything stops. In a community the sequence results from what each species does for itself, and if one is missing the order is recomposed, sometimes in another form.
+The succession in the first column takes place every day in everyone’s mouth. In the four hours that follow the cleaning of a tooth, streptococci are from 60 to 90% of the bacteria that settle on it; others adhere to them, then comes a species with an elongated shape to which the last ones attach themselves, and at every brushing it all begins again. The last two rows contain the main difference. In a start-up the sequence is written, and if a link is missing everything stops. In a community it results from what each species does for itself, and if one is missing the order is recomposed, sometimes in another form.
 
 ## From the island to the Earth {#terra}
 
@@ -304,27 +304,27 @@ The first column concerns an observation within everyone’s reach. In the four 
 The thirteenth loop of the island, the wood on the lava, and what corresponds to it on the Earth.
 ```
 
-For the greater part of its own history the Earth had continents similar to the first flow, with rock, sand and a film of microbes. The plants settled there between five hundred and four hundred million years ago, and left a trace that geologists know how to read. In the sediments of the rivers mud, rare before, becomes common in that period, and its share increases on average by twenty-five times. The plants alter the rock into clay, and hold it on the banks. The soil on which a wood grows is a product of the woods that preceded it.
+For the greater part of its history the Earth had continents similar to the first flow, with rock, sand and a film of microbes. Plants settled on them between five hundred and four hundred million years ago. The trace that remains, and that geologists know how to read, is mud: rare until then in the sediments of rivers, it becomes common in that period, and its share increases on average twenty-five times, because plants alter the rock into clay and hold it on the banks. The soil on which a wood grows is a product of the woods that preceded it.
 
-Chapter 16 will show what consequences this altered rock has for the climate. Succession adds an observation on its duration. In fresh lava there is phosphorus and nitrogen is missing, which the microbes gather from the air little by little. In very old soils the opposite happens.
+Chapter 16 will show what consequences this altered rock has for the climate. Succession adds an observation on how long it lasts. In fresh lava there is phosphorus and no nitrogen, which microbes gather from the air little by little. In very old soils the opposite happens.
 
 ```figura nome=suoli
 The nitrogen, the phosphorus and the wood of a soil that nothing renews, according to a simple model drawn from the scheme of Walker and Syers.
 ```
 
-In 2004 David Wardle, Lawrence Walker and Richard Bardgett compared six series of soils in Australia, Sweden, Alaska, Hawaii and New Zealand, from the youngest to those of hundreds of thousands of years and more. In all of them the wood reached a maximum and then declined, while the phosphorus became scarce. A community that no disturbance reaches ends by growing poorer. It is renewed by the events that destroy it, an eruption, a landslide, a glacier, because they bring intact rock back to the surface. The emerged lands depend in the last analysis on the internal heat of the planet, which raises the mountains and feeds the volcanoes.
+In 2004 David Wardle, Lawrence Walker and Richard Bardgett compared six series of soils in Australia, Sweden, Alaska, Hawaii and New Zealand, from the youngest to those of hundreds of thousands of years and more. In all of them the wood reached a maximum and then declined, while phosphorus became scarce. A community that no disturbance reaches ends by growing poorer. It is renewed by the events that destroy it, an eruption, a landslide, a glacier, because they bring intact rock back to the surface; and so the emerged lands depend in the last analysis on the internal heat of the planet, which raises the mountains and feeds the volcanoes.
 
-For the question of Gaia the chapter leaves two instruments and a limit. The first instrument is the distinction between what is conserved in the whole and what changes in the parts. A biosphere in which the species have been replacing one another for billions of years can keep a sum constant. The second is the distinction between an arrival common to all the beginnings and an arrival that depends on the history. If the Earth belonged to the first kind its present state would be the expected one, if it belonged to the second it would be one among the many possible. The limit is that to decide more than one history is needed. Silene had three lava flows, Sutherland dozens of tiles, and of the Earth there exists a single specimen.
+To the question of Gaia these places leave two distinctions. The first separates what is conserved in the whole from what changes in the parts: a biosphere in which species have been replacing one another for billions of years can keep a sum constant, like Tilman’s meadow. The second separates an arrival common to all beginnings from an arrival that depends on the story. If the Earth belonged to the first kind its present state would be the expected one, if it belonged to the second it would be one among many possible. To decide, more than one story is needed. Silene had three lava flows, Sutherland dozens of tiles. Of the Earth there exists a single specimen.
 
 ## The closing of the greenhouses {#decisione}
 
-That evening Silene wrote the list again in three columns. Alnus had recognised the three lava flows in the greenhouses. In Bryum, where there were the basins of water and the stove, he had a cart of stones brought from the youngest slope, with the mosses and the lichens that grew on them. In Bellis the soil was that of a meadow, and the daisies remained there, white and dark, which sowed themselves. Hedera had the deepest soil.
+That evening Silene wrote the list again in three columns, because in the greenhouses Alnus had recognised the three lava flows. In Bryum, where there were the basins of water and the stove, the mechanic had a cart of stones brought from the youngest slope, with the mosses and the lichens that grew on them. In Bellis the soil was that of a meadow, and there the daisies remained, white and dark, which sowed themselves. Hedera had the deepest soil.
 
-For Hedera Silene would have wanted sixteen species, and Cyperus showed her why. A harvest entrusted to a single species would follow all its years, the bad ones included. Laurus, the cook, asked what could be harvested within forty days, and the answer was one variety only, the one with leaves of a dark green that already covered the thirty benches. The others would have required a season. Ilex decided for the variety that was ready, and had it written in the register that the doctor was against it.
+For Hedera Silene would have wanted sixteen species, and Cyperus showed the reason: a harvest entrusted to a single species would have followed all its years, the bad ones included. Laurus, the cook, asked what could be harvested within forty days. The answer was one variety only, the one with leaves of a dark green that already covered the thirty benches; the others would have required a season. Ilex decided for the variety that was ready, and had it written in the register that the doctor was against it.
 
-Cyperus added an observation that concerned all three. The rules of the island in front of the coast provided for arrivals and disappearances, and in a sealed greenhouse the arrivals would be zero. The number of the species could only diminish. Alnus answered that for forty days nobody would notice. On the tenth day after the first ash the wind was still favourable, and the doors were closed one after the other with oakum and pitch.
+Cyperus added an observation that concerned all three. The rules of the island in front of the coast provided for arrivals and disappearances, and in a sealed greenhouse the arrivals would be zero: the number of species could only diminish. Alnus answered that for forty days nobody would notice. On the tenth day after the first ash the wind was still favourable, and the doors were closed one after the other with oakum and pitch.
 
-Ilex asked Cyperus whether it had ever been done before. The clerk answered that he believed so, and that the archive of the greenhouses occupied a whole shelf.
+Ilex then asked whether it had ever been done before. Cyperus believed so. The archive of the greenhouses occupied a whole shelf.
 
 ## Exercises {#esercizi}
 

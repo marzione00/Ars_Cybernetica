@@ -1,30 +1,30 @@
 ---
 sottotitolo: Cronache di Themis · Il bosco sulla lava
-apertura: Sopra i pascoli scendevano tre colate di lava, una accanto all’altra. Sulla più recente si vedevano dei licheni, sulla seconda delle felci, sulla più antica un bosco. Il provveditore Ilex domandò chi avesse piantato gli alberi, e lo scrivano Cyperus rispose che nei registri dell’isola non risultava nessuno.
+apertura: Tre colate di lava scendevano fino al margine dei pascoli, una accanto all’altra: sulla più recente dei licheni, sulla seconda delle felci, sulla più antica un bosco. Il provveditore Ilex domandò chi avesse piantato gli alberi. Lo scrivano Cyperus aveva con sé i registri dell’isola, e rispose che non risultava nessuno.
 copertina: lava
 ---
 
 ## La recolonizzazione di Krakatoa {#krakatoa}
 
-Il 27 agosto 1883 due terzi di Krakatoa, un’isola vulcanica nello stretto fra Giava e Sumatra, sprofondarono in mare. Ciò che ne rimaneva fu coperto da decine di metri di cenere rovente. Il geologo Rogier Verbeek, che vi sbarcò in ottobre, non trovò alcun essere vivente. Nel maggio dell’anno seguente il viaggiatore Edmond Cotteau cercò a lungo, e scoprì un solo animale, un ragno piccolissimo intento a tessere la tela.
+Il primo animale a tornare, per quanto se ne sappia, fu un ragno. Lo scoprì nel maggio del 1884 il viaggiatore Edmond Cotteau, dopo avere cercato a lungo su ciò che rimaneva di Krakatoa: piccolissimo, intento a tessere la tela. Il 27 agosto 1883 due terzi di quell’isola vulcanica nello stretto fra Giava e Sumatra erano sprofondati in mare, e il resto era stato coperto da decine di metri di cenere rovente. In ottobre vi era sbarcato il geologo Rogier Verbeek, e non aveva trovato alcun essere vivente. Ora la tela era tesa. Nulla di ciò che Cotteau aveva visto poteva cadervi.
 
-Nel giugno del 1886 vi giunse Melchior Treub, direttore dell’orto botanico di Buitenzorg. Una pellicola scivolosa di microbi verdi e azzurri copriva la cenere. Sopra di essa crescevano undici specie di felci, e sulle spiagge alcune piante con fiori, nate da semi che il mare aveva portato. Treub ne ricavò un ordine. I microbi avevano reso abitabile la cenere per le felci, e le felci l’avrebbero resa abitabile per le altre piante.
+Nel giugno del 1886 vi giunse Melchior Treub, direttore dell’orto botanico di Buitenzorg. Una pellicola scivolosa di microbi verdi e azzurri copriva la cenere; sopra la pellicola crescevano undici specie di felci, e sulle spiagge alcune piante con fiori, nate da semi che il mare aveva portato. Treub vide in quegli strati un ordine, e lo lesse dal basso. I microbi avevano reso abitabile la cenere per le felci, e le felci l’avrebbero resa abitabile per le altre piante.
 
 ```figura nome=krakatoa
 Ciò che rimase di Krakatoa, in quattro visite. La linea rossa segue la costa della parte crollata.
 ```
 
-Undici anni dopo quella visita l’interno era una prateria di erbe alte, e verso il 1930 un bosco. Si discusse a lungo se l’eruzione avesse davvero estinto ogni forma di vita. Il botanico Cornelis Backer sostenne nel 1929 che nessuno aveva cercato a sufficienza, e che qualche seme o qualche radice poteva essere sopravvissuto sotto la cenere. L’obiezione è fondata, e lascia intatte le tre domande che l’isola poneva. Riguardano l’ordine nel quale le specie compaiono, il numero al quale si fermano, e la possibilità che da un inizio diverso nasca una comunità diversa.
+Undici anni dopo quella visita l’interno era una prateria di erbe alte, e verso il 1930 un bosco. Rimaneva un sospetto, del quale si discusse a lungo: che l’eruzione non avesse estinto ogni forma di vita. Il botanico Cornelis Backer sostenne nel 1929 che nessuno aveva cercato a sufficienza, e che sotto la cenere poteva essere sopravvissuto qualche seme o qualche radice. L’obiezione è fondata. Le domande che l’isola poneva le sopravvivono, e sono tre: in quale ordine le specie compaiano, a quale numero si fermino, se da un inizio diverso possa nascere una comunità diversa.
 
 ## Le colate del Tifone {#colata}
 
-Il mattino dopo la lettura dell’elenco la dottoressa Silene salì alle colate con Ilex, Cyperus e il meccanico Alnus. Secondo i registri la lava era scesa dal Tifone trenta, novanta e duecento anni prima, sempre dallo stesso fianco. Alnus portava una vanga. Sulla prima colata la vanga raschiò la roccia, sotto una crosta di licheni e una polvere spessa quattro millimetri. Sulla seconda affondò di tre centimetri, fra felci che arrivavano al ginocchio. Nel bosco affondò di dodici.
+Il meccanico Alnus portava una vanga. Era il mattino dopo la lettura dell’elenco, e con lui salivano alle colate la dottoressa Silene, Ilex e Cyperus. Secondo i registri la lava era scesa dal Tifone trenta, novanta e duecento anni prima, sempre dallo stesso fianco. Sulla prima colata la vanga raschiò la roccia, sotto una crosta di licheni e una polvere spessa quattro millimetri. Sulla seconda affondò di tre centimetri, fra felci che arrivavano al ginocchio. Nel bosco affondò di dodici.
 
 ```figura nome=colate
 La copertura di una colata di Themis secondo la sua età, calcolata con le regole del banco seguente. Le linee tratteggiate indicano le tre colate visitate.
 ```
 
-Nessuno di loro avrebbe potuto osservare per duecento anni la stessa roccia. Le tre colate offrivano in cambio tre momenti della stessa storia, purché quella di trent’anni fosse destinata a diventare come quella di novanta. Il metodo risale al 1899, quando Henry Cowles lesse in questo modo le dune del lago Michigan, più antiche quanto più si trovano lontane dalla riva. Una serie di luoghi di età diversa si chiama *cronosequenza*, e la successione delle specie in un luogo nato senza vita si chiama *successione primaria*. Le regole che Cyperus scrisse quella sera contengono l’ipotesi di Treub. Ogni pianta forma terreno, e ciascuna specie ne richiede una quantità diversa.
+Nessuno di loro avrebbe potuto osservare per duecento anni la stessa roccia. Le tre colate offrivano in cambio tre momenti di una sola storia, purché quella di trent’anni fosse destinata a diventare come quella di novanta. Così Henry Cowles, nel 1899, aveva letto le dune del lago Michigan, tanto più antiche quanto più lontane dalla riva: camminava verso l’interno, e risaliva i secoli. Una serie di luoghi di età diversa si chiama *cronosequenza*, e la successione delle specie in un luogo nato senza vita si chiama *successione primaria*. Le regole che Cyperus scrisse quella sera contengono l’ipotesi di Treub: ogni pianta forma terreno, e ciascuna specie ne richiede una quantità diversa.
 
 ```banco nome=colata titolo="Una colata nei secoli" vista=time
 // Licheni, felci e alberi su una colata di lava, e il terreno che vi si forma.
@@ -57,33 +57,33 @@ show "alberi" A;
 show "terreno" S;
 ```
 
-I licheni prevalgono per ottant’anni e le felci per altri sessanta. Gli alberi coprono metà della colata dopo 145 anni, e il 93% dopo duecento. Se il terreno si formasse con metà della rapidità ne coprirebbero il 66%. Se non si formasse affatto resterebbero i licheni. Portando all’inizio cinquanta volte più alberi si anticipa il bosco di mezzo secolo, e i licheni arrivano comunque per primi. L’ordine non dipende dal calendario degli arrivi, perché ciascuna specie crea la condizione della quale ha bisogno la successiva.
+Per ottant’anni prevalgono i licheni, per altri sessanta le felci. Gli alberi coprono metà della colata dopo 145 anni, e il 93% dopo duecento; se il terreno si formasse con metà della rapidità ne coprirebbero il 66%, e se non si formasse affatto i licheni resterebbero i soli abitanti della roccia. Si può forzare l’inizio, portandovi cinquanta volte più alberi. Il bosco viene anticipato di mezzo secolo, e i licheni arrivano comunque per primi, perché ciascuna specie crea la condizione della quale ha bisogno la successiva. Sull’ordine il calendario degli arrivi non ha potere.
 
-La lettura di un pendio come se fosse una storia può ingannare. A Glacier Bay, in Alaska, i ghiacciai si ritirano dalla fine del Settecento, e hanno scoperto terreni la cui età è conosciuta quasi anno per anno. Vi si vedono muschi, arbusti, poi ontani e infine abeti, e il luogo divenne l’esempio di ogni manuale. Nel 1995 Christopher Fastie contò gli anelli degli alberi più vecchi. Sui terreni scoperti per primi gli abeti erano arrivati quasi subito, senza il lungo periodo di ontani che si osserva su quelli recenti. I diversi tratti della valle non erano momenti di una storia comune, e una parte della differenza dipendeva dalla distanza dai boschi che fornivano i semi.
+Un pendio letto come una storia può ingannare. A Glacier Bay, in Alaska, i ghiacciai si ritirano dalla fine del Settecento, e hanno scoperto terreni la cui età è conosciuta quasi anno per anno; vi si incontrano muschi, arbusti, poi ontani e infine abeti, e il luogo divenne l’esempio di ogni manuale. Nel 1995 Christopher Fastie contò gli anelli degli alberi più vecchi. Sui terreni scoperti per primi gli abeti erano arrivati quasi subito, senza attendere il lungo dominio degli ontani che si osserva su quelli recenti. Ogni tratto della valle aveva avuto una storia propria, che dipendeva in parte dalla distanza dai boschi che fornivano i semi.
 
 ## Facilitazione, tolleranza, inibizione {#meccanismi}
 
-La successione aveva già il suo teorico. Frederic Clements vi vedeva la crescita di un organismo, che passa dall’infanzia alla maturità attraverso età prestabilite. La disputa che ne nacque con Henry Gleason riguarda la natura dell’insieme, e il capitolo 14 la racconterà a proposito della Terra. In queste pagine interessa il meccanismo, che per mezzo secolo fu quasi sempre supposto uguale a quello di Treub. Ogni specie prepara il luogo per la seguente, e preparandolo si condanna a esserne sostituita.
+Frederic Clements vedeva nella successione la crescita di un organismo, che passa dall’infanzia alla maturità attraverso età prestabilite. Con Henry Gleason ne nacque una disputa sulla natura dell’insieme, e il capitolo 14 la racconterà a proposito della Terra. Il meccanismo, per mezzo secolo, fu quasi sempre supposto uguale a quello di Treub: ogni specie prepara il luogo per la seguente, e preparandolo si condanna a esserne sostituita.
 
-Nel 1977 Joseph Connell e Ralph Slatyer riesaminarono le prove, e le trovarono scarse. L’ordine osservato è compatibile con tre rapporti diversi fra chi precede e chi segue.
+Nel 1977 Joseph Connell e Ralph Slatyer tornarono a esaminare le prove, e le trovarono scarse. L’ordine osservato può nascere da tre rapporti diversi fra chi precede e chi segue.
 
 ```figura nome=meccanismi
 I tre rapporti possibili fra una specie già presente e una che arriva dopo. Le curve sono calcolate con un modello semplice.
 ```
 
-Nella *facilitazione* chi precede migliora le condizioni di chi segue. Nella *tolleranza* non le modifica, e le specie si susseguono soltanto perché alcune crescono presto e vivono poco, altre crescono lentamente e vivono a lungo. Nell’*inibizione* chi è arrivato per primo impedisce l’ingresso agli altri, e la successione avanza quando muore. I tre casi non si distinguono guardando l’ordine delle specie. Occorre togliere la prima e osservare che cosa accade alla seconda.
+Nella *facilitazione* chi precede migliora le condizioni di chi segue. Nella *tolleranza* le lascia come sono, e le specie si susseguono soltanto perché alcune crescono presto e vivono poco, altre crescono lentamente e vivono a lungo. Nell’*inibizione* chi è arrivato per primo impedisce l’ingresso agli altri, e la successione avanza quando muore. A guardare l’ordine delle specie i tre casi sono identici. Per distinguerli occorre togliere la prima e osservare che cosa accade alla seconda.
 
-A Glacier Bay l’esperimento fu compiuto da Terry Chapin e dai suoi collaboratori. Le radici dell’ontano ospitano microbi che prendono l’azoto dall’aria, e i giovani abeti trapiantati sotto gli ontani crebbero più rapidamente che sul terreno scoperto. I semi di abete sparsi nello stesso luogo germinarono con maggiore difficoltà che dove non cresceva nulla, e nel bosco adulto la concorrenza delle radici frenava i giovani. Facilitazione e inibizione agivano insieme, su età diverse della stessa pianta. Nel 1994 gli autori conclusero che nessun meccanismo bastava da solo, e che l’ordine dipendeva in larga misura dalla durata della vita, dalla statura e dai tempi di arrivo di ciascuna specie.
+A Glacier Bay l’esperimento fu compiuto da Terry Chapin e dai suoi collaboratori. Le radici dell’ontano ospitano microbi che prendono l’azoto dall’aria, e i giovani abeti trapiantati sotto gli ontani crebbero più rapidamente che sul terreno scoperto; ma i semi di abete sparsi nello stesso luogo germinarono con maggiore difficoltà che dove non cresceva nulla, e nel bosco adulto la concorrenza delle radici frenava i giovani. Facilitazione e inibizione agivano insieme, su età diverse della stessa pianta. Nel 1994 gli autori conclusero che nessun meccanismo bastava da solo. L’ordine dipendeva in larga misura dalla durata della vita, dalla statura e dai tempi di arrivo di ciascuna specie.
 
 ## La convergenza e lo scopo apparente {#horn}
 
-Nello stesso periodo Henry Horn, dell’Università di Princeton, eseguì in un bosco di duecento ettari un censimento insolito. Sotto ciascun albero adulto contò i giovani, specie per specie. Sotto le betulle grigie quarantasette giovani su cento erano sassofrassi, e nessuno era una betulla. Sotto i faggi ottanta erano faggi. Se ogni albero, morendo, viene sostituito da uno a caso fra quelli che gli crescono sotto, la tabella dei conteggi permette di calcolare il bosco della generazione seguente, e da quello il successivo.
+Sotto le betulle grigie di un bosco di Princeton quarantasette giovani su cento erano sassofrassi, e nessuno era una betulla. Sotto i faggi ottanta erano faggi. Sono i risultati di un censimento insolito, compiuto in quegli anni su duecento ettari da Henry Horn, dell’università della stessa città, che sotto ciascun albero adulto contò i giovani, specie per specie. In una tabella di questo genere è già contenuto un futuro: se ogni albero, morendo, viene sostituito da uno a caso fra quelli che gli crescono sotto, i conteggi permettono di calcolare il bosco della generazione seguente, e da quello il successivo.
 
 ```figura nome=horn
 Il bosco di Princeton secondo la tabella di Horn, generazione dopo generazione, da due inizi opposti. Per semplicità tutte le specie vivono altrettanto a lungo.
 ```
 
-Dopo otto generazioni un bosco nato da sole betulle e uno nato da soli faggi differiscono per quattro alberi su cento. Horn confrontò la composizione finale con quella dell’angolo più antico del bosco, dove i faggi avevano due secoli e mezzo, e trovò un buon accordo. Ne trasse un’osservazione che merita di essere riferita con le sue parole. La convergenza, scrisse, è «una proprietà statistica più che biologica». Appartiene a ogni tabella nella quale da qualunque specie si possa giungere a qualunque altra in uno stesso numero di passaggi.
+Un bosco nato da sole betulle e uno nato da soli faggi differiscono, dopo otto generazioni, per quattro alberi su cento. Horn confrontò la composizione finale con quella dell’angolo più antico del bosco, dove i faggi avevano due secoli e mezzo, e trovò un buon accordo. Ne trasse un’osservazione che conviene riferire con le sue parole. La convergenza, scrisse, è «una proprietà statistica più che biologica». Appartiene a ogni tabella nella quale da qualunque specie si possa giungere a qualunque altra in uno stesso numero di passaggi.
 
 ```banco nome=sostituzione titolo="Tre generazioni di piante e il vento" vista=time
 // La colata più antica, divisa fra felci, arbusti e alberi.
@@ -114,7 +114,7 @@ show "arbusti" B;
 show "alberi" A;
 ```
 
-Se il vento libera ogni anno cinque millesimi della superficie, la colata giunge a ospitare l’11% di felci, il 18% di arbusti e il 71% di alberi. Il cursore dell’inizio sposta il percorso e lascia immutato l’arrivo. Senza vento rimangono soltanto alberi. Con danni quattro volte più frequenti i tre gruppi si dividono la superficie in parti uguali. Le specie dei primi anni sopravvivono in una comunità matura grazie a ciò che la danneggia, come le alghe del capitolo 12 sopravvivevano grazie alla stella marina.
+Se il vento libera ogni anno cinque millesimi della superficie, la colata giunge a ospitare l’11% di felci, il 18% di arbusti e il 71% di alberi. Il cursore dell’inizio sposta il percorso e lascia immutato l’arrivo. Senza vento rimangono soltanto alberi. Con danni quattro volte più frequenti i tre gruppi si dividono la superficie in parti uguali. In una comunità matura le specie dei primi anni sopravvivono grazie a ciò che la danneggia, come le alghe del capitolo 12 sopravvivevano grazie alla stella marina.
 
 ```calcolo titolo="Un arrivo che non dipende dalla partenza"
 Siano $F$, $B$ e $A$ le tre quote, con somma uno. Poiché $B + A = 1 - F$, le prime due equazioni diventano
@@ -128,11 +128,11 @@ $$F^* = \frac{d}{a + d}, \qquad B^* = \frac{a \, F^*}{b + d}, \qquad A^* = 1 - F
 La differenza fra due storie qualunque segue le stesse equazioni senza il termine costante, e si estingue con i ritmi $a + d$ e $b + d$. Con $d = 0{,}005$ il più lento è $0{,}025$ all’anno, e la differenza si dimezza ogni $\log 2 / 0{,}025 \approx 28$ anni.
 ```
 
-Un osservatore che vedesse boschi nati da inizi diversi giungere tutti alla stessa composizione ne ricaverebbe facilmente l’idea di una meta. Ludwig von Bertalanffy chiamò *equifinalità* questa proprietà, e nel 1950 la indicò come il tratto che fa apparire i viventi guidati da uno scopo. La tabella di Horn la possiede senza contenere alcuna misura dello scarto, alcun valore di riferimento e alcun confronto. Il regolatore del capitolo 1 corregge un errore, mentre un bosco di questo genere dimentica il proprio inizio. L’effetto visibile è lo stesso, e per distinguere i due casi bisogna conoscere i legami.
+Chi vedesse boschi nati da inizi diversi giungere tutti alla stessa composizione penserebbe a una meta. Ludwig von Bertalanffy chiamò *equifinalità* questa proprietà, e nel 1950 la indicò come il tratto che fa apparire i viventi guidati da uno scopo. La tabella di Horn la possiede, e in essa si cercherebbe invano una misura dello scarto, un valore di riferimento, un confronto. Il regolatore del capitolo 1 corregge un errore. Un bosco di questo genere dimentica il proprio inizio. L’effetto visibile è lo stesso, e per distinguere i due casi bisogna conoscere i legami.
 
 ## L’equilibrio delle specie su un’isola {#numero}
 
-Silene possedeva ormai un ordine, dai muschi agli alberi, e le mancava una misura. Una serra può ospitare soltanto un certo numero di specie, e per stimarlo la guida migliore era un’altra teoria nata sulle isole. Nel capitolo 1 un lago conserva il proprio livello senza alcun congegno, perché l’acqua ne esce tanto più velocemente quanto più è alta. Nel 1963 Robert MacArthur ed Edward Wilson proposero di considerare allo stesso modo il numero delle specie di un’isola. Le specie nuove arrivano dal mare, e ne arrivano sempre meno quanto più l’isola è popolata. Quelle presenti possono scomparire, e ne scompaiono di più quando sono molte.
+A Silene mancava una misura. Possedeva ormai un ordine, dai muschi agli alberi; ma una serra può ospitare soltanto un certo numero di specie, e per stimarlo la guida migliore era un’altra teoria nata sulle isole. Nel capitolo 1 un lago conserva il proprio livello senza alcun congegno, perché l’acqua ne esce tanto più velocemente quanto più è alta. Nel 1963 Robert MacArthur ed Edward Wilson proposero di guardare allo stesso modo il numero delle specie di un’isola: dal mare ne arrivano di nuove, sempre meno quanto più l’isola è popolata, mentre quelle presenti possono scomparire, e ne scompaiono di più quando sono molte.
 
 ```figura nome=isolotti
 Le specie di un isolotto. Il numero si ferma dove quelle che arrivano pareggiano quelle che scompaiono. I valori sono quelli del modello.
@@ -155,7 +155,7 @@ show "specie sull’isola" richness(N);
 show "specie nuove in mezzo secolo" newcomers(N);
 ```
 
-Ogni riga del disegno è una specie, e i tratti segnano gli anni in cui è presente. La curva sotto di esse sale per una trentina d’anni e poi oscilla intorno a 22, secondo la previsione. Nello stesso periodo le righe continuano ad accendersi e a spegnersi. In trenta ripetizioni la media è di 22 specie, e il 63% di quelle presenti alla fine mancava cinquant’anni prima. Su un’isola più lontana, dove gli arrivi sono un terzo, le specie sono 10. Su una più piccola, dove le scomparse sono doppie, sono 14.
+Ogni riga del disegno è una specie, e i tratti segnano gli anni in cui è presente. La curva sotto di esse sale per una trentina d’anni e poi oscilla intorno a 22, secondo la previsione, mentre le righe continuano ad accendersi e a spegnersi come se nulla fosse stato raggiunto. In trenta ripetizioni la media è di 22 specie, e il 63% di quelle presenti alla fine mancava cinquant’anni prima. Su un’isola più lontana, dove gli arrivi sono un terzo, le specie sono 10. Su una più piccola, dove le scomparse sono doppie, sono 14.
 
 ```calcolo titolo="Il numero e il ricambio"
 Sulla costa vi sono $P$ specie. Ciascuna, se manca, arriva con probabilità $i$ all’anno, e se è presente scompare con probabilità $e$. In media il numero $S$ varia ogni anno di $i (P - S) - e S$, e si ferma a
@@ -165,9 +165,9 @@ $$S^* = P \, \frac{i}{i + e}$$
 Con $P = 60$, $i = 0{,}03$ ed $e = 0{,}05$ si ottiene $22{,}5$. All’equilibrio scompaiono ogni anno $e S^* \approx 1{,}1$ specie, e altrettante arrivano. Uno scarto si riduce ogni anno della frazione $i + e$, e il tempo di ritorno è $1/(i + e) = 12{,}5$ anni. Le specie sono indipendenti, e il loro numero segue una distribuzione binomiale con varianza $P \, i e / (i + e)^2 \approx 14$, che corrisponde a oscillazioni di circa quattro specie.
 ```
 
-Daniel Simberloff e Wilson ne fecero una prova nelle lagune della Florida. Contarono gli insetti e i ragni di alcuni isolotti di mangrovie, li chiusero sotto un telone e li svuotarono con un insetticida. Dopo 250 giorni il numero delle specie era di nuovo vicino a quello di prima, tranne che sull’isolotto più lontano dalla costa. Le specie erano in buona parte altre.
+Nelle lagune della Florida vi sono isolotti di mangrovie abbastanza piccoli da poter essere chiusi sotto un telone. Daniel Simberloff e Wilson vi contarono gli insetti e i ragni, poi li svuotarono con un insetticida e attesero. Dopo 250 giorni il numero delle specie era di nuovo vicino a quello di prima, tranne che sull’isolotto più lontano dalla costa. Le specie erano in buona parte altre.
 
-Krakatoa diede una risposta meno netta. Gli uccelli terrestri erano 13 specie nel 1908, 31 intorno al 1920 e 30 verso il 1933, e MacArthur e Wilson vi riconobbero un equilibrio già raggiunto. Le visite compiute mezzo secolo più tardi trovarono che il numero aveva continuato a crescere, e che le scomparse erano circa dieci volte più rare di quanto la teoria richiedesse. L’isola stava ancora cambiando. Al posto della prateria era cresciuto un bosco, e il livello al quale il numero avrebbe dovuto fermarsi si spostava insieme alla vegetazione.
+Krakatoa diede una risposta meno netta. Gli uccelli terrestri erano 13 specie nel 1908, 31 intorno al 1920 e 30 verso il 1933, e MacArthur e Wilson vi riconobbero un equilibrio già raggiunto. Chi vi tornò mezzo secolo più tardi trovò che il numero aveva continuato a crescere, e che le scomparse erano circa dieci volte più rare di quanto la teoria richiedesse. L’isola stava ancora cambiando. Al posto della prateria era cresciuto un bosco, e insieme alla vegetazione si spostava il livello al quale il numero avrebbe dovuto fermarsi.
 
 ## La relazione fra specie e area {#area}
 
@@ -177,27 +177,27 @@ Un’isola più grande ospita più specie, perché le popolazioni vi sono più n
 Il numero di specie e l’area, con l’esponente per il quale dieci volte la superficie corrisponde al doppio delle specie. I numeri sono di esempio.
 ```
 
-La relazione viene usata nel senso inverso per i boschi ridotti a frammenti dalle strade e dai campi. Conservarne un decimo significa conservare circa metà delle specie. La scomparsa delle altre non è immediata, perché il numero scende verso il nuovo livello con la lentezza del tempo di ritorno, e per decenni un frammento può contenere specie già destinate a mancare.
+La relazione si può percorrere a ritroso, e diventa allora la storia dei boschi che le strade e i campi riducono a frammenti. Conservarne un decimo significa conservare circa metà delle specie. Le altre non scompaiono subito: il numero scende verso il nuovo livello con la lentezza del tempo di ritorno, e per decenni un frammento può ospitare specie già destinate a mancare.
 
-Anche il livello può essere spostato da chi arriva. L’isola di Surtsey emerse dal mare a sud dell’Islanda nel novembre del 1963, e da allora i ricercatori vi registrano ogni pianta.
+Anche chi arriva può spostare il livello. Nel novembre del 1963 emerse dal mare, a sud dell’Islanda, l’isola di Surtsey, e da allora i ricercatori vi registrano ogni pianta.
 
 ```figura nome=surtsey
 Le specie di piante di Surtsey secondo i rapporti dei ricercatori islandesi. Fino al 1984 sono contate quelle insediate stabilmente, poi quelle presenti nell’anno.
 ```
 
-Per vent’anni la lava e la sabbia, prive di azoto, ospitarono una decina di specie. Nel 1985 cominciò a nidificarvi una colonia di gabbiani. Il guano porta sul terreno circa quaranta volte l’azoto che vi arriverebbe dall’aria. Dentro la colonia le piante coprono il 90% del suolo, all’esterno il 7%. Una sola specie ha modificato l’isola per quasi tutte le altre, come aveva fatto la stella di Paine sullo scoglio. La storia ha un seguito, che la teoria permetteva di attendersi. Le onde hanno dimezzato Surtsey, i nidi favoriscono poche erbe rigogliose, e i ricercatori prevedono che vi rimarrà una prateria povera di specie, come sulle isole vicine.
+Per vent’anni la lava e la sabbia, prive di azoto, ospitarono una decina di specie. Poi vennero i gabbiani. Una colonia cominciò a nidificarvi nel 1985, e il guano porta sul terreno circa quaranta volte l’azoto che vi arriverebbe dall’aria; dentro la colonia le piante coprono il 90% del suolo, all’esterno il 7%. Una sola specie ha modificato l’isola per quasi tutte le altre, come aveva fatto la stella di Paine sullo scoglio. La storia ha un seguito, che la teoria permetteva di attendersi. Le onde hanno dimezzato Surtsey, i nidi favoriscono poche erbe rigogliose, e i ricercatori prevedono che vi rimarrà una prateria povera di specie, come sulle isole vicine.
 
 ## L’effetto di precedenza {#ordine}
 
-Restava la terza domanda di Krakatoa. Nel 1974 John Sutherland descrisse un esperimento compiuto su un molo della Carolina del Nord. Aveva appeso nell’acqua delle mattonelle di ceramica, e le aveva lasciate agli animali che incrostano i pali e gli scafi.
+Restava la terza domanda di Krakatoa. Una risposta era appesa a un molo della Carolina del Nord: alcune mattonelle di ceramica, che John Sutherland aveva lasciato nell’acqua agli animali che incrostano i pali e gli scafi, e delle quali riferì nel 1974.
 
 ```figura nome=mattonelle
 Due mattonelle appese allo stesso molo in stagioni diverse. Ogni casella è un posto, e i cerchi in alto sono le larve dell’altra specie, che non trovano dove posarsi.
 ```
 
-Quelle immerse in primavera furono coperte da un’ascidia, un animale a forma di sacco. Quelle immerse a fine estate furono coperte da un briozoo, che forma croste. Le larve di entrambi continuarono ad arrivare su tutte, e nessuna delle due comunità cedette all’altra. L’effetto per il quale chi arriva prima determina la sorte di chi arriva dopo si chiama *effetto di precedenza*. Tadashi Fukami ne ha distinto nel 2015 due vie. Il primo arrivato può consumare ciò di cui il secondo ha bisogno, oppure modificare il luogo a proprio favore.
+Quelle immerse in primavera furono coperte da un’ascidia, un animale a forma di sacco; quelle immerse a fine estate da un briozoo, che forma croste. Le larve di entrambi continuarono ad arrivare su tutte, e nessuna delle due comunità cedette all’altra. Chi era giunto per primo teneva il posto. Quando l’arrivo di una specie determina la sorte di quelle che arrivano dopo si parla di *effetto di precedenza*, e nel 2015 Tadashi Fukami ne ha distinto due vie: il primo arrivato può consumare ciò di cui il secondo ha bisogno, oppure modificare il luogo a proprio favore.
 
-Il capitolo 12 ne conteneva già un esempio, il quarto esito della concorrenza, nel quale ciascuna specie danneggia l’altra più di quanto danneggi sé stessa e prevale la più numerosa all’inizio. Con molte specie gli esiti possibili si moltiplicano. Nel 1991 James Drake versò in recipienti uguali le stesse specie di alghe e di minuscoli animali, cambiando soltanto l’ordine, e ottenne comunità diverse.
+Il capitolo 12 ne conteneva già un esempio. Era il quarto esito della concorrenza, nel quale ciascuna specie danneggia l’altra più di quanto danneggi sé stessa e prevale la più numerosa all’inizio. Con molte specie gli esiti possibili si moltiplicano. Nel 1991 James Drake versò in recipienti uguali le stesse specie di alghe e di minuscoli animali, cambiando soltanto l’ordine, e ottenne comunità diverse.
 
 ```banco nome=precedenza titolo="Ventiquattro isole uguali" vista=roll
 // Le stesse specie raggiungono ventiquattro isole uguali, ciascuna isola in un ordine diverso.
@@ -214,13 +214,13 @@ show "comunità finali" outcomes(O);
 show "specie per isola" company(O);
 ```
 
-Quando la concorrenza è debole le ventiquattro isole diventano uguali. Con un danno medio di due decimi vi si trovano tutte e otto le specie, qualunque sia stato l’ordine. Quando il danno medio fra due specie è pari a quello che ciascuna fa a sé stessa si formano in media quattro comunità diverse, con due o tre specie per isola. Nessuna di esse accetta più nuovi arrivi, e nessuna è migliore delle altre. Dalla sola composizione finale di un’isola non si potrebbe stabilire se fosse l’unica possibile.
+Quando la concorrenza è debole le ventiquattro isole diventano uguali. Con un danno medio di due decimi vi si trovano tutte e otto le specie, in qualunque ordine siano giunte. Quando il danno medio fra due specie è pari a quello che ciascuna fa a sé stessa si formano in media quattro comunità diverse, con due o tre specie per isola; nessuna di esse accetta più nuovi arrivi, e nessuna è migliore delle altre. A chi ne vedesse una soltanto nulla direbbe che le altre erano possibili.
 
-Clements e Gleason avevano ragione entrambi in parte, in una misura che la forza della concorrenza stabilisce. Con legami deboli l’esito è scritto nelle condizioni del luogo, con legami forti dipende dalla storia.
+Clements e Gleason avevano ragione entrambi, in parte, e la parte di ciascuno è assegnata dalla forza della concorrenza. Con legami deboli l’esito è scritto nelle condizioni del luogo. Con legami forti dipende dalla storia.
 
 ## Savana e foresta {#assetti}
 
-Due comunità che si escludono possono succedersi anche nello stesso luogo, e il passaggio dall’una all’altra può non essere reversibile. Nelle regioni tropicali in cui cadono da uno a due metri e mezzo di pioggia all’anno si trovano savane e foreste, a volte le une accanto alle altre. Le coperture intermedie sono rare. Nel 2011 Carla Staver, Sally Archibald e Simon Levin mostrarono sulle immagini dei satelliti che in quell’intervallo né la pioggia né il suolo distinguono i due paesaggi, e che li distingue il fuoco.
+Nelle regioni tropicali in cui cadono da uno a due metri e mezzo di pioggia all’anno la savana e la foresta si trovano a volte l’una accanto all’altra, e fra le due manca quasi sempre un passaggio graduale: le coperture intermedie sono rare. Due comunità che si escludono possono succedersi anche nello stesso luogo, e il passaggio dall’una all’altra può non essere reversibile. Nel 2011 Carla Staver, Sally Archibald e Simon Levin cercarono sulle immagini dei satelliti ciò che separa i due paesaggi. In quell’intervallo la pioggia e il suolo dell’uno e dell’altro sono indistinguibili. La differenza è nel fuoco.
 
 L’erba della savana si secca e brucia, e le fiamme uccidono gli alberi giovani prima che facciano ombra. Dove gli alberi coprono più di quattro decimi del terreno l’erba diventa discontinua, e il fuoco non riesce ad attraversarla. Ciascuno dei due paesaggi mantiene la condizione dalla quale dipende.
 
@@ -249,9 +249,9 @@ run 300;
 show "alberi" A;
 ```
 
-Con un metro e mezzo di pioggia un terreno coperto dagli alberi per il 20% rimane una savana, e si ferma al 16%. Uno coperto per metà diventa una foresta, e arriva al 79%. I valori delle equazioni sono stati scelti perché l’intervallo coincidesse con quello osservato, e la conferma del meccanismo può venire soltanto dalle osservazioni. È la stessa isteresi del capitolo 8. Se la pioggia diminuisce la foresta resiste fino a un metro all’anno. Scomparsa la foresta, per riaverla ne occorrerebbero quasi tre.
+Con un metro e mezzo di pioggia un terreno coperto dagli alberi per il 20% rimane una savana, e si ferma al 16%. Uno coperto per metà diventa una foresta, e arriva al 79%. È la stessa isteresi del capitolo 8. Se la pioggia diminuisce la foresta resiste fino a un metro all’anno; una volta scomparsa, per riaverla ne occorrerebbero quasi tre. I valori delle equazioni sono stati scelti perché l’intervallo coincidesse con quello osservato, e la conferma del meccanismo può venire soltanto dalle osservazioni.
 
-Nel 1983 Connell e Wayne Sousa chiesero prove più severe a chi parlava di assetti alternativi. Le due comunità devono trovarsi nello stesso ambiente, e ciascuna deve durare più della vita di chi la compone. Un bosco di alberi centenari che dopo ottant’anni non è ancora stato sostituito dimostra soltanto che gli alberi sono longevi. Molti casi celebri non superano l’esame, e fra un assetto dal quale non si ritorna e un ritorno molto lento la distinzione richiede spesso più tempo di quello che un ricercatore ha a disposizione.
+Nel 1983 Connell e Wayne Sousa chiesero prove più severe a chi parlava di assetti alternativi. Le due comunità devono trovarsi nello stesso ambiente, e ciascuna deve durare più della vita di chi la compone. Un bosco di alberi centenari che dopo ottant’anni non è ancora stato sostituito dimostra soltanto che gli alberi sono longevi. Molti casi celebri non superano l’esame. Per distinguere un assetto senza ritorno da un ritorno molto lento occorre spesso più tempo di quanto un ricercatore ne abbia.
 
 ```laboratorio nome=insula
 Un’isola di roccia nuda, popolata da ciò che arriva dalla costa. Vi si ripetono le osservazioni di Krakatoa e di Surtsey, l’esperimento di Simberloff e Wilson e il passaggio fra savana e foresta.
@@ -259,7 +259,7 @@ Un’isola di roccia nuda, popolata da ciò che arriva dalla costa. Vi si ripeto
 
 ## La varietà e la costanza dell’insieme {#varieta}
 
-Il capitolo 12 ha lasciato in sospeso il disaccordo fra Elton, per il quale la varietà rende stabile una comunità, e May, che aveva ottenuto il risultato opposto. Una parte della soluzione venne da un prato del Minnesota. David Tilman e John Downing ne seguivano da anni più di duecento riquadri quando la siccità del 1987 e 1988, la più grave da mezzo secolo, li mise alla prova. Nei riquadri con più specie il raccolto diminuì meno, e la ripresa fu più completa.
+Nel 1987 e nel 1988 il Minnesota fu colpito dalla siccità più grave da mezzo secolo. In uno dei suoi prati David Tilman e John Downing seguivano da anni più di duecento riquadri, e dove le specie erano più numerose il raccolto diminuì meno e la ripresa fu più completa. Il capitolo 12 aveva lasciato in sospeso il disaccordo fra Elton, per il quale la varietà rende stabile una comunità, e May, che aveva ottenuto il risultato opposto. Una parte della soluzione era in quel prato.
 
 Nel 1996 Tilman separò due grandezze che la discussione aveva confuso. Nei riquadri più ricchi variava meno il raccolto complessivo, mentre il numero di ciascuna specie vi variava altrettanto o di più.
 
@@ -277,15 +277,15 @@ $$\sigma \sqrt{\frac{1}{n} + \left(1 - \frac{1}{n}\right) \rho}$$
 e per $n$ grande la deviazione non scende sotto $\sigma \sqrt{\rho}$. La varietà protegge dai disturbi che colpiscono le specie in modo diverso, e non da quelli che le colpiscono tutte.
 ```
 
-L’effetto è in parte aritmetico, e Michael Huston fece notare nel 1997 che in quel prato i riquadri poveri di specie erano quelli che avevano ricevuto più concime, sicché due cause erano mescolate. Un secondo esperimento, nel quale il numero delle specie era stato assegnato a caso a 168 riquadri seminati, confermò il risultato. L’insieme può dunque essere più costante delle proprie parti. Il teorema di May riguarda le singole popolazioni, l’esperimento di Tilman la loro somma, e i due risultati sono compatibili. L’isola di MacArthur e Wilson e il prato di Tilman mostrano lo stesso fatto a due livelli. Ciò che si conserva è una somma, e i suoi addendi cambiano.
+L’effetto è in parte aritmetico. Nel 1997 Michael Huston sollevò un’obiezione: in quel prato i riquadri poveri di specie erano quelli che avevano ricevuto più concime, e due cause erano mescolate. Un secondo esperimento, nel quale il numero delle specie era stato assegnato a caso a 168 riquadri seminati, confermò il risultato. L’insieme può dunque essere più costante delle proprie parti. Il teorema di May riguarda le singole popolazioni, l’esperimento di Tilman la loro somma, e i due risultati sono compatibili. Nel prato come sull’isola di MacArthur e Wilson ciò che si conserva è una somma, e i suoi addendi cambiano.
 
 ## Avvii e contese fra programmi {#paragone}
 
-Anche un calcolatore attraversa una successione, e la ripete a ogni accensione. Nella memoria permanente vi è un programma di poche istruzioni, sufficiente a cercare sul disco un programma più grande. Questo ne carica un altro, che prepara la memoria e gli apparecchi per il sistema operativo. Terminato l’avvio, il sistema libera lo spazio occupato dai predecessori. È una facilitazione perfetta. Ogni stadio esiste per il seguente, e l’ordine è stato stabilito da un progettista.
+Ogni calcolatore ripete una successione quando viene acceso. Nella memoria permanente vi è un programma di poche istruzioni, sufficiente a cercare sul disco un programma più grande; questo ne carica un altro, che prepara la memoria e gli apparecchi per il sistema operativo; e il sistema, terminato l’avvio, libera lo spazio occupato dai predecessori. È una facilitazione perfetta. Ogni stadio esiste per il seguente, e l’ordine è stato stabilito da un progettista.
 
-Fra i programmi ostili si trova l’inibizione. Nell’agosto del 2016 Mirai infettò in venti ore quasi 65.000 apparecchi collegati alla rete, fra i quali molte telecamere e molti registratori video, provando una breve lista di parole d’ordine di fabbrica. Per prima cosa, dopo l’ingresso, eliminava i programmi dello stesso genere che trovava già insediati, e chiudeva i servizi attraverso i quali era passato. Il posto restava occupato. Poiché risiedeva soltanto nella memoria temporanea bastava riavviare l’apparecchio per cancellarlo, e l’apparecchio vuoto apparteneva al primo programma che lo raggiungeva. Nei mesi seguenti decine di varianti si contesero gli stessi apparecchi con lo stesso mezzo.
+Fra i programmi ostili si trova l’inibizione. Nell’agosto del 2016 Mirai infettò in venti ore quasi 65.000 apparecchi collegati alla rete, fra i quali molte telecamere e molti registratori video, provando una breve lista di parole d’ordine di fabbrica. Appena entrato eliminava i programmi dello stesso genere che trovava già insediati, poi chiudeva i servizi attraverso i quali era passato. Il posto restava occupato. Mirai risiedeva soltanto nella memoria temporanea, e bastava riavviare l’apparecchio per cancellarlo; ma l’apparecchio vuoto apparteneva al primo programma che lo raggiungeva, e nei mesi seguenti decine di varianti si contesero le stesse macchine con lo stesso mezzo.
 
-Un effetto di precedenza si trova anche nelle difese. Nel 1960 il medico Thomas Francis osservò che negli anticorpi contro l’influenza prevalgono per tutta la vita quelli diretti al primo virus incontrato nell’infanzia, anche quando l’infezione in corso è dovuta a un altro. Le cellule della memoria, sul modello delle quali il capitolo 7 conserva i propri rilevatori migliori, rispondono prima delle nuove e ne occupano il posto. Francis chiamò il fenomeno *peccato antigenico originale*. Due persone esposte agli stessi virus in ordine diverso possiedono difese diverse.
+Anche le difese conservano la memoria di chi è arrivato per primo. Nel 1960 il medico Thomas Francis osservò che negli anticorpi contro l’influenza prevalgono per tutta la vita quelli diretti al primo virus incontrato nell’infanzia, anche quando l’infezione in corso è dovuta a un altro. Le cellule della memoria, sul modello delle quali il capitolo 7 conserva i propri rilevatori migliori, rispondono prima delle nuove e ne occupano il posto. Per nominare il fenomeno Francis si rivolse alla teologia. Lo chiamò *peccato antigenico originale*. Due persone esposte agli stessi virus in ordine diverso possiedono difese diverse.
 
 | Aspetto | Un dente pulito | Un calcolatore all’accensione | Una colata di lava |
 | --- | --- | --- | --- |
@@ -296,7 +296,7 @@ Un effetto di precedenza si trova anche nelle difese. Nel 1960 il medico Thomas 
 | Assenza di uno stadio | Un’altra specie ne fa le veci | L’avvio si arresta | Un’altra specie ne fa le veci |
 | Origine dell’ordine | I rapporti fra le specie | Il progetto | I rapporti fra le specie |
 
-La prima colonna riguarda un’osservazione alla portata di tutti. Nelle quattro ore che seguono la pulizia di un dente gli streptococchi sono dal 60 al 90% dei batteri che vi si posano. Altri aderiscono a loro, poi arriva una specie dalla forma allungata alla quale si attaccano le ultime, e la successione ricomincia da capo a ogni spazzolata. Le due righe finali contengono la differenza principale. In un avvio la sequenza è scritta, e se manca un anello si ferma tutto. In una comunità la sequenza risulta da ciò che ciascuna specie fa per sé, e se ne manca una l’ordine si ricompone, a volte in un’altra forma.
+La successione della prima colonna si compie ogni giorno nella bocca di ciascuno. Nelle quattro ore che seguono la pulizia di un dente gli streptococchi sono dal 60 al 90% dei batteri che vi si posano; altri aderiscono a loro, poi arriva una specie dalla forma allungata alla quale si attaccano le ultime, e a ogni spazzolata tutto ricomincia. Le due righe finali contengono la differenza principale. In un avvio la sequenza è scritta, e se manca un anello si ferma tutto. In una comunità risulta da ciò che ciascuna specie fa per sé, e se ne manca una l’ordine si ricompone, a volte in un’altra forma.
 
 ## Dall’isola alla Terra {#terra}
 
@@ -304,7 +304,7 @@ La prima colonna riguarda un’osservazione alla portata di tutti. Nelle quattro
 Il tredicesimo anello dell’isola, il bosco sulla lava, e ciò che vi corrisponde sulla Terra.
 ```
 
-Per la maggior parte della propria storia la Terra ebbe continenti simili alla prima colata, con roccia, sabbia e una pellicola di microbi. Le piante vi si stabilirono fra cinquecento e quattrocento milioni di anni fa, e lasciarono una traccia che i geologi sanno leggere. Nei sedimenti dei fiumi il fango, prima raro, diventa comune in quel periodo, e la sua quota aumenta in media di venticinque volte. Le piante alterano la roccia in argilla, e la trattengono sulle rive. Il terreno sul quale cresce un bosco è un prodotto dei boschi precedenti.
+Per la maggior parte della propria storia la Terra ebbe continenti simili alla prima colata, con roccia, sabbia e una pellicola di microbi. Le piante vi si stabilirono fra cinquecento e quattrocento milioni di anni fa. La traccia che ne resta, e che i geologi sanno leggere, è il fango: raro fino ad allora nei sedimenti dei fiumi, diventa comune in quel periodo, e la sua quota aumenta in media di venticinque volte, perché le piante alterano la roccia in argilla e la trattengono sulle rive. Il terreno sul quale cresce un bosco è un prodotto dei boschi precedenti.
 
 Il capitolo 16 mostrerà quali conseguenze questa roccia sbriciolata abbia per il clima. La successione aggiunge un’osservazione sulla sua durata. Nella lava fresca vi è fosforo e manca l’azoto, che i microbi raccolgono dall’aria a poco a poco. Nei suoli molto antichi accade l’opposto.
 
@@ -312,19 +312,19 @@ Il capitolo 16 mostrerà quali conseguenze questa roccia sbriciolata abbia per i
 L’azoto, il fosforo e il bosco di un suolo che nulla rinnova, secondo un modello semplice ricavato dallo schema di Walker e Syers.
 ```
 
-Nel 2004 David Wardle, Lawrence Walker e Richard Bardgett confrontarono sei serie di suoli in Australia, Svezia, Alaska, Hawaii e Nuova Zelanda, dai più giovani a quelli di centinaia di migliaia di anni e oltre. In tutte il bosco raggiungeva un massimo e poi declinava, mentre il fosforo diventava scarso. Una comunità che nessun disturbo raggiunge finisce per impoverirsi. A rinnovarla sono gli eventi che la distruggono, un’eruzione, una frana, un ghiacciaio, perché riportano in superficie roccia intatta. Le terre emerse dipendono in ultima analisi dal calore interno del pianeta, che solleva le montagne e alimenta i vulcani.
+Nel 2004 David Wardle, Lawrence Walker e Richard Bardgett confrontarono sei serie di suoli in Australia, Svezia, Alaska, Hawaii e Nuova Zelanda, dai più giovani a quelli di centinaia di migliaia di anni e oltre. In tutte il bosco raggiungeva un massimo e poi declinava, mentre il fosforo diventava scarso. Una comunità che nessun disturbo raggiunge finisce per impoverirsi. A rinnovarla sono gli eventi che la distruggono, un’eruzione, una frana, un ghiacciaio, perché riportano in superficie roccia intatta; e così le terre emerse dipendono in ultima analisi dal calore interno del pianeta, che solleva le montagne e alimenta i vulcani.
 
-Per la questione di Gaia il capitolo lascia due strumenti e un limite. Il primo strumento è la distinzione fra ciò che si conserva nell’insieme e ciò che cambia nelle parti. Una biosfera nella quale le specie si sostituiscono da miliardi di anni può mantenere costante una somma. Il secondo è la distinzione fra un arrivo comune a tutti gli inizi e un arrivo che dipende dalla storia. Se la Terra appartenesse al primo genere il suo stato attuale sarebbe quello atteso, se appartenesse al secondo sarebbe uno fra i molti possibili. Il limite è che per decidere servono più storie. Silene disponeva di tre colate, Sutherland di decine di mattonelle, e della Terra esiste un solo esemplare.
+Alla questione di Gaia questi luoghi lasciano due distinzioni. La prima separa ciò che si conserva nell’insieme da ciò che cambia nelle parti: una biosfera nella quale le specie si sostituiscono da miliardi di anni può mantenere costante una somma, come il prato di Tilman. La seconda separa un arrivo comune a tutti gli inizi da un arrivo che dipende dalla storia. Se la Terra appartenesse al primo genere il suo stato attuale sarebbe quello atteso, se appartenesse al secondo sarebbe uno fra i molti possibili. Per decidere servono più storie. Silene disponeva di tre colate, Sutherland di decine di mattonelle. Della Terra esiste un solo esemplare.
 
 ## La chiusura delle serre {#decisione}
 
-Quella sera Silene riscrisse l’elenco in tre colonne. Alnus aveva riconosciuto nelle serre le tre colate. In Bryum, dove c’erano le vasche d’acqua e la stufa, fece portare un carro di pietre dal pendio più giovane, con i muschi e i licheni che vi crescevano sopra. In Bellis il terreno era quello di un prato, e vi rimasero le margherite, bianche e scure, che vi si seminavano da sole. Hedera possedeva il terreno più profondo.
+Quella sera Silene riscrisse l’elenco in tre colonne, perché Alnus aveva riconosciuto nelle serre le tre colate. In Bryum, dove c’erano le vasche d’acqua e la stufa, il meccanico fece portare un carro di pietre dal pendio più giovane, con i muschi e i licheni che vi crescevano sopra. In Bellis il terreno era quello di un prato, e vi rimasero le margherite, bianche e scure, che vi si seminavano da sole. Hedera possedeva il terreno più profondo.
 
-Per Hedera Silene avrebbe voluto sedici specie, e Cyperus le mostrò perché. Un raccolto affidato a una specie sola ne avrebbe seguito tutte le annate, comprese le cattive. Laurus, il cuoco, chiese che cosa si potesse raccogliere entro quaranta giorni, e la risposta fu una varietà soltanto, quella dalle foglie di un verde scuro che copriva già i trenta banchi. Le altre avrebbero richiesto una stagione. Ilex decise per la varietà pronta, e fece scrivere nel registro che la dottoressa era contraria.
+Per Hedera Silene avrebbe voluto sedici specie, e Cyperus ne mostrò la ragione: un raccolto affidato a una specie sola ne avrebbe seguito tutte le annate, comprese le cattive. Laurus, il cuoco, chiese che cosa si potesse raccogliere entro quaranta giorni. La risposta fu una varietà soltanto, quella dalle foglie di un verde scuro che copriva già i trenta banchi; le altre avrebbero richiesto una stagione. Ilex decise per la varietà pronta, e fece scrivere nel registro che la dottoressa era contraria.
 
-Cyperus aggiunse un’osservazione che riguardava tutte e tre. Le regole dell’isola davanti alla costa prevedevano arrivi e scomparse, e in una serra sigillata gli arrivi sarebbero stati zero. Il numero delle specie poteva soltanto diminuire. Alnus rispose che per quaranta giorni non se ne sarebbe accorto nessuno. Il decimo giorno dopo la prima cenere il vento era ancora favorevole, e le porte furono chiuse una dopo l’altra con la stoppa e la pece.
+Cyperus aggiunse un’osservazione che riguardava tutte e tre. Le regole dell’isola davanti alla costa prevedevano arrivi e scomparse, e in una serra sigillata gli arrivi sarebbero stati zero: il numero delle specie poteva soltanto diminuire. Alnus rispose che per quaranta giorni non se ne sarebbe accorto nessuno. Il decimo giorno dopo la prima cenere il vento era ancora favorevole, e le porte furono chiuse una dopo l’altra con la stoppa e la pece.
 
-Ilex domandò a Cyperus se fosse mai stato fatto prima. Lo scrivano rispose che gli sembrava di sì, e che l’archivio delle serre occupava uno scaffale intero.
+Ilex domandò allora se fosse mai stato fatto prima. A Cyperus sembrava di sì. L’archivio delle serre occupava uno scaffale intero.
 
 ## Esercizi {#esercizi}
 
