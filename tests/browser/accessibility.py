@@ -10,6 +10,8 @@ PLACES = [
     ('crediti.html', None),
     ('en/', None),
     ('en/credits.html', None),
+    ('lessico.html', '#search button'),
+    ('en/lexicon.html', None),
     ('gioco-della-vita.html', '.forms button'),
     ('gioco-della-vita.html', '#tab-pavement'),
     ('gioco-della-vita.html', '#tab-people'),
@@ -74,6 +76,8 @@ WORKING = (
     'game.html',
     'isola.html',
     'island.html',
+    'lessico.html',
+    'lexicon.html',
 )
 
 

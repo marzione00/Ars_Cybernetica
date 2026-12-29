@@ -156,6 +156,9 @@ export function place(italian, english) {
   };
 }
 export const labLink = (where, query = '') => `${where.home}lab.html${query}`;
+/** The two pages of the lexicon; an entry of it is a point of the page. */
+export const LEXICON = ['lessico.html', 'lexicon.html'];
+export const lexiconLink = (where, id = '') => where.home + both(...LEXICON) + (id && '#' + id);
 export const creditsLink = where => where.home + both('crediti.html', 'credits.html');
 
 /**
@@ -176,8 +179,9 @@ export function page({
   bar = '',
 }) {
   const assets = where.root + 'assets/';
-  const [forge, credits] = [
+  const [forge, lexicon, credits] = [
     [labLink(where), both('Fucina', 'Forge'), 'lab'],
+    [lexiconLink(where), both('Lessico', 'Lexicon'), 'lexicon'],
     [creditsLink(where), both('Crediti', 'Credits'), 'credits'],
   ];
   const link = ([href, text, name]) =>
@@ -221,6 +225,7 @@ ${['common/fonts', 'common/theme', 'common/signature', ...styles].map(one => `  
 ${chapterList(where, current)}
 ${link(forge)}
 ${labList(where, current)}
+${link(lexicon)}
 ${link(credits)}
     </nav>
     <a class="tongue" id="tongue" href="${where.other}" hreflang="${both('en', 'it')}" lang="${both('en', 'it')}" title="${both('English', 'Italiano')}">${both('EN', 'IT')}</a>

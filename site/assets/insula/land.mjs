@@ -9,7 +9,8 @@ const { row: ROW } = SHAPES.hexagon;
 export const SEA = -6;
 const BORDER = 7; // columns of sea around the coast
 /** What a place is: a slope, a crag that only goats can climb, a rock between the tides, the mouth of the volcano. */
-export const [SLOPE, CRAG, SHORE, MOUTH] = [0, 1, 2, 3];
+const SLOPE = 0;
+export const [CRAG, SHORE, MOUTH] = [1, 2, 3];
 
 /** The parts of the island at a point; the unit is its radius. */
 function relief(x, z, radius, chance) {

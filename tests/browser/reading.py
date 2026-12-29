@@ -207,6 +207,7 @@ def phone(base):
             for address in (
                 '',
                 'crediti.html',
+                'lessico.html',
                 'lab.html',
                 'gioco-della-vita.html',
                 'atlante-delle-regole.html',
@@ -271,11 +272,36 @@ def paper(page, base):
     report('stampa: il capitolo in PDF, senza comandi')
 
 
+def lexicon(page, base):
+    """The search of the lexicon, and the way from a chapter to an entry that a search had hidden."""
+    ready(page, base + 'comunita/')
+    page.locator('.terms').get_by_role('link', name='Isteresi').click()
+    expect(page.locator('#isteresi')).to_be_in_viewport()
+    seen = page.locator('.lexicon article:visible')
+    every = seen.count()
+    words = page.get_by_label('Parole da cercare')
+    words.fill('varieta SPECIE')
+    assert 0 < seen.count() < every / 4
+    expect(page.locator('#search [role=status]')).to_have_text(f'Voci: {seen.count()}')
+    words.fill('xyz')
+    expect(page.locator('#search [role=status]')).to_have_text('Nessuna voce contiene queste parole.')
+    words.fill('')
+    area = page.locator('#search button', has_text='Popolazioni e comunità')
+    area.click()
+    assert 20 < seen.count() < every
+    page.locator('#nicchia').get_by_role('link', name='Copertura e lacune').click()
+    expect(page.locator('#copertura')).to_be_in_viewport()
+    assert seen.count() == every
+    page.locator('#copertura .ways a').first.click()
+    page.wait_for_url('**/proprio/#repertorio')
+    report(f'lessico: {every} voci, la ricerca, il passaggio da un capitolo a una voce e ritorno')
+
+
 def main():
     with serve() as base:
         with chromium(permissions=['clipboard-read', 'clipboard-write'], reduced_motion='reduce') as context:
             page = watched(context, base)
-            for part in (entry, chapter, reading, forge, exercises, paper):
+            for part in (entry, chapter, reading, lexicon, forge, exercises, paper):
                 part(page, base)
                 assert not page.wrong, (part.__name__, page.wrong)
         island(base)

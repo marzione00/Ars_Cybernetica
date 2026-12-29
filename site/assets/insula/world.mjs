@@ -13,7 +13,7 @@ const NEAR = 40; // kilometres over which the arrivals fall to about a third
 /** What can be set: rain in metres a year; distance in kilometres; hunting, a share of the goats in a year; refuge, whether
  *  the crags are safe from the dogs; arrivals, whether anybody comes by itself; absent, who never does;
  *  fertile, how fast the plants make soil of the rock. */
-export const SETTINGS = {
+const SETTINGS = {
   ...{ size: 'large', rain: 2.6, distance: 10, hunting: 0, refuge: true, arrivals: true },
   ...{ absent: [], fertile: 1 },
 };

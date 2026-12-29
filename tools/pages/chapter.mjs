@@ -23,7 +23,8 @@ import { legend, curves } from '../../site/assets/machine/time.mjs';
 import { table } from '../../site/assets/machine/results.mjs';
 import { compile } from '../../site/assets/system/compile.mjs';
 import { run } from '../../site/assets/system/run.mjs';
-import { LABS, NAME, ROMAN, escape, labAddress, labLink, page, place } from './frame.mjs';
+import { LABS, NAME, ROMAN, escape, labAddress, labLink, lexiconLink, page, place } from './frame.mjs';
+import { entriesOf } from '../lexicon/entries.mjs';
 
 const CONTENT = new URL(`../../site/content/${LANG}/chapters/`, import.meta.url);
 export const manuscript = ({ number, path }) =>
@@ -36,7 +37,7 @@ export const prose = text =>
     .replace(/(<p class="formula"[^>]*>\s*<math)/g, '$1 display="block"')
     .replace(/<table[\s\S]*?<\/table>/g, whole => `<div class="wide" tabindex="0">${whole}</div>`);
 /** A caption or a title: the same marks, without the paragraph. */
-const inline = text => prose(text).replace(/^\s*<p>|<\/p>\s*$/g, '');
+export const inline = text => prose(text).replace(/^\s*<p>|<\/p>\s*$/g, '');
 
 /** The drawing of a figure, at its last moment. */
 export async function drawing(name) {
@@ -190,6 +191,16 @@ ${sections.map(({ id, title }) => `            <a href="#${id}">${inline(title)}
           <button type="button" id="print">${both('Stampa il capitolo', 'Print the chapter')}</button>
         </div>
       </aside>`;
+/** The entries of the lexicon that the chapter explains. */
+const terms = (
+  where,
+  path,
+) => `<nav class="terms" aria-label="${both('Voci del lessico', 'Entries of the lexicon')}">
+<p class="eyebrow">${both('Lessico', 'Lexicon')}</p>
+<p>${entriesOf(path)
+  .map(({ id, term }) => `<a href="${lexiconLink(where, id)}">${escape(term)}</a>`)
+  .join(' · ')}</p>
+</nav>`;
 /** The way to the chapter that follows; the last one has none. */
 function onward(chapter, home) {
   const later = CHAPTERS[CHAPTERS.indexOf(chapter) + 1];
@@ -211,6 +222,7 @@ ${opening(chapter, book, await drawing(book.copertina), forge)}
 ${aside(book)}
       <article class="prose" id="testo">
 ${sections.join('\n')}
+${terms(where, path)}
 ${onward(chapter, where.home)}
       </article>
     </div>

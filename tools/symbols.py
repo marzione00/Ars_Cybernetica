@@ -360,6 +360,20 @@ def insula():
     return s
 
 
+def lessico():
+    # Three cards of an index, the last one raised and tied to the others.
+    s = Scene(centre=(32, 38))
+    for i, (top, z) in enumerate(((LOW, 0), (MID, 7), (HIGH, 14))):
+        x, y = -15 + 5 * i, -11 + 3 * i
+        s.box(x, y, z, 26, 18, 2.4, top=top)
+        for k in (0, 1, 2):
+            s.line(
+                (x + 4, y + 4.5 + 4.5 * k, z + 2.4), (x + (15 if k == 2 else 22), y + 4.5 + 4.5 * k, z + 2.4)
+            )
+    s.ball(17, 9, 20, 3, fill=AMBER)
+    return s
+
+
 NAMES = [
     'regolatore',
     'omeostato',
@@ -383,6 +397,7 @@ NAMES = [
     'inseguimento',
     'successione',
     'insula',
+    'lessico',
 ]
 
 

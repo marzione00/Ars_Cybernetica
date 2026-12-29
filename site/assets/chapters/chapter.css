@@ -222,6 +222,16 @@ header.top {
 .book .exercise h3 {
   margin-top: 2px;
 }
+/* The entries of the lexicon that the chapter explains. */
+.book .terms {
+  margin-top: 40px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+.book .terms p:last-child {
+  margin-top: 4px;
+  line-height: 1.9;
+}
 .book .onward {
   margin-top: 46px;
   padding: 18px 20px;

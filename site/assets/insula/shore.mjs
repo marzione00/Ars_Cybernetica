@@ -2,7 +2,7 @@
 // that spread over all of the others, the starfish that feed on the mussels.
 import { SHORE } from './land.mjs';
 
-export const EMPTY = 0;
+const EMPTY = 0;
 export const MUSSEL = 1; // then the other species, algae and small animals
 export const KINDS = 12;
 const HUNGER = 0.85; // of the mussels, taken in a season where the starfish are all there

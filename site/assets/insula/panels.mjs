@@ -22,7 +22,7 @@ export class People {
       const less = button(it`Togli`, () => remove(name), { 'aria-label': it`Togli: ${called}` });
       const node = el(
         'li',
-        { class: `is-${name}` },
+        { class: name },
         el('b', {}, called),
         value,
         el('small', {}, about),
@@ -185,7 +185,7 @@ export class Notebook {
           arrivals.map(([name, year]) =>
             el(
               'li',
-              { class: `is-${name}` },
+              { class: name },
               el('b', {}, PEOPLE[name].name),
               el('span', {}, it`anno ${String(year)}`),
             ),

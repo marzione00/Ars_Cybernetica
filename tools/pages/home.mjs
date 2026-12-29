@@ -3,7 +3,19 @@ import { EN, both } from '../../site/assets/common/i18n.mjs';
 import { CHAPTERS, titleOf } from '../../site/assets/chapters/chapters.mjs';
 import { drawn } from '../../site/assets/figures/index.mjs';
 import { drawing, manuscript } from './chapter.mjs';
-import { LABS, NAME, ROMAN, SUBTITLE, byPart, escape, labAddress, labLink, page, place } from './frame.mjs';
+import {
+  LABS,
+  NAME,
+  ROMAN,
+  SUBTITLE,
+  byPart,
+  escape,
+  labAddress,
+  labLink,
+  lexiconLink,
+  page,
+  place,
+} from './frame.mjs';
 
 export async function homePage() {
   const where = place('index.html', 'index.html');
@@ -71,6 +83,15 @@ ${door(
   both(
     'Ogni esperimento dei capitoli è un programma di poche righe. La fucina lo apre in un editor, lo esegue un’istruzione alla volta e disegna le stringhe, gli andamenti e gli anelli causali che ne risultano.',
     'Every experiment in the chapters is a program of a few lines. The forge opens it in an editor, runs it one instruction at a time and draws the strings, the courses and the causal loops that result.',
+  ),
+)}
+${door(
+  'lessico',
+  lexiconLink(where),
+  both('Lessico', 'Lexicon'),
+  both(
+    'Le nozioni del percorso, dalla retroazione alla specie chiave, ciascuna con ciò che le corrisponde in una macchina, in un corpo, in una comunità e in un pianeta.',
+    'The notions of the path, from feedback to the keystone species, each with what answers to it in a machine, in a body, in a community and on a planet.',
   ),
 )}
 ${LABS.map(one => door(one.symbol, labAddress(where, one), one.title, one.about)).join('\n')}

@@ -1,0 +1,94 @@
+/* The page of the lexicon. */
+.lexicon {
+  max-width: 860px;
+}
+.lexicon h1 {
+  font-size: clamp(2rem, 5vw, 2.9rem);
+}
+.lexicon .lead {
+  max-width: 62ch;
+  margin-top: 10px;
+}
+#search {
+  display: grid;
+  gap: 8px;
+  margin-top: 22px;
+}
+#search:empty {
+  display: none;
+}
+#search label {
+  color: var(--soft);
+}
+#search input {
+  max-width: 420px;
+}
+#search button[aria-pressed='true'] {
+  border-color: var(--accent);
+  background: var(--accent-bg);
+  color: var(--accent-2);
+}
+:root[data-theme='chiaro'] #search button[aria-pressed='true'] {
+  color: var(--accent);
+}
+#search .about {
+  font: 500 0.92rem var(--mono);
+  color: var(--soft);
+}
+.letters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 4px;
+  margin-top: 16px;
+  padding: 8px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.letters a {
+  display: grid;
+  place-items: center;
+  min-width: 32px;
+  min-height: 32px;
+  font: 600 1rem var(--title);
+  text-decoration: none;
+}
+.letters a:hover {
+  background: var(--accent-bg);
+}
+.lexicon [hidden] {
+  display: none;
+}
+.letter h2 {
+  margin: 30px 0 0;
+  font-size: 1.7rem;
+  color: var(--accent);
+}
+.letter article {
+  scroll-margin-top: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+}
+.letter article:target {
+  box-shadow: -14px 0 0 -11px var(--second);
+}
+.letter h3 {
+  font: 600 1.25rem var(--title);
+  color: var(--bright);
+}
+.letter p {
+  max-width: 72ch;
+  margin-top: 6px;
+}
+.elsewhere {
+  color: var(--soft);
+}
+.elsewhere b {
+  margin-right: 0.4em;
+  font: 500 0.82rem var(--mono);
+  letter-spacing: 0.02em;
+  color: var(--second);
+}
+.ways {
+  font-size: 0.94rem;
+  color: var(--soft);
+}

@@ -55,6 +55,7 @@ def main():
                 ('pianeta.html', '.globe'),
                 ('gioco.html', '.place'),
                 ('isola.html', '.choice li'),
+                ('lessico.html', '#search input'),
                 ('crediti.html', '.licence'),
             ):
                 page.goto(base + address)

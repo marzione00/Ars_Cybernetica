@@ -41,7 +41,7 @@ function row(name, world, control) {
   );
   return el(
     'li',
-    { class: `is-${name}` },
+    { class: name },
     el('b', {}, nameOf(name)),
     el('span', {}, amount(name, now), control && el('small', {}, amount(name, other))),
     chart,

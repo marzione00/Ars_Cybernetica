@@ -1,92 +1,92 @@
 /* Insula Nova: what stands over the island. The colours of the species are the same on the panels and on the charts. */
-.is-lichen {
+#insula .lichen {
   --being: #a9a878;
 }
-.is-fern {
+#insula .fern {
   --being: #63b352;
 }
-.is-grass {
+#insula .grass {
   --being: #b7cf5e;
 }
-.is-broom {
+#insula .broom {
   --being: #f0c93a;
 }
-.is-oak {
+#insula .oak {
   --being: #4fae6d;
 }
-.is-gull {
+#insula .gull {
   --being: #e9efec;
 }
-.is-goat {
+#insula .goat {
   --being: #e6d3a8;
 }
-.is-dog {
+#insula .dog {
   --being: #c08a62;
 }
-.is-scale {
+#insula .scale {
   --being: #d98f86;
 }
-.is-ladybird {
+#insula .ladybird {
   --being: #ff5a46;
 }
-.is-alga {
+#insula .alga {
   --being: #c77fb2;
 }
-.is-mussel {
+#insula .mussel {
   --being: #7f9fe0;
 }
-.is-star {
+#insula .star {
   --being: #ff8a4f;
 }
-.is-onRock {
+#insula .onRock {
   --being: #8fd0c8;
 }
-.is-insects {
+#insula .insects {
   --being: #c7a6ff;
 }
-:root[data-theme='chiaro'] .is-lichen {
+:root[data-theme='chiaro'] #insula .lichen {
   --being: #6f6d3a;
 }
-:root[data-theme='chiaro'] .is-fern {
+:root[data-theme='chiaro'] #insula .fern {
   --being: #2f7a24;
 }
-:root[data-theme='chiaro'] .is-grass {
+:root[data-theme='chiaro'] #insula .grass {
   --being: #66791b;
 }
-:root[data-theme='chiaro'] .is-broom {
+:root[data-theme='chiaro'] #insula .broom {
   --being: #8a6a00;
 }
-:root[data-theme='chiaro'] .is-oak {
+:root[data-theme='chiaro'] #insula .oak {
   --being: #1f6b3b;
 }
-:root[data-theme='chiaro'] .is-gull {
+:root[data-theme='chiaro'] #insula .gull {
   --being: #5b6a68;
 }
-:root[data-theme='chiaro'] .is-goat {
+:root[data-theme='chiaro'] #insula .goat {
   --being: #7a6129;
 }
-:root[data-theme='chiaro'] .is-dog {
+:root[data-theme='chiaro'] #insula .dog {
   --being: #7a4a22;
 }
-:root[data-theme='chiaro'] .is-scale {
+:root[data-theme='chiaro'] #insula .scale {
   --being: #a04a3f;
 }
-:root[data-theme='chiaro'] .is-ladybird {
+:root[data-theme='chiaro'] #insula .ladybird {
   --being: #b5281a;
 }
-:root[data-theme='chiaro'] .is-alga {
+:root[data-theme='chiaro'] #insula .alga {
   --being: #8a3f74;
 }
-:root[data-theme='chiaro'] .is-mussel {
+:root[data-theme='chiaro'] #insula .mussel {
   --being: #2f4f9c;
 }
-:root[data-theme='chiaro'] .is-star {
+:root[data-theme='chiaro'] #insula .star {
   --being: #b1481a;
 }
-:root[data-theme='chiaro'] .is-onRock {
+:root[data-theme='chiaro'] #insula .onRock {
   --being: #1f7068;
 }
-:root[data-theme='chiaro'] .is-insects {
+:root[data-theme='chiaro'] #insula .insects {
   --being: #6d3fc0;
 }
 .drawer h2 {

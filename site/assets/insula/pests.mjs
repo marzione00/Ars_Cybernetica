@@ -3,7 +3,8 @@
 import { BARE, BROOM, OAK } from './species.mjs';
 import { STEPS } from './plants.mjs';
 
-export const [CLEAN, SCALES, HUNTED] = [0, 1, 2];
+const CLEAN = 0;
+export const [SCALES, HUNTED] = [1, 2];
 const REACH = 4; // times a year that scale insects reach another plant
 const TRIES = 2; // plants that the ladybirds of a place look at in a season
 const SPENT = 0.3; // times a year that they have eaten all of a place

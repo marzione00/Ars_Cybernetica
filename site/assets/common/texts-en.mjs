@@ -3471,6 +3471,11 @@ export default {
   'La lampada {0} osserva: {1}.': 'Lamp {0} watches: {1}.',
   'La lampada {0} non osserva nessuno.': 'Lamp {0} watches nobody.',
   'Le risposte della regola': 'The answers of the rule',
+  // lexicon/main.mjs
+  'Voci: {0}': 'Entries: {0}',
+  'Nessuna voce contiene queste parole.': 'No entry contains these words.',
+  'Parole da cercare': 'Words to look for',
+  Campi: 'Fields',
   // life/atlas.mjs
   Territori: 'Territories',
   Continenti: 'Continents',
