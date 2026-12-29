@@ -1,6 +1,6 @@
 // What is measured on the island beside the numbers of the year: means over some years, whether a number has stopped, the
 // green around the nests, the goats on the crags.
-import { CRAG } from './land.mjs';
+import { CRAG, ground } from './land.mjs';
 import { LICHEN } from './species.mjs';
 
 /** The mean of something over the last years; what(year): a number of the page of a year. back: how many years ago. */
@@ -26,7 +26,7 @@ export function colony({ nests, land, plant, mass }) {
   for (const k of nests)
     for (let side = 0; side < 6; side++) {
       const there = land.near[k * 6 + side];
-      if (there >= 0 && land.kind[there] < 2) inside.add(there);
+      if (ground(land, there)) inside.add(there);
     }
   const cover = places =>
     places.reduce((sum, k) => sum + (plant[k] > LICHEN ? mass[k] : 0), 0) / Math.max(1, places.length);

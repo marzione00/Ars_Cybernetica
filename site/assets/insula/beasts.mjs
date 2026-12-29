@@ -1,7 +1,7 @@
 // The animals of the slopes: goats that graze, dogs that hunt them, gulls that nest on the coast and leave there what
 // they have eaten in the sea.
 import { BARE, OAK, PLANTS } from './species.mjs';
-import { CRAG } from './land.mjs';
+import { CRAG, ground } from './land.mjs';
 import { STEPS } from './plants.mjs';
 
 const LEFT = 0.1; // of a plant, what a goat cannot reach
@@ -21,7 +21,7 @@ const wander = ({ land, random }, from) => {
   let k = from;
   for (let i = 0; i < PACES; i++) {
     const next = land.near[k * 6 + random.below(6)];
-    if (next >= 0 && land.kind[next] < 2) k = next;
+    if (ground(land, next)) k = next;
   }
   return k;
 };
@@ -109,7 +109,7 @@ export function nest(world) {
   const born = [];
   for (const k of world.nests) {
     for (const there of [k, near[k * 6 + random.below(6)]])
-      if (there >= 0 && land.kind[there] < 2) soil[there] = Math.min(1.6, soil[there] + GULLS.leaves / STEPS);
+      if (ground(land, there)) soil[there] = Math.min(1.6, soil[there] + GULLS.leaves / STEPS);
     if (random.share() < GULLS.dies / STEPS || plant[k] === OAK) world.nests.delete(k);
     else if (random.share() < GULLS.grows / STEPS) {
       const there = random.share() < 0.3 ? coast[random.below(coast.length)] : wander(world, k);

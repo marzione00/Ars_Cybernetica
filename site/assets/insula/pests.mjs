@@ -1,5 +1,6 @@
 // Scale insects that live on broom and oaks, and ladybirds that live on scale insects: a pursuit from place to place, as
 // on the oranges of Huffaker (chapter 12). They are too small to be counted: a place has them, or it has not.
+import { ground } from './land.mjs';
 import { BARE, BROOM, OAK } from './species.mjs';
 import { STEPS } from './plants.mjs';
 
@@ -17,9 +18,9 @@ const host = ({ plant, mass }, k) => (plant[k] === BROOM || plant[k] === OAK) &&
 
 /** A place that the insects of another one can reach, or −1. */
 function reached({ random, land }, k, far) {
-  const { grown, near, kind } = land;
+  const { grown, near } = land;
   const there = random.share() < far ? grown[random.below(grown.length)] : near[k * 6 + random.below(6)];
-  return there >= 0 && kind[there] < 2 ? there : -1;
+  return ground(land, there) ? there : -1;
 }
 /** Scale insects harm their plant, and go to another one. */
 function suck(world, k) {

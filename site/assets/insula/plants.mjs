@@ -1,4 +1,5 @@
 // The plants of the island: how they grow, form soil, die, send seeds, burn.
+import { ground } from './land.mjs';
 import { BARE, BROOM, ENTERS, FERN, GRASS, LICHEN, OAK, PLANTS } from './species.mjs';
 
 export const STEPS = 4; // in a year
@@ -46,7 +47,7 @@ export function grow(world) {
     }
     if (random.share() >= (seeds * mass[k]) / STEPS) continue;
     const there = random.share() < FAR ? grown[random.below(grown.length)] : near[k * 6 + random.below(6)];
-    if (there >= 0 && land.kind[there] < 2) sow(world, there, kind);
+    if (ground(land, there)) sow(world, there, kind);
   }
   // Except the acorns, the seeds of what has lived here wait in the soil.
   for (const kind of world.buried)
@@ -77,7 +78,7 @@ export function ignite(world, from) {
   for (let i = 0; i < list.length; i++) {
     for (let side = 0; side < 6; side++) {
       const there = land.near[list[i] * 6 + side];
-      if (there < 0 || land.kind[there] > 1 || seen.has(there)) continue;
+      if (!ground(land, there) || seen.has(there)) continue;
       if (random.share() < catches(world, there)) {
         seen.add(there);
         list.push(there);

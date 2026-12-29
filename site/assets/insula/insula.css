@@ -330,6 +330,7 @@
   width: 100%;
   min-height: 62px;
   padding: 9px 14px;
+  justify-content: start;
   justify-items: start;
   align-content: center;
   text-align: left;

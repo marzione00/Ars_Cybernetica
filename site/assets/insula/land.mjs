@@ -5,6 +5,8 @@ import { slope, smoothChance } from '../system/noise.mjs';
 
 /** The islands that can be asked for: columns from the middle to the coast. */
 export const SIZES = { small: 17, large: 29 };
+/** Whether there is a place, and it is one where plants grow and animals walk. */
+export const ground = ({ kind }, k) => k >= 0 && kind[k] <= CRAG;
 const { row: ROW } = SHAPES.hexagon;
 export const SEA = -6;
 const BORDER = 7; // columns of sea around the coast
