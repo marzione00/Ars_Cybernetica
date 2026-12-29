@@ -49,7 +49,7 @@ export const CHARGES = {
   },
   lights: {
     title: it`I quattro semafori`,
-    text: it`Con non più di sei sassi ottenere quattro lampeggiatori, e niente altro.`,
+    text: it`Con non più di sei sassi ottenere quattro lampeggiatori, e null’altro.`,
     hint: it`Tre sassi in fila e uno sopra quello di mezzo bastano. Cinque in fila impiegano meno tempo.`,
     done: it`I quattro lampeggiatori disposti a croce nascono spesso da sé, e i giocatori inglesi li chiamano semafori.`,
   },
@@ -109,9 +109,9 @@ export const CHARGES = {
   },
   farm: {
     title: it`Quattro alveari`,
-    text: it`Con non più di sette sassi ottenere quattro alveari, e niente altro.`,
+    text: it`Con non più di sette sassi ottenere quattro alveari, e null’altro.`,
     hint: it`Sette sassi in fila.`,
-    done: it`I giocatori inglesi chiamano questo gruppo «honey farm», la fattoria del miele. Bastano sei sassi, e con sette in fila si fa prima.`,
+    done: it`I giocatori inglesi chiamano questo gruppo «honey farm», la fattoria del miele. Bastano sei sassi, e con sette in fila il cerchio si raggiunge prima.`,
   },
   five: {
     title: it`Cinque sassi, molto rumore`,
@@ -151,7 +151,7 @@ export const CHARGES = {
   },
   walker: {
     title: it`Il primo passo`,
-    text: it`Con non più di sei sassi ottenere un aliante, e niente altro.`,
+    text: it`Con non più di sei sassi ottenere un aliante, e null’altro.`,
     hint: it`Tre sassi in fila. Uno sopra l’ultimo. Uno ancora più in alto, sopra quello di mezzo.`,
     done: it`Ogni quattro generazioni l’aliante si ritrova uguale, una casella più in basso e una di lato. Lo notò Richard Guy nel 1969.`,
   },
@@ -199,13 +199,13 @@ export const CHARGES = {
   },
   twins: {
     title: it`I gemelli`,
-    text: it`Con non più di otto sassi ottenere due alianti, e niente altro.`,
+    text: it`Con non più di otto sassi ottenere due alianti, e null’altro.`,
     hint: it`In alto una piccola V di tre sassi. Sotto la punta un altro sasso, poi due affiancati, poi uno di lato.`,
     done: it`Fra i 480.700 modi di posare sette sassi in un quadrato di cinque posti per cinque, soltanto ventiquattro danno due alianti soli.`,
   },
   vessel: {
     title: it`L’astronave`,
-    text: it`Con non più di nove sassi ottenere un’astronave, e niente altro.`,
+    text: it`Con non più di nove sassi ottenere un’astronave, e null’altro.`,
     hint: it`La figura è fra quelle del pannello «Figure». Si guardi com’è fatta, e la si copi un sasso alla volta.`,
     done: it`Ne bastano otto, che la compongono in una generazione.`,
   },
@@ -217,25 +217,25 @@ export const CHARGES = {
   },
   'one-pair': {
     title: it`Costruzione per urto`,
-    text: it`Dall’incontro di due alianti deve restare una coppia, e niente altro.`,
+    text: it`Dall’incontro di due alianti deve restare una coppia, e null’altro.`,
     hint: it`I due devono venirsi incontro sulla stessa linea, e la loro distanza deve essere dispari.`,
     done: it`Un urto può depositare una figura dove si vuole. Una macchina che costruisce comincia da qui.`,
   },
   'one-ring': {
     title: it`L’anello`,
-    text: it`Dall’incontro di due alianti deve restare un anello, e niente altro.`,
+    text: it`Dall’incontro di due alianti deve restare un anello, e null’altro.`,
     hint: it`I due vengono di nuovo l’uno verso l’altro sulla stessa linea. Questa volta la distanza deve essere pari.`,
     done: it`Un passo in più o in meno alla partenza, e la figura che resta è un’altra.`,
   },
   'one-block': {
     title: it`Un blocco`,
-    text: it`Dall’incontro di due alianti deve restare un blocco, e niente altro. I posti rossi, vicino alla riva, non devono essere toccati.`,
+    text: it`Dall’incontro di due alianti deve restare un blocco, e null’altro. I posti rossi, vicino alla riva, non devono essere toccati.`,
     hint: it`Il secondo aliante arrivi di lato, ad angolo retto.`,
     done: it`Con incontri come questo si depositano blocchi dove si vuole, e con i blocchi si compongono figure più grandi.`,
   },
   hives: {
     title: it`Una fattoria in due`,
-    text: it`Dall’incontro di due alianti devono restare quattro alveari, e niente altro.`,
+    text: it`Dall’incontro di due alianti devono restare quattro alveari, e null’altro.`,
     hint: it`Di nuovo ad angolo retto. I due si toccano quasi subito.`,
     done: it`Dieci sassi in cammino ne lasciano ventiquattro immobili.`,
   },
@@ -247,7 +247,7 @@ export const CHARGES = {
   },
   triangles: {
     title: it`Quattro triangoli`,
-    text: it`Dall’incontro di due alianti devono restare quattro triangoli, e niente altro.`,
+    text: it`Dall’incontro di due alianti devono restare quattro triangoli, e null’altro.`,
     hint: it`Il secondo viene dalla direzione opposta, su una linea spostata di quattro posti.`,
     done: it`I due alianti avevano venti sassi, i quattro triangoli ne hanno dodici. In questo mondo nemmeno il numero si conserva.`,
   },
@@ -259,13 +259,13 @@ export const CHARGES = {
   },
   loaves: {
     title: it`La pagnotta`,
-    text: it`Dall’incontro di due alianti deve restare una pagnotta, e niente altro.`,
+    text: it`Dall’incontro di due alianti deve restare una pagnotta, e null’altro.`,
     hint: it`Il secondo viene dalla direzione opposta, due righe più in basso.`,
     done: it`Fra le figure immobili che restano dopo un inizio a caso la pagnotta viene terza, dopo il blocco e l’alveare.`,
   },
   three: {
     title: it`Tre per un pulsar`,
-    text: it`Due alianti sono in cammino. Se ne posi un terzo, in modo che resti un pulsar e niente altro.`,
+    text: it`Due alianti sono in cammino. Se ne posi un terzo, in modo che resti un pulsar e null’altro.`,
     hint: it`Arriva dal basso a destra, nella direzione opposta al primo. Parte cinque posti a destra del centro e sei più in basso.`,
     done: it`Tre alianti di cinque sassi costruiscono una figura che ne ha fino a settantadue e batte in tre tempi.`,
   },

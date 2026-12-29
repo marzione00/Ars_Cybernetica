@@ -1,6 +1,6 @@
 ## La fucina
 
-Il vulcano di Themis porta il nome di Tifone, il figlio di Gaia che Zeus schiacciò sotto l’Etna. Nel *Prometeo incatenato* Efesto siede sulla cima dello stesso monte e vi batte il metallo incandescente. Da quella fucina prende il nome questa pagina, nella quale si costruiscono e si modificano i sistemi dei capitoli.
+Zeus schiacciò sotto l’Etna Tifone, il figlio di Gaia. Il vulcano di Themis ne porta il nome. Nel *Prometeo incatenato* Efesto siede sulla cima di quel monte e vi batte il metallo incandescente, e dalla sua fucina prende il nome questa pagina, nella quale si costruiscono e si modificano i sistemi dei capitoli.
 
 La pagina ha tre parti: gli esempi con gli esercizi e questa guida, il programma, il sistema che esso descrive. Su uno schermo stretto se ne vede una alla volta. Il pulsante **Esegui** porta il programma alla fine e ne mostra i valori. **Al rallentatore** e **Passo** lo seguono un’istruzione alla volta, e una frase dice ogni volta che cosa è stato calcolato.
 

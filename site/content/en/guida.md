@@ -1,6 +1,6 @@
 ## The forge
 
-The volcano of Themis bears the name of Typhon, the son of Gaia whom Zeus crushed under Etna. In *Prometheus Bound* Hephaestus sits on the top of the same mountain and beats the glowing metal there. From that forge this page takes its name: here the systems of the chapters are built and modified.
+Zeus crushed Typhon, the son of Gaia, under Etna. The volcano of Themis bears his name. In *Prometheus Bound* Hephaestus sits on the top of that mountain and beats the glowing metal there, and from his forge this page takes its name, on which the systems of the chapters are built and modified.
 
 The page has three parts: the examples with the exercises and this guide, the program, the system that it describes. On a narrow screen they are seen one at a time. The **Run** button takes the program to its end and shows its values. **Slow motion** and **Step** follow it one instruction at a time, and each time a sentence says what has been computed.
 

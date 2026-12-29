@@ -2688,8 +2688,8 @@ export default {
     'In two territories Viridia already has four colonies, and with five a virus may arrive. Book “Restrain”, which for a turn leaves it as it is.',
   'Si scelga Anhela. Da ora ciascuna vivrà bene anche sul terreno dell’altra, come se l’avesse sempre accanto.':
     'Choose Anhela. From now on each will live well on the other’s ground too, as if it always had the other beside it.',
-  'Il virus ha trovato Textoria, che era la più fitta. Da qui si gioca liberi. Si tenga d’occhio la temperatura: sotto zero e sopra quaranta gradi perdono tutti.':
-    'The virus has found Textoria, which was the densest. From here on the match is free. Keep an eye on the temperature: below zero and above forty degrees everybody loses.',
+  'Il virus ha trovato Textoria, che era la più fitta. Da qui la partita è libera. Si osservi la temperatura: sotto zero e sopra quaranta gradi perdono tutti.':
+    'The virus has found Textoria, which was the densest. From here the match is free. Watch the temperature: below zero and above forty degrees everybody loses.',
   // game/hand.mjs
   'Mutazioni offerte': 'Mutations on offer',
   // game/herald.mjs
@@ -2697,19 +2697,19 @@ export default {
   // game/history.mjs
   'Il Sole debole': 'The faint Sun',
   'Quattro miliardi di anni fa': 'Four billion years ago',
-  'Il Sole dà un quarto di luce in meno di oggi, e l’isola è quasi gelata. Il lettore governa Fermenta, un microbo del fango che prende il carbonio e lascia metano.':
-    'The Sun gives a quarter less light than today, and the island is almost frozen. The reader governs Fermenta, a microbe of the mud that takes carbon and gives off methane.',
+  'Il Sole dà un quarto di luce in meno di oggi, e l’isola è quasi gelata. Nel fango vive Fermenta, un microbo che prende il carbonio e lascia metano. Il lettore la governa.':
+    'The Sun gives a quarter less light than today, and the island is almost frozen. In the mud lives Fermenta, a microbe that takes carbon and leaves methane. The reader governs it.',
   'Un’unità di metano scalda quanto due di carbonio. Viridia intanto consuma carbonio, Messoria consuma metano, e l’aria si raffredda. L’isola vivrà se Fermenta saprà scaldarla in tempo.':
     'A unit of methane warms as much as two of carbon. Meanwhile Viridia consumes carbon, Messoria consumes methane, and the air cools. The island will live if Fermenta can warm it in time.',
   'L’isola è tiepida': 'The island is warm',
   'Fermenta ha scaldato l’isola con ciò che abbandonava, e l’ha resa abitabile anche per le altre specie.':
     'Fermenta has warmed the island with what it left behind, and has made it habitable for the other species too.',
-  'Quattro miliardi di anni fa la Terra riceveva un quarto di luce in meno, eppure aveva mari liquidi. Fra le spiegazioni vi è un’aria ricca di anidride carbonica e di metano. Secondo James Kasting microbi simili a Fermenta avrebbero potuto produrne abbastanza da impedire il gelo. La composizione di quell’aria resta incerta.':
-    'Four billion years ago the Earth received a quarter less light, and yet it had liquid seas. One explanation is an air rich in carbon dioxide and methane. According to James Kasting microbes similar to Fermenta could have produced enough of it to prevent the frost. The composition of that air remains uncertain.',
+  'Quattro miliardi di anni fa la Terra riceveva un quarto di luce in meno, e aveva mari liquidi. Fra le spiegazioni vi è un’aria ricca di anidride carbonica e di metano. Secondo James Kasting microbi simili a Fermenta avrebbero potuto produrne abbastanza da impedire il gelo. La composizione di quell’aria resta incerta.':
+    'Four billion years ago the Earth received a quarter less light, and had liquid seas. Among the explanations is an air rich in carbon dioxide and in methane. According to James Kasting microbes similar to Fermenta could have produced enough of it to prevent the frost. The composition of that air remains uncertain.',
   'La Grande Ossidazione': 'The Great Oxidation',
   'Due miliardi e quattrocento milioni di anni fa': 'Two billion four hundred million years ago',
-  'Il lettore governa Viridia, un’alga che ha imparato a nutrirsi di luce e lascia ossigeno. Il mare è verde di ferro disciolto, e una foschia di metano tiene calda l’isola sotto un Sole ancora debole.':
-    'The reader governs Viridia, an alga that has learnt to feed on light and gives off oxygen. The sea is green with dissolved iron, and a haze of methane keeps the island warm under a Sun that is still faint.',
+  'Il mare è verde di ferro disciolto, e una foschia di metano tiene calda l’isola sotto un Sole ancora debole. Il lettore governa Viridia, un’alga che ha imparato a nutrirsi di luce e lascia ossigeno.':
+    'The sea is green with dissolved iron, and a haze of methane keeps the island warm under a Sun that is still faint. The reader governs Viridia, an alga that has learnt to feed on light and leaves oxygen.',
   'Finché c’è ferro, il mare trattiene quell’ossigeno. Poi il metano comincerà a bruciare, e l’isola a raffreddarsi. Fermenta e Messoria non lo hanno mai incontrato, e ne saranno avvelenate.':
     'As long as there is iron, the sea holds that oxygen back. Then the methane will begin to burn, and the island to cool. Fermenta and Messoria have never met oxygen, and it will poison them.',
   'L’età dell’ossigeno': 'The age of oxygen',
@@ -2725,8 +2725,8 @@ export default {
     'On Earth oxygen appeared in the air for good about 2,400 million years ago, through the work of the blue-green algae. According to Robert Kopp and his colleagues the loss of methane could have covered the planet with ice in about a million years. Those who could not bear oxygen survived in the mud, where they still live.',
   'La vita in comune': 'Living together',
   'Fra due e un miliardo di anni fa': 'Between two and one billion years ago',
-  'L’ossigeno si è diffuso ovunque, e avvelena chi non lo sa usare. Il lettore governa Anhela, che ha imparato a respirarlo. Fermenta vive nel fango, e ne è minacciata.':
-    'Oxygen has spread everywhere, and poisons those who cannot use it. The reader governs Anhela, which has learnt to breathe it. Fermenta lives in the mud, and is threatened by it.',
+  'L’ossigeno si è diffuso ovunque, e avvelena chi non lo sa usare. Nel fango Fermenta ne è minacciata. Anhela ha imparato a respirarlo, e il lettore la governa.':
+    'Oxygen has spread everywhere, and poisons those who do not know how to use it. In the mud Fermenta is threatened by it. Anhela has learnt to breathe it, and the reader governs it.',
   'Se le due specie si fondono, Anhela consuma l’ossigeno per entrambe e Fermenta smette di temerlo. Devono prima abitare lo stesso territorio, e qualcun altro potrebbe arrivare prima.':
     'If the two species merge, Anhela consumes the oxygen for both and Fermenta no longer fears it. They must first live in the same territory, and someone else might get there before.',
   'Una cellula nuova': 'A new cell',
@@ -2747,8 +2747,8 @@ export default {
     'Rocks between six and seven hundred million years old hold the boulders that glaciers left near the equator. According to Joseph Kirschvink the Earth came out of it thanks to the volcanoes, which for millions of years poured carbon dioxide into an air from which the rocks, covered with ice, no longer removed it.',
   'Le prime foreste': 'The first forests',
   'Trecentottanta milioni di anni fa': 'Three hundred and eighty million years ago',
-  'L’aria è calda e satura di carbonio. Il lettore governa Textoria, che scioglie le pietre con il carbonio e ne ricava sali.':
-    'The air is hot and full of carbon. The reader governs Textoria, which dissolves the stones with carbon and draws salts from them.',
+  'L’aria è calda e satura di carbonio. Con quel carbonio Textoria scioglie le pietre, e ne ricava sali. Il lettore la governa.':
+    'The air is warm and saturated with carbon. With that carbon Textoria dissolves the stones, and obtains salts from them. The reader governs it.',
   'Togliere carbonio rinfresca l’isola, e per un tratto giova a tutti. Textoria può però spingersi troppo oltre, e Nubilia trasforma i suoi sali in nubi che raffreddano ancora.':
     'Removing carbon refreshes the island, and for a while it benefits everybody. Textoria may however go too far, and Nubilia turns its salts into clouds that cool it further.',
   'L’ombra delle foreste': 'The shade of the forests',
@@ -2802,8 +2802,8 @@ export default {
     'In 1750 the air contained about 278 parts per million of carbon dioxide, in 2025 about 425. The rocks consume it, over times far longer than ours. Timothy Lenton and Bruno Latour gave the name Gaia 2.0 to an Earth in which part of the regulation is conscious.',
   'La sera del Sole': 'The evening of the Sun',
   'Fra un miliardo di anni': 'A billion years from now',
-  'Il Sole è cresciuto, e a ogni turno scalda di più. Togliere carbonio dall’aria rinfresca l’isola, e insieme affama chi se ne nutre.':
-    'The Sun has grown, and warms more at every turn. Removing carbon from the air refreshes the island, and at the same time starves those who feed on it.',
+  'Il Sole è cresciuto, e a ogni turno scalda di più. Chi toglie carbonio dall’aria rinfresca l’isola, e affama chi se ne nutre.':
+    'The Sun has grown, and warms more at every turn. Whoever takes carbon from the air cools the island, and starves those who feed on it.',
   'Il lettore governa Nubilia, che trasforma i sali in nubi. Senza Textoria non avrebbe sali, e senza le altre specie Textoria non avrebbe carbonio.':
     'The reader governs Nubilia, which turns salts into clouds. Without Textoria it would have no salts, and without the other species Textoria would have no carbon.',
   'Una lunga sera': 'A long evening',
@@ -2893,8 +2893,8 @@ export default {
     'The island is habitable, and another species has gained more from it than {0}.',
   'Nessuno escluso': 'Nobody left out',
   'tutte le specie sono ancora sull’isola': 'every species is still on the island',
-  'L’isola è abitabile, e ha perduto per sempre qualcuno dei suoi abitanti.':
-    'The island is habitable, and has lost some of its inhabitants for ever.',
+  'L’isola è abitabile, e ha perduto qualcuno dei suoi abitanti.':
+    'The island is habitable, and has lost some of its inhabitants.',
   'Popolo numeroso': 'A numerous people',
   'almeno {0} colonie di {1}': 'at least {0} colonies of {1}',
   '{0} è sopravvissuta con poche colonie, e il suo futuro è incerto.':
@@ -3097,8 +3097,8 @@ export default {
   'Stretto della Sonda, 1883-1930': 'Sunda Strait, 1883–1930',
   'Nell’agosto del 1883 un’eruzione coprì di cenere rovente ciò che rimaneva di Krakatoa. Tre anni dopo vi crescevano undici specie di felci. Nel 1897 l’interno era una prateria, e verso il 1930 un bosco.':
     'In August 1883 an eruption covered what remained of Krakatoa with burning ash. Three years later eleven species of ferns were growing there. In 1897 the interior was a grassland, and towards 1930 a forest.',
-  'L’isola del laboratorio è di roccia nuda, e dista quaranta chilometri dalla costa. Si lascia trascorrere il tempo, e si annota l’ordine degli arrivi.':
-    'The island of the laboratory is of bare rock, and lies forty kilometres from the coast. Time is left to pass, and the order of the arrivals is noted.',
+  'Quaranta chilometri di mare separano dalla costa l’isola del laboratorio, che è di roccia nuda. Si lascia trascorrere il tempo, e si annota l’ordine degli arrivi.':
+    'Forty kilometres of sea separate from the coast the island of the laboratory, which is of bare rock. Time is left to pass, and the order of the arrivals is noted.',
   'Avviare il tempo, e attendere le prime felci.': 'Start the time, and wait for the first ferns.',
   'Le felci si sono diffuse nell’anno {0}.': 'The ferns spread in year {0}.',
   'Attendere che l’erba copra metà dell’isola.': 'Wait until grass covers half of the island.',
@@ -3144,8 +3144,8 @@ export default {
     'Increase the harvest again, and observe its effect.',
   'Con un prelievo di {0} il branco si è ridotto a meno di un decimo.':
     'With a harvest of {0} the herd has shrunk to less than a tenth.',
-  'A San Matteo nessuno cacciava, e la caduta venne dalla fame unita all’inverno. Qui l’erba ricresce ogni anno e gli inverni si somigliano, perciò il branco si ferma senza cadere.':
-    'On St Matthew nobody hunted, and the fall came from hunger together with the winter. Here the grass grows back every year and the winters are alike, so the herd stops without falling.',
+  'A San Matteo nessuno cacciava, e la caduta venne dalla fame unita all’inverno. Qui l’erba ricresce ogni anno, gli inverni si somigliano, e il branco si ferma senza cadere.':
+    'On St Matthew nobody hunted, and the fall came from hunger joined with winter. Here the grass grows again every year, the winters are alike, and the herd stops without falling.',
   'Il raccolto massimo, che qui ha superato {0} capre all’anno, si ottiene con un prelievo di poco inferiore a quello che distrugge il branco. Fino a quella soglia il raccolto continua ad aumentare, e nulla annuncia il limite.':
     'The greatest yield, which here has exceeded {0} goats a year, is obtained with a harvest slightly smaller than the one that destroys the herd. Up to that threshold the yield goes on increasing, and nothing announces the limit.',
   'Capre e cani a Juan Fernández': 'Goats and dogs on Juan Fernández',
@@ -3634,7 +3634,7 @@ export default {
   'È la trottola, che ha ora tre sassi e ora quattro.':
     'It is the top, which now has three stones and now four.',
   'I quattro semafori': 'The four traffic lights',
-  'Con non più di sei sassi ottenere quattro lampeggiatori, e niente altro.':
+  'Con non più di sei sassi ottenere quattro lampeggiatori, e null’altro.':
     'With no more than six stones, obtain four blinkers, and nothing else.',
   'Tre sassi in fila e uno sopra quello di mezzo bastano. Cinque in fila impiegano meno tempo.':
     'Three stones in a row and one above the middle one are enough. Five in a row are quicker.',
@@ -3701,10 +3701,10 @@ export default {
   'Sul selciato nulla avanza più di un posto per generazione. I rami più veloci che sono stati trovati ne impiegano nove per cinque passi.':
     'On the pavement nothing advances by more than one place per generation. The fastest branches that have been found take nine for five steps.',
   'Quattro alveari': 'Four beehives',
-  'Con non più di sette sassi ottenere quattro alveari, e niente altro.':
+  'Con non più di sette sassi ottenere quattro alveari, e null’altro.':
     'With no more than seven stones, obtain four beehives, and nothing else.',
   'Sette sassi in fila.': 'Seven stones in a row.',
-  'I giocatori inglesi chiamano questo gruppo «honey farm», la fattoria del miele. Bastano sei sassi, e con sette in fila si fa prima.':
+  'I giocatori inglesi chiamano questo gruppo «honey farm», la fattoria del miele. Bastano sei sassi, e con sette in fila il cerchio si raggiunge prima.':
     'Players call this group a honey farm. Six stones are enough, and seven in a row are quicker.',
   'Cinque sassi, molto rumore': 'Five stones, much noise',
   'Con non più di cinque sassi, far durare il cambiamento almeno duecento generazioni.':
@@ -3749,7 +3749,7 @@ export default {
   'Fra i 2.324.784 modi di posare sei sassi in un cerchio di sette posti, soltanto 36 arrivano a quaranta generazioni.':
     'Of the 2,324,784 ways of laying six stones in a circle seven places wide, only 36 reach forty generations.',
   'Il primo passo': 'The first step',
-  'Con non più di sei sassi ottenere un aliante, e niente altro.':
+  'Con non più di sei sassi ottenere un aliante, e null’altro.':
     'With no more than six stones, obtain a glider, and nothing else.',
   'Tre sassi in fila. Uno sopra l’ultimo. Uno ancora più in alto, sopra quello di mezzo.':
     'Three stones in a row. One above the last. One higher still, above the middle one.',
@@ -3805,14 +3805,14 @@ export default {
   'Due segnali possono passare per lo stesso luogo, purché in momenti diversi.':
     'Two signals can pass through the same spot, provided they do so at different moments.',
   'I gemelli': 'The twins',
-  'Con non più di otto sassi ottenere due alianti, e niente altro.':
+  'Con non più di otto sassi ottenere due alianti, e null’altro.':
     'With no more than eight stones, obtain two gliders, and nothing else.',
   'In alto una piccola V di tre sassi. Sotto la punta un altro sasso, poi due affiancati, poi uno di lato.':
     'At the top a small V of three stones. Under its tip another stone, then two side by side, then one to the side.',
   'Fra i 480.700 modi di posare sette sassi in un quadrato di cinque posti per cinque, soltanto ventiquattro danno due alianti soli.':
     'Of the 480,700 ways of laying seven stones in a square five places by five, only twenty-four give two gliders alone.',
   'L’astronave': 'The spaceship',
-  'Con non più di nove sassi ottenere un’astronave, e niente altro.':
+  'Con non più di nove sassi ottenere un’astronave, e null’altro.':
     'With no more than nine stones, obtain a spaceship, and nothing else.',
   'La figura è fra quelle del pannello «Figure». Si guardi com’è fatta, e la si copi un sasso alla volta.':
     'The shape is among those of the panel “Shapes”. Look at how it is made, and copy it one stone at a time.',
@@ -3826,28 +3826,28 @@ export default {
   'I due segnali si sono cancellati. La maggior parte degli urti lascia invece qualche resto.':
     'The two signals have cancelled each other. Most collisions leave some remains instead.',
   'Costruzione per urto': 'Building by collision',
-  'Dall’incontro di due alianti deve restare una coppia, e niente altro.':
+  'Dall’incontro di due alianti deve restare una coppia, e null’altro.':
     'From the meeting of two gliders a pair must remain, and nothing else.',
   'I due devono venirsi incontro sulla stessa linea, e la loro distanza deve essere dispari.':
     'The two must come towards each other along the same line, and their distance must be odd.',
   'Un urto può depositare una figura dove si vuole. Una macchina che costruisce comincia da qui.':
     'A collision can lay a shape wherever one likes. A machine that builds begins from here.',
   'L’anello': 'The ring',
-  'Dall’incontro di due alianti deve restare un anello, e niente altro.':
+  'Dall’incontro di due alianti deve restare un anello, e null’altro.':
     'The meeting of two gliders must leave a ring, and nothing else.',
   'I due vengono di nuovo l’uno verso l’altro sulla stessa linea. Questa volta la distanza deve essere pari.':
     'The two come towards each other on the same line again. This time the distance must be even.',
   'Un passo in più o in meno alla partenza, e la figura che resta è un’altra.':
     'One step more or less at the start, and the shape that remains is another.',
   'Un blocco': 'A block',
-  'Dall’incontro di due alianti deve restare un blocco, e niente altro. I posti rossi, vicino alla riva, non devono essere toccati.':
+  'Dall’incontro di due alianti deve restare un blocco, e null’altro. I posti rossi, vicino alla riva, non devono essere toccati.':
     'The meeting of two gliders must leave a block, and nothing else. The red places, near the shore, must not be touched.',
   'Il secondo aliante arrivi di lato, ad angolo retto.':
     'The second glider should arrive from the side, at a right angle.',
   'Con incontri come questo si depositano blocchi dove si vuole, e con i blocchi si compongono figure più grandi.':
     'With meetings like this one blocks are deposited wherever one likes, and with blocks larger shapes are composed.',
   'Una fattoria in due': 'A farm for two',
-  'Dall’incontro di due alianti devono restare quattro alveari, e niente altro.':
+  'Dall’incontro di due alianti devono restare quattro alveari, e null’altro.':
     'The meeting of two gliders must leave four beehives, and nothing else.',
   'Di nuovo ad angolo retto. I due si toccano quasi subito.':
     'At a right angle again. The two touch almost at once.',
@@ -3861,7 +3861,7 @@ export default {
   'Con un urto solo la direzione si inverte. Sugli esagoni, in oltre tre milioni di urti provati, nessuno ha deviato un aliante.':
     'With a single collision the direction is reversed. On hexagons, in more than three million collisions tried, none has deflected a glider.',
   'Quattro triangoli': 'Four triangles',
-  'Dall’incontro di due alianti devono restare quattro triangoli, e niente altro.':
+  'Dall’incontro di due alianti devono restare quattro triangoli, e null’altro.':
     'The meeting of two gliders must leave four triangles, and nothing else.',
   'Il secondo viene dalla direzione opposta, su una linea spostata di quattro posti.':
     'The second comes from the opposite direction, on a line shifted by four places.',
@@ -3875,14 +3875,14 @@ export default {
   'Dieci sassi bastano per molte centinaia di generazioni. Un posto di differenza alla partenza cambia tutto ciò che segue.':
     'Ten stones are enough for many hundreds of generations. One place of difference at the start changes everything that follows.',
   'La pagnotta': 'The loaf',
-  'Dall’incontro di due alianti deve restare una pagnotta, e niente altro.':
+  'Dall’incontro di due alianti deve restare una pagnotta, e null’altro.':
     'The meeting of two gliders must leave a loaf, and nothing else.',
   'Il secondo viene dalla direzione opposta, due righe più in basso.':
     'The second comes from the opposite direction, two rows lower.',
   'Fra le figure immobili che restano dopo un inizio a caso la pagnotta viene terza, dopo il blocco e l’alveare.':
     'Among the still shapes that remain after a random beginning the loaf comes third, after the block and the beehive.',
   'Tre per un pulsar': 'Three for a pulsar',
-  'Due alianti sono in cammino. Se ne posi un terzo, in modo che resti un pulsar e niente altro.':
+  'Due alianti sono in cammino. Se ne posi un terzo, in modo che resti un pulsar e null’altro.':
     'Two gliders are on their way. Lay a third one, so that a pulsar remains and nothing else.',
   'Arriva dal basso a destra, nella direzione opposta al primo. Parte cinque posti a destra del centro e sei più in basso.':
     'It arrives from the lower right, in the direction opposite to the first. It starts five places to the right of the centre and six lower.',

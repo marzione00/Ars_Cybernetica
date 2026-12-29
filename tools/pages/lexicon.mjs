@@ -43,8 +43,8 @@ ${own.map(one => article(where, one)).join('\n')}
   const main = `  <main class="page lexicon" id="testo">
     <h1>${both('Lessico', 'Lexicon')}</h1>
     <p class="lead">${both(
-      `Le ${ENTRIES.length} nozioni del percorso, ciascuna con il suo significato e con ciò che le corrisponde in altri campi. La stessa forma ritorna in una macchina, in un corpo, in un branco e in un pianeta, e il confronto indica dove la somiglianza si arresta.`,
-      `The ${ENTRIES.length} notions of the path, each with its meaning and with what answers to it in other fields. The same form returns in a machine, in a body, in a herd and in a planet, and the comparison shows where the likeness stops.`,
+      `La stessa forma ritorna in una macchina, in un corpo, in un branco e in un pianeta. Il lessico raccoglie le ${ENTRIES.length} nozioni del percorso, ciascuna con il suo significato e con ciò che le corrisponde in altri campi. Il confronto indica dove la somiglianza si arresta.`,
+      `The same form returns in a machine, in a body, in a herd and in a planet. The lexicon gathers the ${ENTRIES.length} notions of the path, each with its meaning and with what answers to it in other fields. The comparison shows where the likeness stops.`,
     )}</p>
     <div id="search" data-areas="${escape(JSON.stringify(AREAS.map(([id, name]) => [id, name])))}"></div>
     <nav class="letters" aria-label="${both('Lettere', 'Letters')}">

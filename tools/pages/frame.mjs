@@ -59,8 +59,8 @@ export const LABS = [
     symbol: 'selciato',
     title: 'Ludus Vitae',
     about: both(
-      'Il gioco della vita sulle colonne di Themis, in rilievo. Sessanta sfide in sei regioni, una sfida nuova ogni giorno, un duello a due colori, l’atlante di tutte le regole.',
-      'The game of life on the columns of Themis, in relief. Sixty challenges in six regions, a new challenge every day, a duel in two colours, the atlas of all the rules.',
+      'Sulle colonne di Themis, in rilievo, il gioco della vita. Vi si trovano sessanta sfide in sei regioni, una sfida nuova ogni giorno, un duello a due colori, l’atlante di tutte le regole.',
+      'On the columns of Themis, in relief, the game of life. There are sixty challenges in six regions, a new challenge every day, a duel in two colours, the atlas of all the rules.',
     ),
     rooms: [
       {
@@ -89,7 +89,7 @@ export const LABS = [
     symbol: 'lampade',
     title: both('Le lampade di Kauffman', 'Kauffman’s lamps'),
     about: both(
-      'Una rete di lampade che si guardano l’un l’altra. Si accendono con le dita, e la rete trova da sé la propria figura.',
+      'Una rete di lampade che si guardano l’una l’altra. Si accendono con le dita, e la rete trova da sé la propria figura.',
       'A network of lamps that watch one another. Light them with a finger, and the network finds its own pattern.',
     ),
   },
@@ -99,8 +99,8 @@ export const LABS = [
     symbol: 'insula',
     title: 'Insula Nova',
     about: both(
-      'Un’isola in rilievo sulla quale introdurre o togliere una specie. Otto esperimenti celebri dell’ecologia, da Krakatoa alla stella di Paine, con un’isola di controllo per il confronto.',
-      'An island in relief on which to introduce or take away a species. Eight famous experiments of ecology, from Krakatoa to the starfish of Paine, with a control island for comparison.',
+      'Un’isola in rilievo, sulla quale il lettore introduce o toglie una specie. Vi si ripetono otto esperimenti celebri dell’ecologia, da Krakatoa alla stella di Paine, con un’isola di controllo per il confronto.',
+      'An island in relief, on which the reader introduces or takes away a species. Eight famous experiments of ecology are made again there, from Krakatoa to the starfish of Paine, with a control island for comparison.',
     ),
   },
   {
@@ -109,7 +109,7 @@ export const LABS = [
     symbol: 'pianeta',
     title: both('Laboratorio planetario', 'Planetary laboratory'),
     about: both(
-      'Vulcani, rocce, ghiaccio, microbi e margherite. Per quanto tempo un pianeta resta abitabile dipende da chi vi si trova, e da quando.',
+      'Vulcani, rocce, ghiaccio, microbi e margherite. Quanto a lungo un pianeta resti abitabile dipende da chi vi si trova, e da quando.',
       'Volcanoes, rocks, ice, microbes and daisies. For how long a planet remains habitable depends on who is found there, and when.',
     ),
   },
@@ -119,8 +119,8 @@ export const LABS = [
     symbol: 'coabitanti',
     title: both('Coabitanti', 'Cohabitants'),
     about: both(
-      'Un gioco in rilievo sui territori di Themis. Sei specie si contendono il terreno e respirano la stessa aria, da una a quattro persone allo stesso schermo. Se il clima si guasta perdono tutte.',
-      'A game in relief on the territories of Themis. Six species contend for the ground and breathe the same air, with one to four people at the same screen. If the climate is ruined they all lose.',
+      'Sei specie si contendono i territori di Themis, e respirano la stessa aria. Se il clima si guasta perdono tutte. È un gioco in rilievo, da una a quattro persone allo stesso schermo.',
+      'Six species contend for the territories of Themis, and breathe the same air. If the climate is ruined they all lose. It is a game in relief, for one to four people at the same screen.',
     ),
   },
 ];

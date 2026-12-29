@@ -46,8 +46,8 @@ export const ECOLOGY = [
     id: 'dipendenza-densita',
     term: ['Dipendenza dalla densità', 'Density dependence'],
     about: [
-      'L’effetto del numero degli individui sulla mortalità o sulla natalità di ciascuno. Soltanto cause di questo genere regolano una popolazione, mentre le altre ne determinano il numero senza trattenerlo.',
-      'The effect of the number of individuals on the mortality or on the birth rate of each. Only causes of this kind regulate a population, while the others determine its number without holding it.',
+      'L’effetto del numero degli individui sulla mortalità o sulla natalità di ciascuno. Soltanto cause di questo genere regolano una popolazione. Le altre ne determinano il numero senza trattenerlo.',
+      'The effect of the number of individuals on the mortality or on the birth rate of each. Only causes of this kind regulate a population. The others determine its number without holding it.',
     ],
     elsewhere: [
       'La retroazione negativa nel linguaggio dell’ecologia, che distingue ciò che determina una grandezza da ciò che la regola.',
@@ -228,8 +228,8 @@ export const ECOLOGY = [
     id: 'rete-alimentare',
     term: ['Rete alimentare', 'Food web'],
     about: [
-      'L’insieme dei legami fra chi mangia e chi è mangiato. Robert May mostrò che una rete formata a caso diventa instabile al crescere delle specie e dei legami, sicché la struttura delle reti reali richiede una spiegazione.',
-      'The set of links between those who eat and those who are eaten. Robert May showed that a web formed at random becomes unstable as species and links grow, so that the structure of real webs calls for an explanation.',
+      'L’insieme dei legami fra chi mangia e chi è mangiato. Robert May mostrò che una rete formata a caso diventa instabile al crescere delle specie e dei legami. La struttura delle reti reali richiede una spiegazione.',
+      'The set of links between those who eat and those who are eaten. Robert May showed that a web formed at random becomes unstable as species and links grow. The structure of real webs calls for an explanation.',
     ],
     elsewhere: [
       'La rete di Gardner e Ashby, dalla quale May partì, e le dipendenze fra i programmi di un sistema.',

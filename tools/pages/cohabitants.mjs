@@ -57,7 +57,7 @@ export const cohabitantsPage = () =>
       'A game in relief of six species that contend for an island and share its air: if the climate is ruined everybody loses.',
     ),
     lead: both(
-      'Sei specie abitano i trentasei territori di un’isola, e ciascuna si nutre di ciò che un’altra abbandona. Vince chi in dodici turni raccoglie più punti, purché alla fine l’isola sia ancora abitabile. Se gela o si scalda troppo perdono tutti. Dieci scenari portano le stesse specie attraverso la storia della Terra.',
+      'Sei specie abitano i trentasei territori di un’isola, e ciascuna si nutre di ciò che un’altra abbandona. In dodici turni vince chi raccoglie più punti, purché alla fine l’isola sia ancora abitabile. Se gela, o si scalda troppo, perdono tutti. Dieci scenari portano le stesse specie attraverso la storia della Terra.',
       'Six species live on the thirty-six territories of an island, and each feeds on what another leaves behind. Whoever collects most points in twelve turns wins, provided that at the end the island is still habitable. If it freezes or grows too hot everybody loses. Ten scenarios take the same species through the history of the Earth.',
     ),
     text: of =>
@@ -78,7 +78,7 @@ export const cohabitantsPage = () =>
               'A colony lives well where food abounds, the temperature is close to the one it prefers and the ground is its own. It benefits from being near a species with which it exchanges something. Two species that merge enjoy this advantage everywhere, and each regards the other’s ground as its own too. A territory has room for six colonies. Where five or more belong to the same species a virus may arrive, and at every turn the densest population of the island is halved.',
             ),
             both(
-              'Il carbonio e il metano scaldano l’aria, e la stella cresce di un grado e quattro decimi a ogni turno. Il Tifone emette sempre un poco di carbonio, e ogni tanto una quantità maggiore, oppure cenere che oscura il Sole per un turno.',
+              'Il carbonio e il metano scaldano l’aria, e la stella cresce di un grado e quattro decimi a ogni turno. Il Tifone emette sempre un poco di carbonio, di tanto in tanto una quantità maggiore, oppure cenere che oscura il Sole per un turno.',
               'Carbon and methane warm the air, and the star grows by one degree and four tenths at every turn. Typhon always emits a little carbon, and now and then a larger quantity, or ash that darkens the Sun for a turn.',
             ),
           ],
@@ -106,7 +106,7 @@ export const cohabitantsPage = () =>
               'The cards of the actions show how many colonies and what temperature would follow, if the others stood still. The territories on offer are green where a new colony would flourish, yellow where it would resist, red where it would suffer.',
             ),
             both(
-              'Le leggi delle dieci isole sono state cercate con migliaia di partite simulate. Chi riposa sempre non ottiene mai i tre sigilli. Chi bada soltanto al turno presente li ottiene qualche volta, e chi guarda lontano molto più spesso. A distinguerli è quasi sempre la rinuncia a una crescita immediata.',
+              'Le leggi delle dieci isole sono state cercate con migliaia di partite simulate. Chi riposa sempre non ottiene mai i tre sigilli. Chi considera soltanto il turno presente li ottiene qualche volta, chi guarda lontano molto più spesso. A distinguerli è quasi sempre la rinuncia a una crescita immediata.',
               'The laws of the ten islands were sought with thousands of simulated matches. Whoever always rests never wins the three seals. Whoever minds only the present turn wins them now and then, and whoever looks far ahead much more often. What sets them apart is almost always giving up an immediate growth.',
             ),
           ],
@@ -115,12 +115,12 @@ export const cohabitantsPage = () =>
           both('La domanda', 'The question'),
           [
             both(
-              `Il gioco mette alla prova la domanda di Ars Cybernetica. Nessuno governa l’isola, e ognuno cerca il proprio vantaggio. Può accadere che la temperatura si regoli ugualmente? Accade spesso quando ogni specie sta peggio al crescere del proprio effetto, che è la condizione delle margherite del ${of('daisyworld')}. Accade di rado quando ciascuna prospera nel clima che produce. Il ${of('regolatori')} discute i risultati di molte partite giocate senza lettori, che si possono ripetere dal pannello «Partita».`,
-              `The game puts the question of Ars Cybernetica to the test. Nobody governs the island, and each seeks its own advantage. Can the temperature regulate itself all the same? It often does when every species is worse off as its own effect grows, which is the condition of the daisies of ${of('daisyworld')}. It rarely does when each thrives in the climate that it produces. ${of('regolatori', true)} discusses the results of many matches played without readers, which can be repeated from the panel “Match”.`,
+              `Nessuno governa l’isola, e ognuno cerca il proprio vantaggio. Il gioco mette alla prova la domanda di Ars Cybernetica, se la temperatura possa regolarsi ugualmente. Accade spesso quando ogni specie sta peggio al crescere del proprio effetto, che è la condizione delle margherite del ${of('daisyworld')}. Accade di rado quando ciascuna prospera nel clima che produce. Il ${of('regolatori')} discute i risultati di molte partite giocate senza lettori, che si possono ripetere dal pannello «Partita».`,
+              `Nobody governs the island, and each seeks its own advantage. The game puts to the test the question of Ars Cybernetica, whether the temperature can regulate itself all the same. It often does when every species is worse off as its own effect grows, which is the condition of the daisies of ${of('daisyworld')}. It rarely does when each thrives in the climate that it produces. ${of('regolatori', true)} discusses the results of many matches played without readers, which can be repeated from the panel “Match”.`,
             ),
             both(
-              `Le nubi di Nubilia ricordano un’ipotesi che Lovelock propose nel 1987 con Charlson, Andreae e Warren, e che le misure non hanno confermato. Il ${of('cicli')} ne racconta la storia. Per questo la regola si può spegnere, e il confronto fra le due isole è istruttivo. La fusione fra due specie segue l’idea di Lynn Margulis, alla quale è dedicato il ${of('simbiosi')}. I virus colpiscono la popolazione più fitta perché un contagio dipende da quanto gli ospiti sono vicini, come mostra il ${of('contagio')}.`,
-              `The clouds of Nubilia recall a hypothesis that Lovelock put forward in 1987 with Charlson, Andreae and Warren, and that measurements have not confirmed. ${of('cicli', true)} tells its story. For this reason the rule can be switched off, and the comparison between the two islands is instructive. The merging of two species follows the idea of Lynn Margulis, to whom ${of('simbiosi')} is devoted. The viruses strike the densest population because a contagion depends on how close its hosts are, as ${of('contagio')} shows.`,
+              `Le nubi di Nubilia ricordano un’ipotesi che Lovelock propose nel 1987 con Charlson, Andreae e Warren, e che le misure non hanno confermato. Il ${of('cicli')} ne racconta la storia. La regola si può spegnere, e il confronto fra le due isole è istruttivo. La fusione fra due specie segue l’idea di Lynn Margulis, alla quale è dedicato il ${of('simbiosi')}. I virus colpiscono la popolazione più fitta perché un contagio dipende da quanto gli ospiti sono vicini, come mostra il ${of('contagio')}.`,
+              `The clouds of Nubilia recall a hypothesis that Lovelock put forward in 1987 with Charlson, Andreae and Warren, and that measurements have not confirmed. ${of('cicli', true)} tells its story. The rule can be switched off, and the comparison between the two islands is instructive. The merging of two species follows the idea of Lynn Margulis, to whom ${of('simbiosi')} is devoted. The viruses strike the densest population because a contagion depends on how close its hosts are, as ${of('contagio')} shows.`,
             ),
           ],
         ],

@@ -60,8 +60,8 @@ ${chapters.map(card).join('\n')}
         <p class="tools"><a class="button primary" href="${where.home}${CHAPTERS[0].path}/">${both('Comincia dal capitolo 1', 'Begin with chapter 1')}</a> <a class="button" href="${labLink(where)}">${both('Apri la fucina', 'Open the forge')}</a></p>
       </div>
       <p class="lead">${both(
-        'Un percorso interattivo sui sistemi che si regolano, con una fucina per costruirli. La prima parte tratta delle macchine che correggono un errore e dell’ordine che si forma da sé, la seconda dei sistemi immunitari e dei virus informatici, la terza delle popolazioni e delle comunità di viventi, la quarta della biosfera e della teoria di Gaia, la quinta mette a confronto i regolatori incontrati. Il filo che le unisce è una domanda antica, chi governi quando il posto del governatore è vuoto. La accompagna la vicenda di Themis, un’isola vulcanica nella quale quel posto non è mai stato occupato. I calcoli si svolgono nel browser, senza registrazione né installazioni.',
-        'An interactive path through systems that regulate themselves, with a forge to build them. The first part deals with machines that correct an error and with order that forms by itself, the second with immune systems and computer viruses, the third with populations and communities of living things, the fourth with the biosphere and Gaia theory, and the fifth compares the regulators met along the way. The thread that joins them is an ancient question, who governs when the governor’s place is empty. It is accompanied by the story of Themis, a volcanic island where that place has never been filled. The calculations take place in the browser, with no registration and nothing to install.',
+        'Su Themis, un’isola vulcanica, il posto del governatore non è mai stato occupato. Chi governi quando quel posto è vuoto è una domanda antica. Questo percorso interattivo la segue attraverso i sistemi che si regolano, con una fucina per costruirli. La prima parte tratta delle macchine che correggono un errore e dell’ordine che si forma da sé, la seconda dei sistemi immunitari e dei virus informatici, la terza delle popolazioni e delle comunità di viventi. La quarta giunge alla biosfera e alla teoria di Gaia. La quinta mette a confronto i regolatori incontrati. I calcoli si svolgono nel browser, senza registrazione né installazioni.',
+        'On Themis, a volcanic island, the governor’s place has never been filled. Who governs when that place is empty is an ancient question. This interactive path follows it through systems that regulate themselves, with a forge to build them. The first part deals with machines that correct an error and with order that forms by itself, the second with immune systems and computer viruses, the third with populations and communities of living things. The fourth comes to the biosphere and Gaia theory. The fifth compares the regulators met along the way. The calculations take place in the browser, with no registration and nothing to install.',
       )}</p>
     </div>
 ${EN ? '' : '    <p id="english" class="again" lang="en" hidden><a class="button" href="en/" hreflang="en">This site is also available in English</a></p>\n'}    <section class="isle" aria-label="${both('L’isola di Themis', 'The island of Themis')}">
@@ -81,8 +81,8 @@ ${door(
   labLink(where),
   both('La fucina', 'The forge'),
   both(
-    'Ogni esperimento dei capitoli è un programma di poche righe. La fucina lo apre in un editor, lo esegue un’istruzione alla volta e disegna le stringhe, gli andamenti e gli anelli causali che ne risultano.',
-    'Every experiment in the chapters is a program of a few lines. The forge opens it in an editor, runs it one instruction at a time and draws the strings, the courses and the causal loops that result.',
+    'Poche righe di programma stanno dietro a ogni esperimento dei capitoli. La fucina le apre in un editor, le esegue un’istruzione alla volta, e disegna le stringhe, gli andamenti e gli anelli causali che ne risultano.',
+    'Behind every experiment in the chapters there are a few lines of program. The forge opens them in an editor, runs them one instruction at a time, and draws the strings, the courses and the causal loops that result.',
   ),
 )}
 ${door(
@@ -90,8 +90,8 @@ ${door(
   lexiconLink(where),
   both('Lessico', 'Lexicon'),
   both(
-    'Le nozioni del percorso, dalla retroazione alla specie chiave, ciascuna con ciò che le corrisponde in una macchina, in un corpo, in una comunità e in un pianeta.',
-    'The notions of the path, from feedback to the keystone species, each with what answers to it in a machine, in a body, in a community and on a planet.',
+    'Dalla retroazione alla specie chiave, le nozioni del percorso. Accanto a ciascuna si legge che cosa le corrisponde in una macchina, in un corpo, in una comunità e in un pianeta.',
+    'From feedback to the keystone species, the notions of the path. Beside each one it can be read what answers to it in a machine, in a body, in a community and on a planet.',
   ),
 )}
 ${LABS.map(one => door(one.symbol, labAddress(where, one), one.title, one.about)).join('\n')}

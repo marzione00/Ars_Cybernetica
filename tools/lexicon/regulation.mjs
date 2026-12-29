@@ -20,8 +20,8 @@ export const REGULATION = [
     id: 'retroazione-positiva',
     term: ['Retroazione positiva', 'Positive feedback'],
     about: [
-      'Legame circolare nel quale uno scostamento produce un effetto che lo accresce. Da sola allontana un sistema dal punto in cui si trova, e unita a un freno può dargli due stati stabili.',
-      'A circular link in which a deviation produces an effect that increases it. By itself it drives a system away from the point where it stands, and together with a brake it can give it two stable states.',
+      'Legame circolare nel quale uno scostamento produce un effetto che lo accresce. Da sola allontana un sistema dal punto in cui si trova. Unita a un freno può dargli due stati stabili.',
+      'A circular link in which a deviation produces an effect that increases it. By itself it drives a system away from the point where it stands. Together with a brake it can give it two stable states.',
     ],
     elsewhere: [
       'Il ghiaccio che riflette la luce e raffredda la Terra, l’erba secca che propaga il fuoco e uccide gli alberi, l’infiammazione che richiama altre cellule.',
@@ -34,8 +34,8 @@ export const REGULATION = [
     id: 'riferimento',
     term: ['Valore di riferimento', 'Set point'],
     about: [
-      'La grandezza con la quale un regolatore confronta ciò che misura. In una macchina è scritta da chi la costruisce, mentre in un organismo si ricava dal comportamento e può spostarsi, come accade nella febbre.',
-      'The quantity with which a regulator compares what it measures. In a machine it is written by whoever builds it, while in an organism it is inferred from its behaviour and can move, as happens in fever.',
+      'La grandezza con la quale un regolatore confronta ciò che misura. In una macchina è scritta da chi la costruisce. In un organismo si ricava dal comportamento, e può spostarsi, come accade nella febbre.',
+      'The quantity with which a regulator compares what it measures. In a machine it is written by whoever builds it. In an organism it is inferred from its behaviour, and can move, as happens in fever.',
     ],
     elsewhere: [
       'Un lago, un bosco e un pianeta mantengono un livello senza possederne alcuno. Il valore al quale si fermano risulta dai loro flussi, e cambia insieme a essi.',
@@ -48,8 +48,8 @@ export const REGULATION = [
     id: 'scarto',
     term: ['Scarto residuo', 'Residual error'],
     about: [
-      'La differenza che rimane fra il valore mantenuto e quello di riferimento quando la correzione è proporzionale all’errore. Una correzione nulla richiederebbe un errore nullo, perciò un disturbo permanente lascia una traccia permanente.',
-      'The difference that remains between the value kept and the set point when the correction is proportional to the error. A correction of zero would require an error of zero, so a permanent disturbance leaves a permanent trace.',
+      'La differenza che rimane fra il valore mantenuto e quello di riferimento quando la correzione è proporzionale all’errore. Una correzione nulla richiederebbe un errore nullo. Un disturbo permanente lascia una traccia permanente.',
+      'The difference that remains between the value kept and the set point when the correction is proportional to the error. A correction of zero would require an error of zero. A permanent disturbance leaves a permanent trace.',
     ],
     elsewhere: [
       'Il termostato delle rocce non riporta il pianeta alla temperatura precedente quando i vulcani aumentano. Lo trattiene a una più alta di quella di partenza.',
@@ -62,8 +62,8 @@ export const REGULATION = [
     id: 'azione-integrale',
     term: ['Azione integrale', 'Integral action'],
     about: [
-      'Correzione che dipende dalla somma degli errori passati oltre che dall’errore presente. Annulla lo scarto residuo, e se è troppo energica fa oscillare il sistema.',
-      'A correction that depends on the sum of past errors as well as on the present one. It cancels the residual error, and if it is too strong it makes the system oscillate.',
+      'Correzione che dipende dalla somma degli errori passati oltre che dall’errore presente. Annulla lo scarto residuo. Se è troppo energica fa oscillare il sistema.',
+      'A correction that depends on the sum of past errors as well as on the present one. It cancels the residual error. If it is too strong it makes the system oscillate.',
     ],
     elsewhere: [
       'La via chimica con la quale un batterio si adatta a una concentrazione costante, e il gestore che accende e spegne le copie di un programma secondo il carico accumulato.',
@@ -118,8 +118,8 @@ export const REGULATION = [
     id: 'ultrastabilita',
     term: ['Ultrastabilità', 'Ultrastability'],
     about: [
-      'La capacità di cambiare a caso i propri legami quando una grandezza essenziale esce dai limiti, e di conservarli quando vi rientra. Un secondo anello, più lento, corregge così il primo.',
-      'The capacity to change one’s own links at random when an essential quantity leaves its limits, and to keep them when it comes back. A second, slower loop thus corrects the first.',
+      'La capacità di cambiare a caso i propri legami quando una grandezza essenziale esce dai limiti, e di conservarli quando vi rientra. Un secondo anello, più lento, corregge il primo.',
+      'The capacity to change one’s own links at random when an essential quantity leaves its limits, and to keep them when it comes back. A second, slower loop corrects the first.',
     ],
     elsewhere: [
       'La specie che muta e conserva le mutazioni vantaggiose, e il sistema immunitario che varia gli anticorpi finché uno riconosce l’intruso.',
@@ -160,7 +160,7 @@ export const REGULATION = [
     id: 'rete-booleana',
     term: ['Rete booleana casuale', 'Random Boolean network'],
     about: [
-      'Un insieme di elementi con due soli stati, ciascuno dei quali decide il proprio osservandone alcuni altri scelti a caso, secondo una regola anch’essa scelta a caso. Con pochi collegamenti si ordina spontaneamente, con molti diventa imprevedibile.',
+      'Un insieme di elementi con due soli stati, ciascuno dei quali decide il proprio osservandone alcuni altri scelti a caso, secondo una regola anch’essa scelta a caso. Con pochi collegamenti si ordina da sé, con molti diventa imprevedibile.',
       'A set of elements with only two states, each of which decides its own by looking at a few others chosen at random, by a rule that is also chosen at random. With few links it orders itself, with many it becomes unpredictable.',
     ],
     elsewhere: [

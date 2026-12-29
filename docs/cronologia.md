@@ -2,6 +2,15 @@
 
 Ogni voce chiama i capitoli con il numero che avevano allora. La 0.15.0 ne ha aggiunto uno prima delle definizioni di Gaia e la 0.16.0 uno alla fine della prima parte, e i successivi sono avanzati.
 
+## 1.4.1
+
+29 dicembre 2026. La prosa di tutto il sito, nelle due lingue. Fatti, misure, fonti, formule, programmi, figure ed esercizi non cambiano.
+
+- I diciotto capitoli sono riscritti secondo le regole della sezione «Prosa» di `docs/stile.md`. Le sezioni cominciano da una scena, da un oggetto o da un’affermazione, i periodi brevi e quelli ampi si alternano, la coordinazione prende il posto di molti nessi espliciti. Gli indirizzi delle sezioni sono gli stessi.
+- La stessa revisione riguarda la pagina di ingresso, le pagine dei laboratori, i racconti di «Coabitanti» e di «Insula Nova», il principio della guida e, nelle voci dove occorreva, il lessico. Le definizioni del lessico restano definizioni.
+- Un confronto automatico con la 1.4.0 ha verificato, capitolo per capitolo, cifre, numerali, nomi, formule, corsivi, riquadri e numero dei capoversi.
+- L’edizione inglese scrive ovunque *sulphur*, prima in due grafie.
+
 ## 1.4.0
 
 29 dicembre 2026. Una parte nuova sull’ecologia, un laboratorio per i suoi esperimenti e un lessico. I capitoli diventano diciotto, le parti cinque.

@@ -33,7 +33,7 @@ Ogni capitolo comincia dalla domanda con cui si chiude il precedente, e prima de
 
 ## A che punto è
 
-La versione 1.4.0 contiene diciotto capitoli nelle due lingue, compresa la parte sull’ecologia, e un lessico di settantatré voci. Ciascun capitolo comprende una decina di figure, quattro esercizi e le prove sui numeri citati. Cinque laboratori permettono di lavorare con i modelli: *Ludus Vitae* e *Le lampade di Kauffman* per la prima parte, *Insula Nova* per la terza, *Laboratorio planetario* per la quarta, *Coabitanti* per la quinta. *Ludus Vitae* ha una campagna di sessanta sfide e un duello, *Insula Nova* otto esperimenti celebri, *Coabitanti* una campagna di dieci scenari sulla storia della Terra.
+La versione 1.4.1 contiene diciotto capitoli nelle due lingue, compresa la parte sull’ecologia, e un lessico di settantatré voci. Ciascun capitolo comprende una decina di figure, quattro esercizi e le prove sui numeri citati. Cinque laboratori permettono di lavorare con i modelli: *Ludus Vitae* e *Le lampade di Kauffman* per la prima parte, *Insula Nova* per la terza, *Laboratorio planetario* per la quarta, *Coabitanti* per la quinta. *Ludus Vitae* ha una campagna di sessanta sfide e un duello, *Insula Nova* otto esperimenti celebri, *Coabitanti* una campagna di dieci scenari sulla storia della Terra.
 
 Restano tre passi che nessuna prova automatica sostituisce: le osservazioni che nasceranno dall’uso, i controlli su un telefono e su un Mac descritti nel [protocollo](collaudo/protocollo.md), e la decisione sul deposito con DOI. Le correzioni cambiano l’ultima cifra del numero, un capitolo, un laboratorio o una campagna quella di mezzo.
 

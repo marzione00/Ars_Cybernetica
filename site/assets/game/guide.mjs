@@ -48,6 +48,6 @@ export const GUIDE = [
     text: it`Si scelga Anhela. Da ora ciascuna vivrà bene anche sul terreno dell’altra, come se l’avesse sempre accanto.`,
   },
   {
-    text: it`Il virus ha trovato Textoria, che era la più fitta. Da qui si gioca liberi. Si tenga d’occhio la temperatura: sotto zero e sopra quaranta gradi perdono tutti.`,
+    text: it`Il virus ha trovato Textoria, che era la più fitta. Da qui la partita è libera. Si osservi la temperatura: sotto zero e sopra quaranta gradi perdono tutti.`,
   },
 ];

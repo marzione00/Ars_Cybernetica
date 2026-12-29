@@ -116,8 +116,8 @@ export const DEFENCE = [
     id: 'immunita-gruppo',
     term: ['Immunità di gruppo', 'Herd immunity'],
     about: [
-      'La protezione che i sani ricevono da chi è già immune, quando i suscettibili sono troppo pochi perché il contagio si mantenga. Un’epidemia si arresta per questo prima di avere raggiunto tutti.',
-      'The protection that the healthy receive from those who are already immune, when the susceptible are too few for the contagion to maintain itself. For this reason an epidemic stops before it has reached everybody.',
+      'La protezione che i sani ricevono da chi è già immune, quando i suscettibili sono troppo pochi perché il contagio si mantenga. Un’epidemia si arresta prima di avere raggiunto tutti.',
+      'The protection that the healthy receive from those who are already immune, when the susceptible are too few for the contagion to maintain itself. An epidemic stops before it has reached everybody.',
     ],
     elsewhere: [
       'Il bosco nel quale il fuoco si spegne perché gli alberi adulti separano i tratti d’erba, e l’arcipelago con troppo poche isole abitate.',
@@ -144,8 +144,8 @@ export const DEFENCE = [
     id: 'regina-rossa',
     term: ['Regina Rossa', 'Red Queen'],
     about: [
-      'L’ipotesi di Leigh Van Valen per la quale una specie deve evolvere soltanto per conservare la propria posizione, perché i suoi concorrenti fanno altrettanto. Il nome viene da un personaggio di Lewis Carroll.',
-      'The hypothesis of Leigh Van Valen by which a species must evolve merely to keep its position, because its competitors do the same. The name comes from a character of Lewis Carroll.',
+      'L’ipotesi di Leigh Van Valen per la quale una specie deve evolvere soltanto per conservare la propria posizione. I suoi concorrenti fanno altrettanto. Il nome viene da un personaggio di Lewis Carroll.',
+      'The hypothesis of Leigh Van Valen by which a species must evolve merely to keep its position. Its competitors do the same. The name comes from a character of Lewis Carroll.',
     ],
     elsewhere: [
       'Un regolatore che lavora senza sosta e il cui effetto visibile è l’assenza di cambiamento.',

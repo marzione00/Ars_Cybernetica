@@ -19,7 +19,7 @@ export const GOAL_WORDS = {
   all: {
     label: it`Nessuno escluso`,
     about: () => it`tutte le specie sono ancora sull’isola`,
-    missed: () => it`L’isola è abitabile, e ha perduto per sempre qualcuno dei suoi abitanti.`,
+    missed: () => it`L’isola è abitabile, e ha perduto qualcuno dei suoi abitanti.`,
   },
   many: {
     label: it`Popolo numeroso`,

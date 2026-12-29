@@ -14,8 +14,8 @@ const islandPage = () =>
       'Conway’s game of life in relief, on hexagons and on squares: shapes to lay, reversible time, sixty challenges in six regions, a new challenge every day.',
     ),
     lead: both(
-      'Il gioco della vita di John Conway, sulle colonne di basalto di Themis. Ogni posto guarda soltanto quelli che lo toccano, e tutti cambiano nello stesso istante. Una colonna si alza dove si trova un sasso, e il suo colore dice da quanto tempo, dal chiaro delle più giovani all’azzurro delle più vecchie. Dove un sasso è stato appena tolto resta per poco una brace.',
-      'John Conway’s game of life, on the basalt columns of Themis. Each place looks only at those that touch it, and all of them change at the same instant. A column rises where there is a stone, and its colour tells for how long, from the pale of the youngest to the blue of the oldest. Where a stone has just been removed an ember lingers for a while.',
+      'Una colonna di basalto si alza dove si trova un sasso, e il suo colore dice da quanto tempo, dal chiaro delle più giovani all’azzurro delle più vecchie. Sulle colonne di Themis si svolge il gioco della vita di John Conway. Ogni posto guarda soltanto quelli che lo toccano, e tutti cambiano nello stesso istante. Dove un sasso è stato appena tolto resta per poco una brace.',
+      'A column of basalt rises where there is a stone, and its colour tells for how long, from the pale of the youngest to the blue of the oldest. On the columns of Themis John Conway’s game of life is played. Each place looks only at those that touch it, and all of them change at the same instant. Where a stone has just been removed an ember lingers for a while.',
     ),
     text: of =>
       sections([
@@ -36,8 +36,8 @@ const islandPage = () =>
           both('Le sfide', 'The challenges'),
           [
             both(
-              'Le sfide si trovano nel pannello omonimo, e sono sessanta. Si comincia dalle pozze, dove una figura deve soltanto restare, e si attraversano il bosco, la riva, la colata e il recinto, fino alle serre, dove gli alianti diventano segnali e una memoria sta in un blocco solo. Nessuna regione è chiusa. I posti gialli devono essere raggiunti, quelli rossi non devono essere toccati, e la zona chiara è quella in cui si può posare.',
-              'The challenges are found in the panel of that name, and there are sixty of them. One begins from the pools, where a shape only has to last, and goes through the wood, the shore, the lava flow and the walled garden, up to the glasshouses, where gliders become signals and a memory lies in a single block. No region is closed. The yellow places must be reached, the red ones must not be touched, and the pale zone is where one may lay.',
+              'Si comincia dalle pozze, dove una figura deve soltanto restare, e si attraversano il bosco, la riva, la colata e il recinto, fino alle serre, dove gli alianti diventano segnali e una memoria sta in un blocco solo. Le sfide sono sessanta, nel pannello omonimo. Nessuna regione è chiusa. I posti gialli devono essere raggiunti, quelli rossi non devono essere toccati, e la zona chiara è quella in cui si può posare.',
+              'One begins from the pools, where a shape only has to last, and goes through the wood, the shore, the lava flow and the walled garden, up to the glasshouses, where gliders become signals and a memory lies in a single block. There are sixty challenges, in the panel of that name. No region is closed. The yellow places must be reached, the red ones must not be touched, and the pale zone is where one may lay.',
             ),
             both(
               'Ogni soluzione riceve tre misure: i sassi posati, le generazioni trascorse, i posti che hanno ospitato un sasso almeno una volta. Un programma ha cercato le misure migliori fra più di cento milioni di tentativi, e un sigillo premia chi le eguaglia. Raramente una soluzione sola li ottiene tutti. La ricerca non ha provato ogni possibilità, e un lettore può superarla.',
@@ -97,7 +97,7 @@ const duelPage = () =>
           both('Regole del gioco', 'Rules of the game'),
           [
             both(
-              'I due inizi sono uguali, a mezzo giro l’uno dall’altro. A ogni mossa si posano non più di due sassi su posti vuoti, poi passa una generazione. Dopo dieci mosse per parte il selciato prosegue da solo per altre dieci generazioni, e vince chi ha più sassi. Chi muove per ultimo dispone di un sasso solo. Si vince prima se l’altro colore scompare.',
+              'I due inizi sono uguali, a mezzo giro l’uno dall’altro. A ogni mossa si posano non più di due sassi, su posti vuoti, e passa una generazione. Dopo dieci mosse per parte il selciato prosegue da solo per altre dieci generazioni, e vince chi ha più sassi. Chi muove per ultimo dispone di un sasso solo. Si vince prima se l’altro colore scompare.',
               'The two beginnings are equal, half a turn from each other. At every move no more than two stones are laid on empty places, then a generation passes. After ten moves each the pavement goes on by itself for another ten generations, and whoever has more stones wins. Whoever moves last has a single stone. One wins earlier if the other colour vanishes.',
             ),
             both(
@@ -169,8 +169,8 @@ ${paragraphs([
     'There are 8,192 rules in which nothing is born from nothing. Each of them started from the same three boards of 64 places by 64, filled at random by four tenths and closed on themselves, and was followed until a state came back, or for six thousand generations. The map gives the middle case of the three.',
   ),
   both(
-    `Le regole che si fermano presto e quelle che non trovano mai riposo occupano regioni compatte. Quelle che impiegano molto tempo a calmarsi stanno fra le une e le altre, e sono poche. La regola del ${of('vita')}, che nasce accanto a due e resta accanto a tre o cinque, si trova vicino a quel confine. Che l’interesse stia fra l’ordine e il disordine è un’osservazione che il ${of('ordine')} ritrova nelle lampade di Kauffman, dove il confine si può calcolare.`,
-    `The rules that soon come to rest and those that never find any occupy compact regions. Those that take long to calm down lie between the two, and are few. The rule of ${of('vita')}, in which a stone is born beside two and stays beside three or five, is found near that border. That the interest lies between order and disorder is an observation that ${of('ordine')} meets again in Kauffman’s lamps, where the border can be calculated.`,
+    `Le regole che si fermano presto e quelle che non trovano mai riposo occupano regioni compatte. Quelle che impiegano molto tempo a calmarsi stanno fra le une e le altre, e sono poche. La regola del ${of('vita')}, che nasce accanto a due e resta accanto a tre o cinque, si trova vicino a quel confine. L’interesse sta fra l’ordine e il disordine, ed è un’osservazione che il ${of('ordine')} ritrova nelle lampade di Kauffman, dove il confine si può calcolare.`,
+    `The rules that soon come to rest and those that never find any occupy compact regions. Those that take long to calm down lie between the two, and are few. The rule of ${of('vita')}, in which a stone is born beside two and stays beside three or five, is found near that border. The interest lies between order and disorder, and it is an observation that ${of('ordine')} meets again in Kauffman’s lamps, where the border can be calculated.`,
   ),
 ])}`,
   });
@@ -192,8 +192,8 @@ ${paragraphs([
     'A program filled many millions of small regions at random, mostly with a symmetry, waited for them to calm down and separated the shapes that remained. For each period the museum shows the smallest that was found. Nothing guarantees that there is no smaller one, and a missing period may only be rare.',
   ),
   both(
-    `Il primo posto resterà vuoto per sempre. Sul selciato nessuna figura può stare ferma, e il ${of('vita')} ne dà la dimostrazione. Sui quadrati di Conway la storia è stata diversa. Di figure immobili ce ne sono infinite, e la ricerca degli altri periodi è durata più di cinquant’anni. Gli ultimi due, 19 e 41, sono stati trovati nel 2023, e da allora si sa che esiste una figura per ogni periodo.`,
-    `The first place will stay empty for ever. On the pavement no shape can stand still, and ${of('vita')} gives the proof. On Conway’s squares the story was different. There are infinitely many still shapes, and the search for the other periods lasted more than fifty years. The last two, 19 and 41, were found in 2023, and since then it has been known that there is a shape for every period.`,
+    `Il primo posto resterà vuoto. Sul selciato nessuna figura può stare ferma, e il ${of('vita')} ne dà la dimostrazione. Sui quadrati di Conway la storia è stata diversa. Le figure immobili sono infinite, e la ricerca degli altri periodi è durata più di cinquant’anni. Gli ultimi due, 19 e 41, sono stati trovati nel 2023, e da allora si sa che esiste una figura per ogni periodo.`,
+    `The first place will stay empty. On the pavement no shape can stand still, and ${of('vita')} gives the proof. On Conway’s squares the story was different. There are infinitely many still shapes, and the search for the other periods lasted more than fifty years. The last two, 19 and 41, were found in 2023, and since then it has been known that there is a shape for every period.`,
   ),
   both(
     'Se una figura costruita sull’isola ritorna con un periodo che qui manca, la si conservi nella raccolta della mano. Il museo la riconosce e la espone al suo posto, in questo browser.',

@@ -119,8 +119,8 @@ export const insulaPage = () =>
       'An island in relief to be populated, with eight famous experiments of ecology to be made again.',
     ),
     lead: both(
-      'Un’isola di basalto, sulla quale arrivano licheni, felci, erbe, alberi, gabbiani e insetti. Il lettore introduce o toglie una specie, regola la pioggia e la distanza dalla costa, scatena un incendio o una colata, e confronta il risultato con un’isola lasciata a sé stessa. Otto esperimenti celebri dell’ecologia vi si possono ripetere passo per passo.',
-      'An island of basalt, on which lichens, ferns, grasses, trees, gulls and insects arrive. The reader introduces or takes away a species, sets the rain and the distance from the coast, sets off a fire or a lava flow, and compares the result with an island left to itself. Eight famous experiments of ecology can be made again on it step by step.',
+      'Un’isola di basalto, sulla quale arrivano licheni, felci, erbe, alberi, gabbiani e insetti. Il lettore introduce una specie o la toglie, regola la pioggia e la distanza dalla costa, scatena un incendio o una colata. Accanto, un’isola lasciata a sé stessa serve da confronto. Otto esperimenti celebri dell’ecologia vi si possono ripetere passo per passo.',
+      'An island of basalt, on which lichens, ferns, grasses, trees, gulls and insects arrive. The reader introduces a species or takes it away, sets the rain and the distance from the coast, sets off a fire or a lava flow. Beside it, an island left to itself serves for comparison. Eight famous experiments of ecology can be made again on it step by step.',
     ),
     text: of =>
       sections([
@@ -150,8 +150,8 @@ export const insulaPage = () =>
           both('Isola di controllo', 'Control island'),
           [
             both(
-              'Osservare che un’isola è cambiata dopo un intervento non dimostra che l’intervento ne sia la causa. Paine lasciò intatto un tratto di scoglio accanto a quello dal quale staccava le stelle, e il laboratorio fa altrettanto. Al momento dell’intervento l’isola si divide in due. La seconda conserva la stessa pioggia e la stessa distanza dalla costa, ed è esente da ciò che si mette alla prova. Un comando la mostra, e nel pannello «Andamento» le appartiene la linea tratteggiata.',
-              'Observing that an island has changed after an intervention does not prove that the intervention is the cause. Paine left untouched a stretch of rock beside the one from which he removed the starfish, and the laboratory does the same. At the moment of the intervention the island divides into two. The second keeps the same rain and the same distance from the coast, and is spared what is being put to the test. A command shows it, and in the panel “Trends” the dashed line belongs to it.',
+              'Paine lasciò intatto un tratto di scoglio accanto a quello dal quale staccava le stelle. Un’isola può cambiare dopo un intervento senza che l’intervento ne sia la causa, e il laboratorio fa altrettanto. Al momento dell’intervento l’isola si divide in due. La seconda conserva la stessa pioggia e la stessa distanza dalla costa, ed è esente da ciò che si mette alla prova. Un comando la mostra, e nel pannello «Andamento» le appartiene la linea tratteggiata.',
+              'Paine left untouched a stretch of rock beside the one from which he removed the starfish. An island may change after an intervention without the intervention being the cause, and the laboratory does the same. At the moment of the intervention the island divides into two. The second keeps the same rain and the same distance from the coast, and is spared what is being put to the test. A command shows it, and in the panel “Trends” the dashed line belongs to it.',
             ),
             both(
               'Dal momento della separazione ciascuna isola ha un caso proprio. Una differenza piccola può dipendere soltanto da questo, e per distinguerla da un effetto occorre ripetere la prova su altre isole.',
@@ -177,7 +177,7 @@ export const insulaPage = () =>
               'A lava flow crosses a mature forest. One can establish whether on the new rock the species return in the same order and in the same time that they took at first, when there was nothing around to provide the seeds.',
             ),
             both(
-              'Le capre giungono prima dei lecci, oppure dopo. Con un’isola di controllo si misura quanto il pascolo ritardi il bosco, e quale pianta se ne avvantaggi.',
+              'Le capre giungono prima dei lecci, oppure dopo. Un’isola di controllo misura quanto il pascolo ritardi il bosco, e quale pianta se ne avvantaggi.',
               'The goats come before the oaks, or after them. With a control island one can measure how far grazing delays the forest, and which plant benefits from it.',
             ),
             both(
@@ -190,8 +190,8 @@ export const insulaPage = () =>
           both('Limiti del modello', 'Limits of the model'),
           [
             both(
-              'Le rapidità sono state scelte perché le otto prove giungessero a termine in un tempo ragionevole, e nessuna isola reale le possiede. Un posto ospita una sola pianta, sicché il sottobosco manca. Gli inverni si somigliano, gli individui di una specie si comportano allo stesso modo, e nessuna specie si evolve. Gli esperimenti sono semplificati, e il confronto finale indica dove il risultato si allontana dall’originale.',
-              'The rates were chosen so that the eight trials would come to an end in a reasonable time, and no real island possesses them. A place holds a single plant, so that there is no undergrowth. The winters are alike, the individuals of a species behave in the same way, and no species evolves. The experiments are simplified, and the final comparison points out where the result departs from the original.',
+              'Le rapidità sono state scelte perché le otto prove giungessero a termine in un tempo ragionevole, e nessuna isola reale le possiede. Un posto ospita una sola pianta, e il sottobosco manca. Gli inverni si somigliano, gli individui di una specie si comportano allo stesso modo, e nessuna specie si evolve. Gli esperimenti sono semplificati, e il confronto finale indica dove il risultato si allontana dall’originale.',
+              'The rates were chosen so that the eight trials would come to an end in a reasonable time, and no real island possesses them. A place holds a single plant, and there is no undergrowth. The winters are alike, the individuals of a species behave in the same way, and no species evolves. The experiments are simplified, and the final comparison points out where the result departs from the original.',
             ),
             both(
               'Ogni isola nasce da un numero estratto a caso, e gli anni indicati cambiano da un’isola all’altra. Una prova automatica ripete gli otto esperimenti su isole diverse a ogni modifica del sito.',

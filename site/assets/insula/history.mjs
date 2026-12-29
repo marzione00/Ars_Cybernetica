@@ -12,7 +12,7 @@ export const HISTORY = {
     when: it`Stretto della Sonda, 1883-1930`,
     story: [
       it`Nell’agosto del 1883 un’eruzione coprì di cenere rovente ciò che rimaneva di Krakatoa. Tre anni dopo vi crescevano undici specie di felci. Nel 1897 l’interno era una prateria, e verso il 1930 un bosco.`,
-      it`L’isola del laboratorio è di roccia nuda, e dista quaranta chilometri dalla costa. Si lascia trascorrere il tempo, e si annota l’ordine degli arrivi.`,
+      it`Quaranta chilometri di mare separano dalla costa l’isola del laboratorio, che è di roccia nuda. Si lascia trascorrere il tempo, e si annota l’ordine degli arrivi.`,
     ],
     steps: {
       ferns: [
@@ -78,7 +78,7 @@ export const HISTORY = {
         ({ beyond }) => it`Con un prelievo di ${round(beyond)} il branco si è ridotto a meno di un decimo.`,
       ],
     },
-    then: it`A San Matteo nessuno cacciava, e la caduta venne dalla fame unita all’inverno. Qui l’erba ricresce ogni anno e gli inverni si somigliano, perciò il branco si ferma senza cadere.`,
+    then: it`A San Matteo nessuno cacciava, e la caduta venne dalla fame unita all’inverno. Qui l’erba ricresce ogni anno, gli inverni si somigliano, e il branco si ferma senza cadere.`,
     here: ({ taken }) =>
       it`Il raccolto massimo, che qui ha superato ${whole(Math.floor(taken / 10) * 10)} capre all’anno, si ottiene con un prelievo di poco inferiore a quello che distrugge il branco. Fino a quella soglia il raccolto continua ad aumentare, e nulla annuncia il limite.`,
   },

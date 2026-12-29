@@ -22,8 +22,8 @@ export const BIOSPHERE = [
       'The proposal of James Lovelock and Lynn Margulis by which living things and their environment form a system that keeps the Earth habitable. Under the same name one finds claims of very different strength, from mere influence up to purpose.',
     ],
     elsewhere: [
-      'L’omeostasi trasferita da un corpo a un pianeta. Il confronto si arresta alla selezione, perché di pianeti che si riproducono non se ne conoscono.',
-      'Homeostasis carried over from a body to a planet. The comparison stops at selection, because no planets that reproduce are known.',
+      'L’omeostasi trasferita da un corpo a un pianeta. Il confronto si arresta alla selezione: non si conoscono pianeti che si riproducano.',
+      'Homeostasis carried over from a body to a planet. The comparison stops at selection: no planets that reproduce are known.',
     ],
     see: ['gaia#cinque', 'gaia#paragone'],
     near: ['omeostasi', 'margherite', 'osservatore'],
@@ -46,8 +46,8 @@ export const BIOSPHERE = [
     id: 'osservatore',
     term: ['Selezione dell’osservatore', 'Observer selection'],
     about: [
-      'La distorsione dovuta al fatto che un pianeta può essere studiato dai propri abitanti soltanto se è rimasto abitabile. La sua lunga storia favorevole è quindi compatibile anche con la fortuna.',
-      'The bias due to the fact that a planet can be studied by its own inhabitants only if it has remained habitable. Its long favourable history is therefore compatible with luck as well.',
+      'La distorsione dovuta al fatto che un pianeta può essere studiato dai propri abitanti soltanto se è rimasto abitabile. La sua lunga storia favorevole è compatibile anche con la fortuna.',
+      'The bias due to the fact that a planet can be studied by its own inhabitants only if it has remained habitable. Its long favourable history is compatible with luck as well.',
     ],
     elsewhere: [
       'Gli aerei tornati dalle missioni, che mostrano i colpi sopportabili, e le imprese longeve dalle quali si pretende di ricavare una regola del successo.',
@@ -74,8 +74,8 @@ export const BIOSPHERE = [
     id: 'albedo',
     term: ['Albedo', 'Albedo'],
     about: [
-      'La parte della luce che una superficie riflette. La neve ne riflette molta e il mare poca, perciò lo scioglimento dei ghiacci accresce il calore assorbito.',
-      'The part of the light that a surface reflects. Snow reflects much of it and the sea little, so the melting of ice increases the heat absorbed.',
+      'La parte della luce che una superficie riflette. La neve ne riflette molta, il mare poca, e lo scioglimento dei ghiacci accresce il calore assorbito.',
+      'The part of the light that a surface reflects. Snow reflects much of it, the sea little, and the melting of ice increases the heat absorbed.',
     ],
     elsewhere: [
       'Il colore delle margherite e la chioma scura di una foresta, attraverso i quali i viventi modificano la temperatura del luogo in cui crescono.',

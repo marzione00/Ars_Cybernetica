@@ -368,7 +368,7 @@ Ilex fu soddisfatto. La velocità si manteneva da sé perché qualcuno, in un’
 
 Alnus non condivideva la sua tranquillità. La prima serra, chiamata Hedera per l’edera che ne copriva i vetri, aveva quattro vasche collegate da tubi, e ciascuna versava acqua alle altre secondo il proprio livello. I collegamenti erano stati rifatti frettolosamente, la notte prima dello sbarco di Ilex, da un operaio che non possedeva alcuno schema, e alcuni erano probabilmente invertiti. In un anello invertito ogni scarto si aggiunge al precedente. Una vasca avrebbe dovuto traboccare entro poche ore.
 
-Erano passati cinque giorni, e nessuna vasca aveva traboccato. Sotto ciascuna Alnus aveva trovato una cassetta con venticinque contatti e una lancetta che ogni tanto scattava da sola. Ilex volle sapere come un apparecchio potesse correggere un guasto del quale nessuno, neppure chi lo aveva costruito, conosceva la natura.
+Erano passati cinque giorni, e nessuna vasca aveva traboccato. Sotto ciascuna Alnus aveva trovato una cassetta con venticinque contatti e una lancetta che di tanto in tanto scattava da sola. Ilex volle sapere come un apparecchio potesse correggere un guasto del quale nessuno, neppure chi lo aveva costruito, conosceva la natura.
 
 ## Esercizi {#esercizi}
 

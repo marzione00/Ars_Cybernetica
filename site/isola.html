@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-H6eq6eH+Ad7qztavkd/gTnk4hZEZWllA0A03vQ5BhNA='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-CnmMrRsXt3lpPWbBWUpLYO3F2EHW4r/pp50gA1xx3Q0='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="author" content="Marzio De Corato">
@@ -41,7 +41,7 @@
   "./assets/insula/course.mjs": "sha384-kIZrUPFVGxQif1dAjlHI1daqQjQIDQn8T9BUl4/QtCU+whCAh1S1RZuLCa3WoxO6",
   "./assets/insula/experiments.mjs": "sha384-q2GLa2/Z/GMRTw8W8r3yC4uIhMsyImvqlF+yiqq6NNwGF3Lj6hqipnVBCFiFB/dc",
   "./assets/insula/flat.mjs": "sha384-NYiZBKQk0PZbzjXRRa2Mh5KIz77PFbH7PSiMjrDAUWpQ8gfYL2Lo/HsbZwfTMfMY",
-  "./assets/insula/history.mjs": "sha384-P6n4B8ewUBFOkFgL6CakRrO6pV1/XB44E/rLITqc68tI4tKX2RfxF62R+nB9k4bl",
+  "./assets/insula/history.mjs": "sha384-0o3xBoANtNNj92g26KEVFZnc1bi6NRzQaJW1DuFgNeVlA1dySJz1LmcFfQS/8+BL",
   "./assets/insula/insects.mjs": "sha384-tVXB6WTFUAROtz7KgkMmc3HTS12A5cXjjMNep5SYO95T2kChcZeX1ACNrzuVqFIZ",
   "./assets/insula/land.mjs": "sha384-aw3khXcvC7UVpRPPHYodstVxF0EZs5xKSo1ee1UeJr0YJFSzLIsrc4R/a+Ape60Z",
   "./assets/insula/main.mjs": "sha384-wsF+94TJ7vfthGGO6foMl5sERTe26HcNUgDWBKIBXwxNOFnAZHE+YmsGfaNZsltE",
@@ -163,7 +163,7 @@
       <div id="insula-parts"><p>La parte animata richiede JavaScript.</p></div>
     </section>
     <div class="page play">
-      <p class="lead">Un’isola di basalto, sulla quale arrivano licheni, felci, erbe, alberi, gabbiani e insetti. Il lettore introduce o toglie una specie, regola la pioggia e la distanza dalla costa, scatena un incendio o una colata, e confronta il risultato con un’isola lasciata a sé stessa. Otto esperimenti celebri dell’ecologia vi si possono ripetere passo per passo.</p>
+      <p class="lead">Un’isola di basalto, sulla quale arrivano licheni, felci, erbe, alberi, gabbiani e insetti. Il lettore introduce una specie o la toglie, regola la pioggia e la distanza dalla costa, scatena un incendio o una colata. Accanto, un’isola lasciata a sé stessa serve da confronto. Otto esperimenti celebri dell’ecologia vi si possono ripetere passo per passo.</p>
       <h2>Regole dell’isola</h2>
     <p>L’isola grande è divisa in più di duemila posti, e il tempo avanza di una stagione alla volta. Ogni posto possiede uno spessore di terreno, inizialmente nullo, e può ospitare una sola pianta. Le cinque piante differiscono per il terreno che richiedono, per la rapidità della crescita, per il numero dei semi e per l’ombra che proiettano. Ciascuna forma terreno, e una pianta che ne esige di più può allora prenderne il posto.</p>
     <p>Le specie arrivano dalla costa per caso, e gli arrivi si riducono a circa un terzo ogni quaranta chilometri di distanza. Capre e cani giungono soltanto con il lettore. Una capra consuma tre pasti per stagione, sceglie ogni volta il migliore fra i posti vicini, e muore se per qualche tempo non trova abbastanza erba. Un cane prende al massimo una capra per stagione, e non può raggiungerla sulle rupi.</p>
@@ -174,7 +174,7 @@
         <tbody><tr><th scope="row">Licheni</th><td>roccia nuda</td><td>l’ombra di ogni altra pianta</td></tr><tr><th scope="row">Felci</th><td>mezzo centimetro di terreno</td><td>l’ombra dell’erba, delle ginestre e dei lecci</td></tr><tr><th scope="row">Erba</th><td>un centimetro di terreno</td><td>le capre, le ginestre, i lecci</td></tr><tr><th scope="row">Ginestre</th><td>un centimetro di terreno</td><td>una vita breve, il fuoco, i lecci, le cocciniglie</td></tr><tr><th scope="row">Lecci</th><td>tre centimetri di terreno, almeno un metro di pioggia</td><td>il fuoco quando sono giovani, le cocciniglie</td></tr><tr><th scope="row">Gabbiani</th><td>una costa senza alberi</td><td>i posti per i nidi, il bosco</td></tr><tr><th scope="row">Capre</th><td>erba</td><td>la fame, i cani, il prelievo</td></tr><tr><th scope="row">Cani</th><td>capre fuori dalle rupi</td><td>la scarsità di capre</td></tr><tr><th scope="row">Cocciniglie</th><td>lecci e ginestre</td><td>la morte delle piante che le ospitano, le coccinelle</td></tr><tr><th scope="row">Coccinelle</th><td>cocciniglie</td><td>la scarsità di cocciniglie, l’insetticida</td></tr><tr><th scope="row">Alghe e piccoli animali</th><td>roccia libera fra le maree</td><td>le cozze</td></tr><tr><th scope="row">Cozze</th><td>qualunque posto fra le maree</td><td>le stelle marine</td></tr><tr><th scope="row">Stelle marine</th><td>cozze</td><td>la scarsità di cozze</td></tr></tbody>
       </table></div>
       <h2>Isola di controllo</h2>
-    <p>Osservare che un’isola è cambiata dopo un intervento non dimostra che l’intervento ne sia la causa. Paine lasciò intatto un tratto di scoglio accanto a quello dal quale staccava le stelle, e il laboratorio fa altrettanto. Al momento dell’intervento l’isola si divide in due. La seconda conserva la stessa pioggia e la stessa distanza dalla costa, ed è esente da ciò che si mette alla prova. Un comando la mostra, e nel pannello «Andamento» le appartiene la linea tratteggiata.</p>
+    <p>Paine lasciò intatto un tratto di scoglio accanto a quello dal quale staccava le stelle. Un’isola può cambiare dopo un intervento senza che l’intervento ne sia la causa, e il laboratorio fa altrettanto. Al momento dell’intervento l’isola si divide in due. La seconda conserva la stessa pioggia e la stessa distanza dalla costa, ed è esente da ciò che si mette alla prova. Un comando la mostra, e nel pannello «Andamento» le appartiene la linea tratteggiata.</p>
     <p>Dal momento della separazione ciascuna isola ha un caso proprio. Una differenza piccola può dipendere soltanto da questo, e per distinguerla da un effetto occorre ripetere la prova su altre isole.</p>
       <h2>Gli otto esperimenti</h2>
     <p>Ciascuno comincia con la descrizione dell’originale, procede per passaggi e termina con un confronto fra ciò che fu trovato allora e ciò che è accaduto sull’isola.</p>
@@ -184,10 +184,10 @@
       </table></div>
       <h2>Proposte di ricerca</h2>
     <p>Una colata di lava attraversa un bosco maturo. Si può stabilire se sulla roccia nuova le specie ritornino nello stesso ordine e nello stesso tempo impiegati la prima volta, quando intorno non vi era nulla che fornisse i semi.</p>
-    <p>Le capre giungono prima dei lecci, oppure dopo. Con un’isola di controllo si misura quanto il pascolo ritardi il bosco, e quale pianta se ne avvantaggi.</p>
+    <p>Le capre giungono prima dei lecci, oppure dopo. Un’isola di controllo misura quanto il pascolo ritardi il bosco, e quale pianta se ne avvantaggi.</p>
     <p>Le cocciniglie e le coccinelle durano a lungo sull’isola grande e scompaiono da quella piccola, come nei vassoi di arance del <a href="./predazione/">capitolo 12</a>. Si può cercare se avvenga lo stesso per le capre e i cani, e quale parte vi abbiano le rupi.</p>
       <h2>Limiti del modello</h2>
-    <p>Le rapidità sono state scelte perché le otto prove giungessero a termine in un tempo ragionevole, e nessuna isola reale le possiede. Un posto ospita una sola pianta, sicché il sottobosco manca. Gli inverni si somigliano, gli individui di una specie si comportano allo stesso modo, e nessuna specie si evolve. Gli esperimenti sono semplificati, e il confronto finale indica dove il risultato si allontana dall’originale.</p>
+    <p>Le rapidità sono state scelte perché le otto prove giungessero a termine in un tempo ragionevole, e nessuna isola reale le possiede. Un posto ospita una sola pianta, e il sottobosco manca. Gli inverni si somigliano, gli individui di una specie si comportano allo stesso modo, e nessuna specie si evolve. Gli esperimenti sono semplificati, e il confronto finale indica dove il risultato si allontana dall’originale.</p>
     <p>Ogni isola nasce da un numero estratto a caso, e gli anni indicati cambiano da un’isola all’altra. Una prova automatica ripete gli otto esperimenti su isole diverse a ogni modifica del sito.</p>
     </div>
   </main>

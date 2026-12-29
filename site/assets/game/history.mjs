@@ -9,19 +9,19 @@ export const HISTORY = {
     title: it`Il Sole debole`,
     when: it`Quattro miliardi di anni fa`,
     story: [
-      it`Il Sole dà un quarto di luce in meno di oggi, e l’isola è quasi gelata. Il lettore governa Fermenta, un microbo del fango che prende il carbonio e lascia metano.`,
+      it`Il Sole dà un quarto di luce in meno di oggi, e l’isola è quasi gelata. Nel fango vive Fermenta, un microbo che prende il carbonio e lascia metano. Il lettore la governa.`,
       it`Un’unità di metano scalda quanto due di carbonio. Viridia intanto consuma carbonio, Messoria consuma metano, e l’aria si raffredda. L’isola vivrà se Fermenta saprà scaldarla in tempo.`,
     ],
     triumph: it`L’isola è tiepida`,
     won: it`Fermenta ha scaldato l’isola con ciò che abbandonava, e l’ha resa abitabile anche per le altre specie.`,
-    earth: it`Quattro miliardi di anni fa la Terra riceveva un quarto di luce in meno, eppure aveva mari liquidi. Fra le spiegazioni vi è un’aria ricca di anidride carbonica e di metano. Secondo James Kasting microbi simili a Fermenta avrebbero potuto produrne abbastanza da impedire il gelo. La composizione di quell’aria resta incerta.`,
+    earth: it`Quattro miliardi di anni fa la Terra riceveva un quarto di luce in meno, e aveva mari liquidi. Fra le spiegazioni vi è un’aria ricca di anidride carbonica e di metano. Secondo James Kasting microbi simili a Fermenta avrebbero potuto produrne abbastanza da impedire il gelo. La composizione di quell’aria resta incerta.`,
   },
   oxidation: {
     path: 'ossidazione',
     title: it`La Grande Ossidazione`,
     when: it`Due miliardi e quattrocento milioni di anni fa`,
     story: [
-      it`Il lettore governa Viridia, un’alga che ha imparato a nutrirsi di luce e lascia ossigeno. Il mare è verde di ferro disciolto, e una foschia di metano tiene calda l’isola sotto un Sole ancora debole.`,
+      it`Il mare è verde di ferro disciolto, e una foschia di metano tiene calda l’isola sotto un Sole ancora debole. Il lettore governa Viridia, un’alga che ha imparato a nutrirsi di luce e lascia ossigeno.`,
       it`Finché c’è ferro, il mare trattiene quell’ossigeno. Poi il metano comincerà a bruciare, e l’isola a raffreddarsi. Fermenta e Messoria non lo hanno mai incontrato, e ne saranno avvelenate.`,
     ],
     triumph: it`L’età dell’ossigeno`,
@@ -38,7 +38,7 @@ export const HISTORY = {
     title: it`La vita in comune`,
     when: it`Fra due e un miliardo di anni fa`,
     story: [
-      it`L’ossigeno si è diffuso ovunque, e avvelena chi non lo sa usare. Il lettore governa Anhela, che ha imparato a respirarlo. Fermenta vive nel fango, e ne è minacciata.`,
+      it`L’ossigeno si è diffuso ovunque, e avvelena chi non lo sa usare. Nel fango Fermenta ne è minacciata. Anhela ha imparato a respirarlo, e il lettore la governa.`,
       it`Se le due specie si fondono, Anhela consuma l’ossigeno per entrambe e Fermenta smette di temerlo. Devono prima abitare lo stesso territorio, e qualcun altro potrebbe arrivare prima.`,
     ],
     triumph: it`Una cellula nuova`,
@@ -62,7 +62,7 @@ export const HISTORY = {
     title: it`Le prime foreste`,
     when: it`Trecentottanta milioni di anni fa`,
     story: [
-      it`L’aria è calda e satura di carbonio. Il lettore governa Textoria, che scioglie le pietre con il carbonio e ne ricava sali.`,
+      it`L’aria è calda e satura di carbonio. Con quel carbonio Textoria scioglie le pietre, e ne ricava sali. Il lettore la governa.`,
       it`Togliere carbonio rinfresca l’isola, e per un tratto giova a tutti. Textoria può però spingersi troppo oltre, e Nubilia trasforma i suoi sali in nubi che raffreddano ancora.`,
     ],
     triumph: it`L’ombra delle foreste`,
@@ -122,7 +122,7 @@ export const HISTORY = {
     title: it`La sera del Sole`,
     when: it`Fra un miliardo di anni`,
     story: [
-      it`Il Sole è cresciuto, e a ogni turno scalda di più. Togliere carbonio dall’aria rinfresca l’isola, e insieme affama chi se ne nutre.`,
+      it`Il Sole è cresciuto, e a ogni turno scalda di più. Chi toglie carbonio dall’aria rinfresca l’isola, e affama chi se ne nutre.`,
       it`Il lettore governa Nubilia, che trasforma i sali in nubi. Senza Textoria non avrebbe sali, e senza le altre specie Textoria non avrebbe carbonio.`,
     ],
     triumph: it`Una lunga sera`,

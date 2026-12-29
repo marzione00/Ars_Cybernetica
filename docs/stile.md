@@ -8,7 +8,7 @@ Il lettore deve comprendere una difficoltà prima che compaia il nome della teor
 
 ## Prosa
 
-Il modello è la prosa di Roberto Calasso: *Le nozze di Cadmo e Armonia* per il racconto, *K.* e *L’ardore* per il commento e per l’esposizione delle idee. Se ne adotta la maniera, e nessuna sua frase o immagine viene ripresa. Il [capitolo 13](../site/content/it/chapters/13-comunita.md) è il primo scritto secondo queste regole.
+Il modello è la prosa di Roberto Calasso: *Le nozze di Cadmo e Armonia* per il racconto, *K.* e *L’ardore* per il commento e per l’esposizione delle idee. Se ne adotta la maniera, e nessuna sua frase o immagine viene ripresa. Il [capitolo 13](../site/content/it/chapters/13-comunita.md) fu il primo scritto secondo queste regole, che dalla 1.4.1 valgono per tutti i capitoli e per i testi discorsivi delle altre pagine.
 
 - **L’attacco.** Un capitolo e una sezione cominciano da una scena, da un oggetto o da un’affermazione: il ragno di Krakatoa, la vanga di Alnus.
 - **Il ritmo.** Periodi brevi e periodi ampi si alternano. Il breve apre, arresta, conclude; l’ampio tiene insieme più fatti. Nei tre volumi la mediana è di 14 o 15 parole, un periodo su otto ne conta al più sei, uno su dieci supera le trenta. In un capitolo che contiene misure e definizioni la mediana può salire di due o tre parole.
@@ -26,7 +26,7 @@ A queste si aggiungono le regole che valgono in ogni testo del sito.
 - L’ambiente nel quale si scrivono i programmi è la fucina, in inglese *forge*: nel mito quella di Efesto sta sopra Tifone, che dà il nome al vulcano di Themis. «Officina» compare soltanto nella vicenda, per le fabbriche del continente.
 - Sono escluse le antitesi ornamentali del tipo «non A, ma B», le domande retoriche, le frasi nominali, le morali, le serie ternarie a effetto, i trattini lunghi, gli annunci di ciò che il testo sta per fare.
 - Un titolo è un sintagma nominale e, dove esiste, contiene il termine proprio: «Il prelievo sostenibile», «Il ritardo tollerabile», «La soglia di Allee». Sono esclusi i titoli e le didascalie in forma di frase colloquiale o di interrogativa indiretta (quanti, quanto, chi, che cosa, quando, perché, come). La stessa regola vale per le intestazioni delle tabelle.
-- Il registro resta alto anche nei particolari: «rapidamente» e non «in fretta», «indefinitamente» e non «per sempre», «le condizioni peggiorano» e non «le cose vanno male».
+- Il registro resta alto anche nei particolari: «rapidamente» e non «in fretta», «indefinitamente» e non «per sempre», «le condizioni peggiorano» e non «le cose vanno male», «di tanto in tanto» e non «ogni tanto».
 - Le domande trovano posto negli esercizi, nella pagina di ingresso e in bocca ai personaggi.
 
 ## L’isola

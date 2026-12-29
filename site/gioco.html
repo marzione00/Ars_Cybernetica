@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-0WdKrhll0L+UPHpwymD62SdPsuuWPviUarFIsDceeRY='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-F9fGKOxyL38HgemxwjoTKJV4jQWdewk7vaDuk6eK36Y='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="author" content="Marzio De Corato">
@@ -47,10 +47,10 @@
   "./assets/game/flat.mjs": "sha384-zYiSn2/rcV//FsYK0CM15U84tIEt/+mJw7giMAFIuGY7LyYdM5ZqmZKrzwF6Mz1h",
   "./assets/game/forecast.mjs": "sha384-AWIan5ZjbMBAk821NhtWDWCmp4aWs1mzjFsdvuGpmZ7WMXr3p8SrIxe7BO3/iqZC",
   "./assets/game/goals.mjs": "sha384-hf/U02qzbBxniK4sUjpO/QULg0c2JjbBrdWn6JIu34fka45lnKudBi0YO+vtak1T",
-  "./assets/game/guide.mjs": "sha384-4JtUJvmXuiQvbcxBdTPiMLig0xzqB3ITSQpZ/VLYG52dXBywXHPvXofVQFnsaaPV",
+  "./assets/game/guide.mjs": "sha384-30/3rWanzWzuZ/K1J4rUHY+MvmzjpavveGgcK1fPy6PoBsyjvLAoulCnZ3zKOj6I",
   "./assets/game/hand.mjs": "sha384-IImeLTZAb7X71vaH9bQnmXciie8f0ARR7Yof8cgAshpr4c7tWfeUJW5cdmvUiJAO",
   "./assets/game/herald.mjs": "sha384-gvz45AgaNr8L4Q8Wtr6LW/Lp6ZJmpoDP4Er36M9W8zp509dimoHX4FYJbbkBFFNa",
-  "./assets/game/history.mjs": "sha384-7aHZN7tIInRr3uhbpkmjyw3g2mA3m6t8tt+fb39+iJYD1IDaUTk2GzJkHCOn0Bsn",
+  "./assets/game/history.mjs": "sha384-3JAcTUGzztX6Oq6CgYx/kNLe13Ew7UT0gzG+OPGCzJRHwuBCpGpofROS66mJCa05",
   "./assets/game/icons.mjs": "sha384-w1XUzNsxqTkqp3vtNjidhavn7nVHU2d2bXDcVqd5gh4Fu0wvHtMWqnUhxjY9VSMt",
   "./assets/game/land.mjs": "sha384-b8AZD5/23JVg+7Qmltz+p9zxZ74NdNqylbpm9R3gyoMis80nJWJqqAvDTNL4W0Kb",
   "./assets/game/laws.mjs": "sha384-d23BEseV6C1EYFLKUtNndBQWepq9dNoWpHIpfXsg442mrRuUf7RCh+2Uzs63Oyi2",
@@ -74,7 +74,7 @@
   "./assets/game/setup.mjs": "sha384-A5JgUfFEc3v9etCbHv+t0yg7FSkt2YcaJ4zrbs3QUytmO/rZh1C8EKteRzk8aEmQ",
   "./assets/game/sheets.mjs": "sha384-CkCXKNzLhgRvtFyaJoc0MwJCcNkXpjSbE03jW/RHUkhduXpbAjd5C/CFPIjwMagk",
   "./assets/game/story.mjs": "sha384-4nLFymnrFL6oUa9BQ1jjcwAd67Qn7N3qpRA7m3EMH3DX5xpfhwjCCelKM5PF2MHM",
-  "./assets/game/tale.mjs": "sha384-exCjjb1X+1Z3CSzmM97RrzunXl2hSx89f0QKMdMd7z6KSsZYcLrraZ9hNMePMujs",
+  "./assets/game/tale.mjs": "sha384-LcR2DUkgaLTgKjaY1jkI/S3JyTae1dZ7f+Geiz5bX7/riboqNWh572NQ2i2H3hGN",
   "./assets/game/track.mjs": "sha384-/b9HVcuw55VeOK2bHdLvvzqHJv8Hx3l26/mg0pr8U+pzSyRxghPu3Q8bROFUFVim",
   "./assets/game/trials.mjs": "sha384-gSRiIwBaK6jVLZB47LtCvneH+6pzEE5d/dEclo21I0toYa855d9hHCGUlkGYWMdP",
   "./assets/game/words.mjs": "sha384-rYA6sOtQJTdYzSvuoJPajLOuXaoASctBge1e7kpb+wR0VZO9tUc8g33f2dc7VB7M",
@@ -178,12 +178,12 @@
       <div id="game-parts"><p>La parte animata richiede JavaScript.</p></div>
     </section>
     <div class="page play">
-      <p class="lead">Sei specie abitano i trentasei territori di un’isola, e ciascuna si nutre di ciò che un’altra abbandona. Vince chi in dodici turni raccoglie più punti, purché alla fine l’isola sia ancora abitabile. Se gela o si scalda troppo perdono tutti. Dieci scenari portano le stesse specie attraverso la storia della Terra.</p>
+      <p class="lead">Sei specie abitano i trentasei territori di un’isola, e ciascuna si nutre di ciò che un’altra abbandona. In dodici turni vince chi raccoglie più punti, purché alla fine l’isola sia ancora abitabile. Se gela, o si scalda troppo, perdono tutti. Dieci scenari portano le stesse specie attraverso la storia della Terra.</p>
       <h2>Regole del gioco</h2>
     <p>La partita guidata, che si trova nel pannello «Partita», spiega le regole mentre si gioca. Ogni specie può essere governata da una persona o dal calcolo, e le persone si alternano allo stesso schermo. Un giocatore egoista sceglie ciò che gli dà più colonie alla fine del turno. Uno prudente considera anche quanto la temperatura si allontana dai venti gradi.</p>
     <p>Il turno ha tre tempi. Prima ogni specie prenota due azioni, una alla volta e cominciando da chi ha meno punti, e i posti sono contati. Poi le azioni si compiono nell’ordine della pista, da «Moderarsi» a «Diffondersi». Infine l’isola respira. Ogni specie trasforma ciò che trova nell’aria, le colonie che vivono bene ne generano un’altra nello stesso territorio, e di quelle che vivono male una scompare. Ogni colonia viva vale allora un punto.</p>
     <p>Una colonia vive bene dove il cibo abbonda, la temperatura è vicina a quella che preferisce e il terreno è il suo. Le giova la vicinanza di una specie con la quale scambia qualcosa. Due specie che si fondono godono ovunque di questo vantaggio, e ciascuna considera proprio anche il terreno dell’altra. In un territorio c’è posto per sei colonie. Dove cinque o più appartengono alla stessa specie può arrivare un virus, e a ogni turno la popolazione più fitta dell’isola è dimezzata.</p>
-    <p>Il carbonio e il metano scaldano l’aria, e la stella cresce di un grado e quattro decimi a ogni turno. Il Tifone emette sempre un poco di carbonio, e ogni tanto una quantità maggiore, oppure cenere che oscura il Sole per un turno.</p>
+    <p>Il carbonio e il metano scaldano l’aria, e la stella cresce di un grado e quattro decimi a ogni turno. Il Tifone emette sempre un poco di carbonio, di tanto in tanto una quantità maggiore, oppure cenere che oscura il Sole per un turno.</p>
       <div class="wide" tabindex="0"><table>
         <thead><tr><th scope="col">Specie</th><th scope="col">prende</th><th scope="col">lascia</th><th scope="col">il suo terreno</th><th scope="col">effetto</th></tr></thead>
         <tbody><tr><th scope="row">Viridia</th><td>carbonio</td><td>ossigeno</td><td>laguna</td><td>raffredda</td></tr><tr><th scope="row">Anhela</th><td>ossigeno</td><td>carbonio</td><td>prato</td><td>scalda</td></tr><tr><th scope="row">Fermenta</th><td>carbonio</td><td>metano</td><td>fango</td><td>scalda</td></tr><tr><th scope="row">Messoria</th><td>metano</td><td>carbonio</td><td>pietre</td><td>raffredda</td></tr><tr><th scope="row">Textoria</th><td>carbonio</td><td>sali</td><td>pietre</td><td>raffredda</td></tr><tr><th scope="row">Nubilia</th><td>sali</td><td>nubi</td><td>laguna</td><td>raffredda, se le nubi contano</td></tr></tbody>
@@ -197,10 +197,10 @@
       <h2>Caratteri di uno scenario</h2>
     <p>Le regole sono quelle della partita libera, con alcune aggiunte. Un territorio ospita quattro colonie. Ogni specie ha un talento, e in certi turni acquisisce una mutazione fra tre. Il segno di ogni turno è annunciato, e il territorio che sarà colpito dalla lava, dalla marea o dall’asteroide si illumina di viola.</p>
     <p>Sulle carte delle azioni si legge quante colonie e quale temperatura ne seguirebbero, se gli altri stessero fermi. I territori offerti sono verdi dove una nuova colonia fiorirebbe, gialli dove resisterebbe, rossi dove soffrirebbe.</p>
-    <p>Le leggi delle dieci isole sono state cercate con migliaia di partite simulate. Chi riposa sempre non ottiene mai i tre sigilli. Chi bada soltanto al turno presente li ottiene qualche volta, e chi guarda lontano molto più spesso. A distinguerli è quasi sempre la rinuncia a una crescita immediata.</p>
+    <p>Le leggi delle dieci isole sono state cercate con migliaia di partite simulate. Chi riposa sempre non ottiene mai i tre sigilli. Chi considera soltanto il turno presente li ottiene qualche volta, chi guarda lontano molto più spesso. A distinguerli è quasi sempre la rinuncia a una crescita immediata.</p>
       <h2>La domanda</h2>
-    <p>Il gioco mette alla prova la domanda di Ars Cybernetica. Nessuno governa l’isola, e ognuno cerca il proprio vantaggio. Può accadere che la temperatura si regoli ugualmente? Accade spesso quando ogni specie sta peggio al crescere del proprio effetto, che è la condizione delle margherite del <a href="./daisyworld/">capitolo 15</a>. Accade di rado quando ciascuna prospera nel clima che produce. Il <a href="./regolatori/">capitolo 18</a> discute i risultati di molte partite giocate senza lettori, che si possono ripetere dal pannello «Partita».</p>
-    <p>Le nubi di Nubilia ricordano un’ipotesi che Lovelock propose nel 1987 con Charlson, Andreae e Warren, e che le misure non hanno confermato. Il <a href="./cicli/">capitolo 16</a> ne racconta la storia. Per questo la regola si può spegnere, e il confronto fra le due isole è istruttivo. La fusione fra due specie segue l’idea di Lynn Margulis, alla quale è dedicato il <a href="./simbiosi/">capitolo 10</a>. I virus colpiscono la popolazione più fitta perché un contagio dipende da quanto gli ospiti sono vicini, come mostra il <a href="./contagio/">capitolo 6</a>.</p>
+    <p>Nessuno governa l’isola, e ognuno cerca il proprio vantaggio. Il gioco mette alla prova la domanda di Ars Cybernetica, se la temperatura possa regolarsi ugualmente. Accade spesso quando ogni specie sta peggio al crescere del proprio effetto, che è la condizione delle margherite del <a href="./daisyworld/">capitolo 15</a>. Accade di rado quando ciascuna prospera nel clima che produce. Il <a href="./regolatori/">capitolo 18</a> discute i risultati di molte partite giocate senza lettori, che si possono ripetere dal pannello «Partita».</p>
+    <p>Le nubi di Nubilia ricordano un’ipotesi che Lovelock propose nel 1987 con Charlson, Andreae e Warren, e che le misure non hanno confermato. Il <a href="./cicli/">capitolo 16</a> ne racconta la storia. La regola si può spegnere, e il confronto fra le due isole è istruttivo. La fusione fra due specie segue l’idea di Lynn Margulis, alla quale è dedicato il <a href="./simbiosi/">capitolo 10</a>. I virus colpiscono la popolazione più fitta perché un contagio dipende da quanto gli ospiti sono vicini, come mostra il <a href="./contagio/">capitolo 6</a>.</p>
       <h2>Precedenti</h2>
     <p>Le regole, le specie e i disegni sono originali, e l’equilibrio fra le specie è stato cercato con migliaia di partite simulate. Due giochi da tavolo hanno aperto la strada, e il lettore appassionato farà bene a cercarli. In <cite>Dominant Species</cite> di Chad Jensen, pubblicato da GMT Games nel 2010, gruppi di animali si contendono un territorio mentre il clima cambia, e si prenotano le azioni prima di compierle. In <cite>Ursuppe</cite> di Doris Matthäus e Frank Nestel, del 1997, conosciuto anche come <cite>Primordial Soup</cite>, ogni ameba si nutre degli scarti delle altre.</p>
     </div>

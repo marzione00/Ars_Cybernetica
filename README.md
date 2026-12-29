@@ -1,4 +1,4 @@
-# Ars Cybernetica 1.4.0
+# Ars Cybernetica 1.4.1
 
 *Regolazione, immunità e teoria di Gaia* · *sine gubernatore*
 
@@ -8,7 +8,7 @@ Percorso interattivo sui sistemi che si regolano, con una fucina per costruirli.
 
 *Ars Cybernetica is an interactive path through systems that regulate themselves: control machines, immune systems and computer viruses, populations and ecological communities, the biosphere and Gaia theory. It comes with a forge in which every experiment is a program of a few lines. Text, programs and pages are available in Italian and in English. The documents of the project are in Italian.*
 
-**Stato.** Versione 1.4.0: diciotto capitoli, una fucina, un lessico e cinque laboratori, in italiano e in inglese. I passi successivi sono nel [piano](docs/piano.md).
+**Stato.** Versione 1.4.1: diciotto capitoli, una fucina, un lessico e cinque laboratori, in italiano e in inglese. I passi successivi sono nel [piano](docs/piano.md).
 
 | Parte | Capitoli |
 |---|---|
