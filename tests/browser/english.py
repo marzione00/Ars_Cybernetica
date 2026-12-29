@@ -59,6 +59,24 @@ def main():
             page.click('#tab-setup')
             page.locator('.drawer').get_by_role('button', name=name, exact=True).click()
             play(page)
+        ready(page, base + 'en/island.html')
+        read(page, 'experiments')
+        # The words of the eight experiments, those of the steps included.
+        words = page.evaluate(
+            """import(new URL('../assets/insula/history.mjs', location.href)).then(({ HISTORY }) =>
+                 Object.values(HISTORY).flatMap(({ title, when, story, steps, then, here }) =>
+                   [title, when, ...story, then, here({}, [1, 2, 3, 4]),
+                    ...Object.values(steps).flatMap(([asked, found]) => [asked, found({}, 1)])]))"""
+        )
+        assert len(words) > 90
+        for text in words:
+            assert not ITALIAN.search(text), text
+        page.locator('.choice .primary').click()
+        for _ in range(12):
+            page.get_by_role('button', name='Ten years on', exact=True).click()
+        for tab in ('people', 'climate', 'trends', 'notebook'):
+            page.click('#tab-' + tab)
+            read(page, 'island')
         ready(page, base + 'en/game-of-life.html')
         for lattice in ('squares', 'hexagons'):
             page.click('#tab-pavement')

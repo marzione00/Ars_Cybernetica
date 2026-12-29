@@ -344,6 +344,22 @@ def lampade():
     return s
 
 
+def insula():
+    # A new island: a ring of sea, terraces of basalt, a tree and the first tuft of grass.
+    s = Scene(centre=(32, 40))
+    s.ring(0, 0, 0, 25, **DASH)
+    s.ring(0, 0, 0, 19, fill=LOW)
+    for x, y, size, high, top in ((-12, -10, 20, 8, MID), (-9, -9, 11, 15, HIGH)):
+        s.box(x, y, 0, size, size, high, top=top)
+    s.line((-3.5, -3.5, 15), (-3.5, -3.5, 24))
+    s.ball(-3.5, -3.5, 28, 6.4, fill=HIGH)
+    for x, y in ((3, 7), (6, 2)):
+        s.line((x, y, 8), (x - 1.5, y + 1.5, 13))
+        s.line((x, y, 8), (x + 1.5, y - 1.5, 13))
+    s.ball(14, 6, 1, 2.2, fill=AMBER)
+    return s
+
+
 NAMES = [
     'regolatore',
     'omeostato',
@@ -366,6 +382,7 @@ NAMES = [
     'isolotti',
     'inseguimento',
     'successione',
+    'insula',
 ]
 
 

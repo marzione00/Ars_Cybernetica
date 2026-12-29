@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-jxOEr3aPad0d3zc+PT3+5vOoAeVrzO/7tckshbWG27A='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types default">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="author" content="Marzio De Corato">
+  <meta name="theme-color" content="#090b0a">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="Un’isola in rilievo da popolare, con otto esperimenti celebri dell’ecologia da ripetere.">
+  <title>Insula Nova · Ars Cybernetica</title>
+  <link rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+  <link rel="alternate" hreflang="it" href="isola.html">
+  <link rel="alternate" hreflang="en" href="en/island.html">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="assets/images/mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/images/icon-192.png">
+  <script src="assets/common/guard.js" integrity="sha384-6QuerTVsMJKXvNb6e+3UdRvF0+sxmsR5MUZ0dir5NWIRSVXd/u8xlvcEl/WrARDh"></script>
+  <script src="assets/common/theme.js" integrity="sha384-1nfH/WyuoRvaSjlDT1fGQgypmnRkNr7MwjqCb/nhmkMZWTzXLtPQAvfLN6Jr3dBW"></script>
+  <link rel="stylesheet" href="assets/common/fonts.css" integrity="sha384-lpte+PTY+Nt5Yv5vy5i+mTWIO5snPvXskX5ytbNUFxwbEVGTUvB8DbX6SncJs/L4">
+  <link rel="stylesheet" href="assets/common/theme.css" integrity="sha384-UUcSV6z+pMhNJc4/hpCfiKQ8zR0LW4T/i+48NDP4TUps4USl9hGvgL6OyoBvh4pA">
+  <link rel="stylesheet" href="assets/common/signature.css" integrity="sha384-uyCv61FHP/XcUTFflN58+gSPk7/3dOFEDd67Sfzwsb8t5dso9y+Dhvql7Oo2/1ZE">
+  <link rel="stylesheet" href="assets/common/page.css" integrity="sha384-rvlSZj0m5PPnKkLTrbCiruxitrpcrnOFH4TzwA8iiSWIDDW6Os/OWD1hvzH9zmdP">
+  <link rel="stylesheet" href="assets/play/play.css" integrity="sha384-L7sgJCDcOElQeTWltuHam7HxKQtnQFJIYGF8J20GsvebC3wVxuuKhLJ43vp20yN/">
+  <link rel="stylesheet" href="assets/play/scene.css" integrity="sha384-oEfI/K8aemD9RMLzalVMErQdQoYI/vLuysqVF2MfeohYQAzPrnK1YSJ+khB0jNae">
+  <link rel="stylesheet" href="assets/play/sheet.css" integrity="sha384-TqW3va7tcCMmDeZ8zk0I3gU6N92l+3oZH/xSgcZSFzOB+Dr7F/7czdJTUuQHjXe5">
+  <link rel="stylesheet" href="assets/insula/insula.css" integrity="sha384-XGjprTnJ0GDFgQXOqgVRP0UDcL+0NRK9lHCvw9gS96fhOiekRL6kUBCInxXor1Lk">
+  <script type="importmap">{
+ "integrity": {
+  "./assets/common/dom.mjs": "sha384-EHlUihYb+B6aZk+0CMTZADnruE1o5JePYC8DPUnZts3ALl7UMDFsNbGVwADWn6dN",
+  "./assets/common/header.mjs": "sha384-M5B+q0CA+VnYZwCwQQmg2gmgOIXsOVGFU0vIgxdBLY5LESn/cfVzeGw5/e7R/+3y",
+  "./assets/common/i18n.mjs": "sha384-1CnS5tm+8pnYnvJ1KKwysJeLKtbgHYMwupdlcUrN8LmSsivDR8A/nOGIDPTSSJDa",
+  "./assets/common/markdown.mjs": "sha384-r9SKDH3PH7HgZTS6B1Io3v+wQ8o5BcFkuK4TKFCv1a7pGIBrbHvIokzI97ox2y2d",
+  "./assets/common/math.mjs": "sha384-E4xgixziUaVPCsrQtG9gMOksiqIBYe1DMoY8ARKZaGnus4gmgteIP9UTmoZWPQNe",
+  "./assets/common/memory.mjs": "sha384-ypvmNyOYWsibEOOrxBObByGf5r9Y1QOzwB2biy/mgnb6EL4OUb3HK2B8uaLZ3B8S",
+  "./assets/common/numbers.mjs": "sha384-S4vA85XTlvzhA8f+8i+J4cBa3na2W9hZC+9foTmBasSVBWeLCExrsBz21eXU+Iao",
+  "./assets/common/offline.mjs": "sha384-2FSn7kQWOO2dgo/LyJ9A96BNdqjwO/uQ1C9Y5Gac1DOUHggVwalQHmQQZAzCya9M",
+  "./assets/common/theme-button.mjs": "sha384-0OsJ5kkPmP+0LMUSM84gF9ajMRTSDzi0h4R6TgMiy/txtZwVPSDWzM1cAVS1PngX",
+  "./assets/insula/beasts.mjs": "sha384-AAfvQFKCEPro2FiUkN/Qiqz5dIv/7rt8XXdNTZ1HApZCSaH/k5HFpqlISWBYA0du",
+  "./assets/insula/course.mjs": "sha384-kIZrUPFVGxQif1dAjlHI1daqQjQIDQn8T9BUl4/QtCU+whCAh1S1RZuLCa3WoxO6",
+  "./assets/insula/experiments.mjs": "sha384-q2GLa2/Z/GMRTw8W8r3yC4uIhMsyImvqlF+yiqq6NNwGF3Lj6hqipnVBCFiFB/dc",
+  "./assets/insula/flat.mjs": "sha384-NYiZBKQk0PZbzjXRRa2Mh5KIz77PFbH7PSiMjrDAUWpQ8gfYL2Lo/HsbZwfTMfMY",
+  "./assets/insula/history.mjs": "sha384-P6n4B8ewUBFOkFgL6CakRrO6pV1/XB44E/rLITqc68tI4tKX2RfxF62R+nB9k4bl",
+  "./assets/insula/insects.mjs": "sha384-QtQiTL61bCSkWXt3kFtJuTHOkGRsmfyB88r10iheNHUToQZdeQUMmwctynMUCKL2",
+  "./assets/insula/land.mjs": "sha384-6iDLUdoYb3/R5UA1zbJVMas27feUJ4pLnTD9Lem+A59TB8lfQKSDoBE9tygS7K+H",
+  "./assets/insula/main.mjs": "sha384-wsF+94TJ7vfthGGO6foMl5sERTe26HcNUgDWBKIBXwxNOFnAZHE+YmsGfaNZsltE",
+  "./assets/insula/measures.mjs": "sha384-YyhLOT4E9df7qVDH4HsdefDJTdYjas4UzSqPKJkOk6qTS48BmBiGIv8mbGaoUjQW",
+  "./assets/insula/paints.mjs": "sha384-N+m1RrnOeEVKYP0tOfYXAO9ATA2qpQSaDEXmKKo97+f4UrTnO0QNqNN+pxYFD7jH",
+  "./assets/insula/panels.mjs": "sha384-M2vOba5b0jin+gdEgPx1gE9jzul0p6etBucYD4LA6lnWA8JKO3R1OIzN/eBXqp4T",
+  "./assets/insula/pests.mjs": "sha384-o2+Zr85iiy2RH99flmT/6XI+zChKv9/m8+Nd0a7hiTQbkc2wDldg/1FufzVn+v0E",
+  "./assets/insula/plants.mjs": "sha384-0KdhiMYFeMP67bdzCYSx2c3xUVeY/akAI92/HcNmc3lvmvBooloGxA0Ozna6Z4Ie",
+  "./assets/insula/record.mjs": "sha384-ljfawEu5WDCbmYaNGXvc4AZgZ3oGV4QL+4h3GQPDU25uyYWKZA1NATglV/ldPIxx",
+  "./assets/insula/relief.mjs": "sha384-H1jBW+KXjXQP8vfQ0pBjr2Gyw3qhEDl4I99/3/mZgqd1p6DFd5wnhULcQCUHm+Oc",
+  "./assets/insula/scenery.mjs": "sha384-mVs4hhr3GylVvsfla/Fi+/tB2Fmk9OOgOmoKdtWPmeMq15Ii5wUNbZ13tmaOuahw",
+  "./assets/insula/shapes.mjs": "sha384-yB+wCXKgpb/BG8m1SGZeQcZZ/xP0OOm2aufC7w0fpmEteG5uNBUfM/QcrfFT8dkv",
+  "./assets/insula/sheets.mjs": "sha384-NlEMF+n4rx7xPFLVeoi4AVvuF0PvRQLJpexKoGF2tyBgolwVCsEB8z4uTJ8JZDel",
+  "./assets/insula/shore.mjs": "sha384-sjZJTagbz2EJ01+cbiZ2sDiE8j+FqCvsW7TgOqmhg1gWdj+UToAhUK+etsS6w4oQ",
+  "./assets/insula/species.mjs": "sha384-5FDwH1VIW4miNfLHa2gC3VxTwURR8DvxRVNOUkdl+dzSJoHOyUHyU9iH9dqEv+Zj",
+  "./assets/insula/trends.mjs": "sha384-Zj2MB5VQv3JcUPipvUCgYwbTjUOehVtfwfnZ1+NyZb7pJCkSATN9bCSxXefO6HNj",
+  "./assets/insula/words.mjs": "sha384-tGgSEJWgVAT28KTkUBKUKFaEXuUMAzqP9z9Z+iamcUvuel0TKIE2IKMu5rnD7zCZ",
+  "./assets/insula/world.mjs": "sha384-xln6+4Kg+ClfgBLZ6XzxCC4Ukiis/Vok3OxUK8V658CyRtc3/U2nWeiLJIv+mAct",
+  "./assets/machine/controls.mjs": "sha384-UNGHh3ibAEuHbPyA7n8lu8DtfV9tKjHTndXCeAtKbrnS56p6dQl3iOnUh8VpFoqL",
+  "./assets/play/canvas.mjs": "sha384-JnKDpLfqkhgzo8Koe29OiLRyHNhtbiBxfSl63EhI0CISxmN3Sq9Hg0nQLGuvQ9El",
+  "./assets/play/drawer.mjs": "sha384-sTy/BKJlBBvHzaf8DfS/em7UgqL6DPdsTMoKxTI08EjBDm0KpIQzVFZ4wl8qGcRD",
+  "./assets/play/page.mjs": "sha384-kEvJkhLGUifOszDgzcZyW/G5/SMm22HcTu6Dsms7NViIWBYr5bR3zEjbWadXjaxs",
+  "./assets/play/scene.mjs": "sha384-Dl/NVPem3hfwn/YQ+7Rwb8/E8YGxX8GgTUJfaSCaJ8QI+pXCUHGpZmUQuUJ7c2xk",
+  "./assets/play/sheet.mjs": "sha384-LEP6GPly46kIeTn0rm82XDiqxVt2mHujd1OZawb0PDZ+TptQqiyuJn4LxedO0pg+",
+  "./assets/play/sound.mjs": "sha384-LaqnKvONmSOBKPI53eXKHzMtnXhNpOLODQfMp5MzDG2Gh0Gqw/YZYWfgpWq1+uyl",
+  "./assets/relief/bodies.mjs": "sha384-kYOIPY6pWshEWpdBCaEwn917poIJI012FmTt66G14xE/e3jRQkw9u52xNRCGD/hc",
+  "./assets/relief/camera.mjs": "sha384-DekcTfGOfa42Q/AidJ+zVzS0WjVceot+nHBc90lT5IE7iztgN0mtGV1fSgZxoQ77",
+  "./assets/relief/finish.mjs": "sha384-glg9X1r7TUsyae4QbaMUADjeDLdyj46mNkbgNMFhxnlE0e1kaus30n/Mq3lC3QU0",
+  "./assets/relief/gl.mjs": "sha384-fjK39rwTegZSThE1t0TLdrYv701xDNVfLZT8N7G8i8UGyJx9Ary7EUnEB1uoLd8q",
+  "./assets/relief/ground.mjs": "sha384-l6kPEUgcJ7AJJxAAbXwubWrxV10lmEu6RTk2+1y1p/OK45dQFLdHroc5Pm5ny96W",
+  "./assets/relief/light.mjs": "sha384-M5FZ3QfHaeAuTv+eTVCEZRKnj8SuJValM/ZuLTvJpBSniVGoLdqTDwgEfBgkkCgp",
+  "./assets/relief/sea.mjs": "sha384-sGR6i5vcyCjcf47hf3LKb7bKv7fX84k/lWG+goILkZ/SZemgB/46qvzoMY7Jph7c",
+  "./assets/relief/shapes.mjs": "sha384-aG4GkzQAO0cydzZiRLqUyFvb3h1V/+PWr3v8f3QwcFS81Tfke53iqU3QNvAIQ2/R",
+  "./assets/relief/smoke.mjs": "sha384-/2kzhsj+vBiD5UwrMf7mcb4o12oi6r4CeiqiduVfBLHOxODi1WmAoKmBITlGjvMe",
+  "./assets/relief/space.mjs": "sha384-Nn1RPVIf3aCoR/7yclS+OZs4xG3dEMM9ETLErTiMYU4CVSpwU64eUCrPrMkW8pLR",
+  "./assets/relief/stage.mjs": "sha384-e0lY+eauzIyCzKr7JvbkII3ThFUr2oIp/uofBkQXGd1y3CFmThlJnVjx4hNwg9RS",
+  "./assets/system/noise.mjs": "sha384-5Jq0/tBvIwMqZVBJl+KlvTYtHmQOTgOnIhrbXse7VrD8gzi9XfswFq7TtuAfqBs7",
+  "./assets/system/random.mjs": "sha384-YUrNUgVTTv1ZvGsFFX5LwoV9oWAwPVb1t/iL2MiH5OE0fqM6VhqgK1FMD76nvKKm"
+ }
+}</script>
+  <script type="module" src="assets/insula/main.mjs" integrity="sha384-wsF+94TJ7vfthGGO6foMl5sERTe26HcNUgDWBKIBXwxNOFnAZHE+YmsGfaNZsltE"></script>
+</head>
+<body>
+  <a class="skip" href="#testo">Vai al testo</a>
+  <header class="top">
+    <a class="brand" href="./">
+      <img src="assets/images/mark.svg" width="32" height="32" alt="">
+      <span>Ars <strong>Cybernetica</strong></span>
+    </a>
+    <nav class="modules" aria-label="Pagine">
+      <details class="chapters" id="chapters">
+        <summary>Capitoli</summary>
+        <div>
+          <p>Regolazione</p>
+          <ul>
+            <li><a href="./retroazione/"><span>1</span> Correggere dopo l’errore</a></li>
+            <li><a href="./omeostato/"><span>2</span> Cercare senza conoscere</a></li>
+            <li><a href="./ordine/"><span>3</span> L’ordine senza selezione</a></li>
+            <li><a href="./vita/"><span>4</span> Il gioco della vita</a></li>
+          </ul>
+          <p>Immunità</p>
+          <ul>
+            <li><a href="./proprio/"><span>5</span> Proprio ed estraneo</a></li>
+            <li><a href="./contagio/"><span>6</span> La soglia del contagio</a></li>
+            <li><a href="./artificiale/"><span>7</span> Un’immunità costruita</a></li>
+            <li><a href="./autoimmunita/"><span>8</span> La difesa che ferisce</a></li>
+            <li><a href="./coevoluzione/"><span>9</span> Correre per restare fermi</a></li>
+          </ul>
+          <p>Ecologia</p>
+          <ul>
+            <li><a href="./simbiosi/"><span>10</span> La vita in comune</a></li>
+            <li><a href="./popolazioni/"><span>11</span> I limiti della crescita</a></li>
+            <li><a href="./predazione/"><span>12</span> Predazione e competizione</a></li>
+            <li><a href="./comunita/"><span>13</span> La formazione delle comunità</a></li>
+          </ul>
+          <p>Gaia</p>
+          <ul>
+            <li><a href="./gaia/"><span>14</span> Le definizioni di Gaia</a></li>
+            <li><a href="./daisyworld/"><span>15</span> Il mondo delle margherite</a></li>
+            <li><a href="./cicli/"><span>16</span> I cicli della Terra</a></li>
+            <li><a href="./instabilita/"><span>17</span> Le soglie del clima</a></li>
+          </ul>
+          <p>Confronto</p>
+          <ul>
+            <li><a href="./regolatori/"><span>18</span> Regolatori a confronto</a></li>
+          </ul>
+        </div>
+      </details>
+      <a href="./lab.html">Fucina</a>
+      <details class="chapters" id="labs">
+        <summary class="inside">Laboratori</summary>
+        <div>
+          <ul>
+            <li><a href="./gioco-della-vita.html">Ludus Vitae</a></li>
+            <li class="room"><a href="./atlante-delle-regole.html">Atlante delle regole</a></li>
+            <li class="room"><a href="./museo-dei-periodi.html">Museo dei periodi</a></li>
+            <li class="room"><a href="./duello.html">Il duello</a></li>
+            <li><a href="./lampade.html">Le lampade di Kauffman</a></li>
+            <li><a href="./pianeta.html">Laboratorio planetario</a></li>
+            <li><a href="./gioco.html">Coabitanti</a></li>
+            <li><a href="./isola.html" aria-current="page">Insula Nova</a></li>
+          </ul>
+        </div>
+      </details>
+      <a href="./crediti.html">Crediti</a>
+    </nav>
+    <a class="tongue" id="tongue" href="en/island.html" hreflang="en" lang="en" title="English">EN</a>
+    <button type="button" id="theme" class="quiet">Tema chiaro</button>
+  </header>
+  <main class="unit" id="testo">
+    <section class="scene" id="insula" aria-labelledby="name">
+      <div class="titles">
+        <h1 id="name">Insula Nova</h1>
+        
+      </div>
+      <div id="insula-parts"><p>La parte animata richiede JavaScript.</p></div>
+    </section>
+    <div class="page play">
+      <p class="lead">Un’isola di basalto, sulla quale arrivano licheni, felci, erbe, alberi, gabbiani e insetti. Il lettore introduce o toglie una specie, regola la pioggia e la distanza dalla costa, scatena un incendio o una colata, e confronta il risultato con un’isola lasciata a sé stessa. Otto esperimenti celebri dell’ecologia vi si possono ripetere passo per passo.</p>
+      <h2>Regole dell’isola</h2>
+    <p>L’isola grande è divisa in più di duemila posti, e il tempo avanza di una stagione alla volta. Ogni posto possiede uno spessore di terreno, inizialmente nullo, e può ospitare una sola pianta. Le cinque piante differiscono per il terreno che richiedono, per la rapidità della crescita, per il numero dei semi e per l’ombra che proiettano. Ciascuna forma terreno, e una pianta che ne esige di più può allora prenderne il posto.</p>
+    <p>Le specie arrivano dalla costa per caso, e gli arrivi si riducono a circa un terzo ogni quaranta chilometri di distanza. Capre e cani giungono soltanto con il lettore. Una capra consuma tre pasti per stagione, sceglie ogni volta il migliore fra i posti vicini, e muore se per qualche tempo non trova abbastanza erba. Un cane prende al massimo una capra per stagione, e non può raggiungerla sulle rupi.</p>
+    <p>Ogni estate un fulmine può incendiare l’isola, tanto più facilmente quanto meno piove. L’erba propaga la fiamma, i lecci adulti la arrestano, quelli giovani bruciano. Sulla roccia fra le maree dodici specie si contendono i posti, e le cozze possono crescere sopra tutte le altre. Le stelle marine le mangiano fino all’altezza che la marea bagna abbastanza a lungo.</p>
+    <p>Gli insetti e i ragni sono sessanta specie, delle quali si registra soltanto la presenza, con le regole di MacArthur e Wilson che il <a href="./comunita/">capitolo 13</a> espone. Il loro numero compare accanto all’anno.</p>
+      <div class="wide" tabindex="0"><table>
+        <thead><tr><th scope="col">Specie</th><th scope="col">Condizione</th><th scope="col">Limite</th></tr></thead>
+        <tbody><tr><th scope="row">Licheni</th><td>roccia nuda</td><td>l’ombra di ogni altra pianta</td></tr><tr><th scope="row">Felci</th><td>mezzo centimetro di terreno</td><td>l’ombra dell’erba, delle ginestre e dei lecci</td></tr><tr><th scope="row">Erba</th><td>un centimetro di terreno</td><td>le capre, le ginestre, i lecci</td></tr><tr><th scope="row">Ginestre</th><td>un centimetro di terreno</td><td>una vita breve, il fuoco, i lecci, le cocciniglie</td></tr><tr><th scope="row">Lecci</th><td>tre centimetri di terreno, almeno un metro di pioggia</td><td>il fuoco quando sono giovani, le cocciniglie</td></tr><tr><th scope="row">Gabbiani</th><td>una costa senza alberi</td><td>i posti per i nidi, il bosco</td></tr><tr><th scope="row">Capre</th><td>erba</td><td>la fame, i cani, il prelievo</td></tr><tr><th scope="row">Cani</th><td>capre fuori dalle rupi</td><td>la scarsità di capre</td></tr><tr><th scope="row">Cocciniglie</th><td>lecci e ginestre</td><td>la morte delle piante che le ospitano, le coccinelle</td></tr><tr><th scope="row">Coccinelle</th><td>cocciniglie</td><td>la scarsità di cocciniglie, l’insetticida</td></tr><tr><th scope="row">Alghe e piccoli animali</th><td>roccia libera fra le maree</td><td>le cozze</td></tr><tr><th scope="row">Cozze</th><td>qualunque posto fra le maree</td><td>le stelle marine</td></tr><tr><th scope="row">Stelle marine</th><td>cozze</td><td>la scarsità di cozze</td></tr></tbody>
+      </table></div>
+      <h2>Isola di controllo</h2>
+    <p>Osservare che un’isola è cambiata dopo un intervento non dimostra che l’intervento ne sia la causa. Paine lasciò intatto un tratto di scoglio accanto a quello dal quale staccava le stelle, e il laboratorio fa altrettanto. Al momento dell’intervento l’isola si divide in due. La seconda conserva la stessa pioggia e la stessa distanza dalla costa, ed è esente da ciò che si mette alla prova. Un comando la mostra, e nel pannello «Andamento» le appartiene la linea tratteggiata.</p>
+    <p>Dal momento della separazione ciascuna isola ha un caso proprio. Una differenza piccola può dipendere soltanto da questo, e per distinguerla da un effetto occorre ripetere la prova su altre isole.</p>
+      <h2>Gli otto esperimenti</h2>
+    <p>Ciascuno comincia con la descrizione dell’originale, procede per passaggi e termina con un confronto fra ciò che fu trovato allora e ciò che è accaduto sull’isola.</p>
+      <div class="wide" tabindex="0"><table>
+        <thead><tr><th scope="col">Esperimento</th><th scope="col">Luogo e data</th><th scope="col">Capitolo</th></tr></thead>
+        <tbody><tr><th scope="row"><a href="#krakatoa">La recolonizzazione di Krakatoa</a></th><td>Stretto della Sonda, 1883-1930</td><td><a href="./comunita/#krakatoa">13</a></td></tr><tr><th scope="row"><a href="#surtsey">I gabbiani di Surtsey</a></th><td>Islanda, dal 1963</td><td><a href="./comunita/#area">13</a></td></tr><tr><th scope="row"><a href="#matteo">Le renne di San Matteo</a></th><td>Mare di Bering, 1944-1966</td><td><a href="./popolazioni/#ritardo">11</a></td></tr><tr><th scope="row"><a href="#fernandez">Capre e cani a Juan Fernández</a></th><td>Oceano Pacifico, dal racconto di Townsend del 1786</td><td><a href="./predazione/#levrieri">12</a></td></tr><tr><th scope="row"><a href="#paine">La stella di Paine</a></th><td>Stato di Washington, 1963</td><td><a href="./predazione/#chiave">12</a></td></tr><tr><th scope="row"><a href="#vedalia">La coccinella degli agrumeti</a></th><td>California, dal 1868 agli anni Quaranta</td><td><a href="./predazione/#adriatico">12</a></td></tr><tr><th scope="row"><a href="#florida">Gli isolotti della Florida</a></th><td>Stati Uniti, 1966-1967</td><td><a href="./comunita/#numero">13</a></td></tr><tr><th scope="row"><a href="#savana">Savana e foresta</a></th><td>Regioni tropicali, 2011</td><td><a href="./comunita/#assetti">13</a></td></tr></tbody>
+      </table></div>
+      <h2>Proposte di ricerca</h2>
+    <p>Una colata di lava attraversa un bosco maturo. Si può stabilire se sulla roccia nuova le specie ritornino nello stesso ordine e nello stesso tempo impiegati la prima volta, quando intorno non vi era nulla che fornisse i semi.</p>
+    <p>Le capre giungono prima dei lecci, oppure dopo. Con un’isola di controllo si misura quanto il pascolo ritardi il bosco, e quale pianta se ne avvantaggi.</p>
+    <p>Le cocciniglie e le coccinelle durano a lungo sull’isola grande e scompaiono da quella piccola, come nei vassoi di arance del <a href="./predazione/">capitolo 12</a>. Si può cercare se avvenga lo stesso per le capre e i cani, e quale parte vi abbiano le rupi.</p>
+      <h2>Limiti del modello</h2>
+    <p>Le rapidità sono state scelte perché le otto prove giungessero a termine in un tempo ragionevole, e nessuna isola reale le possiede. Un posto ospita una sola pianta, sicché il sottobosco manca. Gli inverni si somigliano, gli individui di una specie si comportano allo stesso modo, e nessuna specie si evolve. Gli esperimenti sono semplificati, e il confronto finale indica dove il risultato si allontana dall’originale.</p>
+    <p>Ogni isola nasce da un numero estratto a caso, e gli anni indicati cambiano da un’isola all’altra. Una prova automatica ripete gli otto esperimenti su isole diverse a ogni modifica del sito.</p>
+    </div>
+  </main>
+  <footer class="signature">
+    <div>
+      <p><strong>Marzio De Corato</strong> · Licenza <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.it">CC BY-NC-SA 4.0</a></p>
+      <nav aria-label="Informazioni sul sito">
+        <a href="./crediti.html">Licenza e crediti</a>
+        <a href="https://github.com/marzione00/Ars_Cybernetica">Codice del sito</a>
+      </nav>
+    </div>
+  </footer>
+  <noscript>
+    <p class="notice">Il testo si legge anche senza JavaScript, che serve per le figure animate, i banchi di prova e la fucina.</p>
+  </noscript>
+</body>
+</html>

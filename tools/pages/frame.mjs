@@ -113,6 +113,16 @@ export const LABS = [
       'A game in relief on the territories of Themis. Six species contend for the ground and breathe the same air, with one to four people at the same screen. If the climate is ruined they all lose.',
     ),
   },
+  {
+    name: 'insula',
+    files: ['isola.html', 'island.html'],
+    symbol: 'insula',
+    title: 'Insula Nova',
+    about: both(
+      'Un’isola in rilievo sulla quale introdurre o togliere una specie. Otto esperimenti celebri dell’ecologia, da Krakatoa alla stella di Paine, con un’isola di controllo per il confronto.',
+      'An island in relief on which to introduce or take away a species. Eight famous experiments of ecology, from Krakatoa to the starfish of Paine, with a control island for comparison.',
+    ),
+  },
 ];
 export const labAddress = (where, { files }) => where.home + both(...files);
 function labList(where, current) {

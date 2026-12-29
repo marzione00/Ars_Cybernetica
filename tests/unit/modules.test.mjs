@@ -93,6 +93,7 @@ test('le parti del sito dipendono l’una dall’altra in una sola direzione', (
     'lamps',
     'planet',
     'game',
+    'insula',
     'home',
   ];
   for (const url of site)

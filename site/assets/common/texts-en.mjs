@@ -3090,6 +3090,282 @@ export default {
   fiorisce: 'flourishes',
   resiste: 'holds out',
   soffre: 'suffers',
+  // insula/flat.mjs
+  'L’isola vista dall’alto': 'The island seen from above',
+  // insula/history.mjs
+  'La recolonizzazione di Krakatoa': 'The recolonization of Krakatoa',
+  'Stretto della Sonda, 1883-1930': 'Sunda Strait, 1883–1930',
+  'Nell’agosto del 1883 un’eruzione coprì di cenere rovente ciò che rimaneva di Krakatoa. Tre anni dopo vi crescevano undici specie di felci. Nel 1897 l’interno era una prateria, e verso il 1930 un bosco.':
+    'In August 1883 an eruption covered what remained of Krakatoa with burning ash. Three years later eleven species of ferns were growing there. In 1897 the interior was a grassland, and towards 1930 a forest.',
+  'L’isola del laboratorio è di roccia nuda, e dista quaranta chilometri dalla costa. Si lascia trascorrere il tempo, e si annota l’ordine degli arrivi.':
+    'The island of the laboratory is of bare rock, and lies forty kilometres from the coast. Time is left to pass, and the order of the arrivals is noted.',
+  'Avviare il tempo, e attendere le prime felci.': 'Start the time, and wait for the first ferns.',
+  'Le felci si sono diffuse nell’anno {0}.': 'The ferns spread in year {0}.',
+  'Attendere che l’erba copra metà dell’isola.': 'Wait until grass covers half of the island.',
+  'La prateria copre metà dell’isola nell’anno {0}.': 'The grassland covers half of the island in year {0}.',
+  'Attendere che i lecci ne coprano metà.': 'Wait until the oaks cover half of it.',
+  'Il bosco copre metà dell’isola nell’anno {0}.': 'The forest covers half of the island in year {0}.',
+  'Krakatoa ebbe le felci dopo tre anni, la prateria dopo quattordici, il bosco dopo più di quaranta.':
+    'Krakatoa had its ferns after three years, its grassland after fourteen, its forest after more than forty.',
+  'Qui occorrono {0}, {1} e {2} anni. La cenere diventa terreno più facilmente del basalto, e ai tropici le piante crescono in ogni stagione. L’ordine delle specie è lo stesso, perché ciascuna prepara il terreno del quale ha bisogno la successiva.':
+    'Here it takes {0}, {1} and {2} years. Ash turns into soil more easily than basalt, and in the tropics plants grow in every season. The order of the species is the same, because each one prepares the soil that the next one needs.',
+  'I gabbiani di Surtsey': 'The gulls of Surtsey',
+  'Islanda, dal 1963': 'Iceland, since 1963',
+  'Surtsey emerse dal mare nel novembre del 1963. Per vent’anni la lava e la sabbia, prive di azoto, ospitarono una decina di specie di piante. Nel 1985 cominciò a nidificarvi una colonia di gabbiani.':
+    'Surtsey rose from the sea in November 1963. For twenty years its lava and sand, devoid of nitrogen, were home to about ten species of plants. In 1985 a colony of gulls began to nest there.',
+  'L’isola del laboratorio ha quattordici anni, e il suo terreno si forma con estrema lentezza. Una seconda isola, uguale alla prima, rimarrà senza gabbiani e servirà da confronto.':
+    'The island of the laboratory is fourteen years old, and its soil forms extremely slowly. A second island, equal to the first, will remain without gulls and will serve as a comparison.',
+  'Introdurre i gabbiani sulla costa.': 'Introduce the gulls on the coast.',
+  'I primi gabbiani hanno fatto il nido.': 'The first gulls have made their nests.',
+  'Attendere che i nidi siano sessanta.': 'Wait until there are sixty nests.',
+  'I nidi sono sessanta nell’anno {0}.': 'There are sixty nests in year {0}.',
+  'Attendere che il verde intorno ai nidi si distingua da quello del resto dell’isola.':
+    'Wait until the green around the nests stands out from that of the rest of the island.',
+  'Copertura delle piante: {0} intorno ai nidi, {1} altrove.':
+    'Plant cover: {0} around the nests, {1} elsewhere.',
+  'A Surtsey le piante coprono nove decimi del suolo dentro la colonia, e meno di un decimo all’esterno. Il guano vi porta circa quaranta volte l’azoto che arriverebbe dall’aria.':
+    'On Surtsey plants cover nine tenths of the ground inside the colony, and less than a tenth outside it. The guano brings about forty times the nitrogen that would arrive from the air.',
+  'Qui la differenza è {0} contro {1}. Proseguendo si attenua, perché anche i licheni formano terreno e la colonia si allarga. Una sola specie ha modificato l’isola per quasi tutte le altre.':
+    'Here the difference is {0} against {1}. As time goes on it fades, because the lichens form soil too and the colony grows wider. A single species has changed the island for almost all the others.',
+  'Le renne di San Matteo': 'The reindeer of St Matthew',
+  'Mare di Bering, 1944-1966': 'Bering Sea, 1944–1966',
+  'Nel 1944 ventinove renne furono portate su un’isola disabitata e priva di lupi. Nel 1963 erano circa seimila, e tre anni più tardi quarantadue. Il pascolo era esaurito, e un inverno eccezionale fece il resto.':
+    'In 1944 twenty-nine reindeer were taken to an uninhabited island without wolves. In 1963 there were about six thousand, and three years later forty-two. The pasture was exhausted, and an exceptional winter did the rest.',
+  'Nel laboratorio il posto delle renne è occupato dalle capre, e l’isola è un prato. Si osserva dapprima il branco senza intervenire, poi si cerca il prelievo più alto che esso sopporta.':
+    'In the laboratory goats take the place of the reindeer, and the island is a meadow. At first the herd is observed without intervening, then one looks for the greatest harvest that it can bear.',
+  'Introdurre le capre.': 'Introduce the goats.',
+  'Dieci capre pascolano sull’isola.': 'Ten goats are grazing on the island.',
+  'Attendere che il loro numero si fermi.': 'Wait until their number comes to a stop.',
+  'Il branco si è fermato intorno a {0} capre.': 'The herd has stopped at around {0} goats.',
+  'Regolare il prelievo in modo che per otto anni renda almeno un quarto di quel numero.':
+    'Set the harvest so that for eight years it yields at least a quarter of that number.',
+  'Con un prelievo di {0} si ottengono {1} capre all’anno.': 'A harvest of {0} yields {1} goats a year.',
+  'Aumentare ancora il prelievo, e osservarne l’effetto.':
+    'Increase the harvest again, and observe its effect.',
+  'Con un prelievo di {0} il branco si è ridotto a meno di un decimo.':
+    'With a harvest of {0} the herd has shrunk to less than a tenth.',
+  'A San Matteo nessuno cacciava, e la caduta venne dalla fame unita all’inverno. Qui l’erba ricresce ogni anno e gli inverni si somigliano, perciò il branco si ferma senza cadere.':
+    'On St Matthew nobody hunted, and the fall came from hunger together with the winter. Here the grass grows back every year and the winters are alike, so the herd stops without falling.',
+  'Il raccolto massimo, che qui ha superato {0} capre all’anno, si ottiene con un prelievo di poco inferiore a quello che distrugge il branco. Fino a quella soglia il raccolto continua ad aumentare, e nulla annuncia il limite.':
+    'The greatest yield, which here has exceeded {0} goats a year, is obtained with a harvest slightly smaller than the one that destroys the herd. Up to that threshold the yield goes on increasing, and nothing announces the limit.',
+  'Capre e cani a Juan Fernández': 'Goats and dogs on Juan Fernández',
+  'Oceano Pacifico, dal racconto di Townsend del 1786': 'Pacific Ocean, from Townsend’s account of 1786',
+  'Secondo Joseph Townsend gli Spagnoli sbarcarono una coppia di levrieri su un’isola piena di capre, per privare i corsari della carne. Le capre si ritirarono sulle rocce scoscese, e fra le due specie si stabilì un nuovo genere di equilibrio.':
+    'According to Joseph Townsend the Spaniards landed a pair of greyhounds on an island full of goats, to deprive the privateers of meat. The goats retired to the craggy rocks, and a new kind of balance was established between the two species.',
+  'Sull’isola del laboratorio le rupi di ponente sono accessibili alle capre e non ai cani. Una seconda isola rimarrà senza cani.':
+    'On the island of the laboratory the western crags are open to the goats and closed to the dogs. A second island will remain without dogs.',
+  'Introdurre i cani.': 'Introduce the dogs.',
+  'Vi erano {0} capre.': 'There were {0} goats.',
+  'Attendere che le capre si riducano a un quarto.': 'Wait until the goats are reduced to a quarter.',
+  'Nell’anno {0} le capre sono un quarto, e la parte che si trova sulle rupi è {1}.':
+    'In year {0} the goats are down to a quarter, and the part that is on the crags is {1}.',
+  'Attendere che siano trascorsi ventotto anni dall’arrivo dei cani.':
+    'Wait until twenty-eight years have passed since the arrival of the dogs.',
+  'Le due specie convivono, con {0} capre in media.':
+    'The two species live together, with {0} goats on average.',
+  'Aprire le rupi ai cani, dal pannello «Ambiente». Se i cani mancano, introdurne altri.':
+    'Open the crags to the dogs, from the panel “Conditions”. If there are no dogs, introduce some more.',
+  'Nell’anno {0} sono scomparse le capre, e dopo di esse i cani.':
+    'In year {0} the goats have disappeared, and after them the dogs.',
+  'Townsend riferiva ciò che aveva letto, e non risulta che avesse visto l’isola. La prova venne nel 1934 da una provetta di Georgij Gause, nella quale un predatore microscopico trovò tutte le prede, le mangiò e morì di fame. Con un rifugio la preda si salvava.':
+    'Townsend was reporting what he had read, and there is no record of his having seen the island. The proof came in 1934 from a test tube of Georgii Gause, in which a microscopic predator found all the prey, ate them and starved. With a refuge the prey was saved.',
+  'Qui il rifugio conserva entrambe le specie, perché le capre devono scendere a pascolare. Da {0} passano a {1}, e l’erba ricresce.':
+    'Here the refuge preserves both species, because the goats must come down to graze. From {0} they go to {1}, and the grass grows back.',
+  'La stella di Paine': 'The starfish of Paine',
+  'Stato di Washington, 1963': 'Washington State, 1963',
+  'Robert Paine staccò le stelle marine da un tratto di scoglio, e lasciò intatto un tratto vicino. Senza il loro predatore le cozze scesero verso il mare e coprirono la roccia.':
+    'Robert Paine removed the starfish from a stretch of rocky shore, and left a stretch nearby untouched. Without their predator the mussels moved down towards the sea and covered the rock.',
+  'Intorno all’isola del laboratorio dodici specie si dividono la roccia fra le maree. Una seconda isola conserverà le stelle.':
+    'Around the island of the laboratory twelve species share the rock between the tides. A second island will keep its starfish.',
+  'Togliere le stelle marine.': 'Take the starfish away.',
+  'Le specie sulla roccia erano {0}.': 'There were {0} species on the rock.',
+  'Attendere che le cozze coprano tre quarti della roccia.':
+    'Wait until the mussels cover three quarters of the rock.',
+  'Le cozze coprono tre quarti della roccia nell’anno {0}.':
+    'The mussels cover three quarters of the rock in year {0}.',
+  'Attendere che le specie si riducano a un terzo.': 'Wait until the species are reduced to a third.',
+  'Specie sulla roccia: {0} prima, {1} dopo.': 'Species on the rock: {0} before, {1} after.',
+  'Nel tratto senza stelle le specie passarono da quindici a otto. Scomparvero anche alghe che nessuna stella aveva mai mangiato, e Paine chiamò «chiave» una specie di questo genere.':
+    'In the stretch without starfish the species went from fifteen to eight. Algae that no starfish had ever eaten disappeared too, and Paine called a species of this kind “keystone”.',
+  'Qui passano da {0} a {1}. La perdita è maggiore, perché la roccia del modello è uniforme e uno scoglio possiede fessure che le cozze non occupano.':
+    'Here they go from {0} to {1}. The loss is greater, because the rock of the model is uniform and a real shore has crevices that mussels do not occupy.',
+  'La coccinella degli agrumeti': 'The ladybird of the citrus groves',
+  'California, dal 1868 agli anni Quaranta': 'California, from 1868 to the 1940s',
+  'Nel 1868 comparve in California una cocciniglia australiana, che in vent’anni ridusse gli agrumeti allo stremo. Nell’inverno fra il 1888 e il 1889 fu introdotta una coccinella che se ne nutre, e l’insetto cessò di essere un problema.':
+    'In 1868 an Australian scale insect appeared in California, which in twenty years brought the citrus groves to their last extremity. In the winter between 1888 and 1889 a ladybird that feeds on it was introduced, and the insect ceased to be a problem.',
+  'Negli anni Quaranta un insetticida sparso contro altri parassiti eliminò la coccinella. Nel laboratorio i lecci e le ginestre stanno al posto degli aranci, e una seconda isola rimarrà senza coccinelle.':
+    'In the 1940s an insecticide spread against other pests wiped out the ladybird. In the laboratory oaks and broom stand in for the orange trees, and a second island will remain without ladybirds.',
+  'Introdurre le cocciniglie, e attendere che occupino un settimo dei posti.':
+    'Introduce the scale insects, and wait until they occupy a seventh of the places.',
+  'Posti occupati dalle cocciniglie: {0}.': 'Places occupied by the scale insects: {0}.',
+  'Introdurre le coccinelle, e attendere otto anni.': 'Introduce the ladybirds, and wait eight years.',
+  'Posti nei quali le cocciniglie sono rimaste sole: {0}.':
+    'Places in which the scale insects are left alone: {0}.',
+  'Spargere l’insetticida, e attendere.': 'Spread the insecticide, and wait.',
+  'Posti occupati dalle cocciniglie dopo l’insetticida: {0}.':
+    'Places occupied by the scale insects after the insecticide: {0}.',
+  'Nella valle di San Joaquin la coccinella scomparve dai frutteti trattati con il DDT, e la cocciniglia ritornò. Un mezzo che colpisce insieme la preda e il predatore favorisce la preda, come Volterra aveva ricavato dalle proprie equazioni.':
+    'In the San Joaquin valley the ladybird disappeared from the orchards treated with DDT, and the scale insect returned. A means that strikes prey and predator together favours the prey, as Volterra had derived from his own equations.',
+  'Qui le cocciniglie occupavano {0} dei posti prima delle coccinelle, {1} insieme a loro, {2} dopo l’insetticida. Su un’isola piccola e senza arrivi le due specie scompaiono entrambe entro un secolo, come nei vassoi con poche arance di Huffaker.':
+    'Here the scale insects occupied {0} of the places before the ladybirds, {1} together with them, {2} after the insecticide. On a small island without arrivals both species disappear within a century, as on Huffaker’s trays with few oranges.',
+  'Gli isolotti della Florida': 'The islets of Florida',
+  'Stati Uniti, 1966-1967': 'United States, 1966–1967',
+  'Daniel Simberloff ed Edward Wilson contarono gli insetti e i ragni di alcuni isolotti di mangrovie, li chiusero sotto un telone e li svuotarono con un insetticida. Volevano sapere se il numero delle specie sarebbe ritornato quello di prima.':
+    'Daniel Simberloff and Edward Wilson counted the insects and spiders of some mangrove islets, enclosed them under a tent and emptied them with an insecticide. They wanted to know whether the number of species would return to what it had been.',
+  'L’isola del laboratorio è coperta di lecci, e riceve insetti e ragni da una costa sulla quale ne vivono sessanta specie. Una seconda isola non sarà trattata.':
+    'The island of the laboratory is covered with oaks, and receives insects and spiders from a coast on which sixty species of them live. A second island will not be treated.',
+  'Spargere l’insetticida.': 'Spread the insecticide.',
+  'Le specie di insetti e ragni erano {0}.': 'There were {0} species of insects and spiders.',
+  'Attendere che le specie ritornino a nove decimi del numero iniziale.':
+    'Wait until the species return to nine tenths of the initial number.',
+  'Dopo {0} anni le specie sono {1}.': 'After {0} years there are {1} species.',
+  'Portare la distanza dalla costa ad almeno sessanta chilometri, e attendere sedici anni.':
+    'Bring the distance from the coast to at least sixty kilometres, and wait sixteen years.',
+  'Alla nuova distanza le specie sono {0} in media.': 'At the new distance there are {0} species on average.',
+  'Dopo 250 giorni il numero era di nuovo vicino a quello iniziale, tranne che sull’isolotto più lontano dalla costa. Le specie erano in buona parte altre.':
+    'After 250 days the number was again close to the initial one, except on the islet farthest from the coast. The species were for the most part different ones.',
+  'Qui il ritorno ha richiesto {0} anni, perché l’isola è più grande e più lontana dalla costa. Delle {1} specie ritornate {2} prima mancavano. A una distanza maggiore gli arrivi sono più rari, e il numero si ferma a {3}.':
+    'Here the return has taken {0} years, because the island is larger and farther from the coast. Of the {1} species that returned {2} had been missing before. At a greater distance the arrivals are rarer, and the number stops at {3}.',
+  'Savana e foresta': 'Savanna and forest',
+  'Regioni tropicali, 2011': 'Tropical regions, 2011',
+  'Dove cadono da uno a due metri e mezzo di pioggia all’anno si trovano savane e foreste, a volte le une accanto alle altre. Carla Staver, Sally Archibald e Simon Levin mostrarono che a distinguerle è il fuoco. L’erba secca brucia e uccide gli alberi giovani, e l’ombra degli alberi impedisce all’erba di crescere.':
+    'Where from one to two and a half metres of rain fall in a year both savannas and forests are found, sometimes side by side. Carla Staver, Sally Archibald and Simon Levin showed that it is fire that tells them apart. Dry grass burns and kills the young trees, and the shade of the trees keeps the grass from growing.',
+  'Le due isole del laboratorio ricevono la stessa pioggia, un metro e sei decimi all’anno. La prima è una foresta, la seconda una prateria. Il cursore della pioggia agisce su entrambe.':
+    'The two islands of the laboratory receive the same rain, one metre and six tenths a year. The first is a forest, the second a grassland. The rain slider acts on both.',
+  'Attendere quarant’anni, e confrontare le due isole.': 'Wait forty years, and compare the two islands.',
+  'Copertura dei lecci: {0} sulla prima isola, {1} sulla seconda.':
+    'Oak cover: {0} on the first island, {1} on the second.',
+  'Diminuire la pioggia finché la foresta scompare.': 'Reduce the rain until the forest disappears.',
+  'La foresta è scomparsa con {0} metri di pioggia.': 'The forest disappeared with {0} metres of rain.',
+  'Riportare la pioggia a 1,6 metri, e attendere trent’anni.':
+    'Bring the rain back to 1.6 metres, and wait thirty years.',
+  'Con la pioggia di prima la foresta non è ritornata.':
+    'With the rain of before the forest has not returned.',
+  'Aumentare la pioggia finché la foresta ritorna.': 'Increase the rain until the forest returns.',
+  'La foresta è ritornata con {0} metri di pioggia.': 'The forest returned with {0} metres of rain.',
+  'Nelle immagini dei satelliti le coperture intermedie sono rare, e nello stesso clima si trovano entrambi i paesaggi. La conferma del meccanismo può venire soltanto da osservazioni sul terreno.':
+    'In the satellite images intermediate covers are rare, and both landscapes are found in the same climate. Confirmation of the mechanism can come only from observations in the field.',
+  'Qui la foresta scompare con {0} metri e ritorna con {1}. Fra le due soglie il paesaggio dipende dalla propria storia, e la pioggia non basta a prevederlo.':
+    'Here the forest disappears with {0} metres and returns with {1}. Between the two thresholds the landscape depends on its own history, and the rain is not enough to predict it.',
+  // insula/main.mjs
+  'anno {0}, {1} · verde {2} · insetti {3}': 'year {0}, {1} · green {2} · insects {3}',
+  'passaggio {0} di {1}': 'step {0} of {1}',
+  Ferma: 'Stop',
+  'Sono trascorsi altri dieci anni.': 'Another ten years have passed.',
+  'In un punto qualunque': 'At any point',
+  Lascia: 'Put down',
+  '{0}: si tocchi il punto dell’isola nel quale introdurre la specie.':
+    '{0}: touch the point of the island where the species is to be introduced.',
+  'Introdotta sull’isola: {0}.': 'Introduced on the island: {0}.',
+  '{0}: in questo punto non trova di che vivere.': '{0}: nothing to live on at this point.',
+  'Tolta dall’isola: {0}.': 'Taken away from the island: {0}.',
+  'Un’isola di roccia nuda. Il tempo si avvia con il primo comando.':
+    'An island of bare rock. The first command starts the time.',
+  'Un’isola uguale a questa prosegue per conto proprio, e nessun intervento la riguarda.':
+    'An island equal to this one goes on by itself, and no intervention concerns it.',
+  Isola: 'Island',
+  Ambiente: 'Conditions',
+  Andamento: 'Trends',
+  Controllo: 'Control',
+  'Isola di controllo': 'Control island',
+  Rapidità: 'Speed',
+  lenta: 'slow',
+  ordinaria: 'ordinary',
+  rapida: 'fast',
+  'Avanti di dieci anni': 'Ten years on',
+  // insula/panels.mjs
+  Introduci: 'Introduce',
+  'Introduci: {0}': 'Introduce: {0}',
+  Togli: 'Take away',
+  'Togli: {0}': 'Take away: {0}',
+  'Pioggia in un anno': 'Rain in a year',
+  'Distanza dalla costa': 'Distance from the coast',
+  'Prelievo annuo delle capre': 'Yearly harvest of goats',
+  'Rupi inaccessibili ai cani': 'Crags closed to the dogs',
+  'Apri «Ambiente»': 'Open “Conditions”',
+  grande: 'large',
+  piccola: 'small',
+  'Esperimenti celebri': 'Famous experiments',
+  'Confronto con l’originale': 'Comparison with the original',
+  Descrizione: 'Description',
+  'Isola libera': 'Free island',
+  'Un’isola di roccia, sulla quale le specie arrivano dalla costa per conto proprio. Capre e cani giungono soltanto se vi sono portati.':
+    'An island of rock, on which the species arrive from the coast by themselves. Goats and dogs come only if they are brought.',
+  'Separa un’isola di controllo': 'Set apart a control island',
+  'Prime comparse': 'First appearances',
+  'anno {0}': 'year {0}',
+  // insula/relief.mjs
+  'L’isola in rilievo. Le frecce girano la vista, più e meno la avvicinano e la allontanano':
+    'The island in relief. The arrows turn the view, plus and minus bring it nearer and farther',
+  // insula/sheets.mjs
+  'Otto osservazioni e prove che hanno formato l’ecologia, da ripetere su un’isola. Su un’isola libera nulla è richiesto, e si interviene a piacere.':
+    'Eight observations and trials that have shaped ecology, to be made again on an island. On a free island nothing is asked, and one intervenes at will.',
+  'Completati: {0} di {1}': 'Completed: {0} of {1}',
+  ', completato': ', completed',
+  'Altri esperimenti': 'Other experiments',
+  'Rimani sull’isola': 'Stay on the island',
+  'L’originale': 'The original',
+  'Sull’isola': 'On the island',
+  'Nel percorso': 'In the path',
+  // insula/trends.mjs
+  '{0}: {1}, sull’isola di controllo {2}': '{0}: {1}, on the control island {2}',
+  'Dall’inizio all’anno {0}. La linea tratteggiata e il secondo numero appartengono all’isola di controllo.':
+    'From the beginning to year {0}. The dashed line and the second number belong to the control island.',
+  'Dall’inizio all’anno {0}. I segni verticali indicano gli interventi.':
+    'From the beginning to year {0}. The vertical marks show the interventions.',
+  // insula/words.mjs
+  Licheni: 'Lichens',
+  'Crescono sulla roccia nuda, e formano il primo terreno.':
+    'They grow on bare rock, and form the first soil.',
+  Felci: 'Ferns',
+  'Richiedono mezzo centimetro di terreno.': 'They require half a centimetre of soil.',
+  Erba: 'Grass',
+  'Cresce rapidamente, nutre le capre, e quando è secca propaga il fuoco.':
+    'It grows fast, feeds the goats, and spreads fire when it is dry.',
+  Ginestre: 'Broom',
+  'Formano molto terreno, e vivono circa venticinque anni.':
+    'It forms much soil, and lives for about twenty-five years.',
+  Lecci: 'Holm oaks',
+  'Crescono lentamente e tolgono la luce alle altre piante.':
+    'They grow slowly and take the light from the other plants.',
+  Gabbiani: 'Gulls',
+  'Nidificano presso la costa, e il guano arricchisce il terreno.':
+    'They nest near the coast, and their guano enriches the soil.',
+  Capre: 'Goats',
+  'Brucano l’erba, e salgono anche sulle rupi.': 'They graze on grass, and climb the crags too.',
+  Cani: 'Dogs',
+  'Cacciano le capre, e non raggiungono le rupi.': 'They hunt the goats, and do not reach the crags.',
+  Cocciniglie: 'Scale insects',
+  'Si nutrono dei lecci e delle ginestre, fino a ucciderli.':
+    'They feed on the oaks and the broom, until they kill them.',
+  Coccinelle: 'Ladybirds',
+  'Si nutrono delle cocciniglie.': 'They feed on the scale insects.',
+  'Alghe e piccoli animali': 'Algae and small animals',
+  'Undici specie che si dividono la roccia fra le maree.':
+    'Eleven species that share the rock between the tides.',
+  Cozze: 'Mussels',
+  'Crescono sopra ogni altra specie della roccia.': 'They grow over every other species of the rock.',
+  'Stelle marine': 'Starfish',
+  'Si nutrono delle cozze, dove la marea le raggiunge.':
+    'They feed on the mussels, where the tide reaches them.',
+  'Specie sulla roccia': 'Species on the rock',
+  'Specie di insetti e ragni': 'Species of insects and spiders',
+  inverno: 'winter',
+  primavera: 'spring',
+  estate: 'summer',
+  autunno: 'autumn',
+  '{0} m': '{0} m',
+  '{0} km': '{0} km',
+  'Colata di lava': 'Lava flow',
+  'La lava scende dal vulcano fino al mare, e lascia roccia nuda.':
+    'The lava runs down from the volcano to the sea, and leaves bare rock.',
+  Incendio: 'Fire',
+  'Un fulmine ha colpito l’isola.': 'Lightning has struck the island.',
+  Tempesta: 'Storm',
+  'Il vento ha abbattuto un terzo dei lecci.': 'The wind has brought down a third of the oaks.',
+  Insetticida: 'Insecticide',
+  'L’insetticida ha eliminato gli insetti, i ragni e le coccinelle. Alcune cocciniglie si sono salvate sotto il loro scudo di cera.':
+    'The insecticide has wiped out the insects, the spiders and the ladybirds. Some scale insects have survived under their shield of wax.',
   // lab/editor.mjs
   Programma: 'Program',
   // lab/guide.mjs
@@ -3237,7 +3513,6 @@ export default {
   'Dopo {0} generazioni il selciato è vuoto.': 'After {0} generations the pavement is empty.',
   'Dalla generazione {0} nulla cambia più.': 'From generation {0} nothing changes any more.',
   'Dalla generazione {0} la figura si ripete ogni {1}.': 'From generation {0} the pattern repeats every {1}.',
-  Ferma: 'Stop',
   'Posti riempiti a caso, {0}.': 'Places filled at random, {0}.',
   'Il selciato è vuoto. Si tocchi un posto per posarvi un sasso.':
     'The pavement is empty. Touch a place to lay a stone there.',
@@ -3258,10 +3533,7 @@ export default {
   Posti: 'Places',
   esagoni: 'hexagons',
   quadrati: 'squares',
-  Isola: 'Island',
-  piccola: 'small',
   media: 'medium',
-  grande: 'large',
   Figure: 'Shapes',
   Selciato: 'Pavement',
   'Generazioni al secondo': 'Generations per second',

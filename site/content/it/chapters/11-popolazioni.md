@@ -226,6 +226,10 @@ I valori fra i quali si muove una popolazione con una generazione all’anno, do
 
 Una regola di una riga produce equilibrio, alternanza o disordine secondo un solo numero, la rapidità con cui gli animali si moltiplicano. Fino ad allora, davanti a un conteggio irregolare, l’ecologo cercava la causa nel tempo atmosferico. Da allora deve considerare anche la possibilità che l’irregolarità provenga dalla popolazione stessa.
 
+```laboratorio nome=insula
+Nel laboratorio si introducono le capre su un’isola coperta d’erba, si attende che il branco si fermi, poi si cerca il prelievo più alto che esso sopporta. L’esperimento sulle renne di San Matteo guida i passaggi.
+```
+
 ## La soglia di Allee {#berte}
 
 Sulla quarta delle Nereidi nidificavano le berte. Laurus propose di raccoglierne le uova, e di lasciare in pace le capre. Silene, la dottoressa, gli mostrò il registro della quinta. Vi si contavano novanta coppie quando Cyperus aveva cominciato a scrivere, sessanta qualche anno dopo, poi venti, poi nessuna. Nessuno le aveva toccate.

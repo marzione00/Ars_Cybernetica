@@ -226,6 +226,10 @@ The values between which a population with one generation a year moves, after a 
 
 A rule of one line gives equilibrium, alternation or disorder according to a single number, how fast the animals multiply. Until then an ecologist faced with an irregular count looked for the cause in the weather. Since then he has had to consider also that the irregularity may come from the population itself.
 
+```laboratorio nome=insula
+In the laboratory one introduces goats on an island covered with grass, waits for the herd to come to a stop, then looks for the greatest harvest that it can bear. The experiment on the reindeer of St Matthew leads through the steps.
+```
+
 ## Allee’s threshold {#berte}
 
 Shearwaters nested on the fourth of the Nereids. Laurus proposed to collect their eggs, and to leave the goats in peace. Silene, the doctor, showed him the register of the fifth. Ninety pairs were counted there when Cyperus had begun to write, sixty some years later, then twenty, then none. Nobody had touched them.

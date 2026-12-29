@@ -298,6 +298,10 @@ Without starfish the mussels cover nine tenths of the rock, and the algae disapp
 
 Two warnings limit the scope of the result. Fifty years later some researchers also counted the species that live among the mussels, and found more than three hundred of them. On that rock the starfish increased the variety of what lives on the surface of the stone, and decreased the total. The second warning comes from Yellowstone park, where the wolves returned in 1995 after seventy years of absence. It was said that they had reduced the elk, made the willows grow again and even changed the course of the streams. An experiment that lasted twenty years, published in 2024, found a much weaker effect. Without wolves the elk had eliminated the willows, without willows the beavers had left, without the dams of the beavers the streams had cut down their own beds. The return of the wolves has not raised the water again. The ecosystem has a memory, and chapter 17 will study its shape.
 
+```laboratorio nome=insula
+The island of the laboratory makes it possible to take the starfish from the rocks, to bring the dogs among the goats and to spread an insecticide in an infested wood. A second island, spared by the intervention, serves as a comparison.
+```
+
 ## The stability of food webs {#reti}
 
 A pasture contains more than two species. In the 1950s Charles Elton and Robert MacArthur held that variety makes a community stable. Islands and cultivated fields, which are poor in species, suffer invasions and outbreaks that tropical forests seem to ignore. If a predator has many prey, the scarcity of one is made up for by the others.

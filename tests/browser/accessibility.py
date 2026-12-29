@@ -39,6 +39,12 @@ PLACES = [
     ('gioco.html#asteroide', None),
     ('gioco.html#eta', '.ages .keys button:last-child', '#tab-air'),
     ('en/game.html', None),
+    ('isola.html', None),
+    ('isola.html#fernandez', None),
+    ('isola.html#fernandez', '.story .primary', '#tab-people'),
+    ('isola.html#savana', '.story .primary', '#tab-climate'),
+    ('isola.html#savana', '.story .primary', '#tab-trends'),
+    ('en/island.html', '.choice .primary'),
     *((path + '/', None) for path in CHAPTERS),
     *((f'en/{path}/', None) for path in CHAPTERS),
     ('', '#chapters summary'),
@@ -66,6 +72,8 @@ WORKING = (
     'planet.html',
     'gioco.html',
     'game.html',
+    'isola.html',
+    'island.html',
 )
 
 

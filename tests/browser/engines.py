@@ -287,8 +287,17 @@ def laboratories(driver, base):
     press(driver, 'main', 'Con i microbi')
     until(driver, text.format('.verdict') + ' !== ""')
     clean(driver, 'pianeta')
+    ready(driver, base + 'isola.html#paine')
+    driver.find_element(By.CSS_SELECTOR, '.story .primary').click()
+    driver.find_element(By.CSS_SELECTOR, '.steps .waiting button').click()
+    for _ in range(8):
+        if driver.find_element(By.CSS_SELECTOR, '.comparison').is_displayed():
+            break
+        press(driver, 'main', 'Avanti di dieci anni')
+    until(driver, "!document.querySelector('.comparison').hidden")
+    clean(driver, 'Insula Nova')
     report(
-        'laboratori: Ludus Vitae, una sfida, il duello, la partita guidata di Coabitanti, le lampade, il pianeta'
+        'laboratori: Ludus Vitae, una sfida, il duello, la partita guidata di Coabitanti, le lampade, il pianeta, l’isola'
     )
 
 
@@ -303,6 +312,7 @@ def narrow(engine, base):
             'lampade.html',
             'pianeta.html',
             'gioco.html',
+            'isola.html',
         )
         for address in ('', *labs, *(path + '/' for path in CHAPTERS)):
             driver.get(base + address)

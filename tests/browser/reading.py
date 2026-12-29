@@ -215,6 +215,7 @@ def phone(base):
                 'lampade.html',
                 'pianeta.html',
                 'gioco.html',
+                'isola.html',
                 *(path + '/' for path in CHAPTERS),
             ):
                 page.goto(base + address)

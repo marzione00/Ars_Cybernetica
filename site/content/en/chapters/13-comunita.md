@@ -253,6 +253,10 @@ With one and a half metres of rain a ground covered by trees for 20% remains a s
 
 In 1983 Connell and Wayne Sousa asked for more severe evidence from those who spoke of alternative states. The two communities must be in the same environment, and each must last longer than the life of its members. A wood of hundred-year-old trees that after eighty years has not yet been replaced shows only that the trees are long-lived. Many famous cases do not pass the examination, and between a state from which there is no return and a very slow return the distinction often requires more time than a researcher has available.
 
+```laboratorio nome=insula
+An island of bare rock, populated by what arrives from the coast. On it one repeats the observations of Krakatoa and Surtsey, the experiment of Simberloff and Wilson and the passage between savanna and forest.
+```
+
 ## The variety and the constancy of the whole {#varieta}
 
 Chapter 12 left open the disagreement between Elton, for whom variety makes a community stable, and May, who had obtained the opposite result. A part of the solution came from a meadow in Minnesota. David Tilman and John Downing had been following there for years more than two hundred plots when the drought of 1987 and 1988, the most severe in half a century, put them to the test. In the plots with more species the harvest fell less, and the recovery was more complete.

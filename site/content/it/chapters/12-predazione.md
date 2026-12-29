@@ -298,6 +298,10 @@ Senza stelle le cozze coprono nove decimi della roccia, e le alghe scompaiono. C
 
 Due avvertenze limitano la portata del risultato. Cinquant’anni dopo alcuni ricercatori contarono anche le specie che vivono fra le cozze, e ne trovarono più di trecento. Su quello scoglio la stella aumentava la varietà di chi abita la superficie della roccia, e diminuiva quella complessiva. La seconda avvertenza viene dal parco di Yellowstone, dove i lupi ritornarono nel 1995 dopo settant’anni di assenza. Si disse che avessero ridotto i cervi, fatto ricrescere i salici e modificato perfino il corso dei torrenti. Un esperimento durato vent’anni, pubblicato nel 2024, ha trovato un effetto molto più debole. Senza lupi i cervi avevano eliminato i salici, senza salici se ne erano andati i castori, senza le dighe dei castori i torrenti avevano scavato il proprio letto. Il ritorno dei lupi non ha riportato in alto l’acqua. L’ecosistema possiede una memoria, e il capitolo 17 ne studierà la forma.
 
+```laboratorio nome=insula
+L’isola del laboratorio permette di togliere la stella dagli scogli, di portare i cani fra le capre e di spargere un insetticida in un bosco infestato. Una seconda isola, esente dall’intervento, serve da confronto.
+```
+
 ## La stabilità delle reti alimentari {#reti}
 
 Un pascolo contiene più di due specie. Negli anni Cinquanta Charles Elton e Robert MacArthur ritenevano che la varietà rendesse stabile una comunità. Le isole e i campi coltivati, poveri di specie, subiscono invasioni e pullulazioni che le foreste tropicali sembrano ignorare. Se un predatore dispone di molte prede, la scarsità di una viene compensata dalle altre.

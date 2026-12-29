@@ -253,6 +253,10 @@ Con un metro e mezzo di pioggia un terreno coperto dagli alberi per il 20% riman
 
 Nel 1983 Connell e Wayne Sousa chiesero prove più severe a chi parlava di assetti alternativi. Le due comunità devono trovarsi nello stesso ambiente, e ciascuna deve durare più della vita di chi la compone. Un bosco di alberi centenari che dopo ottant’anni non è ancora stato sostituito dimostra soltanto che gli alberi sono longevi. Molti casi celebri non superano l’esame, e fra un assetto dal quale non si ritorna e un ritorno molto lento la distinzione richiede spesso più tempo di quello che un ricercatore ha a disposizione.
 
+```laboratorio nome=insula
+Un’isola di roccia nuda, popolata da ciò che arriva dalla costa. Vi si ripetono le osservazioni di Krakatoa e di Surtsey, l’esperimento di Simberloff e Wilson e il passaggio fra savana e foresta.
+```
+
 ## La varietà e la costanza dell’insieme {#varieta}
 
 Il capitolo 12 ha lasciato in sospeso il disaccordo fra Elton, per il quale la varietà rende stabile una comunità, e May, che aveva ottenuto il risultato opposto. Una parte della soluzione venne da un prato del Minnesota. David Tilman e John Downing ne seguivano da anni più di duecento riquadri quando la siccità del 1987 e 1988, la più grave da mezzo secolo, li mise alla prova. Nei riquadri con più specie il raccolto diminuì meno, e la ripresa fu più completa.

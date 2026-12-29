@@ -23,6 +23,7 @@ const PAIRS = [
   ['lampade.html', 'en/lamps.html'],
   ['pianeta.html', 'en/planet.html'],
   ['gioco.html', 'en/game.html'],
+  ['isola.html', 'en/island.html'],
   ['crediti.html', 'en/credits.html'],
   ...chapters.map(name => [name, 'en/' + name]),
 ];

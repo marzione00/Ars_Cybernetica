@@ -23,12 +23,14 @@ async function pages(lang) {
   const { laboratoryPages } = await import('./pages/labs.mjs');
   const { ludusPages } = await import('./pages/ludus.mjs');
   const { cohabitantsPage } = await import('./pages/cohabitants.mjs');
+  const { insulaPage } = await import('./pages/insula.mjs');
   const out = [
     await homePage(),
     forgePage(),
     ...ludusPages(),
     ...laboratoryPages(),
     cohabitantsPage(),
+    insulaPage(),
     creditsPage(),
   ];
   for (const chapter of CHAPTERS) out.push(await chapterPage(chapter));
