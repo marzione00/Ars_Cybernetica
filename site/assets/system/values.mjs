@@ -205,6 +205,32 @@ export class Webs {
     return this.all.length;
   }
 }
+/**
+ * An island that is peopled: see assembly.mjs. years holds, for each year, whether each species of the mainland is there;
+ * rest is the number at which the arrivals balance the losses.
+ */
+export class Settling {
+  static letter = 'a';
+  constructor({ years, rest }) {
+    Object.assign(this, { years, rest });
+  }
+  get amount() {
+    return this.years[0].length;
+  }
+}
+/**
+ * Equal islands that receive the same species in different orders: see assembly.mjs. islands holds each of them, with its
+ * order and with the room of every species after each arrival; ends how many islands end with each community.
+ */
+export class Orders {
+  static letter = 'b';
+  constructor({ size, islands, ends }) {
+    Object.assign(this, { size, islands, ends });
+  }
+  get amount() {
+    return this.islands.length;
+  }
+}
 const KINDS = [
   Strings,
   Network,
@@ -222,6 +248,8 @@ const KINDS = [
   Archipelago,
   Pursuit,
   Webs,
+  Settling,
+  Orders,
 ];
 /** The letter of a value; that of a number is n. */
 export const letterOf = value => KINDS.find(kind => value instanceof kind)?.letter ?? 'n';

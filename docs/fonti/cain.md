@@ -69,8 +69,13 @@ Priorità: **A** fonte portante, **B** sostegno a un capitolo, **C** approfondim
 | 335-336 | Concorrenti in cerchio, senza un vincitore | Capitolo 4 |
 | 348-349 | Il bosco come organismo, o come specie capitate insieme | Capitolo 14 |
 | 357-359 | La palla e le valli; tornare indietro non basta | Capitolo 17 |
-| 381-382 | Krakatau: 13 specie di uccelli nel 1908, 31 nel 1921, 30 nel 1934, cinque delle quali nuove | Capitolo 1 |
-| 403 | La resistenza alla siccità cresce con le specie e si ferma a dieci o dodici | Capitolo 2 |
+| 347-352 | Connell e Slatyer; Glacier Bay, dove facilitazione e inibizione agiscono insieme | Capitolo 13 |
+| 357-358 | Le mattonelle di Sutherland, coperte da un’ascidia o da un briozoo | Capitolo 13 |
+| 359 | Connell e Sousa: le condizioni per parlare di assetti alternativi | Capitolo 13 |
+| 379-381 | Il numero di specie e l’area; arrivi e scomparse secondo MacArthur e Wilson | Capitolo 13 |
+| 381-382 | Krakatau: 13 specie di uccelli nel 1908, 31 nel 1921, 30 nel 1934, cinque delle quali nuove | Capitolo 13 |
+| 382-383 | Gli isolotti di mangrovie svuotati da Simberloff e Wilson | Capitolo 13 |
+| 403 | La resistenza alla siccità cresce con le specie e si ferma a dieci o dodici | Capitoli 2 e 13 |
 | 411 | *Ecosistema*, parola di Tansley, 1935 | Capitolo 14 |
 | 422-423 | Ferro sparso nel mare: 445 chilogrammi su 64 chilometri quadrati | Capitoli 16 e 18 |
 | 444-445 | Tolta una stella marina, da quindici specie a otto | Capitolo 3 |
@@ -97,6 +102,7 @@ L’indice manda la voce *feedback* a otto pagine, quasi tutte su retroazioni po
 
 - **Lupi di Yellowstone.** La figura 23.23 mostra una cascata dai lupi agli alberi; la pagina stessa (521) riferisce due studi, Creel e Christianson 2009 e Kauffman e altri 2010, che non la confermano. Il caso non va usato come esempio acquisito.
 - **Anidride carbonica antica.** I 3.000 ppm di 60 milioni di anni fa (p. 529) vengono da ricostruzioni superate; la revisione del consorzio CenCO2PIP (*Science* 382, 2023) dà un massimo intorno a 1.600 ppm.
+- **Ricambio degli uccelli di Krakatau.** Il manuale (p. 382) scrive che il ricambio fu cinque volte più alto di quello previsto. Il previsto era una specie all’anno, e le cinque specie furono osservate in tredici anni. Thornton e altri (1988) trovano scomparse circa dieci volte più rare di quelle calcolate da MacArthur e Wilson. Il capitolo 13 segue questi ultimi.
 - **Origine della fotosintesi.** A p. 543 l’accumulo di ossigeno di 2,3 miliardi di anni fa e la comparsa della fotosintesi sembrano contemporanei; il percorso li tiene distinti.
 - **Zolfo.** A p. 532 il mare emette gas solforati prodotti dai microbi; il dimetilsolfuro e l’ipotesi che lo lega alle nubi non sono nominati.
 - **Dati datati.** Anidride carbonica, temperatura, specie minacciate e popolazione sono fermi al 2010 e non vanno ripresi come attuali.

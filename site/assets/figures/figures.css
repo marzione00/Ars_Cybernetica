@@ -70,6 +70,14 @@
   color: var(--soft);
 }
 
+/* A text that lies over other lines keeps a margin around it */
+.scene .halo text {
+  paint-order: stroke;
+  stroke: var(--field);
+  stroke-width: 5px;
+  stroke-linejoin: round;
+}
+
 /* Solids */
 .solid {
   --hue: var(--f-line);

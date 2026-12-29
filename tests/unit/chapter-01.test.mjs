@@ -7,7 +7,6 @@ import { RUNS } from '../../site/assets/figures/feedback/hunting.mjs';
 import { WANTED, course, offset, strongest } from '../../site/assets/figures/feedback/model.mjs';
 import { CAREFUL, HEEDLESS, when } from '../../site/assets/figures/feedback/stop.mjs';
 import { COURSE as TANK } from '../../site/assets/figures/feedback/tank.mjs';
-import { after, balance } from '../../site/assets/figures/feedback/islets.mjs';
 import { near } from '../support/numbers.mjs';
 import { quoted, rounded } from '../support/quoted.mjs';
 
@@ -106,9 +105,4 @@ test('un lago resiste al fiume secondo la forma del varco', () => {
   );
   near(level(5, 1.5), shown('lago')[1], 1e-3);
   says('del 59%', 'del 32%', 'a 4,6 volte', 'e a 2,5');
-});
-test('il numero delle specie ritorna da entrambe le parti', () => {
-  near(after(0, 20), balance(), 0.05);
-  near(after(56, 20), balance(), 0.05);
-  assert.ok(balance(0.4) < balance());
 });

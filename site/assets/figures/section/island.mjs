@@ -56,7 +56,7 @@ function chapter(number) {
     scene.text(
       [Math.min(600, Math.max(90, x)), loop.above ? y - loop.wide[1] - 8 : y + loop.wide[1] + under],
       loop.island,
-      'strong',
+      'strong halo', // the name can lie over the lines of the section
     ),
     scene.text([GLOBE[0], GLOBE[1] + 66], loop.earth, 'strong'),
   ];

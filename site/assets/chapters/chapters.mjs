@@ -131,6 +131,15 @@ export const CHAPTERS = [
     about: it`Il ciclo di preda e predatore, il principio di Volterra, il paradosso dell’arricchimento, l’esclusione competitiva, la specie chiave e la stabilità delle reti alimentari.`,
   },
   {
+    number: 13,
+    path: 'comunita',
+    part: 2,
+    symbol: 'successione',
+    title: [it`La formazione`, it`delle comunità`],
+    use: it`Le specie di un’isola nuova arrivano sempre nello stesso ordine e allo stesso numero?`,
+    about: it`La successione, l’equilibrio fra arrivi e scomparse, l’effetto di precedenza, gli assetti alternativi, la varietà e la costanza dell’insieme.`,
+  },
+  {
     number: 14,
     path: 'gaia',
     part: 3,

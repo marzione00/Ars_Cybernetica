@@ -87,7 +87,7 @@ The prediction about sulfur succeeded, and it is worth asking which rung it stre
 
 ## A dispute of sixty years before {#bosco}
 
-To geologists the discussion about Gaia seemed new. Ecologists had already had it about a wood. In 1916 the American Frederic Clements maintained that a forest is an organism. It is born on bare ground, goes through ages that always follow in the same order, reaches an adult form, and if it is wounded it rebuilds itself. The following year Henry Gleason replied that these are plants that have come by chance to the same place. Each species grows where it finds the conditions that suit it, and is indifferent to the companions it meets.
+To geologists the discussion about Gaia seemed new. Ecologists had already had it about a wood, as chapter 13 has mentioned. In 1916 the American Frederic Clements maintained that a forest is an organism. It is born on bare ground, goes through ages that always follow in the same order, reaches an adult form, and if it is wounded it rebuilds itself. The following year Henry Gleason replied that these are plants that have come by chance to the same place. Each species grows where it finds the conditions that suit it, and is indifferent to the companions it meets.
 
 ```figura nome=bosco
 Six species of tree along a slope. The curves are invented, and show what each of the two opinions would lead one to expect.

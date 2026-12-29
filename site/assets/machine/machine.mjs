@@ -20,6 +20,7 @@ import { repertoire } from './repertoire.mjs';
 import { table } from './results.mjs';
 import { ring } from './ring.mjs';
 import { START, stepsOf } from './steps.mjs';
+import { isRoll, roll } from './roll.mjs';
 import { story } from './story.mjs';
 import { chain, sliders } from './strip.mjs';
 import { time } from './time.mjs';
@@ -38,6 +39,7 @@ const VIEWS = {
   flocks: { name: it`Branchi`, draw: flocks },
   archipelago: { name: it`Isolotti`, draw: archipelago },
   webs: { name: it`Comunità`, draw: webs },
+  roll: { name: it`Specie`, draw: roll },
   time: { name: it`Tempo`, draw: time },
   phase: { name: it`Fasi`, draw: phase },
   loop: { name: it`Anello`, draw: ring },
@@ -117,6 +119,7 @@ export class Machine {
       flocks: some(isFlocks),
       archipelago: some(isArchipelago),
       webs: some(isWebs),
+      roll: some(isRoll),
       time: moving,
       phase: moving && !program.delayed, // with a delay the velocity is not a function of the present values
       loop: moving,

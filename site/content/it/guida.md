@@ -15,6 +15,7 @@ La pagina ha tre parti: gli esempi con gli esercizi e questa guida, il programma
 - **Branchi**: gli animali di ciascun branco, anno dopo anno, finché è scomparso oppure per un secolo.
 - **Isolotti**: un arcipelago visto dall’alto, con gli isolotti abitati, vuoti e perduti, e sotto la quota abitata. Allo stesso modo si vedono i posti di un inseguimento, con le prede e con i predatori.
 - **Comunità**: a sinistra i legami fra le specie della prima comunità, a destra gli autovalori di tutte. Una comunità è stabile se nessuno dei suoi supera la linea dello zero, e il contorno tratteggiato è quello previsto dalla teoria.
+- **Specie**: le specie di un’isola che si popola, una riga per ciascuna, negli anni in cui è presente, e sotto il loro numero. Se le isole sono molte e ricevono le stesse specie in ordini diversi vi è una riga per isola, e alla fine sono raggruppate quelle con la stessa comunità.
 - **Tempo**: l’andamento degli stati.
 - **Fasi**: la velocità in funzione del valore, quando lo stato è uno solo, con gli equilibri stabili e instabili. Con due stati la traiettoria, il campo delle direzioni e le linee lungo le quali uno dei due non varia.
 - **Anello**: il diagramma causale ricavato dalle equazioni, con il segno di ogni legame e degli anelli che si chiudono.

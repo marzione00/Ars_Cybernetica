@@ -209,6 +209,20 @@ def inseguimento():
     return s
 
 
+def successione():
+    # Three steps of a slope: a bare one, one with a plant, one with a tree.
+    s = Scene(centre=(32, 46))
+    s.box(-26, -10, 0, 17, 22, 5, top=DARK)
+    s.box(-9, -10, 0, 17, 22, 10, top=LOW)
+    s.box(8, -10, 0, 17, 22, 15, top=MID)
+    s.ball(-17, 1, 6, 2.2, fill=AMBER)
+    for dx, dy in ((-4, 2), (4, -2), (0, -5)):
+        s.line((0, 1, 10), (dx, 1 + dy, 18), stroke=LIT, stroke_width=1.6)
+    s.line((17, 1, 15), (17, 1, 27))
+    s.ball(17, 1, 32, 8, fill=HIGH)
+    return s
+
+
 def pianeta():
     s = Scene(centre=(32, 32))
     s.ball(0, 0, 0, 24.2, fill=LOW)
@@ -351,6 +365,7 @@ NAMES = [
     'lampade',
     'isolotti',
     'inseguimento',
+    'successione',
 ]
 
 

@@ -793,6 +793,43 @@ svg.garden {
   border-top: 3px dotted var(--accent);
 }
 
+/* The species of an island in the years, or those of equal islands. Lines that are side by side have two tones. */
+.roll .stay {
+  fill: none;
+  stroke: var(--accent);
+}
+.roll .stay.odd {
+  stroke: var(--second);
+}
+.roll .ground {
+  fill: none;
+  stroke: var(--line-3);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+.roll .ground ~ .stay {
+  fill: var(--accent);
+  stroke: none;
+}
+.roll .ground ~ .stay.odd {
+  fill: var(--second);
+}
+.roll .brace {
+  fill: none;
+  stroke: var(--soft);
+}
+.roll .gone {
+  visibility: hidden;
+}
+.plot .level {
+  fill: none;
+  stroke: var(--soft);
+  stroke-dasharray: 5 4;
+}
+.legend.roll .level::before {
+  border-top: 2px dashed var(--soft);
+}
+
 /* Flocks that live apart: those that vanish stand out among the others. */
 .plot.flocks .lasting {
   stroke: var(--accent);

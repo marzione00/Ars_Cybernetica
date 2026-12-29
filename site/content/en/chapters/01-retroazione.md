@@ -330,13 +330,7 @@ $$\frac{\delta h}{h} = \frac{1}{n} \, \frac{\delta Q}{Q}$$
 The exponent takes the place of the strength $K$ in the first wheel. The steeper the response of the outflow, the less the level moves.
 ```
 
-An islet can do the same with its inhabitants. In the 1960s Robert MacArthur and Edward Wilson proposed to consider the number of its species as the level of a lake. New species enter from the sea, and fewer and fewer of them arrive the more populated the islet is. Those present may disappear, and more of them disappear when they are many.
-
-```figura nome=isolotti
-The species of an islet. The number stops where those that arrive balance those that disappear. The values are those of the model.
-```
-
-Daniel Simberloff and Wilson put it to the test in the lagoons of Florida. They counted the insects and the spiders of some mangrove islets, closed them under a tent and emptied them with an insecticide. After a year the number of species was again close to the previous one, except on the islet farthest from the coast. The species were in good part others.
+An island can do the same with its inhabitants. In the 1960s Robert MacArthur and Edward Wilson considered the number of its species as the level of a lake, which new species enter from the sea and which those that disappear leave. Chapter 13 will follow its consequences.
 
 From cases like these ecology has drawn a distinction that will serve until the last chapter. A frost can *determine* how many animals live in a place. Their number is *regulated* only by what acts with more force when they are many and with less when they are few. Whoever shows that living things influence the air has shown the first thing, and for the second needs another proof.
 
@@ -533,5 +527,5 @@ show "final speed" v;
 - *Horizontal Pod Autoscaling*, documentation of Kubernetes, <https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/>.
 - *Climate Change 2021. The Physical Science Basis*, contribution of Working Group I to the sixth report of the IPCC, Cambridge University Press, Cambridge 2021, chapter 7. The feedbacks of the climate.
 - J. E. Lovelock, *Gaia. A New Look at Life on Earth*, Oxford University Press, Oxford 1979, new edition 2000, chapter 4. The lake and other governors without a design.
-- R. H. MacArthur, E. O. Wilson, *The Theory of Island Biogeography*, Princeton University Press, Princeton 1967; D. S. Simberloff, E. O. Wilson, *Experimental Zoogeography of Islands. The Colonization of Empty Islands*, “Ecology” 50 (1969), pp. 278-296.
+- R. H. MacArthur, E. O. Wilson, *The Theory of Island Biogeography*, Princeton University Press, Princeton 1967.
 - M. L. Cain, W. D. Bowman, S. D. Hacker, *Ecology*, second edition, Sinauer, Sunderland 2011, chapters 9, 10 and 17. Determining and regulating, on pp. 212-213.

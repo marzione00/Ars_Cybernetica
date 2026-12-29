@@ -10,10 +10,12 @@ import {
   Lamps,
   Network,
   Office,
+  Orders,
   Outbreak,
   Pursuit,
   Race,
   Search,
+  Settling,
   Species,
   Strings,
   Traffic,
@@ -98,6 +100,10 @@ const pursuitOf = (name, value) =>
   it`${name} è un inseguimento su ${whole(value.amount)} posti: i predatori sono rimasti per ${whole(lasting(value))} settimane su ${whole(value.weeks.length - 1)}.`;
 const websOf = (name, { amount, size, all }) =>
   it`${name} è un gruppo di ${whole(amount)} comunità di ${whole(size)} specie: quelle stabili sono ${whole(all.filter(one => one.steady).length)}.`;
+const settlingOf = (name, { amount, years }) =>
+  it`${name} è un’isola vuota davanti a una costa con ${whole(amount)} specie, seguita per ${whole(years.length - 1)} anni: alla fine ve ne sono ${whole(years.at(-1).filter(Boolean).length)}.`;
+const ordersOf = (name, { amount, size, ends }) =>
+  it`${name} è un gruppo di ${whole(amount)} isole uguali che hanno ricevuto ${whole(size)} specie in ordini diversi: le comunità finali sono ${whole(ends.length)}.`;
 const TOLD = [
   [Strings, setOf],
   [Network, networkOf],
@@ -115,6 +121,8 @@ const TOLD = [
   [Archipelago, archipelagoOf],
   [Pursuit, pursuitOf],
   [Webs, websOf],
+  [Settling, settlingOf],
+  [Orders, ordersOf],
 ];
 /** What an instruction has put under a name. */
 function made(name, value) {

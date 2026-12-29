@@ -89,6 +89,12 @@ export default {
     'On what does the coexistence of species that feed on one another depend?',
   'Il ciclo di preda e predatore, il principio di Volterra, il paradosso dell’arricchimento, l’esclusione competitiva, la specie chiave e la stabilità delle reti alimentari.':
     'The cycle of prey and predator, the principle of Volterra, the paradox of enrichment, competitive exclusion, the keystone species and the stability of food webs.',
+  'La formazione': 'The formation',
+  'delle comunità': 'of communities',
+  'Le specie di un’isola nuova arrivano sempre nello stesso ordine e allo stesso numero?':
+    'Do the species of a new island always reach the same order and the same number?',
+  'La successione, l’equilibrio fra arrivi e scomparse, l’effetto di precedenza, gli assetti alternativi, la varietà e la costanza dell’insieme.':
+    'Succession, the equilibrium between arrivals and disappearances, the priority effect, alternative states, the variety and the constancy of the whole.',
   'Le definizioni': 'The definitions',
   'di Gaia': 'of Gaia',
   'Che cosa afferma, esattamente, l’ipotesi di Lovelock?': 'What exactly does Lovelock’s hypothesis state?',
@@ -1116,20 +1122,6 @@ export default {
     'Turning five times more quickly the wheel passes the right position before the engine has answered it, has to turn back, and passes it again.',
   'Oltre {0} ogni oscillazione è più ampia della precedente. Il regolatore è diventato la causa del moto che dovrebbe correggere.':
     'Beyond {0} every oscillation is wider than the one before. The governor has become the cause of the motion that it should correct.',
-  // figures/feedback/islets.mjs
-  'Specie che arrivano e specie che scompaiono in un anno, secondo quante ne vivono già sull’isolotto: la prima linea scende, la seconda sale, e si incrociano a {0} specie':
-    'Species that arrive and species that disappear in a year, against how many already live on the islet: the first line falls, the second rises, and they cross at {0} species',
-  'specie presenti sull’isolotto': 'species present on the islet',
-  'specie all’anno': 'species a year',
-  'specie che arrivano': 'species that arrive',
-  'specie che scompaiono': 'species that disappear',
-  'le specie presenti': 'the species present',
-  'Un isolotto svuotato riceve molte specie nuove. Quante più ne ospita, tanto più spesso chi arriva è di una specie già presente, e la linea scende.':
-    'An emptied islet receives many new species. The more it hosts, the more often a newcomer is of a species already present, and the line falls.',
-  'Ogni specie ha una probabilità di scomparire, e con molte specie ne scompaiono di più. Dove le due linee si incrociano il numero smette di cambiare, a {0}.':
-    'Every species has a probability of disappearing, and with many species more of them disappear. Where the two lines cross the number stops changing, at {0}.',
-  'Partendo da un numero troppo alto si ritorna allo stesso punto. Anche nel punto di arrivo ogni anno scompaiono {0} specie, e altrettante ne prendono il posto.':
-    'Starting from too high a number one returns to the same point. Even at the point of arrival {0} species disappear every year, and as many take their place.',
   // figures/feedback/offset.mjs
   'Lo scarto che rimane diminuisce al crescere della forza del regolatore, da tre giri verso zero, sempre più lentamente e senza raggiungerlo':
     'The deviation that remains decreases as the strength of the governor grows, from three turns towards zero, more and more slowly and without reaching it',
@@ -2504,6 +2496,156 @@ export default {
     'Today an unusual year would be forgotten in about {0} years. While the light decreases the temperature changes little, and the return becomes slower.',
   'Vicino alla soglia il ritorno richiede un tempo sempre maggiore. La valle è quasi piana, e la sfera vi si attarda. È un segnale che si può misurare prima del salto.':
     'Near the threshold the return requires an ever longer time. The valley is almost flat, and the ball lingers there. It is a signal that can be measured before the leap.',
+  // figures/wood/area.mjs
+  'Il numero di specie secondo l’area: {0} su un ettaro, {1} su dieci, {2} su cento':
+    'The number of species against the area: {0} on one hectare, {1} on ten, {2} on a hundred',
+  'area, in ettari': 'area, in hectares',
+  'numero di specie': 'number of species',
+  'Su un ettaro si trovano {0} specie, su dieci {1}, su cento {2}. A ogni area dieci volte maggiore corrisponde un numero doppio.':
+    'On one hectare there are {0} species, on ten {1}, on a hundred {2}. To every area ten times as great there corresponds twice the number.',
+  'Se l’isola perde metà della superficie il numero scende da {0} a {1}, cioè di circa un quinto.':
+    'If the island loses half of its surface the number falls from {0} to {1}, that is by about a fifth.',
+  'Se ne rimane un decimo scende a {0}. Le prime riduzioni costano poco, le ultime molto.':
+    'If a tenth of it is left the number falls to {0}. The first reductions cost little, the last ones a great deal.',
+  // figures/wood/flows.mjs
+  'Un pendio con tre colate di lava affiancate: licheni sulla più recente, felci sulla seconda, un bosco sulla più antica':
+    'A slope with three lava flows side by side: lichens on the most recent, ferns on the second, a wood on the oldest',
+  'duecento anni': 'two hundred years',
+  'novanta anni': 'ninety years',
+  'trenta anni': 'thirty years',
+  // figures/wood/horn.mjs
+  'La composizione di un bosco per otto generazioni di alberi, partendo da sole betulle e partendo da soli faggi: le due serie di colonne diventano uguali, con metà di faggi':
+    'The composition of a wood for eight generations of trees, starting from birches alone and starting from beeches alone: the two series of columns become equal, with half of beeches',
+  'all’inizio soltanto faggi': 'at the beginning only beeches',
+  'all’inizio soltanto betulle': 'at the beginning only birches',
+  'generazioni di alberi': 'generations of trees',
+  'betulla e pioppo': 'birch and aspen',
+  'sassofrasso, querce, noci e altri': 'sassafras, oaks, hickories and others',
+  'acero rosso': 'red maple',
+  faggio: 'beech',
+  'Sotto le betulle non crescono giovani betulle. Nella prima generazione prevale il sassofrasso, poi l’acero, poi il faggio, il solo che si rinnovi abbondantemente sotto la propria ombra.':
+    'Under the birches no young birches grow. In the first generation the sassafras prevails, then the maple, then the beech, the only one that renews itself abundantly under its own shade.',
+  'Un bosco di soli faggi si arricchisce. In ogni generazione una parte dei faggi viene sostituita da aceri, tulipifere e altre specie.':
+    'A wood of beeches alone grows richer. In every generation a part of the beeches is replaced by maples, tulip trees and other species.',
+  'Dopo cinque generazioni i due boschi differiscono ancora per il {0}% degli alberi, dopo otto per il {1}%. In entrambi il faggio ne occupa circa la metà.':
+    'After five generations the two woods still differ by {0}% of the trees, after eight by {1}%. In both the beech occupies about half of them.',
+  // figures/wood/islets.mjs
+  'Specie che arrivano e specie che scompaiono in un anno, secondo quante ne vivono già sull’isolotto: la prima linea scende, la seconda sale, e si incrociano a {0} specie':
+    'Species that arrive and species that disappear in a year, against how many already live on the islet: the first line falls, the second rises, and they cross at {0} species',
+  'specie presenti sull’isolotto': 'species present on the islet',
+  'specie all’anno': 'species a year',
+  'specie che arrivano': 'species that arrive',
+  'specie che scompaiono': 'species that disappear',
+  'le specie presenti': 'the species present',
+  'Un isolotto svuotato riceve molte specie nuove. Quante più ne ospita, tanto più spesso chi arriva è di una specie già presente, e la linea scende.':
+    'An emptied islet receives many new species. The more it hosts, the more often a newcomer is of a species already present, and the line falls.',
+  'Ogni specie ha una probabilità di scomparire, e con molte specie ne scompaiono di più. Dove le due linee si incrociano il numero smette di cambiare, a {0}.':
+    'Every species has a probability of disappearing, and with many species more of them disappear. Where the two lines cross the number stops changing, at {0}.',
+  'Partendo da un numero troppo alto si ritorna allo stesso punto. Anche nel punto di arrivo ogni anno scompaiono {0} specie, e altrettante ne prendono il posto.':
+    'Starting from too high a number one returns to the same point. Even at the point of arrival {0} species disappear every year, and as many take their place.',
+  // figures/wood/krakatoa.mjs
+  'la parte crollata': 'the part that collapsed',
+  'Ciò che rimase di Krakatoa dopo l’eruzione, un mezzo cono circondato dal mare: prima nudo, poi con una pellicola di alghe e qualche felce, poi coperto d’erba, infine di bosco':
+    'What remained of Krakatoa after the eruption, half a cone surrounded by the sea: first bare, then with a film of algae and some ferns, then covered with grass, finally with a wood',
+  'Nell’ottobre del 1883 e ancora nel maggio del 1884 i visitatori non videro alcuna pianta. La cenere era alta decine di metri.':
+    'In October 1883 and again in May 1884 the visitors saw no plant. The ash was tens of metres deep.',
+  'Nel giugno del 1886 una pellicola di microbi verdi e azzurri copriva la cenere, e vi crescevano undici specie di felci. Sulle spiagge erano arrivate dal mare alcune piante con fiori.':
+    'In June 1886 a film of green and blue microbes covered the ash, and eleven species of ferns grew on it. On the beaches some plants with flowers had arrived from the sea.',
+  'Nel 1897 l’interno era una prateria di erbe alte, con una cinquantina di specie di piante.':
+    'In 1897 the interior was a prairie of tall grasses, with about fifty species of plants.',
+  'Verso il 1930 l’isola era coperta da un bosco giovane. Mezzo secolo più tardi era ancora povero di specie.':
+    'Towards 1930 the island was covered by a young wood. Half a century later it was still poor in species.',
+  // figures/wood/mechanisms.mjs
+  'La crescita degli alberi dove li ha preceduti un arbusto e dove non li ha preceduti nessuno: nel primo caso l’arbusto l’accelera, nel secondo non la modifica, nel terzo la impedisce finché vive':
+    'The growth of the trees where a shrub has preceded them and where nothing has: in the first case the shrub speeds it up, in the second it does not modify it, in the third it prevents it as long as it lives',
+  'superficie coperta, %': 'surface covered, %',
+  'arbusti già presenti': 'shrubs already present',
+  'alberi, con gli arbusti': 'trees, with the shrubs',
+  'alberi, senza arbusti': 'trees, without shrubs',
+  'Facilitazione. Gli arbusti arricchiscono il terreno, e gli alberi crescono prima di quanto farebbero sulla roccia nuda.':
+    'Facilitation. The shrubs enrich the soil, and the trees grow sooner than they would on the bare rock.',
+  'Tolleranza. Gli alberi crescono allo stesso modo con gli arbusti e senza. Arrivano per ultimi perché sono lenti.':
+    'Tolerance. The trees grow in the same way with the shrubs and without. They arrive last because they are slow.',
+  'Inibizione. Gli arbusti occupano il posto e fanno ombra. Gli alberi aspettano che muoiano, e sarebbero giunti prima se non li avesse preceduti nessuno.':
+    'Inhibition. The shrubs occupy the place and cast a shade. The trees wait for them to die, and would have come sooner if nothing had preceded them.',
+  // figures/wood/portfolio.mjs
+  'Il raccolto di un prato per quaranta anni con una, quattro e sedici specie: lo scostamento medio passa dal {0}% al {1}% e al {2}%':
+    'The harvest of a meadow for forty years with one, four and sixteen species: the average deviation goes from {0}% to {1}% and to {2}%',
+  'raccolto, in rapporto alla media': 'harvest, with respect to the average',
+  'tutto il prato': 'the whole meadow',
+  'ciascuna specie': 'each species',
+  'Un prato con una specie sola segue le annate di quella. Lo scostamento medio dal raccolto ordinario è del {0}%.':
+    'A meadow with a single species follows its years. The average deviation from the ordinary harvest is {0}%.',
+  'Con quattro specie, che risentono di siccità, geli e insetti ciascuna a modo proprio, lo scostamento del raccolto scende al {0}%.':
+    'With four species, which are affected by droughts, frosts and insects each in its own way, the deviation of the harvest falls to {0}%.',
+  'Con sedici scende al {0}%. Ogni specie varia quanto prima, e le annate cattive dell’una cadono spesso nelle buone di un’altra.':
+    'With sixteen it falls to {0}%. Every species varies as much as before, and the bad years of one often fall in the good ones of another.',
+  // figures/wood/savanna.mjs
+  'La superficie coperta dagli alberi secondo la pioggia: quando la pioggia aumenta la savana resiste fino a {0} m all’anno, quando diminuisce la foresta resiste fino a {1} m':
+    'The surface covered by the trees against the rain: when the rain increases the savanna resists up to {0} m a year, when it diminishes the forest resists down to {1} m',
+  'pioggia, in metri all’anno': 'rain, in metres a year',
+  'superficie coperta dagli alberi, %': 'surface covered by the trees, %',
+  'mentre la pioggia aumenta': 'while the rain increases',
+  'mentre la pioggia diminuisce': 'while the rain diminishes',
+  'savana oppure foresta': 'savanna or forest',
+  'Dove gli alberi sono pochi l’erba è continua e brucia spesso, e il fuoco uccide quelli giovani. La pioggia aumenta, e la savana resiste fino a {0} m all’anno.':
+    'Where the trees are few the grass is continuous and often burns, and the fire kills the young ones. The rain increases, and the savanna resists up to {0} m a year.',
+  'La foresta fa ombra all’erba e il fuoco non vi si propaga. La pioggia diminuisce, e la foresta resiste fino a {0} m.':
+    'The forest shades the grass and the fire does not spread in it. The rain diminishes, and the forest resists down to {0} m.',
+  'Fra i due valori la stessa pioggia mantiene una savana o una foresta, secondo la vegetazione che ha trovato.':
+    'Between the two values the same rain maintains a savanna or a forest, according to the vegetation that it has found.',
+  // figures/wood/sequence.mjs
+  'Quanta parte della lava è coperta da licheni, felci e alberi con il passare degli anni: i licheni prevalgono nei primi ottanta, le felci fino a centocinquanta, poi gli alberi; tre segni indicano le colate di trenta, novanta e duecento anni':
+    'How much of the lava is covered by lichens, ferns and trees as the years go by: the lichens prevail in the first eighty, the ferns up to a hundred and fifty, then the trees; three marks show the flows of thirty, ninety and two hundred years',
+  'età della colata, in anni': 'age of the flow, in years',
+  'parte della superficie, %': 'part of the surface, %',
+  licheni: 'lichens',
+  felci: 'ferns',
+  alberi: 'trees',
+  'Dopo trent’anni i licheni coprono {0} centesimi della lava. Il terreno che hanno formato è spesso {1} centimetri, e nessuna pianta con radici vi si mantiene.':
+    'After thirty years the lichens cover {0} hundredths of the lava. The soil that they have formed is {1} centimetres thick, and no plant with roots can live on it.',
+  'Dopo novanta le felci ne coprono {0} centesimi. Hanno trovato {1} centimetri di terreno, e tolgono la luce ai licheni.':
+    'After ninety the ferns cover {0} hundredths of it. They have found {1} centimetres of soil, and take the light from the lichens.',
+  'Dopo duecento gli alberi coprono {0} centesimi della colata, su {1} centimetri di terreno. Le felci restano dove un albero è caduto.':
+    'After two hundred the trees cover {0} hundredths of the flow, on {1} centimetres of soil. The ferns remain where a tree has fallen.',
+  // figures/wood/soils.mjs
+  'L’azoto e il fosforo di un suolo e il bosco che vi può crescere, da cento anni a quattro milioni: l’azoto aumenta per primo, il fosforo diminuisce, e il bosco è massimo quando nessuno dei due è scarso':
+    'The nitrogen and the phosphorus of a soil and the wood that can grow on it, from a hundred years to four million: the nitrogen increases first, the phosphorus diminishes, and the wood is at its greatest when neither is scarce',
+  'età del suolo, in anni': 'age of the soil, in years',
+  'rispetto al massimo, %': 'with respect to the greatest, %',
+  fosforo: 'phosphorus',
+  bosco: 'wood',
+  'Nella lava non vi è azoto. Lo prendono dall’aria alcuni microbi, e nel suolo si accumula in migliaia di anni.':
+    'In lava there is no nitrogen. Some microbes take it from the air, and it accumulates in the soil over thousands of years.',
+  'Il fosforo è tutto nella roccia di partenza. Le piogge ne portano via una parte, un’altra si chiude in minerali insolubili, e dopo un milione di anni ne resta poco.':
+    'The phosphorus is all in the initial rock. The rains carry a part of it away, another is locked in insoluble minerals, and after a million years little of it is left.',
+  'Il bosco è massimo fra i diecimila e i centomila anni, quando nessuno dei due è scarso. Poi declina, se nessuna eruzione, frana o ghiacciaio porta in superficie roccia nuova.':
+    'The wood is at its greatest between ten thousand and a hundred thousand years, when neither is scarce. Then it declines, if no eruption, landslide or glacier brings new rock to the surface.',
+  // figures/wood/surtsey.mjs
+  'Le specie di piante di Surtsey: dieci nel 1974, dodici nel 1984, sessantaquattro nel 2007, cinquantanove nel 2013; dal 1985 vi nidifica una colonia di gabbiani':
+    'The species of plants of Surtsey: ten in 1974, twelve in 1984, sixty-four in 2007, fifty-nine in 2013; since 1985 a colony of gulls has nested there',
+  'specie di piante': 'species of plants',
+  'arrivano i gabbiani': 'the gulls arrive',
+  'La prima pianta, portata dal mare, fu trovata nel 1965. Nel 1974 se ne erano insediate dieci specie, e nei dieci anni seguenti soltanto altre due.':
+    'The first plant, carried by the sea, was found in 1965. In 1974 ten species had settled, and in the following ten years only two more.',
+  'Nel 1985 una colonia di gabbiani cominciò a nidificarvi. Con il guano arrivò l’azoto, con gli uccelli arrivarono i semi, e nel 2007 le specie presenti erano {0}.':
+    'In 1985 a colony of gulls began to nest there. With the guano nitrogen arrived, with the birds seeds arrived, and in 2007 the species present were {0}.',
+  'Da allora sono diminuite. Le onde hanno dimezzato l’isola, e vicino ai nidi poche erbe rigogliose tolgono la luce alle altre piante.':
+    'Since then they have diminished. The waves have halved the island, and near the nests a few luxuriant grasses take the light from the other plants.',
+  // figures/wood/tiles.mjs
+  'Due mattonelle immerse nella stessa acqua in stagioni diverse: la prima si copre di ascidie, la seconda di briozoi, e nessuna delle due specie riesce poi a posarsi sulla mattonella dell’altra':
+    'Two tiles immersed in the same water in different seasons: the first is covered by ascidians, the second by bryozoans, and neither species then manages to settle on the tile of the other',
+  'immersa in primavera': 'immersed in spring',
+  'immersa a fine estate': 'immersed in late summer',
+  ascidie: 'ascidians',
+  briozoi: 'bryozoans',
+  'mattonella libera': 'bare tile',
+  'Le mattonelle appese in primavera sono raggiunte dalle larve di un’ascidia, che finisce per ricoprirle.':
+    'The tiles hung in spring are reached by the larvae of an ascidian, which ends by covering them.',
+  'Quelle appese a fine estate sono raggiunte da un briozoo, un animale che forma croste. L’acqua e il molo sono gli stessi.':
+    'Those hung in late summer are reached by a bryozoan, an animal that forms crusts. The water and the dock are the same.',
+  'Le larve di entrambe le specie continuano ad arrivare su tutte le mattonelle, e non trovano dove posarsi. Ogni comunità si conserva perché occupa già lo spazio.':
+    'The larvae of both species go on arriving on all the tiles, and find nowhere to settle. Every community lasts because it already occupies the space.',
   // game/air.mjs
   'La temperatura è di {0} gradi.': 'The temperature is {0} degrees.',
   'La temperatura è di {0} gradi. Se il turno finisse ora cambierebbe di {1}.':
@@ -3853,6 +3995,18 @@ export default {
   'In questo punto nessun anello è chiuso.': 'At this point no loop is closed.',
   'Gli anelli sono troppi per contarli tutti.': 'There are too many loops to count them all.',
   'Altri anelli: {0}.': 'Other loops: {0}.',
+  // machine/roll.mjs
+  'specie presenti: {0} su {1}': 'species present: {0} of {1}',
+  'Le specie presenti sull’isola, anno per anno': 'The species present on the island, year by year',
+  'equilibrio previsto': 'expected equilibrium',
+  'comunità {0}: un’isola': 'community {0}: one island',
+  'comunità {0}: {1} isole': 'community {0}: {1} islands',
+  'comunità diverse: {0}': 'different communities: {0}',
+  'Le specie presenti su ciascuna isola': 'The species present on each island',
+  arrivi: 'arrivals',
+  'comunità diverse': 'different communities',
+  arrivo: 'arrival',
+  'Nessuna isola è ancora stata popolata.': 'No island has been peopled yet.',
   // machine/story.mjs
   '{0} contiene una stringa di {1} bit.': '{0} contains one string of {1} bits.',
   '{0} contiene {1} stringhe di {2} bit.': '{0} contains {1} strings of {2} bits.',
@@ -3904,6 +4058,10 @@ export default {
     '{0} is a pursuit over {1} places: the predators have lasted for {2} weeks out of {3}.',
   '{0} è un gruppo di {1} comunità di {2} specie: quelle stabili sono {3}.':
     '{0} is a group of {1} communities of {2} species: {3} of them are stable.',
+  '{0} è un’isola vuota davanti a una costa con {1} specie, seguita per {2} anni: alla fine ve ne sono {3}.':
+    '{0} is an empty island in front of a coast with {1} species, followed for {2} years: at the end it has {3} of them.',
+  '{0} è un gruppo di {1} isole uguali che hanno ricevuto {2} specie in ordini diversi: le comunità finali sono {3}.':
+    '{0} is a group of {1} equal islands that have received {2} species in different orders: the final communities are {3}.',
   '{0} vale {1}.': '{0} is {1}.',
   'Il programma è letto e nessuna istruzione è ancora stata eseguita.':
     'The program has been read and no instruction has been carried out yet.',
@@ -3993,6 +4151,24 @@ export default {
   Allontana: 'Move away',
   // play/sound.mjs
   Suoni: 'Sounds',
+  // system/assembly-functions.mjs
+  'cento anni di un’isola vuota davanti a una costa con n specie: ogni anno ciascuna specie assente arriva con probabilità i, e ciascuna specie presente scompare con probabilità e':
+    'a hundred years of an empty island in front of a coast with n species: every year each absent species arrives with probability i, and each species that is present disappears with probability e',
+  'Il numero di specie della costa': 'The number of species of the coast',
+  'La probabilità di un arrivo': 'The probability of an arrival',
+  'La probabilità di una scomparsa': 'The probability of a disappearance',
+  'numero delle specie dell’isola, in media negli ultimi cinquant’anni':
+    'number of species of the island, on average over the last fifty years',
+  'quota delle specie presenti alla fine che cinquant’anni prima mancavano':
+    'share of the species present at the end that were absent fifty years before',
+  'ventiquattro isole uguali che ricevono le stesse n specie, ciascuna isola in un ordine diverso: due specie si danneggiano a vicenda con una forza compresa fra la metà di c e una volta e mezza c, in rapporto al danno che ciascuna fa a sé stessa':
+    'twenty-four equal islands that receive the same n species, each island in a different order: two species harm one another with a strength between half of c and one and a half times c, with respect to the harm that each does to itself',
+  'Il numero di specie': 'The number of species',
+  'La forza della concorrenza': 'The strength of the competition',
+  'numero delle comunità diverse che si trovano sulle isole alla fine degli arrivi':
+    'number of different communities found on the islands at the end of the arrivals',
+  'numero medio di specie su un’isola alla fine degli arrivi':
+    'average number of species on an island at the end of the arrivals',
   // system/budget.mjs
   'Il programma richiede troppi calcoli.': 'The program asks for too much work.',
   // system/community-functions.mjs
@@ -4008,7 +4184,6 @@ export default {
     'share of the places with the prey, on average over the last hundred weeks',
   'quaranta comunità di n specie: due specie sono legate con probabilità c, con effetti estratti da una distribuzione normale di deviazione s; in una quota q delle coppie una specie si nutre dell’altra':
     'forty communities of n species: two species are joined with probability c, with effects drawn from a normal distribution of deviation s; in a share q of the pairs one species feeds on the other',
-  'Il numero di specie': 'The number of species',
   'La probabilità di un legame': 'The probability of a link',
   'La forza dei legami': 'The strength of the links',
   'La quota di coppie fra preda e predatore': 'The share of pairs of prey and predator',

@@ -330,13 +330,7 @@ $$\frac{\delta h}{h} = \frac{1}{n} \, \frac{\delta Q}{Q}$$
 L’esponente ha il posto della forza $K$ nella prima ruota. Quanto più ripida è la risposta dell’uscita, tanto meno il livello si muove.
 ```
 
-Un isolotto può fare lo stesso con i propri abitanti. Robert MacArthur ed Edward Wilson proposero negli anni Sessanta di considerare il numero delle sue specie come il livello di un lago. Le specie nuove entrano dal mare, e ne arrivano sempre meno quanto più l’isolotto è popolato. Quelle presenti possono scomparire, e ne scompaiono di più quando sono molte.
-
-```figura nome=isolotti
-Le specie di un isolotto. Il numero si ferma dove quelle che arrivano pareggiano quelle che scompaiono. I valori sono quelli del modello.
-```
-
-Daniel Simberloff e Wilson ne fecero una prova nelle lagune della Florida. Contarono gli insetti e i ragni di alcuni isolotti di mangrovie, li chiusero sotto un telone e li svuotarono con un insetticida. Dopo un anno il numero delle specie era di nuovo vicino a quello di prima, tranne che sull’isolotto più lontano dalla costa. Le specie erano in buona parte altre.
+Un’isola può fare lo stesso con i propri abitanti. Negli anni Sessanta Robert MacArthur ed Edward Wilson considerarono il numero delle sue specie come il livello di un lago, nel quale le specie nuove entrano dal mare e dal quale escono quelle che scompaiono. Il capitolo 13 ne seguirà le conseguenze.
 
 L’ecologia ha ricavato da casi simili una distinzione che servirà fino all’ultimo capitolo. Un gelo può *determinare* quanti animali vivano in un luogo. A *regolarne* il numero è soltanto ciò che agisce con più forza quando sono molti e con meno quando sono pochi. Chi mostri che gli esseri viventi influiscono sull’aria ha mostrato la prima cosa, e per la seconda gli occorre un’altra prova.
 
@@ -533,5 +527,5 @@ show "velocità finale" v;
 - *Horizontal Pod Autoscaling*, documentazione di Kubernetes, <https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/>.
 - *Climate Change 2021. The Physical Science Basis*, contributo del Gruppo di lavoro I al sesto rapporto dell’IPCC, Cambridge University Press, Cambridge 2021, capitolo 7. Le retroazioni del clima.
 - J. E. Lovelock, *Gaia. A New Look at Life on Earth*, Oxford University Press, Oxford 1979, nuova edizione 2000, capitolo 4. Il lago e altri regolatori senza progetto.
-- R. H. MacArthur, E. O. Wilson, *The Theory of Island Biogeography*, Princeton University Press, Princeton 1967; D. S. Simberloff, E. O. Wilson, *Experimental Zoogeography of Islands. The Colonization of Empty Islands*, «Ecology» 50 (1969), pp. 278-296.
+- R. H. MacArthur, E. O. Wilson, *The Theory of Island Biogeography*, Princeton University Press, Princeton 1967.
 - M. L. Cain, W. D. Bowman, S. D. Hacker, *Ecology*, seconda edizione, Sinauer, Sunderland 2011, capitoli 9, 10 e 17. Determinare e regolare, alle pp. 212-213.

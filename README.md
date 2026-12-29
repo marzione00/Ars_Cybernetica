@@ -14,7 +14,7 @@ Percorso interattivo sui sistemi che si regolano, con una fucina per costruirli.
 |---|---|
 | I. Regolazione | **1 Correggere dopo l’errore** · **2 Cercare senza conoscere** · **3 L’ordine senza selezione** · **4 Il gioco della vita** |
 | II. Immunità | **5 Proprio ed estraneo** · **6 La soglia del contagio** · **7 Un’immunità costruita** · **8 La difesa che ferisce** · **9 Correre per restare fermi** |
-| III. Ecologia | **10 La vita in comune** · **11 I limiti della crescita** · **12 Predazione e competizione** · 13 in preparazione |
+| III. Ecologia | **10 La vita in comune** · **11 I limiti della crescita** · **12 Predazione e competizione** · **13 La formazione delle comunità** |
 | IV. Gaia | **14 Le definizioni di Gaia** · **15 Il mondo delle margherite** · **16 I cicli della Terra** · **17 Le soglie del clima** |
 | V. Confronto | **18 Regolatori a confronto** |
 

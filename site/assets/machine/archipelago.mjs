@@ -6,7 +6,7 @@ import { whole } from '../common/numbers.mjs';
 import { generator } from '../system/random.mjs';
 import { inhabited, pursued } from '../system/communities.mjs';
 import { Archipelago, Pursuit } from '../system/values.mjs';
-import { axes } from './axes.mjs';
+import { course } from './course.mjs';
 import { film, lastOf } from './film.mjs';
 import { nothing } from './time.mjs';
 
@@ -101,25 +101,6 @@ function drawing({ size: n, kind, label, told: say }) {
     marks.forEach((mark, i) => mark.setAttribute('class', `islet ${kind(time, i)}`.trim()));
     told.textContent = say(time);
   };
-  return { node, at };
-}
-/** The shares of the places in time, with a mark on the present. */
-function course({ end, across, curves }) {
-  const plane = axes([0, end], [0, 1], { across, up: curves[0].up, height: 190 });
-  const cursor = svg('path', { class: 'zero' });
-  const node = svg(
-    'svg',
-    { class: 'plot', viewBox: `0 0 ${plane.width} ${plane.height}`, 'aria-hidden': 'true' },
-    plane.node,
-    cursor,
-    curves.map(({ hue, shares }) =>
-      svg('path', {
-        class: `curve ${hue}`,
-        d: `M${shares.map((value, time) => `${plane.x(time)} ${plane.y(value)}`).join('L')}`,
-      }),
-    ),
-  );
-  const at = time => cursor.setAttribute('d', `M${plane.x(time)} ${plane.top}V${plane.bottom}`);
   return { node, at };
 }
 const legend = ({ legend: kinds }) =>

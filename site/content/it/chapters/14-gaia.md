@@ -87,7 +87,7 @@ La previsione sullo zolfo riuscì, e conviene chiedersi quale gradino abbia raff
 
 ## Una disputa di sessant’anni prima {#bosco}
 
-Ai geologi la discussione su Gaia sembrò nuova. Gli ecologi l’avevano già avuta a proposito di un bosco. Nel 1916 l’americano Frederic Clements sostenne che una foresta è un organismo. Nasce su un terreno nudo, attraversa età che si succedono sempre nello stesso ordine, raggiunge una forma adulta, e se viene ferita si ricostruisce. L’anno seguente Henry Gleason rispose che si tratta di piante giunte per caso nello stesso luogo. Ogni specie cresce dove trova le condizioni che le convengono, e le compagne che incontra le sono indifferenti.
+Ai geologi la discussione su Gaia sembrò nuova. Gli ecologi l’avevano già avuta a proposito di un bosco, come ha accennato il capitolo 13. Nel 1916 l’americano Frederic Clements sostenne che una foresta è un organismo. Nasce su un terreno nudo, attraversa età che si succedono sempre nello stesso ordine, raggiunge una forma adulta, e se viene ferita si ricostruisce. L’anno seguente Henry Gleason rispose che si tratta di piante giunte per caso nello stesso luogo. Ogni specie cresce dove trova le condizioni che le convengono, e le compagne che incontra le sono indifferenti.
 
 ```figura nome=bosco
 Sei specie di alberi lungo un pendio. Le curve sono inventate, e mostrano che cosa ciascuna delle due opinioni farebbe attendere.

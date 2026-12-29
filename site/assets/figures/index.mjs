@@ -32,7 +32,6 @@ const FIGURES = {
   tempi: () => import('./feedback/tenses.mjs'),
   burrasca: () => import('./feedback/stop.mjs'),
   batterio: () => import('./feedback/bacterium.mjs'),
-  isolotti: () => import('./feedback/islets.mjs'),
   // Searching without knowing
   vasche: () => import('./search/tanks.mjs'),
   due_anelli: () => import('./search/loops.mjs'),
@@ -168,6 +167,19 @@ const FIGURES = {
   scoglio: () => import('./hunt/rock.mjs'),
   autovalori: () => import('./hunt/clouds.mjs'),
   deviazione: () => import('./hunt/shunt.mjs'),
+  // The formation of communities
+  lava: () => import('./wood/flows.mjs'),
+  krakatoa: () => import('./wood/krakatoa.mjs'),
+  colate: () => import('./wood/sequence.mjs'),
+  meccanismi: () => import('./wood/mechanisms.mjs'),
+  horn: () => import('./wood/horn.mjs'),
+  isolotti: () => import('./wood/islets.mjs'),
+  area: () => import('./wood/area.mjs'),
+  surtsey: () => import('./wood/surtsey.mjs'),
+  mattonelle: () => import('./wood/tiles.mjs'),
+  savana: () => import('./wood/savanna.mjs'),
+  portafoglio: () => import('./wood/portfolio.mjs'),
+  suoli: () => import('./wood/soils.mjs'),
   // The definitions of Gaia
   serre: () => import('./gaia/greenhouses.mjs'),
   arie: () => import('./gaia/airs.mjs'),

@@ -8,6 +8,7 @@ import { garden, isGarden } from '../../site/assets/machine/garden.mjs';
 import { isLamps, lamps } from '../../site/assets/machine/lamps.mjs';
 import { archipelago, isArchipelago } from '../../site/assets/machine/archipelago.mjs';
 import { flocks, isFlocks } from '../../site/assets/machine/flocks.mjs';
+import { isRoll, roll } from '../../site/assets/machine/roll.mjs';
 import { isWebs, webs } from '../../site/assets/machine/webs.mjs';
 import { isWorlds, worlds } from '../../site/assets/machine/worlds.mjs';
 import { isNetwork, map } from '../../site/assets/machine/map.mjs';
@@ -193,6 +194,8 @@ function invent(random) {
     `let S = islets(9, ${number()}, ${number()}, 0.2);`,
     `let S = pursuit(9, ${number()}, ${number()}, 0.7);`,
     `let S = webs(9, 0.5, ${number()}, 0.5);`,
+    `let S = settling(9, ${number()}, ${number()});`,
+    `let S = orders(4, ${number()});`,
     `state x = ${number()}; x' = x * (1 - past(x, ${number()})); run ${number()};`,
     `let M = set("1100001111"); let S = versions(M, ${number()});`,
     `state x = ${number()}; x' = ${expression(3)}; run 2;`,
@@ -217,6 +220,7 @@ function look(program, result, about) {
       ...(result.drawn.some(({ value }) => isFlocks(value)) ? [flocks] : []),
       ...(result.drawn.some(({ value }) => isArchipelago(value)) ? [archipelago] : []),
       ...(result.drawn.some(({ value }) => isWebs(value)) ? [webs] : []),
+      ...(result.drawn.some(({ value }) => isRoll(value)) ? [roll] : []),
     ];
     const drawings = views.map(view => {
       const { node, update } = view(step, work);
@@ -226,10 +230,10 @@ function look(program, result, about) {
     assert.doesNotMatch([story(step, work), ...drawings].join(), /NaN|undefined|Infinity/, about);
   }
 }
-test('diecimila programmi casuali danno numeri e disegni, oppure un messaggio con la riga', () => {
+test('dodicimila programmi casuali danno numeri e disegni, oppure un messaggio con la riga', () => {
   const random = generator(2026);
   let accepted = 0;
-  for (let i = 0; i < 10000; i++) {
+  for (let i = 0; i < 12000; i++) {
     const text = invent(random);
     const { value } = outcome(() => {
       const program = compile(text);

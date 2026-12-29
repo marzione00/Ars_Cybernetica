@@ -13,6 +13,7 @@ import { atEnd as lampsOf, isLamps } from '../../site/assets/machine/lamps.mjs';
 import { atEnd as gardenOf, isGarden } from '../../site/assets/machine/garden.mjs';
 import { atEnd as archipelagoOf, isArchipelago } from '../../site/assets/machine/archipelago.mjs';
 import { atEnd as flocksOf, isFlocks } from '../../site/assets/machine/flocks.mjs';
+import { atEnd as rollOf, isRoll } from '../../site/assets/machine/roll.mjs';
 import { atEnd as websOf, isWebs } from '../../site/assets/machine/webs.mjs';
 import { atEnd as worldsOf, isWorlds } from '../../site/assets/machine/worlds.mjs';
 import { atEnd as searchOf, isSearch } from '../../site/assets/machine/needles.mjs';
@@ -79,6 +80,7 @@ const ENDS = [
   [isFlocks, flocksOf],
   [isArchipelago, archipelagoOf],
   [isWebs, websOf],
+  [isRoll, rollOf],
 ];
 /** The drawing that says most about a result. */
 function pictureOf(result, duration) {

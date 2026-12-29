@@ -9,7 +9,7 @@ Themis ha novecento abitanti e appartiene a un arcipelago. Prende il nome dalla 
 | Luogo | Che cosa vi accade | Capitoli |
 |---|---|---|
 | **La macchina** | Una macchina a vapore, scaldata dalle fumarole del Tifone, solleva l’acqua fino alle serre. Gira sedici volte al minuto. Il vento secco la rallenta, perché le terrazze chiedono più acqua. | 1, 18 |
-| **Hedera**, la prima serra | Le vasche che si versano acqua a vicenda, con i tubi rifatti la notte prima dello sbarco di Ilex; la scheda quarantadue, che ne regola lo sfiato; le piante verde scuro, che non resistono al caldo; i trenta banchi separati da canaletti, sui quali vengono chiuse le coccinelle con le cocciniglie | 1, 2, 10, 12, 14, 15 |
+| **Hedera**, la prima serra | Le vasche che si versano acqua a vicenda, con i tubi rifatti la notte prima dello sbarco di Ilex; la scheda quarantadue, che ne regola lo sfiato; le piante verde scuro, che non resistono al caldo; i trenta banchi separati da canaletti, sui quali vengono chiuse le coccinelle con le cocciniglie | 1, 2, 10, 12-15 |
 | **I sentieri** | Cento lampade, globi di acqua marina con alghe luminose: ognuna è affidata a un apprendista che ne guarda altre due | 2, 3 |
 | **Bryum**, la terza serra | La pompa che riceve la scheda dannosa; poi le pietre, i muschi e la stufa | 4, 5, 15–17 |
 | **Il selciato** | Colonne di basalto a sei lati, sulla riva orientale sotto il Tifone; gli apprendisti vi posano e tolgono sassi bianchi a ogni ritorno dell’onda | 4 |
@@ -21,6 +21,7 @@ Themis ha novecento abitanti e appartiene a un arcipelago. Prende il nome dalla 
 | **Bellis**, la seconda serra | Otto vasche; le margherite bianche e scure | 2, 14, 15 |
 | **Il porto** | Le schede arrivano con il battello postale; nell’ultimo capitolo vi entra la nave dell’ispettore | 5–9, 18 |
 | **Le Nereidi** | Cinquanta isolotti intorno a Themis. Su **Galatea**, la maggiore, dieci capre lasciate trent’anni prima sono diventate quattrocento; su **Dione**, uguale per l’erba, i conti sono gli stessi fino al dodicesimo anno, quando vi sbarcano due cani, poi 321, 231, 63, 27, e 38 nel trentesimo. I cani vi restano, e le rocce di ponente non si toccano. Sulla quarta e sulla quinta nidificano le berte, su due terzi degli isolotti vivono le farfalle | 11, 12 |
+| **Le colate del Tifone** | Tre colate affiancate sopra i pascoli, di trenta, novanta e duecento anni: licheni, felci, un bosco. Il terreno vi è spesso quattro millimetri, tre centimetri e dodici. Dalla più giovane vengono le pietre portate in Bryum | 13, 16 |
 
 ## Le persone
 
@@ -40,7 +41,7 @@ In ogni capitolo la prima volta si dice anche il compito («la dottoressa Silene
 
 ## Il calendario
 
-Il primo capitolo comincia la sera in cui Ilex sbarca, e il secondo cinque giorni dopo. Alla fine del terzo Ilex segue gli apprendisti sul selciato, e alla fine del quarto la pompa di Bryum comincia a versare acqua nelle ore sbagliate. Le schede e le epidemie occupano le stagioni seguenti. Nel finale del capitolo 9 il Tifone riprende a fumare; alla fine del 10 emette la prima cenere e i battelli smettono di arrivare. I capitoli 11, 12 e 13 occupano i dieci giorni che precedono la chiusura: vi si decide che cosa si può prendere dalle Nereidi, e quali specie, e quante, chiudere nelle serre. Alla fine del 13 le tre serre vengono sigillate per quaranta giorni. Era già accaduto undici volte. Il vento porta il fumo al largo e il sole è fortissimo; il ventottesimo giorno il vento gira e la cenere copre il cielo; il trentottesimo il cielo si apre; il quarantesimo si riaprono le porte. Due giorni dopo arriva la nave dell’ispettore.
+Il primo capitolo comincia la sera in cui Ilex sbarca, e il secondo cinque giorni dopo. Alla fine del terzo Ilex segue gli apprendisti sul selciato, e alla fine del quarto la pompa di Bryum comincia a versare acqua nelle ore sbagliate. Le schede e le epidemie occupano le stagioni seguenti. Nel finale del capitolo 9 il Tifone riprende a fumare; alla fine del 10 emette la prima cenere e i battelli smettono di arrivare. I capitoli 11, 12 e 13 occupano i dieci giorni che precedono la chiusura: vi si decide che cosa si può prendere dalle Nereidi, e quali specie, e quante, chiudere nelle serre. Alla fine del 13 le tre serre vengono sigillate per quaranta giorni: in Bryum pietre e muschi della colata più giovane, in Bellis le margherite di due varietà, in Hedera una varietà sola di piante verde scuro, contro il parere di Silene che ne voleva sedici. Era già accaduto undici volte. Il vento porta il fumo al largo e il sole è fortissimo; il ventottesimo giorno il vento gira e la cenere copre il cielo; il trentottesimo il cielo si apre; il quarantesimo si riaprono le porte. Due giorni dopo arriva la nave dell’ispettore.
 
 ## Dall’isola alla Terra
 

@@ -2,6 +2,7 @@
 // simpler way of doing the same thing.
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readdirSync } from 'node:fs';
 import { compile } from '../../site/assets/system/compile.mjs';
 import { FUNCTIONS } from '../../site/assets/system/functions.mjs';
 import { equilibria, links, loops, parts } from '../../site/assets/system/loop.mjs';
@@ -83,9 +84,20 @@ test('un testo senza misura si ferma con un messaggio', () => {
     assert.ok(performance.now() - from < 4000, text.slice(0, 40));
   }
 });
+test('nessun nome di funzione è usato due volte', async () => {
+  const folder = new URL('../../site/assets/system/', import.meta.url);
+  const files = readdirSync(folder).filter(name => name.endsWith('-functions.mjs'));
+  const groups = await Promise.all(files.map(name => import(new URL(name, folder).href)));
+  const names = groups.flatMap(group => Object.values(group).flatMap(one => Object.keys(one)));
+  assert.ok(files.length > 9);
+  assert.deepEqual(
+    names.filter((name, i) => names.indexOf(name) !== i),
+    [],
+  );
+});
 test('ogni funzione ha un esempio che si può eseguire', () => {
   const needed =
-    'let S = strings(60, 16); let T = strings(9, 16); let X = strings(9, 16); let D = mature(50, S, 8); let x = 2; let y = 3; let G = grid(40); let E = outbreak(G, 1, 1, 1); let U = office(20, 8, 2, 5); let P = visits(traffic(S, 0.5), X, 1, 5); let W = serve(U, P, 20); let M = set("1100001111111111"); let A = species(1, 24, 8); let B = species(2, 24, 3); let R = race(A, B, 2, 30); let H = homeostat(4, 2, 1, 60); let L = lamps(30, 2, 0.5, 60); let Z = worlds(40, 20, 15, 0); let V = life(20, 0.4, 200, 0.02); let F = flocks(20, 10, 0.3, 40, 0.4); let I = islets(30, 0.3, 0.1, 0); let K = webs(9, 0.5, 0.3, 0); let Q = pursuit(30, 2, 3, 0.7);';
+    'let S = strings(60, 16); let T = strings(9, 16); let X = strings(9, 16); let D = mature(50, S, 8); let x = 2; let y = 3; let G = grid(40); let E = outbreak(G, 1, 1, 1); let U = office(20, 8, 2, 5); let P = visits(traffic(S, 0.5), X, 1, 5); let W = serve(U, P, 20); let M = set("1100001111111111"); let A = species(1, 24, 8); let B = species(2, 24, 3); let R = race(A, B, 2, 30); let H = homeostat(4, 2, 1, 60); let L = lamps(30, 2, 0.5, 60); let Z = worlds(40, 20, 15, 0); let V = life(20, 0.4, 200, 0.02); let F = flocks(20, 10, 0.3, 40, 0.4); let I = islets(30, 0.3, 0.1, 0); let K = webs(9, 0.5, 0.3, 0); let Q = pursuit(30, 2, 3, 0.7); let N = settling(60, 0.03, 0.05); let O = orders(6, 0.8);';
   for (const [name, { example, does }] of Object.entries(FUNCTIONS)) {
     assert.ok(does.length > 3 && example.startsWith(name + '('), name);
     const text = example.replace(', 27)', ', 9)');
@@ -326,6 +338,30 @@ test('un inseguimento dura quando i posti sono molti, e finisce presto quando so
   assert.ok(weeks(10) < 15 && weeks(200) === 200);
   // Where the prey are never used up the predators stay where they have arrived.
   assert.equal(values('show lasting(pursuit(10, 5, 20, 0));')[0], 200);
+});
+test('un’isola si ferma dove gli arrivi pareggiano le scomparse', () => {
+  const mean = (reach, loss) =>
+    repeat(compile(`show richness(settling(100, ${reach}, ${loss}));`), { times: 30 })[0].mean;
+  for (const [reach, loss] of [
+    [0.05, 0.05],
+    [0.1, 0.4],
+    [0.3, 0.1],
+  ])
+    near(mean(reach, loss), (100 * reach) / (reach + loss), 1.5);
+  // Without arrivals nobody is there; without losses, sooner or later, everybody.
+  assert.equal(mean(0, 0.1), 0);
+  assert.equal(mean(0.5, 0), 100);
+});
+test('l’ordine degli arrivi conta soltanto quando la concorrenza è forte', () => {
+  const ends = (size, strength) =>
+    repeat(compile(`let O = orders(${size}, ${strength}); show outcomes(O); show company(O);`), {
+      times: 10,
+    });
+  const [one, all] = ends(6, 0);
+  assert.deepEqual([one.most, all.least], [1, 6]);
+  // Two species that harm one another more than themselves: the first to arrive stays alone.
+  const [two, alone] = ends(2, 3);
+  assert.deepEqual([two.least, two.most, alone.mean], [2, 2, 1]);
 });
 test('le linee a velocità nulla passano dove la funzione è zero', () => {
   const circle = zeros(

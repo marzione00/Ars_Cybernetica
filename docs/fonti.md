@@ -8,7 +8,7 @@ I libri forniti come riferimento non sono nella repository. Per sei di essi una 
 | S. A. Kauffman, *The Origins of Order*, Oxford University Press, 1993 | 2, 3, 5, 9, 10, 18 | [kauffman.md](fonti/kauffman.md) |
 | G. Nicolis, I. Prigogine, *La complessità*, Einaudi, 1991 | 3, 8, 17, 18 | [nicolis-prigogine.md](fonti/nicolis-prigogine.md) |
 | J. E. Lovelock, *Gaia. A New Look at Life on Earth*, Oxford University Press, 1979, nuova edizione 2000 | 1, 14, 16, 18 | [lovelock.md](fonti/lovelock.md) |
-| M. L. Cain, W. D. Bowman, S. D. Hacker, *Ecology*, seconda edizione, Sinauer, 2011 | 1, 2, 5, 6, 10-12, 14-18 | [cain.md](fonti/cain.md) |
+| M. L. Cain, W. D. Bowman, S. D. Hacker, *Ecology*, seconda edizione, Sinauer, 2011 | 1, 2, 5, 6, 10-18 | [cain.md](fonti/cain.md) |
 | J. Morris e altri, *Biology: How Life Works*, seconda edizione, Freeman, 2016 | 5, 6, 7, 9, 10, 14 | [morris.md](fonti/morris.md) |
 | D. Floreano, C. Mattiussi, *Bio-Inspired Artificial Intelligence*, MIT Press, 2008 | 2, 5, 7 | nelle tabelle dei capitoli |
 | T. Tyrrell, *On Gaia*, Princeton University Press, 2013 | da 14 a 18 | nelle tabelle dei capitoli |
@@ -224,6 +224,28 @@ Le Nereidi, le capre di Galatea e la colonia di berte sono invenzioni, e i loro 
 | Cain, capitoli 11, 12, 15 e 20 | l’ordine degli argomenti e la stella di Paine; nessun numero e nessuna figura |
 
 Dione, i suoi cani e i banchi di Hedera sono invenzioni. I parametri delle equazioni sono scelti in modo che il registro abbia i numeri del testo. Lo scoglio della figura è un modello nostro, e non pretende di riprodurre i conteggi di Paine.
+
+## Fonti consultate per il capitolo 13
+
+| Fonte | Che cosa se ne trae |
+|---|---|
+| [Whittaker e altri, 1984](https://www.researchgate.net/publication/249822708_Krakatau_1883_to_1983_A_biogeographical_assessment) e [1989](https://www.researchgate.net/publication/216815165_Plant_Recolonization_and_Vegetation_Succession_on_the_Krakatau_Islands_Indonesia), dagli estratti; [nota di «Nature», 1903](https://www.nature.com/articles/067498b0) | le visite del 1883, 1884, 1886 e 1897, la pellicola di microbi, le undici felci, le cinquanta specie, il bosco ancora povero dopo mezzo secolo |
+| [Thornton e altri, 1988](https://doi.org/10.1073/pnas.85.2.515), dal riassunto | gli uccelli che continuano ad aumentare e le scomparse dieci volte più rare del previsto |
+| [Johnson e Miyanishi, 2008](https://zoology.ubc.ca/bdg/pdfs_bdg/2016%20Spring/Johnson%20and%20Miyanishi_2008-Ecology_Letters.pdf); [Walker e altri, 2010](https://researchcommons.waikato.ac.nz/bitstream/10289/3990/2/Walker-et%20al_-JEcol-2010-0062-2%20March%202010.pdf) | Cowles e le dune, i limiti delle cronosequenze, l’errore commesso a Glacier Bay |
+| [Chapin e altri, 1994](https://doi.org/10.2307/2937039), dal riassunto | gli abeti trapiantati e seminati, la concorrenza delle radici, la conclusione degli autori |
+| [Horn, 1975](https://harvardforest1.fas.harvard.edu/publications/pdfs/Horn_SciAmerican_1975.pdf) | la tabella dei giovani alberi, le età, la frase sulla proprietà statistica; il calcolo della figura è nostro e trascura la diversa durata della vita. Una riga della tabella stampata somma a 102, e viene riportata a cento |
+| [Simberloff e Wilson, 1969](https://is.muni.cz/el/sci/podzim2016/Bi8710/um/65297276/Simberloff_Wilson_colonisation.pdf), dal riassunto | i 250 giorni, l’isolotto più lontano, il ricambio |
+| [Magnússon e altri, 2014](https://bg.copernicus.org/articles/11/5521/2014/); [Magnússon, 2017](https://eco.confex.com/eco/2017/webprogram/Paper62893.html) | le specie di Surtsey nel 1974, 1984, 2007 e 2013, i gabbiani del 1985, l’azoto, la copertura dentro e fuori la colonia, la previsione |
+| [Drake, 1991](https://doi.org/10.1086/285143); [Fukami, 2015](https://doi.org/10.1146/annurev-ecolsys-110411-160340), dai riassunti | l’effetto di precedenza e le sue due vie |
+| [Staver e altri, 2011](https://gael.univ-grenoble-alpes.fr/sites/default/files/Mediatheque/Files/EC2%C2%B0C%20-%20staver%26al_2011_science.pdf) | l’intervallo di pioggia, le coperture intermedie rare, la soglia di quattro decimi |
+| [Tilman e Downing, 1994](https://www.nature.com/articles/367363a0); [Tilman, 1996](https://experts.umn.edu/en/publications/biodiversity-population-versus-ecosystem-stability/); [Tilman e altri, 2006](https://conservancy.umn.edu/server/api/core/bitstreams/9f380f0b-2d6c-48a3-9340-c2cb2a717d67/content); [Huston, 1997](https://doi.org/10.1007/s004420050180), dai riassunti | la siccità del 1987-88, i 207 riquadri, l’insieme più costante delle specie, i 168 riquadri seminati, l’obiezione sul concime |
+| [Antonakakis e altri, 2017](https://www.usenix.org/conference/usenixsecurity17/technical-sessions/presentation/antonakakis) | i 65.000 apparecchi in venti ore, le varianti in contesa |
+| [Kolenbrander e altri, 2002](https://pmc.ncbi.nlm.nih.gov/articles/PMC120797); [Foster e Kolenbrander, 2004](https://pmc.ncbi.nlm.nih.gov/articles/PMC444820) | l’ordine dei batteri sul dente, il 60-90% di streptococchi nelle prime quattro ore |
+| [McMahon e Davies, 2018](https://doi.org/10.1126/science.aan4660), dal riassunto | il fango dei fiumi, in media venticinque volte più abbondante dopo le piante terrestri |
+| [Wardle e altri, 2004](https://doi.org/10.1126/science.1098778), dal riassunto; [Turner e Condron, 2013](https://repository.si.edu/server/api/core/bitstreams/b2ac1a20-cad2-4770-ac01-114a98743399/content) | le sei serie di suoli, il declino dei boschi, lo schema di Walker e Syers |
+| Cain, capitoli 15-18 | l’ordine degli argomenti, le mattonelle di Sutherland, gli uccelli di Krakatoa |
+
+Backer (1929), Fastie (1995), von Bertalanffy (1950), Connell e Sousa (1983) e Francis (1960) sono citati per ciò che ne riferisce la letteratura successiva, e non sono stati letti per esteso. Le colate di Themis, le equazioni della loro successione, il modello delle ventiquattro isole e quello dei suoli sono nostri. I valori della savana sono scelti perché l’intervallo coincida con quello osservato.
 
 ## Fonti consultate per il capitolo 14
 

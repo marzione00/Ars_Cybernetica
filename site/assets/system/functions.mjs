@@ -4,10 +4,12 @@
 //           h the search of an apparatus for its stability, v some lamps that watch one another,
 //           m some planets with random feedbacks, y a board of the game of life, f some flocks, i an archipelago,
 //           c prey and predators that pursue one another, k communities of species joined at random,
+//           a an island that is peopled, b equal islands that receive the same species in different orders,
 //           x the name of a state, which expressions.mjs reads by itself
 //   share   true when it gives a part of a whole, between 0 and 1, which is also drawn as a bar
 //   chance  true when it draws random numbers: it cannot depend on time
 import { it } from '../common/i18n.mjs';
+import { ON_ASSEMBLY } from './assembly-functions.mjs';
 import { ON_COMMUNITIES } from './community-functions.mjs';
 import { ON_LAMPS } from './lamp-functions.mjs';
 import { ON_LIFE } from './life-functions.mjs';
@@ -30,6 +32,7 @@ export const FUNCTIONS = {
   ...ON_LIFE,
   ...ON_POPULATIONS,
   ...ON_COMMUNITIES,
+  ...ON_ASSEMBLY,
   past: {
     takes: 'xn',
     example: 'past(x, 5)',
