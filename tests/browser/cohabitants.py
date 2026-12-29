@@ -73,7 +73,7 @@ def follow(page):
     while True:
         hurry(page)
         said = page.locator('.said').inner_text()
-        if 'Da qui si gioca liberi' in said:
+        if 'Da qui la partita è libera' in said:
             break
         advised = page.locator('.card.advised')
         if advised.count():
@@ -91,7 +91,7 @@ def follow(page):
     page.click('#tab-people')
     expect(page.locator('.species li').first).to_contain_text('Fusa con Anhela')
     sound(page)
-    report('guida: undici decisioni con la tastiera, tutte le azioni, e poi si gioca liberi')
+    report('guida: undici decisioni con la tastiera, tutte le azioni, e poi la partita è libera')
 
 
 def whole_match(page, *people):

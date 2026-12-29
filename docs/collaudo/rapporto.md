@@ -1,6 +1,6 @@
 # Rapporto di collaudo
 
-Versione 1.4.0, 29 dicembre 2026, su Linux: Chromium con il comando `python3 tools/check.py --style --browser`, Firefox 162 e WebKit 2.52, il motore di Safari, con `python3 tests/browser/engines.py`.
+Versione 1.4.1, 29 dicembre 2026, su Linux: Chromium con il comando `python3 tools/check.py --style --browser`, Firefox 162 e WebKit 2.52, il motore di Safari, con `python3 tests/browser/engines.py`.
 
 | Prova | Esito |
 |---|---|
@@ -40,5 +40,5 @@ Le regole di «Insula Nova» sono state cercate con simulazioni ripetute. Gli ot
 - Gli articoli di Eigen e Schuster del 1977, di Maynard Smith del 1979 e di Boerlijst e Hogeweg del 1991, citati attraverso le esposizioni di altri autori.
 - *Winning Ways*, il libro di von Neumann curato da Burks, l’articolo di Moore del 1962 e *Autopoiesis and Cognition*, citati attraverso le esposizioni di altri autori.
 - Gli articoli di Barrangou, Bradde, Buss e Jackson, Coale, Foley, Gurney, Ling, McCann, Neff, Overpeck, Vitousek, Whittaker, e le opere di Clements, Gleason e Tansley, citati attraverso i tre manuali, i riassunti o le esposizioni di altri autori.
-- La versione inglese non è stata riletta da un madrelingua.
+- La versione inglese, riscritta insieme all’italiana nella 1.4.1, non è stata riletta da un madrelingua.
 - La versione pubblicata su GitHub Pages: si controlla che le pagine rispondano, mentre le prove nel browser si eseguono sulla copia locale.

@@ -266,7 +266,7 @@ def laboratories(driver, base):
     Select(drawing).select_by_visible_text('piano')
     press(driver, 'main', 'Partita guidata')
     deadline = time.monotonic() + 180
-    while 'Da qui si gioca liberi' not in driver.execute_script('return ' + text.format('.said')):
+    while 'Da qui la partita è libera' not in driver.execute_script('return ' + text.format('.said')):
         assert time.monotonic() < deadline, driver.execute_script('return ' + text.format('.said'))
         # The others who are still playing, or else what the guide advises, a territory, another choice.
         driver.execute_script("""
