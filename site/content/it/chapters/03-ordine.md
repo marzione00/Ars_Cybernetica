@@ -6,15 +6,15 @@ copertina: sentieri
 
 ## Uno studente di medicina e una scatola di schede {#schede}
 
-Verso la metà degli anni Sessanta la biologia aveva scoperto che i geni si comandano a vicenda. A Parigi François Jacob e Jacques Monod avevano mostrato che nel batterio dell’intestino un gene può produrre una sostanza che ne tiene spento un altro, e che uno zucchero può rimuoverla. Si poteva dunque immaginare una cellula come una moltitudine di interruttori, ciascuno acceso o spento secondo lo stato di alcuni altri. Un uomo possiede migliaia di questi interruttori, e nessuno aveva idea di come fossero collegati.
+Una scatola di schede perforate conteneva una rete di geni immaginari. A ciascuno Stuart Kauffman, che studiava medicina a San Francisco, aveva assegnato due altri geni, estratti a sorte, e una regola qualunque per rispondere al loro stato. Era la metà degli anni Sessanta, e da poco la biologia aveva scoperto che i geni si comandano a vicenda: a Parigi François Jacob e Jacques Monod avevano mostrato che nel batterio dell’intestino un gene può produrre una sostanza che ne tiene spento un altro, e che uno zucchero può rimuoverla. Una cellula si poteva dunque immaginare come una moltitudine di interruttori, ciascuno acceso o spento secondo lo stato di alcuni altri. Un uomo ne possiede migliaia, e nessuno aveva idea di come fossero collegati.
 
-Stuart Kauffman studiava medicina a San Francisco, e si pose una domanda che i suoi insegnanti giudicarono singolare. Chiese quanto dovessero essere precisi quei collegamenti perché la cellula si comportasse in modo ordinato. La risposta ordinaria era che dovessero esserlo moltissimo, e che la selezione li avesse perfezionati uno per uno. Egli provò a collegarli a caso. Assegnò a ogni gene due altri geni, estratti a sorte, e una regola qualunque per rispondere al loro stato. Poi fece perforare le schede e affidò la rete a un calcolatore.
+Quanto dovevano essere precisi quei collegamenti perché la cellula si comportasse in modo ordinato? I suoi insegnanti giudicarono singolare la domanda. La risposta ordinaria era che dovessero esserlo moltissimo, e che la selezione li avesse perfezionati uno per uno. Kauffman li aveva collegati a caso, e affidò la rete a un calcolatore.
 
 Si sarebbe potuto prevedere un disordine completo. La rete entrò invece quasi subito in un breve ciclo, e lo ripeté senza variazioni. Provò altre reti, costruite con altri sorteggi, e il risultato fu lo stesso. Nel 1969 lo pubblicò nel *Journal of Theoretical Biology*, in un articolo di trenta pagine sulla stabilità delle reti genetiche costruite a caso. Sosteneva che una parte dell’ordine degli esseri viventi potesse non essere stata prodotta dalla selezione, per la ragione che era già presente quando la selezione cominciò.
 
 ## Cento lampade {#sentieri}
 
-Lungo i sentieri di Themis Ilex aveva davanti agli occhi una rete di Kauffman. Ogni lampada era accesa o spenta. Ogni apprendista ne osservava due, scelte la prima sera, e possedeva una regola che stabiliva che cosa fare in ciascuno dei quattro casi possibili. A ogni rintocco della campana, cioè ogni mezz’ora, tutti guardavano e tutti agivano nello stesso istante. Le regole erano state inventate senza consultarsi, e non cambiavano mai.
+Lungo i sentieri di Themis Ilex aveva davanti agli occhi una rete di Kauffman. Ogni lampada era accesa o spenta. Ogni apprendista ne osservava due, scelte la prima sera, e possedeva una regola che stabiliva che cosa fare in ciascuno dei quattro casi possibili; a ogni rintocco della campana, cioè ogni mezz’ora, tutti guardavano e tutti agivano nello stesso istante. Le regole erano state inventate senza consultarsi, e non cambiavano mai.
 
 ```banco nome=sentieri titolo="Le lampade dei sentieri" vista=lamps
 // Cento lampade, ciascuna governata da un apprendista che ne osserva alcune altre.
@@ -33,9 +33,9 @@ show "rintocchi prima che la figura si ripeta" cycle(L);
 show "lampade alterate da una sola inversione" touched(L);
 ```
 
-Nel disegno ogni riga è un rintocco e ogni colonna una lampada. Dopo una decina di righe la maggior parte delle colonne diventa uniforme. In media tre lampade su quattro sono ferme per sempre, e le altre ripetono una figura che nella metà dei casi non supera i cinque rintocchi. Un altro campione corrisponde a un altro equipaggio, con altri capricci. Le lampade che si fermano sono diverse, la loro quantità è simile.
+Nel disegno ogni riga è un rintocco e ogni colonna una lampada. Dopo una decina di righe la maggior parte delle colonne diventa uniforme. In media tre lampade su quattro rimangono ferme, e le altre ripetono una figura che nella metà dei casi non supera i cinque rintocchi. Un altro campione corrisponde a un altro equipaggio, con altri capricci. Le lampade che si fermano sono diverse, la loro quantità è simile.
 
-Che la figura prima o poi si ripeta non è sorprendente. Le regole sono fisse, e lo stato di tutte le lampade a un rintocco determina lo stato al rintocco seguente. Gli stati possibili sono in numero finito. Quando ne ritorna uno già visto ritorna anche tutto ciò che lo aveva seguito.
+Che la figura prima o poi si ripeta non è sorprendente. Le regole sono fisse, lo stato di tutte le lampade a un rintocco determina lo stato al rintocco seguente, e gli stati possibili sono in numero finito. Quando ne ritorna uno già visto ritorna anche tutto ciò che lo aveva seguito.
 
 ```figura nome=stati
 Gli stati di tre lampade. Un’altra scelta delle regole darebbe altre frecce, e sempre almeno un anello.
@@ -53,15 +53,15 @@ con $N$ lampade. Per $N = 100$ si ottengono $2^{49} \approx 5{,}6 \cdot 10^{14}$
 
 ## L’origine del gelo {#gelo}
 
-Cyperus, lo scrivano dell’ufficio di sanità, che amava gli elenchi, propose di scrivere tutte le regole possibili. Chi osserva due lampade può vederle in quattro stati, e a ciascuno risponde in due modi. Le regole sono sedici.
+Cyperus, lo scrivano dell’ufficio di sanità, amava gli elenchi, e propose di scrivere tutte le regole possibili. Chi osserva due lampade può vederle in quattro stati, e a ciascuno risponde in due modi. Le regole sono sedici.
 
 ```figura nome=regole
 Le sedici regole per chi osserva due lampade. Le quattro caselle sono le risposte ai quattro stati.
 ```
 
-L’elenco conteneva la spiegazione. Due regole rispondono sempre nello stesso modo, e una lampada su otto è dunque ferma dalla prima sera. In dodici regole uno dei due stati di una lampada osservata decide da solo la risposta. Un apprendista che accende la propria quando almeno una delle due è accesa non ha bisogno di guardare la seconda, se la prima è accesa. Kauffman chiama canalizzanti le regole di questo tipo. Soltanto due su sedici, quella di accendere se le due lampade sono uguali e quella di accendere se sono diverse, obbligano a guardare sempre entrambe.
+L’elenco conteneva la spiegazione. Due regole rispondono sempre nello stesso modo, e una lampada su otto è dunque ferma dalla prima sera. In dodici regole uno dei due stati di una lampada osservata decide da solo la risposta: un apprendista che accende la propria quando almeno una delle due è accesa non ha bisogno di guardare la seconda, se la prima è accesa. Kauffman chiama canalizzanti le regole di questo tipo. Soltanto due su sedici, quella di accendere se le due lampade sono uguali e quella di accendere se sono diverse, obbligano a guardare sempre entrambe.
 
-Le lampade ferme fermano le altre. Un apprendista che ne osserva una immobile ha di fatto una sola lampada da seguire. Se la sua regola è canalizzante, e lo stato immobile è quello che decide, si ferma anch’egli, e chi osserva lui si trova nella medesima condizione.
+Le lampade ferme fermano le altre. Un apprendista che ne osserva una immobile ha di fatto una sola lampada da seguire; se la sua regola è canalizzante, e lo stato immobile è quello che decide, si ferma anch’egli, e chi osserva lui si trova nella medesima condizione.
 
 ```figura nome=gelo
 Una rete di cento lampade. A ogni passaggio si fermano quelle che osservano soltanto lampade ferme, oppure una che basta a decidere.
@@ -79,9 +79,9 @@ Con $K = 2$ si ottiene $f' = \frac{1}{8}(1-f)^2 + f(1-f) + f^2$, e partendo da z
 
 ## Una lampada accesa per errore {#errore}
 
-La sesta sera un apprendista si addormentò, e la sua lampada rimase accesa quando avrebbe dovuto essere spenta. Ilex volle sapere quante altre ne sarebbero state alterate. La domanda è simile a quella che la dottoressa Silene poneva per le malattie, e si tratta nello stesso modo. Si immaginano due isole identiche, che differiscono per una sola lampada, e si conta a ogni rintocco quante sono diverse.
+La sesta sera un apprendista si addormentò, e la sua lampada rimase accesa quando avrebbe dovuto essere spenta. Quante altre ne sarebbero state alterate? Ilex volle saperlo, e la domanda è simile a quella che la dottoressa Silene poneva per le malattie. Si tratta nello stesso modo. Si immaginano due isole identiche, che differiscono per una sola lampada, e si conta a ogni rintocco quante sono diverse.
 
-Nel 1986 Bernard Derrida e Yves Pomeau trovarono un calcolo semplice. Supposero che a ogni rintocco gli apprendisti si scambiassero di posto e di regole. Nessuna rete reale si comporta così, e in una rete molto grande l’ipotesi conduce al risultato giusto, perché due storie distinte incontrano quasi sempre lampade diverse.
+Nel 1986 Bernard Derrida e Yves Pomeau trovarono un calcolo semplice. Supposero che a ogni rintocco gli apprendisti si scambiassero di posto e di regole. Nessuna rete reale si comporta così; eppure in una rete molto grande l’ipotesi conduce al risultato giusto, perché due storie distinte incontrano quasi sempre lampade diverse.
 
 ```calcolo titolo="La differenza dopo un rintocco"
 Sia $d$ la quota di lampade diverse fra le due isole. Un apprendista che ne osserva $K$ le vede tutte uguali con probabilità $(1 - d)^K$, e in tal caso agisce nello stesso modo sulle due isole. Se almeno una è diversa consulta due righe differenti della propria regola, e le risposte sono diverse una volta su due. Al rintocco seguente
@@ -99,13 +99,13 @@ e la soluzione compresa fra zero e uno è $d = (3 - \sqrt{5})/2 \approx 0{,}382$
 La quota di lampade diverse dopo un rintocco, in funzione di quella precedente. Dove la curva incontra la diagonale la differenza non cambia più.
 ```
 
-Il coefficiente $K/2$ ha un significato che il lettore ritroverà nel capitolo 6. È il numero medio di lampade che una lampada alterata altera a sua volta, e la soglia è uno, come per un contagio. Con due lampade osservate l’isola si trova esattamente sulla soglia. L’errore di un apprendista si estingue ottantotto volte su cento, e nei casi rimanenti altera poche lampade. Con tre osservate si diffonde in più di metà dei casi, e quando si diffonde i sentieri delle due isole non hanno quasi più nulla in comune.
+Il coefficiente $K/2$ ha un significato che il lettore ritroverà nel capitolo 6. È il numero medio di lampade che una lampada alterata altera a sua volta, e la soglia è uno, come per un contagio. Con due lampade osservate l’isola si trova esattamente sulla soglia. L’errore di un apprendista si estingue ottantotto volte su cento, e nei casi rimanenti altera poche lampade; con tre osservate si diffonde in più di metà dei casi, e quando si diffonde i sentieri delle due isole non hanno quasi più nulla in comune.
 
 ```figura nome=diffusione
 Le lampade alterate dall’errore di un solo apprendista, in quattrocento reti di quattrocento lampade per ogni valore di K.
 ```
 
-Si può verificarlo nel banco precedente, spostando il primo cursore. Con zero o una lampada osservata i sentieri sono quasi morti, e nessuna figura vi compare. Con tre la quota ferma scende a poche lampade, e la figura non si ripete entro il tempo dell’osservazione. Con quattro il disegno somiglia alla neve. Fra la rigidità e il disordine vi è una fascia sottile, nella quale una rete conserva una struttura e possiede ancora qualcosa che cambia.
+Il primo cursore del banco precedente permette di verificarlo. Con zero o una lampada osservata i sentieri sono quasi morti, e nessuna figura vi compare. Con tre la quota ferma scende a poche lampade, e la figura non si ripete entro il tempo dell’osservazione. Con quattro il disegno somiglia alla neve. Fra la rigidità e il disordine vi è una fascia sottile, nella quale una rete conserva una struttura e possiede ancora qualcosa che cambia.
 
 ```laboratorio nome=lamps
 Il bosco acceso, con le lampade da toccare una per una. Per le reti piccole si vede la mappa di tutti gli stati, divisa nei suoi bacini.
@@ -113,7 +113,7 @@ Il bosco acceso, con le lampade da toccare una per una. Per le reti piccole si v
 
 ## La preferenza degli apprendisti {#preferenza}
 
-Il meccanico Alnus osservò che due lampade erano poche. Gli apprendisti della terrazza superiore ne guardavano quattro, e i loro sentieri erano ugualmente tranquilli. Esaminando le regole si accorse che erano meno varie. Quegli apprendisti avevano sonno, e in quasi tutti i casi la loro risposta era di lasciare la lampada spenta.
+Gli apprendisti della terrazza superiore guardavano quattro lampade, osservò il meccanico Alnus, e i loro sentieri erano ugualmente tranquilli. Esaminandone le regole si accorse che erano meno varie. Quegli apprendisti avevano sonno, e in quasi tutti i casi la loro risposta era di lasciare la lampada spenta.
 
 La frequenza con cui le regole danno la risposta più comune è una seconda via verso l’ordine. Se vale $p$, due risposte prese a caso da una regola sono diverse con probabilità $2p(1-p)$ invece che un mezzo. Il numero medio di lampade alterate da una sola diventa $2p(1-p)K$, e l’ordine si ha quando è minore di uno.
 
@@ -138,7 +138,7 @@ show "lampade ferme" still(L);
 show "lampade alterate alla fine" touched(L);
 ```
 
-Con quattro lampade osservate la soglia cade a $p = 0{,}85$. Le simulazioni la confermano. Le lampade ferme sono quindici su cento quando $p$ vale 0,75, e quasi novanta quando vale 0,85. Il passaggio è rapido, e chi osservasse soltanto i sentieri non saprebbe dire se gli apprendisti guardino poche lampade oppure molte con scarso interesse.
+Con quattro lampade osservate la soglia cade a $p = 0{,}85$, e le simulazioni la confermano: le lampade ferme sono quindici su cento quando $p$ vale 0,75, e quasi novanta quando vale 0,85. Il passaggio è rapido. Chi osservasse soltanto i sentieri non saprebbe dire se gli apprendisti guardino poche lampade oppure molte con scarso interesse.
 
 I geni reali sono comandati spesso da più di due altri, e si comportano come gli apprendisti assonnati. Una raccolta di regole ricavate dagli esperimenti su organismi diversi, pubblicata nel 2002, ne conteneva soltanto di canalizzanti. Kauffman e tre colleghi se ne servirono l’anno seguente per la rete dei geni del lievito, e nel 2004 dimostrarono che le reti governate da regole di quel tipo, annidate l’una nell’altra, rimangono dalla parte dell’ordine qualunque sia il numero dei comandi. La stabilità deriva in quel caso da una proprietà delle regole. Se tale proprietà sia a sua volta un dono della chimica o un risultato della selezione è una domanda che la rete non può risolvere.
 
@@ -146,7 +146,7 @@ I geni reali sono comandati spesso da più di due altri, e si comportano come gl
 
 Il cuoco Laurus, che ascoltava da qualche tempo, dichiarò di produrre ordine ogni giorno senza chiederlo a nessuno. Versò in una padella uno strato sottile d’olio con un poco di polvere di spezie e la mise su un fuoco basso. Per qualche tempo l’olio rimase fermo. Poi, quasi all’improvviso, la polvere si dispose in un disegno di celle regolari, tutte della stessa grandezza.
 
-Lo studio di questo fenomeno cominciò a Parigi nel 1900, con gli esperimenti di Henri Bénard. Nel 1916 Lord Rayleigh ne calcolò la soglia. Il liquido vicino al fondo è più caldo, e perciò più leggero, e tende a salire. L’attrito e la conduzione del calore glielo impediscono finché la differenza di temperatura fra il basso e l’alto è piccola. Oltre un valore preciso la spinta prevale, e il liquido che sale deve ridiscendere altrove. In uno strato sottile e scoperto, come quello di Bénard e di Laurus, un’altra forza ha la parte maggiore. La superficie più calda ha una tensione minore, e il liquido vi viene trascinato verso i punti freddi. Lo si comprese soltanto negli anni Cinquanta, e la forma della soglia è la stessa.
+Lo studio di questo fenomeno cominciò a Parigi nel 1900, con gli esperimenti di Henri Bénard, e nel 1916 Lord Rayleigh ne calcolò la soglia. Il liquido vicino al fondo è più caldo, e perciò più leggero, e tende a salire. L’attrito e la conduzione del calore glielo impediscono finché la differenza di temperatura fra il basso e l’alto è piccola; oltre un valore preciso la spinta prevale, e il liquido che sale deve ridiscendere altrove. In uno strato sottile e scoperto, come quello di Bénard e di Laurus, un’altra forza ha la parte maggiore. La superficie più calda ha una tensione minore, e il liquido vi viene trascinato verso i punti freddi. Lo si comprese soltanto negli anni Cinquanta, e la forma della soglia è la stessa.
 
 ```figura nome=celle
 Un liquido fra due piastre, sotto la soglia e oltre. Le celle vicine ruotano in versi opposti.
@@ -177,13 +177,13 @@ show "velocità finale" x;
 Gli stati possibili del liquido al crescere del riscaldamento. La linea tratteggiata è uno stato che il più piccolo disturbo abbandona.
 ```
 
-Un disturbo di due centesimi, positivo oppure negativo, porta a due stati finali opposti. Aggiungendo un’asimmetria il verso è deciso in anticipo, e per mutarlo occorre un disturbo maggiore. Il caso sceglie fra alternative che la fisica ha predisposto, e la scelta rimane incisa nel sistema anche quando la sua causa è scomparsa.
+Un disturbo di due centesimi, positivo oppure negativo, porta a due stati finali opposti. Aggiungendo un’asimmetria il verso è deciso in anticipo, e per mutarlo occorre un disturbo maggiore. Il caso sceglie fra alternative che la fisica ha predisposto. La scelta rimane incisa nel sistema anche quando la sua causa è scomparsa.
 
-La padella e i sentieri differiscono in un punto essenziale. Gli apprendisti seguono regole fisse e il loro ordine non richiede altro. Le celle durano finché il fuoco è acceso. Appena lo si spegne il calore si distribuisce e il disegno svanisce. Prigogine chiamò dissipative le strutture di questo genere, che esistono a spese di un flusso di energia. Un organismo appartiene alla stessa famiglia, e vi appartiene anche l’atmosfera di un pianeta riscaldato da una stella.
+La padella e i sentieri differiscono in un punto essenziale. Gli apprendisti seguono regole fisse e il loro ordine non richiede altro, mentre le celle durano finché il fuoco è acceso. Appena lo si spegne il calore si distribuisce e il disegno svanisce. Prigogine chiamò dissipative le strutture di questo genere, che esistono a spese di un flusso di energia. Un organismo appartiene alla stessa famiglia, e vi appartiene anche l’atmosfera di un pianeta riscaldato da una stella.
 
 ## I limiti della selezione {#selezione}
 
-Silene non era del tutto convinta. Concedeva che le lampade si fermassero da sole, e osservava che sull’isola molte cose erano state migliorate con pazienza, un tentativo dopo l’altro. Se la selezione è capace di conservare ogni miglioramento, potrebbe togliere di mezzo l’ordine spontaneo quando è inutile e sostituirlo con qualcosa di meglio.
+Silene non era del tutto convinta. Concedeva che le lampade si fermassero da sole, ma sull’isola molte cose erano state migliorate con pazienza, un tentativo dopo l’altro. Se la selezione è capace di conservare ogni miglioramento, osservava, potrebbe togliere di mezzo l’ordine spontaneo quando è inutile e sostituirlo con qualcosa di meglio.
 
 Kauffman esaminò la questione con un secondo modello, nel quale l’adattamento di un organismo è la media dei contributi di $N$ caratteri, e il contributo di ciascuno dipende da sé stesso e da altri $K$. Il capitolo 9 lo userà per due specie che si inseguono. Qui la specie è sola. Prova una modifica alla volta, la conserva se è vantaggiosa, e si arresta quando nessuna modifica singola la migliora.
 
@@ -202,23 +202,23 @@ let R = race(A, B, 0, 250);
 show "altezza raggiunta" fitness(R, 1);
 ```
 
-Una combinazione a caso vale in media un mezzo. Senza legami la specie raggiunge 0,67, e con due o quattro legami 0,71. Pochi legami creano dunque combinazioni migliori di quelle che caratteri indipendenti possono offrire, e la salita le trova. Aumentandoli ancora il paesaggio diventa accidentato. Le cime sono moltissime e quasi tutte basse, e la specie si ferma sulla prima. Con ventitré legami, il massimo per ventiquattro caratteri, si arresta a 0,62.
+Una combinazione a caso vale in media un mezzo. Senza legami la specie raggiunge 0,67, e con due o quattro legami 0,71: pochi legami creano dunque combinazioni migliori di quelle che caratteri indipendenti possono offrire, e la salita le trova. Aumentandoli ancora il paesaggio diventa accidentato. Le cime sono moltissime e quasi tutte basse, e la specie si ferma sulla prima. Con ventitré legami, il massimo per ventiquattro caratteri, si arresta a 0,62.
 
 ```figura nome=cime
 L’altezza media delle cime raggiunte da una specie, secondo i legami fra i suoi caratteri. Un mezzo è il valore di una combinazione a caso.
 ```
 
-Se ogni carattere dipende da tutti gli altri la situazione peggiora al crescere del loro numero. L’altezza delle cime raggiunte scende verso un mezzo, e una specie molto complicata finisce per trovarsi, dopo tutta la sua storia, poco sopra una combinazione estratta a sorte. Kauffman parla di una catastrofe della complessità. A essa si aggiunge un secondo limite. Ogni generazione introduce errori di copiatura, e oltre una certa quantità di informazione la selezione non riesce più a eliminarli con la rapidità con cui si producono. Manfred Eigen lo calcolò nel 1971, e il capitolo 10 mostrerà come alcuni messaggi brevi possano aggirarlo aiutandosi in cerchio. In entrambi i casi l’organismo possiede le proprietà tipiche dell’insieme da cui proviene, e la selezione non basta ad allontanarlo da esse.
+Se ogni carattere dipende da tutti gli altri la situazione peggiora al crescere del loro numero. L’altezza delle cime raggiunte scende verso un mezzo, e una specie molto complicata finisce per trovarsi, dopo tutta la sua storia, poco sopra una combinazione estratta a sorte. Kauffman parla di una catastrofe della complessità. A essa si aggiunge un secondo limite: ogni generazione introduce errori di copiatura, e oltre una certa quantità di informazione la selezione non riesce più a eliminarli con la rapidità con cui si producono. Manfred Eigen lo calcolò nel 1971, e il capitolo 10 mostrerà come alcuni messaggi brevi possano aggirarlo aiutandosi in cerchio. In entrambi i casi l’organismo possiede le proprietà tipiche dell’insieme da cui proviene, e la selezione non basta ad allontanarlo da esse.
 
-Da qui la sua conclusione, che è fra le sue tesi più discusse. Quando un carattere ordinato si trova in quasi tutti gli esseri viventi vi sono due spiegazioni. La selezione può averlo prodotto, oppure può non essere stata capace di evitarlo. Per distinguerle occorre sapere quale ordine si troverebbe comunque, e per saperlo si deve costruire un insieme di sistemi a caso e misurarlo.
+Da qui la conclusione di Kauffman, che è fra le sue tesi più discusse. Quando un carattere ordinato si trova in quasi tutti gli esseri viventi vi sono due spiegazioni: la selezione può averlo prodotto, oppure può non essere stata capace di evitarlo. Per distinguerle occorre sapere quale ordine si troverebbe comunque. E per saperlo si deve costruire un insieme di sistemi a caso, e misurarlo.
 
 ## Il valore di un ordine gratuito {#limiti}
 
-Kauffman aveva trovato nella propria rete un secondo dono. Una rete ha di solito più cicli diversi, e quale si raggiunge dipende dallo stato iniziale. Egli propose che ciascun ciclo corrispondesse a un tipo di cellula. Una cellula del fegato e una della pelle hanno gli stessi geni e ne tengono accesi alcuni diversi, come due cicli della stessa rete. Nelle sue simulazioni il numero dei cicli cresceva all’incirca come la radice quadrata del numero dei geni. Per l’uomo si stimavano allora centomila geni, la cui radice è 316, e si contavano circa duecentocinquanta tipi di cellula. Il lievito e i batteri sembravano disporsi sulla stessa linea.
+Nella propria rete Kauffman aveva trovato un secondo dono. Una rete ha di solito più cicli diversi, e quale si raggiunge dipende dallo stato iniziale. Egli propose che ciascun ciclo corrispondesse a un tipo di cellula: una cellula del fegato e una della pelle hanno gli stessi geni e ne tengono accesi alcuni diversi, come due cicli della stessa rete. Nelle sue simulazioni il numero dei cicli cresceva all’incirca come la radice quadrata del numero dei geni. Per l’uomo si stimavano allora centomila geni, la cui radice è 316, e si contavano circa duecentocinquanta tipi di cellula. Il lievito e i batteri sembravano disporsi sulla stessa linea.
 
-L’accordo si è rivelato in gran parte illusorio. I geni umani che producono proteine sono circa ventimila. Nel 2003 Björn Samuelsson e Carl Troein dimostrarono inoltre che nelle reti con due collegamenti il numero dei cicli cresce più rapidamente di qualunque potenza di $N$. Le simulazioni ne avevano trovati pochi perché partivano da pochi stati iniziali, e i cicli rari sfuggivano. La radice quadrata era una proprietà del campionamento.
+L’accordo si è rivelato in gran parte illusorio. I geni umani che producono proteine sono circa ventimila. Nel 2003 Björn Samuelsson e Carl Troein dimostrarono inoltre che nelle reti con due collegamenti il numero dei cicli cresce più rapidamente di qualunque potenza di $N$; le simulazioni ne avevano trovati pochi perché partivano da pochi stati iniziali, e i cicli rari sfuggivano. La radice quadrata era una proprietà del campionamento.
 
-La vicenda contiene un avvertimento che ritornerà per la Terra. Un modello semplice può riprodurre un numero osservato per ragioni che non hanno rapporto con il fenomeno. Il resto dell’edificio è rimasto in piedi. La soglia di Derrida è stata verificata, la regione immobile esiste, e la prevalenza delle regole canalizzanti è stata trovata nei dati. Ciò che si ottiene in cambio di nulla è un comportamento tipico, e il comportamento tipico va calcolato con la stessa cura con cui si calcolerebbe un effetto della selezione.
+La vicenda contiene un avvertimento che ritornerà per la Terra. Un modello semplice può riprodurre un numero osservato per ragioni che non hanno rapporto con il fenomeno. Il resto dell’edificio è rimasto in piedi: la soglia di Derrida è stata verificata, la regione immobile esiste, e la prevalenza delle regole canalizzanti è stata trovata nei dati. Ciò che si ottiene in cambio di nulla è un comportamento tipico, e va calcolato con la stessa cura con cui si calcolerebbe un effetto della selezione.
 
 ## Quattro forme di ordine {#paragone}
 
@@ -230,9 +230,9 @@ La vicenda contiene un avvertimento che ritornerà per la Terra. Un modello semp
 | Esito di un disturbo piccolo | Viene corretto | Si spegne, o provoca un nuovo scatto | Si spegne quasi sempre | Si spegne, dopo la scelta |
 | Causa di distruzione | Un ritardo eccessivo | Troppi collegamenti | Troppe lampade osservate | L’interruzione del flusso |
 
-La seconda riga separa i primi due casi dagli altri. Le lampade ritornano alla propria figura dopo quasi ogni errore, e si potrebbe dire che la mantengono. Non vi è però alcuna misura di quanto se ne siano allontanate, e nessuna azione rivolta a ridurre la distanza. Un osservatore che conoscesse soltanto il comportamento potrebbe attribuire ai sentieri un regolatore che non hanno. La stabilità è un indizio di regolazione, e non ne costituisce una prova.
+La seconda riga separa i primi due casi dagli altri. Le lampade ritornano alla propria figura dopo quasi ogni errore, e si potrebbe dire che la mantengono. Eppure nessuno misura quanto se ne siano allontanate, e nessuna azione è rivolta a ridurre la distanza. Un osservatore che conoscesse soltanto il comportamento potrebbe attribuire ai sentieri un regolatore che non hanno. La stabilità è un indizio di regolazione, e non ne costituisce una prova.
 
-Per la biosfera la conseguenza è precisa. Un pianeta con molti organismi, molte sostanze e molte relazioni ha un comportamento tipico, che può comprendere una notevole stabilità. Prima di concludere che la vita regoli la Terra occorre sapere che cosa farebbe un pianeta simile, con relazioni assegnate a caso. Il capitolo 14 costruirà molti di questi pianeti e conterà quanti restano abitabili. Occorre anche ricordare che le relazioni reali non sono state estratte a sorte, e che un insieme casuale è un termine di confronto e nulla più.
+Per la biosfera la conseguenza è precisa. Un pianeta con molti organismi, molte sostanze e molte relazioni ha un comportamento tipico, che può comprendere una notevole stabilità, e prima di concludere che la vita regoli la Terra occorre sapere che cosa farebbe un pianeta simile, con relazioni assegnate a caso. Il capitolo 14 costruirà molti di questi pianeti e conterà quanti restano abitabili. Occorre anche ricordare che le relazioni reali non sono state estratte a sorte. Un insieme casuale è un termine di confronto, e nulla più.
 
 ## Dall’isola alla Terra {#terra}
 
@@ -242,11 +242,11 @@ La padella di Laurus si trova anche in cielo. L’aria riscaldata all’equatore
 Il terzo anello dell’isola, le lampade, e ciò che vi corrisponde sulla Terra.
 ```
 
-Chi volesse attribuire a Gaia l’ordine della Terra dovrebbe prima sottrarre questa parte. Un pianeta privo di abitanti avrebbe ugualmente venti regolari, correnti, stagioni e nubi disposte in fasce. Avrebbe anche regioni immobili e regioni che cambiano, come i sentieri del bosco. Il contributo della vita comincia da ciò che resta quando l’ordine spontaneo è stato tolto dal conto. Quanto sia grande non si può indovinare, e occorre calcolare che cosa farebbe la Terra senza i suoi abitanti.
+Chi volesse attribuire a Gaia l’ordine della Terra dovrebbe prima sottrarre questa parte. Un pianeta privo di abitanti avrebbe ugualmente venti regolari, correnti, stagioni e nubi disposte in fasce; avrebbe anche regioni immobili e regioni che cambiano, come i sentieri del bosco. Il contributo della vita comincia da ciò che resta quando l’ordine spontaneo è stato tolto dal conto. Quanto sia grande non si può indovinare. Occorre calcolare che cosa farebbe la Terra senza i suoi abitanti.
 
 ## Le tasche degli apprendisti {#tasche}
 
-Ilex scrisse sul registro tre righe, una per la macchina, una per le vasche e una per le lampade. Accanto a ciascuna annotò la causa. Un progetto, una ricerca, il comportamento ordinario di una moltitudine. Lasciò in bianco la riga seguente, come quella del governatore.
+Ilex scrisse sul registro tre righe, una per la macchina, una per le vasche e una per le lampade, e accanto a ciascuna annotò la causa: un progetto, una ricerca, il comportamento ordinario di una moltitudine. La riga seguente la lasciò in bianco, come quella del governatore.
 
 La mattina dopo incontrò gli apprendisti che avevano finito il turno. Invece di andare a dormire scendevano verso la riva orientale, dalla parte del vulcano, e camminavano a fatica perché avevano le tasche piene di sassi bianchi. Domandò che cosa ne facessero. Uno di loro rispose che i sassi restavano dov’erano, e che erano le figure a camminare. Ilex li seguì.
 

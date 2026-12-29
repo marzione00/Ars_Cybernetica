@@ -6,9 +6,9 @@ copertina: selciato
 
 ## Un solitario senza giocatore {#rubrica}
 
-Nell’ottobre del 1970 i lettori di *Scientific American* trovarono nella rubrica di Martin Gardner un solitario nel quale il giocatore sceglie soltanto la posizione di partenza. Lo aveva inventato John Horton Conway, che insegnava matematica a Cambridge. Si dispongono alcune pedine su una scacchiera molto grande, poi si applica una regola, sempre la stessa, che stabilisce quali togliere e dove aggiungerne. Ogni disposizione è determinata per intero dalla precedente. A chi gioca rimane il compito di eseguire e di guardare.
+Il giocatore sceglie soltanto la posizione di partenza, poi guarda. Era questo il solitario che i lettori di *Scientific American* trovarono nell’ottobre del 1970 nella rubrica di Martin Gardner, e lo aveva inventato John Horton Conway, che insegnava matematica a Cambridge. Si dispongono alcune pedine su una scacchiera molto grande, poi si applica una regola, sempre la stessa, che stabilisce quali togliere e dove aggiungerne. Ogni disposizione è determinata per intero dalla precedente. A chi gioca rimane il compito di eseguire e di guardare.
 
-Conway lo chiamò *Life*, perché l’apparire e lo scomparire delle pedine gli ricordava una popolazione. La regola considera le otto caselle che ne circondano una, di lato e di spigolo. Una casella occupata resta tale se ha due o tre vicini occupati, e negli altri casi si svuota, per isolamento oppure per affollamento. Una casella vuota si riempie quando i vicini occupati sono esattamente tre. Tutte le caselle cambiano nello stesso istante, e ogni cambiamento si chiama generazione.
+Conway lo chiamò *Life*, perché l’apparire e lo scomparire delle pedine gli ricordava una popolazione. La regola considera le otto caselle che ne circondano una, di lato e di spigolo. Una casella occupata resta tale se ha due o tre vicini occupati, e negli altri casi si svuota, per isolamento oppure per affollamento; una casella vuota si riempie quando i vicini occupati sono esattamente tre. Tutte le caselle cambiano nello stesso istante, e ogni cambiamento si chiama generazione.
 
 ```figura nome=conto
 La regola di Conway su quattro caselle, prima e dopo una generazione.
@@ -16,7 +16,7 @@ La regola di Conway su quattro caselle, prima e dopo una generazione.
 
 Conway era arrivato a quei numeri dopo molti tentativi. Cercava un gioco del quale fosse difficile prevedere l’esito, e si era dato tre condizioni. Per nessuna figura doveva essere facile dimostrare che le pedine sarebbero cresciute senza limite. Alcune dovevano dare l’impressione di farlo. Altre, molto semplici, dovevano trasformarsi a lungo prima di fermarsi o di sparire.
 
-Le condizioni sono più severe di quanto sembri. Si riempia a caso un reticolo di cento righe e si cambi di un’unità uno dei tre numeri della regola. In cinque casi su sei tutto si ferma entro cinquanta generazioni. Nel sesto, quello in cui una casella si riempie accanto a due vicini, un disordine uniforme occupa per sempre il 35 per cento delle caselle. Con i numeri di Conway occorrono spesso più di mille generazioni.
+Le condizioni sono più severe di quanto sembri. Si riempia a caso un reticolo di cento righe e si cambi di un’unità uno dei tre numeri della regola. In cinque casi su sei tutto si ferma entro cinquanta generazioni; nel sesto, quello in cui una casella si riempie accanto a due vicini, un disordine uniforme occupa indefinitamente il 35 per cento delle caselle. Con i numeri di Conway occorrono spesso più di mille generazioni.
 
 ```banco nome=partita titolo="Un reticolo riempito a caso" vista=garden
 // Una partita su sessantaquattro righe; il reticolo si richiude su sé stesso.
@@ -39,9 +39,9 @@ Nelle prime decine di generazioni la maggior parte del reticolo si svuota. Resta
 
 ## Sassi bianchi {#selciato}
 
-Gli apprendisti che finivano il turno delle lampade non andavano a dormire. Scendevano alla riva orientale, dove una colata del Tifone si era contratta nel raffreddarsi, e le fratture l’avevano divisa in colonne regolari, quasi tutte a sei lati. Ciascuno ne sorvegliava una decina e aveva le tasche piene di sassi bianchi. Avevano rinunciato alla campana, e si regolavano sull’onda.
+Gli apprendisti che finivano il turno delle lampade non andavano a dormire. Scendevano alla riva orientale, dove una colata del Tifone si era contratta nel raffreddarsi, e le fratture l’avevano divisa in colonne regolari, quasi tutte a sei lati. Ciascuno ne sorvegliava una decina e aveva le tasche piene di sassi bianchi. Alla campana avevano rinunciato. Si regolavano sull’onda.
 
-A ogni ritorno dell’acqua ciascuno guardava le sei colonne intorno a una delle proprie, e contava quelle che portavano un sasso. Su una colonna vuota ne posava uno se erano due. Su una colonna occupata lo lasciava se erano tre oppure cinque, e altrimenti lo toglieva. Poi tutti agivano insieme, come sui sentieri, e aspettavano l’onda seguente.
+A ogni ritorno dell’acqua ciascuno guardava le sei colonne intorno a una delle proprie, e contava quelle che portavano un sasso. Su una colonna vuota ne posava uno se erano due; su una colonna occupata lo lasciava se erano tre oppure cinque, e altrimenti lo toglieva. Poi tutti agivano insieme, come sui sentieri, e aspettavano l’onda seguente.
 
 Conway aveva provato gli esagoni prima di scegliere i quadrati. Una regola soddisfacente per le celle a sei lati fu descritta nel 2005 da Carter Bays, ed è quella degli apprendisti. Bays chiedeva due cose, che una partita cominciata a caso finisse per calmarsi e che almeno una figura fosse capace di spostarsi.
 
@@ -49,7 +49,7 @@ Conway aveva provato gli esagoni prima di scegliere i quadrati. Una regola soddi
 Quattro figure sugli esagoni, con la regola di Bays. Ogni passo è una generazione, cioè un’onda.
 ```
 
-Ilex si sedette su una roccia. Dieci sassi erano disposti in una specie di rete, vicino all’acqua. Dopo cinque onde la stessa figura si trovava una colonna più in là, e dopo cinquanta aveva percorso dieci colonne verso il vulcano. Domandò a uno degli apprendisti chi la stesse trasportando. Il ragazzo rispose che i suoi sassi non avevano mai lasciato le sue colonne, e che di figure non sapeva nulla.
+Ilex si sedette su una roccia. Dieci sassi erano disposti in una specie di rete, vicino all’acqua. Dopo cinque onde la stessa figura si trovava una colonna più in là, e dopo cinquanta aveva percorso dieci colonne verso il vulcano. Chi la stava trasportando? Lo domandò a uno degli apprendisti. Il ragazzo rispose che i suoi sassi non avevano mai lasciato le sue colonne, e che di figure non sapeva nulla.
 
 ```banco nome=selciato titolo="Il selciato" vista=garden
 // Le colonne di basalto, riempite di sassi a caso, con la regola degli apprendisti.
@@ -68,7 +68,7 @@ show "colonne occupate alla fine" alive(V, g);
 show "onda da cui la figura si ripete" quiet(V);
 ```
 
-Il selciato si calma molto prima del reticolo di Conway, di solito entro un centinaio di onde. Tre quarti delle figure che rimangono sono coppie, cioè due sassi vicini che a ogni onda si dispongono di traverso. Lo scrivano Cyperus, al quale piacevano gli elenchi, osservò che mancavano le figure immobili. Si propose di cercarne una provandole tutte, prima quelle di tre sassi, poi quelle di quattro e di cinque.
+Il selciato si calma molto prima del reticolo di Conway, di solito entro un centinaio di onde. Tre quarti delle figure che rimangono sono coppie, cioè due sassi vicini che a ogni onda si dispongono di traverso. Lo scrivano Cyperus, al quale piacevano gli elenchi, osservò che mancavano le figure immobili, e si propose di cercarne una provandole tutte, prima quelle di tre sassi, poi quelle di quattro e di cinque.
 
 Il meccanico Alnus gli risparmiò il lavoro. Si tratti di tre sassi o di un milione, disse, la prova è la stessa.
 
@@ -84,23 +84,23 @@ Per restare gli occorrono tre vicini occupati, oppure cinque. Li ha dunque tutti
 Sopra i due sassi si trova una colonna vuota che li tocca entrambi. Dei suoi altri vicini due stanno sulla sua stessa riga e due su quella superiore, e queste righe non contengono sassi. I vicini occupati sono esattamente due, e all’onda seguente la colonna riceve un sasso. La figura è cambiata, contro l’ipotesi.
 ```
 
-Sui quadrati l’argomento fallisce, e un blocco di quattro caselle basta a smentirlo. Sul selciato una figura può durare soltanto cambiando. È il primo fatto notevole di questi giochi. Con una regola di due righe si possono dimostrare proprietà che valgono per infinite figure, e nessuna di esse era scritta nella regola.
+Sui quadrati l’argomento fallisce, e un blocco di quattro caselle basta a smentirlo. Sul selciato una figura può durare soltanto cambiando. È il primo fatto notevole di questi giochi: con una regola di due righe si possono dimostrare proprietà che valgono per infinite figure, e nessuna di esse era scritta nella regola.
 
 ## Una forma che cammina {#aliante}
 
-La figura di dieci sassi ha un parente più piccolo sui quadrati, che occupa cinque caselle e si chiama aliante. Dopo quattro generazioni si ritrova identico, una casella più in basso e una più a destra. Lo si incontra di continuo, perché nasce facilmente dai resti di altre figure.
+Sui quadrati la figura di dieci sassi ha un parente più piccolo, che occupa cinque caselle e si chiama aliante. Dopo quattro generazioni si ritrova identico, una casella più in basso e una più a destra. Lo si incontra di continuo, perché nasce facilmente dai resti di altre figure.
 
 ```figura nome=fauna
 Quattro figure del gioco di Conway. La prima è ferma, la seconda e la terza si ripetono, la quarta si ripete altrove.
 ```
 
-Posidonia, la pilota del porto, non trovò nulla di strano in tutto questo. Conduceva ogni giorno navi su un’acqua che saliva e scendeva quasi nello stesso luogo, mentre l’onda passava. Un’onda, disse, è un modo di muoversi che l’acqua riceve e consegna. L’aliante è un modo di disporsi che le caselle ricevono e consegnano. Dopo ventiquattro generazioni nessuna delle caselle di partenza ne fa più parte, e chi lo ha seguito con gli occhi non esita a chiamarlo lo stesso.
+Posidonia, la pilota del porto, non trovò nulla di strano in tutto questo. Conduceva ogni giorno navi su un’acqua che saliva e scendeva quasi nello stesso luogo, mentre l’onda passava. Un’onda, disse, è un modo di muoversi che l’acqua riceve e consegna. Allo stesso modo l’aliante è un modo di disporsi che le caselle ricevono e consegnano: dopo ventiquattro generazioni nessuna di quelle di partenza ne fa più parte, e chi lo ha seguito con gli occhi non esita a chiamarlo lo stesso.
 
 ```calcolo titolo="La velocità massima di una figura"
 Lo stato di una casella dipende da quelle che la toccano. Una novità non può dunque avanzare di più di una casella per generazione, e questa velocità, che i giocatori indicano con $c$, è un limite per qualunque figura. L’aliante avanza di una casella in diagonale ogni quattro generazioni, e la sua velocità è $c/4$. La figura di dieci sassi avanza di una colonna ogni cinque onde, e si ha $c/5$.
 ```
 
-Anche un organismo è fatto in questo modo. Quasi tutte le molecole di un uomo vengono sostituite nel corso della sua vita, mentre la disposizione prosegue. Humberto Maturana e Francisco Varela proposero negli anni Settanta di farne la definizione del vivente. Un organismo è una rete di processi che producono i componenti dai quali la rete stessa è formata, e che la separano dall’ambiente. Nel 2004 Randall Beer scelse l’aliante per mettere alla prova la definizione su un caso nel quale nulla resta nascosto. Ogni casella dell’aliante si riempie perché le altre sono disposte in quel modo, e l’effetto complessivo è un aliante.
+Anche un organismo è fatto in questo modo. Quasi tutte le molecole di un uomo vengono sostituite nel corso della sua vita, mentre la disposizione prosegue. Humberto Maturana e Francisco Varela proposero negli anni Settanta di farne la definizione del vivente: un organismo è una rete di processi che producono i componenti dai quali la rete stessa è formata, e che la separano dall’ambiente. Nel 2004 Randall Beer scelse l’aliante per mettere alla prova la definizione su un caso nel quale nulla resta nascosto. Ogni casella dell’aliante si riempie perché le altre sono disposte in quel modo, e l’effetto complessivo è un aliante.
 
 La somiglianza ha un confine, che si può misurare. Si prenda un aliante e si inverta una sola casella, fra le cinque che occupa e le diciassette che lo toccano. Si seguano poi le centoventi generazioni successive.
 
@@ -108,11 +108,11 @@ La somiglianza ha un confine, che si può misurare. Si prenda un aliante e si in
 Un aliante disturbato in ciascuna delle ventidue caselle che occupa o che lo toccano, una alla volta.
 ```
 
-In nove casi su ventidue non resta nulla. Negli altri tredici restano figure diverse. In tre di essi il disordine si allarga, e ne escono alianti nuovi diretti altrove. In nessuno il primo riprende il cammino. L’omeostato del capitolo 2 si comporta in modo opposto. Gli si taglia un filo, e un relè cerca un altro collegamento finché gli aghi rientrano nei limiti. L’omeostato possiede una misura del proprio stato e qualcosa che agisce quando la misura è sbagliata. L’aliante conserva la propria forma finché nessuno la tocca. Durare e regolarsi sono due capacità distinte, e un organismo le possiede entrambe.
+In nove casi su ventidue non resta nulla. Negli altri tredici restano figure diverse, e in tre di essi il disordine si allarga, e ne escono alianti nuovi diretti altrove. In nessuno il primo riprende il cammino. L’omeostato del capitolo 2 si comporta in modo opposto: gli si taglia un filo, e un relè cerca un altro collegamento finché gli aghi rientrano nei limiti. L’omeostato possiede una misura del proprio stato e qualcosa che agisce quando la misura è sbagliata. L’aliante conserva la propria forma finché nessuno la tocca. Durare e regolarsi sono due capacità distinte, e un organismo le possiede entrambe.
 
 ## Un numero che ritorna {#ceneri}
 
-Cyperus contava i sassi. Aveva ordinato agli apprendisti di cominciare ogni volta in modo diverso, con pochi sassi, con molti, con quasi tutte le colonne occupate. Alla fine di ogni prova ne trovava pressappoco lo stesso numero, meno di due ogni cento colonne. I giocatori di Conway chiamano ceneri ciò che resta quando una partita si è calmata, e anche per i quadrati la quantità delle ceneri è quasi costante.
+Cyperus contava i sassi. Aveva ordinato agli apprendisti di cominciare ogni volta in modo diverso, con pochi sassi, con molti, con quasi tutte le colonne occupate, e alla fine di ogni prova ne trovava pressappoco lo stesso numero, meno di due ogni cento colonne. I giocatori di Conway chiamano ceneri ciò che resta quando una partita si è calmata. Anche per i quadrati la quantità delle ceneri è quasi costante.
 
 ```figura nome=ceneri
 La parte dei posti occupati quando il reticolo si è calmato, secondo quella iniziale. Medie di dodici reticoli di 128 righe per i quadrati, di venti reticoli di 100 righe per gli esagoni.
@@ -134,7 +134,7 @@ Per $p = 0{,}4$ si ottiene 0,362, e il banco dà lo stesso valore dopo una gener
 La quota occupata alla generazione seguente, secondo quella attuale, se i vicini fossero indipendenti. Dove la curva incontra la diagonale la quota non cambia.
 ```
 
-Il calcolo è esatto per la prima generazione e poi sbaglia di dodici volte. Prevede il 37 per cento, e se ne osserva il 3. Sui sentieri la medesima ipotesi conduceva al risultato giusto, perché le lampade osservate da due apprendisti non avevano quasi mai rapporti fra loro. Qui i vicini di una casella sono vicini l’uno dell’altro, e dopo una mossa il loro stato non è più indipendente. Se a ogni generazione le caselle venissero rimescolate, il reticolo si manterrebbe davvero al 37 per cento. La differenza fra i due numeri è opera della disposizione.
+Il calcolo è esatto per la prima generazione e poi sbaglia di dodici volte. Prevede il 37 per cento, e se ne osserva il 3. Sui sentieri la medesima ipotesi conduceva al risultato giusto, perché le lampade osservate da due apprendisti non avevano quasi mai rapporti fra loro; qui i vicini di una casella sono vicini l’uno dell’altro, e dopo una mossa il loro stato non è più indipendente. Se a ogni generazione le caselle venissero rimescolate, il reticolo si manterrebbe davvero al 37 per cento. La differenza fra i due numeri è opera della disposizione.
 
 Ilex volle vedere che cosa facesse un disturbo. Quando il selciato si fu calmato fece invertire due colonne ogni cento, scelte a caso, posando un sasso dove mancava e togliendolo dove c’era.
 
@@ -161,7 +161,7 @@ Un reticolo di ottanta righe, disturbato dopo millecinquecento generazioni.
 
 Sui quadrati la quota ritorna al valore di partenza, e in media tre quarti delle caselle occupate prima del colpo non lo sono più alla fine. Sul selciato, dove le figure sono piccole e lontane, il numero ritorna ugualmente e quasi due terzi dei sassi restano al loro posto. Un osservatore al quale giungesse soltanto il conto di Cyperus vedrebbe un disturbo e una correzione. Riferirebbe che l’isola possiede un regolatore dei sassi, e ne cercherebbe la sede.
 
-La sede non esiste. Nessuna casella conosce la quota, e nessuna agisce per correggerla. Il numero è una proprietà tipica della regola, come la quantità delle lampade ferme lo era delle reti con due collegamenti. Ritorna perché ogni zona sconvolta si consuma producendo le stesse ceneri di tutte le altre. Un segno permette di riconoscere la differenza. Se si cambia la regola cambia anche il numero, e nulla si oppone al cambiamento. La macchina del capitolo 1 mantiene invece la velocità quando il vento secco le fa trovare condizioni nuove.
+La sede non esiste. Nessuna casella conosce la quota, e nessuna agisce per correggerla. Il numero è una proprietà tipica della regola, come la quantità delle lampade ferme lo era delle reti con due collegamenti, e ritorna perché ogni zona sconvolta si consuma producendo le stesse ceneri di tutte le altre. Un segno permette di riconoscere la differenza. Se si cambia la regola cambia anche il numero, e nulla si oppone al cambiamento, mentre la macchina del capitolo 1 mantiene la velocità quando il vento secco le fa trovare condizioni nuove.
 
 ```avanzato titolo="Figure senza passato"
 Molte partite diverse finiscono nelle stesse ceneri, e il passato non si può ricostruire. Nel 1962 Edward Moore ne trasse una conseguenza inattesa. Esistono figure che nessun’altra può precedere, e che si trovano sul reticolo soltanto se qualcuno ve le ha poste. Furono chiamate giardini dell’Eden.
@@ -175,13 +175,13 @@ alcuni di questi stati non provengono da alcun altro. La disuguaglianza vale qua
 
 ## Cinquanta dollari {#cannone}
 
-Conway credeva che nessuna figura potesse crescere senza limite, e non riusciva a dimostrarlo. Nella rubrica di Gardner offrì cinquanta dollari a chi avesse provato o smentito la congettura entro la fine del 1970. Un gruppo del Massachusetts Institute of Technology, guidato da William Gosper, rispose in novembre con una figura di 36 caselle.
+Cinquanta dollari, offerti nella rubrica di Gardner, attendevano chi avesse provato o smentito entro la fine del 1970 una congettura di Conway: egli credeva che nessuna figura potesse crescere senza limite, e non riusciva a dimostrarlo. Un gruppo del Massachusetts Institute of Technology, guidato da William Gosper, rispose in novembre con una figura di 36 caselle.
 
 ```figura nome=cannone
 Il cannone di Gosper. Ogni trenta generazioni ritorna uguale e ha prodotto un aliante.
 ```
 
-La figura oscilla con un periodo di trenta generazioni, e a ogni oscillazione ne esce un aliante. Le caselle occupate sono 41 dopo un giro, 46 dopo due, e $36 + 5g$ dopo $g$ giri. Su un reticolo senza confini crescono per sempre. Conway pagò il premio. Aveva ottenuto molto più di una risposta. Una successione di alianti a distanza regolare è un segnale, e un segnale può trasportare un messaggio.
+La figura oscilla con un periodo di trenta generazioni, e a ogni oscillazione ne esce un aliante. Le caselle occupate sono 41 dopo un giro, 46 dopo due, e $36 + 5g$ dopo $g$ giri; su un reticolo senza confini crescono senza fine. Conway pagò il premio. Aveva ottenuto molto più di una risposta. Una successione di alianti a distanza regolare è un segnale, e un segnale può trasportare un messaggio.
 
 ```figura nome=porta
 L’incontro di due alianti, letto come un calcolo. Presenza e assenza dell’aliante valgono uno e zero.
@@ -193,13 +193,13 @@ Con i cannoni come sorgenti e gli incontri come porte si possono comporre memori
 L’isola in rilievo, con il selciato e con i quadrati di Conway. Si posano gli alianti e il cannone, si torna indietro nel tempo, si seguono sessanta sfide fino a una memoria e alle porte logiche, si esplorano tutte le regole.
 ```
 
-La conseguenza è severa. Turing aveva dimostrato nel 1936 che nessuna procedura può stabilire, per ogni programma, se prima o poi si arresterà. Si traduca il programma in modo che la figura si dissolva quando il calcolo termina. Una procedura capace di dire se una figura qualsiasi scomparirà saprebbe allora dire se un programma qualsiasi si arresta, e tale procedura non esiste. La regola si scrive in due righe, non contiene nulla di casuale, e il futuro di alcune figure si può conoscere soltanto eseguendole. Alnus aveva dimostrato in poche parole una proprietà di tutte le figure ferme. Per la domanda «che ne sarà di questa?» un metodo generale manca, e la stessa difficoltà si presenterà a chi vuole riconoscere un virus dal suo testo.
+La conseguenza è severa. Turing aveva dimostrato nel 1936 che nessuna procedura può stabilire, per ogni programma, se prima o poi si arresterà. Si traduca il programma in modo che la figura si dissolva quando il calcolo termina: una procedura capace di dire se una figura qualsiasi scomparirà saprebbe allora dire se un programma qualsiasi si arresta, e tale procedura non esiste. La regola si scrive in due righe, non contiene nulla di casuale, e il futuro di alcune figure si può conoscere soltanto eseguendole. Alnus aveva dimostrato in poche parole una proprietà di tutte le figure ferme. Per la domanda «che ne sarà di questa?» un metodo generale manca, e la stessa difficoltà si presenterà a chi vuole riconoscere un virus dal suo testo.
 
 ## La descrizione letta due volte {#copia}
 
-Conway era partito da un problema più antico. Nel settembre del 1948, a Pasadena, John von Neumann aveva tenuto una conferenza sulla teoria degli automi, e si era chiesto se una macchina potesse costruirne una uguale a sé stessa. L’esperienza delle officine suggeriva di no. Un tornio è più complicato dei pezzi che produce, e sembrava che la complicazione dovesse diminuire a ogni passaggio, dal costruttore alla cosa costruita. Gli organismi fanno il contrario da miliardi di anni.
+Un tornio è più complicato dei pezzi che produce. L’esperienza delle officine suggeriva che la complicazione dovesse diminuire a ogni passaggio, dal costruttore alla cosa costruita; ma gli organismi fanno il contrario da miliardi di anni. Nel settembre del 1948, a Pasadena, John von Neumann tenne una conferenza sulla teoria degli automi, e si chiese se una macchina potesse costruirne una uguale a sé stessa. Conway era partito da questo problema, più antico del suo gioco.
 
-Von Neumann immaginò una macchina capace di leggere una descrizione e di fabbricare ciò che vi trova scritto. Le si può consegnare la descrizione di sé stessa. Ne esce una copia che possiede ogni parte tranne la descrizione, e che dunque non può proseguire. Includere la descrizione nella descrizione aprirebbe una serie senza fine. La soluzione consiste nell’usare lo stesso nastro in due modi, una prima volta come un ordine da eseguire e una seconda come un oggetto da ricopiare senza capirlo.
+Von Neumann immaginò una macchina capace di leggere una descrizione e di fabbricare ciò che vi trova scritto. Le si può consegnare la descrizione di sé stessa. Ne esce una copia che possiede ogni parte tranne la descrizione, e che dunque non può proseguire; includere la descrizione nella descrizione aprirebbe una serie senza fine. La soluzione consiste nell’usare lo stesso nastro in due modi, una prima volta come un ordine da eseguire e una seconda come un oggetto da ricopiare senza capirlo.
 
 ```figura nome=descrizione
 La macchina di von Neumann. La stessa descrizione viene prima interpretata e poi ricopiata.
@@ -207,11 +207,11 @@ La macchina di von Neumann. La stessa descrizione viene prima interpretata e poi
 
 Cinque anni più tardi si conobbe la struttura del DNA, e a poco a poco si comprese che la cellula adopera il proprio nastro in quel modo. Una parte dei suoi apparati lo legge, e ne ricava proteine. Un’altra lo raddoppia senza riguardo per il significato. Un errore nella copia viene trasmesso ai discendenti, e un errore nell’esecuzione no. Von Neumann era arrivato alla medesima divisione dei compiti per una ragione di logica, senza sapere nulla della chimica.
 
-Per rendere il ragionamento esatto occorreva un ambiente dalle leggi semplici. Stanislaw Ulam gli suggerì un reticolo di caselle, ciascuna con pochi stati e attenta alle sole vicine. Quella di von Neumann aveva 29 stati e quattro vicini, e la macchina ne occupava molte migliaia. Rimase incompiuta alla sua morte, nel 1957. Arthur Burks la completò e la pubblicò nel 1966. Conway cercava qualcosa di altrettanto ricco con due stati soltanto, e lo trovò. Nel 2010 Andrew Wade costruì nel gioco della vita una figura di 846.278 caselle, detta *Gemini*, che legge la propria descrizione, si ricostruisce più lontano e demolisce l’originale. Ogni copia richiede 33.699.586 generazioni.
+Per rendere il ragionamento esatto occorreva un ambiente dalle leggi semplici. Stanislaw Ulam gli suggerì un reticolo di caselle, ciascuna con pochi stati e attenta alle sole vicine. Quella di von Neumann aveva 29 stati e quattro vicini, la macchina ne occupava molte migliaia, e rimase incompiuta alla sua morte, nel 1957; Arthur Burks la completò e la pubblicò nel 1966. Conway cercava qualcosa di altrettanto ricco con due stati soltanto, e lo trovò. Nel 2010 Andrew Wade costruì nel gioco della vita una figura di 846.278 caselle, detta *Gemini*, che legge la propria descrizione, si ricostruisce più lontano e demolisce l’originale. Ogni copia richiede 33.699.586 generazioni.
 
-Sullo stesso reticolo esistono copie che non richiedono alcun nastro. Si stabilisca che una casella vuota si riempia anche accanto a sei vicini, lasciando invariato il resto della regola. Una figura di dodici caselle ne produce allora un’altra uguale in dodici generazioni. Fa ciò che fa una fiamma quando passa da un ramo al vicino. Non possiede una descrizione, e una variazione della figura la distrugge invece di essere trasmessa. Soltanto la copia che passa per un nastro può accumulare differenze, e quindi evolversi.
+Sullo stesso reticolo esistono copie che non richiedono alcun nastro. Si stabilisca che una casella vuota si riempia anche accanto a sei vicini, lasciando invariato il resto della regola: una figura di dodici caselle ne produce allora un’altra uguale in dodici generazioni. Fa ciò che fa una fiamma quando passa da un ramo al vicino. Non possiede una descrizione, e una variazione della figura la distrugge invece di essere trasmessa. Soltanto la copia che passa per un nastro può accumulare differenze, e quindi evolversi.
 
-Il nastro e la macchina che lo legge sono anche le due parti di un calcolatore. Un programma è conservato nella memoria come un dato, e diventa un ordine quando la macchina lo esegue. Lo si può dunque eseguire e ricopiare, e un programma può contenere l’ordine di ricopiare sé stesso. Alla costruzione di von Neumann non mancava altro per uscire dalla teoria. Un organismo impiega la propria macchina per moltiplicarsi. Un programma può servirsi della macchina altrui.
+Il nastro e la macchina che lo legge sono anche le due parti di un calcolatore. Un programma è conservato nella memoria come un dato, e diventa un ordine quando la macchina lo esegue; lo si può dunque eseguire e ricopiare, e un programma può contenere l’ordine di ricopiare sé stesso. Alla costruzione di von Neumann non mancava altro per uscire dalla teoria. Un organismo impiega la propria macchina per moltiplicarsi. Un programma può servirsi della macchina altrui.
 
 ## La permanenza della forma {#paragone}
 
@@ -233,7 +233,7 @@ Un ciclone attraversa un oceano, e l’aria che contiene all’arrivo ha poco in
 Il quarto anello dell’isola, il selciato, e ciò che vi corrisponde sulla Terra.
 ```
 
-L’aria possiede inoltre un numero che ritorna. Una molecola di ossigeno vi resta in media qualche migliaio di anni, poi qualcuno la respira e una foglia ne libera un’altra. Le specie che la producono e quelle che la consumano sono cambiate molte volte, mentre la quota è rimasta vicina a un quinto per tempi assai lunghi. Chi vede in questa costanza l’opera di un regolatore potrebbe avere ragione. Potrebbe anche trovarsi nella condizione dell’osservatore dei sassi, e chiamare regolazione il comportamento ordinario di una regola che nessuno ha cambiato.
+L’aria possiede inoltre un numero che ritorna. Una molecola di ossigeno vi resta in media qualche migliaio di anni, poi qualcuno la respira e una foglia ne libera un’altra; le specie che la producono e quelle che la consumano sono cambiate molte volte, mentre la quota è rimasta vicina a un quinto per tempi assai lunghi. Chi vede in questa costanza l’opera di un regolatore potrebbe avere ragione. Potrebbe anche trovarsi nella condizione dell’osservatore dei sassi, e chiamare regolazione il comportamento ordinario di una regola che nessuno ha cambiato.
 
 Per il pianeta la prova della tabella è stata compiuta. Il Sole si è fatto più luminoso di circa un terzo, i vulcani hanno mutato ritmo, i continenti si sono spostati. La regola del gioco è cambiata, e resta da stabilire quali numeri abbiano ceduto e quali abbiano resistito. I capitoli della quarta parte lo faranno per la temperatura e per i gas, uno alla volta.
 
@@ -241,9 +241,9 @@ Per il pianeta la prova della tabella è stata compiuta. Il Sole si è fatto pi�
 
 Ilex aggiunse al registro una quarta riga. Dopo la macchina, le vasche e le lampade vi scrisse i sassi, e come causa annotò una regola uguale per tutti. Gli parve che con queste quattro si potesse spiegare tutto ciò che sull’isola si manteneva da sé.
 
-La notte seguente la pompa della terza serra, Bryum, versò acqua per due ore. Lo fece anche la notte successiva, alla stessa ora. Non era un guasto, perché la pompa funzionava benissimo. Qualcuno, o qualcosa, le aveva dato un orario diverso. Alnus fece osservare che le schede dell’isola erano ordini per le macchine, e insieme pezzi di cartone che un perforatore poteva ricopiare.
+La notte seguente la pompa della terza serra, Bryum, versò acqua per due ore. Lo fece anche la notte successiva, alla stessa ora. Un guasto era da escludere, perché la pompa funzionava benissimo: qualcuno, o qualcosa, le aveva dato un orario diverso. Alnus fece osservare che le schede dell’isola erano ordini per le macchine, e insieme pezzi di cartone che un perforatore poteva ricopiare.
 
-Ilex rilesse le quattro righe e non trovò una spiegazione. Un nuovo ordine era comparso, serviva a chi lo aveva portato, e l’isola avrebbe dovuto riconoscerlo prima di poterlo correggere. L’ufficio di sanità possedeva un elenco delle schede vietate, e quella scheda non vi figurava.
+Ilex rilesse le quattro righe e non trovò una spiegazione. Un nuovo ordine era comparso, serviva a chi lo aveva portato, e l’isola avrebbe dovuto riconoscerlo prima di poterlo correggere. L’ufficio di sanità possedeva un elenco delle schede vietate. Quella scheda non vi figurava.
 
 ## Esercizi {#esercizi}
 

@@ -1,26 +1,26 @@
 ---
 sottotitolo: Chronicles of Themis · The sealed greenhouses
-apertura: According to the registers of the island the greenhouses had been sealed eleven times before then, and eleven times they had governed themselves. The steward Ilex was reassured by this, until he asked where the registers of the other times might be.
+apertura: Eleven times, before then, the greenhouses had been sealed, and eleven times they had governed themselves. So the registers of the island said. The steward Ilex was reassured by this, until he asked where the registers of the other times might be.
 copertina: serre
 ---
 
 ## A planet seen from afar {#marte}
 
-In 1965 an English chemist by the name of James Lovelock worked for some weeks of the year in the Californian laboratory from which NASA directed its probes. He was known for having invented a detector able to find minute quantities of foreign substances in the air. He had been asked for an opinion on the instruments that were to look for life on Mars. The biologists of the group were designing devices that would gather a little soil and observe whether anything grew in it. Lovelock objected that such an instrument would have found only a life like ours, and only at the point where the probe had come down.
+For a few weeks a year an English chemist worked in the Californian laboratory from which NASA directed its probes. His name was James Lovelock, and he was known for having invented a detector able to find minute quantities of foreign substances in the air. In 1965 he was asked for an opinion on the instruments that were to look for life on Mars. The biologists of the group were designing apparatus that would gather a little soil and observe whether anything grew in it. Lovelock objected that such an instrument would find only a life like our own, and only at the point where the probe had come down.
 
-He was asked what he proposed. He replied that he would look for an order which chemistry by itself is unable to maintain. A planet without life, left to itself for billions of years, arrives at a state in which the substances of the air have finished reacting. Organisms take from the air what they need and pour their waste into it, and a planet that harbours them must have an air in which something does not add up. To notice this a telescope is enough.
+They asked him then what he proposed. He answered that he would look for an order that chemistry by itself cannot maintain. A planet without life, left to itself for billions of years, arrives at a state in which the substances of the air have finished reacting. Organisms take from the air what they need and pour their own waste into it. Where they dwell, something in the air does not add up, and to notice it a telescope is enough.
 
-In September of the same year the measurements made by a French observatory in the Pyrenees reached the laboratory. The air of Mars was made almost entirely of carbon dioxide. It contained nothing that still had to react. Lovelock concluded that the planet was dead, which did not gladden those who had to justify the expedition. He then thought of the air of the Earth, and noticed that the question had been turned upside down. Its state was so improbable that something had to be maintaining it.
+In September of the same year there arrived at the laboratory the measurements made by a French observatory in the Pyrenees. The air of Mars was formed almost wholly of carbon dioxide. It contained nothing that had still to react. Lovelock concluded that the planet was dead, which did not gladden those who had to justify the expedition. Then he thought of the air of the Earth, and noticed that the question had been turned round. Its state was so improbable that something had to be maintaining it.
 
 ## The improbable air {#aria}
 
-The air of Venus is almost nothing but carbon dioxide, like that of Mars. The Earth lies between the two planets and has an altogether different one. A fifth of it is oxygen, a gas that combines with the iron of the rocks, with the sulphur of the volcanoes and with all organic matter. Left to itself it would disappear. Methane is found there too, and in oxygen methane burns.
+A fifth of the air of the Earth is oxygen, a gas that combines with the iron of the rocks, with the sulphur of the volcanoes and with all organic matter. Left to itself it would disappear. There is methane in it too, which burns in oxygen. On the two neighbouring planets, Venus and Mars, the air is almost nothing but carbon dioxide. The Earth lies between them, and has an air altogether different.
 
 ```figura nome=arie
 The air of three neighbouring planets. For the Earth the carbon dioxide, four parts in ten thousand, is too thin to be drawn.
 ```
 
-Methane offers the simplest case. There are about 1.9 parts per million of it in the air, and a molecule remains there some ten years before it is destroyed. The quantity present is preserved because every year as much again is poured in. A considerable part comes from microbes that live in marshes, in rice fields and in the gut of ruminants, and another from mines and wells. If all the sources ceased half of it would be left after seven years and almost nothing after a century.
+Methane offers the simplest case. In the air there are about 1.9 parts per million of it, and a molecule stays there some ten years before being destroyed. The quantity present is preserved because every year as much again is poured in. A considerable part comes from microbes that live in marshes, in rice fields and in the gut of ruminants, another from mines and wells. If all the sources ceased, half of it would be left after seven years, and almost nothing after a century.
 
 ```banco nome=metano titolo="A gas that somebody renews" vista=time
 // The methane of the air, in parts per million, between those who produce it and what destroys it.
@@ -41,7 +41,7 @@ show "methane after a century" M;
 show "level of equilibrium" 0.19 * a * T;
 ```
 
-The ratio between the quantity contained in a reservoir and the quantity that passes through it in a year is called the residence time. In the air there are about $3.7 \cdot 10^{19}$ moles of oxygen, and every year respiration and the other oxidations consume $8.4 \cdot 10^{15}$ of them. The quotient is 4,400 years. In a history of billions of years it is an instant. The oxygen that we breathe has therefore been renewed innumerable times, and its quantity is the outcome of a balance, which in principle might have been upset.
+The ratio between the quantity contained in a reservoir and the quantity that passes through it in a year is called residence time. In the air there are about $3.7 \cdot 10^{19}$ moles of oxygen, and every year respiration and the other oxidations consume $8.4 \cdot 10^{15}$ of them. The quotient is 4,400 years. For a history of billions of years it is an instant. The oxygen that we breathe has been renewed countless times, and its quantity is the result of a balance, which in principle might have been broken.
 
 ```calcolo titolo="The lifetime of a reservoir"
 Let $M$ be the quantity contained in a reservoir, $F$ the quantity that enters in a year and $k$ the fraction that leaves. One has
@@ -53,77 +53,77 @@ and the equilibrium is found at $M^* = F/k$. The residence time is $\tau = M^*/F
 Oxygen calls for caution. Its main consumption is respiration, which would stop together with photosynthesis, since whoever breathes consumes what the plants have produced. On an extinguished planet the remainder would be eliminated by the rocks and by the gases of the volcanoes, which are much slower, and the oxygen would take some millions of years to disappear.
 ```
 
-To teach how an improbable state is recognised Lovelock made use of a beach. Whoever arrives there and finds it smooth learns nothing from it. Whoever finds it rippled knows that the wind and the water are at work. Whoever finds a castle there knows that somebody has passed, even without seeing him.
+To teach how an improbable state is recognised Lovelock made use of a beach. Whoever finds it smooth learns nothing from it. Whoever finds it rippled knows that wind and water are at work. Whoever finds a castle there knows that somebody has passed, even without seeing him.
 
 ```figura nome=spiaggia
 Four states of the same sand, from the most probable to the one that requires a builder.
 ```
 
-The fourth state is the one that matters. A castle that withstands many tides says that the builder is still on the spot. If the reactions of the air of the Earth came to their end there would remain almost only carbon dioxide, a little nitrogen and no trace of oxygen. The castle has been standing for hundreds of millions of years.
+The fourth state is the one of interest. A castle that withstands many tides says that the builder is still on the spot. If the reactions of the air of the Earth came to their end there would remain in it almost nothing but carbon dioxide, a little nitrogen and no trace of oxygen. The castle has been standing for hundreds of millions of years.
 
-That life has produced this air is nowadays beyond dispute. Lovelock’s assertion was wider. If the air has remained for hundreds of millions of years in a state so far from rest, and if that state is suited to the beings that produce it, perhaps these do more than produce it. They govern it. William Golding, the novelist, lived in the same English village. Lovelock explained the idea to him during a walk, and Golding said that a thing of that size needed a name, and proposed that of Gaia, the Greek goddess of the Earth.
+That life has produced this air is today beyond discussion. Lovelock asserted more. If the air remains for hundreds of millions of years in a state so far from rest, and if that state suits the beings that produce it, perhaps they do not merely produce it. They govern it. In the same English village lived William Golding, the novelist. Lovelock set out the idea to him during a walk, and Golding said that a thing of that size needed a name. He proposed that of Gaia, the Greek goddess of the Earth.
 
 ## Five hypotheses with the same name {#cinque}
 
-The name appeared in a short note of 1972. In 1974 Lovelock published with the microbiologist Lynn Margulis the articles that made a scientific hypothesis of it, and in 1979 a book for everybody. The public received it with enthusiasm and the biologists with irritation. A part of the dispute arose from the fact that it was not always clear what was to be discussed. In certain pages life *influences* the environment, in others it *stabilises* it, in others again it maintains it in *optimal* conditions.
+The name appeared in a brief note of 1972. In 1974 Lovelock published with the microbiologist Lynn Margulis the articles that made it a scientific hypothesis, and in 1979 a book for everyone. The public received it with enthusiasm and the biologists with irritation. Part of the dispute depended on the fact that it was not always clear what was to be discussed. On some pages life *influences* the environment, on others it *stabilises* it, on others again it keeps it in *optimal* conditions.
 
-In 1988, during the first large conference devoted to the hypothesis, the geophysicist James Kirchner put the matter in order. He distinguished five assertions that all bore the same name, and arranged them from the most modest to the boldest.
+In 1988 the first great conference devoted to the hypothesis was held, and there the geophysicist James Kirchner put the question in order. He distinguished five statements that all bore the same name, and arranged them from the most modest to the boldest.
 
 ```figura nome=gradini
 The five versions distinguished by Kirchner. As one climbs, the hypothesis says more and runs a greater risk.
 ```
 
-The order has a consequence that concerns method. The first two versions are confirmed by a great number of observations, and nobody contests them. To maintain that life influences the environment amounts to remarking that the air contains oxygen. The last three affirm something new, and for each of them proofs of its own are needed. A line of reasoning that presents the proofs of the first and concludes in favour of the third has changed its subject along the way. The reader who meets the word Gaia will do well to ask, each time, on which step the person who uses it is standing.
+The order has a consequence that concerns method. The first two versions are confirmed by a great number of observations, and nobody contests them. To maintain that life influences the environment amounts to observing that the air contains oxygen. The last three assert something new, and each has need of proofs of its own. An argument that presents the proofs of the first and concludes in favour of the third has changed its subject along the way. The reader who meets the word Gaia will do well to ask, every time, on which step the person using it is standing.
 
-Lovelock corrected himself on three points. In the reprint of 1987 he acknowledged that he had used the word *optimum* too freely, and spoke from then on of a comfortable state. He also rejected the idea that organisms pursue a purpose. Regulation, if it exists, must be automatic, like that of chapter 1. In the edition of 2000, finally, he declared wrong the hypothesis of the early years, according to which life regulates the planet on its own. What regulates itself would be the whole system, made of the living things, the air, the sea and the rocks. There remains the central version, called homeostatic. It is the one that these chapters take seriously, because it uses a term whose meaning the preceding ones have made precise.
+Lovelock corrected himself on three points. In the reprint of 1987 he acknowledged having used the word *optimum* with too much freedom, and from then on spoke of a comfortable state. He rejected the idea that organisms pursue a purpose: regulation, if it exists, must be automatic, like that of chapter 1. In the edition of 2000 he finally declared mistaken the hypothesis of the early years, according to which life regulates the planet on its own account. What regulates itself would be the whole system, formed of living things, air, sea and rocks. There remains the central version, called homeostatic. It is the one that these chapters take seriously, because it uses a term whose meaning the preceding ones have made precise.
 
-## A voyage in search of sulfur {#viaggio}
+## A voyage in search of sulphur {#viaggio}
 
-A hypothesis is also worth what it leads one to look for. Sulfur is necessary to every living thing, and the rivers carry it continually from the land to the sea. If the land is not to be left without it something must bring it back through the air. The treatises pointed to hydrogen sulfide, the gas of rotten eggs. Lovelock doubted it, since sea water destroys it quickly and nobody smelt it on the open sea. He knew that certain algae produce dimethyl sulfide. In 1971 he embarked on the research ship *Shackleton*, which was going from Wales to Antarctica, with an instrument built at home, and found that gas in the water along the whole route.
+In 1971 the oceanographic ship *Shackleton* left Wales for the Antarctic. On board was Lovelock, with an instrument built at home. He was looking for sulphur. Every living thing needs it, and the rivers carry it continually from the land to the sea; so that the land may not be left without it, something must bring it back through the air. The treatises pointed to hydrogen sulphide, the gas of rotten eggs. Lovelock doubted it, since sea water destroys it rapidly and nobody smelt it out at sea. He knew that certain algae produce dimethyl sulphide, and he found that gas in the water along the whole route.
 
-The same instrument saw something else. Wherever the ship passed the air contained traces of the gases used in spray cans and refrigerators, which no living thing produces and which nothing seemed to destroy. In 1974 Mario Molina and Sherwood Rowland showed their destination. They rise for decades, and high up they consume the ozone.
+The same instrument saw something else. Wherever the ship passed, the air contained traces of the gases used in spray cans and refrigerators, which no living thing produces and which nothing seemed to destroy. In 1974 Mario Molina and Sherwood Rowland showed their destination. They rise for decades, and high up they consume the ozone.
 
-The prediction about sulfur succeeded, and it is worth asking which rung it strengthened. That life closes the cycle of sulfur belongs to the second version, in which environment and living things modify each other. That the cycle keeps something at a value is a different statement, and chapter 16 will tell how it went when somebody tried to measure it.
+A hypothesis is also worth what it leads one to look for. The prediction about sulphur succeeded, and it is well to ask which step it strengthened. That life closes the cycle of sulphur belongs to the second version, in which environment and living things modify each other. That the cycle keeps something at a value is a different statement, and chapter 16 will tell how it went when people tried to measure it.
 
 ## A dispute of sixty years before {#bosco}
 
-To geologists the discussion about Gaia seemed new. Ecologists had already had it about a wood, as chapter 13 has mentioned. In 1916 the American Frederic Clements maintained that a forest is an organism. It is born on bare ground, goes through ages that always follow in the same order, reaches an adult form, and if it is wounded it rebuilds itself. The following year Henry Gleason replied that these are plants that have come by chance to the same place. Each species grows where it finds the conditions that suit it, and is indifferent to the companions it meets.
+To the geologists the discussion about Gaia seemed new. The ecologists had already had it about a wood, as chapter 13 has mentioned. In 1916 the American Frederic Clements maintained that a forest is an organism. It is born on bare ground, passes through ages that always follow one another in the same order, reaches an adult form, and if it is wounded it rebuilds itself. The following year Henry Gleason answered that it is a matter of plants that have come by chance to the same place. Every species grows where it finds the conditions that suit it, and the companions that it meets are indifferent to it.
 
 ```figura nome=bosco
 Six species of tree along a slope. The curves are invented, and show what each of the two opinions would lead one to expect.
 ```
 
-The question could be examined because woods are many. If Clements had been right, on climbing a slope one would have seen all the species change together, as when one passes from one body to another. Robert Whittaker counted them on the Great Smoky Mountains, and in 1956 showed that they almost always change each on its own account. The pollen preserved in lakes tells the same about time. When the ice withdrew every tree moved at its own pace, and for millennia species grew together that today do not meet anywhere. The textbooks now judge both positions extreme, because among the plants of a wood there are aids and hindrances that Gleason neglected. Nobody, however, speaks any longer of the wood as of a body.
+Woods are many, and the question could be examined. If Clements had been right, in climbing a slope one would have seen all the species change together, as when one passes from one body to another. Robert Whittaker counted them on the Great Smoky Mountains, and in 1956 showed that they almost always change each on its own account. The pollen preserved in lakes tells the same for time. When the ice withdrew every tree moved at its own pace, and for millennia there grew together species that today are not met together in any place. The textbooks now judge both positions extreme, because among the plants of a wood there are aids and hindrances that Gleason overlooked. Nobody, however, speaks any longer of the wood as of a body.
 
-The word that took its place was born of the same discussion. In 1935 the Englishman Arthur Tansley, impatient of a metaphor that some were beginning to take literally, proposed to call *ecosystem* the whole made of the organisms and of the physical conditions in which they live. The term keeps the relations that Clements had seen, and adds to them the air, the water and the soil. It drops the idea that the whole has a childhood, a health and a purpose.
+The word that took its place was born of the same discussion. In 1935 the Englishman Arthur Tansley, impatient of a metaphor that some were beginning to take literally, proposed to call *ecosystem* the whole of the organisms and of the physical conditions in which they live. The term keeps the relations that Clements had seen, and adds to them the air, the water and the soil. It drops the idea that the whole has a childhood, a health and a purpose.
 
-Gaia repeats the dispute on a larger scale, with a disadvantage that the ecologists did not have. Woods are compared by the hundred. Of inhabited planets one is known.
+Gaia repeats the dispute on a larger scale, with a disadvantage that the ecologists did not have. Woods can be compared by the hundred. Of inhabited planets one is known.
 
 ## The value of three clues {#indizi}
 
-Toby Tyrrell, an oceanographer of Southampton, has devoted a book to examining the clues that Lovelock had presented. He has reduced them to three. The environment is very well suited to those who live in it. The air and the sea are in large measure the work of life. Conditions have remained stable for billions of years.
+In hot springs there live bacteria that grow well at seventy-eight degrees and die in lukewarm water. In the ice there live others that an afternoon of spring would kill. Each can declare that its own environment suits it to perfection.
 
-The second clue holds, and has already been discussed. The first contains an inversion. In hot springs there live bacteria that grow well at seventy-eight degrees and die in tepid water. In the ice there live others that a spring afternoon would kill. Each of them may declare that its own environment fits it to perfection. The correspondence has been produced by selection, which has altered the organisms while the spring remained as it was.
+Toby Tyrrell, an oceanographer from Southampton, has devoted a book to examining the clues that Lovelock had presented, and has reduced them to three. The environment is very well suited to those who live in it. The air and the sea are in large measure the work of life. Conditions have remained stable for billions of years. The second clue holds, and it has already been discussed. The first contains an inversion, and the bacteria of the spring make it visible. The correspondence has been produced by selection, which has modified the organisms while the spring stayed as it was.
 
 ```figura nome=adattamento
 A bacterium and its spring. The curve shows at what temperatures it grows well, generation after generation.
 ```
 
-A puddle that could reason would find it marvellous how exactly the hole contains it. The observation belongs to the writer Douglas Adams, and it holds for every environment inhabited by beings that adapt. The clue could carry weight only if the Earth offered better conditions than those to which selection has had to resign itself. Tyrrell finds the contrary. During the ice ages, which have occupied the greater part of the last few million years, vegetation was poorer. In much of the sea growth is limited by the lack of usable nitrogen, under an air that is four fifths nitrogen.
+A puddle that could reason would find marvellous the exactness with which the hole contains it. The observation is by the writer Douglas Adams, and holds for every environment inhabited by beings that adapt. The clue could carry weight only if the Earth offered better conditions than those to which selection has had to resign itself. Tyrrell finds the contrary. During the ice ages, which have occupied the greater part of the last few million years, the vegetation was poorer. In a great part of the sea growth is limited by the lack of usable nitrogen, under an air that is made of nitrogen for four fifths.
 
-The third clue is true in one sense and false in another. The rocks show that for more than three billion years there has been liquid water somewhere on the surface, and in this sense the Earth has remained habitable. The same rocks show that at least twice the ice reached the neighbourhood of the equator, and that carbon dioxide has varied many times over. A distinction is needed between a constant temperature and a temperature that has never gone beyond the limits. The engine of chapter 1 supplies the first. The history of the Earth offers an example of the second, and the question becomes whether a regulator is necessary to obtain it.
+The third clue is true in one sense and false in another. The rocks show that for more than three billion years there has been liquid water somewhere on the surface, and in this sense the Earth has remained habitable. The same rocks show that at least twice the ice reached the neighbourhood of the equator, and that carbon dioxide has varied many times over. A constant temperature is one thing, a temperature that has never gone beyond the limits is another. The machine of chapter 1 supplies the first. The history of the Earth offers an example of the second, and the question becomes whether a regulator is needed to obtain it.
 
 ## The register of the greenhouses {#registro}
 
 On Themis the three greenhouses had been sealed for two days, and the ground trembled faintly. Ilex had asked the clerk Cyperus to look in the archive for what had happened in the earlier awakenings of the volcano. Cyperus found eleven registers. In each of them, at the reopening, the air was fit to breathe, the temperature moderate and the plants in good health. Eleven times in eleven the greenhouses had governed themselves. Ilex declared that the thing was proved.
 
-The doctor Silene asked where the registers were kept during the closure. Cyperus replied that every register stayed in its own greenhouse, hanging beside the door, so that the conditions might be noted in it up to the last moment. At the reopening it was carried to the archive. She then asked what was done with a greenhouse in which everything had died. Cyperus consulted the regulations. In that case, to avoid contagion, the contents of the greenhouse were to be thrown into the sea. The list included the soil, the plants, the tools and the papers.
+The doctor Silene asked where the registers were kept during the closing. Every register, answered Cyperus, stayed in its own greenhouse, hung beside the door, so that the conditions could be noted in it up to the last moment. At the reopening it was carried to the archive. She then asked what was done with a greenhouse in which everything had died. Cyperus consulted the regulations. In that case, to avoid contagion, the contents of the greenhouse were to be thrown into the sea. The list included the soil, the plants, the tools and the papers.
 
-The archive could therefore not contain the register of a failure. The eleven greenhouses that had succeeded were perhaps eleven in eleven, perhaps eleven in a thousand. The defect was all the more serious because the archive bore no sign of being incomplete.
+The archive could not contain the register of a failure. The eleven greenhouses that had succeeded were perhaps eleven in eleven, perhaps eleven in a thousand. And the archive bore no sign of being incomplete, which made the defect more serious.
 
 ## Six coins {#monete}
 
-In 1997 Robert Berner and Ken Caldeira, two students of the carbon cycle, proposed an argument in favour of a thermostat. The carbon contained in the air and in the sea is renewed in about four hundred thousand years. It would be enough for the outflow to exceed the inflow by a quarter for the reservoir to be exhausted in one million six hundred thousand years, and for the Earth to be covered with ice. Nothing of the sort has happened in the last five hundred million years. If each time it had been a matter of luck, the fact would be incredible.
+The carbon contained in the air and in the sea is renewed in about four hundred thousand years. It would be enough for the outflows to exceed the inflows by a quarter, and the reservoir would be exhausted in one million six hundred thousand years, and the Earth covered with ice. Nothing of the kind has happened in the last five hundred million years. In 1997 Robert Berner and Ken Caldeira, two students of the carbon cycle, drew from this an argument in favour of a thermostat. If every time it had been a question of luck, the fact would be incredible.
 
 ```figura nome=monete
 The probability of never having failed, if every 1.6 million years chance decides with even odds. Each vertical mark is worth a hundred thousand times.
@@ -146,31 +146,31 @@ show "occasions" n;
 show "probability of being still habitable" p;
 ```
 
-In ten million years the occasions are six, and the probability of coming through them is one in sixty-four. In a hundred million it becomes one in six billion billion. Berner and Caldeira deduce from this that luck has had no part in it. A mechanism must have intervened every time that the carbon was decreasing too much.
+In ten million years the occasions are six, and the probability of getting through them is one in sixty-four. In a hundred million it becomes one in six billion billion. Berner and Caldeira deduce that luck has had no part in it. A mechanism must have intervened every time that the carbon was diminishing too much.
 
-The reasoning proves one thing with certainty. A planet governed by chance alone, with probabilities of that size, would not have lasted. It proves less than it seems to if it is used to establish the quality of the mechanism. Between a coin tossed each time and an infallible thermostat there are all the intermediate degrees, and the argument excludes only the first extreme. It overlooks, besides, who is carrying out the calculation.
+The reasoning proves one thing with certainty. A planet governed by chance alone, with probabilities of that size, would not have lasted. It proves less than it seems to if it is used to establish the quality of the mechanism. Between a coin tossed each time and an infallible thermostat there are all the intermediate degrees, and the argument excludes only the first extreme. And it overlooks who is making the calculation.
 
 ## The effect of the observer {#osservatore}
 
-To ask why a planet has remained habitable somebody is needed who can reason. On the Earth his appearance required more than three billion years of evolution without interruptions. A planet that became sterile after a billion years has nobody to ask the question. Every observer, wherever he may be, therefore discovers that his own planet has been habitable for a long time, whatever the probability that this should happen. Andrew Watson, whom we shall find again in the next chapter as a collaborator of Lovelock, was among the first to apply this consideration to Gaia. It bears the name of weak anthropic principle, and that of observer selection effect describes it better.
+A planet that became sterile after a billion years has nobody to ask the question. To ask why a planet has remained habitable somebody is needed who can reason, and on the Earth his appearance required more than three billion years of evolution without interruptions. Every observer, wherever he may be, discovers that his own planet has been habitable for a long time, whatever the probability that this should happen. Andrew Watson, whom we shall meet again in the next chapter as Lovelock’s collaborator, was among the first to apply this consideration to Gaia. It bears the name of weak anthropic principle, and that of observer selection effect describes it better.
 
 ```figura nome=osservatori
 Sixty planets whose temperature varies at random, without any mechanism. In mint those that have remained habitable to the end.
 ```
 
-The effect is not confined to the fact that the planet has survived. It also alters what is read in its history. Take the planets of the figure, which by construction possess no feedback, and examine only those that are left. When their temperature was high it has almost always decreased, and when it was low it has almost always increased.
+The effect is not limited to the fact that the planet has survived. It also modifies what is read in its history. The planets of the figure, by construction, possess no feedback. Let only those that have remained be examined. When their temperature was high it has almost always gone down, and when it was low it has almost always gone up.
 
 ```figura nome=apparenza
 A thermostat that does not exist. The changes are calculated on forty thousand planets without feedbacks, of which about three thousand have survived.
 ```
 
-A geologist who dug on one of these planets would find for every warming the cooling that followed it, and would infer a regulator from this. His measurements would be exact. What would be missing from his sample are the planets on which one warming had been followed by another. A series of returns observed in the past of a survivor is not enough to prove that it possesses something that brings it back, and does not allow anyone to foresee that it will come back the next time.
+A geologist digging on one of these planets would find for every warming the cooling that followed it, and would deduce a regulator. His measurements would be exact. Missing from his sample would be the planets in which one warming had been followed by another. A series of returns observed in the past of a survivor is not enough to prove that it possesses something that brings it back, and does not allow one to predict that it will come back the next time.
 
 ## A hundred thousand planets {#pianeti}
 
-It remained to be measured how much mechanism and luck were worth when they act together. In 2020 Tyrrell did so in the way that chapter 3 had suggested for Kauffman’s networks. He built a set of planets at random. He formed a hundred thousand of them. To each he assigned feedbacks drawn by lot, which at certain temperatures warmed it and at others cooled it. He then subjected them to accidents of every size for three billion years, and repeated the history of each a hundred times, with the same feedbacks and different accidents.
+In 2020 Tyrrell built a hundred thousand planets at random, in the way that chapter 3 had suggested for Kauffman’s networks. He wanted to measure how much the mechanism and luck are worth when they act together. To each he assigned feedbacks drawn by lot, which at certain temperatures warmed it and at others cooled it. He subjected them to accidents of every size for three billion years. Then he repeated the history of each a hundred times, with the same feedbacks and different accidents.
 
-The following bench contains a reduced version of that experiment. Every planet has eight reference temperatures, and at each of them a random push. The history is gone through twice. The first is the one that is drawn. The second serves to answer a question that no inhabitant could put to his own history, namely what would have happened on beginning again.
+The bench that follows contains a reduced version of that experiment. Every planet has eight reference temperatures, and at each of them a random push. The history is run through twice. The first is the one drawn. The second answers a question that no inhabitant could put to his own history, namely what would have happened on beginning again.
 
 ```banco nome=pianeti titolo="Planets drawn by lot" vista=worlds
 // A hundred planets with feedbacks drawn by lot, followed for three billion years.
@@ -187,9 +187,9 @@ show "planets habitable to the end" lived(Z);
 show "would succeed the second time too" again(Z);
 ```
 
-The second value measures how much of the success belongs to the planet and how much to the history. If success depended on luck alone, whoever had succeeded once would have the second time the same probability as anybody else, and the two numbers would be equal. The reader can verify this by bringing the strength of the feedbacks to zero and the accidents to ten. If it depended on mechanism alone whoever had succeeded would always succeed, and the second number would be one.
+The second value measures how much of the success belongs to the planet and how much to the history. If success depended on luck alone, whoever had succeeded once would have the second time the same probability as anyone else, and the two numbers would be equal. The reader can verify this by bringing the strength of the feedbacks to zero and the accidents to ten. If it depended on the mechanism alone whoever had succeeded would always succeed, and the second number would be one.
 
-With the initial values the planets that are habitable to the end are about seven in a hundred. Among these forty in a hundred would succeed again. The value is almost six times greater than that of any planet whatever, and far from certainty. The survivors generally have better feedbacks than the others, and they have also been lucky. Tyrrell found the same order of magnitude in his own model, which is much more detailed. Of a thousand planets followed twice, among those that succeeded the first time about four in ten succeeded the second time as well.
+With the initial values the planets that are habitable to the end are about seven in a hundred. Among these forty in a hundred would succeed again. The value is almost six times greater than that of any planet whatever, and far from certainty. The survivors generally have better feedbacks than the others, and they have also been lucky. Tyrrell found the same order of magnitude in his own model, which is much more detailed. Of a thousand planets followed twice, among those that succeeded the first time about four in ten succeeded the second time too.
 
 ```figura nome=ripetizioni
 Planets begun again a hundred times. In the three cases the overall share of successful histories is the same, seven in a hundred.
@@ -205,7 +205,7 @@ where $\sigma^2$ is the variance of the $p_i$. If all the probabilities are equa
 For the Earth $\bar{p}$ and $\sigma^2$ are unknown. A single planet, met because it has succeeded, allows us to say that its own $p$ is not nil.
 ```
 
-Tyrrell found that almost nine planets in a hundred succeeded at least once, and that only one, among a hundred thousand, succeeded all hundred times. He concluded that the long habitability of the Earth was probably an outcome that might have been different. The model is no description of the Earth, whose feedbacks have not been drawn by lot and can be studied one by one. Chapter 16 will do so. Its usefulness lies in having replaced a choice between two words, luck and mechanism, with a measurement that admits intermediate values.
+Almost nine planets in a hundred succeeded at least once, and only one, among a hundred thousand, succeeded all hundred times. Tyrrell concluded that the long habitability of the Earth was probably an outcome that might have been different. The model is no description of the Earth, whose feedbacks have not been drawn by lot and can be studied one by one. Chapter 16 will do so. Its usefulness lies in having replaced a choice between two words, luck and mechanism, with a measure that admits intermediate values.
 
 ```banco nome=regolati titolo="The same experiment with a thermostat" vista=worlds
 // Planets to which a regulation is added that calls them back towards twenty-five degrees.
@@ -224,15 +224,15 @@ show "would succeed the second time too" again(Z);
 
 ## A selection without descendants {#selezione}
 
-The most severe objection to Gaia came from the biologists. In 1981 W. Ford Doolittle, and shortly afterwards Richard Dawkins, observed that in the living world we know a single cause able to produce complex mechanisms directed to an advantage, and that it requires a population. Bodies regulate their own temperature because they descend from bodies that did so better than others. The Earth has neither parents nor children, and does not compete with other earths for room. Nothing can have selected it in that way.
+The Earth has neither parents nor children, and does not compete with other earths for space. The severest objection to Gaia came from the biologists. In 1981 W. Ford Doolittle, and shortly afterwards Richard Dawkins, observed that in the living world we know a single cause able to produce complex mechanisms directed to an advantage, and that it requires a population. Bodies regulate their own temperature because they descend from bodies that did it better than others. Nothing can have selected the Earth in that way.
 
-The argument is solid, and contains a premise that Doolittle himself, thirty years later, wished to examine again. He distinguished between reproducing and lasting. Among many things that do not reproduce, the more durable become with time the more frequent, because the others have disappeared. It is a poor selection, which builds nothing and confines itself to preserving. It can nevertheless act even on a single planet, on condition that this passes through many successive arrangements.
+The argument is solid, and contains a premise that Doolittle himself, thirty years later, wished to examine again. He distinguished between reproducing and lasting. Among many things that do not reproduce, the more durable become with time the more frequent, because the others have disappeared. It is a poor selection, which builds nothing and merely preserves. It can however act even on a single planet, on condition that this passes through many successive arrangements.
 
 ```figura nome=setaccio
 A planet that changes arrangement. The duration of each is drawn by lot between one and a thousand, and none is favoured.
 ```
 
-In 2018 Tim Lenton and five colleagues gave the name of sequential selection to a process of this type. When the activity of organisms makes the environment unstable an upheaval follows, many species become extinct and a different arrangement begins. When it makes it stable the arrangement lasts. An observer who arrives at random will almost certainly find a durable arrangement.
+In 2018 Tim Lenton and five colleagues called a process of this kind sequential selection. When the activity of the organisms makes the environment unstable an upheaval follows, many species die out and a different arrangement begins. When it makes it stable the arrangement lasts. An observer who arrives at random will almost certainly find a durable arrangement.
 
 ```calcolo titolo="The expectation of a random observer"
 Let the duration $L$ of an arrangement be drawn in such a way that every power of ten between 1 and 1,000 is equally likely. The median duration is then the root of 1,000, about 32.
@@ -244,7 +244,7 @@ $$\frac{x - 1}{1000 - 1}$$
 and the median becomes 500. Whoever observes meets arrangements that typically last sixteen times longer than the typical one. None of them has been improved. What has changed is the way in which they are counted.
 ```
 
-The reader will recognise the homeostat. Chapter 2 had listed what is needed by a search by trial, that is a limit, something that jumps when it is exceeded, a source of alternatives and the possibility of failing several times. On the Earth the alternatives are supplied by evolution, which never ceases to introduce organisms with new effects. The jump is the extinction of a part of them. The last requirement is the most delicate. A failure must be serious enough to change the arrangement, and not so serious as to extinguish every form of life. The extreme glaciations seem to have had this measure, and nothing guaranteed that they would.
+The reader will recognise the homeostat. Chapter 2 had listed what is needed by a search by trials: a limit, something that is triggered when it is passed, a source of alternatives and the possibility of failing several times. On the Earth the alternatives are supplied by evolution, which does not cease to introduce organisms with new effects. The trigger is the extinction of a part of them. The last requirement is the most delicate. A failure must be serious enough to change the arrangement, and not so serious as to put out every form of life. The extreme glaciations seem to have had this measure, and nothing guaranteed that they would have it.
 
 ## Three hypotheses before the facts {#paragone}
 
@@ -256,15 +256,15 @@ The reader will recognise the homeostat. Chapter 2 had listed what is needed by 
 | The climate has varied greatly | Expected | Expected | To be explained |
 | The Earth has been habitable for more than three billion years | With much luck, or with a geological thermostat | With a share of luck | Expected |
 
-The second row distinguishes nothing, although it is the one most often quoted. The first eliminates the hypothesis according to which life would be a passenger. The last favours the third hypothesis, and favours it less after the observer has been taken into account. Tyrrell draws from this a verdict contrary to Gaia in the homeostatic form, and favourable to a coevolution without a guaranteed outcome. Others, among them Lenton, hold that regulation is real in some cycles and that the problem is to explain its origin. The writer Ferris Jabr, who has gathered many examples of the action of life on the planet, prefers to speak of the Earth as a living being, and understands the word in a wider sense than that of the biologists.
+The second row distinguishes nothing, and it is the one most often cited. The first eliminates the hypothesis according to which life is a passenger. The last favours the third hypothesis, and favours it less after the observer has been taken into account. From this Tyrrell draws a verdict against Gaia in the homeostatic form, and in favour of a coevolution without a guaranteed outcome. Others, among them Lenton, hold that regulation is real in some cycles and that the problem is to explain its origin. The writer Ferris Jabr, who has gathered many examples of the action of life on the planet, prefers to speak of the Earth as of a living being, and takes the word in a wider sense than that of the biologists.
 
-These pages will not decide the question with a definition. Chapter 3 had shown that stability is a clue to regulation and does not constitute a proof of it. It is now possible to say precisely what is missing. A loop is needed of which the parts, the sign and the speed are known, and one must be able to say what would happen if it were interrupted. A proof of this kind does not depend on who observes, because the working of a loop can be studied even on a planet destined to fail.
+These pages will not decide the question with a definition. Chapter 3 had shown that stability is a clue to regulation and that it does not constitute a proof of it. Now it can be made precise what is missing. A loop is needed whose parts, sign and speed are known, and one must be able to say what would happen if it were interrupted. A proof of this kind does not depend on who is observing, because the working of a loop can be studied even in a planet destined to fail.
 
-Another measure comes from the textbooks. *Ecology* by Michael Cain, William Bowman and Sally Hacker and *Biology: How Life Works* by James Morris and colleagues, published in 2011 and in 2016, count together more than fifteen hundred pages. None contains the names of Lovelock and of Gaia. Both teach however, as something established, that the air is the work of living things, that forests modify the climate and that the cycles of the elements pass through microbes. The first two rungs of Kirchner have entered the textbooks without their name. The other three have stayed outside, and the two books do not explain why.
+Another measure comes from the textbooks. *Ecology* by Michael Cain, William Bowman and Sally Hacker and *Biology: How Life Works* by James Morris and colleagues, published in 2011 and in 2016, count together more than fifteen hundred pages. On none of them do the names of Lovelock and of Gaia appear. Both teach however, as something established, that the air is the work of living things, that forests modify the climate and that the cycles of the elements pass through microbes. The first two of Kirchner’s steps have entered the textbooks without their name. The other three have stayed outside, and the two books do not explain why.
 
 ## From the island to the Earth {#terra}
 
-From this chapter on the direction is reversed. The Earth is the subject, and the island serves to understand it. The three sealed greenhouses have over the Earth an advantage that no geologist possesses. They are three, they start from different conditions and they can be opened again.
+The three sealed greenhouses have over the Earth an advantage that no geologist possesses. They are three, they start from different conditions and they can be opened again. From this chapter on the direction is reversed: the Earth is the subject, and the island serves to understand it.
 
 ```figura nome=isola_14
 The fourteenth loop of the island, the sealed greenhouses, and what answers to it on the Earth.
@@ -276,7 +276,7 @@ The Earth is a greenhouse of which we possess a single register, written by thos
 
 Ilex removed the eleven registers from the table. He asked the mechanic Alnus to forget the past awakenings and to tell him, for any greenhouse whatever, what loop might have restrained its temperature. Little could be seen through the panes. The wind was pushing the ash out to sea, and above the island the sky was clear. The sun was stronger than it had been in living memory, and in Hedera, the first greenhouse, the leaves were beginning to droop.
 
-In Bellis, the second, the temperature was almost that of the day of the closing. Alnus watched for a long time. The ground was covered with daisies, and there were two varieties of them. The dark ones, which before the closing had been the more numerous, were reduced to a patch in the coolest corner. The white ones occupied all the rest. Nobody had sown anything, and the flowers could not have known that the greenhouse would grow warmer.
+In Bellis, the second, the temperature was almost that of the day of the closing. Alnus watched for a long time. The ground was covered with daisies, and there were two varieties of them. The dark ones, before the closing the more numerous, were reduced to a patch in the coolest corner. The white ones occupied all the rest. Nobody had sown anything, and the flowers could not have known that the greenhouse would grow warm.
 
 ## Exercises {#esercizi}
 

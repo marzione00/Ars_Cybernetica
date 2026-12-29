@@ -6,29 +6,29 @@ copertina: uffici
 
 ## Sessantacinque anni {#isole}
 
-Nella primavera del 1846 un falegname sbarcò a Tórshavn, nelle isole Fær Øer, proveniente da Copenaghen, dove aveva frequentato persone malate di morbillo. Si ammalò nei primi giorni di aprile. L’arcipelago contava 7.782 abitanti, viveva quasi senza contatti con l’esterno e non vedeva quella malattia dal 1781. In circa sei mesi ne furono colpite seimila persone. Il governo danese inviò sul posto Peter Ludwig Panum, un medico di ventisei anni che aveva appena concluso gli studi, il quale girò le isole per quasi cinque mesi e ricostruì villaggio per villaggio il percorso del contagio.
+Un falegname sbarcò a Tórshavn, nelle isole Fær Øer, nella primavera del 1846. Veniva da Copenaghen, dove aveva frequentato persone malate di morbillo, e si ammalò nei primi giorni di aprile. L’arcipelago contava 7.782 abitanti, viveva quasi senza contatti con l’esterno e non vedeva quella malattia dal 1781. In circa sei mesi ne furono colpite seimila persone. Il governo danese inviò sul posto Peter Ludwig Panum, un medico di ventisei anni che aveva appena concluso gli studi, il quale girò le isole per quasi cinque mesi e ricostruì villaggio per villaggio il percorso del contagio.
 
-Fra le osservazioni di Panum una riguarda i vecchi. Parecchi di loro avevano avuto il morbillo da bambini, nell’epidemia del 1781. Egli ne vide di persona novantotto, e per quanto poté accertare nessuno si ammalò una seconda volta. I coetanei che a suo tempo erano sfuggiti alla malattia la contrassero invece come tutti gli altri, appena vi furono esposti. A distinguere i due gruppi era un incontro avvenuto sessantacinque anni prima.
+Panum guardò i vecchi. Parecchi di loro avevano avuto il morbillo da bambini, nell’epidemia del 1781; egli ne vide di persona novantotto, e per quanto poté accertare nessuno si ammalò una seconda volta. I coetanei che a suo tempo erano sfuggiti alla malattia la contrassero invece come tutti gli altri, appena vi furono esposti. A distinguere i due gruppi era un incontro avvenuto sessantacinque anni prima.
 
 ```figura nome=isole
 Le due epidemie delle isole Fær Øer. Le otto vite sono inventate, e riproducono i casi descritti da Panum.
 ```
 
-In sessantacinque anni un organismo rinnova gran parte delle proprie cellule. Il ricordo della malattia doveva dunque trovarsi in qualcosa che dura mentre ciò che gli sta intorno viene sostituito. Le misure eseguite in seguito su altre malattie hanno precisato l’osservazione. Nel 2003 Erika Hammarlund e i suoi colleghi esaminarono persone vaccinate contro il vaiolo da un mese a settantacinque anni prima. Gli anticorpi si erano mantenuti stabili, mentre la risposta dei linfociti T diminuiva lentamente, dimezzandosi ogni otto o quindici anni.
+In sessantacinque anni un organismo rinnova gran parte delle proprie cellule. Il ricordo della malattia doveva dunque trovarsi in qualcosa che dura mentre ciò che gli sta intorno viene sostituito. Le misure eseguite in seguito su altre malattie hanno precisato l’osservazione: nel 2003 Erika Hammarlund e i suoi colleghi esaminarono persone vaccinate contro il vaiolo da un mese a settantacinque anni prima, e trovarono che gli anticorpi si erano mantenuti stabili, mentre la risposta dei linfociti T diminuiva lentamente, dimezzandosi ogni otto o quindici anni.
 
 La stessa difficoltà si presenta a chi costruisce una difesa artificiale. Un sistema che rinnova i propri elementi si adatta ai cambiamenti di ciò che protegge, e insieme agli elementi perde quello che hanno imparato. Un sistema che li conserva tutti ricorda, e resta fermo al giorno in cui è stato costruito. Nel 2000 Steven Hofmeyr e Stephanie Forrest, dell’Università del New Mexico, pubblicarono il progetto di un sistema che doveva fare entrambe le cose, e lo misero alla prova sulla rete di un dipartimento.
 
 ## Il registro delle schede trovate {#registro_trovate}
 
-La risposta dello scrivano Cyperus a Ilex fu la più naturale. Bastava riaprire l’elenco delle schede vietate, fermo da mesi a undici righe, e aggiungervi ogni scheda che venisse scoperta. L’elenco poteva soltanto allungarsi, e non avrebbe dimenticato nulla. La sesta scheda, se vi fosse stata iscritta la prima volta, non sarebbe passata.
+L’elenco delle schede vietate era fermo da mesi a undici righe. Lo scrivano Cyperus diede a Ilex la risposta più naturale: bastava riaprirlo, e aggiungervi ogni scheda che venisse scoperta. L’elenco poteva soltanto allungarsi, e non avrebbe dimenticato nulla. La sesta scheda, se vi fosse stata iscritta la prima volta, non sarebbe passata.
 
-La dottoressa Silene ne riconobbe il vantaggio e fece due obiezioni. Una riga dell’elenco riconosce una sola scheda. Il rilevatore che aveva scoperto la prima ne riconosceva invece molte altre, tutte quelle che avevano in comune con esso otto posizioni contigue, e fra queste buona parte delle versioni che se ne potevano ottenere cambiando qualche foro. Era preferibile conservare il rilevatore. La seconda obiezione riguardava il luogo. Dopo l’incidente delle duecentottantaquattro copie si sapeva che le schede passavano da una macchina all’altra senza attraversare l’ufficio, e un unico ufficio non poteva vederle.
+La dottoressa Silene ne riconobbe il vantaggio e fece due obiezioni. Una riga dell’elenco riconosce una sola scheda, mentre il rilevatore che aveva scoperto la prima ne riconosceva molte altre, tutte quelle che avevano in comune con esso otto posizioni contigue, e fra queste buona parte delle versioni che se ne potevano ottenere cambiando qualche foro. Era preferibile conservare il rilevatore. La seconda obiezione riguardava il luogo. Dopo l’incidente delle duecentottantaquattro copie si sapeva che le schede passavano da una macchina all’altra senza attraversare l’ufficio, e un unico ufficio non poteva vederle.
 
 Si decise perciò di dividerlo in quattro, uno per ciascuna terrazza e uno nella sala della macchina. Ognuno ebbe cento posti e la soglia di otto posizioni, alla quale tornò anche la seconda terrazza. Ogni mattina gli apprendisti facevano passare davanti ai cento rilevatori le copie che avrebbero consegnato in giornata nella loro parte dell’isola, e se una veniva riconosciuta l’allarme, percorrendo i fogli delle consegne, valeva anche per le altre tre. Restava da stabilire chi occupasse i cento posti, e per quanto tempo.
 
 ## Cinquanta calcolatori {#lisys}
 
-Hofmeyr e Forrest avevano affrontato il problema per una rete di cinquanta calcolatori. Ciò che vi si sorveglia sono le connessioni. Ciascuna è descritta dagli indirizzi delle due macchine che si collegano e dal servizio richiesto, e il tutto viene compresso in una stringa di 49 bit. Le connessioni abituali costituiscono il proprio. Un’intrusione si manifesta di solito con connessioni insolite, per esempio con una macchina sconosciuta che interroga una dopo l’altra tutte quelle della rete, in cerca di un servizio difettoso.
+Una macchina sconosciuta interroga una dopo l’altra tutte quelle di una rete, in cerca di un servizio difettoso. È così, di solito, che un’intrusione si manifesta: con connessioni insolite. Hofmeyr e Forrest sorvegliavano perciò le connessioni, in una rete di cinquanta calcolatori. Ciascuna è descritta dagli indirizzi delle due macchine che si collegano e dal servizio richiesto, e il tutto viene compresso in una stringa di 49 bit. Le connessioni abituali costituiscono il proprio.
 
 Ogni calcolatore ospita cento rilevatori, stringhe casuali di 49 bit che riconoscono una connessione quando ne condividono dodici posizioni contigue. Fin qui il metodo è quello del capitolo 5. La novità sta nel fatto che nessuno possiede l’elenco del proprio. Le connessioni abituali si apprendono osservandole, e cambiano nel tempo, perché una macchina viene aggiunta, un utente si trasferisce, un servizio nuovo diventa consueto. Al rilevatore occorre quindi una vita, con un principio e una fine. Gli autori chiamarono ARTIS lo schema generale e LISYS la sua applicazione alle reti.
 
@@ -40,7 +40,7 @@ Nella figura vi sono quattro decisioni, e a ciascuna corrisponde un numero da sc
 
 ## I giorni di prova {#prova}
 
-Il registro del meccanico Alnus contava sessanta schede in servizio, e nel capitolo 5 i rilevatori erano stati confrontati con tutte. I quattro uffici rinunciarono al registro. Alnus cambiava le schede senza avvisare, e un elenco inesatto avrebbe prodotto rilevatori che segnalano le schede dell’isola. Un rilevatore nuovo veniva invece messo in un vassoio a parte, davanti al quale le copie passavano come davanti agli altri. Se in quei giorni ne riconosceva una finiva nella stufa, e un altro prendeva il suo posto.
+Il registro del meccanico Alnus contava sessanta schede in servizio, e nel capitolo 5 i rilevatori erano stati confrontati con tutte. I quattro uffici vi rinunciarono. Alnus cambiava le schede senza avvisare, e un elenco inesatto avrebbe prodotto rilevatori che segnalano le schede dell’isola. Un rilevatore nuovo veniva invece messo in un vassoio a parte, davanti al quale le copie passavano come davanti agli altri. Se in quei giorni ne riconosceva una finiva nella stufa, e un altro prendeva il suo posto.
 
 Una scheda dell’isola passava in media una volta ogni due giorni. In un solo giorno di prova un rilevatore ne incontra perciò meno di metà, e può entrare in servizio pur riconoscendone una che non ha visto. La segnalerà la prima volta che la incontra, e l’allarme sarà falso.
 
@@ -71,7 +71,7 @@ Con quattro giorni di prova il primo campione dà 0,71 falsi allarmi al giorno. 
 Ogni durata della prova corrisponde a un punto. La linea è la previsione del calcolo che segue, i cerchi sono medie di cento simulazioni.
 ```
 
-L’articolo del 2000 permette di controllare il conto su un caso reale. Una prova di quattro giorni seguita da quattordici di servizio occupa quattro giorni su diciotto, il 22% del tempo. La quota di rilevatori immaturi misurata da Hofmeyr e Forrest fu del 23%, con un’incertezza di un punto. Sull’isola è maggiore perché le sessanta schede escludono molti candidati, e occorrono in media quasi tre candidati perché uno superi la prova.
+L’articolo del 2000 permette di controllare il conto su un caso reale. Una prova di quattro giorni seguita da quattordici di servizio occupa quattro giorni su diciotto, il 22% del tempo; la quota di rilevatori immaturi misurata da Hofmeyr e Forrest fu del 23%, con un’incertezza di un punto. Sull’isola è maggiore perché le sessanta schede escludono molti candidati, e ne occorrono in media quasi tre perché uno superi la prova.
 
 ```calcolo titolo="Il numero atteso di falsi allarmi"
 Due schede casuali hanno otto posizioni contigue uguali con probabilità $P_M = 5/256$. Un candidato riconosce quindi in media $\lambda = 60 \, P_M \approx 1{,}17$ schede dell’isola. Una scheda che passa in $a$ copie al giorno in media, con legge di Poisson, non si presenta affatto in $T$ giorni con probabilità $e^{-a T}$. Il candidato supera la prova se non ne incontra alcuna, cioè con probabilità
@@ -83,13 +83,13 @@ Per $a = 1/2$ e $T = 4$ si ha $\pi \approx 0{,}36$. Un rilevatore che l’ha sup
 Ogni giorno di prova in più riduce le schede sconosciute di un fattore $e^{-a} \approx 0{,}61$. I falsi allarmi diminuiscono quindi in modo esponenziale, mentre il tempo sottratto al servizio cresce soltanto in proporzione.
 ```
 
-Una prova più lunga sembra allora sempre conveniente, purché l’ufficio abbia posti a sufficienza. Silene la fissò in quattro giorni, e rimandò la decisione definitiva a quando avesse capito che cosa accade alle schede estranee.
+Una prova più lunga sembra allora sempre conveniente, purché l’ufficio abbia posti a sufficienza. Silene la fissò in quattro giorni. Rimandò la decisione definitiva a quando avesse capito che cosa accade alle schede estranee.
 
 ## Il ricambio dei rilevatori {#ricambio}
 
-Un rilevatore che ha superato la prova e non ha dato falsi allarmi non presenta alcun difetto. Alnus, che avrebbe tenuto in funzione una pompa in quelle condizioni fino a consumarla, domandò per quale ragione dovesse essere sostituito dopo due settimane.
+Un rilevatore che ha superato la prova e non ha dato falsi allarmi non presenta alcun difetto. Alnus avrebbe tenuto in funzione una pompa in quelle condizioni fino a consumarla, e domandò per quale ragione dovesse essere sostituito dopo due settimane.
 
-La ragione riguarda le schede che l’ufficio lascia passare. Cento rilevatori con soglia di otto posizioni riconoscono circa due terzi delle schede estranee, e un terzo sfugge. Se i rilevatori restano gli stessi, sono sempre le stesse a sfuggire. Una scheda passata una volta passerà ogni volta, e chi l’ha messa in circolazione, avendolo scoperto, può servirsene quanto vuole. Hofmeyr e Forrest giustificano con questo argomento la durata limitata dei loro rilevatori. Una difesa che cambia ha altrettante lacune di una difesa fissa, e nessuno può sapere dove si troveranno domani.
+La ragione riguarda le schede che l’ufficio lascia passare. Cento rilevatori con soglia di otto posizioni riconoscono circa due terzi delle schede estranee, e un terzo sfugge. Se i rilevatori restano gli stessi, sono sempre le stesse a sfuggire: una scheda passata una volta passerà ogni volta, e chi l’ha messa in circolazione, avendolo scoperto, può servirsene quanto vuole. Hofmeyr e Forrest giustificano con questo argomento la durata limitata dei loro rilevatori. Una difesa che cambia ha altrettante lacune di una difesa fissa, e nessuno può sapere dove si troveranno domani.
 
 ```banco nome=ricambio titolo="Venti schede che ritornano" vista=office
 // Venti schede estranee arrivano più volte davanti a rilevatori che vengono sostituiti.
@@ -124,7 +124,7 @@ Dopo il primo arrivo resta sconosciuto il 35,5% delle schede. Se a ogni ritorno 
 Fra un arrivo e il successivo trascorrono in media venti giorni, e un rilevatore su quattro è ancora al proprio posto, poiché $e^{-20/14} \approx 0{,}24$. Vi è poi una causa che il tempo non elimina. Una scheda estranea simile a molte schede dell’isola può essere riconosciuta soltanto da pochi rilevatori, giacché quasi tutti quelli adatti vengono scartati durante la prova. Le schede facili vengono scoperte al primo o al secondo arrivo, e fra quelle rimaste le difficili sono sempre più numerose. Al limite si trovano le lacune del capitolo 5, che nessun rilevatore ammesso riconosce.
 ```
 
-Le lacune non dipendono dal ricambio, perché derivano dal registro. Quella dell’isola ne ammette 258, quattro ogni mille schede estranee, e le ammette per tutti e quattro gli uffici. Hofmeyr e Forrest vi posero rimedio facendo leggere a ogni calcolatore le connessioni a modo proprio, con le posizioni rimescolate secondo un ordine diverso.
+Dalle lacune il ricambio non protegge, perché esse derivano dal registro. Quella dell’isola ne ammette 258, quattro ogni mille schede estranee, e le ammette per tutti e quattro gli uffici. Hofmeyr e Forrest vi posero rimedio facendo leggere a ogni calcolatore le connessioni a modo proprio, con le posizioni rimescolate secondo un ordine diverso.
 
 ```avanzato titolo="Quattro uffici, quattro modi di leggere"
 Si supponga che ogni ufficio legga le sedici posizioni in un ordine fissato a caso, uguale per le schede e per i rilevatori. Otto posizioni contigue per un ufficio sono sparse per un altro. Il registro è lo stesso, e i blocchi di otto posizioni che se ne ricavano sono differenti, sicché ogni ufficio ha lacune proprie.
@@ -134,7 +134,7 @@ Esaminando tutte le 65.536 stringhe, il registro dell’isola ha 258 lacune nell
 
 ## Una scheda abituale {#abitudine}
 
-Cyperus, che teneva il conto degli arrivi, notò un’eccezione. Una scheda di provenienza ignota passava quasi ogni mattina dall’ufficio della terrazza inferiore, e non era mai stata segnalata. Apparteneva a un ventilatore arrivato con l’ultimo battello, e Alnus confermò di non averla mai iscritta nel registro.
+Quasi ogni mattina una scheda di provenienza ignota passava dall’ufficio della terrazza inferiore, e non era mai stata segnalata. La notò Cyperus, che teneva il conto degli arrivi. Apparteneva a un ventilatore arrivato con l’ultimo battello, e Alnus confermò di non averla mai iscritta nel registro.
 
 Il ricambio spiega l’accaduto. Un rilevatore capace di riconoscerla avrebbe dovuto trascorrere quattro giorni in prova senza incontrarla. Una scheda che passa ogni giorno elimina tutti i rilevatori che la riguardano prima che entrino in servizio, esattamente come fanno le schede dell’isola. La prova non sa distinguere ciò che è proprio da ciò che è frequente.
 
@@ -142,7 +142,7 @@ Il ricambio spiega l’accaduto. Un rilevatore capace di riconoscerla avrebbe do
 La scoperta di una scheda estranea dipende da quanto spesso ritorna. Sull’asse orizzontale ogni segno vale il doppio del precedente.
 ```
 
-Una scheda che ritorna ogni due mesi viene scoperta nel 65% degli arrivi. Se ritorna ogni due giorni la quota scende al 22%, se ritorna ogni giorno al 5%. Per un ventilatore nuovo questo comportamento è desiderabile, dal momento che l’ufficio si adegua a un cambiamento che nessuno gli ha comunicato. Per una scheda dannosa è una falla. Chi volesse introdurne una potrebbe farla circolare a lungo prima che cominci ad agire, e l’ufficio imparerebbe a tollerarla.
+Una scheda che ritorna ogni due mesi viene scoperta nel 65% degli arrivi. Se ritorna ogni due giorni la quota scende al 22%, se ritorna ogni giorno al 5%. Per un ventilatore nuovo questo comportamento è desiderabile, dal momento che l’ufficio si adegua a un cambiamento che nessuno gli ha comunicato. Per una scheda dannosa è una falla: chi volesse introdurne una potrebbe farla circolare a lungo prima che cominci ad agire, e l’ufficio imparerebbe a tollerarla.
 
 L’organismo si trova davanti alla stessa ambiguità, e il capitolo 5 ne ha dato un esempio con i topi di Billingham, Brent e Medawar, che accettavano da adulti il tessuto incontrato prima della nascita. La curva superiore della figura mostra che cosa cambia quando l’ufficio conserva una parte dei rilevatori che hanno avuto successo. Per comprenderla occorre prima stabilire che cosa sia un successo.
 
@@ -181,13 +181,13 @@ show "schede estranee scoperte" found(W, X);
 
 Chiedendo tre copie invece di una i falsi allarmi passano da 0,69 a 0,14 al giorno, un quinto, e le schede scoperte dal 67 al 63%. Lo scambio è vantaggioso perché le due distribuzioni della figura si sovrappongono poco in quella zona. Proseguendo diventa cattivo. Con sei copie i falsi allarmi sono scomparsi, e le scoperte si sono ridotte al 29%. Nelle prove condotte con LISYS la soglia risultò, fra tutti i meccanismi, il più efficace nel contenere i falsi allarmi.
 
-Il secondo cursore mostra a quale avversario la difesa resta esposta. Una scheda che arriva in due copie al giorno viene scoperta nel 22% dei casi, una che arriva in una copia sola quasi mai. Hofmeyr e Forrest lo dichiarano apertamente. Un aggressore abbastanza paziente può distribuire la propria attività nel tempo, e rimanere sotto qualunque soglia che tolleri il rumore di una rete normale.
+Il secondo cursore mostra a quale avversario la difesa resta esposta. Una scheda che arriva in due copie al giorno viene scoperta nel 22% dei casi, una che arriva in una copia sola quasi mai. Hofmeyr e Forrest lo dichiarano apertamente: un aggressore abbastanza paziente può distribuire la propria attività nel tempo, e rimanere sotto qualunque soglia che tolleri il rumore di una rete normale.
 
 ## Il secondo segnale {#conferma}
 
 Quando un rilevatore dava l’allarme, Silene andava a vedere. Se la scheda apparteneva all’isola il rilevatore finiva nella stufa, se era estranea veniva lodato. La verifica costava tempo, e aveva un effetto che si coglie immaginando di abolirla. Un rilevatore che riconosce una scheda dell’isola la segnala il 39% dei giorni, e senza verifica lo farebbe per tutte le due settimane della sua vita, all’incirca cinque volte. Con la verifica lo fa una volta sola.
 
-Nel 1970 Peter Bretscher e Melvin Cohn avevano attribuito al sistema immunitario un controllo dello stesso genere. Un linfocita che riconosce il proprio antigene riceve un primo segnale. Se ne riceve anche un secondo, di altra origine, si attiva. Se il primo rimane solo, il linfocita viene reso inattivo. I linfociti pericolosi sfuggiti al timo si eliminerebbero quindi da sé, alla prima occasione in cui riconoscono qualcosa che nessun altro ha trovato sospetto.
+Nel 1970 Peter Bretscher e Melvin Cohn avevano attribuito al sistema immunitario un controllo dello stesso genere. Un linfocita che riconosce il proprio antigene riceve un primo segnale; se ne riceve anche un secondo, di altra origine, si attiva, e se il primo rimane solo viene reso inattivo. I linfociti pericolosi sfuggiti al timo si eliminerebbero quindi da sé, alla prima occasione in cui riconoscono qualcosa che nessun altro ha trovato sospetto.
 
 LISYS imita il meccanismo, e affida il secondo segnale a una persona. All’operatore non si chiede di rispondere ai falsi allarmi. Se entro un giorno non conferma, il rilevatore muore. Nelle misure del 2000 l’accorgimento divide per tre i falsi allarmi. Vi si nasconde un’ipotesi che i calcoli di questo capitolo condividono, cioè che chi verifica non sbagli mai e sia sempre presente.
 
@@ -199,11 +199,11 @@ Un rilevatore confermato ha superato la prova più severa fra quelle disponibili
 Sedici posti di un ufficio, seguiti per ottanta giorni. La linea che attraversa la figura è il rilevatore conservato.
 ```
 
-I due privilegi rispondono a difetti diversi. La lunga vita fa sì che il rilevatore sia ancora presente quando la scheda ritorna. La soglia ridotta permette di scoprirla alla prima copia, quando le altre sono ancora da fabbricare. Il capitolo 6 ha mostrato quanto valga quest’ultimo vantaggio, poiché il numero di macchine colpite dipende dal tempo che precede la scoperta.
+I due privilegi rispondono a difetti diversi. La lunga vita fa sì che il rilevatore sia ancora presente quando la scheda ritorna. La soglia ridotta permette di scoprirla alla prima copia, quando le altre sono ancora da fabbricare; il capitolo 6 ha mostrato quanto valga quest’ultimo vantaggio, poiché il numero di macchine colpite dipende dal tempo che precede la scoperta.
 
-Hofmeyr e Forrest misurarono l’effetto complessivo con mille connessioni estranee generate a caso. Al primo passaggio ne fu riconosciuto il 25%. Venti giorni più tardi, con una memoria che poteva occupare al massimo un decimo dei rilevatori, le stesse connessioni furono presentate di nuovo, e ne fu riconosciuto il 75%.
+Hofmeyr e Forrest misurarono l’effetto complessivo con mille connessioni estranee generate a caso. Al primo passaggio ne fu riconosciuto il 25%. Venti giorni più tardi, con una memoria che poteva occupare al massimo un decimo dei rilevatori, le stesse connessioni furono presentate di nuovo. Ne fu riconosciuto il 75%.
 
-Ilex ebbe così la risposta che attendeva. In ciascun ufficio una parte dei cento posti sarebbe spettata ai rilevatori che avevano scoperto qualcosa. Rimaneva da decidere quanti posti concedere, e Cyperus osservò che ogni posto dato alla memoria era tolto alla ricerca di schede nuove.
+Ilex ebbe così la risposta che attendeva. In ciascun ufficio una parte dei cento posti sarebbe spettata ai rilevatori che avevano scoperto qualcosa. Rimaneva da decidere quanti concederne, e Cyperus osservò che ogni posto dato alla memoria era tolto alla ricerca di schede nuove.
 
 ```banco nome=memoria titolo="I posti della memoria" vista=office
 // Due schede estranee su tre sono già arrivate in passato. I rilevatori che le scoprono possono essere conservati.
@@ -234,13 +234,13 @@ show "posti occupati dalla memoria" kept(W);
 show "falsi allarmi al giorno" mistakes(W);
 ```
 
-La proporzione fra ritorni e novità è quella suggerita dai virus del 1995, dieci dei quali avevano causato più di due incidenti su tre. Senza memoria vengono scoperti il 60% dei ritorni, con venti posti il 91%. I primi dieci posti danno la maggior parte del guadagno, perché dieci sono le schede da ricordare. Il timore di Cyperus si rivela infondato. Le schede nuove scoperte passano dal 63 al 70%. Un rilevatore conservato riconosce anche schede diverse da quella che gli ha procurato il posto, ed è sempre in servizio, mentre gli altri trascorrono un terzo del tempo in prova.
+La proporzione fra ritorni e novità è quella suggerita dai virus del 1995, dieci dei quali avevano causato più di due incidenti su tre. Senza memoria vengono scoperti il 60% dei ritorni, con venti posti il 91%. I primi dieci posti danno la maggior parte del guadagno, perché dieci sono le schede da ricordare. Il timore di Cyperus si rivela infondato, dal momento che le schede nuove scoperte passano dal 63 al 70%: un rilevatore conservato riconosce anche schede diverse da quella che gli ha procurato il posto, ed è sempre in servizio, mentre gli altri trascorrono un terzo del tempo in prova.
 
 Oltre i venti posti non accade più nulla. Portando il cursore a cinquanta la memoria continua a occuparne in media diciassette, dato che un nuovo rilevatore viene conservato soltanto se la scheda non era già ricordata. La memoria cresce finché ha qualcosa da aggiungere, e il limite serve per i casi in cui le schede estranee siano moltissime. Quando lo si raggiunge, ARTIS sacrifica la memoria rimasta inattiva più a lungo.
 
 ## Un’isola che cambia {#cambiamento}
 
-Se le cose stessero così converrebbe conservare tutto ciò che ha avuto successo, e il ricambio avrebbe soltanto il compito di riempire i vuoti. Il secondo cursore del banco introduce la circostanza che lo impedisce. Alnus sostituiva di continuo qualche scheda, e un rilevatore conservato non aveva mai visto quelle nuove. Aveva superato la prova con le schede di allora.
+Alnus sostituiva di continuo qualche scheda, e un rilevatore conservato non aveva mai visto quelle nuove. Aveva superato la prova con le schede di allora. Senza questa circostanza converrebbe conservare tutto ciò che ha avuto successo, e il ricambio avrebbe soltanto il compito di riempire i vuoti; il secondo cursore del banco la introduce.
 
 Portando a una su cento la quota di schede sostituite ogni giorno, i ritorni scoperti scendono dal 91 al 75%. Con cinque su cento sono il 62%, come in un ufficio senza memoria. Nello stesso tempo i posti occupati si riducono a sette e poi a due. Nessuno ha deciso di svuotarli. Una memoria dà l’allarme alla prima copia, e basta che l’isola adotti una scheda che le somiglia perché l’allarme sia falso, la verifica lo smentisca e il rilevatore venga perduto.
 
@@ -258,13 +258,13 @@ Con $N_S = 60$, $P_M = 5/256$ e $c = 0{,}01$ risulta $L \approx 85$ giorni. Con 
 Il conto si può controllare senza seguire alcun rilevatore. Ogni memoria perduta produce un falso allarme, e con $M$ memorie se ne attendono in più $M / L$ al giorno. Nelle simulazioni con $c = 0{,}01$ le memorie sono in media 7,3 e i falsi allarmi passano da 0,29 a 0,37 al giorno. Si ottiene $L \approx 7{,}3 / 0{,}08 \approx 90$ giorni.
 ```
 
-Ne discende una regola. Le dieci schede dell’esempio ritornano ciascuna ogni cinquanta giorni in media. Un ricordo che dura ottantacinque giorni assiste di solito al ritorno, uno che ne dura diciassette di solito è già scomparso. Conservare un rilevatore è utile quando la minaccia ritorna prima che l’isola sia cambiata abbastanza da renderlo pericoloso. La memoria di un sistema difensivo ha dunque una durata conveniente, e a fissarla è la velocità con cui cambia ciò che viene protetto.
+Ne discende una regola. Le dieci schede dell’esempio ritornano ciascuna ogni cinquanta giorni in media: un ricordo che dura ottantacinque giorni assiste di solito al ritorno, uno che ne dura diciassette di solito è già scomparso. Conservare un rilevatore è utile quando la minaccia ritorna prima che l’isola sia cambiata abbastanza da renderlo pericoloso. La memoria di un sistema difensivo ha dunque una durata conveniente. A fissarla è la velocità con cui cambia ciò che viene protetto.
 
 ## L’archivio di un batterio {#archivio}
 
-I batteri hanno risolto a modo loro il problema di quanto ricordare. Nel 2007 Rodolphe Barrangou e i suoi colleghi, che studiavano i fermenti dello yogurt, esposero alcuni batteri a un virus e coltivarono i pochi superstiti. Nel loro DNA trovarono un frammento del DNA del virus, inserito in un tratto dove altri frammenti si seguivano separati da una stessa parola, sempre uguale. Aggiungendo il frammento a un batterio sensibile lo resero resistente. Togliendolo la resistenza scompariva. Il tratto, che i biologi chiamano CRISPR, è un archivio di nemici incontrati.
+Nel DNA di alcuni batteri dello yogurt vi è un tratto nel quale brevi frammenti si seguono separati da una stessa parola, sempre uguale. Nel 2007 Rodolphe Barrangou e i suoi colleghi, che studiavano quei fermenti, esposero alcuni batteri a un virus e coltivarono i pochi superstiti. Vi trovarono inserito un frammento nuovo, ed era preso dal DNA del virus. Aggiungendo il frammento a un batterio sensibile lo resero resistente. Togliendolo la resistenza scompariva. Il tratto, che i biologi chiamano CRISPR, è un archivio di nemici incontrati.
 
-Le voci nuove si aggiungono a un capo, e all’altro le vecchie vanno perdute. Alcune proteine ne portano una copia ciascuna e percorrono la cellula. Se trovano un DNA che le corrisponde lo tagliano. L’archivio è scritto nella sostanza che i figli ereditano, e ciò lo distingue dalla memoria di LISYS e da quella dei vertebrati. Un batterio nato oggi conosce un nemico che nessuno dei batteri viventi ha incontrato.
+Le voci nuove si aggiungono a un capo, e all’altro le vecchie vanno perdute. Alcune proteine ne portano una copia ciascuna e percorrono la cellula, e se trovano un DNA che le corrisponde lo tagliano. L’archivio è scritto nella sostanza che i figli ereditano, e ciò lo distingue dalla memoria di LISYS e da quella dei vertebrati. Un batterio nato oggi conosce un nemico che nessuno dei batteri viventi ha incontrato.
 
 La maggior parte degli archivi contiene poche decine di voci. Un batterio potrebbe conservarne migliaia con poca spesa, e il banco propone una ragione per non farlo.
 
@@ -323,13 +323,13 @@ Cinque anni dopo Matthew Glickman, Justin Balthrop e Forrest ripeterono l’esam
 I cinque attacchi dell’esperimento del 2005. Per ciascuno è indicato in quante prove su centoventi il sistema ne ha segnalato almeno un pacchetto.
 ```
 
-Quattro attacchi su cinque furono segnalati nella maggior parte delle prove. Il quinto, che consisteva di dodici pacchetti in tutto, sfuggì in centodiciannove casi su centoventi. È il comportamento previsto dal cursore delle copie, giacché una soglia di cento lascia poca speranza di accorgersi di un’attività tanto breve. Il sistema segnalò nel complesso il 61% dei pacchetti ostili, con circa quattro falsi allarmi al giorno. Un metodo elementare, che ricorda i pacchetti già visti e segnala tutti gli altri, ne coglieva il 98%, e dava cento falsi allarmi al giorno.
+Quattro attacchi su cinque furono segnalati nella maggior parte delle prove. Il quinto, che consisteva di dodici pacchetti in tutto, sfuggì in centodiciannove casi su centoventi. È il comportamento previsto dal cursore delle copie, giacché una soglia di cento lascia poca speranza di accorgersi di un’attività tanto breve. Il sistema segnalò nel complesso il 61% dei pacchetti ostili, con circa quattro falsi allarmi al giorno; un metodo elementare, che ricorda i pacchetti già visti e segnala tutti gli altri, ne coglieva il 98%, e dava cento falsi allarmi al giorno.
 
-La memoria, soppressa, non fece alcuna differenza. Gli autori ne trovarono la causa nell’esperimento. Gli attacchi si seguivano a un giorno di distanza, e i rilevatori attivati dal primo erano ancora svegli all’arrivo del secondo. Un ricordo serve quando fra due incontri trascorre un tempo più lungo della vita di chi ha assistito al primo.
+La memoria, soppressa, non fece alcuna differenza. Gli autori ne trovarono la causa nell’esperimento: gli attacchi si seguivano a un giorno di distanza, e i rilevatori attivati dal primo erano ancora svegli all’arrivo del secondo. Un ricordo serve quando fra due incontri trascorre un tempo più lungo della vita di chi ha assistito al primo.
 
 La critica più radicale colpì la base del metodo. Nel 2001 Jungwon Kim e Peter Bentley applicarono la selezione negativa a stringhe più lunghe, con le quali descrivevano minuziosamente ogni connessione. Per riconoscere l’80% delle intrusioni avrebbero avuto bisogno di oltre seicento milioni di rilevatori, e il loro calcolatore ne produceva uno ogni settanta secondi circa. La fabbricazione avrebbe richiesto 1.429 anni. Ne conclusero che la selezione negativa dovesse servire a scartare i rilevatori dannosi, lasciando ad altri procedimenti il compito di trovare quelli buoni. Nel 2005 Thomas Stibor, Jonathan Timmis e Claudia Eckert giudicarono che il principio fosse stato copiato dall’organismo in modo troppo ingenuo, e che alle reti non convenisse affatto.
 
-Il giudizio va accostato a ciò che i calcoli hanno mostrato. LISYS funziona con stringhe di 49 bit, che descrivono poco. Descrivendo di più, lo spazio delle connessioni possibili cresce in modo esponenziale e i rilevatori casuali vi si disperdono. La prova, la soglia, la conferma, il ricambio e la memoria non dipendono invece dal modo in cui i rilevatori sono stati ottenuti, e si possono applicare a un repertorio costruito diversamente.
+Il giudizio va accostato a ciò che i calcoli hanno mostrato. LISYS funziona con stringhe di 49 bit, che descrivono poco; descrivendo di più, lo spazio delle connessioni possibili cresce in modo esponenziale e i rilevatori casuali vi si disperdono. La prova, la soglia, la conferma, il ricambio e la memoria sono invece indipendenti dal modo in cui i rilevatori sono stati ottenuti, e si possono applicare a un repertorio costruito diversamente.
 
 ## Un ufficio, una rete, un organismo {#paragone}
 
@@ -359,7 +359,7 @@ Il settimo anello dell’isola, la memoria, e ciò che vi corrisponde sulla Terr
 
 I quattro uffici lavorarono per tre mesi come previsto. La sesta scheda si ripresentò due volte e fu tolta alla prima copia. Ilex lesse i rapporti con soddisfazione, e chiese per quale motivo Silene continuasse ad alzarsi di notte.
 
-La risposta arrivò in autunno. Alnus aveva adattato gli orari delle cucine comuni alle giornate più corte, e la scheda nuova aveva in comune otto posizioni con quella della terza serra. La memoria dell’ufficio della terrazza inferiore la riconobbe alla prima copia. L’allarme percorse i fogli delle consegne, com’era stato stabilito, e le macchine che avevano ricevuto la scheda vennero fermate una dopo l’altra. Si trattava dei forni, delle celle frigorifere e dei bollitori che servivano novecento abitanti. Quella notte Silene dormiva.
+La risposta arrivò in autunno. Alnus aveva adattato gli orari delle cucine comuni alle giornate più corte, e la scheda nuova aveva in comune otto posizioni con quella della terza serra. La memoria dell’ufficio della terrazza inferiore la riconobbe alla prima copia. L’allarme percorse i fogli delle consegne, com’era stato stabilito, e le macchine che avevano ricevuto la scheda vennero fermate una dopo l’altra: i forni, le celle frigorifere e i bollitori che servivano novecento abitanti. Quella notte Silene dormiva.
 
 Nessuna scheda dannosa era sull’isola. Il danno, per la prima volta da quando l’ufficio esisteva, era stato prodotto per intero dalla difesa. La mattina seguente Ilex domandò quanto fosse costato, e se una scheda ostile avrebbe potuto fare di meglio.
 

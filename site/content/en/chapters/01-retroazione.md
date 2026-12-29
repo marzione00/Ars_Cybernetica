@@ -1,30 +1,30 @@
 ---
 sottotitolo: Chronicles of Themis · The engine under the volcano
-apertura: On the evening of the landing the engine’s counter read sixteen. It still read sixteen three days later, although the wind had changed twice and nobody, when questioned by the steward Ilex, remembered having touched the steam valve.
+apertura: On the evening of the landing the engine’s counter read sixteen. Three days later it still read sixteen. The wind had changed twice, and nobody, when questioned by the steward Ilex, remembered having touched the steam valve.
 copertina: macchina
 ---
 
 ## The mill at Blackfriars {#mulino}
 
-On 28 May 1788 Matthew Boulton wrote to his partner James Watt that he had seen in London, at the Albion Mill, a contrivance that kept the stones of a mill at the right distance. When the stones turn faster they tend to move apart, and the flour comes out coarse. The contrivance made use of the very speed that created the defect. Two weights hung from a rotating shaft spread out as the speed grew, and by spreading out they brought the stones together again.
+Two weights hung from a rotating shaft kept the millstones of the Albion Mill, in London, at the right distance. Matthew Boulton saw them, and on 28 May 1788 wrote of them to his partner James Watt. When millstones turn faster they tend to move apart, and the flour comes out coarse. The contrivance exploited the very speed that created the fault: as it grew the weights spread outwards, and in spreading they brought the stones together again.
 
-Watt had a similar difficulty at the time. His engines drove looms, hammers and rolling mills, and whenever a workman engaged or released a tool the common shaft slowed down or ran faster. Somebody had to stand at the steam valve and correct it by eye. In November of the same year the firm drew a device in which the weights, as they rose, closed the valve. At the beginning of 1789 it was at work, and four years later competitors were copying it.
+Watt had a similar difficulty at the time. His engines drove looms, hammers and rolling mills, and every time a workman engaged or released a tool the common shaft slowed down or sped up, while an attendant beside the steam valve had to correct it by eye. In November of the same year the firm drew a device in which the weights, by rising, closed the valve. At the beginning of 1789 it was at work. Four years later competitors were copying it.
 
 ```figura nome=sfere
 Watt’s governor. The balls turn with the engine, and their height determines how much steam passes through the pipe.
 ```
 
-The contrivance contains neither an image of the engine nor a forecast of what will happen. It reacts to a difference that has already occurred. The reaction travels along a loop, since the valve alters the speed, the speed lifts the balls and the balls move the valve. A variation that completes the circuit returns to its starting point with the opposite sign. For this reason the loop is called negative feedback, where the adjective describes a sign and says nothing of merit.
+The contrivance knows nothing of the engine. It contains no image of it, nor any forecast of what will happen, and it reacts to a difference that has already occurred. The valve changes the speed, the speed raises the balls, the balls move the valve: the reaction runs round a loop, and a variation that has gone the whole way round comes back to its starting point with the opposite sign. This is why the loop is called negative feedback. The adjective describes a sign, and says nothing of merit.
 
-It is estimated that around 1868 some seventy-five thousand governors of this kind were at work in England. In that year James Clerk Maxwell published a memoir of fourteen pages, *On Governors*, in which for the first time a physicist asked on what conditions they kept what they promised. The word *governor* comes from the Latin *gubernator*, which in its turn translates the Greek *kybernetes*, helmsman. In 1948 Norbert Wiener drew from that name the title of a book, *Cybernetics*, and recognised in Maxwell’s memoir the first important work on the subject.
+It is estimated that around 1868 some seventy-five thousand governors of this kind were at work in England. In that year James Clerk Maxwell published a memoir of fourteen pages, *On Governors*, in which for the first time a physicist asked on what conditions they kept what they promised. In the English word *governor* one recognises the Latin *gubernator*, which in turn translates the Greek *kybernetes*. It is the helmsman. In 1948 Norbert Wiener drew from that name the title of a book, *Cybernetics*, and pointed to Maxwell’s memoir as the first important work on the subject.
 
 ## An island without a governor {#themis}
 
-Ilex had landed on Themis three days before, to take up the post of steward. The island had nine hundred inhabitants, a volcano called Typhon, three greenhouses that fed it and a carefully compiled register of offices, in which a single line had been left blank. It was that of the governor. The new steward had noticed it on the first evening. He had looked for the governor’s house, first on the square by the harbour and then on the maps of the island, and had not found it.
+In the register of offices of Themis, carefully compiled, a single line had been left blank. It was that of the governor. Ilex, who had landed three days before to take up the post of steward, had noticed it on the first evening; he had looked for the governor’s house, first on the square by the harbour and then on the maps of the island, and had not found it. Themis had nine hundred inhabitants, a volcano called Typhon and three greenhouses that fed it.
 
-The island went on working all the same. He decided to begin with a more modest fact, which could be measured. A steam engine, heated by the fumaroles of Typhon, raised the water of the spring to the terraces and the greenhouses. Every hour an apprentice read the counter, and in seventy-two entries in a row the figure was sixteen turns a minute. During the second night a dry wind had risen, which parched the terraces and obliged the engine to raise more water, during the third it had dropped. Ilex sent for the mechanic Alnus and asked him who, in those hours, had governed the engine.
+The island went on working all the same. Ilex decided to begin with a more modest fact, which could be measured. A steam engine, heated by the fumaroles of Typhon, raised the water of the spring to the terraces and the greenhouses; every hour an apprentice read its counter, and in seventy-two entries in a row the figure was sixteen turns a minute. And yet during the second night a dry wind had risen, which parched the terraces and obliged the engine to raise more water, and during the third it had dropped. Ilex sent for the mechanic Alnus and asked him who, in those hours, had governed the engine.
 
-Alnus took him to the flywheel room and showed him a shaft with two brass balls. He explained that a certain quantity of steam was needed to keep the ordinary speed, and that for convenience he called it a hundred. With the dry wind more would have been needed. A wind like that of the second night took three turns from the engine, and with the valve fixed the speed would have gone down to thirteen. The balls, by sinking, had opened the valve.
+Alnus took him to the flywheel room and showed him a shaft with two brass balls. To keep the ordinary speed, he explained, a certain quantity of steam was needed, which for convenience he called a hundred; with the dry wind more would have been needed. A wind like that of the second night took three turns from the engine, and with the valve fixed the speed would have gone down to thirteen. The balls had sunk. By sinking, they had opened the valve.
 
 ```banco nome=vento titolo="The wind of the second night" vista=time
 // The speed of the engine when a dry wind rises, with a governor that is more or less strong.
@@ -55,11 +55,11 @@ With the valve fixed, that is with a strength equal to zero, the engine loses th
 The speed of the engine after the arrival of the wind, with three governors. The dashed line marks the speed that is wanted.
 ```
 
-Ilex observed that the logbook recorded sixteen turns, and not fifteen point four. Alnus replied that a second contrivance was needed to reach sixteen, and that before showing it to him it was better to understand why the first was not enough.
+The logbook recorded sixteen turns, Ilex observed, and fifteen point four is another figure. Alnus replied that to reach sixteen a second contrivance was needed. Before showing it to him, he added, it was better to understand why the first was not enough.
 
 ## The residual deviation {#scarto}
 
-The reason lies in the way in which the governor receives its orders. The valve stays more open than usual only as long as the balls stay lower than usual, and the balls stay lower only as long as the engine is slower than it should be. If the speed returned to sixteen turns the balls would rise again, the added steam would fail and the engine would slow down once more. The deviation is what keeps the valve open. A contrivance of this type needs a part of the error in order to correct the rest.
+The balls take their orders from the error. The valve stays more open than usual only as long as the balls stay lower than usual, and the balls stay lower only as long as the engine is slower than it should be; if the speed came back to sixteen turns they would rise again, the added steam would fail and the engine would slow down once more. The deviation is what keeps the valve open. A contrivance of this type needs a part of the error in order to correct the rest.
 
 ```calcolo titolo="The size of the residual deviation"
 Let $e = 16 - v$ be the deviation, $g$ the number of turns obtained from each part of steam and $K$ the strength of the governor. In steady conditions the steam is $s = 100 + K e$, and the speed is
@@ -92,9 +92,9 @@ show "deviation, in turns" h / (1 + G);
 show "steam" 100 + K * h / (1 + G);
 ```
 
-The curve goes down rapidly at first and then almost lies flat. Passing from 25 to 50 the deviation decreases from 0.6 to 0.33 turns, passing from 100 to 200 it decreases from 0.18 to 0.09. Strengthening the governor also has a price, which the calculation does not show and the previous bench makes visible. With a strength of 100 the speed no longer approaches its value in a single movement. It goes beyond it, turns back, goes beyond it again.
+The curve falls rapidly at first and then almost levels out. From 25 to 50 the deviation decreases from 0.6 to 0.33 turns, from 100 to 200 it decreases from 0.18 to 0.09. Strengthening the governor also has a price, on which the calculation is silent and which the previous bench lets one see: with a strength of 100 a single movement is no longer enough for the speed to find its value again. It goes past it, comes back, goes past it again.
 
-Maxwell separated the two cases with two words. He called *moderators* the devices like that of Watt, which reduce a deviation, and reserved the name of *governors* for those that cancel it whatever the load, within the limits of the engine. According to this distinction the most famous of governors is not a governor.
+Maxwell separated the two cases with two words. He called *moderators* the devices like that of Watt, which reduce a deviation, and kept *governors* for those that cancel it whatever the load, within the limits of the engine. According to this distinction the most famous of governors is not a governor.
 
 ```avanzato titolo="Sensitivity and gain"
 The gain also reduces the effect of what is not known about the engine. Suppose that $g$ is not known exactly and that the speed, in the absence of wind, is
@@ -110,9 +110,9 @@ If the boiler loses a tenth of its effectiveness, the engine without a governor 
 
 ## The second wheel {#memoria}
 
-Alnus called the one that carried the balls the first wheel. The second contrivance was a toothed wheel, smaller than the flywheel and almost hidden behind the boiler. It turned one way when the engine was too slow and the other way when it was too fast, and the more quickly the greater the deviation. By moving it opened or closed the same valve. When the speed was right the wheel stood still, wherever it happened to be.
+Almost hidden behind the boiler, smaller than the flywheel, there was a toothed wheel. It was the second contrivance, and Alnus called it the second wheel because the first, for him, was the one that carried the balls. It turned one way when the engine was too slow and the other way when it was too fast, the more quickly the greater the deviation, and by moving it opened or closed the same valve. When the speed was right it stood still, wherever it happened to be.
 
-The last condition sets it apart from the balls. At sixteen turns the balls have a single possible height, and the valve a single opening. The wheel can stop in any position, and keep the valve as open as is necessary even if the deviation has disappeared. The position that it has reached is the sum of all the past deviations, each multiplied by its duration.
+The last condition sets it apart from the balls. At sixteen turns the balls have a single possible height, and the valve a single opening; the wheel can stop in any position, and keep the valve as open as is necessary even if the deviation has disappeared. Its position is a memory. In it one finds the sum of all the past deviations, each multiplied by its duration.
 
 ```figura nome=ruota
 Above, the deviation; below, the position of the second wheel. The wheel stops when the deviation is zero, and not before.
@@ -130,13 +130,13 @@ $$w = \frac{h}{0.16}$$
 With $h = 3$ it is 18.75 parts of steam. The wheel now contains a measure of the wind, which nobody has communicated to it.
 ```
 
-The reservation contained in the proof is essential. It establishes where the engine will stop, if it stops, and is silent about the possibility that it may never do so. In 1866 William Siemens had described a governor of this type for clocks and telescopes, and there were others in the laboratories. They worked well in some conditions and in others began to oscillate. Maxwell’s problem arose from there.
+The proof contains an essential reservation. It establishes where the engine will stop, if it stops, and is silent about the possibility that it may never do so. A governor of this type, for clocks and telescopes, had been described by William Siemens in 1866, and there were others in the laboratories; they worked well in some conditions, and in others began to oscillate. Maxwell’s problem arose from there.
 
 ## Hunting {#caccia}
 
 The engineers of the nineteenth century called *hunting* the motion of an engine that pursues its own speed without reaching it. The Astronomer Royal George Airy had met it in 1840 in an apparatus that was to make a telescope follow the movement of the stars, and had shown by calculation that the fault lay with the governor itself.
 
-The cause is delay. When the second wheel opens the valve the engine does not run faster at once. Two minutes are needed for the steam to increase and five for the speed to feel it. In the meantime the deviation is still there, and the wheel goes on turning. When at last the right speed has been reached the valve is too far open. The engine goes beyond it, the wheel reverses its motion, and the story is repeated in the other direction.
+The cause is delay. When the second wheel opens the valve the engine does not run faster at once: two minutes are needed for the steam to increase and five for the speed to feel it, and in the meantime the deviation is still there, and the wheel goes on turning. When at last the right speed has been reached the valve is too far open. The engine goes beyond it, the wheel reverses its motion, and the story is repeated in the other direction.
 
 ```figura nome=caccia
 The speed after the arrival of the wind, with a first wheel of strength 25 and three speeds of the second.
@@ -175,9 +175,9 @@ show "steam added by the second wheel" w;
 show "accumulated deviation, in turns per minute" a;
 ```
 
-With a speed of 5 the engine returns to sixteen turns in little more than half an hour, and the second figure shows the 18.75 parts of steam that were predicted. The last figure measures how far the engine has strayed in all from the speed wanted. With 15 it finds it again after long oscillations. With 25 the oscillations grow, and towards the end of the second hour the speed swings between less than eight turns and more than twenty-five. The “Phases” view shows the same story as a spiral that closes or opens.
+With a speed of 5 the engine returns to sixteen turns in little more than half an hour, and the second figure shows the 18.75 parts of steam that were predicted; the last measures how far the engine has strayed in all from the speed wanted. With 15 it finds it again after long oscillations. With 25 the oscillations grow, and towards the end of the second hour the speed swings between less than eight turns and more than twenty-five. In the “Phases” view the same story is a spiral, which closes or opens.
 
-When the strength of the first wheel is reduced to zero the limit becomes much lower. The second by itself tolerates a speed of barely 4.4. The two have different tasks. The second cancels the deviation and tends to make the engine oscillate, the first lets a deviation remain and damps the oscillations.
+Without the strength of the first wheel the limit becomes much lower: the second by itself tolerates a speed of barely 4.4. The two have different tasks. The second cancels the deviation and tends to make the engine oscillate, the first lets a deviation remain and damps the oscillations.
 
 ```calcolo titolo="The limit of the speed"
 Write the departures from the final values as multiples of $e^{\lambda t}$. The three equations give
@@ -209,17 +209,17 @@ Maxwell obtained the condition for the third degree and declared that he had not
 The two settings as the coordinates of a plane. The straight line is the limit calculated in the box.
 ```
 
-Maxwell listed four ways in which an engine can behave after a disturbance. The departure always grows, always decreases, oscillates with a growing amplitude, oscillates with a decreasing one. Only the second and the fourth suit a governor. The list contains an observation that will be of use in all the following chapters. A loop with the right sign can be unstable, if the delay is long and the correction is energetic. Knowing the sign of a feedback is not enough to know what it will do.
+There are four ways, in Maxwell’s list, in which an engine can behave after a disturbance. The departure always grows, always decreases, oscillates with a growing amplitude, oscillates with a decreasing one; only the second and the fourth suit a governor. The list holds an observation that will be of use in all the following chapters. A loop with the right sign can be unstable, if the delay is long and the correction is energetic. Knowing the sign of a feedback is not enough to know what it will do.
 
 ## The saturation of the valve {#burrasca}
 
-On the fifth day a gale took five turns from the engine for a whole hour. Keeping sixteen would have taken more than a hundred and thirty parts of steam, and the boiler gave a hundred and twenty. The engine went on at a little more than fourteen turns, with the valve fully open. So far the logbook contained nothing strange. When the wind dropped the speed rose to nineteen, and for forty minutes it stayed above seventeen, while the inhabitants wondered what all that water was for.
+On the fifth day a gale took five turns from the engine for a whole hour. Keeping sixteen would have taken more than a hundred and thirty parts of steam, and the boiler gave a hundred and twenty; the engine went on at a little more than fourteen turns, with the valve fully open. So far the logbook contained nothing strange. Then the wind dropped. The speed rose to nineteen, and for forty minutes it stayed above seventeen, while the inhabitants wondered what all that water was for.
 
 ```figura nome=burrasca
 The speed during the gale and afterwards, with a second wheel that always turns and with one that stops when the valve cannot open any further.
 ```
 
-The second wheel had done what it had been built for. The deviation had remained for an hour, and for an hour it had added it up. At the end it was asking for more than five hundred parts of steam beyond the ordinary, of which only twenty could be given. When the wind ceased it had to travel back the whole distance before the valve began to close. Alnus added a stop, which blocks the wheel when the valve is at the end of its run.
+The second wheel had done what it had been built for. The deviation had remained for an hour, and for an hour it had added it up: at the end it was asking for more than five hundred parts of steam beyond the ordinary, of which only twenty could be given, and when the wind ceased it had to travel back the whole distance before the valve began to close. Alnus added a stop, which blocks the wheel when the valve is at the end of its run.
 
 ```banco nome=burrasca titolo="A request beyond the limit" vista=time
 // A gale asks for more steam than the boiler can give.
@@ -248,23 +248,23 @@ run 160;
 show "steam requested by the second wheel" w;
 ```
 
-When the maximum steam is raised to 140 the gale can be countered, and the difference between the two wheels disappears. The defect therefore concerns the extreme cases. A governor that has worked for years may reveal it only once, on the day when it is asked for more than it can give.
+With a maximum steam of 140 the gale can be countered, and the difference between the two wheels disappears. The defect therefore concerns the extreme cases. A governor that has worked for years may reveal it only once, on the day when it is asked for more than it can give.
 
 ## The lesson of the helmsmen {#timonieri}
 
-Correcting the course of a ship poses the same problem as correcting a speed, and makes it harder. A ship has a great inertia, and when her bow comes back towards the direction wanted it goes past it. In 1922 Nicolas Minorsky, a Russian engineer who had emigrated to the United States, published the first theoretical analysis of the automatic steering of a ship. He observed that an expert helmsman does more than look at how far the bow is off course. He looks at the speed with which it returns, and straightens the helm in advance. He also takes account of a drift that persists, and makes up for it with a slight permanent inclination.
+An expert helmsman straightens the helm in advance. It was observed by Nicolas Minorsky, a Russian engineer who had emigrated to the United States, and who in 1922 published the first theoretical analysis of the automatic steering of a ship. To correct a course is harder than to correct a speed, because a ship has a great inertia, and when her bow comes back towards the direction wanted it goes past it; the man at the helm looks at how far the bow is off course, and at the same time at the speed with which it returns. He also takes account of a drift that persists, and makes up for it with a slight permanent inclination.
 
 ```figura nome=tempi
 Three ways of reading the same deviation. The dashed line is what follows, which no governor knows.
 ```
 
-The governor that Minorsky proposed adds together three actions, one proportional to the present deviation, one to the sum of the past ones and one to the rate at which the deviation is changing. With a few adjustments it is the one found today in most industrial plants. Ilex, to whom Alnus told the story, remarked that they had begun by studying a helmsman and ended by doing without him.
+The governor that Minorsky proposed adds together three actions, proportional to the present deviation, to the sum of the past ones and to the rate at which the deviation is changing. With a few adjustments it is the one found today in most industrial plants. Alnus told the story to Ilex, who remarked that they had begun by studying a helmsman and ended by doing without him.
 
 ## A bacterium and a manager of copies {#altrove}
 
-The bacterium *Escherichia coli* swims by alternating straight stretches with tumbles that turn it at random. When the food increases the tumbles become rarer, and the bacterium goes on in the favourable direction. The signal that governs them is the activity of certain receptors. If the food grows and then stays high, the activity goes down and in a few minutes returns to its previous value. The return is exact. Without it the bacterium, once it had reached a rich place, would have used up its ability to notice that another is richer still.
+The bacterium *Escherichia coli* swims in a straight line, then performs a tumble that turns it at random, and starts swimming again. When the food increases the tumbles become rarer, and the bacterium goes on in the favourable direction. The signal that governs them is the activity of certain receptors: if the food grows and then stays high, the activity goes down and in a few minutes returns to its previous value. The return is exact. Without it the bacterium, once it had reached a rich place, would have used up its ability to notice that another is richer still.
 
-In 2000 Tau-Mu Yi, John Doyle and their colleagues showed that an exact return, maintained although the quantities of the proteins vary a great deal from one cell to another, requires a second wheel. The bacterium has one. One enzyme adds small chemical groups to the receptors at a constant rate, another removes them only from the active receptors. The number of groups added grows as long as the activity is lower than the ordinary one, decreases when it is higher, and stays still when the two are equal.
+In 2000 Tau-Mu Yi, John Doyle and their colleagues showed that an exact return, maintained although the quantities of the proteins vary a great deal from one cell to another, requires a second wheel. The bacterium has one. One enzyme adds small chemical groups to the receptors at a constant rate, another removes them only from the active receptors; the number of groups added grows as long as the activity is lower than the ordinary one, decreases when it is higher, and stays still when the two are equal.
 
 ```figura nome=batterio
 The activity of the receptors of a bacterium and the number of methyl groups, when the food increases at the fifth minute. The times are those of the model.
@@ -295,11 +295,11 @@ show "groups added" m;
 
 The final activity is always the ratio between the two speeds, and moving the first slider does not change it. The precision of the return comes from the structure of the loop. The numbers determine only its duration and its value.
 
-The same scheme governs many services on the network. A distributed program is run in several copies, and a manager decides their number so that each works, for example, at half its capacity. That of the Kubernetes system makes the calculation every fifteen seconds. It multiplies the present number of copies by the ratio between the load measured and the load desired, and rounds up. Since it starts from the present number, the manager keeps the result of all the previous corrections, like the second wheel. It inherits its defect as well. A new copy takes some time to start, and in the meantime the load still appears excessive. The designers have remedied this with a tolerance of ten per cent, within which the manager does not act, and with a wait of five minutes before the copies are reduced.
+Many services on the network are governed by the same scheme. A distributed program is run in several copies, and a manager decides their number so that each works, for example, at half its capacity. That of the Kubernetes system makes the calculation every fifteen seconds: it multiplies the present number of copies by the ratio between the load measured and the load desired, and rounds up. By starting from the present number it keeps the result of all the previous corrections, like the second wheel. It inherits its defect as well. A new copy takes some time to start, and in the meantime the load still appears excessive; the designers have remedied this with a tolerance of ten per cent, within which the manager does not act, and with a wait of five minutes before the copies are reduced.
 
 ## A lake without a keeper {#lago}
 
-There are governors poorer still. A river enters a lake, and the water leaves it through a gap in the bank. After the rains the river swells, the level rises, and the water that passes through the gap is deeper and faster. During a drought the opposite happens. The level changes much less than the river does, although nobody has built anything. James Lovelock, whom the reader will meet shortly, gave it as an example of a constancy that requires neither purpose nor design.
+There are governors poorer still. A river enters a lake, and the water leaves it through a gap in the bank. After the rains the river swells, the level rises, and the water that passes through the gap is deeper and faster; during a drought the opposite happens. The level changes much less than the river does, and nobody has built anything. James Lovelock, whom the reader will meet shortly, gave it as an example of a constancy that requires neither purpose nor design.
 
 ```banco nome=lago titolo="A gap in the bank" vista=time
 // The level of a lake when the river that fills it changes suddenly.
@@ -320,7 +320,7 @@ show "final level" h;
 show "level of equilibrium" q ^ (1 / n);
 ```
 
-With a broad flat gap a doubled river raises the level by 59%. If the gap widens upwards it raises it by 32%. A river ten times as rich takes the lake to 4.6 times the ordinary level in the first case, and to 2.5 in the second. The lake has the first wheel and lacks the second, and the deviation remains.
+With a broad flat gap a doubled river raises the level by 59%, and if the gap widens upwards it raises it by 32%. A river ten times as rich takes the lake to 4.6 times the ordinary level in the first case, and to 2.5 in the second. The lake has the first wheel. It lacks the second, and the deviation remains.
 
 ```calcolo titolo="The resistance of a lake"
 Let $h$ be the level and $Q$ the water that enters, in proportion to the ordinary values. The water leaves as $h^n$, and the equilibrium is at $h^* = Q^{1/n}$. A small change in the river is found again in the level divided by $n$,
@@ -330,7 +330,7 @@ $$\frac{\delta h}{h} = \frac{1}{n} \, \frac{\delta Q}{Q}$$
 The exponent takes the place of the strength $K$ in the first wheel. The steeper the response of the outflow, the less the level moves.
 ```
 
-An island can do the same with its inhabitants. In the 1960s Robert MacArthur and Edward Wilson considered the number of its species as the level of a lake, which new species enter from the sea and which those that disappear leave. Chapter 13 will follow its consequences.
+An island can do the same with its inhabitants. In the 1960s Robert MacArthur and Edward Wilson saw in the number of its species the level of a lake, which new species enter from the sea and which those that disappear leave. Chapter 13 will follow the consequences.
 
 From cases like these ecology has drawn a distinction that will serve until the last chapter. A frost can *determine* how many animals live in a place. Their number is *regulated* only by what acts with more force when they are many and with less when they are few. Whoever shows that living things influence the air has shown the first thing, and for the second needs another proof.
 
@@ -346,29 +346,29 @@ Living things too can hunt, in the sense of the engineers. A population that fee
 | Origin of the oscillations | The delay of the steam and of the engine | The time a copy takes to start | The delay between activity and modification of the receptors |
 | Origin of the value maintained | The builder of the engine | Whoever administers the service | Nobody, the value is the ratio between two speeds |
 
-The last row contains the most important difference. The balls have a weight that somebody has chosen so that the equilibrium should fall at sixteen turns. The manager receives a number written in a file. The bacterium possesses an equilibrium value and no trace of a choice. Natural selection may have favoured the cells in which that ratio was suitable, and the ratio has been preserved together with the genes of the two proteins.
+The last row contains the most important difference. The balls have a weight that somebody has chosen so that the equilibrium should fall at sixteen turns. The manager receives a number written in a file. The bacterium possesses an equilibrium value and no trace of a choice: natural selection may have favoured the cells in which that ratio was suitable, and the ratio has been preserved together with the genes of the two proteins.
 
-A caution follows for the biosphere. A quantity that returns to its value after a disturbance reveals a loop of negative sign. It does not reveal a purpose, nor does it show whether the value was chosen, selected or determined by the mere composition of the system. Whoever found in the history of the Earth a temperature that comes back would have found a feedback, and would still have to establish of what origin.
+A caution follows for the biosphere. A quantity that returns to its value after a disturbance reveals a loop of negative sign. On purpose it is silent, and it is silent also on the origin of the value, which may have been chosen, selected or determined by the mere composition of the system. Whoever found in the history of the Earth a temperature that comes back would have found a feedback, and would still have to establish of what origin.
 
 ## From the island to the Earth {#terra}
 
-Every chapter of Ars Cybernetica carries to the planet the result that it has just obtained. The reason is a hypothesis of 1972. The chemist James Lovelock maintained that the Earth and its inhabitants form a single system, able to keep conditions suited to life, and gave it the name of Gaia, the Greek goddess of the Earth. The hypothesis has been defended and rejected with equal energy. To judge it one must know what a regulator can do, and this is the purpose of the first thirteen chapters.
+In 1972 the chemist James Lovelock maintained that the Earth and its inhabitants form a single system, able to keep conditions suited to life, and gave it the name of Gaia, the Greek goddess of the Earth. The hypothesis has been defended and rejected with equal energy. To judge it one must know what a regulator can do, and this is the purpose of the first thirteen chapters. Every chapter of Ars Cybernetica therefore carries to the planet the result that it has just obtained.
 
 ```figura nome=isola_1
 The first loop of the island, the engine, and what answers to it on the Earth.
 ```
 
-A regulator like that of Watt the Earth certainly possesses, and life has no part in it. A warmer body emits more heat. For every degree of warming the planet sends back to space about 3.3 more watts for each square metre. This is the strength $K$ of the regulator. A doubling of carbon dioxide retains about four watts for each square metre, which take the place of the wind. The deviation that remains would be $4/3.3 \approx 1.2$ degrees. Other loops, which the fourth part will deal with, bring it to about three.
+A regulator like that of Watt the Earth certainly possesses, and life has no part in it. A warmer body emits more heat. For every degree of warming the planet sends back to space about 3.3 more watts for each square metre, and this is the strength $K$ of its regulator; a doubling of carbon dioxide retains about four watts for each square metre, which take the place of the wind. The deviation that remains would be $4/3.3 \approx 1.2$ degrees. Other loops, which the fourth part will deal with, bring it to about three.
 
-The Earth thus has a first wheel. Whether it has a second one too, which sums the deviations over time and cancels them, is a question on the scale of a billion years, and the stones of chapter 16 will answer it.
+The Earth thus has a first wheel. Whether it has a second one too, which sums the deviations over time and cancels them, is a question on the scale of a billion years. The stones of chapter 16 will answer it.
 
 ## The pipes of the first greenhouse {#tubi}
 
 Ilex was satisfied. The speed maintained itself because somebody, in a workshop on the mainland, had calculated the weight of two balls, the speed of a wheel and the position of a stop. He wrote in the logbook that the engine was governed by a design, and that the designer had never set foot on the island.
 
-Alnus did not share his peace of mind. The first greenhouse, called Hedera after the ivy that covered its panes, had four tanks connected by pipes, and each poured water into the others according to its own level. The connections had been refitted in haste, on the night before Ilex landed, by a workman who possessed no plan. Some were probably reversed. In a reversed loop every deviation is added to the one before, and a tank should have overflowed within a few hours.
+Alnus did not share his peace of mind. The first greenhouse, called Hedera after the ivy that covered its panes, had four tanks connected by pipes, and each poured water into the others according to its own level. The connections had been refitted hurriedly, on the night before Ilex landed, by a workman who possessed no plan, and some were probably reversed. In a reversed loop every deviation is added to the one before. A tank should have overflowed within a few hours.
 
-Five days had passed, and no tank had overflowed. Alnus had found, under each, a box with twenty-five contacts and a pointer that now and then jumped by itself. Ilex wished to know how an apparatus could correct a fault of which nobody, not even the man who had built it, knew the nature.
+Five days had passed, and no tank had overflowed. Under each of them Alnus had found a box with twenty-five contacts and a pointer that now and then jumped by itself. Ilex wished to know how an apparatus could correct a fault of which nobody, not even the man who had built it, knew the nature.
 
 ## Exercises {#esercizi}
 

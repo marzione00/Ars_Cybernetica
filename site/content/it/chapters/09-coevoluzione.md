@@ -6,7 +6,7 @@ copertina: corsa
 
 ## La regina e i mammiferi {#regina}
 
-Nel secondo libro di Alice la Regina Rossa prende la bambina per mano e la trascina in una corsa sfrenata. Quando si fermano Alice si accorge che sono ancora sotto lo stesso albero. In quel paese, le spiega la Regina, occorre correre con tutte le proprie forze per restare nello stesso posto. Lewis Carroll pubblicò la scena nel 1871. Un secolo più tardi un paleontologo di Chicago, Leigh Van Valen, la scelse per dare un nome a un risultato che lo aveva sorpreso.
+La Regina Rossa prende Alice per mano e la trascina in una corsa sfrenata. Quando si fermano la bambina si accorge che sono ancora sotto lo stesso albero. In quel paese, le spiega la Regina, occorre correre con tutte le proprie forze per restare nello stesso posto. Lewis Carroll pubblicò la scena nel 1871, nel secondo libro di Alice, e un secolo più tardi un paleontologo di Chicago, Leigh Van Valen, la scelse per dare un nome a un risultato che lo aveva sorpreso.
 
 Van Valen aveva raccolto le date di comparsa e di scomparsa di oltre venticinquemila gruppi di organismi fossili. Per ciascun gruppo si era chiesto quanti dei suoi generi fossero ancora presenti dopo un milione di anni dalla comparsa, dopo due, dopo dieci. Una specie che esiste da molto tempo ha superato molte prove, e ci si aspetterebbe che la sua probabilità di estinguersi diminuisca con l’età. I conti dicevano altro. Dei 1.585 generi di mammiferi ne restava la metà dopo tre milioni di anni, la metà della metà dopo sei, e così di seguito. L’età non recava alcun vantaggio.
 
@@ -14,13 +14,13 @@ Van Valen aveva raccolto le date di comparsa e di scomparsa di oltre venticinque
 Il numero dei generi di mammiferi che sopravvivono a una data età. La scala verticale è logaritmica, e una probabilità di estinzione costante vi appare come una retta.
 ```
 
-L’articolo uscì nel 1973 nel primo volume di una rivista che Van Valen aveva fondato da sé. La spiegazione che vi si propone attribuisce il risultato agli altri organismi. Se una specie migliora, l’ambiente delle specie con cui interagisce peggiora di altrettanto. Ciascuna deve cambiare di continuo per conservare le stesse probabilità di sopravvivere, e il tempo trascorso non si accumula in alcun vantaggio.
+L’articolo uscì nel 1973 nel primo volume di una rivista che Van Valen aveva fondato da sé. La spiegazione che vi si propone attribuisce il risultato agli altri organismi: se una specie migliora, l’ambiente delle specie con cui interagisce peggiora di altrettanto. Ciascuna deve cambiare di continuo per conservare le stesse probabilità di sopravvivere, e il tempo trascorso non si accumula in alcun vantaggio.
 
 La regolarità della retta è stata discussa. Già nel 1975 John Sepkoski sostenne che la maggior parte di quelle curve si incurva. La spiegazione ha avuto miglior fortuna del fatto che doveva spiegare. Il capitolo ne esamina il contenuto con i mezzi del calcolo, e cerca di stabilire quanto costi, a chi corre, la presenza di un altro che corre.
 
 ## Il fango di Heverlee {#stagno}
 
-Una corsa fra organismi dura di solito troppo a lungo per essere osservata, e i suoi partecipanti di un tempo sono scomparsi. In uno stagno presso Lovanio, a Heverlee, non è così. Vi abitano le dafnie, crostacei lunghi pochi millimetri, e un batterio, *Pasteuria ramosa*, che le rende sterili. Sia le dafnie sia il batterio producono forme di riposo che cadono sul fondo e vi restano vive per decenni. Il fango si deposita uno strato sopra l’altro, e conserva in ordine le due popolazioni.
+Sul fondo di uno stagno presso Lovanio, a Heverlee, il fango si deposita uno strato sopra l’altro, e conserva in ordine due popolazioni di nemici. Le dafnie sono crostacei lunghi pochi millimetri. Un batterio, *Pasteuria ramosa*, le rende sterili. Sia le une sia l’altro producono forme di riposo che cadono sul fondo e vi restano vive per decenni. Una corsa fra organismi dura di solito troppo a lungo per essere osservata, e i suoi partecipanti di un tempo sono scomparsi; qui si possono risvegliare.
 
 Ellen Decaestecker e i suoi colleghi estrassero il fango in colonne, le tagliarono in strati di due centimetri, corrispondenti ciascuno a un periodo da due a quattro anni, e risvegliarono ciò che contenevano. Poterono così esporre le dafnie di uno strato ai batteri del medesimo strato, a quelli di uno precedente e a quelli di uno successivo. Nessuno di questi ultimi due incontri era mai avvenuto nello stagno.
 
@@ -28,15 +28,15 @@ Ellen Decaestecker e i suoi colleghi estrassero il fango in colonne, le tagliaro
 La quota media di dafnie infettate. Gli ospiti provengono da uno strato di fango, i parassiti dallo stesso strato o da quelli vicini.
 ```
 
-I batteri contemporanei infettavano il 65% degli ospiti, quelli del passato il 55%, quelli del futuro il 57%. Un parassita è dunque adatto all’ospite del proprio tempo, e perde efficacia quando l’ospite cambia. Il confronto fra gli strati rivelò anche un secondo fatto. Dal più antico al più recente la capacità di infettare i contemporanei era rimasta quasi la stessa. I due avversari si erano trasformati per decenni senza che il risultato dei loro incontri si spostasse.
+I batteri contemporanei infettavano il 65% degli ospiti, quelli del passato il 55%, quelli del futuro il 57%. Un parassita è dunque adatto all’ospite del proprio tempo, e perde efficacia quando l’ospite cambia. Il confronto fra gli strati rivelò anche un secondo fatto: dal più antico al più recente la capacità di infettare i contemporanei era rimasta quasi la stessa. I due avversari si erano trasformati per decenni, e il risultato dei loro incontri era rimasto al suo posto.
 
 In Australia la stessa vicenda fu provocata dagli uomini. Nel 1950 il virus della mixomatosi venne liberato per ridurre il numero dei conigli. Il ceppo impiegato uccideva quasi ogni animale infettato, il 99,8% negli esperimenti. Nel giro di pochi anni prevalsero ceppi meno letali, che lasciavano al coniglio il tempo di trasmetterli, e in seguito i conigli divennero più resistenti. Da allora sia il virus sia l’ospite hanno continuato a cambiare.
 
-Il parassita della malaria si difende cambiando maschera. Vive nei globuli rossi, sulla cui superficie sporge una sua proteina, che le difese imparano a riconoscere. Possiede una sessantina di ricette diverse della stessa proteina e ne usa una alla volta. Quando gli anticorpi contro la prima abbondano, i pochi parassiti che sono passati a un’altra si moltiplicano. Il virus dell’influenza fa di più. Il suo messaggio è diviso in otto pezzi, e se due virus diversi entrano nella stessa cellula ne escono figli con pezzi dell’uno e dell’altro. Oltre ai piccoli cambiamenti di ogni anno può così comparire in una volta sola una forma che nessuno ha mai incontrato.
+Il parassita della malaria si difende cambiando maschera. Vive nei globuli rossi, sulla cui superficie sporge una sua proteina, che le difese imparano a riconoscere; possiede una sessantina di ricette diverse della stessa proteina e ne usa una alla volta, e quando gli anticorpi contro la prima abbondano i pochi parassiti che sono passati a un’altra si moltiplicano. Il virus dell’influenza fa di più. Il suo messaggio è diviso in otto pezzi, e se due virus diversi entrano nella stessa cellula ne escono figli con pezzi dell’uno e dell’altro. Oltre ai piccoli cambiamenti di ogni anno può così comparire in una volta sola una forma che nessuno ha mai incontrato.
 
 ## La scheda riscritta {#versioni}
 
-Su Themis la dottoressa Silene cominciò dalla domanda di Ilex che si poteva calcolare. Una scheda ha sedici posizioni. L’ufficio conserva la memoria di ogni scheda dannosa scoperta, e una memoria riconosce qualunque scheda che abbia otto posizioni contigue uguali alla propria. Chi scrive la scheda deve dunque alterarla in modo che differisca da tutte le versioni già usate in ogni gruppo di otto posizioni. Occorreva sapere quante volte possa riuscirvi.
+Una scheda ha sedici posizioni. L’ufficio conserva la memoria di ogni scheda dannosa scoperta, e una memoria riconosce qualunque scheda che abbia otto posizioni contigue uguali alla propria; chi scrive deve dunque alterare la sua in modo che differisca da tutte le versioni già usate in ogni gruppo di otto posizioni. Quante volte può riuscirvi? Era, fra le domande di Ilex, quella che si poteva calcolare, e la dottoressa Silene cominciò da lì.
 
 Il meccanico Alnus fornì il dato che mancava. Aveva provato la scheda su una macchina isolata, cambiando un foro per volta, e aveva trovato che gli orari sbagliati dipendevano dalle posizioni dalla quinta alla decima. Le altre dieci si potevano modificare senza che il danno cessasse. Le sei centrali dovevano restare com’erano, altrimenti la scheda sarebbe diventata innocua.
 
@@ -44,7 +44,7 @@ Il meccanico Alnus fornì il dato che mancava. Aveva provato la scheda su una ma
 Le versioni della scheda della terza serra. Le posizioni dalla quinta alla decima, in rosso, sono quelle dalle quali dipende il danno.
 ```
 
-Le versioni possibili sono quattro. Il risultato sembra incompatibile con le dieci posizioni libere, che consentono 1.024 scritture diverse. A limitarlo è una sola finestra di otto posizioni, quella che va dalla quinta alla dodicesima. Sei delle sue posizioni sono obbligate, e le due rimanenti ammettono quattro combinazioni. Alla quinta versione una di esse si ripete, e la memoria corrispondente riconosce la scheda. Si comprende anche perché due fori fossero bastati la prima volta. Uno precedeva la parte dannosa e uno la seguiva, e ogni finestra di otto posizioni ne conteneva almeno uno.
+Le versioni possibili sono quattro. Il risultato sembra incompatibile con le dieci posizioni libere, che consentono 1.024 scritture diverse. A limitarlo è una sola finestra di otto posizioni, quella che va dalla quinta alla dodicesima: sei delle sue posizioni sono obbligate, e le due rimanenti ammettono quattro combinazioni. Alla quinta versione una di esse si ripete, e la memoria corrispondente riconosce la scheda. Si comprende anche perché due fori fossero bastati la prima volta. Uno precedeva la parte dannosa e uno la seguiva, e ogni finestra di otto posizioni ne conteneva almeno uno.
 
 ```calcolo titolo="Il numero delle versioni"
 Sia $\ell$ il numero delle posizioni, $r$ la soglia di riconoscimento e $f_i$ il numero delle posizioni che si possono cambiare nella finestra di $r$ posizioni che comincia dalla $i$. Due versioni non si riconoscono a vicenda soltanto se differiscono in ogni finestra. Nella finestra $i$ si possono scrivere $2^{f_i}$ combinazioni diverse, e ciascuna può essere usata una volta. Il numero $V$ delle versioni soddisfa perciò
@@ -75,7 +75,7 @@ let V = versions(M, r);
 show "versioni possibili" size(V);
 ```
 
-Abbassando la soglia a sei la scheda ha una sola versione, poiché una finestra può contenere la parte dannosa e nient’altro. A dieci le versioni diventano sedici. Una soglia bassa sembrerebbe quindi preferibile, e il capitolo 5 ne ha già mostrato il prezzo. Con sei posizioni contigue ogni memoria riconoscerebbe anche una scheda dell’isola su undici, e i falsi allarmi sarebbero continui.
+Abbassando la soglia a sei la scheda ha una sola versione, poiché una finestra può contenere la parte dannosa e nient’altro. A dieci le versioni diventano sedici. Una soglia bassa sembrerebbe quindi preferibile, e il capitolo 5 ne ha già mostrato il prezzo: con sei posizioni contigue ogni memoria riconoscerebbe anche una scheda dell’isola su undici, e i falsi allarmi sarebbero continui.
 
 ```avanzato titolo="L’accessibilità delle versioni"
 Si supponga che ogni posizione sia libera e che siano già state scritte $v < 2^r$ versioni, scelte comunque purché nessuna riconosca un’altra. Ne esiste sempre una ulteriore. Si associ a ogni combinazione di $r - 1$ posizioni un nodo e a ogni combinazione di $r$ un arco, che conduce dal nodo formato dalle prime $r - 1$ a quello formato dalle ultime. In una scheda le finestre successive formano un cammino di $\ell - r + 1$ archi, uno per ciascuna finestra.
@@ -85,13 +85,13 @@ Nella finestra $i$ gli archi già percorsi sono $v$, tutti diversi. In ogni nodo
 Le versioni sono esattamente $2^r$, qualunque sia l’ordine in cui chi scrive le sceglie. Con alcune posizioni obbligate l’argomento cade, perché un nodo può avere due archi in entrata e uno in uscita, e chi sceglie male può fermarsi prima di $2^f$.
 ```
 
-La previsione fu confermata. La scheda della terza serra ricomparve altre due volte su battelli diversi, sempre riscritta, e ogni volta l’ufficio impiegò alcuni giorni a scoprirla. Dopo la quarta versione non si ripresentò. Silene ricordò a Ilex che il calcolo valeva con una riserva. L’ufficio dispone di dieci posti per la memoria, e quattro versioni vi trovavano posto. Con una scheda da 256 versioni le prime sarebbero state dimenticate prima che le ultime venissero usate, e chi scrive avrebbe potuto ricominciare dall’inizio.
+La previsione fu confermata. La scheda della terza serra ricomparve altre due volte su battelli diversi, sempre riscritta, e ogni volta l’ufficio impiegò alcuni giorni a scoprirla. Dopo la quarta versione non si ripresentò. Silene ricordò a Ilex che il calcolo valeva con una riserva. L’ufficio dispone di dieci posti per la memoria, e quattro versioni vi trovavano posto; con una scheda da 256 versioni le prime sarebbero state dimenticate prima che le ultime venissero usate, e chi scrive avrebbe potuto ricominciare dall’inizio.
 
 ## Un arcipelago che cambia metodo {#inseguimento}
 
 Due mesi dopo arrivò una scheda nuova. Produceva gli stessi orari sbagliati con una diversa disposizione di fori, e la parte dannosa occupava adesso le ultime posizioni. Nessuna versione della precedente le somigliava. Chi scriveva aveva rinunciato alla vecchia scheda e ne aveva composta un’altra.
 
-Lo scrivano Cyperus interrogò gli uffici delle altre isole dell’arcipelago. Ve ne erano di due generi. Alcuni guardavano con maggiore attenzione la metà sinistra delle schede, altri la destra. In ogni isola chi scriveva osservava quali uffici fossero più comuni e preparava le schede contro quelli. Le isole, a loro volta, abbandonavano il metodo che procurava i danni maggiori.
+Lo scrivano Cyperus interrogò gli uffici delle altre isole dell’arcipelago. Ve ne erano di due generi: alcuni guardavano con maggiore attenzione la metà sinistra delle schede, altri la destra. In ogni isola chi scriveva osservava quali uffici fossero più comuni e preparava le schede contro quelli. Le isole, a loro volta, abbandonavano il metodo che procurava i danni maggiori.
 
 Sia $h$ la quota degli uffici che guardano a sinistra, e $p$ quella delle schede scritte contro di loro. Una scheda passa quando incontra l’ufficio contro il quale è stata scritta. Se prevalgono gli uffici di sinistra conviene scrivere contro di essi, e $p$ aumenta. Quando $p$ supera la metà guardare a sinistra diventa svantaggioso, e $h$ diminuisce.
 
@@ -124,7 +124,7 @@ run 700;
 show "schede che passano, in media" m;
 ```
 
-Le due quote percorrono un’orbita chiusa. Con i valori iniziali un giro dura 140 giorni, e la quota delle schede che passano oscilla fra il 40% e il 60%. La media di cinque giri è la metà. Raddoppiando la rapidità con cui le isole cambiano metodo la media non si sposta. Lo stesso accade raddoppiando quella di chi scrive. Un’isola che osservasse soltanto i propri progressi vedrebbe periodi di successo e periodi di difficoltà, e potrebbe attribuire i primi al merito e i secondi alla sfortuna.
+Le due quote percorrono un’orbita chiusa. Con i valori iniziali un giro dura 140 giorni, e la quota delle schede che passano oscilla fra il 40% e il 60%. La media di cinque giri è la metà. Raddoppiando la rapidità con cui le isole cambiano metodo la media non si sposta; lo stesso accade raddoppiando quella di chi scrive. Un’isola che osservasse soltanto i propri progressi vedrebbe periodi di successo e periodi di difficoltà, e potrebbe attribuire i primi al merito e i secondi alla sfortuna.
 
 ```calcolo titolo="La media che non si sposta"
 Il modello è
@@ -154,17 +154,17 @@ Si può ripetere sul modello l’esperimento di Heverlee, esponendo le schede di
 
 ## Paesaggi che si muovono {#paesaggi}
 
-Il modello dell’arcipelago contiene due soli metodi e due generi di schede. Una scheda vera ha sedici posizioni, un ufficio ha cento rilevatori, e ogni modifica agisce sulle altre parti di chi la compie. Per trattare questo caso Silene ricorse a un’immagine introdotta da Sewall Wright e resa calcolabile da Stuart Kauffman.
+A ogni combinazione di caratteri corrisponde un adattamento, cioè una misura della riuscita di chi la possiede. Combinazioni che differiscono per un solo carattere sono vicine. L’insieme forma un paesaggio con cime e valli, nel quale una specie sale provando un carattere per volta e conservando i cambiamenti vantaggiosi, e quando raggiunge una cima si arresta. L’immagine fu introdotta da Sewall Wright e resa calcolabile da Stuart Kauffman.
 
-A ogni combinazione di caratteri corrisponde un adattamento, cioè una misura della riuscita di chi la possiede. Combinazioni che differiscono per un solo carattere sono vicine. L’insieme forma un paesaggio con cime e valli, nel quale una specie sale provando un carattere per volta e conservando i cambiamenti vantaggiosi. Quando raggiunge una cima si arresta.
+Silene vi ricorse perché il modello dell’arcipelago conteneva due soli metodi e due generi di schede. Una scheda vera ha sedici posizioni, un ufficio ha cento rilevatori, e ogni modifica agisce sulle altre parti di chi la compie.
 
-Ciò vale finché il paesaggio rimane fermo. L’adattamento di un parassita dipende anche dall’ospite, e quello di una scheda dai rilevatori che la esaminano. Ogni passo compiuto da una specie sul proprio paesaggio deforma quello dell’altra.
+Il paesaggio, finché rimane fermo, si lascia salire. L’adattamento di un parassita dipende però anche dall’ospite, e quello di una scheda dai rilevatori che la esaminano. Ogni passo compiuto da una specie sul proprio paesaggio deforma quello dell’altra.
 
 ```figura nome=terreno
 Il paesaggio di una specie con due caratteri, mentre l’altra specie cambia. Il numero indica l’adattamento nel punto in cui la specie si trova.
 ```
 
-Nel modello di Kauffman ogni specie ha $N$ caratteri, ciascuno con due valori. L’adattamento è la media di $N$ contributi, uno per carattere. Il contributo di un carattere dipende dal suo valore, da quello di altri $K$ caratteri della stessa specie e da quello di $C$ caratteri dell’altra. A ogni combinazione di questi valori si assegna un numero estratto a caso fra zero e uno, una volta per tutte. Nulla viene supposto sul significato dei caratteri. Rimangono soltanto due quantità, il numero dei legami interni e quello dei legami con l’avversario.
+Nel modello di Kauffman ogni specie ha $N$ caratteri, ciascuno con due valori. L’adattamento è la media di $N$ contributi, uno per carattere. Il contributo di un carattere dipende dal suo valore, da quello di altri $K$ caratteri della stessa specie e da quello di $C$ caratteri dell’altra; a ogni combinazione di questi valori si assegna un numero estratto a caso fra zero e uno, una volta per tutte. Nulla viene supposto sul significato dei caratteri. Rimangono soltanto due quantità, il numero dei legami interni e quello dei legami con l’avversario.
 
 ```figura nome=legami
 I legami fra i caratteri di due specie, con sei caratteri, K uguale a due e C uguale a uno.
@@ -203,7 +203,7 @@ Ogni cambiamento conservato era vantaggioso per chi lo ha compiuto. L’adattame
 
 ## L’altezza di equilibrio {#altezza}
 
-Il conto richiede due quantità, il guadagno di un proprio cambiamento e la perdita dovuta a uno altrui. La seconda si ottiene in poche righe. Un contributo che dipende dal carattere cambiato dall’avversario viene estratto di nuovo. Prima valeva in media quanto l’adattamento della specie, dopo vale in media un mezzo. Quanto più una specie è adattata, tanto più ha da perdere.
+Quanto più una specie è adattata, tanto più ha da perdere. Un contributo che dipende dal carattere cambiato dall’avversario viene estratto di nuovo: prima valeva in media quanto l’adattamento della specie, dopo vale in media un mezzo. Questa è la perdita dovuta a un cambiamento altrui. Il conto richiede anche l’altra quantità, il guadagno di un cambiamento proprio.
 
 ```calcolo titolo="Il guadagno e la perdita"
 Sia $F$ l’adattamento medio di due specie dello stesso genere che continuano a correre, e $x = F - 1/2$. Ogni contributo della prima dipende da $C$ degli $N$ caratteri della seconda. Quando quest’ultima ne cambia uno, i contributi che vengono estratti di nuovo sono in media $N \cdot C / N = C$. Ciascuno scende in media da $F$ a $1/2$, e l’adattamento, che è la media di $N$ contributi, diminuisce di
@@ -243,13 +243,13 @@ I valori di Kauffman, letti in duecento corse per ogni caso, superano i nostri d
 
 ## La fine della corsa {#arresto}
 
-L’altezza calcolata riguarda chi corre. Alcune corse si arrestano, e allora l’adattamento è maggiore, perché ogni specie si trova su una cima del proprio paesaggio e nessuno sposta il terreno dell’altro.
+Alcune corse si arrestano. L’altezza calcolata riguarda chi corre; quando ogni specie si trova su una cima del proprio paesaggio, e nessuno sposta il terreno dell’altro, l’adattamento è maggiore.
 
 ```figura nome=arresto
 La quota delle coppie ancora in corsa fra mille, per tre valori di K. L’adattamento di chi si è fermato non cambia più.
 ```
 
-Due circostanze favoriscono l’arresto. La prima è un legame debole fra le specie. La seconda è un numero elevato di legami interni. Un paesaggio con molti legami è accidentato e ha moltissime cime, tutte modeste, e su una di esse ci si ferma presto. Kauffman osserva che per una coppia il confine fra le corse brevi e quelle lunghissime si trova all’incirca dove $K$ è uguale a $C$.
+Due circostanze favoriscono l’arresto. La prima è un legame debole fra le specie. La seconda è un numero elevato di legami interni: un paesaggio con molti legami è accidentato e ha moltissime cime, tutte modeste, e su una di esse ci si ferma presto. Kauffman osserva che per una coppia il confine fra le corse brevi e quelle lunghissime si trova all’incirca dove $K$ è uguale a $C$.
 
 I legami interni hanno così un effetto che a prima vista sorprende. Su un paesaggio fermo sono uno svantaggio, perché le cime sono basse. Contro un avversario che pesa molto convengono.
 
@@ -293,17 +293,17 @@ let R = race(A, B, C, 1500);
 show "adattamento medio" (fitness(R, 1) + fitness(R, 2)) / 2;
 ```
 
-Con quattro specie in tutto l’adattamento medio è 0,62, con otto è 0,56, con sedici 0,53. Le singole colonne del disegno scendono di tanto in tanto molto al di sotto della metà. Kauffman suppone che a queste cadute corrisponda un rischio di estinzione. Un sistema con troppe specie legate fra loro ne perderebbe alcune, e diventerebbe con ciò più stabile. L’ipotesi collega il modello alle curve di Van Valen, e rimane un’ipotesi.
+Con quattro specie in tutto l’adattamento medio è 0,62, con otto è 0,56, con sedici 0,53. Le singole colonne del disegno scendono di tanto in tanto molto al di sotto della metà. Kauffman suppone che a queste cadute corrisponda un rischio di estinzione: un sistema con troppe specie legate fra loro ne perderebbe alcune, e diventerebbe con ciò più stabile. L’ipotesi collega il modello alle curve di Van Valen, e rimane un’ipotesi.
 
 ## Le mosse dei virus informatici {#mosse}
 
-La storia dei virus informatici offre una corsa della quale si conoscono le date e gli autori delle mosse. Nel 1997 Carey Nachenberg, che lavorava alla Symantec, la descrisse in un articolo dal titolo esplicito, *Computer Virus-Antivirus Coevolution*. Verso il 1990 i virus per i calcolatori personali erano poche unità, e molti ne ritenevano leggendaria l’esistenza. Nel novembre del 1996 se ne contavano più di diecimila.
+Verso il 1990 i virus per i calcolatori personali erano poche unità, e molti ne ritenevano leggendaria l’esistenza. Nel novembre del 1996 se ne contavano più di diecimila. Di questa corsa si conoscono le date e gli autori delle mosse: nel 1997 la descrisse Carey Nachenberg, che lavorava alla Symantec, in un articolo dal titolo esplicito, *Computer Virus-Antivirus Coevolution*.
 
 ```figura nome=mosse
 Le mosse descritte da Nachenberg, nell’ordine in cui si sono succedute.
 ```
 
-Ogni mossa di chi scriveva aumentava il numero delle forme, e lasciava intatto un elemento. Il primo antivirus cercava una sequenza del virus. Quando il virus prese a cifrarsi rimase in chiaro la parte che lo decifrava, e fu cercata quella. Quando anche quest’ultima divenne variabile la ricerca dovette abbandonare la forma del programma e rivolgersi a ciò che esso fa. Il programma sospetto viene eseguito in un calcolatore simulato, dove non può arrecare danni, finché il suo corpo non compare in memoria. Il corpo deve compiere il proprio lavoro, e per questa ragione non può essere cambiato a piacere.
+Ogni mossa di chi scriveva aumentava il numero delle forme, e lasciava intatto un elemento. Il primo antivirus cercava una sequenza del virus. Quando il virus prese a cifrarsi rimase in chiaro la parte che lo decifrava, e fu cercata quella. Quando anche quest’ultima divenne variabile la ricerca dovette abbandonare la forma del programma e rivolgersi a ciò che esso fa: il programma sospetto viene eseguito in un calcolatore simulato, dove non può arrecare danni, finché il suo corpo non compare in memoria. Il corpo deve compiere il proprio lavoro, e per questa ragione non può essere cambiato a piacere.
 
 Alnus aveva applicato lo stesso principio quando aveva provato la scheda su una macchina isolata. Una posizione libera serve a chi si nasconde, una posizione obbligata serve a chi cerca. Il numero delle versioni dipende dalle posizioni libere nella finestra più povera, e la difesa migliora quando sceglie di guardare proprio quella.
 
@@ -311,7 +311,7 @@ Vi è un limite che il capitolo 5 ha già incontrato. Decidere da un programma q
 
 Le proporzioni sono cambiate. L’istituto AV-TEST dichiara di registrare ogni giorno oltre 450.000 nuovi programmi dannosi o indesiderati. Il dato conta i file, e un medesimo programma può generarne moltissimi. Al ritmo di quella cifra i diecimila virus del 1996 si raggiungono in poco più di mezz’ora. Una difesa che tenesse una memoria per ciascuna forma sarebbe nelle condizioni dell’ufficio con dieci posti e una scheda da 256 versioni.
 
-L’evoluzione biologica ha prodotto soluzioni che hanno la medesima logica. I virus dell’influenza cambiano di anno in anno le parti esposte delle proprie proteine, e la composizione del vaccino viene rivista due volte all’anno. Vi sono parti che il virus altera di rado, giacché alterandole perderebbe la capacità di entrare nella cellula, e molti laboratori cercano un vaccino rivolto contro quelle. L’ospite dispone a sua volta di un mezzo che manca ai calcolatori. La riproduzione sessuale rimescola a ogni generazione i caratteri della difesa, e secondo un’ipotesi sostenuta da William Hamilton la pressione dei parassiti è una delle ragioni per cui essa si mantiene.
+L’evoluzione biologica ha prodotto soluzioni che hanno la medesima logica. I virus dell’influenza cambiano di anno in anno le parti esposte delle proprie proteine, e la composizione del vaccino viene rivista due volte all’anno. Vi sono parti che il virus altera di rado, giacché alterandole perderebbe la capacità di entrare nella cellula, e molti laboratori cercano un vaccino rivolto contro quelle. L’ospite dispone a sua volta di un mezzo che manca ai calcolatori: la riproduzione sessuale rimescola a ogni generazione i caratteri della difesa, e secondo un’ipotesi sostenuta da William Hamilton la pressione dei parassiti è una delle ragioni per cui essa si mantiene.
 
 ## Tre corse a confronto {#paragone}
 
@@ -329,13 +329,13 @@ Per la biosfera il capitolo fornisce un risultato da ricordare. In un sistema di
 
 ## Dall’isola alla Terra {#terra}
 
-La vita corre anche contro qualcosa che non è vivo. Quando una specie modifica l’aria o il suolo, tutte le altre si trovano su un terreno diverso, come le specie di Kauffman quando l’avversario cambia un carattere. Il terreno però non risponde per proprio vantaggio, e la corsa è zoppa.
+Perfino le rocce hanno una storia che dipende da questa corsa. Quando una specie modifica l’aria o il suolo, tutte le altre si trovano su un terreno diverso, come le specie di Kauffman quando l’avversario cambia un carattere; ma il terreno non risponde per proprio vantaggio. Contro qualcosa che non è vivo la corsa è zoppa.
 
 ```figura nome=isola_9
 Il nono anello dell’isola, i battelli, e ciò che vi corrisponde sulla Terra.
 ```
 
-Perfino le rocce hanno una storia che dipende da questa corsa. Robert Hazen e i suoi colleghi hanno contato le specie di minerali secondo l’epoca in cui divennero possibili. Un pianeta senza vita ne avrebbe forse millecinquecento. La Terra ne aveva, all’epoca del loro lavoro, circa 4.300, e la maggior parte esiste, direttamente o indirettamente, per opera dei viventi, soprattutto dell’ossigeno. I minerali non si riproducono e non competono. Sono la traccia lasciata sul terreno da chi correva.
+Robert Hazen e i suoi colleghi hanno contato le specie di minerali secondo l’epoca in cui divennero possibili. Un pianeta senza vita ne avrebbe forse millecinquecento. La Terra ne aveva, all’epoca del loro lavoro, circa 4.300, e la maggior parte esiste, direttamente o indirettamente, per opera dei viventi, soprattutto dell’ossigeno. I minerali non si riproducono e non competono. Sono la traccia lasciata sul terreno da chi correva.
 
 Se ne ricava una precisazione utile per la quarta parte. Dire che la vita e la Terra si sono modificate a vicenda è esatto, e si può documentare con un martello da geologo. Dire che la Terra ne sia uscita migliore richiede di precisare per chi.
 
@@ -343,7 +343,7 @@ Se ne ricava una precisazione utile per la quarta parte. Dire che la vita e la T
 
 Ilex ricevette due risposte. La scheda della terza serra poteva essere riscritta tre volte dopo la prima, e la prova era stata superata. Alla seconda domanda Silene rispose che nessuna delle due parti si sarebbe stancata. Finché vi fosse stato qualcuno a scrivere schede l’ufficio avrebbe dovuto cambiare insieme a lui, e in media non avrebbe guadagnato terreno. Propose di giudicarlo d’ora in avanti da quanto si sarebbe perduto senza di esso.
 
-Ilex annotò la frase e passò a un’altra questione. Da qualche giorno il Tifone aveva ripreso a fumare. Quando fosse cominciata la cenere i battelli avrebbero smesso di attraccare, e le tre serre sarebbero state sigillate per quaranta giorni, vetri, condotti e porte. Nessuna scheda sarebbe entrata e nessuno avrebbe potuto regolare l’aria dall’esterno. Dentro sarebbero rimaste le piante, il terreno, l’acqua e ciò che vi abitava.
+Ilex annotò la frase e passò a un’altra questione. Da qualche giorno il Tifone aveva ripreso a fumare. Quando fosse cominciata la cenere i battelli avrebbero smesso di attraccare, e le tre serre sarebbero state sigillate per quaranta giorni, vetri, condotti e porte. Nessuna scheda sarebbe entrata, e nessuno avrebbe potuto regolare l’aria dall’esterno. Dentro sarebbero rimaste le piante, il terreno, l’acqua e ciò che vi abitava.
 
 Alnus obiettò che in quelle condizioni ogni cosa avrebbe modificato le condizioni di tutte le altre, come le specie di Silene, senza che vi fosse un ufficio a sorvegliarle. Ilex gli domandò se una serra chiusa si sarebbe governata da sé. Aggiunse che qualcuno lo aveva affermato per una serra molto più grande.
 

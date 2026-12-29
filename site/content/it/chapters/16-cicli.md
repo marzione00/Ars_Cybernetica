@@ -6,27 +6,27 @@ copertina: pietre
 
 ## Il conto di un ingegnere {#ebelmen}
 
-Nel 1845 un ingegnere delle miniere francese, Jacques-Joseph Ebelmen, volle sapere che cosa accadesse a una roccia lasciata alla pioggia. Prese alcuni basalti, che sono lave antiche, e confrontò la composizione del cuore intatto con quella della crosta alterata. Nella crosta mancava una parte del calcio, del magnesio e della silice. La pioggia l’aveva portata via. L’acqua pura non scioglie una lava, e Ebelmen capì che ad agire era l’anidride carbonica contenuta nell’acqua. Capì anche che cosa ne seguiva. Il calcio giunto al mare diventa calcare, e il calcare trattiene l’anidride carbonica che lo ha estratto. Ogni roccia che si scioglie toglie dunque un poco di quel gas all’aria.
+Nel 1845 un ingegnere delle miniere francese, Jacques-Joseph Ebelmen, volle sapere che cosa accadesse a una roccia lasciata alla pioggia. Prese alcuni basalti, che sono lave antiche, e confrontò la composizione del cuore intatto con quella della crosta alterata. Nella crosta mancava una parte del calcio, del magnesio e della silice. La pioggia l’aveva portata via. L’acqua pura non scioglie una lava, e Ebelmen capì che ad agire era l’anidride carbonica contenuta nell’acqua. Capì anche che cosa ne seguiva: il calcio giunto al mare diventa calcare, il calcare trattiene l’anidride carbonica che lo ha estratto, e ogni roccia che si scioglie toglie un poco di quel gas all’aria.
 
-L’aria ne contiene così poco che le rocce avrebbero dovuto esaurirlo da tempo. Ebelmen cercò chi lo restituisse, e indicò i vulcani. Se le due quantità non erano uguali, aggiunse, la composizione dell’aria doveva essere cambiata nel corso delle epoche. L’articolo comparve negli annali delle miniere e fu dimenticato per più di un secolo. Fra coloro che lo ignoravano vi erano quasi tutti quelli che più tardi ritrovarono, un pezzo alla volta, le stesse conclusioni.
+L’aria ne contiene così poco che le rocce avrebbero dovuto esaurirlo da tempo. Ebelmen cercò chi lo restituisse, e indicò i vulcani. Se le due quantità non erano uguali, aggiunse, la composizione dell’aria doveva essere cambiata nel corso delle epoche. L’articolo comparve negli annali delle miniere e fu dimenticato per più di un secolo. Lo ignoravano quasi tutti quelli che più tardi ritrovarono, un pezzo alla volta, le stesse conclusioni.
 
 Restava una domanda che egli non pose. Perché mai le due quantità dovrebbero essere uguali?
 
 ## Il giro del carbonio {#giro}
 
-La terza serra di Themis conteneva quanto occorreva per studiarla. La stufa versava anidride carbonica nell’aria chiusa. Le pietre scure scese dal Tifone erano basalto, come quello di Ebelmen, frantumato finemente, e l’acqua che gocciolava dai vetri le teneva bagnate. La crosta bianca era calcare.
+La stufa versava anidride carbonica nell’aria chiusa. Le pietre scure scese dal Tifone erano basalto, come quello di Ebelmen, frantumato finemente, e l’acqua che gocciolava dai vetri le teneva bagnate. La crosta bianca era calcare. La terza serra di Themis conteneva quanto occorreva per studiare la domanda.
 
 ```figura nome=giro
 Il cammino del carbonio sulla Terra. Un giro completo dura centinaia di milioni di anni.
 ```
 
-Sulla Terra il giro comprende i vulcani, l’aria, le rocce, i fiumi e il fondo del mare. Si lega a un’altra circolazione, molto più rapida, nella quale le piante prendono l’anidride carbonica dall’aria e la restituiscono quando muoiono e si decompongono. Quella circolazione è enorme e quasi in pareggio. Ogni anno passano fra l’aria e gli esseri viventi quantità di carbonio circa mille volte maggiori di quelle dei vulcani. Per una storia di milioni di anni conta però soltanto ciò che entra ed esce dal circuito. L’entrata passa dai vulcani, l’uscita dalle rocce.
+Sulla Terra il giro comprende i vulcani, l’aria, le rocce, i fiumi e il fondo del mare. Si lega a un’altra circolazione, molto più rapida, nella quale le piante prendono l’anidride carbonica dall’aria e la restituiscono quando muoiono e si decompongono. È enorme, e quasi in pareggio. Ogni anno passano fra l’aria e gli esseri viventi quantità di carbonio circa mille volte maggiori di quelle dei vulcani. Per una storia di milioni di anni conta però soltanto ciò che entra ed esce dal circuito, e si entra dai vulcani, si esce dalle rocce.
 
 La quantità di carbonio contenuta nell’aria e nel mare è pari a circa quattrocentomila anni di emissioni dei vulcani. Il capitolo 14 ne aveva tratto un motivo di inquietudine. Una riserva che si rinnova in così poco tempo può esaurirsi in altrettanto.
 
 ## Una valvola che nessuno regola {#valvola}
 
-Nel 1981 James Walker, Paul Hays e James Kasting risposero alla domanda che Ebelmen non aveva posto. Le rocce si sciolgono più rapidamente quando fa più caldo, come avviene in quasi tutte le reazioni chimiche. Un’aria più ricca di anidride carbonica trattiene più calore. Quando il gas si accumula la Terra si scalda, le rocce ne consumano di più e l’accumulo si arresta. Quando scarseggia la Terra si raffredda, il consumo rallenta e i vulcani lo ricostituiscono. I tre autori proposero che la temperatura si trovi dove si trova perché a quella temperatura le rocce consumano esattamente quanto i vulcani versano.
+Quando fa più caldo le rocce si sciolgono più rapidamente, come avviene in quasi tutte le reazioni chimiche. Un’aria più ricca di anidride carbonica trattiene più calore. Da questi due fatti, nel 1981, James Walker, Paul Hays e James Kasting ricavarono la risposta alla domanda che Ebelmen non aveva posto. Se il gas si accumula la Terra si scalda, le rocce ne consumano di più e l’accumulo si arresta; se scarseggia la Terra si raffredda, il consumo rallenta e i vulcani lo ricostituiscono. I tre autori proposero che la temperatura si trovi dove si trova perché a quella temperatura le rocce consumano esattamente quanto i vulcani versano.
 
 ```figura nome=incontro
 Il consumo delle rocce e le emissioni dei vulcani. L’incontro è un equilibrio stabile.
@@ -85,7 +85,7 @@ che è nulla per $n = 0$ e vale 0,487 per $n = 0{,}3$.
 
 ## Un Sole più debole {#sole}
 
-Una stella come il Sole diventa più luminosa mentre invecchia. Quattro miliardi di anni fa la Terra riceveva un quarto di luce in meno. Con l’aria di oggi gran parte del mare sarebbe stata gelata. I sedimenti di quell’epoca furono deposti da acqua liquida, e l’enigma porta il nome di paradosso del Sole debole.
+Quattro miliardi di anni fa la Terra riceveva un quarto di luce in meno, perché una stella come il Sole diventa più luminosa mentre invecchia. Con l’aria di oggi gran parte del mare sarebbe stata gelata. I sedimenti di quell’epoca furono deposti da acqua liquida, e l’enigma porta il nome di paradosso del Sole debole.
 
 ```figura nome=sole
 La temperatura calcolata per gli ultimi quattro miliardi di anni. Il calcolo tiene conto soltanto della luce, dell’anidride carbonica e delle rocce.
@@ -95,7 +95,7 @@ Il termostato delle rocce offre una soluzione. In una Terra fredda il consumo ra
 
 ## La pazienza delle rocce {#pazienza}
 
-Il provveditore Ilex chiese ad Alnus quanto tempo occorresse. Nella serra le pietre erano state ridotte in frammenti minuti e la correzione richiedeva giorni. Sulla Terra le montagne offrono alla pioggia una superficie molto minore in proporzione all’aria.
+Il provveditore Ilex chiese ad Alnus quanto tempo occorresse. Nella serra le pietre erano state ridotte in frammenti minuti, e la correzione richiedeva giorni. Le montagne della Terra offrono alla pioggia una superficie molto minore in proporzione all’aria.
 
 ```figura nome=lentezza
 La temperatura dopo un raddoppio improvviso dell’anidride carbonica, quando nulla la disturba più.
@@ -107,11 +107,11 @@ Un termostato di questa lentezza non può fare nulla contro ciò che accade in u
 Gli anelli del clima secondo il tempo in cui agiscono. Ogni tacca sull’asse vale cento volte la precedente.
 ```
 
-La figura mostra una circostanza infelice. Gli anelli più rapidi sono in maggioranza quelli che aggravano le variazioni. Fra essi e il termostato vi è un lungo intervallo nel quale un disturbo può crescere prima che qualcosa lo fermi. Il capitolo 1 aveva stabilito che un ritardo può trasformare una correzione in un’oscillazione. Qui il ritardo ha un altro effetto, e lascia aperta la porta a cambiamenti che si compiono per intero prima che la correzione cominci.
+Gli anelli più rapidi, ed è una circostanza infelice, sono in maggioranza quelli che aggravano le variazioni. Fra essi e il termostato vi è un lungo intervallo nel quale un disturbo può crescere prima che qualcosa lo fermi. Il capitolo 1 aveva stabilito che un ritardo può trasformare una correzione in un’oscillazione. Qui il ritardo ha un altro effetto, e lascia aperta la porta a cambiamenti che si compiono per intero prima che la correzione cominci.
 
 ## Il beneficio dei muschi {#muschi}
 
-Sulle pietre della serra crescevano muschi. La dottoressa Silene ne sollevò uno con una pinza, dall’altra parte del vetro, e mostrò che la roccia sotto di esso era più consumata. Radici, funghi e licheni sciolgono la pietra con i propri acidi e la tengono umida. Lo fanno per ricavarne potassio, fosforo e ferro. Il clima non ha parte nella faccenda, e il muschio che consuma la roccia per nutrirsi raffredda l’aria di tutti nella stessa misura, che è trascurabile.
+La dottoressa Silene sollevò un muschio con una pinza, dall’altra parte del vetro, e mostrò che la roccia sotto di esso era più consumata. Radici, funghi e licheni sciolgono la pietra con i propri acidi e la tengono umida, per ricavarne potassio, fosforo e ferro. Il clima non ha parte nella faccenda, e il muschio che consuma la roccia per nutrirsi raffredda l’aria di tutti nella stessa misura, che è trascurabile.
 
 Nel 1989 David Schwartzman e Tyler Volk calcolarono quanto contasse l’insieme. Se oggi le rocce si consumassero dieci volte più rapidamente che su una Terra senza vita, questa sarebbe più calda di quindici gradi. Con un fattore di cento la differenza salirebbe a trenta, con mille a quarantacinque. Il fattore esatto è discusso, e le stime vanno da qualche unità a parecchie centinaia. La formula del termostato conduce a valori vicini. Con un fattore di dieci si ottengono sedici gradi, con cento trentadue.
 
@@ -144,13 +144,13 @@ show "anidride carbonica" P;
 show "differenza da una vita dieci volte più debole" 7.03 * log(10 * B);
 ```
 
-Nella formula l’azione dei viventi compare accanto a quella dei vulcani, dentro il logaritmo. Essa sposta la temperatura e lascia intatto il coefficiente dell’effetto del Sole. Le rette della figura sono parallele. La vita ha dunque cambiato il *valore* che il termostato mantiene, e non ha cambiato la *precisione* con cui lo mantiene. Chi confrontasse una Terra viva e una spenta troverebbe la prima molto più fresca, e la troverebbe ugualmente sensibile ai disturbi. Dei due significati che la parola regolazione tende a confondere, uno soltanto è presente.
+Nella formula l’azione dei viventi compare accanto a quella dei vulcani, dentro il logaritmo. Essa sposta la temperatura e lascia intatto il coefficiente dell’effetto del Sole. Le rette della figura sono parallele. La vita ha cambiato il *valore* che il termostato mantiene, e non ha cambiato la *precisione* con cui lo mantiene. Chi confrontasse una Terra viva e una spenta troverebbe la prima molto più fresca, e la troverebbe ugualmente sensibile ai disturbi. Dei due significati che la parola regolazione tende a confondere, uno soltanto è presente.
 
-Il raffreddamento fu utile ad alcuni e dannoso ad altri. Quando, circa trecentottanta milioni di anni fa, comparvero le prime foreste, le loro radici attaccarono il suolo in profondità. L’anidride carbonica diminuì, e con ogni probabilità ciò contribuì a una lunga epoca glaciale. Gli alberi avevano guadagnato potassio.
+Circa trecentottanta milioni di anni fa comparvero le prime foreste, e le loro radici attaccarono il suolo in profondità. L’anidride carbonica diminuì, e con ogni probabilità ciò contribuì a una lunga epoca glaciale. Il raffreddamento fu utile ad alcuni e dannoso ad altri. Gli alberi avevano guadagnato potassio.
 
 ## Il danno del calore eccessivo {#gobba}
 
-L’indifferenza dei muschi riguarda il loro scopo. Il loro vigore, al contrario, dipende dalla temperatura, e ciò introduce la vita nell’anello in un modo diverso.
+I muschi sono indifferenti al clima quanto allo scopo. Il loro vigore, al contrario, dipende dalla temperatura, e ciò introduce la vita nell’anello in un modo diverso.
 
 ```figura nome=gobba
 Il consumo delle rocce quando le piante vi aggiungono la propria azione, che è massima intorno ai ventidue gradi e cessa a quaranta.
@@ -185,7 +185,7 @@ Dal lato freddo le piante rafforzano il termostato. Un riscaldamento le favorisc
 
 ## Le nuvole del plancton {#nuvole}
 
-Il termostato delle rocce ha dalla propria parte una fisica sicura e una lentezza esasperante. Nel 1987 Lovelock propose con Robert Charlson, Meinrat Andreae e Stephen Warren un anello che sarebbe stato rapido, e nel quale la vita avrebbe avuto la parte principale. Le iniziali dei quattro cognomi compongono in inglese la parola che significa artiglio, e l’ipotesi è nota con quel nome, CLAW.
+Il termostato delle rocce ha dalla propria parte una fisica sicura e una lentezza esasperante. Nel 1987 Lovelock propose con Robert Charlson, Meinrat Andreae e Stephen Warren un anello che sarebbe stato rapido, e nel quale la vita avrebbe avuto la parte principale. Le iniziali dei quattro cognomi compongono in inglese la parola che significa artiglio. L’ipotesi è nota con quel nome, CLAW.
 
 ```figura nome=nuvole
 L’anello proposto nel 1987. I segni dicono se un aumento della prima grandezza accresce o riduce la seconda.
@@ -193,13 +193,13 @@ L’anello proposto nel 1987. I segni dicono se un aumento della prima grandezza
 
 Alcune alghe del plancton producono una sostanza contenente zolfo che le protegge dal gelo e dalla salsedine. Quando muoiono ne deriva un gas, il dimetilsolfuro, al quale si deve una parte dell’odore del mare. Nell’aria esso forma granelli minuscoli, e intorno ai granelli si condensa il vapore. Con più granelli le gocce sono più numerose e più piccole, e la nuvola è più bianca. Se il plancton prosperasse nel caldo, un mare più caldo si coprirebbe di nuvole più chiare e ne sarebbe raffreddato.
 
-L’ipotesi aveva un merito raro. Era un anello di cui si potevano misurare tutti i legami, uno per uno. Più di vent’anni di misure hanno confermato che il gas esiste, che è prodotto dal plancton e che forma granelli. Hanno anche mostrato che nella maggior parte dei mari i granelli provengono soprattutto dagli spruzzi salati e da altre sorgenti, e che la risposta del plancton al calore ha spesso il segno opposto a quello supposto. Nel 2011 Patricia Quinn e Timothy Bates ne conclusero, sulla stessa rivista che l’aveva pubblicata, che era tempo di metterla a riposo.
+L’ipotesi aveva un merito raro: tutti i legami dell’anello si potevano misurare, uno per uno. Più di vent’anni di misure hanno confermato che il gas esiste, che è prodotto dal plancton e che forma granelli. Hanno anche mostrato che nella maggior parte dei mari i granelli provengono soprattutto dagli spruzzi salati e da altre sorgenti, e che la risposta del plancton al calore ha spesso il segno opposto a quello supposto. Nel 2011 Patricia Quinn e Timothy Bates ne conclusero, sulla stessa rivista che l’aveva pubblicata, che era tempo di metterla a riposo.
 
-Il lettore può ricavarne una regola. Il segno di un anello è il prodotto dei segni dei suoi legami, e la sua forza il prodotto delle loro forze. Un solo legame debole rende debole l’intero anello, e un solo segno sbagliato lo rovescia. Un racconto che percorre cinque passaggi plausibili può condurre a un risultato che non lo è.
+Se ne ricava una regola. Il segno di un anello è il prodotto dei segni dei suoi legami, e la sua forza il prodotto delle loro forze. Un solo legame debole rende debole l’intero anello, e un solo segno sbagliato lo rovescia. Un racconto che percorre cinque passaggi plausibili può condurre a un risultato che non lo è.
 
 ## L’azoto, o il beneficio proprio {#azoto}
 
-Resta un ciclo in cui la vita regola con certezza, e nessuno lo discute. Il plancton ha bisogno di azoto e di fosforo, all’incirca sedici atomi del primo per ognuno del secondo. Nel 1934 Alfred Redfield osservò che le acque profonde di tutti gli oceani li contengono quasi in quella proporzione. Il fosforo proviene dalle rocce. L’azoto utilizzabile viene di continuo distrutto da microbi che ne fanno un gas, e per mantenere la proporzione qualcuno deve rifornirlo nella giusta misura.
+Il plancton ha bisogno di azoto e di fosforo, all’incirca sedici atomi del primo per ognuno del secondo. Nel 1934 Alfred Redfield osservò che le acque profonde di tutti gli oceani li contengono quasi in quella proporzione. È un ciclo in cui la vita regola con certezza, e nessuno lo discute. Il fosforo proviene dalle rocce. L’azoto utilizzabile viene di continuo distrutto da microbi che ne fanno un gas, e per mantenere la proporzione qualcuno deve rifornirlo nella giusta misura.
 
 ```figura nome=azoto
 L’azoto del mare quando la sua distruzione aumenta, con i microbi capaci di prenderlo dall’aria e senza di essi.
@@ -234,7 +234,7 @@ show "atomi di azoto per atomo di fosforo" R;
 show "microbi che prendono l’azoto dall’aria" x;
 ```
 
-Prendere l’azoto dall’aria costa molta energia, e chi lo fa cresce più lentamente degli altri. Quando l’azoto disciolto abbonda questi microbi perdono la gara. Quando scarseggia il plancton ordinario rallenta, essi prevalgono, e morendo lasciano nell’acqua ciò che hanno raccolto. Il lettore moltiplichi per dieci la distruzione. La proporzione cambia di pochi decimi, e i microbi diventano dieci volte più numerosi.
+Prendere l’azoto dall’aria costa molta energia, e chi lo fa cresce più lentamente degli altri. Se l’azoto disciolto abbonda questi microbi perdono la gara; se scarseggia il plancton ordinario rallenta, essi prevalgono, e morendo lasciano nell’acqua ciò che hanno raccolto. Il lettore moltiplichi per dieci la distruzione. La proporzione cambia di pochi decimi, e i microbi diventano dieci volte più numerosi.
 
 È il meccanismo delle margherite. Due specie convivono soltanto quando crescono con la stessa rapidità, e ciò fissa la proporzione, a poco meno di sedici. La parte che manca è il costo. Il capitolo 15 aveva mostrato che un anello di questo tipo richiede una condizione, che il beneficio comune sia un sottoprodotto del beneficio proprio. Qui la condizione è soddisfatta. Chi prende l’azoto dall’aria lo tiene per sé finché vive, e la concorrenza lo premia proprio quando agli altri manca.
 
@@ -250,7 +250,7 @@ Il sale del mare con tre ipotesi sull’uscita. La linea tratteggiata è il limi
 
 Lovelock ne fece una questione per Gaia. In un’acqua che contenga più del sei per cento di sale le cellule si disfano, e soltanto pochi microbi hanno trovato un rimedio. Il mare ne contiene il 3,4, e la vita vi è rimasta per miliardi di anni. Egli suggerì che fosse la vita stessa a provvedere, costruendo con le barriere coralline le lagune nelle quali il sale si deposita. La presentò come una congettura, e finora non ha trovato conferme.
 
-L’uscita principale si conosce. Quando un braccio di mare rimane isolato in un clima asciutto l’acqua evapora, e il sale resta sul fondo in strati che possono superare il chilometro. Accadde al Mediterraneo fra 5,97 e 5,33 milioni di anni fa, e tutti gli oceani ne persero fra il sette e il dieci per cento. A chiudere i golfi sono i continenti, che si muovono per ragioni proprie.
+L’uscita principale si conosce. Un braccio di mare rimane isolato in un clima asciutto, l’acqua evapora, e il sale resta sul fondo in strati che possono superare il chilometro. Accadde al Mediterraneo fra 5,97 e 5,33 milioni di anni fa, e tutti gli oceani ne persero fra il sette e il dieci per cento. A chiudere i golfi sono i continenti, che si muovono per ragioni proprie.
 
 ```banco nome=sale titolo="Un’uscita che si apre di rado" vista=time
 // Il sale del mare, uno è quello di oggi, con golfi che si prosciugano a intervalli regolari.
@@ -283,7 +283,7 @@ $$\sigma = \sqrt{\frac{g}{2T - g}}$$
 Con $T = 80$ e un golfo ogni venti milioni di anni risulta 0,38. Il limite del sei per cento si trova a 0,76 sopra il livello di oggi, due volte tanto.
 ```
 
-Il sale avrebbe potuto essere il caso ideale per Gaia, una grandezza vitale trattenuta entro margini stretti. L’esame mostra un lago con un varco che si apre di rado. Se i golfi sono frequenti il livello oscilla poco, e non occorre che qualcuno lo sorvegli. Le ricostruzioni indicano infatti che è cambiato. All’inizio dell’era degli animali il mare era più salato di oggi, forse vicino al cinque per cento. Il limite non è stato raggiunto, e la distanza che ne rimase non è stata scelta da nessuno.
+Il sale avrebbe potuto essere il caso ideale per Gaia, una grandezza vitale trattenuta entro margini stretti. L’esame mostra un lago con un varco che si apre di rado. Se i golfi sono frequenti il livello oscilla poco, e non occorre che qualcuno lo sorvegli. Le ricostruzioni indicano che è cambiato: all’inizio dell’era degli animali il mare era più salato di oggi, forse vicino al cinque per cento. Il limite non è stato raggiunto, e la distanza che ne rimase non è stata scelta da nessuno.
 
 ## Tre anelli {#paragone}
 
@@ -295,25 +295,25 @@ Il sale avrebbe potuto essere il caso ideale per Gaia, una grandezza vitale trat
 | Tempo necessario | Centinaia di migliaia di anni | Giorni o settimane | Migliaia di anni |
 | Esito delle misure | Il meccanismo esiste, la sua forza è discussa | Due legami non hanno retto | Accettato, con esattezza imperfetta |
 
-La terza riga risponde alla domanda con cui il capitolo precedente si chiudeva. Un anello che nessuno guadagni a chiudere può esistere. Il termostato delle rocce lo dimostra, e non ha bisogno di alcun vantaggio perché non ha bisogno di alcun vivente. Dove invece l’anello passa per il comportamento di organismi, quello che regge alla prova è quello in cui ciascuno agisce per sé.
+La terza riga risponde alla domanda con cui il capitolo precedente si chiudeva. Un anello che nessuno guadagni a chiudere può esistere. Il termostato delle rocce lo dimostra, e non ha bisogno di alcun vantaggio perché non ha bisogno di alcun vivente. Se l’anello passa per il comportamento di organismi, regge alla prova quello in cui ciascuno agisce per sé.
 
-La Terra appare così regolata in parte e in modi diversi. Alcune proporzioni del mare sono governate dalla vita. La temperatura è trattenuta, sui tempi lunghissimi, da una reazione chimica che la vita ha reso più rapida senza renderla più precisa. Sui tempi in cui si svolge la storia degli esseri viventi, che sono molto più brevi, nessun termostato riconosciuto protegge il clima. Chi usasse una sola parola per i tre casi direbbe qualcosa di vero di uno, di dubbio di un altro e di falso del terzo.
+La Terra è regolata in parte, e in modi diversi. Alcune proporzioni del mare sono governate dalla vita. La temperatura è trattenuta, sui tempi lunghissimi, da una reazione chimica che la vita ha reso più rapida senza renderla più precisa. Sui tempi in cui si svolge la storia degli esseri viventi, che sono molto più brevi, nessun termostato riconosciuto protegge il clima. Chi usasse una sola parola per i tre casi direbbe qualcosa di vero di uno, di dubbio di un altro e di falso del terzo.
 
 ## Dall’isola alla Terra {#terra}
 
-Bryum è una Terra in miniatura, e differisce dall’originale soprattutto per l’orologio. La stufa fa le veci dei vulcani, le pietre quelle dei continenti, la crosta bianca quella del calcare che si accumula nei mari. Le pietre della serra sono state frantumate, e offrono all’acqua una superficie enorme rispetto all’aria che devono ripulire. Ciò che sulla Terra richiede centinaia di migliaia di anni vi si compie in pochi giorni.
+Bryum è una Terra in miniatura, e differisce dall’originale soprattutto per l’orologio. La stufa fa le veci dei vulcani, le pietre quelle dei continenti, la crosta bianca quelle del calcare che si accumula nei mari. Le pietre della serra sono state frantumate, e offrono all’acqua una superficie enorme rispetto all’aria che devono ripulire. Ciò che sulla Terra richiede centinaia di migliaia di anni vi si compie in pochi giorni.
 
 ```figura nome=isola_16
 Il sedicesimo anello dell’isola, Bryum, e ciò che vi corrisponde sulla Terra.
 ```
 
-La miniatura chiarisce un punto sul quale chi difende Gaia e chi la critica possono trovarsi d’accordo. L’anello delle rocce funzionerebbe in una serra senza muschi, e con i muschi funziona a una temperatura più bassa. La vita vi è entrata come un operaio che accelera una macchina già in moto. Nell’anello dell’azoto occupa invece ogni posto, e se la si togliesse non resterebbe nulla da regolare.
+Su un punto chi difende Gaia e chi la critica possono trovarsi d’accordo, e la miniatura lo rende visibile. L’anello delle rocce funzionerebbe in una serra senza muschi, e con i muschi funziona a una temperatura più bassa. La vita vi è entrata come un operaio che accelera una macchina già in moto. Nell’anello dell’azoto occupa invece ogni posto, e se la si togliesse non resterebbe nulla da regolare.
 
 ## Il ghiaccio sui vetri {#ghiaccio}
 
 Il ventottesimo giorno il vento girò. La cenere del Tifone, che fino ad allora era stata spinta al largo, coprì il cielo, e il sole divenne un disco pallido. Nella terza serra la temperatura cominciò a scendere. Alnus calcolò che le pietre avrebbero rallentato e che la stufa, in una settimana, avrebbe riportato il calore al suo valore. La previsione era corretta.
 
-Il trentesimo giorno sui vetri della serra comparve la brina. Era una striscia bianca, lungo il bordo inferiore, e la poca luce che la raggiungeva veniva rimandata verso il mare. Il giorno seguente la striscia era più larga. La serra si raffreddava perché era bianca, e diventava più bianca perché si raffreddava. Alnus rifece il calcolo e si accorse di avere dimenticato qualcosa. La stufa aveva bisogno di una settimana, e al ghiaccio ne bastava mezza.
+Il trentesimo giorno comparve sui vetri la brina. Era una striscia bianca, lungo il bordo inferiore, e la poca luce che la raggiungeva veniva rimandata verso il mare. Il giorno seguente la striscia era più larga. La serra si raffreddava perché era bianca, e diventava più bianca perché si raffreddava. Alnus rifece il calcolo e si accorse di avere dimenticato qualcosa. La stufa aveva bisogno di una settimana, e al ghiaccio ne bastava mezza.
 
 ## Esercizi {#esercizi}
 

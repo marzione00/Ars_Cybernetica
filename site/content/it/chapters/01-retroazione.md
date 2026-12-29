@@ -1,30 +1,30 @@
 ---
 sottotitolo: Cronache di Themis · La macchina sotto il vulcano
-apertura: La sera dello sbarco il contagiri della macchina segnava sedici. Li segnava ancora dopo tre giorni, benché il vento fosse cambiato due volte e nessuno, interrogato dal provveditore Ilex, ricordasse di avere toccato la valvola del vapore.
+apertura: La sera dello sbarco il contagiri della macchina segnava sedici. Tre giorni dopo segnava ancora sedici. Il vento era cambiato due volte, e nessuno, interrogato dal provveditore Ilex, ricordava di avere toccato la valvola del vapore.
 copertina: macchina
 ---
 
 ## Il mulino di Blackfriars {#mulino}
 
-Il 28 maggio 1788 Matthew Boulton scrisse al suo socio James Watt di avere visto a Londra, nell’Albion Mill, un congegno che teneva alla giusta distanza le macine di un mulino. Quando le macine girano più rapidamente tendono ad allontanarsi, e la farina riesce grossolana. Il congegno sfruttava la stessa velocità che creava il difetto. Due pesi appesi a un asse in rotazione si allargavano al crescere della velocità, e allargandosi riavvicinavano le pietre.
+Due pesi appesi a un asse in rotazione tenevano alla giusta distanza le macine dell’Albion Mill, a Londra. Matthew Boulton li vide, e il 28 maggio 1788 ne scrisse al suo socio James Watt. Quando le macine girano più rapidamente tendono ad allontanarsi, e la farina riesce grossolana. Il congegno sfruttava la stessa velocità che creava il difetto: al suo crescere i pesi si allargavano, e allargandosi riavvicinavano le pietre.
 
-Watt aveva allora una difficoltà simile. Le sue macchine muovevano telai, magli e laminatoi, e ogni volta che un operaio inseriva o staccava un utensile l’albero comune rallentava o accelerava. Un addetto doveva stare alla valvola del vapore e correggere a vista. Nel novembre dello stesso anno la ditta disegnò un dispositivo nel quale i pesi, sollevandosi, chiudevano la valvola. All’inizio del 1789 era in funzione, e quattro anni più tardi i concorrenti lo copiavano.
+Watt aveva allora una difficoltà simile. Le sue macchine muovevano telai, magli e laminatoi, e ogni volta che un operaio inseriva o staccava un utensile l’albero comune rallentava o accelerava, mentre un addetto, accanto alla valvola del vapore, doveva correggere a vista. Nel novembre dello stesso anno la ditta disegnò un dispositivo nel quale i pesi, sollevandosi, chiudevano la valvola. All’inizio del 1789 era in funzione. Quattro anni più tardi i concorrenti lo copiavano.
 
 ```figura nome=sfere
 Il regolatore di Watt. Le sfere girano con la macchina, e la loro altezza stabilisce quanto vapore passa nel condotto.
 ```
 
-Il congegno non contiene un’immagine della macchina né una previsione di ciò che accadrà. Reagisce a una differenza già avvenuta. La reazione percorre un anello, giacché la valvola modifica la velocità, la velocità solleva le sfere e le sfere muovono la valvola. Una variazione che compie il giro ritorna al punto di partenza con il segno opposto. Per questa ragione l’anello si chiama retroazione negativa, dove l’aggettivo descrive un segno e nulla dice del merito.
+Il congegno ignora la macchina. Non ne contiene un’immagine, né una previsione di ciò che accadrà, e reagisce a una differenza già avvenuta. La valvola modifica la velocità, la velocità solleva le sfere, le sfere muovono la valvola: la reazione percorre un anello, e una variazione che compie il giro ritorna al punto di partenza con il segno opposto. Per questo l’anello si chiama retroazione negativa. L’aggettivo descrive un segno, e nulla dice del merito.
 
-Si stima che intorno al 1868 in Inghilterra funzionassero circa settantacinquemila regolatori di questo genere. In quell’anno James Clerk Maxwell pubblicò una memoria di quattordici pagine, *On Governors*, nella quale per la prima volta un fisico chiedeva a quali condizioni essi mantenessero ciò che promettevano. La parola inglese *governor* proviene dal latino *gubernator*, che a sua volta traduce il greco *kybernetes*, timoniere. Nel 1948 Norbert Wiener ricavò da quel nome il titolo di un libro, *Cybernetics*, e riconobbe nella memoria di Maxwell il primo lavoro importante sull’argomento.
+Si stima che intorno al 1868 in Inghilterra funzionassero circa settantacinquemila regolatori di questo genere. In quell’anno James Clerk Maxwell pubblicò una memoria di quattordici pagine, *On Governors*, nella quale per la prima volta un fisico chiedeva a quali condizioni essi mantenessero ciò che promettevano. Nella parola inglese *governor* si riconosce il latino *gubernator*, che a sua volta traduce il greco *kybernetes*. È il timoniere. Nel 1948 Norbert Wiener ricavò da quel nome il titolo di un libro, *Cybernetics*, e indicò nella memoria di Maxwell il primo lavoro importante sull’argomento.
 
 ## Un’isola senza governatore {#themis}
 
-Ilex era sbarcato a Themis da tre giorni, con l’incarico di provveditore. L’isola aveva novecento abitanti, un vulcano chiamato Tifone, tre serre che la nutrivano e un registro delle cariche compilato con cura, nel quale una sola riga era rimasta in bianco. Era quella del governatore. Il nuovo provveditore se n’era accorto la prima sera. Aveva cercato la casa del governatore, prima sulla piazza del porto e poi nelle mappe dell’isola, e non l’aveva trovata.
+Nel registro delle cariche di Themis, compilato con cura, una sola riga era rimasta in bianco. Era quella del governatore. Ilex, sbarcato da tre giorni con l’incarico di provveditore, se n’era accorto la prima sera; aveva cercato la casa del governatore, prima sulla piazza del porto e poi nelle mappe dell’isola, e non l’aveva trovata. Themis aveva novecento abitanti, un vulcano chiamato Tifone e tre serre che la nutrivano.
 
-L’isola funzionava ugualmente. Egli decise di cominciare da un fatto più modesto, che si poteva misurare. Una macchina a vapore, scaldata dalle fumarole del Tifone, sollevava l’acqua della sorgente fino alle terrazze e alle serre. Ogni ora un apprendista leggeva il contagiri, e in settantadue annotazioni consecutive la cifra era sedici giri al minuto. Durante la seconda notte si era levato un vento secco, che inaridiva le terrazze e obbligava la macchina a sollevare più acqua, durante la terza era caduto. Ilex chiamò il meccanico Alnus e gli domandò chi, in quelle ore, avesse governato la macchina.
+L’isola funzionava ugualmente. Ilex decise di cominciare da un fatto più modesto, che si poteva misurare. Una macchina a vapore, scaldata dalle fumarole del Tifone, sollevava l’acqua della sorgente fino alle terrazze e alle serre; ogni ora un apprendista ne leggeva il contagiri, e in settantadue annotazioni consecutive la cifra era sedici giri al minuto. Eppure durante la seconda notte si era levato un vento secco, che inaridiva le terrazze e obbligava la macchina a sollevare più acqua, e durante la terza era caduto. Ilex chiamò il meccanico Alnus e gli domandò chi, in quelle ore, avesse governato la macchina.
 
-Alnus lo condusse nella sala del volano e gli mostrò un’asta con due sfere d’ottone. Spiegò che per tenere la velocità ordinaria occorreva una certa quantità di vapore, che per comodità chiamava cento. Con il vento secco ne sarebbe occorsa di più. Un vento come quello della seconda notte toglieva alla macchina tre giri, e con la valvola ferma la velocità sarebbe scesa a tredici. Le sfere, abbassandosi, avevano aperto la valvola.
+Alnus lo condusse nella sala del volano e gli mostrò un’asta con due sfere d’ottone. Per tenere la velocità ordinaria, spiegò, occorreva una certa quantità di vapore, che per comodità chiamava cento; con il vento secco ne sarebbe occorsa di più. Un vento come quello della seconda notte toglieva alla macchina tre giri, e con la valvola ferma la velocità sarebbe scesa a tredici. Le sfere si erano abbassate. Abbassandosi, avevano aperto la valvola.
 
 ```banco nome=vento titolo="Il vento della seconda notte" vista=time
 // La velocità della macchina quando si leva un vento secco, con un regolatore più o meno forte.
@@ -55,11 +55,11 @@ Con la valvola ferma, cioè con una forza uguale a zero, la macchina perde i tre
 La velocità della macchina dopo l’arrivo del vento, con tre regolatori. La linea tratteggiata segna la velocità voluta.
 ```
 
-Ilex osservò che il registro segnava sedici giri, e non quindici e quattro decimi. Alnus rispose che per arrivare a sedici occorreva un secondo congegno, e che prima di mostrarglielo conveniva capire perché il primo non bastasse.
+Il registro segnava sedici giri, osservò Ilex, e quindici e quattro decimi sono un’altra cifra. Alnus rispose che per arrivare a sedici occorreva un secondo congegno. Prima di mostrarglielo, aggiunse, conveniva capire perché il primo non bastasse.
 
 ## Lo scarto residuo {#scarto}
 
-La ragione si trova nel modo in cui il regolatore riceve i propri ordini. La valvola resta più aperta dell’ordinario soltanto finché le sfere restano più basse dell’ordinario, e le sfere restano più basse soltanto finché la macchina è più lenta di quanto dovrebbe. Se la velocità tornasse a sedici giri le sfere risalirebbero, il vapore aggiunto verrebbe meno e la macchina rallenterebbe di nuovo. Lo scarto è ciò che tiene aperta la valvola. Un congegno di questo tipo ha bisogno di una parte dell’errore per correggere il resto.
+Le sfere ricevono i propri ordini dall’errore. La valvola resta più aperta dell’ordinario soltanto finché le sfere restano più basse dell’ordinario, e le sfere restano più basse soltanto finché la macchina è più lenta di quanto dovrebbe; se la velocità tornasse a sedici giri risalirebbero, il vapore aggiunto verrebbe meno e la macchina rallenterebbe di nuovo. Lo scarto è ciò che tiene aperta la valvola. Un congegno di questo tipo ha bisogno di una parte dell’errore per correggere il resto.
 
 ```calcolo titolo="Il valore dello scarto residuo"
 Sia $e = 16 - v$ lo scarto, $g$ il numero di giri che si ottengono da ogni parte di vapore e $K$ la forza del regolatore. In condizioni stabili il vapore è $s = 100 + K e$, e la velocità vale
@@ -92,7 +92,7 @@ show "scarto, in giri" h / (1 + G);
 show "vapore" 100 + K * h / (1 + G);
 ```
 
-La curva scende rapidamente all’inizio e poi quasi si adagia. Passando da 25 a 50 lo scarto diminuisce da 0,6 a 0,33 giri, passando da 100 a 200 diminuisce da 0,18 a 0,09. Rinforzare il regolatore ha inoltre un prezzo che il calcolo non mostra e che il banco precedente lascia vedere. Con una forza di 100 la velocità non si avvicina più al proprio valore con un solo movimento. Lo supera, torna indietro, lo supera di nuovo.
+La curva scende rapidamente all’inizio e poi quasi si adagia. Passando da 25 a 50 lo scarto diminuisce da 0,6 a 0,33 giri, passando da 100 a 200 diminuisce da 0,18 a 0,09. Rinforzare il regolatore ha inoltre un prezzo, che il calcolo tace e che il banco precedente lascia vedere: con una forza di 100 un solo movimento non basta più alla velocità per ritrovare il proprio valore. Lo supera, torna indietro, lo supera di nuovo.
 
 Maxwell separò i due casi con due parole. Chiamò *moderators* i dispositivi come quello di Watt, che riducono uno scarto, e riservò *governors* a quelli che lo annullano qualunque sia il carico, entro i limiti della macchina. Secondo questa distinzione il più celebre dei regolatori non è un regolatore.
 
@@ -110,9 +110,9 @@ Se la caldaia perde un decimo della propria efficacia, la macchina senza regolat
 
 ## La seconda ruota {#memoria}
 
-Alnus chiamava prima ruota quella che portava le sfere. Il secondo congegno era una ruota dentata, più piccola del volano e quasi nascosta dietro la caldaia. Girava in un senso quando la macchina era troppo lenta e nel senso opposto quando era troppo veloce, tanto più rapidamente quanto maggiore era lo scarto. Muovendosi apriva o chiudeva la stessa valvola. Quando la velocità era giusta la ruota stava ferma, dovunque si trovasse.
+Quasi nascosta dietro la caldaia, più piccola del volano, c’era una ruota dentata. Era il secondo congegno, e Alnus lo chiamava seconda ruota perché la prima, per lui, era quella che portava le sfere. Girava in un senso quando la macchina era troppo lenta e nel senso opposto quando era troppo veloce, tanto più rapidamente quanto maggiore era lo scarto, e muovendosi apriva o chiudeva la stessa valvola. Quando la velocità era giusta stava ferma, dovunque si trovasse.
 
-L’ultima condizione la distingue dalle sfere. A sedici giri le sfere hanno una sola altezza possibile, e la valvola una sola apertura. La ruota può arrestarsi in qualunque posizione, e tenere la valvola aperta quanto è necessario anche se lo scarto è scomparso. La posizione raggiunta è la somma di tutti gli scarti passati, ciascuno moltiplicato per la sua durata.
+L’ultima condizione la distingue dalle sfere. A sedici giri le sfere hanno una sola altezza possibile, e la valvola una sola apertura; la ruota può arrestarsi in qualunque posizione, e tenere la valvola aperta quanto è necessario anche se lo scarto è scomparso. La sua posizione è una memoria. Vi si trova la somma di tutti gli scarti passati, ciascuno moltiplicato per la sua durata.
 
 ```figura nome=ruota
 In alto lo scarto, in basso la posizione della seconda ruota. La ruota si ferma quando lo scarto è zero, e non prima.
@@ -130,13 +130,13 @@ $$w = \frac{h}{0{,}16}$$
 Con $h = 3$ sono 18,75 parti di vapore. La ruota contiene ormai una misura del vento, che nessuno le ha comunicato.
 ```
 
-La riserva contenuta nella dimostrazione è essenziale. Essa stabilisce dove la macchina si fermerà, se si ferma, e tace sulla possibilità che non si fermi mai. Nel 1866 William Siemens aveva descritto un regolatore di questo tipo per gli orologi e i telescopi, e altri ne esistevano nei laboratori. Funzionavano bene in alcune condizioni e in altre cominciavano a oscillare. Il problema di Maxwell nasceva da lì.
+La dimostrazione contiene una riserva essenziale. Stabilisce dove la macchina si fermerà, se si ferma, e tace sulla possibilità che non si fermi mai. Un regolatore di questo tipo, per gli orologi e i telescopi, era stato descritto da William Siemens nel 1866, e altri ne esistevano nei laboratori; funzionavano bene in alcune condizioni, e in altre cominciavano a oscillare. Il problema di Maxwell nasceva da lì.
 
 ## La caccia {#caccia}
 
 Gli ingegneri dell’Ottocento chiamavano *hunting*, caccia, il moto di una macchina che insegue la propria velocità senza raggiungerla. L’astronomo reale George Airy lo aveva incontrato nel 1840 in un apparecchio che doveva far seguire a un telescopio il movimento delle stelle, e aveva mostrato con il calcolo che la colpa era del regolatore stesso.
 
-La causa è il ritardo. Quando la seconda ruota apre la valvola la macchina non accelera subito. Occorrono due minuti perché il vapore aumenti e cinque perché la velocità ne risenta. Nel frattempo lo scarto è ancora presente, e la ruota continua a girare. Quando infine la velocità giusta è raggiunta la valvola è troppo aperta. La macchina la supera, la ruota inverte il proprio moto, e la storia si ripete nell’altro senso.
+La causa è il ritardo. Quando la seconda ruota apre la valvola la macchina non accelera subito: occorrono due minuti perché il vapore aumenti e cinque perché la velocità ne risenta, e nel frattempo lo scarto è ancora presente, e la ruota continua a girare. Quando infine la velocità giusta è raggiunta la valvola è troppo aperta. La macchina la supera, la ruota inverte il proprio moto, e la storia si ripete nell’altro senso.
 
 ```figura nome=caccia
 La velocità dopo l’arrivo del vento, con una prima ruota di forza 25 e tre rapidità della seconda.
@@ -175,9 +175,9 @@ show "vapore aggiunto dalla seconda ruota" w;
 show "scarto accumulato, in giri per minuto" a;
 ```
 
-Con una rapidità di 5 la macchina ritorna a sedici giri in poco più di mezz’ora, e la seconda cifra mostra le 18,75 parti di vapore previste. L’ultima misura quanto la macchina si è allontanata in tutto dalla velocità voluta. Con 15 la ritrova dopo avere oscillato a lungo. Con 25 le oscillazioni crescono, e verso la fine della seconda ora la velocità oscilla fra meno di otto giri e più di venticinque. La vista «Fasi» mostra la medesima vicenda come una spirale che si chiude o che si apre.
+Con una rapidità di 5 la macchina ritorna a sedici giri in poco più di mezz’ora, e la seconda cifra mostra le 18,75 parti di vapore previste; l’ultima misura quanto la macchina si è allontanata in tutto dalla velocità voluta. Con 15 la ritrova dopo avere oscillato a lungo. Con 25 le oscillazioni crescono, e verso la fine della seconda ora la velocità oscilla fra meno di otto giri e più di venticinque. Nella vista «Fasi» la stessa vicenda è una spirale, che si chiude o che si apre.
 
-Riducendo a zero la forza della prima ruota il limite diventa molto più basso. La seconda da sola tollera una rapidità di 4,4 appena. Le due hanno compiti diversi. La seconda annulla lo scarto e tende a far oscillare la macchina, la prima lascia sussistere uno scarto e smorza le oscillazioni.
+Senza la forza della prima ruota il limite diventa molto più basso: la seconda da sola tollera una rapidità di 4,4 appena. Le due hanno compiti diversi. La seconda annulla lo scarto e tende a far oscillare la macchina, la prima lascia sussistere uno scarto e smorza le oscillazioni.
 
 ```calcolo titolo="Il limite della rapidità"
 Si scrivano gli scostamenti dai valori finali come multipli di $e^{\lambda t}$. Le tre equazioni danno
@@ -209,17 +209,17 @@ Maxwell ottenne la condizione per il terzo grado e dichiarò di non averla trova
 Le due regolazioni come coordinate di un piano. La retta è il limite calcolato nel riquadro.
 ```
 
-Maxwell elencò quattro modi nei quali una macchina può comportarsi dopo un disturbo. Lo scostamento cresce sempre, diminuisce sempre, oscilla con ampiezza crescente, oscilla con ampiezza calante. Soltanto il secondo e il quarto convengono a un regolatore. L’elenco contiene un’osservazione che servirà in tutti i capitoli seguenti. Un anello con il segno giusto può essere instabile, se il ritardo è lungo e la correzione è energica. Conoscere il segno di una retroazione non basta a sapere che cosa essa farà.
+Quattro, nell’elenco di Maxwell, sono i modi nei quali una macchina può comportarsi dopo un disturbo. Lo scostamento cresce sempre, diminuisce sempre, oscilla con ampiezza crescente, oscilla con ampiezza calante; soltanto il secondo e il quarto convengono a un regolatore. Vi è contenuta un’osservazione che servirà in tutti i capitoli seguenti. Un anello con il segno giusto può essere instabile, se il ritardo è lungo e la correzione è energica. Conoscere il segno di una retroazione non basta a sapere che cosa essa farà.
 
 ## La saturazione della valvola {#burrasca}
 
-Il quinto giorno una burrasca tolse alla macchina cinque giri per un’ora intera. Per mantenerne sedici sarebbero occorse più di centotrenta parti di vapore, e la caldaia ne dava centoventi. La macchina proseguì a poco più di quattordici giri, con la valvola tutta aperta. Fin qui il registro non conteneva nulla di strano. Quando il vento cadde la velocità salì a diciannove, e per quaranta minuti si mantenne sopra i diciassette, mentre gli abitanti si chiedevano a che cosa servisse tutta quell’acqua.
+Il quinto giorno una burrasca tolse alla macchina cinque giri per un’ora intera. Per mantenerne sedici sarebbero occorse più di centotrenta parti di vapore, e la caldaia ne dava centoventi; la macchina proseguì a poco più di quattordici giri, con la valvola tutta aperta. Fin qui il registro non conteneva nulla di strano. Poi il vento cadde. La velocità salì a diciannove, e per quaranta minuti si mantenne sopra i diciassette, mentre gli abitanti si chiedevano a che cosa servisse tutta quell’acqua.
 
 ```figura nome=burrasca
 La velocità durante la burrasca e dopo, con una seconda ruota che gira sempre e con una che si arresta quando la valvola non può aprirsi oltre.
 ```
 
-La seconda ruota aveva fatto ciò per cui era stata costruita. Lo scarto era rimasto per un’ora, e per un’ora essa lo aveva sommato. Alla fine chiedeva più di cinquecento parti di vapore oltre l’ordinario, venti delle quali soltanto potevano essere date. Al cessare del vento dovette percorrere a ritroso l’intera distanza prima che la valvola cominciasse a chiudersi. Alnus aggiunse un fermo, che blocca la ruota quando la valvola è al termine della corsa.
+La seconda ruota aveva fatto ciò per cui era stata costruita. Lo scarto era rimasto per un’ora, e per un’ora essa lo aveva sommato: alla fine chiedeva più di cinquecento parti di vapore oltre l’ordinario, venti delle quali soltanto potevano essere date, e al cessare del vento dovette percorrere a ritroso l’intera distanza prima che la valvola cominciasse a chiudersi. Alnus aggiunse un fermo, che blocca la ruota quando la valvola è al termine della corsa.
 
 ```banco nome=burrasca titolo="Una richiesta oltre il limite" vista=time
 // Una burrasca chiede più vapore di quanto la caldaia possa dare.
@@ -248,23 +248,23 @@ run 160;
 show "vapore richiesto dalla seconda ruota" w;
 ```
 
-Portando il vapore massimo a 140 la burrasca può essere contrastata, e la differenza fra le due ruote scompare. Il difetto riguarda dunque i casi estremi. Un regolatore che ha funzionato per anni può rivelarlo una volta sola, nel giorno in cui gli si chiede più di quanto possa dare.
+Con un vapore massimo di 140 la burrasca può essere contrastata, e la differenza fra le due ruote scompare. Il difetto riguarda dunque i casi estremi. Un regolatore che ha funzionato per anni può rivelarlo una volta sola, nel giorno in cui gli si chiede più di quanto possa dare.
 
 ## La lezione dei timonieri {#timonieri}
 
-La correzione della rotta di una nave pone lo stesso problema di quella della velocità, e lo rende più difficile. Una nave ha una grande inerzia, e quando la prua torna verso la direzione voluta la oltrepassa. Nel 1922 Nicolas Minorsky, un ingegnere russo emigrato negli Stati Uniti, pubblicò la prima analisi teorica del governo automatico di una nave. Osservò che un timoniere esperto non si limita a guardare di quanto la prua sia fuori rotta. Ne guarda la velocità di ritorno, e raddrizza il timone in anticipo. Tiene anche conto di una deriva che si prolunga, e la compensa con una leggera inclinazione permanente.
+Un timoniere esperto raddrizza il timone in anticipo. Lo osservò Nicolas Minorsky, un ingegnere russo emigrato negli Stati Uniti, che nel 1922 pubblicò la prima analisi teorica del governo automatico di una nave. Correggere una rotta è più difficile che correggere una velocità, perché una nave ha una grande inerzia, e quando la prua torna verso la direzione voluta la oltrepassa; chi sta al timone guarda di quanto la prua sia fuori rotta, e insieme ne guarda la velocità di ritorno. Tiene conto anche di una deriva che si prolunga, e la compensa con una leggera inclinazione permanente.
 
 ```figura nome=tempi
 Tre modi di leggere lo stesso scarto. La linea tratteggiata è il seguito, che nessun regolatore conosce.
 ```
 
-Il regolatore che Minorsky propose somma le tre azioni, proporzionali allo scarto presente, alla somma di quelli passati e alla rapidità con cui lo scarto sta cambiando. Con qualche ritocco è quello che oggi si trova nella maggior parte degli impianti industriali. Ilex, al quale Alnus raccontò la storia, notò che si era cominciato con lo studiare un timoniere e si era finito con il farne a meno.
+Il regolatore che Minorsky propose somma le tre azioni, proporzionali allo scarto presente, alla somma di quelli passati e alla rapidità con cui lo scarto sta cambiando. Con qualche ritocco è quello che oggi si trova nella maggior parte degli impianti industriali. Alnus raccontò la storia a Ilex, il quale notò che si era cominciato con lo studiare un timoniere e si era finito con il farne a meno.
 
 ## Un batterio e un gestore di repliche {#altrove}
 
-Il batterio *Escherichia coli* nuota alternando tratti rettilinei e capovolte che lo orientano a caso. Quando il nutrimento aumenta le capovolte diventano più rare, e il batterio prosegue nella direzione favorevole. Il segnale che le governa è l’attività di certi recettori. Se il nutrimento cresce e poi rimane alto, l’attività scende e in pochi minuti ritorna al valore precedente. Il ritorno è esatto. Senza di esso il batterio, giunto in un luogo ricco, avrebbe consumato la propria capacità di accorgersi che un altro è più ricco ancora.
+Il batterio *Escherichia coli* nuota in linea retta, poi compie una capovolta che lo orienta a caso, e riprende a nuotare. Quando il nutrimento aumenta le capovolte diventano più rare, e il batterio prosegue nella direzione favorevole. Il segnale che le governa è l’attività di certi recettori: se il nutrimento cresce e poi rimane alto, l’attività scende e in pochi minuti ritorna al valore precedente. Il ritorno è esatto. Senza di esso il batterio, giunto in un luogo ricco, avrebbe consumato la propria capacità di accorgersi che un altro è più ricco ancora.
 
-Nel 2000 Tau-Mu Yi, John Doyle e i loro colleghi mostrarono che un ritorno esatto, mantenuto benché le quantità delle proteine varino molto da una cellula all’altra, richiede una seconda ruota. Il batterio la possiede. Un enzima aggiunge ai recettori piccoli gruppi chimici a un ritmo costante, un altro li toglie soltanto ai recettori attivi. Il numero dei gruppi aggiunti cresce finché l’attività è minore di quella ordinaria, diminuisce quando è maggiore, e rimane fermo quando le due sono uguali.
+Nel 2000 Tau-Mu Yi, John Doyle e i loro colleghi mostrarono che un ritorno esatto, mantenuto benché le quantità delle proteine varino molto da una cellula all’altra, richiede una seconda ruota. Il batterio la possiede. Un enzima aggiunge ai recettori piccoli gruppi chimici a un ritmo costante, un altro li toglie soltanto ai recettori attivi; il numero dei gruppi aggiunti cresce finché l’attività è minore di quella ordinaria, diminuisce quando è maggiore, e rimane fermo quando le due sono uguali.
 
 ```figura nome=batterio
 L’attività dei recettori di un batterio e il numero dei gruppi metilici, quando il nutrimento aumenta al quinto minuto. I tempi sono quelli del modello.
@@ -295,11 +295,11 @@ show "gruppi aggiunti" m;
 
 L’attività finale è sempre il rapporto fra le due rapidità, e lo spostamento del primo cursore non la modifica. La precisione del ritorno proviene dalla struttura dell’anello. I numeri ne stabiliscono soltanto la durata e il valore.
 
-Lo stesso schema governa molti servizi in rete. Un programma distribuito viene eseguito in più copie, e un gestore ne decide il numero in modo che ciascuna lavori, per esempio, a metà della propria capacità. Quello del sistema Kubernetes compie il conto ogni quindici secondi. Moltiplica il numero attuale delle copie per il rapporto fra il carico misurato e quello desiderato, e arrotonda per eccesso. Poiché parte dal numero attuale, il gestore conserva il risultato di tutte le correzioni precedenti, come la seconda ruota. Ne eredita anche il difetto. Una copia nuova impiega qualche tempo ad avviarsi, e nel frattempo il carico appare ancora eccessivo. I progettisti vi hanno posto rimedio con una tolleranza del dieci per cento, entro la quale il gestore non interviene, e con un’attesa di cinque minuti prima di ridurre le copie.
+Molti servizi in rete sono governati dallo stesso schema. Un programma distribuito viene eseguito in più copie, e un gestore ne decide il numero in modo che ciascuna lavori, per esempio, a metà della propria capacità. Quello del sistema Kubernetes compie il conto ogni quindici secondi: moltiplica il numero attuale delle copie per il rapporto fra il carico misurato e quello desiderato, e arrotonda per eccesso. Partendo dal numero attuale conserva il risultato di tutte le correzioni precedenti, come la seconda ruota. Ne eredita anche il difetto. Una copia nuova impiega qualche tempo ad avviarsi, e nel frattempo il carico appare ancora eccessivo; i progettisti vi hanno posto rimedio con una tolleranza del dieci per cento, entro la quale il gestore non interviene, e con un’attesa di cinque minuti prima di ridurre le copie.
 
 ## Un lago senza guardiano {#lago}
 
-Vi sono regolatori ancora più poveri. In un lago entra un fiume, e l’acqua ne esce da un varco nella riva. Dopo le piogge il fiume si ingrossa, il livello sale, e l’acqua che passa dal varco è più alta e più veloce. Durante la siccità accade l’opposto. Il livello cambia molto meno del fiume, benché nessuno abbia costruito nulla. James Lovelock, che il lettore incontrerà fra poco, lo portava a esempio di una costanza che non richiede né scopo né progetto.
+Vi sono regolatori ancora più poveri. In un lago entra un fiume, e l’acqua ne esce da un varco nella riva. Dopo le piogge il fiume si ingrossa, il livello sale, e l’acqua che passa dal varco è più alta e più veloce; durante la siccità accade l’opposto. Il livello cambia molto meno del fiume, e nessuno ha costruito nulla. James Lovelock, che il lettore incontrerà fra poco, lo portava a esempio di una costanza che non richiede né scopo né progetto.
 
 ```banco nome=lago titolo="Un varco nella riva" vista=time
 // Il livello di un lago quando il fiume che lo riempie cambia all’improvviso.
@@ -320,7 +320,7 @@ show "livello finale" h;
 show "livello di equilibrio" q ^ (1 / n);
 ```
 
-Con un varco largo e piano un fiume raddoppiato alza il livello del 59%. Se il varco si allarga verso l’alto lo alza del 32%. Un fiume dieci volte più ricco porta il lago a 4,6 volte il livello ordinario nel primo caso, e a 2,5 nel secondo. Il lago possiede la prima ruota e non la seconda, e lo scarto rimane.
+Con un varco largo e piano un fiume raddoppiato alza il livello del 59%, e se il varco si allarga verso l’alto lo alza del 32%. Un fiume dieci volte più ricco porta il lago a 4,6 volte il livello ordinario nel primo caso, e a 2,5 nel secondo. Il lago possiede la prima ruota. La seconda gli manca, e lo scarto rimane.
 
 ```calcolo titolo="La resistenza di un lago"
 Siano $h$ il livello e $Q$ l’acqua che entra, in rapporto ai valori ordinari. L’acqua esce come $h^n$, e l’equilibrio si trova in $h^* = Q^{1/n}$. Una piccola variazione del fiume si ritrova nel livello divisa per $n$,
@@ -330,7 +330,7 @@ $$\frac{\delta h}{h} = \frac{1}{n} \, \frac{\delta Q}{Q}$$
 L’esponente ha il posto della forza $K$ nella prima ruota. Quanto più ripida è la risposta dell’uscita, tanto meno il livello si muove.
 ```
 
-Un’isola può fare lo stesso con i propri abitanti. Negli anni Sessanta Robert MacArthur ed Edward Wilson considerarono il numero delle sue specie come il livello di un lago, nel quale le specie nuove entrano dal mare e dal quale escono quelle che scompaiono. Il capitolo 13 ne seguirà le conseguenze.
+Un’isola può fare lo stesso con i propri abitanti. Negli anni Sessanta Robert MacArthur ed Edward Wilson videro nel numero delle sue specie il livello di un lago, nel quale le specie nuove entrano dal mare e dal quale escono quelle che scompaiono. Il capitolo 13 ne seguirà le conseguenze.
 
 L’ecologia ha ricavato da casi simili una distinzione che servirà fino all’ultimo capitolo. Un gelo può *determinare* quanti animali vivano in un luogo. A *regolarne* il numero è soltanto ciò che agisce con più forza quando sono molti e con meno quando sono pochi. Chi mostri che gli esseri viventi influiscono sull’aria ha mostrato la prima cosa, e per la seconda gli occorre un’altra prova.
 
@@ -346,29 +346,29 @@ Anche gli esseri viventi vanno a caccia, nel senso degli ingegneri. Una popolazi
 | Origine delle oscillazioni | Il ritardo del vapore e della macchina | Il tempo di avvio di una copia | Il ritardo fra attività e modifica dei recettori |
 | Origine del valore mantenuto | Il costruttore della macchina | Chi amministra il servizio | Nessuno, il valore è il rapporto fra due rapidità |
 
-L’ultima riga contiene la differenza più importante. Le sfere hanno un peso che qualcuno ha scelto perché l’equilibrio cadesse a sedici giri. Il gestore riceve un numero scritto in un file. Il batterio possiede un valore di equilibrio e nessuna traccia di una scelta. La selezione naturale può avere favorito le cellule nelle quali quel rapporto era adatto, e il rapporto si è conservato insieme ai geni delle due proteine.
+L’ultima riga contiene la differenza più importante. Le sfere hanno un peso che qualcuno ha scelto perché l’equilibrio cadesse a sedici giri. Il gestore riceve un numero scritto in un file. Il batterio possiede un valore di equilibrio e nessuna traccia di una scelta: la selezione naturale può avere favorito le cellule nelle quali quel rapporto era adatto, e il rapporto si è conservato insieme ai geni delle due proteine.
 
-Per la biosfera ne deriva una cautela. Una grandezza che ritorna al proprio valore dopo un disturbo rivela un anello di segno negativo. Non rivela uno scopo, e neppure indica se il valore sia stato scelto, selezionato o determinato dalla sola composizione del sistema. Chi trovasse nella storia della Terra una temperatura che ritorna avrebbe trovato una retroazione, e dovrebbe ancora stabilire di quale origine.
+Per la biosfera ne deriva una cautela. Una grandezza che ritorna al proprio valore dopo un disturbo rivela un anello di segno negativo. Sullo scopo tace, e tace anche sull’origine del valore, che può essere stato scelto, selezionato o determinato dalla sola composizione del sistema. Chi trovasse nella storia della Terra una temperatura che ritorna avrebbe trovato una retroazione, e dovrebbe ancora stabilire di quale origine.
 
 ## Dall’isola alla Terra {#terra}
 
-Ogni capitolo di Ars Cybernetica porta sul pianeta il risultato appena ricavato. La ragione è un’ipotesi del 1972. Il chimico James Lovelock sostenne che la Terra e i suoi abitanti formino un solo sistema, capace di mantenere condizioni adatte alla vita, e gli diede il nome di Gaia, la dea greca della Terra. L’ipotesi è stata difesa e respinta con uguale energia. Per giudicarla occorre sapere che cosa può fare un regolatore, e a questo servono i primi tredici capitoli.
+Nel 1972 il chimico James Lovelock sostenne che la Terra e i suoi abitanti formino un solo sistema, capace di mantenere condizioni adatte alla vita, e gli diede il nome di Gaia, la dea greca della Terra. L’ipotesi è stata difesa e respinta con uguale energia. Per giudicarla occorre sapere che cosa può fare un regolatore, e a questo servono i primi tredici capitoli. Ogni capitolo di Ars Cybernetica porta perciò sul pianeta il risultato appena ricavato.
 
 ```figura nome=isola_1
 Il primo anello dell’isola, la macchina, e ciò che vi corrisponde sulla Terra.
 ```
 
-Un regolatore come quello di Watt la Terra lo possiede con certezza, e la vita non vi ha parte. Un corpo più caldo emette più calore. Per ogni grado di riscaldamento il pianeta rimanda verso lo spazio circa 3,3 watt in più per ogni metro quadrato. È la forza $K$ di questo regolatore. Un raddoppio dell’anidride carbonica trattiene circa quattro watt per metro quadrato, che fanno le veci del vento. Lo scarto che rimane sarebbe di $4/3{,}3 \approx 1{,}2$ gradi. Altri anelli, dei quali tratterà la quarta parte, lo portano a circa tre.
+Un regolatore come quello di Watt la Terra lo possiede con certezza, e la vita non vi ha parte. Un corpo più caldo emette più calore. Per ogni grado di riscaldamento il pianeta rimanda verso lo spazio circa 3,3 watt in più per ogni metro quadrato, ed è questa la forza $K$ del suo regolatore; un raddoppio dell’anidride carbonica trattiene circa quattro watt per metro quadrato, che fanno le veci del vento. Lo scarto che rimane sarebbe di $4/3{,}3 \approx 1{,}2$ gradi. Altri anelli, dei quali tratterà la quarta parte, lo portano a circa tre.
 
-La Terra ha dunque una prima ruota. Se ne abbia anche una seconda, che sommi gli scarti nel tempo e li annulli, è una domanda da un miliardo di anni, e vi risponderanno le pietre del capitolo 16.
+La Terra ha dunque una prima ruota. Se ne abbia anche una seconda, che sommi gli scarti nel tempo e li annulli, è una domanda da un miliardo di anni. Vi risponderanno le pietre del capitolo 16.
 
 ## I tubi della prima serra {#tubi}
 
 Ilex fu soddisfatto. La velocità si manteneva da sé perché qualcuno, in un’officina del continente, aveva calcolato il peso di due sfere, la rapidità di una ruota e la posizione di un fermo. Annotò nel registro che la macchina era governata da un progetto, e che il progettista non aveva mai messo piede sull’isola.
 
-Alnus non condivideva la sua tranquillità. La prima serra, chiamata Hedera per l’edera che ne copriva i vetri, aveva quattro vasche collegate da tubi, e ciascuna versava acqua alle altre secondo il proprio livello. I collegamenti erano stati rifatti frettolosamente, la notte prima dello sbarco di Ilex, da un operaio che non possedeva alcuno schema. Alcuni erano probabilmente invertiti. In un anello invertito ogni scarto si aggiunge al precedente, e una vasca avrebbe dovuto traboccare entro poche ore.
+Alnus non condivideva la sua tranquillità. La prima serra, chiamata Hedera per l’edera che ne copriva i vetri, aveva quattro vasche collegate da tubi, e ciascuna versava acqua alle altre secondo il proprio livello. I collegamenti erano stati rifatti frettolosamente, la notte prima dello sbarco di Ilex, da un operaio che non possedeva alcuno schema, e alcuni erano probabilmente invertiti. In un anello invertito ogni scarto si aggiunge al precedente. Una vasca avrebbe dovuto traboccare entro poche ore.
 
-Erano passati cinque giorni, e nessuna vasca aveva traboccato. Alnus aveva trovato, sotto ciascuna, una cassetta con venticinque contatti e una lancetta che ogni tanto scattava da sola. Ilex volle sapere come un apparecchio potesse correggere un guasto del quale nessuno, neppure chi lo aveva costruito, conosceva la natura.
+Erano passati cinque giorni, e nessuna vasca aveva traboccato. Sotto ciascuna Alnus aveva trovato una cassetta con venticinque contatti e una lancetta che ogni tanto scattava da sola. Ilex volle sapere come un apparecchio potesse correggere un guasto del quale nessuno, neppure chi lo aveva costruito, conosceva la natura.
 
 ## Esercizi {#esercizi}
 

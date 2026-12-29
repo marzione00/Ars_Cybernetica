@@ -6,17 +6,17 @@ copertina: margherite
 
 ## A parable {#parabola}
 
-The objection of the biologists was direct and seemed decisive. For life to regulate the planet organisms would have to perform actions that are advantageous to all. Selection rewards those who act to their own advantage. A being that spent energy on cooling the world would spend it also for the neighbours who do nothing, and would leave fewer descendants than they. A planetary regulation would therefore require an agreement among millions of species, or else an intelligence to command them.
+A being that spent energy on cooling the world would spend it also for the neighbours who do nothing, and would leave fewer descendants than they. The objection of the biologists was direct and seemed decisive. Selection rewards those who act to their own advantage, and for life to regulate the planet organisms would have to perform actions that are advantageous to all. There would be need of an agreement among millions of species, or else of an intelligence to command them.
 
-James Lovelock understood that he would convince nobody with further examples taken from the Earth, where everything depends on too many other things. What was needed was a world so simple that it could be calculated, in which the organisms were as selfish and as dull as one pleased. He built it with Andrew Watson, a young physicist who had been his pupil. The article came out in 1983 in the journal *Tellus*. The title spoke of biological homeostasis of the global environment, and added that it was a parable.
+James Lovelock understood that he would convince nobody with further examples taken from the Earth, where everything depends on too many other things. What he needed was a world so simple that it could be calculated, in which the organisms were as selfish and as dull as one pleased. He built it with Andrew Watson, a young physicist who had been his pupil. The article came out in 1983 in the journal *Tellus*. The title spoke of biological homeostasis of the global environment, and added that it was a parable.
 
-The parable takes place on a grey planet, without sea and without clouds, which revolves around a star similar to the Sun. Like the Sun, it becomes brighter as time goes by. On the planet nothing grows but daisies. Some are white, others dark.
+It tells of a grey planet, without sea and without clouds, which revolves around a star similar to the Sun. Like the Sun, it becomes brighter as time goes by. On the planet nothing grows but daisies. Some are white, others dark.
 
 ## White flowers, dark flowers {#fiori}
 
 On Themis Alnus had the same scene before him, under a dome of glass. He noted down its rules, which were four.
 
-Every daisy grows well at about twenty-two and a half degrees, and does not grow at all below five and above forty. Every daisy dies after some time, and leaves its place free. White petals send back three quarters of the light that they receive, bare ground sends back half of it, dark petals a quarter. Where the light is sent back it is cooler, and for that reason a patch of white flowers is always cooler than the average, one of dark flowers always warmer.
+Every daisy grows well at about twenty-two and a half degrees, and does not grow at all below five and above forty. Every daisy dies after some time, and leaves its place free. White petals send back three quarters of the light that they receive, bare ground sends back half of it, dark petals a quarter. Where the light is sent back it is cooler: a patch of white flowers is always cooler than the average, one of dark flowers always warmer.
 
 ```figura nome=crescita
 The growth of a daisy according to the temperature of the place where it stands. The two varieties have the same preferences.
@@ -63,7 +63,7 @@ The last two rows contain the explanation, for whoever observes them while the s
 
 ## The equilibrium of the temperature {#equilibrio}
 
-Two varieties that contend for the same ground live together only if they grow equally fast. Otherwise the faster takes from the other the places that become free. Since their preferences are the same, to grow equally fast means to be at the same height on the arch of the preceding figure, one on one side of the summit and one on the other. And since the difference in temperature between the two is fixed by their colour, the possible positions are a single pair.
+Two varieties that contend for the same ground live together only if they grow equally fast. Otherwise the faster takes from the other the places that become free. Their preferences are the same, and to grow equally fast means to be at the same height on the arch of the preceding figure, one on one side of the summit and one on the other. The difference in temperature between the two is fixed by their colour. The possible positions are a single pair.
 
 ```calcolo titolo="The temperature of two varieties that live together"
 Let $T$ be the temperature of the greenhouse and $A$ the part of the light sent back. The two varieties are at
@@ -101,11 +101,11 @@ The effect of each variety when the temperature moves away from the preferred on
 
 A greenhouse of dark flowers alone, under a weak star, is unstable. A cooling reduces them, the ground grows lighter and the cooling goes on. A greenhouse of white flowers alone is unstable under a strong star. The two varieties together restrain each other like the reins of a horse, each of which can only pull. When they live together the white ones are too cold and the dark ones too warm, which for both is the side of the arch on which their effect corrects.
 
-The comparison reveals a difference. The flyball governor leaves a residual deviation. When the load increases the speed settles a little below the one desired, and the deviation has the same sign as the disturbance. The daisies correct *more* than is necessary. To a greater light there corresponds a lower temperature. No designer would have chosen this behaviour, and nobody has chosen it. It is what happens when the quantity that is regulated is other than the temperature of the greenhouse. The flowers maintain their own.
+The comparison reveals a difference. The flyball governor leaves a residual deviation: when the load increases the speed settles a little below the one desired, and the deviation has the same sign as the disturbance. The daisies correct *more* than is necessary. To a greater light there corresponds a lower temperature. No designer would have chosen this behaviour, and nobody has chosen it. It is what happens when the quantity that is regulated is other than the temperature of the greenhouse. The flowers maintain their own.
 
 ## The star that fades {#deserto}
 
-The second greenhouse could not have withstood any light whatever. Beyond a certain point even a ground that is entirely white absorbs too much heat, the white ones leave the arch on the warm side, their withdrawal aggravates the warming and the greenhouse becomes a desert in a short time.
+No greenhouse can withstand any light whatever. Beyond a certain point even a ground that is entirely white absorbs too much heat, the white ones leave the arch on the warm side, their withdrawal aggravates the warming and the greenhouse becomes a desert in a short time.
 
 ```banco nome=stella titolo="A star that changes" vista=phase
 // The greenhouse while the star passes slowly from one light to another.
@@ -152,7 +152,7 @@ From this there follows a warning about the use of the word regulation. The gree
 
 ## The fan {#ventilatore}
 
-An apprentice proposed an improvement. In the greenhouse there were a fan and a cord to work it from the outside. The corner of the dark flowers was sultry, the white patches were cold, and it would have been enough to stir the air for all the plants to enjoy the same temperature, that is the average one, which was almost perfect. Alnus took the cord out of his hand.
+An apprentice proposed an improvement. In the greenhouse there were a fan and a cord to work it from the outside. The corner of the dark flowers was sultry, the white patches were cold. It would have been enough to stir the air, and all the plants would have enjoyed the same temperature, the average one, which was almost perfect. Alnus took the cord out of his hand.
 
 ```figura nome=vicino
 The temperature of the greenhouse in three worlds, which differ only in the effect of a flower on itself.
@@ -189,9 +189,9 @@ show "temperature of the greenhouse" T;
 show "ground covered" w + b;
 ```
 
-A modest effect is sufficient. With five degrees instead of twenty the greenhouse is still regulated, and more exactly, although in a narrower range of light. With an effect of contrary sign the opposite happens. If a white flower warmed its own place while cooling the greenhouse, too much heat would favour the dark ones, which warm the greenhouse still further. The same competition, with the same selfish flowers, would push the planet to the edge of the tolerable and keep it there.
+A modest effect is sufficient. With five degrees instead of twenty the greenhouse is still regulated, and more exactly, in a narrower range of light. With an effect of contrary sign the opposite happens. If a white flower warmed its own place while cooling the greenhouse, too much heat would favour the dark ones, which warm the greenhouse still further. The same competition, with the same selfish flowers, would push the planet to the edge of the tolerable and keep it there.
 
-The parable therefore answers the objection of the biologists, and the answer has a condition. It shows that a planetary regulation can arise among organisms that care only for themselves. It shows this when what benefits the individual also benefits the whole, and in the same direction. Tyrrell has insisted on this point. For the colour of a plant the condition is reasonable, since a shadow and a reflection remain in the place where they are formed. For a gas it is not. The carbon dioxide that a tree removes from the air is mixed in a few weeks with that of an entire hemisphere, and the tree breathes the same air as its competitors. In the atmosphere the fan is always on.
+The parable answers the objection of the biologists, and the answer has a condition. A planetary regulation can arise among organisms that care only for themselves, when what benefits the individual also benefits the whole, and in the same direction. Tyrrell has insisted on this point. For the colour of a plant the condition is reasonable, since a shadow and a reflection remain in the place where they are formed. For a gas it is not. The carbon dioxide that a tree removes from the air is mixed in a few weeks with that of an entire hemisphere, and the tree breathes the same air as its competitors. In the atmosphere the fan is always on.
 
 ## To adapt or to regulate {#adattarsi}
 
@@ -236,9 +236,9 @@ show "temperature of the greenhouse" T;
 show "ground covered" w + b;
 ```
 
-The result deserves attention because it opposes two meanings of the word success. The daisies that adapt quickly cover as much ground as the others and survive stars that would kill the others. Their planet reaches temperatures of sixty degrees and more, higher than those of a planet without life. Life prospers there and regulates nothing. Whoever judged the health of that world by the abundance of its flowers would find it excellent.
+Two meanings of the word success are thus set against each other. The daisies that adapt quickly cover as much ground as the others, and survive stars that would kill the others. Their planet reaches temperatures of sixty degrees and more, higher than those of a planet without life. Life prospers there and regulates nothing. Whoever judged the health of that world by the abundance of its flowers would find it excellent.
 
-Lenton and Lovelock replied in 2000 that no organism can adapt without limits. Water freezes and boils, proteins come apart, and every shift of the preference has a cost. When these constraints are introduced the regulation returns. The dispute was thus transformed into a precise and more useful question, which concerns speeds. Where adaptation is rapid compared with competition organisms follow the environment, where it is slow they restrain it. The bacteria of the hot springs suggest that over millions of years adaptation has few limits between zero and eighty degrees.
+Lenton and Lovelock replied in 2000 that no organism can adapt without limits. Water freezes and boils, proteins come apart, and every shift of the preference has a cost. When these constraints are introduced the regulation returns. The dispute was transformed into a more precise and more useful question, which concerns speeds. Where adaptation is rapid compared with competition organisms follow the environment, where it is slow they restrain it. The bacteria of the hot springs suggest that over millions of years adaptation has few limits between zero and eighty degrees.
 
 ```avanzato titolo="Grey flowers, without effect"
 A third objection concerns the opportunists. To produce a pigment costs something, and a flower of the same colour as the ground might save this expense and enjoy the temperature produced by the others. Let a grey variety be added, which sends back half of the light, and let the other two be made to pay a fraction $c$ of their growth.
@@ -258,7 +258,7 @@ If $c$ is positive the white ones can live together with the grey ones only wher
 | What deviation remains | Of the same sign as the disturbance | None, once the search is over | Of the opposite sign to the disturbance |
 | Cause of destruction | A delay | Too many connections | The stirring of the air, adaptation, too strong a star |
 
-The first row is the one that matters for the Gaia hypothesis. A regulator needs a reference, and whoever asserts that the Earth regulates itself must say where it is written. In the parable it is written in the flowers, repeated millions of times, and the greenhouse contains no copy of it. A regulation without a regulator is therefore possible, and violates no law of biology.
+The first row is the one that matters for the Gaia hypothesis. A regulator needs a reference, and whoever asserts that the Earth regulates itself must say where it is written. In the parable it is written in the flowers, repeated millions of times, and the greenhouse contains no copy of it. A regulation without a regulator is possible, and violates no law of biology.
 
 As for the Earth, the parable does not prove that this happens. Its author did not claim so. On the Earth the colour of vegetation has a measurable effect on climate, and one that is not always of the sign that one would wish. The dark forests of the north cover the bright snow and warm their own region. The temperature of the entire planet depends in greater measure on the gases of the air, for which the condition of the model is not satisfied. Whoever looks for a thermostat will have to study carbon dioxide, and to ask whether a loop can exist that nobody gains by closing.
 
@@ -270,7 +270,7 @@ The daisies of Bellis have some relatives on the Earth, and none is as docile as
 The fifteenth loop of the island, Bellis, and what answers to it on the Earth.
 ```
 
-In each of these cases the colour or the breath of the plants alters the place in which they themselves live, and the first condition of the parable is respected. The second, that the advantage of the individual should go in the direction that is useful to the whole, must be checked case by case, and is often missing. The regulation of the daisies is therefore possible on the Earth by regions, and has not been demonstrated for the entire planet.
+In each of these cases the colour or the breath of the plants alters the place in which they themselves live, and the first condition of the parable is respected. The second, that the advantage of the individual should go in the direction that is useful to the whole, must be checked case by case, and is often missing. On the Earth the regulation of the daisies is possible by regions, and has not been demonstrated for the entire planet.
 
 The sign itself may depend on the place. Whoever fells a forest makes the ground lighter, so that it sends back more light, and takes from the air the water that the leaves poured into it. The first effect cools and the second warms. In the tropics the second prevails, and the drier climate may prevent the forest from growing again. In the north, where the trees would cover the snow, the first prevails. The same action, performed at two latitudes, pushes the temperature in two directions.
 
@@ -278,7 +278,7 @@ The sign itself may depend on the place. Whoever fells a forest makes the ground
 
 In Hedera, where a single variety of plants of a dark green grew, the leaves had fallen by the ninth day. In Bellis the white ones were still holding. Alnus believed that he had understood, and went down to verify Bryum, the third, expecting to find it in the condition of the first. There were no flowers of any kind. There were tanks of water, a heap of dark stones that had come down from Typhon, mosses and algae, and in a corner the stove, which burned slowly and which nobody could reach any longer.
 
-The thermometer that hung behind the pane marked a few degrees more than usual. The next day it marked somewhat fewer, and the following day fewer again. The temperature was falling towards the ordinary one with extreme slowness, as if somebody were correcting it and had all the time he wanted. Alnus looked at the stones. Where the water wetted them they were covered with a white crust that had not been there at the time of the closing.
+The thermometer that hung behind the pane marked a few degrees more than usual. The next day it marked somewhat fewer, and the following day fewer again. The temperature was falling towards the ordinary one with extreme slowness, as if somebody were correcting it and had all the time he wanted. Alnus looked at the stones. Where the water wetted them they were covered with a white crust. At the time of the closing it had not been there.
 
 ## Exercises {#esercizi}
 

@@ -6,9 +6,9 @@ copertina: nereidi
 
 ## Venerdì 13 novembre {#venerdi}
 
-Il 4 novembre 1960 la rivista «Science» pubblicò un articolo che portava come titolo una data, venerdì 13 novembre dell’anno 2026. Il primo autore era Heinz von Foerster, un fisico viennese che aveva curato gli atti dei convegni dai quali era nata la cibernetica e che dirigeva nell’Illinois un laboratorio di calcolatori biologici. Con Patricia Mora e Lawrence Amiot aveva raccolto le stime degli abitanti della Terra negli ultimi due millenni, e vi aveva fatto passare una curva. La curva diventava infinita quel giorno.
+Venerdì 13 novembre dell’anno 2026: una data era il titolo dell’articolo, e la rivista «Science» lo pubblicò il 4 novembre 1960. Il primo autore era Heinz von Foerster, un fisico viennese che aveva curato gli atti dei convegni dai quali era nata la cibernetica e che dirigeva nell’Illinois un laboratorio di calcolatori biologici. Con Patricia Mora e Lawrence Amiot aveva raccolto le stime degli abitanti della Terra negli ultimi due millenni, e vi aveva fatto passare una curva. La curva diventava infinita quel giorno.
 
-La data era in parte uno scherzo, perché von Foerster compiva gli anni il 13 novembre, e l’incertezza dichiarata superava i cinque anni. Il calcolo era serio. In una popolazione che raddoppia a intervalli regolari ciascun individuo contribuisce sempre allo stesso modo, qualunque sia il numero degli altri. Gli abitanti della Terra avevano fatto di più. Ogni raddoppio aveva richiesto circa la metà del tempo del precedente, come se l’essere in molti avesse reso ciascuno più capace di sopravvivere. Una grandezza che cresce tanto più rapidamente quanto più è grande possiede una retroazione positiva, e una retroazione positiva abbandonata a sé stessa raggiunge l’infinito in un tempo finito.
+La data era in parte uno scherzo, perché von Foerster compiva gli anni il 13 novembre, e l’incertezza dichiarata superava i cinque anni. Il calcolo era serio. In una popolazione che raddoppia a intervalli regolari ciascun individuo contribuisce sempre allo stesso modo, qualunque sia il numero degli altri. Gli abitanti della Terra avevano fatto di più: ogni raddoppio aveva richiesto circa la metà del tempo del precedente, come se l’essere in molti avesse reso ciascuno più capace di sopravvivere. Una grandezza che cresce tanto più rapidamente quanto più è grande possiede una retroazione positiva, e una retroazione positiva abbandonata a sé stessa raggiunge l’infinito in un tempo finito.
 
 ```figura nome=venerdi
 Gli abitanti della Terra e la formula di von Foerster, Mora e Amiot. Le stime anteriori al 1950 sono quelle consuete, le altre delle Nazioni Unite.
@@ -20,7 +20,7 @@ I demografi attribuiscono il rallentamento alle famiglie, che hanno meno figli e
 
 ## Il registro delle capre {#registro}
 
-Le Nereidi sono cinquanta isolotti sparsi intorno a Themis. Nella più grande, Galatea, trent’anni prima un equipaggio di passaggio aveva lasciato dieci capre. Lo scrivano Cyperus ne possedeva il conto, perché ogni quattro anni qualcuno andava a farlo. Erano diventate 45, poi 154, poi 303. Dal ventesimo anno se ne contavano sempre circa quattrocento.
+Dieci capre, trent’anni prima, erano state lasciate da un equipaggio di passaggio su Galatea, la più grande delle Nereidi, i cinquanta isolotti sparsi intorno a Themis. Lo scrivano Cyperus ne possedeva il conto, perché ogni quattro anni qualcuno andava a farlo. Erano diventate 45, poi 154, poi 303. Dal ventesimo anno se ne contavano sempre circa quattrocento.
 
 Laurus osservò che dieci capre ne avevano prodotte quattrocento, e che dunque quattrocento ne avrebbero prodotte sedicimila. Il provveditore Ilex fece notare che negli ultimi dieci anni ne avevano prodotte nessuna.
 
@@ -41,7 +41,7 @@ run 30;
 show "capre" N;
 ```
 
-Nei primi anni la curva è quella di una crescita senza freni. Le capre aumentano del 40% all’anno, e le nascite crescono in proporzione al loro numero. A metà strada l’aumento è massimo. Poi ogni capra trova meno erba, i capretti che sopravvivono sono pochi, e la curva si piega. La vista «Fasi» mostra i due punti nei quali la velocità si annulla. A zero capre l’equilibrio è instabile, e bastano pochi animali ad allontanarsene. A quattrocento è stabile. Il numero 400, che gli ecologi chiamano *capacità portante*, è per l’isolotto ciò che i sedici giri sono per la macchina di Themis.
+Nei primi anni la curva è quella di una crescita senza freni. Le capre aumentano del 40% all’anno, e le nascite crescono in proporzione al loro numero. A metà strada l’aumento è massimo. Poi ogni capra trova meno erba, i capretti che sopravvivono sono pochi, e la curva si piega. La vista «Fasi» mostra i due punti nei quali la velocità si annulla: a zero capre l’equilibrio è instabile, e bastano pochi animali ad allontanarsene; a quattrocento è stabile. Il numero 400, che gli ecologi chiamano *capacità portante*, è per l’isolotto ciò che i sedici giri sono per la macchina di Themis.
 
 ## Il calcolo di Verhulst {#belgio}
 
@@ -53,7 +53,7 @@ Nel 1920 due statistici di Baltimora, Raymond Pearl e Lowell Reed, la ritrovaron
 La curva di Pearl e Reed e i censimenti degli Stati Uniti. La curva è quella dell’articolo del 1920, senza alcun ritocco.
 ```
 
-Per quarant’anni la previsione fu eccellente. Nel 1950 prevedeva 149 milioni di abitanti, e se ne contarono 151. Nel 1967 il limite venne oltrepassato, e nel 2020 gli abitanti erano 331 milioni. Per stabilire un limite la curva deve supporre che le risorse e il modo di impiegarle restino gli stessi. Il posto disponibile dipende dalle macchine agricole, dai concimi, dai commerci e da chi arriva da altri paesi, e un censimento del 1910 non ne conteneva traccia. Una curva può descrivere bene il passato e contenere un’ipotesi che il futuro smentirà.
+Per quarant’anni la previsione fu eccellente. Nel 1950 prevedeva 149 milioni di abitanti, e se ne contarono 151. Nel 1967 il limite venne oltrepassato, e nel 2020 gli abitanti erano 331 milioni. Per stabilire un limite la curva deve supporre che le risorse e il modo di impiegarle restino gli stessi; il posto disponibile dipende invece dalle macchine agricole, dai concimi, dai commerci e da chi arriva da altri paesi, e un censimento del 1910 non ne conteneva traccia. Una curva può descrivere bene il passato, e contenere un’ipotesi che il futuro smentirà.
 
 ```calcolo titolo="La curva logistica"
 Sia $N$ il numero degli animali, $r$ il ritmo della crescita quando sono pochi, $K$ il posto disponibile. L’equazione
@@ -71,7 +71,7 @@ Il lettore ha già incontrato la stessa equazione. Nel capitolo 6 la quota $x$ d
 
 ## Cause circolari {#limite}
 
-Nel marzo del 1946 un ecologo inglese che insegnava a Yale, George Evelyn Hutchinson, sedeva al primo dei convegni di New York dedicati alle retroazioni, accanto a Norbert Wiener, Warren McCulloch e John von Neumann. In autunno presentò a un convegno gemello una relazione intitolata *Sistemi di cause circolari in ecologia*. Vi sosteneva che un gruppo di organismi può durare soltanto se le sue azioni sull’ambiente ritornano su di esso e lo correggono. Distingueva due modi di studiare tali anelli. Si può seguire una sostanza, come il carbonio, nel suo passaggio attraverso i viventi, l’aria e le rocce, oppure si possono contare gli individui. Il primo modo è quello della quarta parte di Ars Cybernetica, il secondo quello delle pagine che il lettore ha davanti.
+Al primo dei convegni di New York dedicati alle retroazioni, nel marzo del 1946, accanto a Norbert Wiener, Warren McCulloch e John von Neumann sedeva un ecologo inglese che insegnava a Yale. In autunno George Evelyn Hutchinson presentò a un convegno gemello una relazione intitolata *Sistemi di cause circolari in ecologia*. Vi sosteneva che un gruppo di organismi può durare soltanto se le sue azioni sull’ambiente ritornano su di esso e lo correggono. Distingueva due modi di studiare tali anelli: si può seguire una sostanza, come il carbonio, nel suo passaggio attraverso i viventi, l’aria e le rocce, oppure si possono contare gli individui. Il primo modo è quello della quarta parte di Ars Cybernetica, il secondo quello delle pagine che il lettore ha davanti.
 
 L’anello delle capre si vede meglio separando le nascite dalle morti.
 
@@ -79,9 +79,9 @@ L’anello delle capre si vede meglio separando le nascite dalle morti.
 Nascite e morti per ciascuna capra in un anno, secondo il numero delle capre. L’incrocio delle due linee è il numero al quale il branco ritorna.
 ```
 
-Quando le capre sono poche le nascite prevalgono, quando sono troppe prevalgono le morti. Il numero ritorna all’incrocio da entrambe le parti, e per questo gli ecologi dicono che le due linee *regolano* la popolazione. Un inverno più rigido uccide la stessa quota di animali con qualunque affollamento. Esso contribuisce a *determinare* il numero, perché sposta l’incrocio, e da solo non potrebbe mantenerlo. Con due linee orizzontali l’incrocio non esisterebbe, e il branco crescerebbe oppure si estinguerebbe.
+Quando le capre sono poche le nascite prevalgono, quando sono troppe prevalgono le morti. Il numero ritorna all’incrocio da entrambe le parti, e per questo gli ecologi dicono che le due linee *regolano* la popolazione. Un inverno più rigido uccide la stessa quota di animali con qualunque affollamento. Esso contribuisce a *determinare* il numero, perché sposta l’incrocio, e da solo non potrebbe mantenerlo: con due linee orizzontali l’incrocio non esisterebbe, e il branco crescerebbe oppure si estinguerebbe.
 
-La distinzione ha occupato gli ecologi per decenni, perché in natura le due cose si presentano insieme. Per separarle occorre un esperimento. Sulla piccola isola di Mandarte, davanti alla costa occidentale del Canada, vive una popolazione di passeri cantori i cui individui sono tutti riconoscibili da un anello colorato. Quando le coppie sono molte una femmina alleva un quarto dei piccoli che alleva quando sono poche. Nella primavera del 1985 Peter Arcese e James Smith diedero cibo a sedici delle settantadue coppie. Le coppie nutrite ne allevarono molti di più delle altre, che abitavano la stessa isola nella stessa stagione. A frenare la popolazione era dunque il cibo che i passeri si toglievano a vicenda.
+La distinzione ha occupato gli ecologi per decenni, perché in natura le due cose si presentano insieme. Per separarle occorre un esperimento. Sulla piccola isola di Mandarte, davanti alla costa occidentale del Canada, vive una popolazione di passeri cantori i cui individui sono tutti riconoscibili da un anello colorato. Quando le coppie sono molte una femmina alleva un quarto dei piccoli che alleva quando sono poche. Nella primavera del 1985 Peter Arcese e James Smith diedero cibo a sedici delle settantadue coppie, e quelle nutrite ne allevarono molti di più delle altre, che abitavano la stessa isola nella stessa stagione. A frenare la popolazione era dunque il cibo che i passeri si toglievano a vicenda.
 
 ## Il prelievo sostenibile {#prelievo}
 
@@ -134,11 +134,11 @@ $$q \leq \frac{8}{9} \, q_{\max}$$
 e per Galatea $q \leq 35{,}6$. Fra una quota sicura e una rovinosa passa meno di una capra. Quanto più la quota si avvicina al massimo, tanto più le due soluzioni si avvicinano, e tanto più lieve è il disturbo che basta a oltrepassare la soglia.
 ```
 
-Il merluzzo dell’Atlantico, davanti a Terranova, è stato amministrato per anni con una quota fissa. Le 266.000 tonnellate consentite ogni anno fra il 1984 e il 1988 derivavano da stime eccessive della popolazione. Quando i ricercatori se ne accorsero proposero di dimezzarle, e il governo le ridusse di poco. I riproduttori, che nel 1962 pesavano nell’insieme 1,6 milioni di tonnellate, nel 1992 ne pesavano ventiduemila. La pesca venne chiusa il 2 luglio di quell’anno. La chiusura doveva durare due anni, e si prolungò per decenni. Il capitolo 17 ne racconta il seguito.
+Il merluzzo dell’Atlantico, davanti a Terranova, è stato amministrato per anni con una quota fissa. Le 266.000 tonnellate consentite ogni anno fra il 1984 e il 1988 derivavano da stime eccessive della popolazione; quando i ricercatori se ne accorsero proposero di dimezzarle, e il governo le ridusse di poco. I riproduttori, che nel 1962 pesavano nell’insieme 1,6 milioni di tonnellate, nel 1992 ne pesavano ventiduemila. La pesca venne chiusa il 2 luglio di quell’anno. La chiusura doveva durare due anni, e si prolungò per decenni. Il capitolo 17 ne racconta il seguito.
 
 ## Il ritardo della regolazione {#ritardo}
 
-Negli anni Cinquanta l’entomologo Alexander Nicholson allevava in Australia la mosca che infesta le pecore. Agli adulti dava tutto il cibo che volevano, alle larve cinquanta grammi al giorno. Le mosche diventavano migliaia e deponevano una quantità enorme di uova. Le larve si contendevano il cibo e morivano quasi tutte. Un paio di settimane più tardi gli adulti invecchiavano senza che nessuno li sostituisse. Rimasti in pochi deponevano poche uova, le larve avevano di che nutrirsi, e la gabbia si riempiva di nuovo.
+In una gabbia australiana, negli anni Cinquanta, l’entomologo Alexander Nicholson allevava la mosca che infesta le pecore. Agli adulti dava tutto il cibo che volevano, alle larve cinquanta grammi al giorno. Le mosche diventavano migliaia e deponevano una quantità enorme di uova; le larve si contendevano il cibo e morivano quasi tutte; un paio di settimane più tardi gli adulti invecchiavano, e nessuno li sostituiva. Rimasti in pochi deponevano poche uova, le larve avevano di che nutrirsi, e la gabbia si riempiva di nuovo.
 
 ```banco nome=mosche titolo="Due forme di affollamento" vista=time
 // Le mosche di una gabbia, in migliaia, quando il cibo manca alle larve e quando manca anche agli adulti.
@@ -210,13 +210,13 @@ Cercando soluzioni $e^{\lambda t}$ si ottiene $\lambda = -r e^{-\lambda \tau}$. 
 Con $r = 0{,}4$ i due confini cadono a poco meno di un anno e a 3,9 anni. Il secondo si trova in una nota della relazione di Hutchinson, che attribuisce il calcolo al chimico Lars Onsager. Oltre il confine le oscillazioni crescono e poi si assestano, perché il numero degli animali non può diventare negativo.
 ```
 
-Un caso simile fu osservato nel mare di Bering. Nell’agosto del 1944 la guardia costiera degli Stati Uniti portò ventinove renne sull’isola di San Matteo, disabitata, priva di lupi e coperta di licheni.
+Nell’agosto del 1944 la guardia costiera degli Stati Uniti portò ventinove renne sull’isola di San Matteo, nel mare di Bering, disabitata, priva di lupi e coperta di licheni.
 
 ```figura nome=renne
 I conteggi delle renne sull’isola di San Matteo. Ogni tacca della scala vale dieci volte la precedente, e una crescita a ritmo costante vi appare come una retta.
 ```
 
-Nel 1963 David Klein ne contò circa seimila, e trovò i licheni consumati e gli animali magri. Tre anni più tardi ne restavano quarantadue. La vicenda è stata raccontata per decenni come l’esempio perfetto di un limite oltrepassato. Nel 2005 tre ricercatori hanno ripreso i dati e hanno mostrato che la fame da sola non basta a spiegare una caduta così rapida. L’inverno fra il 1963 e il 1964 era stato fra i più nevosi e ventosi mai registrati in quel mare. Il pascolo esaurito rese le renne incapaci di superarlo, e l’inverno fece il resto. Senza la fame ne sarebbero morte poche, e senza l’inverno la diminuzione sarebbe durata anni.
+Nel 1963 David Klein ne contò circa seimila, e trovò i licheni consumati e gli animali magri. Tre anni più tardi ne restavano quarantadue. La vicenda è stata raccontata per decenni come l’esempio perfetto di un limite oltrepassato. Nel 2005 tre ricercatori hanno ripreso i dati, e hanno mostrato che la fame da sola non basta a spiegare una caduta così rapida: l’inverno fra il 1963 e il 1964 era stato fra i più nevosi e ventosi mai registrati in quel mare. Il pascolo esaurito rese le renne incapaci di superarlo, e l’inverno fece il resto. Senza la fame ne sarebbero morte poche, e senza l’inverno la diminuzione sarebbe durata anni.
 
 In molti insetti e in molte piante annuali il ritardo è inevitabile, perché una generazione muore prima che la seguente si schiuda. Il numero di quest’anno dipende da quello dell’anno passato, e la correzione arriva sempre con un anno di ritardo. Nel 1974 Robert May, un fisico australiano passato all’ecologia, studiò che cosa ne segue.
 
@@ -261,11 +261,11 @@ show "coppie" N;
 
 I gabbiani dell’isolotto sono sempre gli stessi, e mangiano finché sono sazi. Divisa fra ottocento nidi la loro fame passa quasi inosservata, divisa fra cento li svuota. Con 125 coppie la colonia si salva e si avvicina a 829. Con 115 scompare in trentacinque anni. Aumentando i gabbiani la soglia sale e l’equilibrio scende. A 55 i due punti stanno per incontrarsi, e appena oltre non resta alcun numero di coppie che possa durare. Il capitolo 17 ritroverà lo stesso disegno in un fondale marino e nel clima.
 
-Il caso più citato è quello del colombo migratore. Nel 1871 una sola colonia del Wisconsin ne conteneva, secondo le stime, 136 milioni. Il commercio li sterminò a centinaia di milioni. Verso il 1890 ne restavano alcune migliaia, un numero che per molte specie sarebbe abbondante, e la caccia non rendeva più. Continuarono a diminuire. L’ultimo morì nello zoo di Cincinnati il 1 settembre 1914. Molti ornitologi ritengono che i colombi superstiti fossero troppo pochi per nidificare, perché la specie si difendeva dai predatori saziandoli. Altri osservano che i cacciatori avevano distrutto quasi tutte le nidiate degli ultimi vent’anni, e che i colombi si estinsero per vecchiaia. La prova che deciderebbe fra le due spiegazioni non si può più fare.
+Una sola colonia di colombi migratori, nel 1871, ne conteneva secondo le stime 136 milioni. Era nel Wisconsin. Il commercio li sterminò a centinaia di milioni. Verso il 1890 ne restavano alcune migliaia, un numero che per molte specie sarebbe abbondante, e la caccia non rendeva più. Continuarono a diminuire. L’ultimo morì nello zoo di Cincinnati il 1 settembre 1914. È il caso più citato, e molti ornitologi ritengono che i superstiti fossero troppo pochi per nidificare, perché la specie si difendeva dai predatori saziandoli; altri osservano che i cacciatori avevano distrutto quasi tutte le nidiate degli ultimi vent’anni, e che i colombi si estinsero per vecchiaia. La prova che deciderebbe fra le due spiegazioni non si può più fare.
 
 ## L’estinzione per caso {#caso}
 
-Le curve disegnate finora trattano gli animali come un liquido. Un branco di venti capre è fatto di venti capre. In un anno possono nascere soltanto maschi, e in un altro una frana può cadere sul gruppo che dormiva.
+Un branco di venti capre è fatto di venti capre. In un anno possono nascere soltanto maschi, e in un altro una frana può cadere sul gruppo che dormiva. Le curve disegnate finora trattano gli animali come un liquido.
 
 Il tetraone della brughiera, un uccello della costa orientale degli Stati Uniti, era un tempo così comune che i domestici, si racconta, chiedevano di non riceverne a pranzo più di qualche volta alla settimana. Alla fine dell’Ottocento sopravviveva sulla sola isola di Martha’s Vineyard. Nel 1908, quando erano cinquanta, si creò una riserva, e la caccia fu vietata.
 
@@ -273,7 +273,7 @@ Il tetraone della brughiera, un uccello della costa orientale degli Stati Uniti,
 I tetraoni di Martha’s Vineyard. Ogni tacca della scala vale dieci volte la precedente.
 ```
 
-Una popolazione di duemila animali, protetta e in aumento, scomparve in sedici anni per una serie di eventi che presi uno alla volta non avrebbero avuto grande importanza. Un incendio, un inverno, alcuni rapaci di passaggio, una malattia dei polli, un numero sfavorevole di maschi. Ciascuno arrivò quando il precedente aveva ridotto il numero degli uccelli, e quanto più il numero era ridotto tanto più contava l’evento seguente.
+Una popolazione di duemila animali, protetta e in aumento, scomparve in sedici anni per una serie di eventi che presi uno alla volta non avrebbero avuto grande importanza: un incendio, un inverno, alcuni rapaci di passaggio, una malattia dei polli, un numero sfavorevole di maschi. Ciascuno arrivò quando il precedente aveva ridotto il numero degli uccelli. Quanto più il numero era ridotto, tanto più contava l’evento seguente.
 
 ```banco nome=branchi titolo="Cento isolotti, un secolo" vista=flocks
 // Cento branchi uguali su cento isolotti lontani, seguiti per un secolo contando i nati uno per uno.
@@ -294,13 +294,13 @@ In media ciascun branco disporrebbe delle risorse per durare indefinitamente. Co
 
 ## Una popolazione di popolazioni {#arcipelago}
 
-Se ciascun branco piccolo è destinato a scomparire, una specie che viva soltanto in branchi piccoli dovrebbe scomparire anch’essa. Le farfalle delle Nereidi dimostravano il contrario. Vivevano su circa due terzi degli isolotti, in colonie di poche decine. Cyperus possedeva gli elenchi di molti anni. Il numero degli isolotti abitati cambiava poco, e i nomi cambiavano sempre.
+Le farfalle delle Nereidi vivevano su circa due terzi degli isolotti, in colonie di poche decine. Cyperus possedeva gli elenchi di molti anni. Il numero degli isolotti abitati cambiava poco, e i nomi cambiavano sempre. Se ciascun branco piccolo è destinato a scomparire, una specie che viva soltanto in branchi piccoli dovrebbe scomparire anch’essa. Le farfalle dimostravano il contrario.
 
 ```figura nome=farfalle
 Dodici delle Nereidi. In verde chiaro gli isolotti dove vivono le farfalle, in rosso quelli coperti dalla cenere.
 ```
 
-Nel 1969 Richard Levins, che si occupava di insetti nocivi ai raccolti, propose di contare i campi invece degli insetti. Un campo può essere infestato oppure libero. Quello infestato si libera a un certo ritmo, perché la colonia muore. Quello libero viene raggiunto tanto più spesso quanti più sono i campi infestati dai quali gli insetti possono arrivare. L’equazione è ancora quella di Verhulst, con le colonie al posto degli animali, ed è identica a quella del contagio. Levins chiamò *metapopolazione* l’insieme dei campi. Una specie può durare per secoli senza che alcuna delle sue colonie sia durata più di qualche anno.
+Nel 1969 Richard Levins, che si occupava di insetti nocivi ai raccolti, propose di contare i campi invece degli insetti. Un campo può essere infestato oppure libero. Quello infestato si libera a un certo ritmo, perché la colonia muore; quello libero viene raggiunto tanto più spesso quanti più sono i campi infestati dai quali gli insetti possono arrivare. L’equazione è ancora quella di Verhulst, con le colonie al posto degli animali, ed è identica a quella del contagio. Levins chiamò *metapopolazione* l’insieme dei campi. Una specie può durare per secoli senza che alcuna delle sue colonie sia durata più di qualche anno.
 
 ```banco nome=arcipelago titolo="La dinamica di un arcipelago" vista=archipelago
 // Le farfalle delle Nereidi: isolotti raggiunti, isolotti svuotati, isolotti perduti.
@@ -333,13 +333,13 @@ L’equilibrio è $p^* = 1 - w - e/c$. Senza perdite la quota di isolotti vuoti 
 La regola si può applicare senza conoscere $c$ ed $e$, e porta a una conclusione che contrasta con l’intuito. I posti adatti e vuoti sembrano superflui. Il loro numero misura il minimo necessario alla specie.
 ```
 
-Il caso studiato meglio è quello di una farfalla arancione delle isole Åland, fra la Svezia e la Finlandia. Ilkka Hanski e i suoi allievi hanno visitato dal 1991 circa quattromila prati asciutti. In un anno la farfalla ne occupa da seicento a ottocento, ne abbandona un centinaio e ne raggiunge altrettanti. Nel 1988 Russell Lande applicò un modello simile alla civetta maculata delle foreste occidentali degli Stati Uniti, e calcolò che la specie si sarebbe estinta se la foresta antica fosse scesa sotto un quinto del territorio.
+Una farfalla arancione vive nelle isole Åland, fra la Svezia e la Finlandia, ed è il caso studiato meglio. Ilkka Hanski e i suoi allievi hanno visitato dal 1991 circa quattromila prati asciutti: in un anno la farfalla ne occupa da seicento a ottocento, ne abbandona un centinaio e ne raggiunge altrettanti. Nel 1988 Russell Lande applicò un modello simile alla civetta maculata delle foreste occidentali degli Stati Uniti, e calcolò che la specie si sarebbe estinta se la foresta antica fosse scesa sotto un quinto del territorio.
 
 Conviene notare chi si serve dell’equazione. Chi difende una rete di macchine vuole che la quota $p$ si annulli, e protegge le macchine perché siano perdute per la scheda. Chi difende una farfalla vuole il contrario, e deve evitare che le siano tolti i prati. Il calcolo è lo stesso, e Levins lo aveva concepito per sterminare insetti.
 
 ## Una strada, un branco, un pianeta {#paragone}
 
-Anche una rete di calcolatori ha una capacità portante. Ogni programma che trasmette aumenta a poco a poco la quantità di dati che spedisce, e tutti insieme riempiono il cavo. Nell’ottobre del 1986 fra l’università e il laboratorio nazionale di Berkeley, distanti meno di quattrocento metri, la trasmissione scese all’improvviso da 32.000 bit al secondo a 40. I messaggi che non arrivavano venivano spediti di nuovo, e le copie occupavano il cavo quanto gli originali. Il volume delle trasmissioni aumentava al diminuire di quelle riuscite. Van Jacobson corresse i programmi in modo che ciascuno riducesse della metà la propria velocità a ogni messaggio perduto e la riaumentasse lentamente in seguito. Da allora milioni di macchine si dividono i cavi del mondo senza che alcuna conosca le altre, e senza che esista un’autorità incaricata di assegnare le parti.
+Nell’ottobre del 1986, fra l’università e il laboratorio nazionale di Berkeley, distanti meno di quattrocento metri, la trasmissione scese all’improvviso da 32.000 bit al secondo a 40. Anche una rete di calcolatori ha una capacità portante. Ogni programma che trasmette aumenta a poco a poco la quantità di dati che spedisce, e tutti insieme riempiono il cavo; i messaggi che non arrivavano venivano spediti di nuovo, e le copie occupavano il cavo quanto gli originali. Il volume delle trasmissioni aumentava al diminuire di quelle riuscite. Van Jacobson corresse i programmi in modo che ciascuno riducesse della metà la propria velocità a ogni messaggio perduto e la riaumentasse lentamente in seguito. Da allora milioni di macchine si dividono i cavi del mondo senza che alcuna conosca le altre, e senza che esista un’autorità incaricata di assegnare le parti.
 
 | Aspetto | Un branco | Una rete di calcolatori | Gli abitanti di un pianeta |
 | --- | --- | --- | --- |
@@ -362,7 +362,7 @@ L’undicesimo anello dell’isola, le Nereidi, e ciò che vi corrisponde sulla 
 
 La crescita di ogni specie finisce contro un limite, e da questo fatto elementare comincia la teoria di Gaia. Una popolazione che potesse crescere senza fine non avrebbe rapporto con l’ambiente. Quella che si arresta ha esaurito una risorsa, oppure ha saturato l’ambiente dei propri scarti. I viventi sono dunque sempre, e di necessità, tanto numerosi da modificare il luogo in cui vivono. Resta da stabilire che cosa faccia la modificazione a chi l’ha prodotta, e i capitoli dal 14 al 17 lo esaminano per l’aria, la temperatura e le rocce.
 
-Hutchinson aveva portato il ragionamento fino al pianeta. Nella stessa relazione del 1946 descrisse il mare come un enorme ammortizzatore dell’anidride carbonica, e la fotosintesi come un secondo anello che lavora accanto al primo. Alcuni sostenevano che il carbone bruciato dalle fabbriche si stesse accumulando nell’aria. Egli concluse che i meccanismi di regolazione del ciclo del carbonio erano in grado di farvi fronte. Allora l’anidride carbonica era circa 310 parti per milione, e nel 2024 aveva superato 420. Gli anelli che Hutchinson descriveva esistono, e hanno assorbito circa la metà di ciò che è stato emesso. L’altra metà è rimasta nell’aria, perché le rocce e il mare profondo rispondono in secoli e in millenni a un disturbo che dura da decenni.
+Hutchinson aveva portato il ragionamento fino al pianeta. Nella stessa relazione del 1946 descrisse il mare come un enorme ammortizzatore dell’anidride carbonica, e la fotosintesi come un secondo anello che lavora accanto al primo. Alcuni sostenevano che il carbone bruciato dalle fabbriche si stesse accumulando nell’aria; egli concluse che i meccanismi di regolazione del ciclo del carbonio erano in grado di farvi fronte. Allora l’anidride carbonica era circa 310 parti per milione, e nel 2024 aveva superato 420. Gli anelli che Hutchinson descriveva esistono, e hanno assorbito circa la metà di ciò che è stato emesso. L’altra metà è rimasta nell’aria, perché le rocce e il mare profondo rispondono in secoli e in millenni a un disturbo che dura da decenni.
 
 L’errore contiene quasi tutto il capitolo. Trovare una retroazione negativa non dispensa dal domandarsi con quale ritardo agisca, entro quali limiti, e che cosa accada sotto la soglia. Un pianeta provvisto di regolatori può comportarsi per qualche secolo come se ne fosse privo.
 

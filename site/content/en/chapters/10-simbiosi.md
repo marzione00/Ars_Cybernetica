@@ -6,49 +6,49 @@ copertina: cellula
 
 ## Fifteen refusals {#quindici}
 
-In 1966 a biologist of twenty-eight, who then signed herself Lynn Sagan, sent a journal a long article on the origin of cells with a nucleus. It was returned to her. She sent it to another, and then to another again. She would later say that the refusals were about fifteen. Some editors judged it weak, others did not know whom to give it to, since it spoke of bacteria, of fossils, of genetics and of the air of the planet all at once. It came out in March 1967 in the “Journal of Theoretical Biology”. A few years later the author, who had married again, took the name by which she is known, Lynn Margulis.
+In 1966 a biologist of twenty-eight, who then signed herself Lynn Sagan, sent a long article on the origin of cells with a nucleus to a journal. It was returned to her. She sent it to another, and then to another still; she would later say that the refusals were about fifteen. Some editors judged it weak, others did not know whom to give it to read, because it spoke at once of bacteria, of fossils, of genetics and of the air of the planet. It came out in March 1967 in the “Journal of Theoretical Biology”. A few years later the author, who had married again, took the name by which she is known, Lynn Margulis.
 
-The article maintained that every cell of our body is a small society. The mitochondria, the organs in which the cell burns its food with oxygen, would descend from bacteria that once lived free. Another organism had swallowed them without digesting them, and there they had stayed. The same had happened to the blue-green algae, which in the cells of plants became the chloroplasts and go on capturing light on behalf of their host.
+Every cell of our body, the article maintained, is a small society. The mitochondria, the organs in which the cell burns its food with oxygen, would descend from bacteria that once lived free: another organism had swallowed them without digesting them, and there they had remained. The same had happened to the blue-green algae, which in the cells of plants have become chloroplasts and go on capturing light on behalf of whoever houses them.
 
 ```figura nome=albero
 The history of the cell with a nucleus as a tree whose branches meet again. Time runs from the bottom to the top.
 ```
 
-The idea had had some precursors. The Russian Konstantin Merezhkovsky had proposed it for the chloroplasts in 1905, the American Ivan Wallin for the mitochondria in the nineteen-twenties. They had been laughed at or forgotten, and Margulis did not know of the first when she wrote. Her merit was to restate the idea in the language of cell biology, so that one could establish whether it was false. If mitochondria are ancient bacteria they must have kept something of that condition, and the article said where to look for it.
+The idea had had some forerunners. The Russian Konstantin Merezhkovsky had proposed it for the chloroplasts in 1905, the American Ivan Wallin for the mitochondria in the 1920s. They had been derided or forgotten, and Margulis did not know the first when she wrote. Her merit was to restate it in the language of cell biology, so that it could be established whether it was false. If the mitochondria are ancient bacteria they must have kept something of that condition, and the article showed where to look for it.
 
-For the part that has just ended the consequence is awkward. For five chapters self and nonself have been two separate sets, to be told apart with the greatest care. According to Margulis a part of the self is a stranger that never went away.
+For the part that has just ended the consequence is embarrassing. For five chapters self and nonself have been two separate sets, to be distinguished with the greatest care. According to Margulis a part of self is a stranger that never went away.
 
 ## The evidence required {#prove}
 
-A bacterium that is swallowed enters wrapped in a piece of the membrane of whoever swallows it. Its descendant should therefore have two walls, and mitochondria and chloroplasts have them. A bacterium possesses genes. In those same years both organs were found to contain some, separate from those of the nucleus and arranged in a ring as in bacteria. A cell that loses them cannot make new ones, because every mitochondrion is born from the division of another.
+A bacterium that is swallowed enters wrapped in a flap of the membrane of whoever swallows it. Its descendant ought therefore to have two walls, and the mitochondria and the chloroplasts have them. A bacterium possesses genes. In the same years it was found that both organs contain some, separate from those of the nucleus and arranged in a ring as in bacteria. A cell that loses them cannot make new ones, because every mitochondrion is born from the division of another.
 
 ```figura nome=prove
 Three parts of the cell before the consequences of the hypothesis.
 ```
 
-The decisive test required those genes to be compared with the genes of living bacteria. In 1975 Carl Woese and his colleagues examined a chloroplast, and found in it a molecule of the bacterial type, related to those of the blue-green algae. Ten years later the same laboratory identified the relatives of the mitochondria. They belong to a group of bacteria that even today live readily inside other cells or beside them, and that includes those responsible for epidemic typhus. Since then textbooks have presented the theory as an established result.
+The decisive proof required comparing those genes with the genes of living bacteria. In 1975 Carl Woese and his colleagues examined a chloroplast, and found in it a molecule of bacterial type, akin to those of the blue-green algae. Ten years later the same laboratory identified the relatives of the mitochondria: they belong to a group of bacteria that even today live willingly inside other cells or beside them, and that includes those responsible for epidemic typhus. Since then the textbooks have set out the theory as an established result.
 
-A third part of the hypothesis had a different fate. Margulis believed that the flagellum too, the whip with which many cells swim, descended from a bacterium. She maintained it until her death, in 2011. Neither genes of its own nor related bacteria have been found for the flagellum, and the proposal has convinced almost nobody. The method that had proved the author right in two cases proved her wrong in the third, and this is a good reason for trusting it.
+A third part of the hypothesis met another fate. Margulis believed that the flagellum too, the whip with which many cells swim, descended from a bacterium, and she maintained it until her death, in 2011. In the flagellum neither genes of its own nor related bacteria have been found, and the proposal has convinced almost nobody. The method that had proved the author right in two cases proved her wrong in the third. It is a good reason to trust it.
 
-There remains the question of who the other cell was, the one that played host. The hypothesis most widely followed today points to a group of microbes of the sea floor, the archaea called Asgard. In 2020 Hiroyuki Imachi and his colleagues reported that they had cultivated one, after more than ten years of attempts. It is very small, it grows extremely slowly and it lives only in the company of other microbes, to which it passes its own refuse.
+There remains open the question of who the other cell was, the one that gave shelter. The hypothesis most widely followed today points to a group of microbes of the sea floor, the archaea known as Asgard. In 2020 Hiroyuki Imachi and his colleagues reported that they had cultivated one, after more than ten years of attempts. It is very small, grows extremely slowly and lives only in the company of other microbes, to which it hands over its own waste.
 
-The passage from tenant to organ can be caught in the act even today. A freshwater amoeba, *Paulinella*, took in a blue-green alga long after the ancestors of plants had done so, perhaps a hundred million years ago, and the alga has already lost a great part of its own genes there. In 2024 Tyler Coale and his colleagues described in a marine alga a bacterium that takes nitrogen from the air. It divides together with the cell, and receives from it a part of the proteins that it can no longer make. The authors by now consider it an organ and call it a nitroplast. The opposite journey happens too. Some cells that live without oxygen keep mitochondria reduced to a few functions, which no longer serve for breathing and which the cells cannot do without.
+The passage from lodger to organ can be caught in the act even today. A freshwater amoeba, *Paulinella*, took in a blue-green alga long after the ancestors of the plants did, perhaps a hundred million years ago, and the alga has already lost there a great part of its own genes. In 2024 Tyler Coale and his colleagues described in a marine alga a bacterium that takes nitrogen from the air, divides together with the cell, and receives from it a part of the proteins that it can no longer make. The authors now consider it an organ and call it a nitroplast. The opposite journey also takes place. Some cells that live without oxygen keep mitochondria reduced to a few functions, which no longer serve for breathing and which they cannot do without.
 
 ## The water of the pond {#stagno_verde}
 
-On the window sill of the Thymus the doctor Silene kept a glass of water taken from the pond of the lower terrace. It was green. Through a lens she showed the steward Ilex that the colour was not suspended in the water. It lay inside certain animals of a single cell, which swam without rest, each with some hundreds of round algae in its body. The algae were alive. In the light they made sugar and oxygen, and yielded a part of both to whoever was carrying them about.
+On the windowsill of the Thymus the doctor Silene kept a glass of water taken from the pond of the lower terrace. It was green. Through a lens she showed the steward Ilex that the colour was not suspended in the water: it was inside certain animals of a single cell, which swam without rest, each with a few hundred round algae in its body. The algae were alive. In the light they made sugar and oxygen, and handed over a part of them to whoever was carrying them about.
 
-Animals of this kind exist, and the one that has been studied most is called *Paramecium bursaria*. It can be separated from its algae, so that those that have them can be compared with those that do not. In 2016 Christopher Lowe and his colleagues did so at different intensities of light. With much light the hosts of the algae grow better. In the dark they grow worse, because they must maintain the algae and receive nothing from them. In between the difference disappears. The algae, for their part, work less well inside than outside, and there was no condition in which both drew an advantage from being together. The host regulates their number according to the light, and keeps fewer of them when they yield less.
+Animals of this kind exist, and the one most studied is called *Paramecium bursaria*. It can be separated from its algae, and those that have them can be compared with those that have not. In 2016 Christopher Lowe and his colleagues did so at various intensities of light. With much light whoever houses the algae grows better; in the dark it grows worse, because it must maintain them and receives nothing from them; in between the difference disappears. The algae, for their part, work worse inside than outside, and there was no condition in which both drew advantage from being together. The host regulates their number according to the light, keeping fewer of them when they yield less.
 
-The word symbiosis means living together, and contains no judgement. In everyday speech it has become a synonym of harmony, while the case of the pond resembles a farm. Margulis insisted on physical contact and on duration, and regarded benefit as a question to be examined case by case. In this chapter whoever is given shelter will be called a *lodger*, whatever it does in somebody else’s house.
+The word symbiosis means life in common, and contains no judgement. In everyday language it has become a synonym of harmony, while the case of the pond resembles cattle breeding. Margulis insisted on physical contact and on duration, and considered the benefit a question to be examined case by case. In this chapter whoever is housed will be called a *lodger*, whatever its conduct.
 
 ## Jeon’s amoebae {#amebe}
 
-That a stranger can become indispensable has been seen to happen once in a laboratory. In 1966 one of the cultures of amoebae kept by Kwang Jeon fell ill. Every amoeba contained tens of thousands of bacteria, which nobody had put there. The infection was harmful. Jeon kept the amoebae that resisted, and went on breeding them.
+In 1966 one of the cultures of amoebae raised by Kwang Jeon fell ill. Every amoeba contained tens of thousands of bacteria, which nobody had put there. The infection was harmful. Jeon kept the amoebae that resisted, and went on raising them.
 
-In time the harm disappeared. In 1972 Jeon reported a discovery that he had not expected. By transferring the nuclei from one strain to the other he noticed that the nucleus of the infected amoebae no longer worked in a cell without bacteria. When the bacteria were eliminated by heat the amoebae died. When he repeated the experiment by infecting healthy amoebae on purpose, the dependence formed in eighteen months, about two hundred generations. A reason for it was found later. In the inhabited amoebae a gene that no cell can do without is switched off, and its product is supplied, it seems, by the lodgers.
+With time the harm disappeared. In 1972 Jeon reported a discovery that he did not expect: on transferring the nuclei from one strain to the other he had noticed that the nucleus of the infected amoebae no longer worked in a cell without bacteria. When the bacteria were eliminated with heat the amoebae died. When he repeated the experiment by infecting healthy amoebae on purpose, the dependence was formed in eighteen months, about two hundred generations. Later a reason for it was found. In the inhabited amoebae a gene that no cell can do without is switched off, and its product is supplied, as it seems, by the lodgers. That a stranger can become indispensable has been seen to happen once, in a laboratory.
 
-The story can be reconstructed with a single equation. An amoeba that receives a product ready made may lose the ability to manufacture it, and one that loses it saves something. Its advantage is small and nobody notices, until somebody removes the bacteria.
+The story can be reconstructed with a single equation. An amoeba that receives a product ready made can lose the ability to make it, and whoever loses it saves something. Its advantage is small and nobody notices it, until somebody takes the bacteria away.
 
 ```banco nome=ameba titolo="An infection that becomes indispensable" vista=time
 // Amoebae inhabited by bacteria: those that lose the superfluous gene grow a little better, and cannot go back.
@@ -67,7 +67,7 @@ run 300;
 show "amoebae killed by the cure, per cent" 100 * x;
 ```
 
-With the initial values the cure kills 96% of the amoebae. If it is brought forward to the eightieth generation it kills 2% of them, and the culture recovers. The advantage has been chosen so that the dependence is complete in the time observed by Jeon, and the model does not prove that things went in this way. It shows what is enough for it to happen. The lodger need not become useful, nor need the two come to an agreement. It is sufficient that it should stay long enough.
+With the initial values the cure kills 96% of the amoebae. When it is brought forward to the eightieth generation it kills 2% of them, and the culture recovers. The advantage has been chosen so that the dependence is completed in the time observed by Jeon, and the model does not prove that things went this way. It shows what is enough for it to happen. The lodger may never become useful, the two may never come to an agreement. It is sufficient that it should stay long enough.
 
 ```figura nome=dipendenza
 The same cure at two moments. The curve is that of the bench.
@@ -75,9 +75,9 @@ The same cure at two moments. The curve is that of the bench.
 
 ## The advantage of mildness {#mitezza}
 
-A lodger can behave in many ways, and the doctor wished to know what this depended on. The harmful cards of chapter 6 blocked the machines without any regard. It does not pay the algae of the pond to kill whoever carries them. The difference lies in the road that they travel to reach a new house.
+The harmful cards of chapter 6 blocked the machines without any regard. It does not suit the algae of the pond to kill whoever carries them. A lodger can behave in many ways, and the doctor wished to know on what this depended. The difference lies in the road that it takes to reach a new house.
 
-A lodger that passes to the children of its host needs the host to have children. One that is transmitted by contagion needs to multiply quickly, and what happens afterwards to the house that it leaves does not concern it. Many follow both roads. Let $v$ be the share of the new houses obtained by inheritance.
+A lodger that passes to the children of its host needs the host to have children. One that is transmitted by contagion needs to multiply rapidly, and what happens afterwards to the house it leaves is no concern of its own. Many follow both roads. Let $v$ be the share of the new houses obtained by inheritance.
 
 ```banco nome=mitezza titolo="A mild lodger and an aggressive one" vista=time
 // Two varieties of lodger contend for the same houses, and differ only in the pressure that they exert.
@@ -104,7 +104,7 @@ show "mild lodgers, per cent" 100 * x;
 show "gain of the host" 0.5 - a * x - b * (1 - x);
 ```
 
-With eight houses in ten inherited the mild ones prevail, and the host gains 0.3. With six in ten the aggressive ones prevail, and the host loses as much. The passage takes place at about seven. In neither case has the lodger changed its character. Each variety always does the same thing, and the way of transmission decides which of the two remains.
+With eight houses inherited out of ten the mild prevail, and the host gains 0.3. With six out of ten the aggressive prevail, and the host loses as much. The passage takes place around seven. In neither case has the lodger changed its character. Each variety always does the same thing, and the road of transmission decides which of the two remains.
 
 ```calcolo titolo="The threshold of alliance"
 A lodger that presses with intensity $a$, between zero and one, gives its host a benefit $b$ and takes away $c a$. If it passes by inheritance it grows together with the house. If it passes by contagion the number of houses reached is proportional to $a$, and the growth to its logarithm. The gain is
@@ -126,9 +126,9 @@ With $b = 0.5$ the threshold is two thirds. The cost $c$ has disappeared from th
 The gain of a lodger according to the pressure that it exerts, for three values of the share inherited. The circle marks the pressure that pays best.
 ```
 
-James Bull, Ian Molineux and William Rice put this to the test in 1991, with a virus of bacteria that can pass by both roads. When the cultures prevented any contagion the variants that slowed the growth of the bacteria least prevailed. When contagion was allowed the advantage of the mild variants vanished.
+James Bull, Ian Molineux and William Rice put it to the test in 1991, with a virus of bacteria that can travel by both roads. When the cultures prevented all contagion the variants prevailed that slowed down the growth of the bacteria least. When contagion was allowed the advantage of the mild variants vanished.
 
-The threshold is a relative of the one in chapter 6, and acts on another quantity. There it decided whether an infection spreads, here it decides what it becomes. Mitochondria stand at the end of the scale. They pass from a cell to its daughter, and in almost all animals from a mother to her children. For them contagion no longer exists, and the interest of the cell and their own are almost the same thing.
+The threshold is a relative of that of chapter 6, and acts on another quantity. There it decided whether an infection spreads, here it decides what it becomes. The mitochondria occupy the end of the scale: they pass from a cell to its daughter, and in almost all animals from a mother to her children. For them contagion no longer exists. The interest of the cell and their own are almost the same thing.
 
 ```avanzato titolo="Almost the same thing"
 The adverb is no mere caution. A mitochondrion that passes only through the mother gains nothing from males, and a variant that damaged them without harming females would meet no obstacle. In some plants there are variants of this kind, which make the pollen sterile, and the genes of the nucleus carry others that cancel their effect. The contest of chapter 9 thus goes on indoors, after more than a billion years of living together.
@@ -154,7 +154,7 @@ $$L < \frac{\ln \sigma}{1 - q}$$
 With one error every hundred letters and $\sigma = 3$ one obtains $100 \cdot 1.1 = 110$ letters. The advantage of the good copy counts for little, because it appears only through the logarithm. If it were a hundred times faster the letters would be 460. When the errors are halved the length doubles.
 ```
 
-With Peter Schuster, in 1977, Eigen proposed a way out similar to the slips of Laurus. The information is divided among several short messages, each below the limit. Left to themselves they would eliminate one another, because they draw on the same substances and the fastest takes the place of the others. If, however, every message helps the copying of the next, and the last that of the first, none can be left alone. A message that has itself copied is already a cycle, and the two authors called *hypercycle* a ring of cycles.
+With Peter Schuster, in 1977, Eigen proposed a way out similar to the slips of Laurus. The information is divided among several short messages, each below the limit. Left to themselves they would eliminate one another, because they draw on the same substances and the fastest takes the place of the others; if however every message helps the copying of the next, and the last that of the first, none can be left alone. A message that has itself copied is already a cycle, and the two authors called *hypercycle* a ring of cycles.
 
 ```banco nome=iperciclo titolo="Three messages and a profiteer" vista=time
 // Three short messages contend for the same room, and each can help the copying of the next.
@@ -193,7 +193,7 @@ With the help all three remain, although by themselves they have different speed
 
 A very simple hypercycle is found in nature, in the viruses of bacteria whose message is written in RNA. A virus of this kind makes the invaded cell build a machine that copies that RNA and no other. The message procures the machine, the machine multiplies the message. In 1991 Eigen and three colleagues described in these terms the whole course of the infection.
 
-The weakness of the ring was pointed out by John Maynard Smith in 1979. Whoever helps the next derives no advantage from it. A message that receives greater help and gives none to anybody multiplies at the expense of the others. In the bench it is enough to bring the help to the parasite to 1.5. The third message disappears, the second and the first are reduced to a few hundredths, and the recipe divided among them is lost.
+The weakness of the ring was pointed out by John Maynard Smith in 1979. Whoever helps the next derives no advantage from it. A message that receives greater help and gives none to anybody multiplies at the expense of the others, and in the bench it is enough to bring the help to the parasite to 1.5. The third message disappears, the second and the first are reduced to a few hundredths, and the recipe divided among them is lost.
 
 ```figura nome=iperciclo
 The ring, alone and with the parasite. The values are those of the bench.
@@ -203,15 +203,15 @@ What becomes of a message freed from every duty had been seen in a test tube. In
 
 ## Hypercycles in space {#spirali}
 
-The reasoning of Maynard Smith supposes that every message meets everybody, as in a shaken test tube. In 1991 Maarten Boerlijst and Pauline Hogeweg repeated the calculation on a sheet, where every molecule helps only those beside it.
+In a shaken test tube every message meets everybody, and the reasoning of Maynard Smith supposes it. In 1991 Maarten Boerlijst and Pauline Hogeweg repeated the calculation on a sheet, where every molecule helps only those beside it.
 
 ```figura nome=spirali
 A hypercycle of six messages on a sheet of 9,600 places. The colours follow one another in the order of the ring.
 ```
 
-The messages arrange themselves in waves that turn around a centre, from which all the rest of the spiral descends. A parasite settled among the waves is pushed outwards together with them. The figure shows a favourable case. On twenty sheets begun at random, six hundred moments after the arrival of the parasite the ring was still whole every time, and on thirteen the parasite no longer existed. On the other seven it survived, on some over a fifth of the sheet. When the sheet is stirred, on the other hand, the ring is always lost, even without parasites.
+The messages arrange themselves in waves that turn around a centre, from which all the rest of the spiral descends. A parasite settled among the waves is pushed outwards together with them. The figure shows a favourable case. On twenty sheets begun at random, six hundred moments after the arrival of the parasite the ring was still whole every time, and on thirteen the parasite no longer existed; on the other seven it survived, on some over a fifth of the sheet. When the sheet is stirred, on the other hand, the ring is always lost, even without parasites.
 
-There is a more drastic solution, which consists in shutting the messages up in a room. A droplet in which the profiteer prevails is no longer able to divide, and its neighbours take its place. This is the result of the preceding section. When all the messages pass together to the new house the inherited part $v$ is one, and what suits the house suits each of them. The cell is the place where this happens. The mitochondria entered it much later, and found the rule already in force.
+There is a more drastic solution, which consists in shutting the messages up in a room. A droplet in which the profiteer prevails is no longer able to divide, and its neighbours take its place. This is the result of the preceding section: when all the messages pass together to the new house the inherited part $v$ is one, and what suits the house suits each of them. The cell is the place where this happens. The mitochondria entered it much later, and found the rule already in force.
 
 ```avanzato titolo="Once and for all"
 In a hypercycle growth depends on the encounters between two messages, and is proportional to the square of their quantity. Let $x$ and $y$ be two rings in competition, with strengths $k_1$ and $k_2$. The ratio between their relative growths is $k_1 x / k_2 y$, and the ring $y$ advances only if
@@ -223,33 +223,33 @@ A ring ten times better, appearing when the other is widespread, begins to preva
 
 A hypercycle of free molecules has not yet been obtained in a laboratory. Something close to it has. In 2012 Nilesh Vaidya and his colleagues saw fragments of RNA arrange themselves in rings of mutual help, and outgrow those that helped only themselves. In 2022 Ryo Mizuuchi, Taro Furubayashi and Norikazu Ichihashi let a single RNA, which carried the recipe of its own copier, evolve for a long time. Out of it came five varieties, hosts and parasites, that sustained one another in different ways. The parasite, from which the calculation led one to fear ruin, had entered the network.
 
-The circle appears among rivals too. On the shaded walls of the coral reefs of Jamaica sponges, bryozoans and encrusting algae contend for every inch, and grow over one another. In 1979 Leo Buss and Jeremy Jackson found that there was no winner. One species covered a second, the second a third, and the third the first. Whoever eliminates an enemy then sets free the enemy of that enemy, and nobody succeeds in remaining alone. The closed chain preserves its parts both when they help one another and when they fight.
+The circle appears among rivals too. On the shaded walls of the coral reefs of Jamaica sponges, bryozoans and encrusting algae contend for every inch, and grow over one another. In 1979 Leo Buss and Jeremy Jackson found that there was no winner: one species covered a second, the second a third, and the third the first. Whoever eliminates an enemy then sets free the enemy of that enemy, and nobody succeeds in remaining alone. The closed chain preserves its parts both when they help one another and when they fight.
 
 ## The conflict between host and tenant {#nemico}
 
-If a part of the body descends from bacteria, why do the defences not attack it? The simplest answer is that they do not see it. Mitochondria stay indoors, and the sentinels of the blood do not enter healthy cells. But the origin has not been cancelled.
+If a part of the body descends from bacteria, how is it that the defences do not attack it? The simplest answer is that they do not see it. The mitochondria are shut in, and the sentinels of the blood do not enter healthy cells. But the origin has not been erased.
 
 ```figura nome=dentro
 The consequences when the mitochondria leave the cell that housed them.
 ```
 
-In 2010 Qin Zhang, Carl Hauser and their colleagues were looking for the reason of a fact known to surgeons. Whoever suffers a serious wound may fall ill as if from a widespread infection, without any bacteria being found in the blood. They discovered that the broken cells pour fragments of mitochondria into it, and that the sentinels recognise these with the same instruments that they use for bacteria. The article calls them *enemies within*. The negative selection of chapter 5 had taught the defences to tolerate what they meet continually. What they never meet remains foreign, even if it has been in the house since before there were animals.
+A person who suffers a severe wound may fall ill as if with a widespread infection, although no bacteria are found in the blood. Surgeons knew it, and in 2010 Qin Zhang, Carl Hauser and their colleagues were looking for the reason. They discovered that broken cells pour fragments of mitochondria into the blood, and that the sentinels recognise them with the same instruments that they use for bacteria. The article calls them *enemies within*. The negative selection of chapter 5 had taught the defences to tolerate what they meet all the time. What they never meet remains foreign, even if it has been in the house since before animals existed.
 
-Then there are the lodgers that have never become part of us. It was long repeated that the bacteria of the body are ten times more numerous than human cells. Ron Sender, Shai Fuchs and Ron Milo did the count again in 2016, and found about thirty-eight trillion bacteria against thirty trillion human cells. The two numbers are of the same order. The immune system spends a large part of its time deciding which ones to tolerate.
+Then there are the lodgers that have never become a part of us. It has long been repeated that the bacteria of the body are ten times more numerous than human cells. Ron Sender, Shai Fuchs and Ron Milo did the count again in 2016, and found about thirty-eight thousand billion bacteria against thirty thousand billion human cells. The two numbers are of the same order. The immune system spends a great part of its time deciding which ones to tolerate.
 
-At the end of chapter 7 it was said that the health office draws from habit a definition of the self. More can be said now. The self is a history of living together, and has a border that moves. Computing knows a similar situation, although nobody has selected it. A program of today is formed in large part of components written by strangers, which entered it because they saved work. Whoever wished to remove them could no longer make it run. And a defence that examines them from outside may take one of them for a threat, as happened in the events of chapter 8.
+At the end of chapter 7 it was said that the health office draws from habit a definition of self. Now more can be said. Self is a history of cohabitations, and has a boundary that moves. Computing knows a similar situation, although nobody has selected it: a program of today is formed in large part of components written by strangers, which entered it because they saved work, and whoever wished to remove them would no longer be able to make it run. And a defence that examines them from outside can mistake one of them for a threat, as happened in the episodes of chapter 8.
 
 ## The question about the gases {#gas}
 
-At the beginning of the nineteen-seventies Margulis was studying bacteria and the gases that they emit, and put a question to her colleagues. Everybody acknowledged that the oxygen of the air is a product of life. Why was the same not said of methane and of nitrogen, which microbes produce and consume in enormous quantities? Nobody had an answer. Many advised her to talk to Lovelock.
+Everybody acknowledged that the oxygen of the air is a product of life. Why was the same not said of methane and nitrogen, which microbes produce and consume in enormous quantities? At the beginning of the 1970s Margulis, who was studying bacteria and the gases they give off, put this question to her colleagues. Nobody answered. Many advised her to talk about it with Lovelock.
 
-They had met once in 1968, at a conference on the origin of life, without saying anything of importance to each other. They began to write to each other in the summer of 1970, and went on until 2007. Almost three hundred letters remain. Lovelock had an idea and the instruments of a chemist, and knew little of the organisms able to put it into effect. Margulis brought him the bacteria, which for about half of the history of life were its only representatives and which even today carry out almost all the chemical work of the planet. When in 1972 Lovelock used the name of Gaia in an article for the first time he proposed that she should sign it with him, and Margulis declined. The two essays that made the hypothesis known, in 1974, bear both names instead, and the letters show that it was chiefly she who wrote them.
+They had met once in 1968, at a conference on the origin of life, without saying anything important to each other. They began to write to one another in the summer of 1970, and went on until 2007. Almost three hundred letters remain. Lovelock had an idea and the instruments of a chemist, and knew little of the organisms able to put it into effect. Margulis brought him the bacteria, which for about half of the history of life were its only representatives and which still today carry out almost all the chemical work of the planet. When in 1972 Lovelock used the name of Gaia in an article for the first time he proposed that she sign it with him, and Margulis declined. The two essays that made the hypothesis known, in 1974, bear instead both names, and the letters show that it was above all she who wrote them.
 
-They disagreed more than once. Lovelock liked to say that the Earth is alive. Margulis found the sentence misleading, and corrected it in public. No organism, she observed, eats its own waste. For her Gaia was an ecosystem, the largest of all, formed of innumerable others that exchange their waste. Nor did she care for mathematical models, and she received the daisies of chapter 15 coolly. To her son Dorion, with whom she wrote many books, and to her students she used to repeat a remark made by one of them, according to which Gaia is merely symbiosis seen from space.
+They disagreed more than once. Lovelock liked to say that the Earth is alive. Margulis found the sentence misleading, and corrected it in public. No organism, she observed, eats its own waste. For her Gaia was an ecosystem, the largest of all, formed of countless others that exchange what they discard. Nor did she care for mathematical models, and she gave the daisies of chapter 15 a cool reception. To her son Dorion, with whom she wrote many books, and to her students she used to repeat a quip of one of them, according to which Gaia is only symbiosis seen from space.
 
 ## The refuse of others {#scarti}
 
-The remark contains an argument that can be calculated. Close in a jar a little air, water and some plants. The plants take carbon from the air, grow and die. If nobody eats their remains the carbon stays there, and within a few days the air has none left. A few microbes that feed on the remains give it back by breathing.
+Shut up in a jar a little air, water and plants. The plants take carbon from the air, grow and die. If nobody consumes their remains the carbon stays in them, and in a few days the air is without it. A few microbes that feed on the remains give it back by breathing. The quip about symbiosis thus contains an argument, and one that can be calculated.
 
 ```banco nome=vaso titolo="A sealed jar" vista=time
 // The carbon of a closed jar passes from the air to the plants, to their remains and to those that eat them.
@@ -286,35 +286,35 @@ show "times the carbon has been used" u;
 show "plants at the end" p;
 ```
 
-With a few consumers the jar settles, and in four months every atom of carbon passes more than five times through a plant. If all of them are removed it passes only once, and at the end nothing is left alive.
+With few consumers the jar settles, and in four months every atom of carbon passes more than five times through a plant. If all of them are taken away it passes only once, and in the end there is nothing left alive.
 
 ```figura nome=scarti
 The number of times that the carbon of the jar has been used, with the consumers and without.
 ```
 
-The argument holds for the Earth. Volcanoes pour into the air about a tenth of a billion tonnes of carbon a year, and life takes about a hundred billion from it. Every atom that enters is therefore used about a thousand times before it leaves. A biosphere in which everyone did nothing but take would be a thousand times poorer than the one we know. What keeps it standing is the existence of many different trades, each of which feeds on the refuse of another.
+The argument holds for the Earth. The volcanoes pour into the air about a tenth of a billion tonnes of carbon a year, and life takes up about a hundred billion. Every atom that comes in is therefore used roughly a thousand times before going out. A biosphere in which each did nothing but take would be a thousand times poorer than the one we know. What keeps it standing is the existence of many different trades, each of which feeds on the refuse of another.
 
-None of these trades works for the whole. The microbe that decomposes a leaf is hungry. The loop closes because abundant refuse is an opportunity, and sooner or later somebody profits from it. This is an important result for the question of Gaia, and it is as well not to ask too much of it. Recycling keeps matter in motion, and does not decide at what temperature nor with what air. The same rules would hold a warm jar or a cold one. The following chapters will look for a loop that chooses.
+None of these trades works for the whole. The microbe that breaks down a leaf is hungry. The loop closes because an abundant waste is an opportunity, and sooner or later somebody profits by it. It is an important result for the question of Gaia, and it is best not to ask too much of it: recycling keeps matter moving, and does not decide at what temperature or with what air. The same rules would sustain a warm jar or a cold one. The following chapters will look for a loop that chooses.
 
-The ring of trades recalls the hypercycle, and differs from it in one point. In a hypercycle whoever receives without returning anything breaks the circle. Here nobody can avoid giving, since to live means to produce refuse, and a profiteer is already the supplier of somebody else. The circle has not had to defend itself, and this perhaps explains why it is so ancient.
+The loop of the trades recalls the hypercycle, and differs from it in one point. In a hypercycle whoever receives without giving back breaks the circle. Here nobody can avoid giving, since to live means to produce waste, and a profiteer is already somebody else’s supplier. The circle has not had to defend itself, and this perhaps explains why it is so ancient.
 
 ## Five metabolisms in a few millimetres {#tappeto}
 
-The jar exists in nature, and is among the most ancient things known. Where the water is too salty or too hot for the animals that would eat them, microbes cover the bottom with a mat a few millimetres thick. Whoever cuts it with a blade sees stripes of different colours, and every stripe is a trade.
+Where the water is too salty or too hot for the animals that would eat them, microbes cover the bottom with a mat a few millimetres thick. Whoever cuts it with a blade sees stripes of different colours, and every stripe is a trade. The jar exists in nature, and it is among the most ancient things known.
 
 ```figura nome=tappeto
 A microbial mat cut through. For each layer it is shown what it takes and what it leaves.
 ```
 
-The order of the stripes has not been decided by anybody. Each finds itself where the refuse of the others arrives and their poisons do not. Light comes down from above, reduced sulfur rises from below, and those who need both live in the thin band in which they meet. Even the light is shared out. The cyanobacteria take some of its colours and let the others through, and lower down there are those who have specialised in these.
+The order of the stripes was decided by nobody. Each is where the refuse of the others arrives and their poisons do not. From above comes the light, from below rises reduced sulphur, and whoever needs both lives in the thin band where they meet. Even the light is shared out: the cyanobacteria take some of its colours and let the others through, and lower down there are those who have specialised in these.
 
-The mat receives light and little else, and closes on its own almost all the cycles of chapter 16. The most ancient forms left by living things in the rocks, about three and a half billion years old, are mats like this one, turned to stone layer upon layer. On dry land they still exist. In the deserts of America a crust of cyanobacteria binds the sand and supplies it with nitrogen. Where cattle had trodden it, thirty years after they had gone the soil still contained from 60 to 70% less carbon and nitrogen.
+The mat receives light and little else, and closes by itself almost all the cycles of chapter 16. The most ancient forms left by living things in the rocks, about three and a half billion years old, are mats like this one, turned to stone layer upon layer. On dry land some still exist. In the American deserts a crust of cyanobacteria binds the sand and supplies it with nitrogen; where cattle had trodden it, thirty years after they left the soil still contained from 60 to 70% less carbon and nitrogen.
 
-Whoever looked on the Earth for an organism composed of many species would do well to begin here. He would find an objection. Every microbe of the mat leaves descendants on its own account, and the whole mat leaves none. The order is there, and the selection that produced it has acted on the parts.
+Whoever looked on the Earth for an organism made up of many species would do well to begin here. He would find an objection. Every microbe of the mat leaves descendants on its own account, and the mat as a whole leaves none. The order is there, and the selection that produced it acted on the parts.
 
 ## The balance of a hypothesis {#eredita}
 
-Few scientists have been right on so important a point, and wrong so obstinately on others. Margulis thought that the fusion of different organisms was the main source of new species, and that mutations counted for little. Evolutionary biologists, whom she treated harshly, did not accept this. Outside the world of microbes the documented cases are rare. In her last years she cast doubt on the fact that the HIV virus causes AIDS, against evidence that was by then overwhelming. This is an error, and a dangerous one.
+Few scientists have been right on so important a point, and wrong with so much obstinacy on others. Margulis thought that fusion between different organisms was the main source of new species, and that mutations counted for little. The evolutionary biologists, whom she treated harshly, have not accepted it. Outside the world of microbes the documented cases are rare. In her last years she cast doubt on whether the HIV virus causes AIDS, against evidence that was by then overwhelming. It is an error, and a dangerous one.
 
 | Statement | Present state |
 | --- | --- |
@@ -324,27 +324,27 @@ Few scientists have been right on so important a point, and wrong so obstinately
 | Microbes regulate the composition of the air | Accepted for the cycles, disputed as regulation |
 | The HIV virus does not cause AIDS | False |
 
-The same temperament produced the first line and the last. Whoever has withstood fifteen refusals learns to give no weight to the opinion of others, and the habit does not distinguish between cases. The table suggests judging a statement by the evidence that it has on its side, whoever may have uttered it.
+The same temperament produced the first row and the last. Whoever has withstood fifteen refusals learns to give no weight to the opinion of others, and the habit does not distinguish between cases. The table suggests judging a statement by the evidence on its side, whoever has uttered it.
 
-Some of her critics, among them George Williams, reproached her with seeing collaboration where there is competition. The calculations of this chapter allow us to answer that the two do not exclude each other. The mild lodger prevails over the aggressive one in a race, and the race is the more severe the more transmission is by inheritance. Cooperation may be what competition produces when interests have taken the same direction. It remains to be known when they take it, and on this the question that Margulis asked was the right one.
+Some of her critics, among them George Williams, reproached her with seeing collaboration where there is competition. The calculations of this chapter allow one to answer that the two things can go together. The mild lodger prevails over the aggressive one in a contest, and the contest is the more severe the more transmission is hereditary: cooperation can be what competition produces when interests have taken the same direction. It remains to be known when they take it. On this Margulis’s question was the right one.
 
 ## From the island to the Earth {#terra}
 
-The first revolution of the air was brought about by the future lodgers of the plants. The blue-green algae split water to obtain hydrogen from it, and discarded the oxygen. To those who lived at the time it was a poison. To the bacteria that learned to breathe it, on the other hand, it offered a far richer source of energy, and it was these that became mitochondria. The cell with a nucleus unites in itself the producer of the refuse and the one that profited from it.
+The first revolution of the air was brought about by the future lodgers of the plants. The blue-green algae broke down water to obtain hydrogen from it, and got rid of the oxygen. For whoever was living then it was a poison. To the bacteria that learnt to breathe it, it offered instead a much richer source of energy, and it was these that became mitochondria. The cell with a nucleus unites in itself the one that produced the waste and the one that profited by it.
 
 ```figura nome=isola_10
 The tenth loop of the island, the pond, and what answers to it on the Earth.
 ```
 
-Those who uphold Gaia find here an example of how a catastrophe turned into a resource. Those who criticise it observe that nobody had foreseen the transformation, and that the advantages went to others, a long time afterwards. Both observations are exact. Symbiosis explains how matter can circulate, and how two organisms can become one. To pass from two organisms to a planet something is still missing, and the next chapter begins with what is missing.
+Whoever upholds Gaia draws from this an example of how a catastrophe was turned into a resource. Whoever criticises it observes that nobody had foreseen the transformation, and that the advantages went to others, a long time afterwards. Both observations are exact. Symbiosis explains how matter can circulate, and how two organisms can become one. To pass from two organisms to a planet something is still missing, and the next chapter begins with what is missing.
 
 ## The forty-second card {#carta}
 
-Cyperus took the two lists to Silene. Card forty-two controlled the vent of the pipes of Hedera. Twelve years before it had arrived with a boat, had copied itself from one machine to another and had been banned in the whole archipelago. The mechanics of the time had removed it many times, and many times it had come back. Then they had stopped. Somebody had entered it in the register, so as not to find it reported every morning.
+Cyperus brought the two lists to Silene. Card forty-two regulated the vent of the pipes of Hedera. Twelve years before it had arrived on a boat, had copied itself from one machine to another and had been banned throughout the archipelago. The mechanics of that time had removed it several times, and several times it had come back. Then they had stopped. Somebody had entered it in the register, so as not to have it reported every morning.
 
-The mechanic Alnus proposed to remove it, and tried that evening on an isolated machine. The pressure rose within a few minutes. Three other cards, written in the following years by people who did not know the story, relied on the vent opening at that hour. Without its old enemy the greenhouse would have been flooded.
+The mechanic Alnus proposed removing it, and made the trial that evening on an isolated machine. The pressure rose within a few minutes. Three other cards, written in the following years by people who did not know the story, counted on the vent opening at that hour. Without the old enemy the greenhouse would have been flooded.
 
-Ilex asked whether it was to be considered self or foreign. Silene answered that twelve years before the question had had one answer, and that now it had another. She added that the same was true of a good part of the inhabitants of Themis. The card stayed in its place. The next morning Typhon sent out its first ash, and the mail boat did not arrive.
+Ilex asked whether it was to be considered self or foreign. Silene answered that twelve years before the question had had one answer, and that now it had another. She added that the same was true of a great part of the inhabitants of Themis. The card stayed in its place. The next morning Typhon gave out its first ash, and the mail boat did not arrive.
 
 ## Exercises {#esercizi}
 

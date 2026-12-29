@@ -1,26 +1,26 @@
 ---
 sottotitolo: Cronache di Themis · Le serre sigillate
-apertura: Secondo i registri dell’isola le serre erano state sigillate undici volte prima di allora, e undici volte si erano governate da sé. Il provveditore Ilex ne fu rassicurato, finché non domandò dove si trovassero i registri delle altre volte.
+apertura: Undici volte, prima di allora, le serre erano state sigillate, e undici volte si erano governate da sé. Così dicevano i registri dell’isola. Il provveditore Ilex ne fu rassicurato, finché non domandò dove si trovassero i registri delle altre volte.
 copertina: serre
 ---
 
 ## Un pianeta visto da lontano {#marte}
 
-Nel 1965 un chimico inglese di nome James Lovelock lavorava per qualche settimana all’anno nel laboratorio californiano dal quale la NASA dirigeva le proprie sonde. Era noto per avere inventato un rivelatore capace di trovare nell’aria quantità minime di sostanze estranee. Gli era stato chiesto un parere sugli strumenti che avrebbero cercato la vita su Marte. I biologi del gruppo progettavano apparecchi che raccogliessero un poco di suolo e osservassero se qualcosa vi crescesse. Lovelock obiettò che un simile strumento avrebbe trovato soltanto una vita uguale alla nostra, e soltanto nel punto in cui la sonda fosse discesa.
+Per qualche settimana all’anno un chimico inglese lavorava nel laboratorio californiano dal quale la NASA dirigeva le proprie sonde. Si chiamava James Lovelock, ed era noto per avere inventato un rivelatore capace di trovare nell’aria quantità minime di sostanze estranee. Nel 1965 gli fu chiesto un parere sugli strumenti che avrebbero cercato la vita su Marte. I biologi del gruppo progettavano apparecchi che raccogliessero un poco di suolo e osservassero se qualcosa vi crescesse. Lovelock obiettò che un simile strumento avrebbe trovato soltanto una vita uguale alla nostra, e soltanto nel punto in cui la sonda fosse discesa.
 
-Gli fu chiesto che cosa proponesse. Rispose che avrebbe cercato un ordine che la chimica da sola non sa mantenere. Un pianeta senza vita, lasciato a sé stesso per miliardi di anni, giunge a uno stato in cui le sostanze dell’aria hanno terminato di reagire. Gli organismi prelevano dall’aria ciò che serve loro e vi versano i propri rifiuti, e un pianeta che ne ospiti deve avere un’aria nella quale qualcosa non torna. Per accorgersene un telescopio è sufficiente.
+Gli domandarono allora che cosa proponesse. Rispose che avrebbe cercato un ordine che la chimica da sola non sa mantenere. Un pianeta senza vita, lasciato a sé stesso per miliardi di anni, giunge a uno stato in cui le sostanze dell’aria hanno terminato di reagire. Gli organismi prelevano dall’aria ciò che serve loro e vi versano i propri rifiuti. Dove abitano, qualcosa nell’aria non torna, e per accorgersene un telescopio è sufficiente.
 
 Nel settembre dello stesso anno arrivarono in laboratorio le misure compiute da un osservatorio francese dei Pirenei. L’aria di Marte era formata quasi per intero da anidride carbonica. Non conteneva nulla che dovesse ancora reagire. Lovelock ne concluse che il pianeta era morto, il che non rallegrò chi doveva giustificare la spedizione. Pensò poi all’aria della Terra, e si accorse che la domanda si era capovolta. Il suo stato era così improbabile che qualcosa doveva mantenerlo.
 
 ## L’aria improbabile {#aria}
 
-L’aria di Venere è quasi soltanto anidride carbonica, come quella di Marte. La Terra si trova fra i due pianeti e ne ha una del tutto diversa. Un quinto è ossigeno, un gas che si combina con il ferro delle rocce, con lo zolfo dei vulcani e con ogni materia organica. Lasciato a sé stesso scomparirebbe. Vi si trova anche il metano, che nell’ossigeno brucia.
+Un quinto dell’aria terrestre è ossigeno, un gas che si combina con il ferro delle rocce, con lo zolfo dei vulcani e con ogni materia organica. Lasciato a sé stesso scomparirebbe. Vi si trova anche il metano, che nell’ossigeno brucia. Sui due pianeti vicini, Venere e Marte, l’aria è quasi soltanto anidride carbonica. La Terra si trova in mezzo, e ne ha una del tutto diversa.
 
 ```figura nome=arie
 L’aria di tre pianeti vicini. Per la Terra l’anidride carbonica, quattro parti su diecimila, è troppo sottile per essere disegnata.
 ```
 
-Il metano offre il caso più semplice. Nell’aria ve ne sono circa 1,9 parti per milione, e una molecola vi rimane una decina di anni prima di essere distrutta. La quantità presente si conserva perché ogni anno ne viene versata altrettanta. Una parte considerevole proviene da microbi che vivono nelle paludi, nelle risaie e nell’intestino dei ruminanti, e un’altra dalle miniere e dai pozzi. Se tutte le sorgenti cessassero ne resterebbe la metà dopo sette anni e quasi nulla dopo un secolo.
+Il metano offre il caso più semplice. Nell’aria ve ne sono circa 1,9 parti per milione, e una molecola vi rimane una decina di anni prima di essere distrutta. La quantità presente si conserva perché ogni anno ne viene versata altrettanta. Una parte considerevole proviene da microbi che vivono nelle paludi, nelle risaie e nell’intestino dei ruminanti, un’altra dalle miniere e dai pozzi. Se tutte le sorgenti cessassero ne resterebbe la metà dopo sette anni, e quasi nulla dopo un secolo.
 
 ```banco nome=metano titolo="Un gas che qualcuno rinnova" vista=time
 // Il metano dell’aria, in parti per milione, fra chi lo produce e ciò che lo distrugge.
@@ -41,7 +41,7 @@ show "metano dopo un secolo" M;
 show "livello di equilibrio" 0.19 * a * T;
 ```
 
-Il rapporto fra la quantità contenuta in una riserva e quella che vi passa in un anno si chiama tempo di permanenza. Nell’aria si trovano circa $3{,}7 \cdot 10^{19}$ moli di ossigeno, e ogni anno la respirazione e le altre ossidazioni ne consumano $8{,}4 \cdot 10^{15}$. Il quoziente è di 4.400 anni. Per una storia di miliardi di anni è un attimo. L’ossigeno che respiriamo è dunque stato rinnovato innumerevoli volte, e la sua quantità è il risultato di un pareggio, che in linea di principio avrebbe potuto rompersi.
+Si chiama tempo di permanenza il rapporto fra la quantità contenuta in una riserva e quella che vi passa in un anno. Nell’aria si trovano circa $3{,}7 \cdot 10^{19}$ moli di ossigeno, e ogni anno la respirazione e le altre ossidazioni ne consumano $8{,}4 \cdot 10^{15}$. Il quoziente è di 4.400 anni. Per una storia di miliardi di anni è un attimo. L’ossigeno che respiriamo è stato rinnovato innumerevoli volte, e la sua quantità è il risultato di un pareggio, che in linea di principio avrebbe potuto rompersi.
 
 ```calcolo titolo="La durata di una riserva"
 Sia $M$ la quantità contenuta in una riserva, $F$ quella che entra in un anno e $k$ la frazione che esce. Si ha
@@ -53,37 +53,37 @@ e l’equilibrio si trova in $M^* = F/k$. Il tempo di permanenza è $\tau = M^*/
 L’ossigeno richiede una cautela. Il suo principale consumo è la respirazione, che si arresterebbe insieme alla fotosintesi, poiché chi respira consuma ciò che le piante hanno prodotto. Su un pianeta spento il residuo verrebbe eliminato dalle rocce e dai gas dei vulcani, che sono molto più lenti, e l’ossigeno impiegherebbe alcuni milioni di anni a scomparire.
 ```
 
-Per insegnare a riconoscere uno stato improbabile Lovelock si serviva di una spiaggia. Chi vi arrivi e la trovi liscia non ne impara nulla. Chi la trovi increspata sa che il vento e l’acqua sono al lavoro. Chi vi trovi un castello sa che è passato qualcuno, anche se non lo vede.
+Per insegnare a riconoscere uno stato improbabile Lovelock si serviva di una spiaggia. Chi la trova liscia non ne impara nulla. Chi la trova increspata sa che il vento e l’acqua sono al lavoro. Chi vi trova un castello sa che è passato qualcuno, anche se non lo vede.
 
 ```figura nome=spiaggia
 Quattro stati della stessa sabbia, dal più probabile a quello che richiede un costruttore.
 ```
 
-Il quarto stato è quello che interessa. Un castello che resista a molte maree dice che il costruttore è ancora sul posto. Se le reazioni dell’aria della Terra giungessero al termine vi resterebbero quasi soltanto anidride carbonica, un poco di azoto e nessuna traccia di ossigeno. Il castello è in piedi da centinaia di milioni di anni.
+Il quarto stato è quello che interessa. Un castello che resiste a molte maree dice che il costruttore è ancora sul posto. Se le reazioni dell’aria della Terra giungessero al termine vi resterebbero quasi soltanto anidride carbonica, un poco di azoto e nessuna traccia di ossigeno. Il castello è in piedi da centinaia di milioni di anni.
 
-Che la vita abbia prodotto quest’aria è oggi fuori discussione. L’affermazione di Lovelock era più ampia. Se l’aria rimane da centinaia di milioni di anni in uno stato così lontano dalla quiete, e se tale stato è adatto agli esseri che la producono, forse essi non si limitano a produrla. La governano. William Golding, il romanziere, abitava nello stesso villaggio inglese. Lovelock gli espose l’idea durante una passeggiata, e Golding disse che per una cosa di quella grandezza occorreva un nome, e propose quello di Gaia, la dea greca della Terra.
+Che la vita abbia prodotto quest’aria è oggi fuori discussione. Lovelock affermava di più. Se l’aria rimane da centinaia di milioni di anni in uno stato così lontano dalla quiete, e se tale stato è adatto agli esseri che la producono, forse essi non si limitano a produrla. La governano. Nello stesso villaggio inglese abitava William Golding, il romanziere. Lovelock gli espose l’idea durante una passeggiata, e Golding disse che per una cosa di quella grandezza occorreva un nome. Propose quello di Gaia, la dea greca della Terra.
 
 ## Cinque ipotesi con lo stesso nome {#cinque}
 
-Il nome comparve in una breve nota del 1972. Nel 1974 Lovelock pubblicò con la microbiologa Lynn Margulis gli articoli che ne facevano un’ipotesi scientifica, e nel 1979 un libro per tutti. Il pubblico la accolse con entusiasmo e i biologi con irritazione. Una parte della disputa dipendeva dal fatto che non era sempre chiaro che cosa si dovesse discutere. In certe pagine la vita *influenza* l’ambiente, in altre lo *stabilizza*, in altre ancora lo mantiene in condizioni *ottimali*.
+Il nome comparve in una breve nota del 1972. Nel 1974 Lovelock pubblicò con la microbiologa Lynn Margulis gli articoli che ne facevano un’ipotesi scientifica, e nel 1979 un libro per tutti. Il pubblico la accolse con entusiasmo e i biologi con irritazione. Parte della disputa dipendeva dal fatto che non era sempre chiaro che cosa si dovesse discutere. In certe pagine la vita *influenza* l’ambiente, in altre lo *stabilizza*, in altre ancora lo mantiene in condizioni *ottimali*.
 
-Nel 1988, durante il primo grande convegno dedicato all’ipotesi, il geofisico James Kirchner mise ordine nella questione. Distinse cinque affermazioni che portavano tutte lo stesso nome, e le dispose dalla più modesta alla più audace.
+Nel 1988 si tenne il primo grande convegno dedicato all’ipotesi, e il geofisico James Kirchner vi mise ordine nella questione. Distinse cinque affermazioni che portavano tutte lo stesso nome, e le dispose dalla più modesta alla più audace.
 
 ```figura nome=gradini
 Le cinque versioni distinte da Kirchner. Salendo l’ipotesi dice di più, e corre un rischio maggiore.
 ```
 
-L’ordine ha una conseguenza che riguarda il metodo. Le prime due versioni sono confermate da un gran numero di osservazioni, e nessuno le contesta. Sostenere che la vita influisce sull’ambiente equivale a constatare che l’aria contiene ossigeno. Le ultime tre affermano qualcosa di nuovo, e per ciascuna occorrono prove proprie. Un ragionamento che presenti le prove della prima e concluda per la terza ha cambiato argomento lungo la via. Il lettore che incontri la parola Gaia farà bene a domandarsi, ogni volta, su quale gradino si trovi chi la usa.
+L’ordine ha una conseguenza che riguarda il metodo. Le prime due versioni sono confermate da un gran numero di osservazioni, e nessuno le contesta. Sostenere che la vita influisce sull’ambiente equivale a constatare che l’aria contiene ossigeno. Le ultime tre affermano qualcosa di nuovo, e ciascuna ha bisogno di prove proprie. Un ragionamento che presenti le prove della prima e concluda per la terza ha cambiato argomento lungo la via. Il lettore che incontri la parola Gaia farà bene a domandarsi, ogni volta, su quale gradino si trovi chi la usa.
 
-Lovelock si corresse su tre punti. Nella ristampa del 1987 riconobbe di avere usato con troppa libertà la parola *ottimo*, e parlò da allora di uno stato confortevole. Respinse inoltre l’idea che gli organismi perseguano uno scopo. La regolazione, se esiste, deve essere automatica, come quella del capitolo 1. Nell’edizione del 2000 dichiarò infine sbagliata l’ipotesi dei primi anni, secondo la quale la vita regola il pianeta per proprio conto. A regolarsi sarebbe l’intero sistema, formato dai viventi, dall’aria, dal mare e dalle rocce. Resta la versione centrale, detta omeostatica. È quella che questi capitoli prendono sul serio, perché usa un termine del quale i precedenti hanno precisato il significato.
+Lovelock si corresse su tre punti. Nella ristampa del 1987 riconobbe di avere usato con troppa libertà la parola *ottimo*, e parlò da allora di uno stato confortevole. Respinse l’idea che gli organismi perseguano uno scopo: la regolazione, se esiste, deve essere automatica, come quella del capitolo 1. Nell’edizione del 2000 dichiarò infine sbagliata l’ipotesi dei primi anni, secondo la quale la vita regola il pianeta per proprio conto. A regolarsi sarebbe l’intero sistema, formato dai viventi, dall’aria, dal mare e dalle rocce. Resta la versione centrale, detta omeostatica. È quella che questi capitoli prendono sul serio, perché usa un termine del quale i precedenti hanno precisato il significato.
 
 ## Un viaggio in cerca di zolfo {#viaggio}
 
-Un’ipotesi vale anche per ciò che induce a cercare. Lo zolfo è necessario a ogni vivente, e i fiumi lo portano di continuo dalla terra al mare. Perché la terra non ne rimanga priva qualcosa deve riportarlo indietro attraverso l’aria. I trattati indicavano l’idrogeno solforato, il gas delle uova guaste. Lovelock ne dubitava, poiché l’acqua del mare lo distrugge rapidamente e nessuno ne sentiva l’odore al largo. Sapeva che certe alghe producono dimetilsolfuro. Nel 1971 si imbarcò sulla nave oceanografica *Shackleton*, che dal Galles andava in Antartide, con uno strumento costruito in casa, e trovò quel gas nell’acqua lungo tutto il percorso.
+Nel 1971 la nave oceanografica *Shackleton* lasciò il Galles per l’Antartide. A bordo c’era Lovelock, con uno strumento costruito in casa. Cercava dello zolfo. Ogni vivente ne ha bisogno, e i fiumi lo portano di continuo dalla terra al mare; perché la terra non ne rimanga priva qualcosa deve riportarlo indietro attraverso l’aria. I trattati indicavano l’idrogeno solforato, il gas delle uova guaste. Lovelock ne dubitava, poiché l’acqua del mare lo distrugge rapidamente e nessuno ne sentiva l’odore al largo. Sapeva che certe alghe producono dimetilsolfuro, e trovò quel gas nell’acqua lungo tutto il percorso.
 
-Lo stesso strumento vide un’altra cosa. Dovunque la nave passasse l’aria conteneva tracce dei gas usati nelle bombolette e nei frigoriferi, che nessun vivente produce e che nulla sembrava distruggere. Nel 1974 Mario Molina e Sherwood Rowland ne mostrarono la destinazione. Salgono per decenni, e in alto consumano l’ozono.
+Lo stesso strumento vide un’altra cosa. Dovunque la nave passasse, l’aria conteneva tracce dei gas usati nelle bombolette e nei frigoriferi, che nessun vivente produce e che nulla sembrava distruggere. Nel 1974 Mario Molina e Sherwood Rowland ne mostrarono la destinazione. Salgono per decenni, e in alto consumano l’ozono.
 
-La previsione sullo zolfo riuscì, e conviene chiedersi quale gradino abbia rafforzato. Che la vita chiuda il ciclo dello zolfo appartiene alla seconda versione, nella quale ambiente e viventi si modificano a vicenda. Che il ciclo mantenga qualcosa a un valore è un’affermazione diversa, e il capitolo 16 racconterà come sia andata quando si provò a misurarla.
+Un’ipotesi vale anche per ciò che induce a cercare. La previsione sullo zolfo riuscì, e conviene chiedersi quale gradino abbia rafforzato. Che la vita chiuda il ciclo dello zolfo appartiene alla seconda versione, nella quale ambiente e viventi si modificano a vicenda. Che il ciclo mantenga qualcosa a un valore è un’affermazione diversa, e il capitolo 16 racconterà come sia andata quando si provò a misurarla.
 
 ## Una disputa di sessant’anni prima {#bosco}
 
@@ -93,7 +93,7 @@ Ai geologi la discussione su Gaia sembrò nuova. Gli ecologi l’avevano già av
 Sei specie di alberi lungo un pendio. Le curve sono inventate, e mostrano che cosa ciascuna delle due opinioni farebbe attendere.
 ```
 
-La questione si poté esaminare perché i boschi sono molti. Se Clements avesse avuto ragione, salendo un pendio si sarebbero viste cambiare tutte le specie insieme, come quando si passa da un corpo a un altro. Robert Whittaker le contò sulle Great Smoky Mountains, e nel 1956 mostrò che cambiano quasi sempre ciascuna per conto proprio. Il polline conservato nei laghi racconta lo stesso per il tempo. Al ritirarsi dei ghiacci ogni albero si spostò con la propria andatura, e per millenni crebbero insieme specie che oggi non si incontrano in nessun luogo. I manuali giudicano ormai estreme entrambe le posizioni, perché fra le piante di un bosco vi sono aiuti e impedimenti che Gleason trascurava. Nessuno però parla più del bosco come di un corpo.
+I boschi sono molti, e la questione si poté esaminare. Se Clements avesse avuto ragione, salendo un pendio si sarebbero viste cambiare tutte le specie insieme, come quando si passa da un corpo a un altro. Robert Whittaker le contò sulle Great Smoky Mountains, e nel 1956 mostrò che cambiano quasi sempre ciascuna per conto proprio. Il polline conservato nei laghi racconta lo stesso per il tempo. Al ritirarsi dei ghiacci ogni albero si spostò con la propria andatura, e per millenni crebbero insieme specie che oggi non si incontrano in nessun luogo. I manuali giudicano ormai estreme entrambe le posizioni, perché fra le piante di un bosco vi sono aiuti e impedimenti che Gleason trascurava. Nessuno però parla più del bosco come di un corpo.
 
 La parola che ne prese il posto nacque dalla stessa discussione. Nel 1935 l’inglese Arthur Tansley, insofferente di una metafora che alcuni cominciavano a prendere alla lettera, propose di chiamare *ecosistema* l’insieme degli organismi e delle condizioni fisiche in cui vivono. Il termine conserva le relazioni che Clements aveva veduto, e vi aggiunge l’aria, l’acqua e il suolo. Lascia cadere l’idea che l’insieme abbia un’infanzia, una salute e uno scopo.
 
@@ -101,9 +101,9 @@ Gaia ripete la disputa su una scala più grande, con uno svantaggio che gli ecol
 
 ## Il valore di tre indizi {#indizi}
 
-Toby Tyrrell, un oceanografo di Southampton, ha dedicato un libro a esaminare gli indizi che Lovelock aveva presentato. Li ha ridotti a tre. L’ambiente è molto adatto a chi vi abita. L’aria e il mare sono in larga misura opera della vita. Le condizioni sono rimaste stabili per miliardi di anni.
+Nelle sorgenti calde vivono batteri che crescono bene a settantotto gradi e muoiono nell’acqua tiepida. Nei ghiacci ne vivono altri che un pomeriggio di primavera ucciderebbe. Ciascuno può dichiarare che il proprio ambiente gli si adatta alla perfezione.
 
-Il secondo indizio regge, e se ne è già parlato. Il primo contiene un’inversione. Nelle sorgenti calde vivono batteri che crescono bene a settantotto gradi e muoiono nell’acqua tiepida. Nei ghiacci ne vivono altri che un pomeriggio di primavera ucciderebbe. Ciascuno può dichiarare che il proprio ambiente gli si adatta alla perfezione. La corrispondenza è stata prodotta dalla selezione, che ha modificato gli organismi mentre la sorgente rimaneva com’era.
+Toby Tyrrell, un oceanografo di Southampton, ha dedicato un libro a esaminare gli indizi che Lovelock aveva presentato, e li ha ridotti a tre. L’ambiente è molto adatto a chi vi abita. L’aria e il mare sono in larga misura opera della vita. Le condizioni sono rimaste stabili per miliardi di anni. Il secondo indizio regge, e se ne è già parlato. Il primo contiene un’inversione, e i batteri della sorgente la rendono visibile. La corrispondenza è stata prodotta dalla selezione, che ha modificato gli organismi mentre la sorgente rimaneva com’era.
 
 ```figura nome=adattamento
 Un batterio e la sua sorgente. La curva mostra a quali temperature esso cresce bene, generazione dopo generazione.
@@ -111,19 +111,19 @@ Un batterio e la sua sorgente. La curva mostra a quali temperature esso cresce b
 
 Una pozzanghera che ragionasse troverebbe meravigliosa l’esattezza con cui la buca la contiene. L’osservazione è dello scrittore Douglas Adams, e vale per ogni ambiente abitato da esseri che si adattano. L’indizio potrebbe pesare soltanto se la Terra offrisse condizioni migliori di quelle alle quali la selezione ha dovuto rassegnarsi. Tyrrell trova il contrario. Durante le glaciazioni, che hanno occupato la maggior parte degli ultimi milioni di anni, la vegetazione era più povera. In gran parte del mare la crescita è limitata dalla mancanza di azoto utilizzabile, sotto un’aria che di azoto è composta per quattro quinti.
 
-Il terzo indizio è vero in un senso e falso in un altro. Le rocce mostrano che da oltre tre miliardi di anni esiste acqua liquida da qualche parte sulla superficie, e in questo senso la Terra è rimasta abitabile. Le stesse rocce mostrano che almeno due volte i ghiacci hanno raggiunto le vicinanze dell’equatore, e che l’anidride carbonica è variata di molte volte. Occorre distinguere fra una temperatura costante e una temperatura che non ha mai oltrepassato i limiti. La macchina del capitolo 1 fornisce la prima. La storia della Terra offre un esempio della seconda, e la domanda diventa se per ottenerla sia necessario un regolatore.
+Il terzo indizio è vero in un senso e falso in un altro. Le rocce mostrano che da oltre tre miliardi di anni esiste acqua liquida da qualche parte sulla superficie, e in questo senso la Terra è rimasta abitabile. Le stesse rocce mostrano che almeno due volte i ghiacci hanno raggiunto le vicinanze dell’equatore, e che l’anidride carbonica è variata di molte volte. Una temperatura costante è una cosa, una temperatura che non ha mai oltrepassato i limiti è un’altra. La macchina del capitolo 1 fornisce la prima. La storia della Terra offre un esempio della seconda, e la domanda diventa se per ottenerla sia necessario un regolatore.
 
 ## Il registro delle serre {#registro}
 
 Su Themis le tre serre erano state sigillate da due giorni, e la terra tremava appena. Ilex aveva chiesto allo scrivano Cyperus di cercare nell’archivio che cosa fosse accaduto nei risvegli precedenti del vulcano. Cyperus trovò undici registri. In ciascuno, alla riapertura, l’aria era respirabile, la temperatura moderata e le piante in buona salute. Undici volte su undici le serre si erano governate da sé. Ilex dichiarò che la cosa era dimostrata.
 
-La dottoressa Silene domandò dove fossero conservati i registri durante la chiusura. Cyperus rispose che ogni registro restava nella propria serra, appeso accanto alla porta, perché vi si annotassero le condizioni fino all’ultimo momento. Alla riapertura veniva portato in archivio. Ella domandò allora che cosa si facesse di una serra nella quale tutto fosse morto. Cyperus consultò il regolamento. In quel caso, per evitare il contagio, il contenuto della serra andava gettato in mare. L’elenco comprendeva il terreno, le piante, gli attrezzi e le carte.
+La dottoressa Silene domandò dove fossero conservati i registri durante la chiusura. Ogni registro, rispose Cyperus, restava nella propria serra, appeso accanto alla porta, perché vi si annotassero le condizioni fino all’ultimo momento. Alla riapertura veniva portato in archivio. Ella domandò allora che cosa si facesse di una serra nella quale tutto fosse morto. Cyperus consultò il regolamento. In quel caso, per evitare il contagio, il contenuto della serra andava gettato in mare. L’elenco comprendeva il terreno, le piante, gli attrezzi e le carte.
 
-L’archivio non poteva dunque contenere il registro di un fallimento. Le undici serre riuscite erano forse undici su undici, forse undici su mille. Il difetto era tanto più grave in quanto l’archivio non recava alcun segno di essere incompleto.
+L’archivio non poteva contenere il registro di un fallimento. Le undici serre riuscite erano forse undici su undici, forse undici su mille. E l’archivio non recava alcun segno di essere incompleto, il che rendeva il difetto più grave.
 
 ## Sei monete {#monete}
 
-Nel 1997 Robert Berner e Ken Caldeira, due studiosi del ciclo del carbonio, proposero un argomento a favore di un termostato. Il carbonio contenuto nell’aria e nel mare viene rinnovato in circa quattrocentomila anni. Basterebbe che le uscite superassero le entrate di un quarto perché la riserva si esaurisse in un milione e seicentomila anni, e la Terra si coprisse di ghiaccio. Nulla di simile è accaduto negli ultimi cinquecento milioni di anni. Se ogni volta fosse stata una questione di fortuna, il fatto sarebbe incredibile.
+Il carbonio contenuto nell’aria e nel mare viene rinnovato in circa quattrocentomila anni. Basterebbe che le uscite superassero le entrate di un quarto perché la riserva si esaurisse in un milione e seicentomila anni, e la Terra si coprisse di ghiaccio. Nulla di simile è accaduto negli ultimi cinquecento milioni di anni. Nel 1997 Robert Berner e Ken Caldeira, due studiosi del ciclo del carbonio, ne trassero un argomento a favore di un termostato. Se ogni volta fosse stata una questione di fortuna, il fatto sarebbe incredibile.
 
 ```figura nome=monete
 La probabilità di non avere mai fallito, se ogni 1,6 milioni di anni la sorte decide con probabilità uguali. Ogni tacca verticale vale centomila volte.
@@ -148,17 +148,17 @@ show "probabilità di essere ancora abitabili" p;
 
 In dieci milioni di anni le occasioni sono sei, e la probabilità di superarle è una su sessantaquattro. In cento milioni diventa una su sei miliardi di miliardi. Berner e Caldeira ne deducono che la fortuna non ha avuto alcuna parte. Un meccanismo deve essere intervenuto ogni volta che il carbonio diminuiva troppo.
 
-Il ragionamento dimostra con sicurezza una cosa. Un pianeta governato dalla sola sorte, con probabilità di quella grandezza, non sarebbe durato. Dimostra meno di quanto sembri se viene usato per stabilire la qualità del meccanismo. Fra una moneta lanciata ogni volta e un termostato infallibile vi sono tutti i gradi intermedi, e l’argomento esclude soltanto il primo estremo. Trascura inoltre chi stia compiendo il calcolo.
+Il ragionamento dimostra con sicurezza una cosa. Un pianeta governato dalla sola sorte, con probabilità di quella grandezza, non sarebbe durato. Dimostra meno di quanto sembri se viene usato per stabilire la qualità del meccanismo. Fra una moneta lanciata ogni volta e un termostato infallibile vi sono tutti i gradi intermedi, e l’argomento esclude soltanto il primo estremo. E trascura chi stia compiendo il calcolo.
 
 ## L’effetto dell’osservatore {#osservatore}
 
-Per domandarsi perché un pianeta sia rimasto abitabile occorre qualcuno che ragioni. Sulla Terra la sua comparsa ha richiesto più di tre miliardi di anni di evoluzione senza interruzioni. Un pianeta diventato sterile dopo un miliardo di anni non ha nessuno che ponga la domanda. Ogni osservatore, ovunque si trovi, scopre dunque che il proprio pianeta è stato abitabile a lungo, qualunque fosse la probabilità che ciò accadesse. Andrew Watson, che ritroveremo nel prossimo capitolo come collaboratore di Lovelock, è stato fra i primi ad applicare questa considerazione a Gaia. Essa porta il nome di principio antropico debole, e quello di effetto di selezione dell’osservatore la descrive meglio.
+Un pianeta diventato sterile dopo un miliardo di anni non ha nessuno che ponga la domanda. Per chiedersi perché un pianeta sia rimasto abitabile occorre qualcuno che ragioni, e sulla Terra la sua comparsa ha richiesto più di tre miliardi di anni di evoluzione senza interruzioni. Ogni osservatore, ovunque si trovi, scopre che il proprio pianeta è stato abitabile a lungo, qualunque fosse la probabilità che ciò accadesse. Andrew Watson, che ritroveremo nel prossimo capitolo come collaboratore di Lovelock, è stato fra i primi ad applicare questa considerazione a Gaia. Essa porta il nome di principio antropico debole, e quello di effetto di selezione dell’osservatore la descrive meglio.
 
 ```figura nome=osservatori
 Sessanta pianeti la cui temperatura varia a caso, senza alcun meccanismo. In menta quelli rimasti abitabili fino alla fine.
 ```
 
-L’effetto non si limita al fatto che il pianeta sia sopravvissuto. Modifica anche ciò che si legge nella sua storia. Si prendano i pianeti della figura, che per costruzione non possiedono alcuna retroazione, e si esaminino soltanto quelli rimasti. Quando la loro temperatura era alta è quasi sempre diminuita, e quando era bassa è quasi sempre aumentata.
+L’effetto non si limita al fatto che il pianeta sia sopravvissuto. Modifica anche ciò che si legge nella sua storia. I pianeti della figura, per costruzione, non possiedono alcuna retroazione. Si esaminino soltanto quelli rimasti. Quando la loro temperatura era alta è quasi sempre diminuita, e quando era bassa è quasi sempre aumentata.
 
 ```figura nome=apparenza
 Un termostato che non esiste. Le variazioni sono calcolate su quarantamila pianeti privi di retroazioni, dei quali circa tremila sono sopravvissuti.
@@ -168,9 +168,9 @@ Un geologo che scavasse su uno di questi pianeti troverebbe a ogni riscaldamento
 
 ## Centomila pianeti {#pianeti}
 
-Restava da misurare quanto valessero il meccanismo e la fortuna quando agiscono insieme. Nel 2020 Tyrrell lo fece nel modo che il capitolo 3 aveva suggerito per le reti di Kauffman. Costruì un insieme di pianeti a caso. Ne formò centomila. A ciascuno assegnò retroazioni estratte a sorte, che a certe temperature lo scaldavano e ad altre lo raffreddavano. Li sottopose poi ad accidenti di ogni grandezza per tre miliardi di anni, e ripeté la storia di ciascuno cento volte, con le stesse retroazioni e accidenti diversi.
+Nel 2020 Tyrrell costruì centomila pianeti a caso, nel modo che il capitolo 3 aveva suggerito per le reti di Kauffman. Voleva misurare quanto valessero il meccanismo e la fortuna quando agiscono insieme. A ciascuno assegnò retroazioni estratte a sorte, che a certe temperature lo scaldavano e ad altre lo raffreddavano. Li sottopose ad accidenti di ogni grandezza per tre miliardi di anni. Poi ripeté la storia di ciascuno cento volte, con le stesse retroazioni e accidenti diversi.
 
-Il banco seguente contiene una versione ridotta di quell’esperimento. Ogni pianeta ha otto temperature di riferimento, e in ciascuna una spinta casuale. La storia viene percorsa due volte. La prima è quella disegnata. La seconda serve a rispondere a una domanda che nessun abitante potrebbe porre alla propria storia, cioè che cosa sarebbe accaduto ricominciando.
+Il banco seguente contiene una versione ridotta di quell’esperimento. Ogni pianeta ha otto temperature di riferimento, e in ciascuna una spinta casuale. La storia viene percorsa due volte. La prima è quella disegnata. La seconda risponde a una domanda che nessun abitante potrebbe porre alla propria storia, cioè che cosa sarebbe accaduto ricominciando.
 
 ```banco nome=pianeti titolo="Pianeti estratti a sorte" vista=worlds
 // Cento pianeti con retroazioni estratte a sorte, seguiti per tre miliardi di anni.
@@ -205,7 +205,7 @@ dove $\sigma^2$ è la varianza delle $p_i$. Se tutte le probabilità sono uguali
 Per la Terra $\bar{p}$ e $\sigma^2$ sono ignoti. Un solo pianeta, incontrato perché è riuscito, consente di dire che la sua $p$ non è nulla.
 ```
 
-Tyrrell trovò che quasi nove pianeti su cento riuscivano almeno una volta, e che uno soltanto, fra centomila, riusciva tutte e cento le volte. Ne concluse che la lunga abitabilità della Terra fu probabilmente un esito che avrebbe potuto essere diverso. Il modello non è una descrizione della Terra, le cui retroazioni non sono state estratte a sorte e si possono studiare una per una. Il capitolo 16 lo farà. La sua utilità è di avere sostituito una scelta fra due parole, fortuna e meccanismo, con una misura che ammette valori intermedi.
+Quasi nove pianeti su cento riuscivano almeno una volta, e uno soltanto, fra centomila, riusciva tutte e cento le volte. Tyrrell ne concluse che la lunga abitabilità della Terra fu probabilmente un esito che avrebbe potuto essere diverso. Il modello non è una descrizione della Terra, le cui retroazioni non sono state estratte a sorte e si possono studiare una per una. Il capitolo 16 lo farà. La sua utilità è di avere sostituito una scelta fra due parole, fortuna e meccanismo, con una misura che ammette valori intermedi.
 
 ```banco nome=regolati titolo="Lo stesso esperimento con un termostato" vista=worlds
 // Pianeti ai quali si aggiunge una regolazione che li richiama verso i venticinque gradi.
@@ -224,9 +224,9 @@ show "riuscirebbero anche la seconda volta" again(Z);
 
 ## Una selezione senza discendenti {#selezione}
 
-L’obiezione più severa a Gaia venne dai biologi. Nel 1981 W. Ford Doolittle, e poco dopo Richard Dawkins, osservarono che nel mondo vivente conosciamo una sola causa capace di produrre meccanismi complessi rivolti a un vantaggio, e che essa richiede una popolazione. I corpi regolano la propria temperatura perché discendono da corpi che lo facevano meglio di altri. La Terra non ha genitori né figli, e non compete con altre terre per lo spazio. Nulla può averla selezionata in quel modo.
+La Terra non ha genitori né figli, e non compete con altre terre per lo spazio. L’obiezione più severa a Gaia venne dai biologi. Nel 1981 W. Ford Doolittle, e poco dopo Richard Dawkins, osservarono che nel mondo vivente conosciamo una sola causa capace di produrre meccanismi complessi rivolti a un vantaggio, e che essa richiede una popolazione. I corpi regolano la propria temperatura perché discendono da corpi che lo facevano meglio di altri. Nulla può avere selezionato la Terra in quel modo.
 
-L’argomento è solido, e contiene una premessa che lo stesso Doolittle, trent’anni dopo, volle riesaminare. Egli distinse fra riprodursi e durare. Fra molte cose che non si riproducono, quelle più durevoli diventano con il tempo le più frequenti, perché le altre sono scomparse. È una selezione povera, che non costruisce nulla e che si limita a conservare. Può tuttavia agire anche su un pianeta solo, a condizione che questo passi per molti assetti successivi.
+L’argomento è solido, e contiene una premessa che lo stesso Doolittle, trent’anni dopo, volle riesaminare. Egli distinse fra riprodursi e durare. Fra molte cose che non si riproducono, quelle più durevoli diventano con il tempo le più frequenti, perché le altre sono scomparse. È una selezione povera, che non costruisce nulla e si limita a conservare. Può tuttavia agire anche su un pianeta solo, a condizione che questo passi per molti assetti successivi.
 
 ```figura nome=setaccio
 Un pianeta che cambia assetto. La durata di ciascuno è estratta a sorte fra uno e mille, e nessuno è favorito.
@@ -244,7 +244,7 @@ $$\frac{x - 1}{1000 - 1}$$
 e la mediana diventa 500. Chi osserva incontra assetti che durano tipicamente sedici volte più di quello tipico. Nessuno di essi è stato migliorato. È cambiato il modo in cui vengono contati.
 ```
 
-Il lettore riconoscerà l’omeostato. Il capitolo 2 aveva elencato ciò che occorre a una ricerca per tentativi, ossia un limite, qualcosa che scatti quando viene superato, una sorgente di alternative e la possibilità di fallire più volte. Sulla Terra le alternative sono fornite dall’evoluzione, che non cessa di introdurre organismi con effetti nuovi. Lo scatto è l’estinzione di una parte di essi. L’ultimo requisito è il più delicato. Un fallimento deve essere abbastanza grave da cambiare l’assetto, e non tanto da spegnere ogni forma di vita. Le glaciazioni estreme sembrano avere avuto questa misura, e nulla garantiva che l’avessero.
+Il lettore riconoscerà l’omeostato. Il capitolo 2 aveva elencato ciò che occorre a una ricerca per tentativi: un limite, qualcosa che scatti quando viene superato, una sorgente di alternative e la possibilità di fallire più volte. Sulla Terra le alternative sono fornite dall’evoluzione, che non cessa di introdurre organismi con effetti nuovi. Lo scatto è l’estinzione di una parte di essi. L’ultimo requisito è il più delicato. Un fallimento deve essere abbastanza grave da cambiare l’assetto, e non tanto da spegnere ogni forma di vita. Le glaciazioni estreme sembrano avere avuto questa misura, e nulla garantiva che l’avessero.
 
 ## Tre ipotesi davanti ai fatti {#paragone}
 
@@ -256,15 +256,15 @@ Il lettore riconoscerà l’omeostato. Il capitolo 2 aveva elencato ciò che occ
 | Il clima è variato di molto | Previsto | Previsto | Da spiegare |
 | La Terra è abitabile da oltre tre miliardi di anni | Con molta fortuna, o con un termostato geologico | Con una parte di fortuna | Previsto |
 
-La seconda riga non distingue nulla, benché sia quella citata più spesso. La prima elimina l’ipotesi secondo la quale la vita sarebbe un passeggero. L’ultima favorisce la terza ipotesi, e la favorisce di meno dopo che si è tenuto conto dell’osservatore. Tyrrell ne ricava un verdetto contrario a Gaia nella forma omeostatica, e favorevole a una coevoluzione senza esito garantito. Altri, fra i quali Lenton, ritengono che la regolazione sia reale in alcuni cicli e che il problema sia di spiegarne l’origine. Lo scrittore Ferris Jabr, che ha raccolto molti esempi dell’azione della vita sul pianeta, preferisce parlare della Terra come di un essere vivente, e intende la parola in un senso più largo di quello dei biologi.
+La seconda riga non distingue nulla, ed è quella citata più spesso. La prima elimina l’ipotesi secondo la quale la vita sarebbe un passeggero. L’ultima favorisce la terza ipotesi, e la favorisce di meno dopo che si è tenuto conto dell’osservatore. Tyrrell ne ricava un verdetto contrario a Gaia nella forma omeostatica, e favorevole a una coevoluzione senza esito garantito. Altri, fra i quali Lenton, ritengono che la regolazione sia reale in alcuni cicli e che il problema sia di spiegarne l’origine. Lo scrittore Ferris Jabr, che ha raccolto molti esempi dell’azione della vita sul pianeta, preferisce parlare della Terra come di un essere vivente, e intende la parola in un senso più largo di quello dei biologi.
 
 Queste pagine non decideranno la questione con una definizione. Il capitolo 3 aveva mostrato che la stabilità è un indizio di regolazione e che non ne costituisce una prova. Ora si può precisare che cosa manchi. Occorre un anello di cui si conoscano le parti, il segno e la velocità, e si deve poter dire che cosa accadrebbe se venisse interrotto. Una prova di questo genere non dipende da chi osserva, perché il funzionamento di un anello si può studiare anche in un pianeta destinato a fallire.
 
-Un’altra misura viene dai manuali. *Ecology* di Michael Cain, William Bowman e Sally Hacker e *Biology: How Life Works* di James Morris e colleghi, usciti nel 2011 e nel 2016, contano insieme più di millecinquecento pagine. Nessuna contiene i nomi di Lovelock e di Gaia. Entrambi insegnano però, come cosa acquisita, che l’aria è opera dei viventi, che le foreste modificano il clima e che i cicli degli elementi passano per i microbi. I primi due gradini di Kirchner sono entrati nei manuali senza il loro nome. Gli altri tre ne sono rimasti fuori, e i due libri non spiegano perché.
+Un’altra misura viene dai manuali. *Ecology* di Michael Cain, William Bowman e Sally Hacker e *Biology: How Life Works* di James Morris e colleghi, usciti nel 2011 e nel 2016, contano insieme più di millecinquecento pagine. In nessuna compaiono i nomi di Lovelock e di Gaia. Entrambi insegnano però, come cosa acquisita, che l’aria è opera dei viventi, che le foreste modificano il clima e che i cicli degli elementi passano per i microbi. I primi due gradini di Kirchner sono entrati nei manuali senza il loro nome. Gli altri tre ne sono rimasti fuori, e i due libri non spiegano perché.
 
 ## Dall’isola alla Terra {#terra}
 
-Da questo capitolo in poi il percorso si inverte. La Terra è l’argomento, e l’isola serve a capirla. Le tre serre sigillate hanno su di essa un vantaggio che nessun geologo possiede. Sono tre, partono da condizioni diverse e si possono riaprire.
+Le tre serre sigillate hanno sulla Terra un vantaggio che nessun geologo possiede. Sono tre, partono da condizioni diverse e si possono riaprire. Da questo capitolo in poi il percorso si inverte: la Terra è l’argomento, e l’isola serve a capirla.
 
 ```figura nome=isola_14
 Il quattordicesimo anello dell’isola, le serre sigillate, e ciò che vi corrisponde sulla Terra.
@@ -276,7 +276,7 @@ La Terra è una serra della quale possediamo un registro solo, scritto da chi vi
 
 Ilex tolse gli undici registri dal tavolo. Chiese al meccanico Alnus di dimenticare i risvegli passati e di dirgli, per una serra qualunque, quale anello avrebbe potuto trattenerne la temperatura. Attraverso i vetri si vedeva poco. Il vento spingeva la cenere al largo, e sopra l’isola il cielo era sereno. Il sole era più forte di quanto fosse stato a memoria d’uomo, e in Hedera, la prima serra, le foglie cominciavano a piegarsi.
 
-In Bellis, la seconda, la temperatura era quasi quella del giorno della chiusura. Alnus guardò a lungo. Il terreno era coperto di margherite, e ve n’erano di due varietà. Quelle scure, che prima della chiusura erano le più numerose, si erano ridotte a una macchia nell’angolo più fresco. Le bianche occupavano tutto il resto. Nessuno aveva seminato nulla, e i fiori non potevano avere saputo che la serra si sarebbe scaldata.
+In Bellis, la seconda, la temperatura era quasi quella del giorno della chiusura. Alnus guardò a lungo. Il terreno era coperto di margherite, e ve n’erano di due varietà. Quelle scure, prima della chiusura le più numerose, si erano ridotte a una macchia nell’angolo più fresco. Le bianche occupavano tutto il resto. Nessuno aveva seminato nulla, e i fiori non potevano avere saputo che la serra si sarebbe scaldata.
 
 ## Esercizi {#esercizi}
 

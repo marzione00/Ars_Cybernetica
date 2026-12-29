@@ -6,17 +6,17 @@ copertina: margherite
 
 ## Una parabola {#parabola}
 
-L’obiezione dei biologi era diretta e sembrava decisiva. Perché la vita regoli il pianeta gli organismi dovrebbero compiere azioni vantaggiose per tutti. La selezione premia chi agisce a proprio vantaggio. Un essere che spendesse energia per rinfrescare il mondo la spenderebbe anche per i vicini che non fanno nulla, e lascerebbe meno discendenti di loro. Una regolazione planetaria richiederebbe dunque un accordo fra milioni di specie, oppure un’intelligenza che le comandasse.
+Un essere che spendesse energia per rinfrescare il mondo la spenderebbe anche per i vicini che non fanno nulla, e lascerebbe meno discendenti di loro. L’obiezione dei biologi era diretta e sembrava decisiva. La selezione premia chi agisce a proprio vantaggio, e perché la vita regoli il pianeta gli organismi dovrebbero compiere azioni vantaggiose per tutti. Occorrerebbe un accordo fra milioni di specie, oppure un’intelligenza che le comandasse.
 
-James Lovelock capì che non avrebbe convinto nessuno con altri esempi tratti dalla Terra, dove ogni cosa dipende da troppe altre. Serviva un mondo così semplice da poter essere calcolato, nel quale gli organismi fossero egoisti e ottusi quanto si voleva. Lo costruì con Andrew Watson, un giovane fisico che era stato suo allievo. L’articolo uscì nel 1983 nella rivista *Tellus*. Il titolo parlava di omeostasi biologica dell’ambiente globale, e aggiungeva che si trattava di una parabola.
+James Lovelock capì che non avrebbe convinto nessuno con altri esempi tratti dalla Terra, dove ogni cosa dipende da troppe altre. Gli serviva un mondo così semplice da poter essere calcolato, nel quale gli organismi fossero egoisti e ottusi quanto si voleva. Lo costruì con Andrew Watson, un giovane fisico che era stato suo allievo. L’articolo uscì nel 1983 nella rivista *Tellus*. Il titolo parlava di omeostasi biologica dell’ambiente globale, e aggiungeva che si trattava di una parabola.
 
-La parabola si svolge su un pianeta grigio, privo di mare e di nuvole, che ruota intorno a una stella simile al Sole. Come il Sole, essa diventa più luminosa con il passare del tempo. Sul pianeta crescono soltanto margherite. Alcune sono bianche, altre scure.
+Vi si racconta di un pianeta grigio, privo di mare e di nuvole, che ruota intorno a una stella simile al Sole. Come il Sole, essa diventa più luminosa con il passare del tempo. Sul pianeta crescono soltanto margherite. Alcune sono bianche, altre scure.
 
 ## Fiori bianchi, fiori scuri {#fiori}
 
 A Themis Alnus aveva davanti la stessa scena, sotto una cupola di vetro. Ne annotò le regole, che erano quattro.
 
-Ogni margherita cresce bene intorno ai ventidue gradi e mezzo, e non cresce affatto sotto i cinque e sopra i quaranta. Ogni margherita muore dopo qualche tempo, e lascia libero il proprio posto. I petali bianchi rimandano tre quarti della luce che ricevono, il suolo nudo ne rimanda la metà, i petali scuri un quarto. Dove la luce viene rimandata fa più fresco, e perciò una macchia di fiori bianchi è sempre più fresca della media, una di fiori scuri sempre più calda.
+Ogni margherita cresce bene intorno ai ventidue gradi e mezzo, e non cresce affatto sotto i cinque e sopra i quaranta. Ogni margherita muore dopo qualche tempo, e lascia libero il proprio posto. I petali bianchi rimandano tre quarti della luce che ricevono, il suolo nudo ne rimanda la metà, i petali scuri un quarto. Dove la luce viene rimandata fa più fresco: una macchia di fiori bianchi è sempre più fresca della media, una di fiori scuri sempre più calda.
 
 ```figura nome=crescita
 La crescita di una margherita secondo la temperatura del luogo in cui si trova. Le due varietà hanno le stesse preferenze.
@@ -63,7 +63,7 @@ Le ultime due righe contengono la spiegazione, per chi le osservi mentre il curs
 
 ## L’equilibrio della temperatura {#equilibrio}
 
-Due varietà che si contendono lo stesso suolo convivono soltanto se crescono con la stessa rapidità. Altrimenti la più rapida toglie all’altra i posti che si liberano. Poiché le preferenze sono uguali, crescere con la stessa rapidità significa trovarsi alla stessa altezza sull’arco della figura precedente, una da una parte della cima e una dall’altra. E poiché la differenza di temperatura fra le due è fissata dal colore, le posizioni possibili sono una sola coppia.
+Due varietà che si contendono lo stesso suolo convivono soltanto se crescono con la stessa rapidità. Altrimenti la più rapida toglie all’altra i posti che si liberano. Le preferenze sono uguali, e crescere con la stessa rapidità significa trovarsi alla stessa altezza sull’arco della figura precedente, una da una parte della cima e una dall’altra. La differenza di temperatura fra le due è fissata dal colore. Le posizioni possibili sono una sola coppia.
 
 ```calcolo titolo="La temperatura di due varietà che convivono"
 Sia $T$ la temperatura della serra e $A$ la parte di luce rimandata. Le due varietà si trovano a
@@ -101,11 +101,11 @@ L’effetto di ciascuna varietà quando la temperatura si allontana dalla prefer
 
 Una serra di soli fiori scuri, sotto una stella debole, è instabile. Un raffreddamento li riduce, il suolo schiarisce e il raffreddamento prosegue. Una serra di soli fiori bianchi è instabile sotto una stella forte. Le due varietà insieme si trattengono come le redini di un cavallo, ognuna delle quali può soltanto tirare. Quando convivono le bianche hanno troppo freddo e le scure troppo caldo, che è per entrambe la parte dell’arco in cui il loro effetto corregge.
 
-Il paragone rivela una differenza. Il regolatore a sfere lascia uno scarto residuo. Quando il carico aumenta la velocità si assesta un poco al di sotto di quella voluta, e lo scarto ha lo stesso segno del disturbo. Le margherite correggono *più* del necessario. A una luce maggiore corrisponde una temperatura minore. Nessun progettista avrebbe scelto questo comportamento, e nessuno lo ha scelto. È ciò che accade quando la grandezza regolata non è la temperatura della serra. I fiori mantengono la propria.
+Il paragone rivela una differenza. Il regolatore a sfere lascia uno scarto residuo: quando il carico aumenta la velocità si assesta un poco al di sotto di quella voluta, e lo scarto ha lo stesso segno del disturbo. Le margherite correggono *più* del necessario. A una luce maggiore corrisponde una temperatura minore. Nessun progettista avrebbe scelto questo comportamento, e nessuno lo ha scelto. È ciò che accade quando la grandezza regolata non è la temperatura della serra. I fiori mantengono la propria.
 
 ## La stella che si spegne {#deserto}
 
-La seconda serra non avrebbe potuto resistere a qualsiasi luce. Oltre un certo punto anche un suolo interamente bianco assorbe troppo calore, le bianche escono dall’arco dalla parte calda, il loro ritirarsi aggrava il riscaldamento e la serra diventa un deserto in poco tempo.
+Nessuna serra può resistere a qualsiasi luce. Oltre un certo punto anche un suolo interamente bianco assorbe troppo calore, le bianche escono dall’arco dalla parte calda, il loro ritirarsi aggrava il riscaldamento e la serra diventa un deserto in poco tempo.
 
 ```banco nome=stella titolo="Una stella che cambia" vista=phase
 // La serra mentre la stella passa lentamente da una luce a un’altra.
@@ -152,7 +152,7 @@ Ne segue un avvertimento sull’uso della parola regolazione. La serra mantiene 
 
 ## Il ventilatore {#ventilatore}
 
-Un apprendista propose un miglioramento. Nella serra vi erano un ventilatore e una cordicella per azionarlo dall’esterno. L’angolo dei fiori scuri era afoso, le macchie bianche erano fredde, e sarebbe bastato mescolare l’aria perché tutte le piante godessero della stessa temperatura, cioè di quella media, che era quasi perfetta. Alnus gli prese la cordicella di mano.
+Un apprendista propose un miglioramento. Nella serra vi erano un ventilatore e una cordicella per azionarlo dall’esterno. L’angolo dei fiori scuri era afoso, le macchie bianche erano fredde. Sarebbe bastato mescolare l’aria, e tutte le piante avrebbero goduto della stessa temperatura, quella media, che era quasi perfetta. Alnus gli prese la cordicella di mano.
 
 ```figura nome=vicino
 La temperatura della serra in tre mondi, che differiscono soltanto per l’effetto di un fiore su sé stesso.
@@ -189,9 +189,9 @@ show "temperatura della serra" T;
 show "suolo coperto" w + b;
 ```
 
-È sufficiente un effetto modesto. Con cinque gradi invece di venti la serra è regolata ancora, e con maggiore esattezza, benché in un intervallo di luce più stretto. Con un effetto di segno contrario accade l’opposto. Se un fiore bianco scaldasse il proprio posto mentre rinfresca la serra, il troppo caldo favorirebbe gli scuri, che scaldano la serra ancora di più. La stessa concorrenza, con gli stessi fiori egoisti, spingerebbe il pianeta al margine del tollerabile e ve lo terrebbe.
+È sufficiente un effetto modesto. Con cinque gradi invece di venti la serra è regolata ancora, e con maggiore esattezza, in un intervallo di luce più stretto. Con un effetto di segno contrario accade l’opposto. Se un fiore bianco scaldasse il proprio posto mentre rinfresca la serra, il troppo caldo favorirebbe gli scuri, che scaldano la serra ancora di più. La stessa concorrenza, con gli stessi fiori egoisti, spingerebbe il pianeta al margine del tollerabile e ve lo terrebbe.
 
-La parabola risponde dunque all’obiezione dei biologi, e la risposta ha una condizione. Mostra che una regolazione planetaria può nascere fra organismi che si curano soltanto di sé. Lo mostra quando ciò che giova al singolo giova anche all’insieme, e nella stessa direzione. Tyrrell ha insistito su questo punto. Per il colore di una pianta la condizione è ragionevole, poiché un’ombra e un riflesso restano nel luogo in cui si formano. Per un gas non lo è. L’anidride carbonica che un albero sottrae all’aria viene mescolata in poche settimane con quella di un intero emisfero, e l’albero respira la stessa aria dei propri concorrenti. Nell’atmosfera il ventilatore è sempre acceso.
+La parabola risponde all’obiezione dei biologi, e la risposta ha una condizione. Una regolazione planetaria può nascere fra organismi che si curano soltanto di sé, quando ciò che giova al singolo giova anche all’insieme, e nella stessa direzione. Tyrrell ha insistito su questo punto. Per il colore di una pianta la condizione è ragionevole, poiché un’ombra e un riflesso restano nel luogo in cui si formano. Per un gas non lo è. L’anidride carbonica che un albero sottrae all’aria viene mescolata in poche settimane con quella di un intero emisfero, e l’albero respira la stessa aria dei propri concorrenti. Nell’atmosfera il ventilatore è sempre acceso.
 
 ## Adattarsi oppure regolare {#adattarsi}
 
@@ -236,9 +236,9 @@ show "temperatura della serra" T;
 show "suolo coperto" w + b;
 ```
 
-Il risultato merita attenzione perché oppone due significati della parola successo. Le margherite che si adattano rapidamente coprono il suolo quanto le altre e sopravvivono a stelle che ucciderebbero le altre. Il loro pianeta raggiunge temperature di sessanta gradi e più, superiori a quelle di un pianeta senza vita. La vita vi prospera e non regola nulla. Chi giudicasse la salute di quel mondo dall’abbondanza dei fiori lo troverebbe eccellente.
+Due significati della parola successo si trovano così opposti. Le margherite che si adattano rapidamente coprono il suolo quanto le altre, e sopravvivono a stelle che ucciderebbero le altre. Il loro pianeta raggiunge temperature di sessanta gradi e più, superiori a quelle di un pianeta senza vita. La vita vi prospera e non regola nulla. Chi giudicasse la salute di quel mondo dall’abbondanza dei fiori lo troverebbe eccellente.
 
-Lenton e Lovelock risposero nel 2000 che nessun organismo può adattarsi senza limiti. L’acqua gela e bolle, le proteine si disfano, e ogni spostamento della preferenza ha un costo. Introducendo questi vincoli la regolazione ritorna. La disputa si è così trasformata in una domanda precisa e più utile, che riguarda le velocità. Dove l’adattamento è rapido rispetto alla concorrenza gli organismi seguono l’ambiente, dove è lento lo trattengono. I batteri delle sorgenti calde suggeriscono che su milioni di anni l’adattamento abbia pochi limiti fra lo zero e gli ottanta gradi.
+Lenton e Lovelock risposero nel 2000 che nessun organismo può adattarsi senza limiti. L’acqua gela e bolle, le proteine si disfano, e ogni spostamento della preferenza ha un costo. Introducendo questi vincoli la regolazione ritorna. La disputa si è trasformata in una domanda più precisa e più utile, che riguarda le velocità. Dove l’adattamento è rapido rispetto alla concorrenza gli organismi seguono l’ambiente, dove è lento lo trattengono. I batteri delle sorgenti calde suggeriscono che su milioni di anni l’adattamento abbia pochi limiti fra lo zero e gli ottanta gradi.
 
 ```avanzato titolo="Fiori grigi, privi di effetto"
 Una terza obiezione riguarda gli opportunisti. Produrre un pigmento costa qualcosa, e un fiore dello stesso colore del suolo potrebbe risparmiarlo e godere della temperatura prodotta dagli altri. Si aggiunga una varietà grigia, che rimanda metà della luce, e si faccia pagare alle altre due una frazione $c$ della loro crescita.
@@ -258,7 +258,7 @@ Se $c$ è positivo le bianche possono convivere con i grigi soltanto dove questi
 | Quale scarto rimane | Dello stesso segno del disturbo | Nessuno, a ricerca conclusa | Di segno opposto al disturbo |
 | Causa di distruzione | Un ritardo | Troppi collegamenti | Il mescolamento dell’aria, l’adattamento, una stella troppo forte |
 
-La prima riga è quella che conta per l’ipotesi di Gaia. Un regolatore ha bisogno di un riferimento, e chi afferma che la Terra si regola deve dire dove esso sia scritto. Nella parabola è scritto nei fiori, ripetuto milioni di volte, e la serra non ne contiene una copia. Una regolazione senza regolatore è dunque possibile, e non viola alcuna legge della biologia.
+La prima riga è quella che conta per l’ipotesi di Gaia. Un regolatore ha bisogno di un riferimento, e chi afferma che la Terra si regola deve dire dove esso sia scritto. Nella parabola è scritto nei fiori, ripetuto milioni di volte, e la serra non ne contiene una copia. Una regolazione senza regolatore è possibile, e non viola alcuna legge della biologia.
 
 Quanto alla Terra, la parabola non prova che ciò accada. Il suo autore non lo pretendeva. Sulla Terra il colore della vegetazione ha un effetto misurabile sul clima, e non sempre del segno che si vorrebbe. I boschi scuri del nord coprono la neve chiara e scaldano la propria regione. La temperatura dell’intero pianeta dipende in misura maggiore dai gas dell’aria, per i quali la condizione del modello non è soddisfatta. Chi cerca un termostato dovrà studiare l’anidride carbonica, e domandarsi se possa esistere un anello che nessuno guadagni a chiudere.
 
@@ -270,7 +270,7 @@ Le margherite di Bellis hanno alcuni parenti sulla Terra, e nessuno è docile co
 Il quindicesimo anello dell’isola, Bellis, e ciò che vi corrisponde sulla Terra.
 ```
 
-In ciascuno di questi casi il colore o il respiro delle piante modifica il luogo in cui esse stesse vivono, e la prima condizione della parabola è rispettata. La seconda, che il vantaggio dell’individuo vada nella direzione utile all’insieme, va controllata caso per caso, e spesso manca. La regolazione delle margherite è dunque possibile sulla Terra per regioni, e non è stata dimostrata per il pianeta intero.
+In ciascuno di questi casi il colore o il respiro delle piante modifica il luogo in cui esse stesse vivono, e la prima condizione della parabola è rispettata. La seconda, che il vantaggio dell’individuo vada nella direzione utile all’insieme, va controllata caso per caso, e spesso manca. Sulla Terra la regolazione delle margherite è possibile per regioni, e non è stata dimostrata per il pianeta intero.
 
 Il segno stesso può dipendere dal luogo. Chi abbatte una foresta schiarisce il suolo, che rimanda più luce, e toglie all’aria l’acqua che le foglie vi versavano. Il primo effetto raffredda e il secondo riscalda. Ai tropici prevale il secondo, e il clima più asciutto può impedire alla foresta di ricrescere. Nel nord, dove la neve sarebbe coperta dagli alberi, prevale il primo. La stessa azione, compiuta a due latitudini, spinge la temperatura in due direzioni.
 
@@ -278,7 +278,7 @@ Il segno stesso può dipendere dal luogo. Chi abbatte una foresta schiarisce il 
 
 In Hedera, dove cresceva una sola varietà di piante di un verde scuro, le foglie erano cadute al nono giorno. In Bellis le bianche tenevano ancora. Alnus credette di avere capito, e scese a verificare Bryum, la terza, aspettandosi di trovarla nelle condizioni della prima. Non vi erano fiori di alcun genere. Vi erano vasche d’acqua, un mucchio di pietre scure scese dal Tifone, muschi e alghe, e in un angolo la stufa, che bruciava lentamente e che nessuno poteva più raggiungere.
 
-Il termometro appeso dietro il vetro segnava qualche grado più del solito. Il giorno dopo ne segnava qualcuno di meno, e così il seguente. La temperatura scendeva verso quella ordinaria con una lentezza estrema, come se qualcuno la stesse correggendo e avesse tutto il tempo che voleva. Alnus guardò le pietre. Dove l’acqua le bagnava erano coperte di una crosta bianca che al momento della chiusura non c’era.
+Il termometro appeso dietro il vetro segnava qualche grado più del solito. Il giorno dopo ne segnava qualcuno di meno, e così il seguente. La temperatura scendeva verso quella ordinaria con una lentezza estrema, come se qualcuno la stesse correggendo e avesse tutto il tempo che voleva. Alnus guardò le pietre. Dove l’acqua le bagnava erano coperte di una crosta bianca. Al momento della chiusura non c’era.
 
 ## Esercizi {#esercizi}
 

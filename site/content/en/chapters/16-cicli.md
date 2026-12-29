@@ -6,27 +6,27 @@ copertina: pietre
 
 ## An engineer’s account {#ebelmen}
 
-In 1845 a French mining engineer, Jacques-Joseph Ebelmen, wished to know what happened to a rock left in the rain. He took some basalts, which are ancient lavas, and compared the composition of the sound core with that of the altered crust. In the crust a part of the calcium, of the magnesium and of the silica was missing. The rain had carried it away. Pure water does not dissolve a lava, and Ebelmen understood that what acted was the carbon dioxide contained in the water. He also understood what followed from this. The calcium that has reached the sea becomes limestone, and the limestone retains the carbon dioxide that extracted it. Every rock that dissolves therefore removes a little of that gas from the air.
+In 1845 a French mining engineer, Jacques-Joseph Ebelmen, wished to know what happened to a rock left in the rain. He took some basalts, which are ancient lavas, and compared the composition of the sound core with that of the altered crust. In the crust a part of the calcium, of the magnesium and of the silica was missing. The rain had carried it away. Pure water does not dissolve a lava, and Ebelmen understood that what acted was the carbon dioxide contained in the water. He also understood what followed from this: the calcium that has reached the sea becomes limestone, the limestone retains the carbon dioxide that extracted it, and every rock that dissolves removes a little of that gas from the air.
 
-The air contains so little of it that the rocks should have exhausted it long ago. Ebelmen looked for what restored it, and pointed to the volcanoes. If the two quantities were not equal, he added, the composition of the air must have changed in the course of the ages. The article appeared in the annals of the mines and was forgotten for more than a century. Among those who did not know it were almost all the people who later rediscovered, one piece at a time, the same conclusions.
+The air contains so little of it that the rocks should have exhausted it long ago. Ebelmen looked for what restored it, and pointed to the volcanoes. If the two quantities were not equal, he added, the composition of the air must have changed in the course of the ages. The article appeared in the annals of the mines and was forgotten for more than a century. It was unknown to almost all the people who later rediscovered, one piece at a time, the same conclusions.
 
 There remained a question that he did not ask. Why should the two quantities ever be equal?
 
 ## The carbon cycle {#giro}
 
-The third greenhouse of Themis contained what was needed to study it. The stove poured carbon dioxide into the enclosed air. The dark stones that had come down from Typhon were basalt, like that of Ebelmen, finely crushed, and the water that dripped from the panes kept them wet. The white crust was limestone.
+The stove poured carbon dioxide into the enclosed air. The dark stones that had come down from Typhon were basalt, like that of Ebelmen, finely crushed, and the water that dripped from the panes kept them wet. The white crust was limestone. The third greenhouse of Themis contained what was needed to study the question.
 
 ```figura nome=giro
 The journey of the carbon on the Earth. A complete cycle lasts hundreds of millions of years.
 ```
 
-On the Earth the cycle comprises the volcanoes, the air, the rocks, the rivers and the bottom of the sea. It is linked with another circulation, much more rapid, in which the plants take carbon dioxide from the air and restore it when they die and decompose. That circulation is enormous and almost balanced. Every year there pass between the air and living beings quantities of carbon about a thousand times greater than those of the volcanoes. For a history of millions of years, however, only what enters and leaves the circuit counts, and what enters passes through the volcanoes, what leaves through the rocks.
+On the Earth the cycle comprises the volcanoes, the air, the rocks, the rivers and the bottom of the sea. It is linked with another circulation, much more rapid, in which the plants take carbon dioxide from the air and restore it when they die and decompose. It is enormous, and almost balanced. Every year there pass between the air and living beings quantities of carbon about a thousand times greater than those of the volcanoes. For a history of millions of years, however, only what enters and leaves the circuit counts, and what enters passes through the volcanoes, what leaves through the rocks.
 
 The quantity of carbon contained in the air and in the sea is equal to about four hundred thousand years of emissions of the volcanoes. Chapter 14 had drawn from this a reason for disquiet. A reservoir that is renewed in so short a time can be exhausted in as much.
 
 ## A valve that nobody sets {#valvola}
 
-In 1981 James Walker, Paul Hays and James Kasting answered the question that Ebelmen had not asked. Rocks dissolve faster when it is warmer, as happens in almost all chemical reactions. An air richer in carbon dioxide retains more heat. When the gas accumulates the Earth grows warmer, the rocks consume more of it and the accumulation stops. When it is scarce the Earth grows cooler, the consumption slows down and the volcanoes replenish it. The three authors proposed that the temperature is where it is because at that temperature the rocks consume exactly what the volcanoes pour in.
+When it is warmer rocks dissolve faster, as happens in almost all chemical reactions. An air richer in carbon dioxide retains more heat. From these two facts, in 1981, James Walker, Paul Hays and James Kasting drew the answer to the question that Ebelmen had not asked. If the gas accumulates the Earth grows warmer, the rocks consume more of it and the accumulation stops; if it is scarce the Earth grows cooler, the consumption slows down and the volcanoes replenish it. The three authors proposed that the temperature is where it is because at that temperature the rocks consume exactly what the volcanoes pour in.
 
 ```figura nome=incontro
 The consumption of the rocks and the emissions of the volcanoes. The meeting point is a stable equilibrium.
@@ -85,7 +85,7 @@ which is nil for $n = 0$ and is 0.487 for $n = 0.3$.
 
 ## A fainter Sun {#sole}
 
-A star like the Sun becomes brighter as it ages. Four billion years ago the Earth received a quarter less light. With the air of today much of the sea would have been frozen. The sediments of that age were laid down by liquid water, and the puzzle is known as the paradox of the faint young Sun.
+Four billion years ago the Earth received a quarter less light, because a star like the Sun becomes brighter as it ages. With the air of today much of the sea would have been frozen. The sediments of that age were laid down by liquid water, and the puzzle is known as the paradox of the faint young Sun.
 
 ```figura nome=sole
 The temperature calculated for the last four billion years. The calculation takes account only of the light, of the carbon dioxide and of the rocks.
@@ -95,7 +95,7 @@ The thermostat of the rocks offers a solution. On a cold Earth the consumption s
 
 ## The patience of the rocks {#pazienza}
 
-The steward Ilex asked Alnus how much time was needed. In the greenhouse the stones had been reduced to minute fragments and the correction took days. On the Earth the mountains offer the rain a much smaller surface in proportion to the air.
+The steward Ilex asked Alnus how much time was needed. In the greenhouse the stones had been reduced to minute fragments and the correction took days. The mountains of the Earth offer the rain a much smaller surface in proportion to the air.
 
 ```figura nome=lentezza
 The temperature after a sudden doubling of the carbon dioxide, when nothing disturbs it any longer.
@@ -107,11 +107,11 @@ A thermostat of this slowness can do nothing against what happens in a century. 
 The loops of the climate according to the time in which they act. Every mark on the axis is worth a hundred times the one before.
 ```
 
-The figure shows an unhappy circumstance. The quickest loops are for the most part those that aggravate the variations. Between them and the thermostat there is a long interval in which a disturbance can grow before anything stops it. Chapter 1 had established that a delay can transform a correction into an oscillation. Here the delay has another effect, and leaves the door open to changes that are completed before the correction begins.
+The quickest loops, and it is an unhappy circumstance, are for the most part those that aggravate the variations. Between them and the thermostat there is a long interval in which a disturbance can grow before anything stops it. Chapter 1 had established that a delay can transform a correction into an oscillation. Here the delay has another effect, and leaves the door open to changes that are completed before the correction begins.
 
 ## The benefit of the mosses {#muschi}
 
-On the stones of the greenhouse there grew mosses. The doctor Silene lifted one with a pair of tongs, on the other side of the pane, and showed that the rock beneath it was more worn. Roots, fungi and lichens dissolve the stone with their own acids and keep it moist. They do so to obtain potassium, phosphorus and iron from it. The climate has no part in the matter, and the moss that wears away the rock to feed itself cools the air of all in the same measure, which is negligible.
+The doctor Silene lifted a moss with a pair of tongs, on the other side of the pane, and showed that the rock beneath it was more worn. Roots, fungi and lichens dissolve the stone with their own acids and keep it moist, to obtain potassium, phosphorus and iron from it. The climate has no part in the matter, and the moss that wears away the rock to feed itself cools the air of all in the same measure, which is negligible.
 
 In 1989 David Schwartzman and Tyler Volk calculated how much the whole of them counted. If today the rocks were worn away ten times faster than on an Earth without life, the latter would be fifteen degrees warmer. With a factor of a hundred the difference would rise to thirty, with a thousand to forty-five. The exact factor is debated, and the estimates range from a few units to several hundred. The formula of the thermostat leads to similar values. With a factor of ten one obtains sixteen degrees, with a hundred thirty-two.
 
@@ -144,13 +144,13 @@ show "carbon dioxide" P;
 show "difference from a life ten times weaker" 7.03 * log(10 * B);
 ```
 
-In the formula the action of the living appears beside that of the volcanoes, inside the logarithm. It shifts the temperature and leaves the coefficient of the effect of the Sun untouched. The straight lines of the figure are parallel. Life has therefore changed the *value* that the thermostat maintains, and has not changed the *precision* with which it maintains it. Whoever compared a living Earth with an extinguished one would find the first much cooler, and would find it equally sensitive to disturbances. Of the two meanings that the word regulation tends to confuse, only one is present.
+In the formula the action of the living appears beside that of the volcanoes, inside the logarithm. It shifts the temperature and leaves the coefficient of the effect of the Sun untouched. The straight lines of the figure are parallel. Life has changed the *value* that the thermostat maintains, and has not changed the *precision* with which it maintains it. Whoever compared a living Earth with an extinguished one would find the first much cooler, and would find it equally sensitive to disturbances. Of the two meanings that the word regulation tends to confuse, only one is present.
 
-The cooling was useful to some and harmful to others. When, about three hundred and eighty million years ago, the first forests appeared, their roots attacked the ground in depth. The carbon dioxide decreased, and in all probability this contributed to a long glacial age. The trees had gained potassium.
+About three hundred and eighty million years ago the first forests appeared, and their roots attacked the ground in depth. The carbon dioxide decreased, and in all probability this contributed to a long glacial age. The cooling was useful to some and harmful to others. The trees had gained potassium.
 
 ## The harm of excessive heat {#gobba}
 
-The indifference of the mosses concerns their purpose. Their vigour, on the contrary, depends on the temperature, and this introduces life into the loop in a different way.
+The mosses are indifferent to the climate as to their purpose. Their vigour, on the contrary, depends on the temperature, and this introduces life into the loop in a different way.
 
 ```figura nome=gobba
 The consumption of the rocks when the plants add their own action to it, which is greatest at about twenty-two degrees and ceases at forty.
@@ -185,7 +185,7 @@ It is the third time that two stable states and a threshold between them are met
 
 ## The clouds of the plankton {#nuvole}
 
-The thermostat of the rocks has on its side a sure physics and an exasperating slowness. In 1987 Lovelock proposed with Robert Charlson, Meinrat Andreae and Stephen Warren a loop that would have been quick, and in which life would have had the principal part. The initials of the four surnames compose an English word, and the hypothesis is known by that name, CLAW.
+The thermostat of the rocks has on its side a sure physics and an exasperating slowness. In 1987 Lovelock proposed with Robert Charlson, Meinrat Andreae and Stephen Warren a loop that would have been quick, and in which life would have had the principal part. The initials of the four surnames compose an English word. The hypothesis is known by that name, CLAW.
 
 ```figura nome=nuvole
 The loop proposed in 1987. The signs say whether an increase in the first quantity raises or lowers the second.
@@ -193,13 +193,13 @@ The loop proposed in 1987. The signs say whether an increase in the first quanti
 
 Some algae of the plankton produce a substance containing sulphur that protects them from frost and from salt. When they die it gives rise to a gas, dimethyl sulphide, to which a part of the smell of the sea is due. In the air it forms minute grains, and around the grains the vapour condenses. With more grains the drops are more numerous and smaller, and the cloud is whiter. If the plankton prospered in the heat, a warmer sea would be covered with brighter clouds and would be cooled by them.
 
-The hypothesis had a rare merit. It was a loop of which all the links could be measured, one by one. More than twenty years of measurements have confirmed that the gas exists, that it is produced by the plankton and that it forms grains. They have also shown that in most seas the grains come above all from the salt spray and from other sources, and that the response of the plankton to heat often has the sign opposite to the one supposed. In 2011 Patricia Quinn and Timothy Bates concluded, in the same journal that had published it, that it was time to retire it.
+The hypothesis had a rare merit: all the links of the loop could be measured, one by one. More than twenty years of measurements have confirmed that the gas exists, that it is produced by the plankton and that it forms grains. They have also shown that in most seas the grains come above all from the salt spray and from other sources, and that the response of the plankton to heat often has the sign opposite to the one supposed. In 2011 Patricia Quinn and Timothy Bates concluded, in the same journal that had published it, that it was time to retire it.
 
-The reader can derive a rule from this. The sign of a loop is the product of the signs of its links, and its strength the product of their strengths. A single weak link makes the whole loop weak, and a single wrong sign reverses it. A story that goes through five plausible passages can lead to a result that is not plausible.
+A rule can be derived from this. The sign of a loop is the product of the signs of its links, and its strength the product of their strengths. A single weak link makes the whole loop weak, and a single wrong sign reverses it. A story that goes through five plausible passages can lead to a result that is not plausible.
 
 ## Nitrogen, or private benefit {#azoto}
 
-There remains a cycle in which life certainly regulates, and nobody disputes it. Plankton needs nitrogen and phosphorus, roughly sixteen atoms of the first for each of the second. In 1934 Alfred Redfield observed that the deep waters of all the oceans contain them in almost that proportion. The phosphorus comes from the rocks. The usable nitrogen is continually destroyed by microbes that make a gas of it, and to maintain the proportion somebody must replenish it in the right measure.
+Plankton needs nitrogen and phosphorus, roughly sixteen atoms of the first for each of the second. In 1934 Alfred Redfield observed that the deep waters of all the oceans contain them in almost that proportion. It is a cycle in which life certainly regulates, and nobody disputes it. The phosphorus comes from the rocks. The usable nitrogen is continually destroyed by microbes that make a gas of it, and to maintain the proportion somebody must replenish it in the right measure.
 
 ```figura nome=azoto
 The nitrogen of the sea when its destruction increases, with the microbes able to take it from the air and without them.
@@ -234,7 +234,7 @@ show "atoms of nitrogen for each atom of phosphorus" R;
 show "microbes that take nitrogen from the air" x;
 ```
 
-To take nitrogen from the air costs much energy, and those who do so grow more slowly than the others. When dissolved nitrogen abounds these microbes lose the race. When it is scarce the ordinary plankton slows down, they prevail, and in dying they leave in the water what they have gathered. Multiply the destruction by ten. The proportion changes by a few tenths, and the microbes become ten times more numerous.
+To take nitrogen from the air costs much energy, and those who do so grow more slowly than the others. If dissolved nitrogen abounds these microbes lose the race; if it is scarce the ordinary plankton slows down, they prevail, and in dying they leave in the water what they have gathered. Multiply the destruction by ten. The proportion changes by a few tenths, and the microbes become ten times more numerous.
 
 It is the mechanism of the daisies. Two species live together only when they grow equally fast, and this fixes the proportion, at a little less than sixteen. The part that is missing is the cost. Chapter 15 had shown that a loop of this type requires a condition, that the common benefit be a by-product of the private benefit. Here the condition is satisfied. Whoever takes nitrogen from the air keeps it for himself as long as he lives, and competition rewards him precisely when the others are short of it.
 
@@ -250,7 +250,7 @@ The salt of the sea with three hypotheses about the way out. The dashed line is 
 
 Lovelock made of it a question for Gaia. In water that contains more than six per cent of salt cells fall apart, and only a few microbes have found a remedy. The sea contains 3.4 per cent, and life has stayed in it for billions of years. He suggested that life itself saw to it, by building with the coral reefs the lagoons in which the salt is deposited. He presented this as a conjecture, and so far it has not been confirmed.
 
-The main way out is known. When an arm of the sea remains isolated in a dry climate the water evaporates, and the salt stays on the bottom in layers that may exceed a kilometre. It happened to the Mediterranean between 5.97 and 5.33 million years ago, and all the oceans lost between seven and ten per cent of theirs. The gulfs are closed by the continents, which move for reasons of their own.
+The main way out is known. An arm of the sea remains isolated in a dry climate, the water evaporates, and the salt stays on the bottom in layers that may exceed a kilometre. It happened to the Mediterranean between 5.97 and 5.33 million years ago, and all the oceans lost between seven and ten per cent of theirs. The gulfs are closed by the continents, which move for reasons of their own.
 
 ```banco nome=sale titolo="A way out that seldom opens" vista=time
 // The salt of the sea, one is that of today, with gulfs that dry up at regular intervals.
@@ -283,7 +283,7 @@ $$\sigma = \sqrt{\frac{g}{2T - g}}$$
 With $T = 80$ and a gulf every twenty million years it comes to 0.38. The limit of six per cent lies 0.76 above the level of today, twice as much.
 ```
 
-Salt could have been the ideal case for Gaia, a vital quantity held within narrow margins. The examination shows a lake with a gap that seldom opens. If the gulfs are frequent the level swings little, and nobody is needed to watch over it. The reconstructions indicate in fact that it has changed. At the beginning of the age of animals the sea was saltier than today, perhaps close to five per cent. The limit was not reached, and the distance that remained was not chosen by anybody.
+Salt could have been the ideal case for Gaia, a vital quantity held within narrow margins. The examination shows a lake with a gap that seldom opens. If the gulfs are frequent the level swings little, and nobody is needed to watch over it. The reconstructions indicate that it has changed: at the beginning of the age of animals the sea was saltier than today, perhaps close to five per cent. The limit was not reached, and the distance that remained was not chosen by anybody.
 
 ## Three loops {#paragone}
 
@@ -295,9 +295,9 @@ Salt could have been the ideal case for Gaia, a vital quantity held within narro
 | Time required | Hundreds of thousands of years | Days or weeks | Thousands of years |
 | Outcome of the measurements | The mechanism exists, its strength is debated | Two links have not held | Accepted, with imperfect exactness |
 
-The third row answers the question with which the preceding chapter closed. A loop that nobody gains by closing can exist. The thermostat of the rocks proves it, and needs no advantage because it needs no living being. Where instead the loop passes through the behaviour of organisms, the one that stands the test is the one in which each acts for himself.
+The third row answers the question with which the preceding chapter closed. A loop that nobody gains by closing can exist. The thermostat of the rocks proves it, and needs no advantage because it needs no living being. If the loop passes through the behaviour of organisms, the one that stands the test is the one in which each acts for himself.
 
-The Earth thus appears regulated in part and in different ways. Some proportions of the sea are governed by life. The temperature is restrained, over extremely long times, by a chemical reaction that life has made faster without making it more precise. Over the times in which the history of living beings unfolds, which are much shorter, no recognised thermostat protects the climate. Whoever used a single word for the three cases would say something true of one, something doubtful of another and something false of the third.
+The Earth is regulated in part, and in different ways. Some proportions of the sea are governed by life. The temperature is restrained, over extremely long times, by a chemical reaction that life has made faster without making it more precise. Over the times in which the history of living beings unfolds, which are much shorter, no recognised thermostat protects the climate. Whoever used a single word for the three cases would say something true of one, something doubtful of another and something false of the third.
 
 ## From the island to the Earth {#terra}
 
@@ -307,13 +307,13 @@ Bryum is an Earth in miniature, and differs from the original above all in its c
 The sixteenth loop of the island, Bryum, and what answers to it on the Earth.
 ```
 
-The miniature clarifies a point on which those who defend Gaia and those who criticise it can agree. The loop of the rocks would work in a greenhouse without mosses, and with the mosses it works at a lower temperature. Life has entered it like a workman who speeds up a machine already in motion. In the loop of nitrogen, on the other hand, it occupies every place, and if it were removed nothing would be left to regulate.
+On one point those who defend Gaia and those who criticise it can agree, and the miniature makes it visible. The loop of the rocks would work in a greenhouse without mosses, and with the mosses it works at a lower temperature. Life has entered it like a workman who speeds up a machine already in motion. In the loop of nitrogen, on the other hand, it occupies every place, and if it were removed nothing would be left to regulate.
 
 ## The ice on the panes {#ghiaccio}
 
 On the twenty-eighth day the wind went round. The ash of Typhon, which until then had been pushed out to sea, covered the sky, and the sun became a pale disc. In the third greenhouse the temperature began to fall. Alnus calculated that the stones would slow down and that the stove, in a week, would bring the warmth back to its value. The forecast was correct.
 
-On the thirtieth day frost appeared on the panes of the greenhouse. It was a white strip, along the lower edge, and the little light that reached it was sent back towards the sea. The next day the strip was wider. The greenhouse was cooling because it was white, and was becoming whiter because it was cooling. Alnus did his calculation again and realised that he had forgotten something. The stove needed a week, and the ice needed half of one.
+On the thirtieth day frost appeared on the panes. It was a white strip, along the lower edge, and the little light that reached it was sent back towards the sea. The next day the strip was wider. The greenhouse was cooling because it was white, and was becoming whiter because it was cooling. Alnus did his calculation again and realised that he had forgotten something. The stove needed a week, and the ice needed half of one.
 
 ## Exercises {#esercizi}
 

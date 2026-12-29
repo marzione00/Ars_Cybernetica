@@ -6,11 +6,11 @@ copertina: dione
 
 ## Le capre di Juan Fernández {#levrieri}
 
-Nel 1786 apparve a Londra, senza il nome dell’autore, una *Dissertazione sulle leggi per i poveri*. L’aveva scritta Joseph Townsend, parroco di Pewsey nel Wiltshire, che era anche medico e geologo. Vi si leggeva la storia di un’isola del Pacifico. Il navigatore Juan Fernández vi aveva lasciato un caprone e una capra, e i loro discendenti l’avevano riempita. Da allora il numero delle capre oscillava fra l’abbondanza e la carestia, e restava vicino a quello che il pascolo poteva nutrire. Quando gli Spagnoli si accorsero che i corsari inglesi vi si rifornivano di carne, sbarcarono una coppia di levrieri con il compito di sterminarle.
+Il navigatore Juan Fernández aveva lasciato un caprone e una capra su un’isola del Pacifico, e i loro discendenti l’avevano riempita. Da allora il numero delle capre oscillava fra l’abbondanza e la carestia, e restava vicino a quello che il pascolo poteva nutrire. Quando gli Spagnoli si accorsero che i corsari inglesi vi si rifornivano di carne, sbarcarono una coppia di levrieri con il compito di sterminarle. La storia si leggeva in una *Dissertazione sulle leggi per i poveri*, apparsa a Londra nel 1786 senza il nome dell’autore. L’aveva scritta Joseph Townsend, parroco di Pewsey nel Wiltshire, che era anche medico e geologo.
 
 I cani si moltiplicarono in proporzione al cibo, e le capre diminuirono. Molte si ritirarono sulle rocce più scoscese, dove i cani non potevano seguirle, e ne scendevano soltanto per un pasto affrettato. Furono catturate le meno prudenti, e fra i cani si nutrirono soltanto i più forti e i più attenti. Si stabilì così, secondo Townsend, un nuovo genere di equilibrio fra le due specie.
 
-Il racconto serviva a una tesi politica. Townsend chiedeva l’abolizione dei sussidi, e sosteneva che la fame avrebbe reso laboriosi i poveri come aveva reso vigili le capre. Per le capre citava i viaggi di William Dampier e per i cani quelli di Antonio de Ulloa, e non risulta che avesse visto l’isola. Tolta la tesi, che non segue dalle premesse, rimangono tre osservazioni che l’ecologia avrebbe impiegato un secolo e mezzo a mettere in equazioni. Il predatore limita la preda, la preda limita il predatore, e un rifugio impedisce che la prima scompaia trascinando con sé il secondo.
+Il racconto serviva a una tesi politica. Townsend chiedeva l’abolizione dei sussidi, e sosteneva che la fame avrebbe reso laboriosi i poveri come aveva reso vigili le capre. Per le capre citava i viaggi di William Dampier e per i cani quelli di Antonio de Ulloa, e non risulta che avesse visto l’isola. Tolta la tesi, che non segue dalle premesse, rimangono tre osservazioni che l’ecologia avrebbe impiegato un secolo e mezzo a mettere in equazioni: il predatore limita la preda, la preda limita il predatore, e un rifugio impedisce che la prima scompaia trascinando con sé il secondo.
 
 ## Il registro di Dione {#registro}
 
@@ -20,7 +20,7 @@ Cyperus collocò i due registri uno accanto all’altro. Galatea e Dione erano u
 Le capre di Galatea e quelle di Dione, contate ogni quattro anni. Le linee sono quelle delle equazioni descritte più avanti.
 ```
 
-Il cuoco Laurus propose di portare via i cani, e di riavere su Dione le quattrocento capre che vi spettavano. Il meccanico Alnus, che aveva visitato entrambe le isole, si oppose. Su Galatea le capre avevano brucato l’erba fino alla radice, e l’acqua delle piogge scendeva torbida. Su Dione l’erba arrivava al ginocchio, vi crescevano degli arbusti, e il ruscello era limpido. Quel pomeriggio la pilota Posidonia vi accompagnò Ilex e Cyperus. Contarono trentotto capre, quasi tutte sulle rocce, e due cani molto magri, discendenti dei primi.
+Il cuoco Laurus propose di portare via i cani, e di riavere su Dione le quattrocento capre che vi spettavano. Il meccanico Alnus, che aveva visitato entrambe le isole, si oppose. Su Galatea le capre avevano brucato l’erba fino alla radice, e l’acqua delle piogge scendeva torbida; su Dione l’erba arrivava al ginocchio, vi crescevano degli arbusti, e il ruscello era limpido. Quel pomeriggio la pilota Posidonia vi accompagnò Ilex e Cyperus. Contarono trentotto capre, quasi tutte sulle rocce, e due cani molto magri, discendenti dei primi.
 
 Ilex chiese a Cyperus di scrivere la più semplice coppia di regole capace di produrre una storia simile. Le capre, da sole, aumentano del 40% all’anno. Ogni cane uccide in un anno una parte fissa di quelle presenti, il 5%. Dieci capre uccise sostengono un cane in più. I cani, senza capre, diminuiscono rapidamente.
 
@@ -45,7 +45,7 @@ show "capre, in media" mean(C, 60);
 show "cani, in media" mean(D, 60);
 ```
 
-La storia ha la forma cercata. Con molte capre i cani aumentano, e continuano ad aumentare per qualche tempo dopo che le capre hanno cominciato a diminuire. Trovano poi un’isola quasi vuota, e muoiono di fame. Le poche capre rimaste si moltiplicano indisturbate, e il ciclo ricomincia dopo circa sedici anni. Nessuna delle due specie segue un calendario. Il ritmo nasce dal ritardo con cui ciascuna risponde all’altra, come nel branco del capitolo 11 nasceva dal ritardo dell’erba.
+La storia ha la forma cercata. Con molte capre i cani aumentano, e continuano ad aumentare per qualche tempo dopo che le capre hanno cominciato a diminuire; trovano poi un’isola quasi vuota, e muoiono di fame. Le poche capre rimaste si moltiplicano indisturbate, e il ciclo ricomincia dopo circa sedici anni. Nessuna delle due specie segue un calendario. Il ritmo nasce dal ritardo con cui ciascuna risponde all’altra, come nel branco del capitolo 11 nasceva dal ritardo dell’erba.
 
 ## La pesca dell’Adriatico {#adriatico}
 
@@ -61,7 +61,7 @@ Durante la guerra la pesca si era quasi fermata, e ci si poteva attendere che tu
 Capre e cani secondo le regole del banco precedente. Ogni punto è una coppia di numeri, e il tempo si percorre lungo le curve in senso antiorario.
 ```
 
-Le oscillazioni dipendono dall’inizio, e le medie no. In un ciclo completo i cani ritornano al numero di partenza, e questo è possibile soltanto se in media le capre sono state quante ne occorrono per mantenerli. Quel numero è fissato dai bisogni dei cani. Per la stessa ragione la media dei cani è fissata dalla crescita delle capre. La conclusione contrasta con l’intuito. Se le capre diventassero più prolifiche aumenterebbe la media dei cani, e quella delle capre resterebbe la stessa.
+Le oscillazioni dipendono dall’inizio, e le medie no. In un ciclo completo i cani ritornano al numero di partenza, e questo è possibile soltanto se in media le capre sono state quante ne occorrono per mantenerli. Quel numero è fissato dai bisogni dei cani. Per la stessa ragione la media dei cani è fissata dalla crescita delle capre. La conclusione contrasta con l’intuito: se le capre diventassero più prolifiche aumenterebbe la media dei cani, e quella delle capre resterebbe la stessa.
 
 ```calcolo titolo="Le medie di un ciclo"
 Siano $x$ le prede e $y$ i predatori, con
@@ -106,11 +106,11 @@ show "quota di squali e razze" mean(S, 60) / (mean(S, 60) + mean(N, 60));
 
 Con metà dei pesci presa ogni anno i predatori sono il 12% del pescato, e con un decimo circa il 30%. I valori del banco sono stati scelti perché il primo numero coincidesse con quello di Fiume nel 1914. Il secondo è una conseguenza, e si colloca fra la media degli anni di guerra e il massimo del 1918. L’accordo va preso con cautela. Un mercato registra il pesce venduto, e la guerra aveva cambiato anche le barche, le acque frequentate e i prezzi.
 
-La legge ha conosciuto applicazioni più severe di quella per cui era nata. Nel 1868 comparve in California una cocciniglia australiana, che in vent’anni ridusse gli agrumeti in condizioni tali che molti proprietari bruciavano gli alberi. Nell’inverno fra il 1888 e il 1889 fu introdotta una coccinella che se ne nutre, e l’insetto cessò di essere un problema. Negli anni Quaranta, nella valle di San Joaquin, il DDT venne usato contro altri parassiti. La coccinella scomparve dai frutteti, e la cocciniglia ritornò. Un insetticida che colpisce la preda e il predatore si comporta come una rete da pesca, e accresce la media della specie che si voleva eliminare.
+Nel 1868 comparve in California una cocciniglia australiana, che in vent’anni ridusse gli agrumeti in condizioni tali che molti proprietari bruciavano gli alberi. Nell’inverno fra il 1888 e il 1889 fu introdotta una coccinella che se ne nutre, e l’insetto cessò di essere un problema. Negli anni Quaranta, nella valle di San Joaquin, il DDT venne usato contro altri parassiti. La coccinella scomparve dai frutteti. La cocciniglia ritornò. La legge di Volterra ha conosciuto applicazioni più severe di quella per cui era nata: un insetticida che colpisce la preda e il predatore si comporta come una rete da pesca, e accresce la media della specie che si voleva eliminare.
 
 ## La sazietà e il pascolo {#sazieta}
 
-Alnus eseguì una prova alla quale Cyperus non aveva pensato. Tolse per un istante metà delle capre del modello, come avrebbe potuto fare un inverno, e il ciclo che seguì fu diverso dal precedente e non vi ritornò più. Un sistema che conserva la traccia di ogni urto non possiede un ciclo proprio, mentre i cicli osservati in natura mantengono a lungo la stessa ampiezza. Le regole erano troppo semplici in due punti. Alle capre non era stato imposto alcun limite in assenza dei cani, mentre su Galatea il limite esisteva ed era quattrocento. A ogni cane veniva attribuito un appetito proporzionale alle capre presenti, come se con mille capre potesse divorarne cinquanta all’anno.
+Alnus eseguì una prova alla quale Cyperus non aveva pensato. Tolse per un istante metà delle capre del modello, come avrebbe potuto fare un inverno, e il ciclo che seguì fu diverso dal precedente e non vi ritornò più. Un sistema che conserva la traccia di ogni urto non possiede un ciclo proprio, mentre i cicli osservati in natura mantengono a lungo la stessa ampiezza. Le regole erano troppo semplici in due punti. Alle capre non era stato imposto alcun limite in assenza dei cani, mentre su Galatea il limite esisteva ed era quattrocento; a ogni cane veniva attribuito un appetito proporzionale alle capre presenti, come se con mille capre potesse divorarne cinquanta all’anno.
 
 Nel 1963 Michael Rosenzweig e Robert MacArthur corressero entrambi i punti, e studiarono il risultato con un disegno. Nel piano delle capre e dei cani si traccia la linea lungo la quale le capre non variano, poi quella lungo la quale non variano i cani. Le due linee, che si chiamano *isocline*, dividono il piano in regioni nelle quali si conosce la direzione del movimento.
 
@@ -118,7 +118,7 @@ Nel 1963 Michael Rosenzweig e Robert MacArthur corressero entrambi i punti, e st
 Le isocline di capre e cani con due quantità d’erba. La cima della linea delle capre si sposta verso destra quando l’erba aumenta.
 ```
 
-La linea delle capre ha la forma di una gobba. A destra della cima le capre sono frenate soprattutto dall’erba, e ogni capra in più rende il branco meno capace di sostenere cani. A sinistra della cima avviene il contrario. I cani sono sazi, e ciascuna capra è protetta dal numero delle altre. Se le capre necessarie ai cani cadono a destra della cima ogni scostamento si smorza. Se cadono a sinistra lo scostamento si amplifica, finché la traiettoria raggiunge un anello che non dipende dall’inizio.
+La linea delle capre ha la forma di una gobba. A destra della cima le capre sono frenate soprattutto dall’erba, e ogni capra in più rende il branco meno capace di sostenere cani. A sinistra avviene il contrario: i cani sono sazi, e ciascuna capra è protetta dal numero delle altre. Se le capre necessarie ai cani cadono a destra della cima ogni scostamento si smorza. Se cadono a sinistra lo scostamento si amplifica, finché la traiettoria raggiunge un anello che non dipende dall’inizio.
 
 ```banco nome=dione titolo="Capre, cani ed erba" vista=phase
 // L’isola di Dione, dove l’erba è limitata e un cane non può mangiare più di otto capre all’anno.
@@ -163,7 +163,7 @@ Dione, con $K = 400$, si trova poco oltre.
 
 ## Il paradosso dell’arricchimento {#arricchimento}
 
-Il disegno permise a Rosenzweig, nel 1971, di ricavare una conseguenza che diede il titolo al suo articolo. Se si concima il pascolo la cima si sposta verso destra, e l’equilibrio che era stabile cessa di esserlo.
+Se si concima il pascolo la cima si sposta verso destra, e l’equilibrio che era stabile cessa di esserlo. Rosenzweig ricavò questa conseguenza dal proprio disegno, e nel 1971 ne fece il titolo di un articolo.
 
 ```figura nome=arricchimento
 Il numero minimo e il numero massimo delle capre in un ciclo, secondo la quantità d’erba.
@@ -173,7 +173,7 @@ Con il doppio dell’erba il branco di Dione passerebbe da quasi ottocento capre
 
 Il passaggio dalla quiete all’oscillazione è stato osservato in laboratorio. Nel 2000 un gruppo dell’Università Cornell fece crescere alghe e rotiferi, che se ne nutrono, in recipienti dove il liquido veniva rinnovato di continuo. Con un ricambio lento e con uno rapido le due popolazioni rimanevano ferme, con uno intermedio oscillavano, come il modello aveva indicato. All’aperto le conferme sono rare, e molti laghi arricchiti dai concimi non oscillano affatto. Una delle spiegazioni proposte è che vi prosperino alghe che gli animali non riescono a mangiare, e che sottraggono il nutrimento alle altre.
 
-Il ciclo più celebre della natura contiene un avvertimento. Nelle foreste del Canada settentrionale le lepri diventano numerose circa ogni dieci anni, e le linci le seguono. Per otto anni Charles Krebs e i suoi collaboratori separarono le due cause possibili, il cibo e i predatori, su terreni di un chilometro quadrato vicino al lago Kluane.
+Nelle foreste del Canada settentrionale le lepri diventano numerose circa ogni dieci anni, e le linci le seguono. È il ciclo più celebre della natura, e contiene un avvertimento. Per otto anni Charles Krebs e i suoi collaboratori separarono le due cause possibili, il cibo e i predatori, su terreni di un chilometro quadrato vicino al lago Kluane.
 
 ```figura nome=lepri
 La densità delle lepri a Kluane, in media durante il massimo e la discesa del ciclo.
@@ -185,7 +185,7 @@ Cibo e predatori agiscono insieme, e l’effetto congiunto supera di molto il pr
 
 Georgij Gause, un biologo di Mosca di ventitré anni, cercò nel 1934 le oscillazioni in una provetta. Come preda scelse un paramecio, come predatore un altro essere di una sola cellula, il *Didinium*, che divora i parameci interi. Non vide alcuna oscillazione. Il predatore trovò tutte le prede, le mangiò e morì di fame. Quando sul fondo c’era un sedimento nel quale i parameci potevano nascondersi, a scomparire era soltanto il predatore. Per ottenere un’oscillazione Gause dovette aggiungere ogni tre giorni un individuo per specie.
 
-La soluzione venne ventiquattro anni dopo da un vassoio di arance. Carl Huffaker allevava all’Università della California un acaro che si nutre della buccia e un altro acaro che caccia il primo. Con poche arance vicine il predatore sterminava la preda. Huffaker ne dispose centoventi, coperte in modo che ciascuna offrisse un ventesimo della superficie, e le separò con strisce di vaselina che ostacolavano il cammino dei predatori. Aggiunse dei bastoncini dai quali le prede potevano lasciarsi portare dall’aria appese a un filo di seta. Sulle singole arance le prede venivano sterminate come prima. Sul vassoio le due specie attraversarono tre oscillazioni complete.
+Ventiquattro anni dopo la soluzione venne da un vassoio di arance. Carl Huffaker allevava all’Università della California un acaro che si nutre della buccia e un altro acaro che caccia il primo. Con poche arance vicine il predatore sterminava la preda. Huffaker ne dispose centoventi, coperte in modo che ciascuna offrisse un ventesimo della superficie, le separò con strisce di vaselina che ostacolavano il cammino dei predatori, e aggiunse dei bastoncini dai quali le prede potevano lasciarsi portare dall’aria appese a un filo di seta. Sulle singole arance le prede venivano sterminate come prima. Sul vassoio le due specie attraversarono tre oscillazioni complete.
 
 ```figura nome=vassoio
 Centoventi arance seguite per novanta settimane con le regole del banco. Il colore indica quali acari si trovano su ciascuna.
@@ -206,13 +206,13 @@ show "settimane con i predatori" lasting(V);
 show "arance con le prede" grazed(V);
 ```
 
-Con dieci arance i predatori durano in media sei settimane, con trenta ventuno, con centoventi le due specie sono sempre presenti alla fine delle duecento. Su nessuna arancia esiste un equilibrio. La persistenza è una proprietà del vassoio, come nel capitolo 11 lo era dell’arcipelago. Un predatore troppo rapido si danneggia da sé. Portando la rapidità da tre a otto i predatori scompaiono dopo una ventina di settimane, perché raggiungono le prede prima che queste abbiano potuto raggiungere altre arance.
+Con dieci arance i predatori durano in media sei settimane, con trenta ventuno, con centoventi le due specie sono sempre presenti alla fine delle duecento. Su nessuna arancia esiste un equilibrio. La persistenza è una proprietà del vassoio, come nel capitolo 11 lo era dell’arcipelago. Un predatore troppo rapido si danneggia da sé: portando la rapidità da tre a otto i predatori scompaiono dopo una ventina di settimane, perché raggiungono le prede prima che queste abbiano potuto raggiungere altre arance.
 
 Su Dione il rifugio esisteva. Le capre che Ilex aveva visto sulle rocce erano quelle dalle quali, ogni volta, il branco ricominciava.
 
 ## L’esclusione competitiva {#esclusione}
 
-Negli stessi anni Gause studiò in provetta la concorrenza. Due specie che mangiano la stessa cosa non si uccidono a vicenda, e ciascuna danneggia l’altra consumando il cibo di entrambe. Egli allevò due parameci, prima separati e poi insieme, e li contò ogni giorno.
+Due specie che mangiano la stessa cosa non si uccidono a vicenda. Ciascuna danneggia l’altra consumando il cibo di entrambe. Negli stessi anni Gause studiò in provetta anche la concorrenza: allevò due parameci, prima separati e poi insieme, e li contò ogni giorno.
 
 ```figura nome=provette
 I conteggi di Gause per *Paramecium aurelia* e *Paramecium caudatum*, e le curve delle equazioni della concorrenza.
@@ -259,9 +259,9 @@ $$x = \frac{K_1 - \alpha K_2}{1 - \alpha \beta}, \qquad y = \frac{K_2 - \beta K_
 Moltiplicando le due condizioni si trova $\alpha \beta < 1$. In media ciascuna specie deve nuocere a sé stessa più di quanto nuoccia all’altra. Con i valori di Gause $\alpha K_2 = 284 < 433$, ma $\beta K_1 = 156 > 129$, e *caudatum* è esclusa.
 ```
 
-Il risultato si chiama principio di esclusione competitiva, e afferma che due specie limitate dalla stessa risorsa non possono convivere stabilmente. Gause provò anche *caudatum* con una terza specie, *Paramecium bursaria*, e in quel caso entrambe rimasero. La prima si nutriva dei batteri sospesi nel liquido, la seconda dei lieviti che si depositavano sul fondo. La provetta era la stessa, e il cibo si divideva in due.
+Il risultato si chiama principio di esclusione competitiva, e afferma che due specie limitate dalla stessa risorsa non possono convivere stabilmente. Gause provò anche *caudatum* con una terza specie, *Paramecium bursaria*, e in quel caso entrambe rimasero. La prima si nutriva dei batteri sospesi nel liquido, la seconda dei lieviti che si depositavano sul fondo. La provetta era la stessa. Il cibo si divideva in due.
 
-George Evelyn Hutchinson, che il lettore ha incontrato nel capitolo 11, chiamò *nicchia* l’insieme delle condizioni e delle risorse che permettono a una specie di durare, e nel 1961 fece notare che il principio urtava contro un fatto visibile a chiunque raccogliesse un bicchiere d’acqua di mare. Vi galleggiano decine di specie di alghe che chiedono la stessa luce e pochi elementi disciolti in un ambiente quasi uniforme. Secondo il principio ne dovrebbero rimanere pochissime. Hutchinson suppose che l’acqua cambiasse troppo spesso perché l’esclusione arrivasse a compiersi. Più tardi si mostrò che con tre risorse o più la concorrenza può produrre da sola oscillazioni senza fine, e lasciare spazio a molte specie. Il capitolo 16 mostrerà due microbi del mare la cui convivenza mantiene costante la composizione dell’acqua.
+In un bicchiere d’acqua di mare galleggiano decine di specie di alghe, che chiedono la stessa luce e pochi elementi disciolti in un ambiente quasi uniforme. Secondo il principio ne dovrebbero rimanere pochissime. Lo fece notare nel 1961 George Evelyn Hutchinson, che il lettore ha incontrato nel capitolo 11, e che chiamava *nicchia* l’insieme delle condizioni e delle risorse che permettono a una specie di durare; suppose che l’acqua cambiasse troppo spesso perché l’esclusione arrivasse a compiersi. Più tardi si mostrò che con tre risorse o più la concorrenza può produrre da sola oscillazioni senza fine, e lasciare spazio a molte specie. Il capitolo 16 mostrerà due microbi del mare la cui convivenza mantiene costante la composizione dell’acqua.
 
 ## La specie chiave {#chiave}
 
@@ -294,9 +294,9 @@ show "cozze" M;
 show "alghe" A;
 ```
 
-Senza stelle le cozze coprono nove decimi della roccia, e le alghe scompaiono. Con un prelievo di 0,3 le due specie si dividono lo spazio. Oltre 0,45 scompaiono le cozze. La convivenza richiede un predatore, e richiede che il suo prelievo sia moderato. Il meccanismo è quello della concorrenza della sezione precedente. La stella colpisce la specie più forte in misura tanto maggiore quanto più essa abbonda, e lascia posto alla più debole.
+Senza stelle le cozze coprono nove decimi della roccia, e le alghe scompaiono. Con un prelievo di 0,3 le due specie si dividono lo spazio. Oltre 0,45 scompaiono le cozze. La convivenza richiede un predatore, e richiede che il suo prelievo sia moderato. Il meccanismo è quello della concorrenza della sezione precedente: la stella colpisce la specie più forte in misura tanto maggiore quanto più essa abbonda, e lascia posto alla più debole.
 
-Due avvertenze limitano la portata del risultato. Cinquant’anni dopo alcuni ricercatori contarono anche le specie che vivono fra le cozze, e ne trovarono più di trecento. Su quello scoglio la stella aumentava la varietà di chi abita la superficie della roccia, e diminuiva quella complessiva. La seconda avvertenza viene dal parco di Yellowstone, dove i lupi ritornarono nel 1995 dopo settant’anni di assenza. Si disse che avessero ridotto i cervi, fatto ricrescere i salici e modificato perfino il corso dei torrenti. Un esperimento durato vent’anni, pubblicato nel 2024, ha trovato un effetto molto più debole. Senza lupi i cervi avevano eliminato i salici, senza salici se ne erano andati i castori, senza le dighe dei castori i torrenti avevano scavato il proprio letto. Il ritorno dei lupi non ha riportato in alto l’acqua. L’ecosistema possiede una memoria, e il capitolo 17 ne studierà la forma.
+Due avvertenze limitano la portata del risultato. Cinquant’anni dopo alcuni ricercatori contarono anche le specie che vivono fra le cozze, e ne trovarono più di trecento; su quello scoglio la stella aumentava la varietà di chi abita la superficie della roccia, e diminuiva quella complessiva. La seconda avvertenza viene dal parco di Yellowstone, dove i lupi ritornarono nel 1995 dopo settant’anni di assenza. Si disse che avessero ridotto i cervi, fatto ricrescere i salici e modificato perfino il corso dei torrenti. Un esperimento durato vent’anni, pubblicato nel 2024, ha trovato un effetto molto più debole. Senza lupi i cervi avevano eliminato i salici, senza salici se ne erano andati i castori, senza le dighe dei castori i torrenti avevano scavato il proprio letto. Il ritorno dei lupi non ha riportato in alto l’acqua. L’ecosistema possiede una memoria, e il capitolo 17 ne studierà la forma.
 
 ```laboratorio nome=insula
 L’isola del laboratorio permette di togliere la stella dagli scogli, di portare i cani fra le capre e di spargere un insetticida in un bosco infestato. Una seconda isola, esente dall’intervento, serve da confronto.
@@ -304,7 +304,7 @@ L’isola del laboratorio permette di togliere la stella dagli scogli, di portar
 
 ## La stabilità delle reti alimentari {#reti}
 
-Un pascolo contiene più di due specie. Negli anni Cinquanta Charles Elton e Robert MacArthur ritenevano che la varietà rendesse stabile una comunità. Le isole e i campi coltivati, poveri di specie, subiscono invasioni e pullulazioni che le foreste tropicali sembrano ignorare. Se un predatore dispone di molte prede, la scarsità di una viene compensata dalle altre.
+Le isole e i campi coltivati, poveri di specie, subiscono invasioni e pullulazioni che le foreste tropicali sembrano ignorare. Negli anni Cinquanta Charles Elton e Robert MacArthur ne ricavavano che la varietà rende stabile una comunità: se un predatore dispone di molte prede, la scarsità di una viene compensata dalle altre. Un pascolo, del resto, contiene più di due specie.
 
 Il capitolo 2 ha già riferito come la questione passò nelle mani dei cibernetici. Nel 1970 Gardner e Ashby collegarono a caso le parti di un sistema, e videro la stabilità venire meno all’aumentare dei collegamenti. Robert May, un fisico australiano, lesse il loro articolo e ne diede nel 1972 la dimostrazione. Sia dato un insieme di specie, ciascuna delle quali da sola ritorna al proprio numero dopo un disturbo. Se due specie qualunque agiscono l’una sull’altra con una certa probabilità, e con forza e segno estratti a sorte, l’insieme è stabile finché il prodotto del numero delle specie, della quota dei legami e del quadrato della loro forza resta sotto una soglia.
 
@@ -329,7 +329,7 @@ show "comunità stabili" steady(W);
 
 Con dieci specie sono stabili quasi tutte le comunità, con venti sette su dieci, con quaranta due su cento. L’argomento di Elton, tradotto in equazioni, dà il risultato opposto a quello atteso. May ne trasse una domanda precisa. Se le comunità reali sono grandi e durano, la loro struttura deve possedere qualcosa che una rete estratta a sorte non ha.
 
-Una parte della risposta è visibile nel banco. Nella rete di May metà delle coppie si danneggiano o si favoriscono a vicenda. Se in ogni coppia una specie si nutre dell’altra, ciò che è un vantaggio per la prima è un danno per la seconda, e ogni legame contiene una retroazione negativa. Nel 2012 Stefano Allesina e Si Tang ricavarono la soglia corrispondente. Spostando il terzo cursore da zero a uno, con quaranta specie, le comunità stabili passano da due su cento a tutte. Townsend aveva colto il punto. Fra chi mangia e chi è mangiato si stabilisce un genere di equilibrio che la concorrenza non conosce.
+Una parte della risposta è visibile nel banco. Nella rete di May metà delle coppie si danneggiano o si favoriscono a vicenda. Se in ogni coppia una specie si nutre dell’altra, ciò che è un vantaggio per la prima è un danno per la seconda, e ogni legame contiene una retroazione negativa. Nel 2012 Stefano Allesina e Si Tang ricavarono la soglia corrispondente. Spostando il terzo cursore da zero a uno, con quaranta specie, le comunità stabili passano da due su cento a tutte. Townsend aveva colto il punto: fra chi mangia e chi è mangiato si stabilisce un genere di equilibrio che la concorrenza non conosce.
 
 ```avanzato titolo="Il disco e l’ellisse"
 Vicino all’equilibrio gli scostamenti delle $S$ specie seguono $u' = M u$, e l’equilibrio è stabile se tutti gli autovalori di $M$ hanno parte reale negativa. Sulla diagonale di $M$ sta $-1$. Fuori della diagonale un elemento è diverso da zero con probabilità $C$, e in tal caso è estratto con media nulla e deviazione $\sigma$. Per $S$ grande gli autovalori riempiono un disco di centro $-1$ e raggio $\sigma \sqrt{S C}$, e la condizione di May è
@@ -343,13 +343,13 @@ $$\sigma \sqrt{S C} < \frac{1}{1 - 2/\pi} \approx 2{,}75$$
 Se in tutte le coppie i segni sono uguali la correlazione è positiva, e la soglia si abbassa a $1 / (1 + 2/\pi) \approx 0{,}61$. Il calcolo suppone che un equilibrio con tutte le specie esista, e guarda soltanto ai piccoli disturbi. Allesina e Tang trovarono inoltre che una rete con la struttura delle catene alimentari reali è meno stabile di una con gli stessi legami disposti a caso.
 ```
 
-Il significato di *stabile* merita una precisazione. In queste pagine indica una comunità che dopo un piccolo disturbo ritorna allo stesso equilibrio. Un ecologo può intendere anche una comunità che varia poco, che resiste all’arrivo di nuove specie, che conserva le proprie. Dione oscilla da diciotto anni e non ha perduto nessuna delle sue. Secondo la prima definizione è instabile, secondo l’ultima no, e buona parte della controversia fra Elton e May dipende da questa parola.
+Dione oscilla da diciotto anni e non ha perduto nessuna delle sue specie. È stabile? In queste pagine *stabile* indica una comunità che dopo un piccolo disturbo ritorna allo stesso equilibrio. Un ecologo può intendere anche una comunità che varia poco, che resiste all’arrivo di nuove specie, che conserva le proprie. Secondo la prima definizione Dione è instabile, secondo l’ultima no, e buona parte della controversia fra Elton e May dipende da questa parola.
 
 ## Cacciatori di programmi {#paragone}
 
-Anche nelle macchine è esistito un predatore. Nel 1971 Bob Thomas, un ingegnere che lavorava alla rete ARPANET, scrisse un programma chiamato Creeper che passava da un calcolatore all’altro e lasciava un messaggio, sfidando chi lo leggeva a prenderlo. Ray Tomlinson ne fece una versione capace di copiarsi, e poi un secondo programma, Reaper, che percorreva la stessa rete e cancellava Creeper dove lo trovava. Le macchine raggiungibili erano al massimo ventotto. Non vi furono oscillazioni, perché Reaper non traeva alimento dalla preda. Le sue copie non aumentavano dove Creeper abbondava, e sopravvivevano alla sua scomparsa. Lo stesso si può dire di Welchia, il cacciatore di vermi del capitolo 8.
+Anche nelle macchine è esistito un predatore. Nel 1971 Bob Thomas, un ingegnere che lavorava alla rete ARPANET, scrisse un programma chiamato Creeper che passava da un calcolatore all’altro e lasciava un messaggio, sfidando chi lo leggeva a prenderlo. Ray Tomlinson ne fece una versione capace di copiarsi, e poi un secondo programma, Reaper, che percorreva la stessa rete e cancellava Creeper dove lo trovava. Le macchine raggiungibili erano al massimo ventotto. Non vi furono oscillazioni, perché Reaper non traeva alimento dalla preda: le sue copie non aumentavano dove Creeper abbondava, e sopravvivevano alla sua scomparsa. Lo stesso si può dire di Welchia, il cacciatore di vermi del capitolo 8.
 
-Le reti di programmi hanno invece le loro specie chiave. Il 22 marzo 2016 un programmatore ritirò da un archivio pubblico tutti i propri pacchetti, dopo una controversia sul nome di uno di essi. Fra gli altri ve n’era uno di undici righe, che aggiunge spazi all’inizio di una parola. Migliaia di progetti ne dipendevano, quasi sempre attraverso altri pacchetti e senza saperlo, e nel giro di pochi minuti non fu più possibile costruirli. Dopo circa due ore il gestore dell’archivio lo ripristinò d’autorità.
+Undici righe aggiungevano spazi all’inizio di una parola, ed erano una specie chiave. Il 22 marzo 2016 un programmatore ritirò da un archivio pubblico tutti i propri pacchetti, dopo una controversia sul nome di uno di essi, e fra gli altri vi era quello. Migliaia di progetti ne dipendevano, quasi sempre attraverso altri pacchetti e senza saperlo, e nel giro di pochi minuti non fu più possibile costruirli. Dopo circa due ore il gestore dell’archivio lo ripristinò d’autorità.
 
 | Aspetto | Un pascolo | Una rete di programmi | Il mare |
 | --- | --- | --- | --- |
@@ -376,7 +376,7 @@ Le due vie della materia prodotta dalle alghe. In alto quella di ciò che viene 
 
 Ciò che viene mangiato sale verso i pesci, e in parte scende sul fondo con i loro resti. Ciò che un virus ha rotto ritorna nell’acqua, dove i batteri lo assorbono e lo respirano. Una parte del carbonio viene così sottratta alle catene alimentari e restituita all’anidride carbonica, mentre l’azoto, il fosforo e il ferro restano dove le alghe possono riprenderli. Se i virus del mare siano nel complesso un ostacolo o un aiuto al trasporto del carbonio nelle profondità è ancora oggetto di ricerca.
 
-Il virus del mare offre inoltre una risposta al paradosso di Hutchinson, e il lettore ne possiede già gli elementi. Un virus si diffonde con tanta maggiore facilità quanto più numerosi sono i suoi ospiti, secondo la soglia del capitolo 6. La specie che sta per prevalere è quindi la prima a essere colpita, e le rare sono protette dalla propria rarità. Ciascun virus agisce sul proprio ospite come la stella di Paine agiva sulle cozze. L’ipotesi, avanzata da Frede Thingstad negli anni Novanta, è sostenuta da modelli e da prove di laboratorio, e nel mare aperto rimane difficile da verificare.
+Il virus del mare offre inoltre una risposta al paradosso di Hutchinson, e il lettore ne possiede già gli elementi. Un virus si diffonde con tanta maggiore facilità quanto più numerosi sono i suoi ospiti, secondo la soglia del capitolo 6. La specie che sta per prevalere è quindi la prima a essere colpita, e le rare sono protette dalla propria rarità; ciascun virus agisce sul proprio ospite come la stella di Paine agiva sulle cozze. L’ipotesi, avanzata da Frede Thingstad negli anni Novanta, è sostenuta da modelli e da prove di laboratorio, e nel mare aperto rimane difficile da verificare.
 
 I primi capitoli hanno presentato i virus come avversari da riconoscere. Visti dalla scala del pianeta partecipano a una regolazione che nessuno esercita, e che non ha il benessere degli ospiti fra i propri effetti. La teoria di Gaia dovrà spiegare come da rapporti di questo genere, nei quali ogni specie agisce per sé e spesso a danno di un’altra, possa nascere un ambiente durevole. Il risultato di Allesina e Tang mostra che il danno reciproco non lo impedisce. Il paradosso dell’arricchimento mostra che non basta a garantirlo.
 
@@ -386,9 +386,9 @@ Laurus ritirò la proposta dei cani. Cyperus scrisse accanto al trentesimo anno 
 
 La dottoressa Silene aveva seguito la discussione pensando alle serre. Se il Tifone avesse continuato, si sarebbero dovute chiudere, e ciò che vi fosse entrato vi sarebbe rimasto. Sulle foglie di Hedera vi erano già delle cocciniglie, e nella stessa serra vivevano le coccinelle che le mangiano. Qualcuno aveva proposto di eliminare entrambe con il fumo di tabacco. Alnus osservò che il fumo era una rete da pesca, e che le cocciniglie sarebbero ritornate per prime.
 
-Decisero di chiudere dentro anche le coccinelle. Poiché una serra sola è un vassoio con poche arance, le piante di Hedera furono disposte su trenta banchi separati da canaletti d’acqua, e fra un banco e l’altro gli apprendisti tesero dei fili. Una cocciniglia appena nata si lascia trasportare dall’aria, una coccinella deve trovare la strada. Ilex domandò se trenta banchi fossero sufficienti. Cyperus rispose che secondo il programma le coccinelle vi sarebbero rimaste in media una ventina di settimane, e che nelle ripetizioni peggiori erano scomparse dopo due.
+Decisero di chiudere dentro anche le coccinelle. Una serra sola è un vassoio con poche arance: le piante di Hedera furono perciò disposte su trenta banchi separati da canaletti d’acqua, e fra un banco e l’altro gli apprendisti tesero dei fili. Una cocciniglia appena nata si lascia trasportare dall’aria, una coccinella deve trovare la strada. Ilex domandò se trenta banchi fossero sufficienti. Cyperus rispose che secondo il programma le coccinelle vi sarebbero rimaste in media una ventina di settimane, e che nelle ripetizioni peggiori erano scomparse dopo due.
 
-Restava l’elenco. Quella sera Silene lesse a voce alta le specie che avrebbe voluto portare nelle serre, dai muschi alle felci agli alberi da frutto, e si fermò alla decima. Per ciascuna sapeva dire di che cosa avesse bisogno e da chi sarebbe stata mangiata. Non sapeva quale andasse portata per prima. Alnus disse che sopra i pascoli, sulla colata di lava di due secoli prima, c’era un bosco. Nessuno ve lo aveva portato, e fra quelle specie una doveva essere arrivata per prima.
+Restava l’elenco. Quella sera Silene lesse a voce alta le specie che avrebbe voluto portare nelle serre, dai muschi alle felci agli alberi da frutto, e si fermò alla decima. Per ciascuna sapeva dire di che cosa avesse bisogno e da chi sarebbe stata mangiata. Quale andasse portata per prima non lo sapeva. Alnus disse che sopra i pascoli, sulla colata di lava di due secoli prima, c’era un bosco. Nessuno ve lo aveva portato, e fra quelle specie una doveva essere arrivata per prima.
 
 ## Esercizi {#esercizi}
 

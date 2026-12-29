@@ -6,15 +6,15 @@ copertina: brina
 
 ## Pietre cadute in un mare caldo {#pietre}
 
-Nelle rocce dell’Australia, della Namibia e di molte altre terre vi è uno strato che i geologi non riuscivano a spiegare. È un fango finissimo, deposto sul fondo di un mare tranquillo, nel quale sono conficcati ciottoli e massi. Nessun fiume porta un masso al largo. L’unica cosa capace di farlo è un ghiacciaio, che lo raccoglie sulla terraferma, lo trascina in mare e lo lascia cadere quando si scioglie. Le rocce hanno fra i sei e i settecento milioni di anni. Il loro magnetismo dice che al momento della deposizione si trovavano vicino all’equatore, e sopra lo strato con i massi si stende, quasi ovunque, un calcare come quelli che si formano nei mari caldi.
+Nessun fiume porta un masso al largo. L’unica cosa capace di farlo è un ghiacciaio, che lo raccoglie sulla terraferma, lo trascina in mare e lo lascia cadere quando si scioglie. Nelle rocce dell’Australia, della Namibia e di molte altre terre vi è uno strato che i geologi non riuscivano a spiegare: un fango finissimo, deposto sul fondo di un mare tranquillo, nel quale sono conficcati ciottoli e massi. Le rocce hanno fra i sei e i settecento milioni di anni. Il loro magnetismo dice che al momento della deposizione si trovavano vicino all’equatore, e sopra lo strato con i massi si stende, quasi ovunque, un calcare come quelli che si formano nei mari caldi.
 
-Nel 1964 Brian Harland, che aveva trovato gli stessi strati nelle isole Svalbard, sostenne che il ghiaccio aveva raggiunto i tropici. Pochi gli credettero. In quegli stessi anni a Leningrado Michail Budyko studiava il bilancio del calore della Terra, e si domandava che cosa sarebbe accaduto se i ghiacci si fossero estesi. Nel 1969 pubblicò il risultato, e nello stesso anno l’americano William Sellers giunse per conto proprio a uno simile. Oltre una certa estensione il ghiaccio non si sarebbe più fermato. Avrebbe coperto l’intero pianeta, e la Terra coperta di ghiaccio sarebbe rimasta così, sotto lo stesso Sole che oggi la mantiene temperata.
+Nel 1964 Brian Harland, che aveva trovato gli stessi strati nelle isole Svalbard, sostenne che il ghiaccio aveva raggiunto i tropici. Pochi gli credettero. In quegli stessi anni a Leningrado Michail Budyko studiava il bilancio del calore della Terra, e si domandava che cosa sarebbe accaduto se i ghiacci si fossero estesi. Nel 1969 pubblicò il risultato, e nello stesso anno l’americano William Sellers giunse per conto proprio a uno simile. Oltre una certa estensione il ghiaccio non si sarebbe più fermato. Avrebbe coperto l’intero pianeta, e la Terra sarebbe rimasta così, bianca, sotto lo stesso Sole che oggi la mantiene temperata.
 
-Budyko considerò la cosa una curiosità del calcolo. Poiché una Terra in quello stato non aveva modo di uscirne, e poiché la Terra ne era palesemente fuori, essa non doveva mai esservi entrata.
+Budyko considerò la cosa una curiosità del calcolo. Una Terra in quello stato non aveva modo di uscirne. La Terra ne era palesemente fuori, e non doveva mai esservi entrata.
 
 ## Il bilancio del calore {#calore}
 
-Il calcolo di Budyko si può ridurre a una sola riga. La temperatura aumenta quando la Terra assorbe più calore di quanto ne emetta. Il calore emesso cresce con regolarità al crescere della temperatura. Quello assorbito dipende dal colore. Una Terra senza ghiaccio rimanda verso lo spazio tre decimi della luce che riceve, una Terra bianca sette decimi, e fra le due condizioni il passaggio avviene in pochi gradi.
+La temperatura aumenta quando la Terra assorbe più calore di quanto ne emetta. A questa sola riga si può ridurre il calcolo di Budyko. Il calore emesso cresce con regolarità al crescere della temperatura, quello assorbito dipende dal colore. Una Terra senza ghiaccio rimanda verso lo spazio tre decimi della luce che riceve, una Terra bianca sette decimi, e fra le due condizioni il passaggio avviene in pochi gradi.
 
 ```figura nome=calore
 Il calore assorbito e quello emesso, secondo la temperatura media. Dove le curve si incontrano la temperatura non cambia.
@@ -53,13 +53,13 @@ A quindici gradi il ghiaccio è scarso e $b$ è quasi nullo. La parentesi è neg
 
 ## La sfera e la valle {#valle}
 
-Il meccanico Alnus trovò più facile pensare a una sfera su un terreno. La sua posizione è la temperatura, il pendio è la velocità con cui cambia. I climi stabili sono valli.
+Il meccanico Alnus trovò più facile pensare a una sfera su un terreno. La posizione della sfera è la temperatura, il pendio è la velocità con cui cambia. I climi stabili sono valli.
 
 ```figura nome=valle
 Il terreno sul quale si muove la temperatura, mentre la luce del Sole diminuisce.
 ```
 
-Il disegno chiarisce una differenza che le parole confondono. Finché la valle temperata esiste, un disturbo può scacciare la sfera se è abbastanza grande. Quando la valle è scomparsa la sfera parte da sola. Nel primo caso il clima cambia per una causa e la causa è proporzionata all’effetto, o quasi. Nel secondo l’ultima diminuzione della luce può essere piccola quanto si vuole. Chi cercasse la causa del disastro in ciò che lo ha immediatamente preceduto non troverebbe nulla di adeguato.
+Finché la valle temperata esiste, un disturbo può scacciare la sfera se è abbastanza grande. Quando la valle è scomparsa la sfera parte da sola. È una differenza che le parole confondono. Nel primo caso il clima cambia per una causa, e la causa è proporzionata all’effetto, o quasi; nel secondo l’ultima diminuzione della luce può essere piccola quanto si vuole. Chi cercasse la causa del disastro in ciò che lo ha immediatamente preceduto non troverebbe nulla di adeguato.
 
 ```avanzato titolo="L’altezza del terreno"
 La velocità della temperatura si può scrivere come la pendenza, cambiata di segno, di una funzione $U$,
@@ -102,11 +102,11 @@ run 1000;
 show "temperatura alla fine" T;
 ```
 
-Partendo da una luce di 0,8 e da quaranta gradi sotto zero, e portandola a 1,2, la Terra rimane ghiacciata. Occorre superare 1,25. È l’isteresi che il lettore ha già visto due volte. Budyko aveva dunque ragione su tutto ciò che il calcolo conteneva. La Terra ghiacciata non può uscirne con il solo aiuto del Sole.
+Partendo da una luce di 0,8 e da quaranta gradi sotto zero, e portandola a 1,2, la Terra rimane ghiacciata. Occorre superare 1,25. È l’isteresi che il lettore ha già visto due volte. Budyko aveva ragione su tutto ciò che il calcolo conteneva: con il solo aiuto del Sole la Terra ghiacciata non può uscirne.
 
 ## L’uscita {#uscita}
 
-L’uscita stava in ciò che il calcolo non conteneva. Walker, Hays e Kasting vi avevano accennato nel 1981, nell’articolo sul termostato delle rocce, e nel 1992 Joseph Kirschvink ne fece una spiegazione delle glaciazioni antiche. Sotto il ghiaccio la pioggia cessa. Le rocce non vengono più bagnate, e il termostato del capitolo precedente smette di consumare anidride carbonica. I vulcani non se ne accorgono. Al ritmo di oggi verserebbero in venti milioni di anni tanto gas quanta è l’intera aria che respiriamo. Senza che nulla lo tolga, esso si accumula, e trattiene una parte sempre maggiore del calore.
+Sotto il ghiaccio la pioggia cessa. Le rocce non vengono più bagnate, e il termostato del capitolo precedente smette di consumare anidride carbonica. I vulcani non se ne accorgono. L’uscita stava in ciò che il calcolo non conteneva: Walker, Hays e Kasting vi avevano accennato nel 1981, nell’articolo sul termostato delle rocce, e nel 1992 Joseph Kirschvink ne fece una spiegazione delle glaciazioni antiche. Al ritmo di oggi i vulcani verserebbero in venti milioni di anni tanto gas quanta è l’intera aria che respiriamo. Senza che nulla lo tolga, il gas si accumula, e trattiene una parte sempre maggiore del calore.
 
 ```figura nome=uscita
 La temperatura di una Terra ghiacciata mentre l’anidride carbonica si accumula.
@@ -114,7 +114,7 @@ La temperatura di una Terra ghiacciata mentre l’anidride carbonica si accumula
 
 Nel nostro calcolo occorrono sette raddoppi e mezzo, cioè circa centonovanta volte la quantità di oggi. Paul Hoffman e i suoi colleghi, che nel 1998 raccolsero le prove in Namibia e resero celebre l’ipotesi, ne stimarono circa trecentocinquanta. Altri calcoli ne richiedono ancora di più, e il punto è discusso. Quando il ghiaccio cede, il gas è ancora tutto nell’aria. La temperatura passa in pochi secoli da venti sotto zero a più di trenta gradi. Una pioggia calda e acida cade sulle rocce frantumate dai ghiacciai, e i fiumi riversano nel mare una quantità enorme di calcio. Il calcare che copre i massi degli antichi ghiacciai sarebbe ciò che ne rimane.
 
-Così il termostato che in un secolo non può nulla, e che per il ghiaccio era troppo lento, diventa la sola forza capace di vincerlo. Gli occorreva tempo, e il ghiaccio, che aveva spento ogni altra cosa, gliene lasciò quanto voleva.
+Il termostato che in un secolo non può nulla, e che per il ghiaccio era troppo lento, diventa la sola forza capace di vincerlo. Gli occorreva tempo. Il ghiaccio, che aveva spento ogni altra cosa, gliene lasciò quanto voleva.
 
 ## Un termostato che non trova riposo {#ghiacci}
 
@@ -151,15 +151,15 @@ show "temperatura alla fine" T;
 show "raddoppi alla fine" g;
 ```
 
-Il percorso nel piano è un giro chiuso. La Terra gela, accumula gas, si scioglie, consuma il gas e gela di nuovo. Il termostato delle rocce non è guasto. Riporta con puntualità il sistema verso il proprio valore, e il proprio valore si trova oltre la soglia. Il capitolo 1 aveva mostrato un regolatore che oscilla a causa di un ritardo. Qui l’oscillazione nasce dal fatto che fra i due stati non ve n’è uno intermedio.
+La Terra gela, accumula gas, si scioglie, consuma il gas e gela di nuovo. Il percorso nel piano è un giro chiuso. Il termostato delle rocce non è guasto: riporta con puntualità il sistema verso il proprio valore, e il proprio valore si trova oltre la soglia. Il capitolo 1 aveva mostrato un regolatore che oscilla a causa di un ritardo. Qui l’oscillazione nasce dal fatto che fra i due stati non ve n’è uno intermedio.
 
-Le rocce raccontano di due glaciazioni estreme, separate da alcune decine di milioni di anni, e poi basta. Si è proposto che un meccanismo di questo tipo le spieghi. Si può anche sostenere, e la geologia lo permette, che qualche striscia di mare sia rimasta sempre aperta. Le alghe sono sopravvissute, e sotto un ghiaccio spesso ovunque non si comprende come.
+Le rocce raccontano di due glaciazioni estreme, separate da alcune decine di milioni di anni, e di nessun’altra. Si è proposto che un meccanismo di questo tipo le spieghi. Si può anche sostenere, e la geologia lo permette, che qualche striscia di mare sia rimasta sempre aperta. Le alghe sono sopravvissute. Sotto un ghiaccio spesso ovunque non si comprende come.
 
 ## Il rumore e il ritmo {#rumore}
 
-Le glaciazioni degli ultimi milioni di anni furono molto più miti e molto più numerose. Nell’ultimo milione si sono succedute all’incirca ogni centomila anni, e questo ritmo è quello con cui l’orbita della Terra diventa più o meno allungata. La variazione della luce che ne deriva è piccolissima. Sembrava impossibile che bastasse.
+Le glaciazioni degli ultimi milioni di anni furono molto più miti e molto più numerose. Nell’ultimo milione si sono succedute all’incirca ogni centomila anni, che è il ritmo con cui l’orbita della Terra diventa più o meno allungata. La variazione della luce che ne deriva è piccolissima. Sembrava impossibile che bastasse.
 
-In una notte di febbraio del 1980 due fisici di Roma, Roberto Benzi e Angelo Vulpiani, provarono al calcolatore un’idea che discutevano con Giorgio Parisi e Alfonso Sutera. Presero un clima con due stati, gli applicarono il debole ritmo dell’orbita e vi aggiunsero il disordine del tempo atmosferico. Il ritmo, da solo, non faceva nulla. Il disordine nemmeno. Insieme conducevano il clima da uno stato all’altro con regolarità. Negli stessi mesi Catherine Nicolis giungeva a Bruxelles alla medesima idea, che si trova nel libro di Nicolis e Prigogine. A Roma la chiamarono risonanza stocastica.
+In una notte di febbraio del 1980 due fisici di Roma, Roberto Benzi e Angelo Vulpiani, provarono al calcolatore un’idea che discutevano con Giorgio Parisi e Alfonso Sutera. Presero un clima con due stati, gli applicarono il debole ritmo dell’orbita e vi aggiunsero il disordine del tempo atmosferico. Il ritmo, da solo, non faceva nulla. Nemmeno il disordine. Insieme conducevano il clima da uno stato all’altro con regolarità. Negli stessi mesi Catherine Nicolis giungeva a Bruxelles alla medesima idea, che si trova nel libro di Nicolis e Prigogine. A Roma la chiamarono risonanza stocastica.
 
 ```figura nome=coro
 Un clima con due stati, sottoposto al solo ritmo, al solo disordine e a entrambi.
@@ -188,9 +188,9 @@ show "stato alla fine" x;
 L’accordo fra il clima e il ritmo, secondo l’intensità di un disordine del tutto casuale. La misura è zero quando il clima ignora il ritmo e il cento per cento quando lo segue sempre.
 ```
 
-Il risultato è sorprendente perché inverte un’abitudine. Il disordine è di solito ciò che nasconde un segnale. Qui, nella giusta misura, è ciò che lo rivela. Con troppo poco il ritmo non lascia traccia, con troppo si perde. Il fenomeno è stato osservato in circuiti elettrici, in laser e negli organi di senso di alcuni animali, che percepiscono segnali troppo deboli grazie al rumore dell’acqua in cui nuotano.
+Il disordine è di solito ciò che nasconde un segnale. Qui, nella giusta misura, è ciò che lo rivela: con troppo poco il ritmo non lascia traccia, con troppo si perde. Il fenomeno è stato osservato in circuiti elettrici, in laser e negli organi di senso di alcuni animali, che percepiscono segnali troppo deboli grazie al rumore dell’acqua in cui nuotano.
 
-Per le glaciazioni, dalle quali era nato, la spiegazione non ha retto. Le misure compiute più tardi nei ghiacci dell’Antartide mostrano che il freddo si accumula lentamente e finisce all’improvviso, con una forma che la risonanza stocastica non riproduce. L’idea era giusta altrove. Si è già incontrato il caso opposto, un modello che riproduceva un numero per la ragione sbagliata, e conviene tenerli entrambi presenti.
+Per le glaciazioni, dalle quali era nato, la spiegazione non ha retto. Le misure compiute più tardi nei ghiacci dell’Antartide mostrano che il freddo si accumula lentamente e finisce all’improvviso, con una forma che la risonanza stocastica non riproduce. L’idea era giusta altrove. Si è già incontrato il caso opposto, un modello che riproduceva un numero per la ragione sbagliata. Conviene tenerli entrambi presenti.
 
 ## Prima del salto {#segnale}
 
@@ -227,7 +227,7 @@ show "temperatura" T;
 
 In una valle profonda la sfera ritorna rapidamente. In una valle che si sta spianando si attarda. Con la luce di oggi, in questo modello, un anno insolito viene dimenticato in poco più di tre anni. Con la luce ridotta del dieci per cento ne occorrono otto, e vicino alla soglia il tempo cresce senza limite. La temperatura media, frattanto, è diminuita di dieci gradi senza alcun segno di precipitare.
 
-Questo rallentamento si può misurare in una serie di osservazioni, poiché ogni anno somiglia sempre di più al precedente. Nel 2008 Vasilis Dakos e Marten Scheffer, con altri colleghi, esaminarono otto bruschi mutamenti del clima passato e lo trovarono prima di ciascuno. Il segnale ha due limiti. Compare soltanto quando il sistema si avvicina lentamente a una soglia, e tace quando è un disturbo a scagliarlo oltre la cresta. Inoltre una valle può diventare meno profonda e poi tornare com’era. Il rallentamento indica che una difesa si sta indebolendo, e non fissa una data.
+Il rallentamento si può misurare in una serie di osservazioni, nella quale ogni anno somiglia sempre di più al precedente. Nel 2008 Vasilis Dakos e Marten Scheffer, con altri colleghi, esaminarono otto bruschi mutamenti del clima passato e lo trovarono prima di ciascuno. Il segnale ha due limiti. Compare soltanto quando il sistema si avvicina lentamente a una soglia, e tace quando è un disturbo a scagliarlo oltre la cresta. E una valle può diventare meno profonda, poi tornare com’era. Il rallentamento indica che una difesa si sta indebolendo, e non fissa una data.
 
 ## La stessa figura tre volte {#famiglia}
 
@@ -243,13 +243,13 @@ Tre sistemi di natura diversa. In ciascuno la via dell’andata non coincide con
 | Causa dello spostamento della soglia | Il numero degli uomini nella squadra | La luce della stella | La luce del Sole, i gas dell’aria |
 | La via del ritorno | Una squadra molto più numerosa | Una stella molto più debole | Milioni di anni di vulcani |
 
-Le tre colonne hanno in comune una forma matematica e poco altro. La forma consente di trasferire alcune previsioni, per esempio che il ritorno richiederà più dell’andata e che vicino alla soglia il sistema rallenterà. Non consente di trasferire i valori, né di concludere che la Terra sia malata. Un’analogia di questo genere suggerisce che cosa cercare, e lascia da fare per intero il lavoro di trovarlo.
+Le tre colonne hanno in comune una forma matematica e poco altro. La forma consente di trasferire alcune previsioni: che il ritorno richiederà più dell’andata, per esempio, e che vicino alla soglia il sistema rallenterà. Non consente di trasferire i valori, né di concludere che la Terra sia malata. Un’analogia di questo genere suggerisce che cosa cercare. Il lavoro di trovarlo resta da fare per intero.
 
-Alla domanda che percorre la quarta parte il capitolo aggiunge un elemento. Una Terra che si è ghiacciata almeno due volte non è stata protetta da un regolatore degno di fiducia. È ritornata per una via che dipende dai vulcani, i quali non hanno alcun rapporto con la vita, e che la vita ha attraversato in qualche angolo rimasto liquido. Chi sostiene che la Terra sia omeostatica deve dare alla parola un significato che comprenda anche questo. Occorre infine una precisazione. Le soglie di cui si discute oggi, quelle delle calotte della Groenlandia e dell’Antartide, delle foreste tropicali e delle correnti dell’Atlantico, sono diverse da quella di Budyko, riguardano un riscaldamento e sono molto più vicine. Hanno in comune con essa la figura.
+Una Terra che si è ghiacciata almeno due volte non è stata protetta da un regolatore degno di fiducia. È ritornata per una via che dipende dai vulcani, i quali non hanno alcun rapporto con la vita, e che la vita ha attraversato in qualche angolo rimasto liquido. Chi sostiene che la Terra sia omeostatica deve dare alla parola un significato che comprenda anche questo. È l’elemento che il capitolo aggiunge alla domanda della quarta parte, e occorre accompagnarlo con una precisazione. Le soglie di cui si discute oggi, quelle delle calotte della Groenlandia e dell’Antartide, delle foreste tropicali e delle correnti dell’Atlantico, sono diverse da quella di Budyko, riguardano un riscaldamento e sono molto più vicine. Hanno in comune con essa la figura.
 
 ## Un fondale di ricci {#ricci}
 
-La figura non appartiene soltanto al clima. Lungo le coste fredde del Pacifico crescono alghe alte come alberi, e i ricci di mare le mangiano. Le lontre mangiano i ricci. Quando i cacciatori di pellicce ridussero le lontre a un migliaio di esemplari, in molti tratti i ricci si moltiplicarono, e dove era stato un bosco sommerso rimasero rocce nude.
+Lungo le coste fredde del Pacifico crescono alghe alte come alberi, e i ricci di mare le mangiano. Le lontre mangiano i ricci. Quando i cacciatori di pellicce ridussero le lontre a un migliaio di esemplari, in molti tratti i ricci si moltiplicarono, e dove era stato un bosco sommerso rimasero rocce nude. La figura non appartiene soltanto al clima.
 
 ```figura nome=ricci
 Le alghe di un fondale mentre i ricci aumentano e mentre diminuiscono.
@@ -274,7 +274,7 @@ show "alghe" V;
 
 Con due unità di ricci un prato fitto si conserva, e si ferma a 7,3. Uno rado, che parta da 1,5, viene mangiato fino a 0,7. Il numero dei ricci è lo stesso, e a decidere è il passato. Nel 2015 Scott Ling e molti colleghi raccolsero le misure di tredici fondali in undici regioni del mondo. I ricci che occorrono per distruggere un bosco sommerso risultarono circa dieci volte più numerosi di quelli sotto i quali il bosco ritorna.
 
-Un’altra popolazione marina insegna la cautela. La pesca dei merluzzi di Terranova, raccontata nel capitolo 11, fu chiusa nel 1992 quando ne restava una piccola parte. Il pesce non ritornava, e un manuale del 2011 lo cita ancora come una popolazione che non si è ripresa. Nel 2024 la pesca è stata riaperta, e nel 2026 gli esperti canadesi hanno giudicato la popolazione di nuovo in buone condizioni. Trentadue anni di attesa si spiegano con una valle diversa, dalla quale qualcosa ha infine spinto fuori la sfera, e anche con un ritorno lentissimo nella stessa valle. A chi osservava, per trent’anni, i due casi sono apparsi uguali.
+Un’altra popolazione marina insegna la cautela. La pesca dei merluzzi di Terranova, raccontata nel capitolo 11, fu chiusa nel 1992 quando ne restava una piccola parte. Il pesce non ritornava, e un manuale del 2011 lo cita ancora come una popolazione che non si è ripresa. Nel 2024 la pesca è stata riaperta, e nel 2026 gli esperti canadesi hanno giudicato la popolazione di nuovo in buone condizioni. Trentadue anni di attesa si spiegano con una valle diversa, dalla quale qualcosa ha infine spinto fuori la sfera. Si spiegano anche con un ritorno lentissimo nella stessa valle. A chi osservava, per trent’anni, i due casi sono apparsi uguali.
 
 ## Dall’isola alla Terra {#terra}
 
@@ -284,7 +284,7 @@ La cenere del Tifone rimase in cielo dieci giorni, e la brina dei vetri fece il 
 Il diciassettesimo anello dell’isola, la cenere, e ciò che vi corrisponde sulla Terra.
 ```
 
-Lo stesso vulcano che raffredda in un anno riscalda in milioni di anni, con il gas che le rocce coperte dal ghiaccio non consumano più. Bryum ha percorso l’intera vicenda in quaranta giorni, e ne è uscita con una macchia verde larga come una mano. Da una macchia simile, in qualche mare rimasto aperto, discendono tutti gli animali e tutte le piante. Che la macchia sia rimasta è un fatto. Che dovesse rimanere non è scritto in nessuna delle equazioni di questo capitolo.
+Il vulcano che raffredda in un anno riscalda in milioni di anni, con il gas che le rocce coperte dal ghiaccio non consumano più. Bryum ha percorso l’intera vicenda in quaranta giorni, e ne è uscita con una macchia verde larga come una mano. Da una macchia simile, in qualche mare rimasto aperto, discendono tutti gli animali e tutte le piante. Che la macchia sia rimasta è un fatto. Che dovesse rimanere non è scritto in nessuna delle equazioni di questo capitolo.
 
 Chi vuole ripetere la vicenda per sei miliardi di anni può farlo nel *Laboratorio planetario*, che riunisce le equazioni della quarta parte. Con i vulcani e le rocce, senza alcun abitante, il pianeta resta abitabile dal principio alla fine. Aggiungendo microbi che accelerano il consumo delle pietre gela molte volte, e il tempo abitabile si riduce a meno della metà. Raddoppiando i vulcani gli stessi microbi quasi non lasciano traccia.
 
@@ -294,7 +294,7 @@ Vulcani, rocce, ghiaccio, microbi e margherite. La storia di un pianeta scelto d
 
 ## Le tre porte {#porte}
 
-Il trentottesimo giorno il cielo si aprì. Bryum era bianca fino al colmo, e il sole vi scivolava sopra senza entrare. Alnus aveva smesso di guardare il termometro e guardava la stufa, il cui gas da una settimana non trovava più pietre da consumare. Il trentanovesimo giorno, verso mezzogiorno, una lastra di ghiaccio si staccò dal vetro, e un’ora dopo non ve n’era più. La sera dentro la serra faceva più caldo che nelle cucine.
+Il trentottesimo giorno il cielo si aprì. Bryum era bianca fino al colmo, e il sole vi scivolava sopra senza entrare. Alnus aveva smesso di guardare il termometro. Guardava la stufa, il cui gas da una settimana non trovava più pietre da consumare. Il trentanovesimo giorno, verso mezzogiorno, una lastra di ghiaccio si staccò dal vetro, e un’ora dopo non ve n’era più. La sera dentro la serra faceva più caldo che nelle cucine.
 
 Il quarantesimo giorno le porte furono aperte. In Hedera tutto era morto. In Bellis le margherite erano vive, e quasi tutte bianche. In Bryum i muschi erano anneriti, tranne una macchia verde larga come una mano, dietro la stufa. Lo scrivano Cyperus prese i tre registri e domandò quali dovesse portare in archivio. Il provveditore Ilex rispose che li avrebbe portati tutti e tre, e che da quel giorno si sarebbe fatto sempre così.
 

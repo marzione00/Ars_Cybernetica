@@ -6,15 +6,15 @@ copertina: sentieri
 
 ## A student of medicine and a box of cards {#schede}
 
-Towards the middle of the nineteen-sixties biology had discovered that genes command one another. In Paris François Jacob and Jacques Monod had shown that in the bacterium of the gut a gene can produce a substance that keeps another switched off, and that a sugar can remove it. One could therefore imagine a cell as a multitude of switches, each on or off according to the state of some of the others. A human being possesses thousands of these switches, and nobody had any idea of how they were connected.
+A box of punched cards contained a network of imaginary genes. To each of them Stuart Kauffman, who was studying medicine in San Francisco, had assigned two other genes, drawn by lot, and any rule whatever for answering to their state. It was the middle of the 1960s, and biology had lately discovered that genes command one another: in Paris François Jacob and Jacques Monod had shown that in the bacterium of the intestine a gene can produce a substance that keeps another switched off, and that a sugar can remove it. A cell could thus be imagined as a multitude of switches, each on or off according to the state of some others. A human being possesses thousands of them, and nobody had any idea how they were connected.
 
-Stuart Kauffman was studying medicine in San Francisco, and he asked himself a question that his teachers thought peculiar. He asked how precise those connections had to be for the cell to behave in an orderly way. The ordinary answer was that they had to be extremely precise, and that selection had perfected them one by one. He tried connecting them at random. To every gene he assigned two other genes, drawn by lot, and any rule whatever for responding to their state. Then he had the cards punched and entrusted the network to a computer.
+How precise did those connections have to be for the cell to behave in an orderly way? His teachers judged the question a strange one. The ordinary answer was that they had to be very precise indeed, and that selection had perfected them one by one. Kauffman had connected them at random, and he entrusted the network to a computer.
 
-One might have foreseen complete disorder. Instead the network almost at once entered a short cycle, and repeated it without variation. He tried other networks, built with other draws, and the result was the same. In 1969 he published it in the *Journal of Theoretical Biology*, in an article of thirty pages on the stability of genetic networks built at random. He maintained that a part of the order of living beings might not have been produced by selection, for the reason that it was already present when selection began.
+One might have predicted complete disorder. Instead the network almost at once entered a short cycle, and repeated it without variation. He tried other networks, built with other draws, and the result was the same. In 1969 he published it in the *Journal of Theoretical Biology*, in an article of thirty pages on the stability of genetic nets built at random. He maintained that a part of the order of living things might not have been produced by selection, for the reason that it was already present when selection began.
 
 ## A hundred lamps {#sentieri}
 
-Along the paths of Themis Ilex had one of Kauffman’s networks before his eyes. Every lamp was lit or out. Every apprentice watched two of them, chosen on the first evening, and possessed a rule that laid down what to do in each of the four possible cases. At every stroke of the bell, that is every half hour, all of them looked and all of them acted at the same instant. The rules had been invented without consultation, and they never changed.
+Along the paths of Themis Ilex had one of Kauffman’s networks before his eyes. Every lamp was lit or out. Every apprentice watched two of them, chosen on the first evening, and possessed a rule that established what to do in each of the four possible cases; at every stroke of the bell, that is every half hour, all of them looked and all of them acted at the same instant. The rules had been invented without consultation, and never changed.
 
 ```banco nome=sentieri titolo="The lamps of the paths" vista=lamps
 // A hundred lamps, each governed by an apprentice who watches some of the others.
@@ -33,15 +33,15 @@ show "strokes before the pattern repeats" cycle(L);
 show "lamps altered by a single inversion" touched(L);
 ```
 
-In the drawing every row is a stroke and every column a lamp. After about ten rows most of the columns become uniform. On average three lamps in four are still for ever, and the others repeat a pattern that in half of the cases does not exceed five strokes. Another sample corresponds to another crew, with other whims. The lamps that stop are different ones, their quantity is similar.
+In the drawing every row is a stroke and every column a lamp. After about ten rows the greater part of the columns becomes uniform. On average three lamps out of four remain still, and the others repeat a pattern that in half of the cases does not exceed five strokes. Another sample corresponds to another crew, with other whims. The lamps that stop are different, their quantity is similar.
 
-That the pattern should repeat sooner or later is no surprise. The rules are fixed, and the state of all the lamps at one stroke determines the state at the next. The possible states are finite in number. When one that has already been seen returns, everything that had followed it returns as well.
+That the pattern should sooner or later repeat itself is not surprising. The rules are fixed, the state of all the lamps at one stroke determines the state at the next, and the possible states are finite in number. When one already seen comes back, everything that had followed it comes back too.
 
 ```figura nome=stati
 The states of three lamps. Another choice of the rules would give other arrows, and always at least one ring.
 ```
 
-The surprise concerns the length. A hundred lamps can be in $2^{100}$ states, a number of thirty-one digits. A network that wandered through them at random would have to wait a very long time before meeting one that it had already seen.
+The surprise concerns the length. A hundred lamps can be in $2^{100}$ states, a number of thirty-one digits. A network that ran through them at random would have to wait a very long time before meeting one already seen.
 
 ```calcolo titolo="The expected duration of disorder"
 If every state led to another chosen at random among them all, the cycle would have a median length of about
@@ -53,21 +53,21 @@ with $N$ lamps. For $N = 100$ this gives $2^{49} \approx 5.6 \cdot 10^{14}$ stro
 
 ## The origin of the frost {#gelo}
 
-Cyperus, the clerk of the health office, who was fond of lists, proposed to write down all the possible rules. Whoever watches two lamps can see them in four states, and answers each of these in two ways. There are sixteen rules.
+Cyperus, the clerk of the office of health, loved lists, and proposed writing out all the possible rules. Whoever watches two lamps can see them in four states, and to each he answers in two ways. The rules are sixteen.
 
 ```figura nome=regole
 The sixteen rules for an apprentice who watches two lamps. The four squares are the answers to the four states.
 ```
 
-The list contained the explanation. Two rules always answer in the same way, and one lamp in eight is therefore still from the first evening. In twelve rules one of the two states of a watched lamp decides the answer by itself. An apprentice who lights his own lamp when at least one of the two is lit has no need to look at the second, if the first is lit. Kauffman calls rules of this type canalizing. Only two in sixteen, the one that says to light the lamp if the two are alike and the one that says to light it if they are different, always oblige the apprentice to look at both.
+The list contained the explanation. Two rules always answer in the same way, and one lamp in eight is therefore still from the first evening. In twelve rules one of the two states of a lamp that is watched decides the answer by itself: an apprentice who lights his own when at least one of the two is lit has no need to look at the second, if the first is lit. Kauffman calls rules of this type canalising. Only two in sixteen, that of lighting if the two lamps are alike and that of lighting if they are different, oblige one always to look at both.
 
-The lamps that are still bring others to a stop. An apprentice who watches one that never moves has in effect a single lamp to follow. If his rule is canalizing, and the motionless state is the one that decides, he stops as well, and whoever watches him finds himself in the same condition.
+The still lamps stop the others. An apprentice who watches a motionless one has in fact a single lamp to follow; if his rule is canalising, and the motionless state is the one that decides, he stops as well, and whoever watches him finds himself in the same condition.
 
 ```figura nome=gelo
 A network of a hundred lamps. At every pass those stop that watch only lamps which are still, or one that is enough to decide.
 ```
 
-The process leaves behind it a motionless region that crosses the whole island, and inside it some groups of lamps that are still free. These groups no longer communicate, because every way from one to another passes through lamps that do not change. Each repeats its own short cycle on its own account. The preceding chapter had shown that a search succeeds only if the system is divided into independent parts. Here the division comes about by itself.
+The process leaves behind it a motionless region that crosses the whole island, and within it a few groups of lamps that are still free. These groups no longer communicate, because every road between one and another passes through lamps that do not change. Each repeats its own short cycle on its own account. The previous chapter had shown that a search succeeds only if the system is divided into independent parts. Here the division comes about by itself.
 
 ```avanzato titolo="The extent of the frost"
 Let $f$ be the share of lamps that are known to be still. A watched lamp is still with probability $f$. If among the $K$ watched there are $k$ that are still, the rule is reduced to a function of the other $K - k$, with $2^{K-k}$ independent answers, and it is constant with probability $2 \cdot 2^{-2^{K-k}}$. In a very large network the share at the next pass is
@@ -79,9 +79,9 @@ With $K = 2$ one obtains $f' = \frac{1}{8}(1-f)^2 + f(1-f) + f^2$, and starting 
 
 ## A lamp lit by mistake {#errore}
 
-On the sixth evening an apprentice fell asleep, and his lamp stayed lit when it should have been out. Ilex wished to know how many others would be altered by it. The question resembles the one that the doctor Silene asked about diseases, and it is treated in the same way. One imagines two identical islands, which differ by a single lamp, and at every stroke one counts how many are different.
+On the sixth evening an apprentice fell asleep, and his lamp stayed lit when it should have been out. How many others would be altered by it? Ilex wished to know, and the question resembles the one that the doctor Silene asked about diseases. It is treated in the same way. One imagines two identical islands, which differ by a single lamp, and at every stroke one counts how many are different.
 
-In 1986 Bernard Derrida and Yves Pomeau found a simple calculation. They supposed that at every stroke the apprentices exchanged places and rules. No real network behaves like this, and in a very large network the assumption leads to the right result, because two distinct histories almost always meet different lamps.
+In 1986 Bernard Derrida and Yves Pomeau found a simple calculation. They supposed that at every stroke the apprentices exchanged places and rules. No real network behaves like this; and yet in a very large network the hypothesis leads to the right result, because two distinct histories almost always meet different lamps.
 
 ```calcolo titolo="The difference after a stroke"
 Let $d$ be the share of lamps that differ between the two islands. An apprentice who watches $K$ of them sees them all alike with probability $(1 - d)^K$, and in that case he acts in the same way on the two islands. If at least one is different he consults two different lines of his own rule, and the answers differ once in two times. At the next stroke
@@ -99,13 +99,13 @@ and the solution between zero and one is $d = (3 - \sqrt{5})/2 \approx 0.382$.
 The share of lamps that differ after a stroke, against the share before it. Where the curve meets the diagonal the difference no longer changes.
 ```
 
-The coefficient $K/2$ has a meaning that the reader will meet again in chapter 6. It is the average number of lamps that an altered lamp alters in its turn, and the threshold is one, as for a contagion. With two lamps watched the island lies exactly on the threshold. The mistake of one apprentice dies out eighty-eight times in a hundred, and in the remaining cases it alters few lamps. With three watched it spreads in more than half of the cases, and when it spreads the paths of the two islands have almost nothing left in common.
+The coefficient $K/2$ has a meaning that the reader will find again in chapter 6. It is the mean number of lamps that an altered lamp alters in its turn, and the threshold is one, as in a contagion. With two lamps watched the island lies exactly on the threshold. The mistake of an apprentice dies out eighty-eight times in a hundred, and in the remaining cases alters few lamps; with three watched it spreads in more than half of the cases, and when it spreads the paths of the two islands have almost nothing left in common.
 
 ```figura nome=diffusione
 The lamps altered by the mistake of a single apprentice, in four hundred networks of four hundred lamps for every value of K.
 ```
 
-This can be verified in the preceding bench, by moving the first slider. With no lamp watched, or with one, the paths are almost dead, and no pattern appears in them. With three the share that is still falls to a few lamps, and the pattern does not repeat within the time of the observation. With four the drawing looks like snow. Between rigidity and disorder there is a narrow band, in which a network preserves a structure and still possesses something that changes.
+The first slider of the previous bench allows one to verify it. With no lamp or one lamp watched the paths are almost dead, and no pattern appears on them. With three the share that is still falls to a few lamps, and the pattern does not repeat itself within the time of observation. With four the drawing looks like snow. Between rigidity and disorder there is a thin band, in which a network keeps a structure and still possesses something that changes.
 
 ```laboratorio nome=lamps
 The wood with its lamps lit, to be touched one by one. For small networks the map of all the states can be seen, divided into its basins.
@@ -113,9 +113,9 @@ The wood with its lamps lit, to be touched one by one. For small networks the ma
 
 ## The preference of the apprentices {#preferenza}
 
-The mechanic Alnus observed that two lamps were few. The apprentices of the upper terrace watched four, and their paths were equally quiet. On examining the rules he noticed that they were less varied. Those apprentices were sleepy, and in almost every case their answer was to leave the lamp out.
+The apprentices of the upper terrace watched four lamps, the mechanic Alnus observed, and their paths were just as calm. On examining their rules he noticed that they were less varied. Those apprentices were sleepy, and in almost every case their answer was to leave the lamp out.
 
-The frequency with which the rules give the most common answer is a second way to order. If it is $p$, two answers taken at random from a rule are different with probability $2p(1-p)$ instead of one half. The average number of lamps altered by a single one becomes $2p(1-p)K$, and there is order when it is less than one.
+The frequency with which the rules give the most common answer is a second road towards order. If it is $p$, two answers taken at random from a rule differ with probability $2p(1-p)$ instead of one half. The mean number of lamps altered by a single one becomes $2p(1-p)K$, and there is order when it is less than one.
 
 ```figura nome=preferenze
 The border between order and disorder, according to the number of lamps watched and the prevalence of one answer.
@@ -138,21 +138,21 @@ show "lamps that stay still" still(L);
 show "lamps altered at the end" touched(L);
 ```
 
-With four lamps watched the threshold falls at $p = 0.85$. The simulations confirm it. The lamps that are still number fifteen in a hundred when $p$ is 0.75, and almost ninety when it is 0.85. The passage is rapid, and whoever observed only the paths could not say whether the apprentices watch few lamps or many with little interest.
+With four lamps watched the threshold falls at $p = 0.85$, and the simulations confirm it: the still lamps are fifteen in a hundred when $p$ is 0.75, and almost ninety when it is 0.85. The passage is rapid. Whoever observed only the paths could not say whether the apprentices watch few lamps, or many with little interest.
 
-Real genes are often commanded by more than two others, and they behave like the sleepy apprentices. A collection of rules derived from experiments on various organisms, published in 2002, contained none that was not canalizing. Kauffman and three colleagues made use of it the following year for the network of the genes of yeast, and in 2004 they proved that networks governed by rules of that type, nested one inside another, remain on the side of order whatever the number of commands. In that case the stability derives from a property of the rules. Whether this property is in its turn a gift of chemistry or a result of selection is a question that the network cannot settle.
+Real genes are often commanded by more than two others, and behave like the sleepy apprentices. A collection of rules obtained from experiments on various organisms, published in 2002, contained only canalising ones. Kauffman and three colleagues used it the following year for the network of the genes of yeast, and in 2004 proved that networks governed by rules of that type, nested one inside the other, remain on the side of order whatever the number of commands. In that case stability derives from a property of the rules. Whether that property is in its turn a gift of chemistry or a result of selection is a question that the network cannot settle.
 
 ## The cook’s pan {#padella}
 
-The cook Laurus, who had been listening for some time, declared that he produced order every day without asking anybody for it. He poured into a pan a thin layer of oil with a little powdered spice and set it on a low flame. For some time the oil remained still. Then, almost suddenly, the powder arranged itself in a pattern of regular cells, all of the same size.
+The cook Laurus, who had been listening for some time, declared that he produced order every day without asking anyone for it. He poured into a pan a thin layer of oil with a little powdered spice and set it on a low flame. For some time the oil stayed still. Then, almost suddenly, the powder arranged itself in a pattern of regular cells, all of the same size.
 
-The study of this phenomenon began in Paris in 1900, with the experiments of Henri Bénard. In 1916 Lord Rayleigh calculated its threshold. The liquid near the bottom is warmer, and for that reason lighter, and tends to rise. Friction and the conduction of heat prevent it from doing so as long as the difference in temperature between the bottom and the top is small. Beyond a precise value the thrust prevails, and the liquid that rises must descend again elsewhere. In a thin and uncovered layer, like that of Bénard and of Laurus, another force has the greater part. The warmer surface has a lower tension, and the liquid on it is drawn towards the cold points. This was understood only in the nineteen-fifties, and the form of the threshold is the same.
+The study of this phenomenon began in Paris in 1900, with the experiments of Henri Bénard, and in 1916 Lord Rayleigh calculated its threshold. The liquid near the bottom is hotter, and therefore lighter, and tends to rise. Friction and the conduction of heat prevent it as long as the difference in temperature between bottom and top is small; beyond a precise value the thrust prevails, and the liquid that rises must come down again elsewhere. In a thin uncovered layer, like that of Bénard and of Laurus, another force plays the greater part. The hotter surface has a lower tension, and the liquid is dragged along it towards the cold points. This was understood only in the 1950s, and the form of the threshold is the same.
 
 ```figura nome=celle
 A liquid between two plates, under the threshold and beyond it. Neighbouring cells turn in opposite directions.
 ```
 
-Grégoire Nicolis and Ilya Prigogine placed this experiment at the beginning of their book on complexity, because it contains three notable facts in a small space. A cell is about a millimetre wide and contains a number of molecules of the order of $10^{20}$, which move together although the forces between them act at distances ten million times smaller. The threshold is the same every time the trial is repeated. The direction in which a given cell turns may instead be one or the other, and no measurement made beforehand allows anyone to foresee it.
+Grégoire Nicolis and Ilya Prigogine placed this experiment at the beginning of their book on complexity, because it contains three remarkable facts in little space. A cell is about a millimetre wide and contains a number of molecules of the order of $10^{20}$, which move together although the forces between them act at distances ten million times smaller. The threshold is the same every time the test is repeated. The direction in which a given cell turns, instead, may be the one or the other, and no measurement made beforehand allows it to be predicted.
 
 ```banco nome=padella titolo="The threshold and the choice" vista=time
 // The speed with which a cell of liquid heated from below turns.
@@ -177,15 +177,15 @@ show "final speed" x;
 The possible states of the liquid as the heating grows. The dashed line is a state that the smallest disturbance abandons.
 ```
 
-A disturbance of two hundredths, positive or negative, leads to two opposite final states. If an asymmetry is added the direction is decided in advance, and a greater disturbance is needed to change it. Chance chooses between alternatives that physics has made ready, and the choice remains engraved in the system even when its cause has vanished.
+A disturbance of two hundredths, positive or negative, leads to two opposite final states. When an asymmetry is added the direction is decided in advance, and a greater disturbance is needed to change it. Chance chooses among alternatives that physics has prepared. The choice remains engraved in the system even when its cause has disappeared.
 
-The pan and the paths differ on one essential point. The apprentices follow fixed rules and their order requires nothing else. The cells last as long as the flame is lit. As soon as it is put out the heat spreads and the pattern disappears. Prigogine called structures of this kind dissipative, since they exist at the expense of a flow of energy. An organism belongs to the same family, and so does the atmosphere of a planet heated by a star.
+The pan and the paths differ in an essential point. The apprentices follow fixed rules and their order requires nothing else, while the cells last as long as the flame is lit. As soon as it is put out the heat spreads and the pattern vanishes. Prigogine called structures of this kind dissipative, which exist at the expense of a flow of energy. An organism belongs to the same family, and so does the atmosphere of a planet heated by a star.
 
 ## The limits of selection {#selezione}
 
-Silene was not wholly convinced. She granted that the lamps stopped by themselves, and observed that many things on the island had been improved with patience, one attempt after another. If selection is able to preserve every improvement, it might clear spontaneous order out of the way when it is useless and replace it with something better.
+Silene was not entirely convinced. She granted that the lamps stopped by themselves, but on the island many things had been improved with patience, one attempt after another. If selection is able to keep every improvement, she observed, it could clear away spontaneous order when it is useless and replace it with something better.
 
-Kauffman examined the matter with a second model, in which the fitness of an organism is the mean of the contributions of $N$ traits, and the contribution of each depends on itself and on $K$ others. Chapter 9 will use it for two species that pursue each other. Here the species is alone. It tries one change at a time, keeps it if it is advantageous, and comes to a halt when no single change improves it.
+Kauffman examined the question with a second model, in which the fitness of an organism is the average of the contributions of $N$ traits, and the contribution of each depends on itself and on $K$ others. Chapter 9 will use it for two species that chase each other. Here the species is alone. It tries one modification at a time, keeps it if it is advantageous, and stops when no single modification improves it.
 
 ```banco nome=altezza titolo="A species alone" vista=curve
 // A species climbs on a landscape that nobody else moves.
@@ -202,23 +202,23 @@ let R = race(A, B, 0, 250);
 show "height reached" fitness(R, 1);
 ```
 
-A combination taken at random is worth one half on average. Without links the species reaches 0.67, and with two or four links 0.71. A few links therefore create better combinations than independent traits can offer, and the climb finds them. If they are increased further the landscape becomes rugged. The summits are very numerous and almost all of them low, and the species stops on the first. With twenty-three links, the greatest number for twenty-four traits, it comes to a halt at 0.62.
+A combination taken at random is worth one half on average. Without links the species reaches 0.67, and with two or four links 0.71: a few links therefore create combinations better than those that independent traits can offer, and the climb finds them. When they are increased further the landscape becomes rugged. The summits are very many and almost all low, and the species stops on the first. With twenty-three links, the maximum for twenty-four traits, it stops at 0.62.
 
 ```figura nome=cime
 The average height of the summits reached by a species, according to the links between its traits. One half is the value of a combination taken at random.
 ```
 
-If every trait depends on all the others the situation grows worse as their number increases. The height of the summits reached falls towards one half, and a very complicated species ends up, after the whole of its history, a little above a combination drawn by lot. Kauffman speaks of a complexity catastrophe. To this a second limit is added. Every generation introduces copying errors, and beyond a certain quantity of information selection can no longer eliminate them as rapidly as they are produced. Manfred Eigen calculated it in 1971, and chapter 10 will show how some short messages can get round it by helping one another in a circle. In both cases the organism possesses the typical properties of the set from which it comes, and selection is not enough to take it away from them.
+If every trait depends on all the others the situation worsens as their number grows. The height of the summits reached falls towards one half, and a very complicated species ends by finding itself, after the whole of its history, a little above a combination drawn by lot. Kauffman speaks of a complexity catastrophe. A second limit is added to it: every generation introduces copying errors, and beyond a certain quantity of information selection is no longer able to eliminate them as rapidly as they are produced. Manfred Eigen calculated it in 1971, and chapter 10 will show how some short messages can get round it by helping one another in a ring. In both cases the organism has the typical properties of the ensemble from which it comes, and selection is not enough to take it away from them.
 
-Hence his conclusion, which is among his most debated theses. When an ordered trait is found in almost all living beings there are two explanations. Selection may have produced it, or it may have been unable to avoid it. To distinguish them one needs to know what order would be found in any case, and to know that one must build a set of systems at random and measure it.
+Hence Kauffman’s conclusion, which is among his most debated theses. When an orderly trait is found in almost all living things there are two explanations: selection may have produced it, or it may not have been able to avoid it. To tell them apart one must know what order would be found in any case. And to know it one must build an ensemble of random systems, and measure it.
 
 ## The value of order for free {#limiti}
 
-Kauffman had found a second gift in his network. A network usually has several different cycles, and which of them is reached depends on the initial state. He proposed that each cycle corresponded to a type of cell. A cell of the liver and one of the skin have the same genes and keep some different ones switched on, like two cycles of the same network. In his simulations the number of cycles grew roughly as the square root of the number of genes. The human genome was then thought to hold a hundred thousand genes, whose square root is 316, and about two hundred and fifty types of cell were counted. Yeast and bacteria seemed to lie on the same line.
+In his own network Kauffman had found a second gift. A network usually has several different cycles, and which one is reached depends on the initial state. He proposed that each cycle corresponded to a type of cell: a cell of the liver and one of the skin have the same genes and keep different ones switched on, like two cycles of the same network. In his simulations the number of cycles grew roughly as the square root of the number of genes. For man a hundred thousand genes were then estimated, whose root is 316, and about two hundred and fifty types of cell were counted. Yeast and bacteria seemed to fall on the same line.
 
-The agreement has proved to be largely illusory. The human genes that produce proteins are about twenty thousand. In 2003 Björn Samuelsson and Carl Troein proved moreover that in networks with two connections the number of cycles grows more rapidly than any power of $N$. The simulations had found few of them because they started from few initial states, and the rare cycles escaped. The square root was a property of the sampling.
+The agreement has proved to be largely illusory. The human genes that produce proteins are about twenty thousand. In 2003 Björn Samuelsson and Carl Troein also proved that in networks with two connections the number of cycles grows more rapidly than any power of $N$; the simulations had found few of them because they started from few initial states, and the rare cycles escaped. The square root was a property of the sampling.
 
-The episode contains a warning that will return for the Earth. A simple model can reproduce an observed number for reasons that have no relation to the phenomenon. The rest of the building has remained standing. Derrida’s threshold has been verified, the motionless region exists, and the prevalence of canalizing rules has been found in the data. What is obtained in exchange for nothing is a typical behaviour, and typical behaviour must be calculated with the same care with which one would calculate an effect of selection.
+The story contains a warning that will return for the Earth. A simple model can reproduce an observed number for reasons that have nothing to do with the phenomenon. The rest of the building has remained standing: Derrida’s threshold has been verified, the motionless region exists, and the prevalence of canalising rules has been found in the data. What is obtained in exchange for nothing is a typical behaviour, and it must be calculated with the same care with which one would calculate an effect of selection.
 
 ## Four forms of order {#paragone}
 
@@ -230,25 +230,25 @@ The episode contains a warning that will return for the Earth. A simple model ca
 | Outcome of a small disturbance | It is corrected | It dies away, or causes a new jump | It almost always dies away | It dies away, after the choice |
 | Cause of destruction | Too long a delay | Too many connections | Too many lamps watched | The interruption of the flow |
 
-The second row separates the first two cases from the others. The lamps return to their own pattern after almost every mistake, and one might say that they maintain it. There is however no measurement of how far they have moved away from it, and no action directed at reducing the distance. An observer who knew only the behaviour might attribute to the paths a regulator that they do not have. Stability is a clue to regulation, and does not constitute a proof of it.
+The second row separates the first two cases from the others. The lamps return to their own pattern after almost every mistake, and one might say that they maintain it. And yet nobody measures how far they have strayed from it, and no action is directed at reducing the distance. An observer who knew only the behaviour might attribute to the paths a regulator that they do not have. Stability is a clue to regulation, and does not constitute a proof of it.
 
-For the biosphere the consequence is precise. A planet with many organisms, many substances and many relations has a typical behaviour, which may include a considerable stability. Before concluding that life regulates the Earth one needs to know what a similar planet would do, with relations assigned at random. Chapter 14 will build many of these planets and will count how many remain habitable. It should also be remembered that the real relations have not been drawn by lot, and that a random set is a term of comparison and nothing more.
+For the biosphere the consequence is precise. A planet with many organisms, many substances and many relations has a typical behaviour, which may include a considerable stability, and before concluding that life regulates the Earth one must know what a similar planet would do, with relations assigned at random. Chapter 14 will build many of these planets and count how many remain habitable. One must also remember that the real relations were not drawn by lot. A random ensemble is a term of comparison, and nothing more.
 
 ## From the island to the Earth {#terra}
 
-The pan of Laurus is also found in the sky. The air warmed at the equator rises, moves towards the poles, cools and comes down again at about thirty degrees of latitude, where many deserts lie. The mantle, under the continents, does the same over hundreds of millions of years. The rains and the drift of the continents derive from cells that no living being has produced.
+Laurus’s pan is also found in the sky. The air heated at the equator rises, moves towards the poles, cools and comes down again at about thirty degrees of latitude, where many deserts are found. The mantle, beneath the continents, does the same in hundreds of millions of years. The rains and the drift of the continents derive from cells that no living thing has produced.
 
 ```figura nome=isola_3
 The third loop of the island, the lamps, and what answers to it on the Earth.
 ```
 
-Whoever wished to credit Gaia with the order of the Earth would first have to subtract this part. A planet without inhabitants would equally have regular winds, currents, seasons and clouds arranged in bands. It would also have regions that never move and regions that change, like the paths of the wood. The contribution of life begins from what is left when spontaneous order has been taken out of the account. How great it is cannot be guessed, and one must calculate what the Earth would do without its inhabitants.
+Whoever wished to attribute the order of the Earth to Gaia should first subtract this part. A planet without inhabitants would equally have regular winds, currents, seasons and clouds arranged in bands; it would also have motionless regions and regions that change, like the paths of the wood. The contribution of life begins with what remains when spontaneous order has been taken out of the account. How great it is cannot be guessed. One must calculate what the Earth would do without its inhabitants.
 
 ## The apprentices’ pockets {#tasche}
 
-Ilex wrote three lines in the logbook, one for the engine, one for the tanks and one for the lamps. Beside each he noted the cause. A design, a search, the ordinary behaviour of a multitude. He left the next line blank, like the governor’s.
+Ilex wrote three lines in the register, one for the engine, one for the tanks and one for the lamps, and beside each he noted the cause: a design, a search, the ordinary behaviour of a multitude. The next line he left blank, like that of the governor.
 
-The following morning he met the apprentices who had finished their shift. Instead of going to bed they were heading down to the eastern shore, on the side of the volcano, and they walked with difficulty because their pockets were full of white stones. He asked what they did with them. One of them answered that the stones stayed where they were, and that it was the shapes that walked. Ilex followed them.
+The following morning he met the apprentices who had finished their shift. Instead of going to sleep they were going down towards the eastern shore, on the side of the volcano, and they walked with difficulty because their pockets were full of white pebbles. He asked what they did with them. One of them answered that the pebbles stayed where they were, and that it was the patterns that walked. Ilex followed them.
 
 ## Exercises {#esercizi}
 

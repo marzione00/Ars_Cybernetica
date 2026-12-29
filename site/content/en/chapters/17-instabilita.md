@@ -6,15 +6,15 @@ copertina: brina
 
 ## Stones fallen into a warm sea {#pietre}
 
-In the rocks of Australia, of Namibia and of many other lands there is a layer that geologists were unable to explain. It is an extremely fine mud, laid down on the bottom of a calm sea, in which pebbles and boulders are embedded. No river carries a boulder out to sea. The only thing able to do so is a glacier, which gathers it on the land, drags it into the sea and lets it fall when it melts. The rocks are between six and seven hundred million years old. Their magnetism says that at the time of their deposition they were near the equator, and above the layer with the boulders there extends, almost everywhere, a limestone like those that form in warm seas.
+No river carries a boulder out to sea. The only thing able to do so is a glacier, which gathers it on the land, drags it into the sea and lets it fall when it melts. In the rocks of Australia, of Namibia and of many other lands there is a layer that geologists were unable to explain: an extremely fine mud, laid down on the bottom of a calm sea, in which pebbles and boulders are embedded. The rocks are between six and seven hundred million years old. Their magnetism says that at the time of their deposition they were near the equator, and above the layer with the boulders there extends, almost everywhere, a limestone like those that form in warm seas.
 
-In 1964 Brian Harland, who had found the same layers in the islands of Svalbard, maintained that the ice had reached the tropics. Few believed him. In those same years in Leningrad Mikhail Budyko was studying the balance of heat of the Earth, and wondered what would happen if the ice were to spread. In 1969 he published the result, and in the same year the American William Sellers arrived on his own account at a similar one. Beyond a certain extent the ice would no longer have stopped. It would have covered the whole planet, and the Earth covered with ice would have remained so, under the same Sun that keeps it temperate today.
+In 1964 Brian Harland, who had found the same layers in the islands of Svalbard, maintained that the ice had reached the tropics. Few believed him. In those same years in Leningrad Mikhail Budyko was studying the balance of heat of the Earth, and wondered what would happen if the ice were to spread. In 1969 he published the result, and in the same year the American William Sellers arrived on his own account at a similar one. Beyond a certain extent the ice would no longer have stopped. It would have covered the whole planet, and the Earth would have remained so, white, under the same Sun that keeps it temperate today.
 
-Budyko regarded the thing as a curiosity of the calculation. Since an Earth in that state had no way of leaving it, and since the Earth was plainly outside it, it could never have entered.
+Budyko regarded the thing as a curiosity of the calculation. An Earth in that state had no way of leaving it. The Earth was plainly outside it, and could never have entered.
 
 ## The balance of heat {#calore}
 
-Budyko’s calculation can be reduced to a single line. The temperature increases when the Earth absorbs more heat than it emits. The heat emitted grows regularly as the temperature grows. The heat absorbed depends on the colour. An Earth without ice sends back towards space three tenths of the light that it receives, a white Earth seven tenths, and between the two conditions the passage takes place within a few degrees.
+The temperature increases when the Earth absorbs more heat than it emits. To this single line Budyko’s calculation can be reduced. The heat emitted grows regularly as the temperature grows, the heat absorbed depends on the colour. An Earth without ice sends back towards space three tenths of the light that it receives, a white Earth seven tenths, and between the two conditions the passage takes place within a few degrees.
 
 ```figura nome=calore
 The heat absorbed and the heat emitted, according to the average temperature. Where the curves meet the temperature does not change.
@@ -53,13 +53,13 @@ At fifteen degrees ice is scarce and $b$ is almost nil. The bracket is negative 
 
 ## The ball and the valley {#valle}
 
-The mechanic Alnus found it easier to think of a ball on a piece of ground. Its position is the temperature, the slope is the speed with which it changes. The stable climates are valleys.
+The mechanic Alnus found it easier to think of a ball on a piece of ground. The position of the ball is the temperature, the slope is the speed with which it changes. The stable climates are valleys.
 
 ```figura nome=valle
 The ground on which the temperature moves, while the light of the Sun decreases.
 ```
 
-The drawing makes clear a difference that words confuse. As long as the temperate valley exists, a disturbance can drive the ball out of it if it is large enough. When the valley has disappeared the ball sets off by itself. In the first case the climate changes through a cause and the cause is proportionate to the effect, or nearly so. In the second the last decrease of the light may be as small as one pleases. Whoever looked for the cause of the disaster in what immediately preceded it would find nothing adequate.
+As long as the temperate valley exists, a disturbance can drive the ball out of it if it is large enough. When the valley has disappeared the ball sets off by itself. It is a difference that words confuse. In the first case the climate changes through a cause, and the cause is proportionate to the effect, or nearly so; in the second the last decrease of the light may be as small as one pleases. Whoever looked for the cause of the disaster in what immediately preceded it would find nothing adequate.
 
 ```avanzato titolo="The height of the ground"
 The speed of the temperature can be written as the slope, with its sign changed, of a function $U$,
@@ -102,11 +102,11 @@ run 1000;
 show "temperature at the end" T;
 ```
 
-Starting from a light of 0.8 and from forty degrees below zero, and bringing it to 1.2, the Earth remains frozen. One has to go beyond 1.25. It is the hysteresis that the reader has already seen twice. Budyko was therefore right about everything that the calculation contained. The frozen Earth cannot leave that state with the help of the Sun alone.
+Starting from a light of 0.8 and from forty degrees below zero, and bringing it to 1.2, the Earth remains frozen. One has to go beyond 1.25. It is the hysteresis that the reader has already seen twice. Budyko was right about everything that the calculation contained: with the help of the Sun alone the frozen Earth cannot leave that state.
 
 ## The way out {#uscita}
 
-The way out lay in what the calculation did not contain. Walker, Hays and Kasting had hinted at it in 1981, in the article on the thermostat of the rocks, and in 1992 Joseph Kirschvink made of it an explanation of the ancient glaciations. Under the ice the rain ceases. The rocks are no longer wetted, and the thermostat of the preceding chapter stops consuming carbon dioxide. The volcanoes take no notice. At the present rate they would pour out in twenty million years as much gas as the whole of the air that we breathe. Without anything to remove it, it accumulates, and retains an ever greater part of the heat.
+Under the ice the rain ceases. The rocks are no longer wetted, and the thermostat of the preceding chapter stops consuming carbon dioxide. The volcanoes take no notice. The way out lay in what the calculation did not contain: Walker, Hays and Kasting had hinted at it in 1981, in the article on the thermostat of the rocks, and in 1992 Joseph Kirschvink made of it an explanation of the ancient glaciations. At the present rate the volcanoes would pour out in twenty million years as much gas as the whole of the air that we breathe. Without anything to remove it, the gas accumulates, and retains an ever greater part of the heat.
 
 ```figura nome=uscita
 The temperature of a frozen Earth while the carbon dioxide accumulates.
@@ -114,7 +114,7 @@ The temperature of a frozen Earth while the carbon dioxide accumulates.
 
 In our calculation seven and a half doublings are needed, that is about a hundred and ninety times the quantity of today. Paul Hoffman and his colleagues, who in 1998 gathered the evidence in Namibia and made the hypothesis famous, estimated about three hundred and fifty. Other calculations require even more, and the point is debated. When the ice gives way, the gas is still all in the air. The temperature passes in a few centuries from twenty below zero to more than thirty degrees. A warm and acid rain falls on the rocks crushed by the glaciers, and the rivers pour into the sea an enormous quantity of calcium. The limestone that covers the boulders of the ancient glaciers would be what is left of it.
 
-Thus the thermostat that in a century can do nothing, and that for the ice was too slow, becomes the only force able to overcome it. It needed time, and the ice, which had extinguished everything else, left it as much as it wanted.
+The thermostat that in a century can do nothing, and that for the ice was too slow, becomes the only force able to overcome it. It needed time. The ice, which had extinguished everything else, left it as much as it wanted.
 
 ## A thermostat that finds no rest {#ghiacci}
 
@@ -151,13 +151,13 @@ show "temperature at the end" T;
 show "doublings at the end" g;
 ```
 
-The path in the plane is a closed round. The Earth freezes, accumulates gas, melts, consumes the gas and freezes again. The thermostat of the rocks is not out of order. It punctually brings the system back towards its own value, and its own value lies beyond the threshold. Chapter 1 had shown a governor that oscillates because of a delay. Here the oscillation arises from the fact that between the two states there is no intermediate one.
+The Earth freezes, accumulates gas, melts, consumes the gas and freezes again. The path in the plane is a closed round. The thermostat of the rocks is not out of order: it punctually brings the system back towards its own value, and its own value lies beyond the threshold. Chapter 1 had shown a governor that oscillates because of a delay. Here the oscillation arises from the fact that between the two states there is no intermediate one.
 
-The rocks tell of two extreme glaciations, separated by some tens of millions of years, and then no more. It has been proposed that a mechanism of this type explains them. It may also be maintained, and geology allows it, that some strip of sea always remained open. The algae survived, and under a thick ice everywhere one does not understand how.
+The rocks tell of two extreme glaciations, separated by some tens of millions of years, and of no other. It has been proposed that a mechanism of this type explains them. It may also be maintained, and geology allows it, that some strip of sea always remained open. The algae survived. Under an ice that was thick everywhere one does not understand how.
 
 ## The noise and the rhythm {#rumore}
 
-The glaciations of the last few million years were much milder and much more numerous. In the last million they followed one another roughly every hundred thousand years, and this rhythm is that with which the orbit of the Earth becomes more or less elongated. The variation of the light that results from it is extremely small. It seemed impossible that it should be enough.
+The glaciations of the last few million years were much milder and much more numerous. In the last million they followed one another roughly every hundred thousand years, which is the rhythm with which the orbit of the Earth becomes more or less elongated. The variation of the light that results from it is extremely small. It seemed impossible that it should be enough.
 
 On a night in February 1980 two physicists of Rome, Roberto Benzi and Angelo Vulpiani, tried out on the computer an idea that they were discussing with Giorgio Parisi and Alfonso Sutera. They took a climate with two states, applied to it the weak rhythm of the orbit and added to it the disorder of the weather. The rhythm, by itself, did nothing. Nor did the disorder. Together they led the climate from one state to the other with regularity. In the same months Catherine Nicolis was arriving in Brussels at the same idea, which is found in the book by Nicolis and Prigogine. In Rome they called it stochastic resonance.
 
@@ -188,9 +188,9 @@ show "state at the end" x;
 The agreement between the climate and the rhythm, according to the intensity of a wholly random disorder. The measure is zero when the climate ignores the rhythm and a hundred per cent when it always follows it.
 ```
 
-The result is surprising because it reverses a habit. Disorder is usually what hides a signal. Here, in the right measure, it is what reveals it. With too little the rhythm leaves no trace, with too much it is lost. The phenomenon has been observed in electrical circuits, in lasers and in the sense organs of some animals, which perceive signals that are too weak thanks to the noise of the water in which they swim.
+Disorder is usually what hides a signal. Here, in the right measure, it is what reveals it: with too little the rhythm leaves no trace, with too much it is lost. The phenomenon has been observed in electrical circuits, in lasers and in the sense organs of some animals, which perceive signals that are too weak thanks to the noise of the water in which they swim.
 
-For the glaciations, out of which it was born, the explanation has not held. The measurements carried out later in the ice of Antarctica show that the cold accumulates slowly and ends suddenly, with a form that stochastic resonance does not reproduce. The idea was right elsewhere. The opposite case has already been met, a model that reproduced a number for the wrong reason, and it is as well to keep both in mind.
+For the glaciations, out of which it was born, the explanation has not held. The measurements carried out later in the ice of Antarctica show that the cold accumulates slowly and ends suddenly, with a form that stochastic resonance does not reproduce. The idea was right elsewhere. The opposite case has already been met, a model that reproduced a number for the wrong reason. It is as well to keep both in mind.
 
 ## Before the leap {#segnale}
 
@@ -227,7 +227,7 @@ show "temperature" T;
 
 In a deep valley the ball returns quickly. In a valley that is flattening out it lingers. With the light of today, in this model, an unusual year is forgotten in a little more than three years. With the light reduced by ten per cent eight are needed, and near the threshold the time grows without limit. The average temperature, meanwhile, has decreased by ten degrees without any sign of plunging.
 
-This slowing down can be measured in a series of observations, since every year resembles the preceding one more and more. In 2008 Vasilis Dakos and Marten Scheffer, with other colleagues, examined eight abrupt changes of the climate of the past and found it before each of them. The signal has two limits. It appears only when the system slowly approaches a threshold, and is silent when it is a disturbance that hurls it over the ridge. Moreover a valley may become less deep and then return to what it was. The slowing down indicates that a defence is weakening, and does not fix a date.
+The slowing down can be measured in a series of observations, in which every year resembles the preceding one more and more. In 2008 Vasilis Dakos and Marten Scheffer, with other colleagues, examined eight abrupt changes of the climate of the past and found it before each of them. The signal has two limits. It appears only when the system slowly approaches a threshold, and is silent when it is a disturbance that hurls it over the ridge. And a valley may become less deep, then return to what it was. The slowing down indicates that a defence is weakening, and does not fix a date.
 
 ## The same figure three times {#famiglia}
 
@@ -243,13 +243,13 @@ Three systems of a different nature. In each of them the way out does not coinci
 | Cause of the shift of the threshold | The number of men in the crew | The light of the star | The light of the Sun, the gases of the air |
 | The way back | A much larger crew | A much weaker star | Millions of years of volcanoes |
 
-The three columns have in common a mathematical form and little else. The form makes it possible to transfer some predictions, for example that the way back will require more than the way out and that near the threshold the system will slow down. It does not make it possible to transfer the values, nor to conclude that the Earth is ill. An analogy of this kind suggests what to look for, and leaves the whole of the work of finding it to be done.
+The three columns have in common a mathematical form and little else. The form makes it possible to transfer some predictions: that the way back will require more than the way out, for example, and that near the threshold the system will slow down. It does not make it possible to transfer the values, nor to conclude that the Earth is ill. An analogy of this kind suggests what to look for. The work of finding it remains wholly to be done.
 
-To the question that runs through the fourth part the chapter adds an element. An Earth that has frozen at least twice was not protected by a regulator worthy of trust. It returned by a way that depends on the volcanoes, which have no relation to life, and which life passed through in some corner that had remained liquid. Whoever maintains that the Earth is homeostatic must give the word a meaning that comprises this as well. Finally one clarification is needed. The thresholds that are discussed today, those of the ice sheets of Greenland and of Antarctica, of the tropical forests and of the currents of the Atlantic, are different from that of Budyko, concern a warming and are much closer. They have the figure in common with it.
+An Earth that has frozen at least twice was not protected by a regulator worthy of trust. It returned by a way that depends on the volcanoes, which have no relation to life, and which life passed through in some corner that had remained liquid. Whoever maintains that the Earth is homeostatic must give the word a meaning that comprises this as well. It is the element that the chapter adds to the question of the fourth part, and it must be accompanied by a clarification. The thresholds that are discussed today, those of the ice sheets of Greenland and of Antarctica, of the tropical forests and of the currents of the Atlantic, are different from that of Budyko, concern a warming and are much closer. They have the figure in common with it.
 
 ## A sea floor of urchins {#ricci}
 
-The figure does not belong only to the climate. Along the cold coasts of the Pacific there grow seaweeds as tall as trees, and sea urchins eat them. Otters eat the urchins. When the fur hunters reduced the otters to about a thousand, along many stretches the urchins multiplied, and where there had been a submerged wood bare rocks remained.
+Along the cold coasts of the Pacific there grow seaweeds as tall as trees, and sea urchins eat them. Otters eat the urchins. When the fur hunters reduced the otters to about a thousand, along many stretches the urchins multiplied, and where there had been a submerged wood bare rocks remained. The figure does not belong only to the climate.
 
 ```figura nome=ricci
 The seaweed of a sea floor while the urchins increase and while they decrease.
@@ -274,7 +274,7 @@ show "seaweed" V;
 
 With two units of urchins a thick meadow is preserved, and stops at 7.3. A sparse one, starting from 1.5, is eaten down to 0.7. The number of urchins is the same, and it is the past that decides. In 2015 Scott Ling and many colleagues gathered the measurements of thirteen sea floors in eleven regions of the world. The urchins needed to destroy a submerged wood turned out to be about ten times as many as those below which the wood returns.
 
-Another marine population teaches caution. The fishery of the Newfoundland cod, described in chapter 11, was closed in 1992 when a small part of them was left. The fish did not return, and a textbook of 2011 still cites them as a population that has not recovered. In 2024 the fishery was reopened, and in 2026 the Canadian experts judged the population to be in good condition again. Thirty-two years of waiting can be explained by a different valley, out of which something in the end pushed the sphere, and also by a very slow return in the same valley. To those who were watching, for thirty years, the two cases looked the same.
+Another marine population teaches caution. The fishery of the Newfoundland cod, described in chapter 11, was closed in 1992 when a small part of them was left. The fish did not return, and a textbook of 2011 still cites them as a population that has not recovered. In 2024 the fishery was reopened, and in 2026 the Canadian experts judged the population to be in good condition again. Thirty-two years of waiting can be explained by a different valley, out of which something in the end pushed the ball. They can also be explained by a very slow return in the same valley. To those who were watching, for thirty years, the two cases looked the same.
 
 ## From the island to the Earth {#terra}
 
@@ -284,7 +284,7 @@ The ash of Typhon stayed in the sky for ten days, and the frost of the panes did
 The seventeenth loop of the island, the ash, and what answers to it on the Earth.
 ```
 
-The same volcano that cools in a year warms over millions of years, with the gas that the rocks covered by ice no longer consume. Bryum went through the whole story in forty days, and came out of it with a green patch as wide as a hand. From a similar patch, in some sea that had remained open, all animals and all plants descend. That the patch remained is a fact. That it had to remain is not written in any of the equations of this chapter.
+The volcano that cools in a year warms over millions of years, with the gas that the rocks covered by ice no longer consume. Bryum went through the whole story in forty days, and came out of it with a green patch as wide as a hand. From a similar patch, in some sea that had remained open, all animals and all plants descend. That the patch remained is a fact. That it had to remain is not written in any of the equations of this chapter.
 
 Whoever wishes to repeat the story for six billion years can do so in the *Planetary laboratory*, which brings together the equations of the fourth part. With volcanoes and rocks, without any inhabitant, the planet remains habitable from beginning to end. When microbes that hasten the wearing of the stones are added it freezes many times, and the habitable time is reduced to less than half. When the volcanoes are doubled the same microbes leave almost no trace.
 
@@ -294,7 +294,7 @@ Volcanoes, rocks, ice, microbes and daisies. The story of a planet chosen by the
 
 ## The three doors {#porte}
 
-On the thirty-eighth day the sky cleared. Bryum was white to the ridge, and the sun slid over it without entering. Alnus had stopped looking at the thermometer and was watching the stove, whose gas had for a week found no stones left to consume it. On the thirty-ninth day, towards noon, a slab of ice came away from the pane, and an hour later there was none left. In the evening it was hotter inside the greenhouse than in the kitchens.
+On the thirty-eighth day the sky cleared. Bryum was white to the ridge, and the sun slid over it without entering. Alnus had stopped looking at the thermometer. He was watching the stove, whose gas had for a week found no stones left to consume it. On the thirty-ninth day, towards noon, a slab of ice came away from the pane, and an hour later there was none left. In the evening it was hotter inside the greenhouse than in the kitchens.
 
 On the fortieth day the doors were opened. In Hedera everything was dead. In Bellis the daisies were alive, and almost all of them white. In Bryum the mosses were blackened, except for a green patch as wide as a hand, behind the stove. The clerk Cyperus took the three registers and asked which he was to carry to the archive. The steward Ilex replied that he would carry all three, and that from that day on it would always be done so.
 

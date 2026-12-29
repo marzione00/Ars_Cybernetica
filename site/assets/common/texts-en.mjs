@@ -2308,19 +2308,19 @@ export default {
   'batteri che respirano': 'bacteria that breathe',
   'prendono ossigeno e resti, lasciano anidride carbonica': 'take oxygen and remains, leave carbon dioxide',
   'batteri purpurei': 'purple bacteria',
-  'prendono la luce rimasta e lo zolfo ridotto': 'take the light that is left and reduced sulfur',
-  'batteri del solfato': 'sulfate bacteria',
-  'prendono solfato e resti, lasciano zolfo ridotto': 'take sulfate and remains, leave reduced sulfur',
+  'prendono la luce rimasta e lo zolfo ridotto': 'take the light that is left and reduced sulphur',
+  'batteri del solfato': 'sulphate bacteria',
+  'prendono solfato e resti, lasciano zolfo ridotto': 'take sulphate and remains, leave reduced sulphur',
   'produttori di metano': 'methane makers',
   'prendono idrogeno e anidride carbonica': 'take hydrogen and carbon dioxide',
   'Un tappeto microbico in sezione, spesso pochi millimetri: dall’alto cianobatteri, batteri che respirano, batteri purpurei, batteri del solfato e produttori di metano, con il confine dell’ossigeno che di giorno scende e di notte risale':
-    'A microbial mat cut through, a few millimetres thick: from the top cyanobacteria, bacteria that breathe, purple bacteria, sulfate bacteria and methane makers, with the border of the oxygen that goes down by day and rises by night',
+    'A microbial mat cut through, a few millimetres thick: from the top cyanobacteria, bacteria that breathe, purple bacteria, sulphate bacteria and methane makers, with the border of the oxygen that goes down by day and rises by night',
   'In cima la luce è intera. I cianobatteri scompongono l’acqua, e l’ossigeno che ne eliminano scende di un paio di millimetri.':
     'At the top the light is whole. The cyanobacteria split water, and the oxygen that they throw away goes down a couple of millimetres.',
   'Sotto arriva soltanto la luce che i primi non hanno usato, di un colore diverso, e altri batteri sanno servirsene. Più in basso non vi è luce né ossigeno, e si vive dei resti di chi sta sopra.':
     'Below there arrives only the light that the first have not used, of a different colour, and other bacteria know how to make use of it. Lower down there is neither light nor oxygen, and one lives on the remains of those above.',
   'Di notte nessuno produce ossigeno, e il confine risale quasi fino alla superficie. Lo zolfo ridotto lo segue, e chi non può muoversi deve sopportarlo.':
-    'At night nobody produces oxygen, and the border rises almost to the surface. The reduced sulfur follows it, and those who cannot move must bear it.',
+    'At night nobody produces oxygen, and the border rises almost to the surface. The reduced sulphur follows it, and those who cannot move must bear it.',
   // figures/symbiosis/mildness.mjs
   'Tre curve con una cima ciascuna: quanto più spesso l’inquilino viene ereditato, tanto più la cima si sposta verso una pressione debole; una linea verticale segna la pressione oltre la quale chi ospita perde':
     'Three curves with one summit each: the more often the lodger is inherited, the more the summit moves towards a weak pressure; a vertical line marks the pressure beyond which the host loses',
