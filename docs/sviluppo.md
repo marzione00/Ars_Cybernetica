@@ -48,7 +48,11 @@ Le ultime due righe servono per le prove nel browser e per controllare il codice
 
 **Un laboratorio.** Una voce in `LABS` di `tools/pages/frame.mjs`, la pagina in `tools/pages/labs.mjs`, o con `scenePage()` di `unit.mjs` se riempie la finestra, una cartella di `site/assets/` con `main.mjs` e un foglio di stile che portano il nome del laboratorio. La cartella va aggiunta all’ordine di `tests/unit/modules.test.mjs` e alla tabella di [Struttura](struttura.md), le due pagine all’elenco `PAIRS` di `tests/unit/pages.test.mjs`. Ciò che serve anche agli altri laboratori sta in `play/`.
 
-**Una scena in rilievo.** Un’isola è un elenco di altezze, colori e luci, un posto dopo l’altro, che `lay()` di `relief/stage.mjs` passa alla scheda grafica; `show()` le passa ciò che cambia. Dove il browser imita la scheda con un programma, il disegno in rilievo si apre soltanto a richiesta, e la pagina ne ha sempre uno piano. Le due pagine che ne hanno una condividono `play/scene.mjs` e `play/scene.css`.
+**Un esperimento di Insula Nova.** Una voce in `insula/experiments.mjs`, con l’isola di partenza, l’intervento che l’isola di controllo non subisce e i passaggi, e una voce con lo stesso nome in `insula/history.mjs`, con i testi. Le prove lo ripetono su tre isole, e se un passaggio non giunge a termine lo dicono.
+
+**Una voce del lessico.** Nei file di `tools/lexicon/`, uno per campo: nome, significato e corrispondenze nelle due lingue, le sezioni che la spiegano, le voci vicine. La pagina la mette al posto che le spetta nell’alfabeto di ciascuna lingua, e i capitoli citati la elencano alla fine.
+
+**Una scena in rilievo.** Un’isola è un elenco di altezze, colori e luci, un posto dopo l’altro, che `lay()` di `relief/stage.mjs` passa alla scheda grafica; `show()` le passa ciò che cambia. Dove il browser imita la scheda con un programma, il disegno in rilievo si apre soltanto a richiesta, e la pagina ne ha sempre uno piano. Le pagine che ne hanno una condividono `play/scene.mjs` e `play/scene.css`.
 
 **L’atlante e il museo.** `node tools/atlas.mjs` ricalcola le 8.192 regole in un quarto d’ora. `tools/periods.c` cerca figure per il museo, e `tools/periods.mjs` controlla quelle trovate e le scrive in `life/periods.mjs`: i comandi sono in testa ai due file.
 
@@ -75,6 +79,8 @@ Le ultime due righe servono per le prove nel browser e per controllare il codice
 | `unit/ludus`, `unit/trail`, `unit/duel` | gli indirizzi, anche guasti, il tempo che torna indietro, i numeri dell’atlante e del museo; le soluzioni di ogni sfida con le loro misure, la sfida del giorno, quelle composte; le regole e l’equilibrio del duello |
 | `unit/game`, `unit/scenario`, `unit/ages`, `unit/guide`, `unit/matches` | le regole di «Coabitanti» e le mosse più insensate; le leggi, i sigilli e l’equilibrio delle dieci età; la partita guidata, che accade come è scritta; le partite senza lettore citate nel capitolo 18 |
 | `unit/planet` | il modello di «Laboratorio planetario» |
+| `unit/insula` | il modello di «Insula Nova»: l’ordine degli arrivi, gli otto esperimenti ripetuti su isole diverse, il prelievo, la persistenza secondo la superficie |
+| `unit/lexicon` | le voci del lessico nelle due lingue, e ogni loro rimando |
 | `unit/chapters` | programmi, esercizi, corrispondenza fra le due lingue, figure in ogni momento |
 | `unit/notes` | un commento per ogni istruzione |
 | `unit/i18n`, `unit/pages`, `unit/modules` | traduzioni, politica delle pagine, collegamenti, classi degli stili, dipendenze |
@@ -83,6 +89,7 @@ Le ultime due righe servono per le prove nel browser e per controllare il codice
 | `browser/figures` | ogni figura percorsa per intero nelle due lingue, dentro la propria cornice |
 | `browser/cohabitants` | «Coabitanti»: le dieci età giocate fino in fondo, la partita guidata con la tastiera, partite intere con una e con quattro persone, quella ripresa, le copie guaste, il disegno in rilievo |
 | `browser/ludus` | Ludus Vitae: sassi e figure con la tastiera e con il mouse, il tempo nei due sensi, l’indirizzo da condividere, le sessanta sfide risolte, quella del giorno, una composta e mandata, una partita del duello, l’atlante, il museo, il disegno in rilievo, il dito |
+| `browser/insula` | «Insula Nova»: gli otto esperimenti dal primo passaggio al confronto, un’isola libera con la sua isola di controllo, una memoria guasta, il disegno in rilievo, il telefono |
 | `browser/labs` | le lampade di Kauffman, con la tastiera, il mouse e il dito; il pianeta da costruire e le sue storie |
 | `browser/english` | nessuna parola italiana nelle pagine inglesi |
 | `browser/accessibility` | regole di axe-core nei due temi e a due larghezze, uso con la tastiera |

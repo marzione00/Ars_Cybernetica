@@ -2,6 +2,16 @@
 
 Ogni voce chiama i capitoli con il numero che avevano allora. La 0.15.0 ne ha aggiunto uno prima delle definizioni di Gaia e la 0.16.0 uno alla fine della prima parte, e i successivi sono avanzati.
 
+## 1.4.0
+
+29 dicembre 2026. Una parte nuova sull’ecologia, un laboratorio per i suoi esperimenti e un lessico. I capitoli diventano diciotto, le parti cinque.
+
+- La terza parte, «Ecologia», comprende «La vita in comune» e tre capitoli nuovi: «I limiti della crescita» (11), «Predazione e competizione» (12), «La formazione delle comunità» (13). I capitoli da 11 a 15 della versione precedente sono ora quelli da 14 a 18, con gli stessi indirizzi. La vicenda li attraversa con le capre, i cani e le colate delle isole vicine a Themis.
+- «Insula Nova» è un’isola in rilievo con tredici specie visibili e sessanta di insetti e ragni. Vi si ripetono otto esperimenti celebri: Krakatoa, Surtsey, San Matteo, Juan Fernández, la stella di Paine, la coccinella degli agrumeti, gli isolotti della Florida, savana e foresta. Un’isola di controllo rimane esente dall’intervento, e alla fine il risultato è confrontato con l’originale. Su un’isola libera nulla è richiesto.
+- Il «Lessico» raccoglie settantatré nozioni, ciascuna con il suo significato, con ciò che le corrisponde negli altri campi e con i rimandi alle sezioni. Ha una ricerca, e ogni capitolo termina con l’elenco delle proprie voci.
+- La fucina descrive popolazioni che rispondono in ritardo, branchi e arcipelaghi, isocline, inseguimenti, comunità estratte a sorte, isole che si popolano e comunità che dipendono dall’ordine degli arrivi. Le viste nuove sono tre.
+- Una prova controlla che nessun nome di funzione sia usato da due gruppi del linguaggio.
+
 ## 1.3.1
 
 28 dicembre 2026. Il registro dei testi, in tutto il sito e nelle due lingue.

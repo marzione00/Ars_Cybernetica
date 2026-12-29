@@ -3,7 +3,7 @@
 //
 // A new release arrives with a new number: the browser downloads it beside the old one, which goes on serving the open
 // pages, and uses it when they have all been closed.
-const VERSION = '1.3.1';
+const VERSION = '1.4.0';
 const PREFIX = `cybernetica ${new URL(self.registration.scope).pathname} `;
 const NAME = PREFIX + VERSION;
 const SCOPE = self.registration.scope;
@@ -605,7 +605,7 @@ const SUMS = {
   'content/it/chapters/17-instabilita.md': '/xJ4hY+tRajHH8XZzObfktnsBh/okpZuqaT3xfNmd80=',
   'content/it/chapters/18-regolatori.md': 'PQGSVS3y0qanrY/ks8bYrEQajJyue986cxY6IZJK0rM=',
   'content/it/guida.md': '2nw3CbluKiDSWzs3DTr46lySsH/yIIxNaSLd2ZVE4H0=',
-  'crediti.html': 'AlbWR8s3M7mycA9Axh5kGBgecMjMaOf7jXtuY5bx09o=',
+  'crediti.html': 'sv+yQo5hXOBH4D82mKouwW57aeCxYZs+H5iM+C1zRew=',
   'daisyworld/index.html': 'U4cogecg6+Us5rNgMUEOrbkTIOl/yPa9PbnihXFxQzo=',
   'duello.html': 'vlVN+q3lmP/NAFKFBoVX7CE8pfGPBOn+q316Im7B78o=',
   'en/artificiale/index.html': 'by7wgPy4XyIvkS7JkpsIDwcSLkM7pFkdBcePSRqOQ44=',
@@ -615,7 +615,7 @@ const SUMS = {
   'en/coevoluzione/index.html': 'rEM7iJo1NZtMm2NRo3cVsQGuqnbunUxRVX2Ssi5IZDk=',
   'en/comunita/index.html': 'f4voRuieA2eQcI05+cXkSAOgHnnh1OiA0b/lSB1CeMc=',
   'en/contagio/index.html': '0QsK7anw90lIb0dXjmnBsHlskZ/IhWmoPg6dzC4obWw=',
-  'en/credits.html': 'myPnkWo4g+EXJr/9fQS8Yp3fqx4XMVG9+NI8HCypiak=',
+  'en/credits.html': 'sQ5NVxWwzUYixZVcwAwFp2TW3SktikfuHr6Q0Bq8+gE=',
   'en/daisyworld/index.html': 'thqIjuUdc6kiPzgAuthlnfeO2TPxYZoF6rcWH9s6rRA=',
   'en/duel.html': 'ffNUuXYeZyusHd0SlKWCfET+VP4TEaLBq8Erbjs/08c=',
   'en/gaia/index.html': 'XQ3tPdprFHBNqx6Fuy1rfCCcgYlhLuPUpPReqL7P2xo=',

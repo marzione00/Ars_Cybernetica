@@ -22,6 +22,8 @@ site/gioco-della-vita.html                 Ludus Vitae, con atlante-delle-regole
 site/lampade.html                          «Le lampade di Kauffman»
 site/pianeta.html                          «Laboratorio planetario»
 site/gioco.html                            «Coabitanti»
+site/isola.html                            «Insula Nova»
+site/lessico.html                          il lessico
 site/proprio/index.html                    un capitolo, con il suo percorso
 site/en/                                   le stesse pagine in inglese
 site/content/it/, en/                      chapters/, i manoscritti; la guida della fucina
@@ -47,6 +49,8 @@ Ogni cartella di `site/assets/` conosce soltanto quelle che la precedono in ques
 | `lamps/` | «Le lampade di Kauffman»: `net`, dove conduce una rete; `wood`, `logbook` e `basins`, i tre disegni; `rule`, la regola di una lampada; `crowd`, le molte reti |
 | `planet/` | «Laboratorio planetario»: il modello, il globo, i comandi, le frasi che concludono una storia |
 | `game/` | «Coabitanti». Le regole: `laws`, le leggi della partita libera e ciò che gli scenari hanno in comune; `ages`, le leggi dei dieci scenari; `rules`, l’isola e il clima; `moves`, le azioni; `mutations`, ciò che una specie acquisisce; `breath`, la fine del turno; `goals`, i sigilli; `session`, la partita come elenco di decisioni; `rivals`, chi gioca da sé; `forecast`, ciò che si può prevedere; `moments`, ciò che merita un annuncio; `trials`, le partite senza lettore. L’isola: `land`, il terreno; `creatures`, le specie; `settlers`, il posto di ogni colonia; `relief` e `flat`, i due disegni; `scenery`, ciò che nel primo sta sul terreno e passa nell’aria; `mood`, il cielo e il mare secondo lo stato dell’aria. La pagina: `main` unisce le parti, `course` è lo svolgersi della partita nel tempo, `asking` ciò che si chiede a una persona, `track` la pista, `hand` le mutazioni offerte, `meters` gli indicatori di uno scenario, `herald` gli annunci, `sheets` l’elenco delle età, l’apertura e il finale, `history`, `tale` e `words` i testi, `record` i sigilli conservati, `score` i suoni, `air`, `people` e `story` i pannelli, `setup` la preparazione, `guide` la partita guidata, `saved` quella conservata |
+| `insula/` | «Insula Nova». Il modello: `land`, la forma dell’isola e i vicini di ogni posto; `species`, chi vi può vivere; `plants`, `beasts`, `pests`, `shore` e `insects`, una stagione di ciascun gruppo; `world`, lo stato dell’isola, ciò che il lettore le può fare, la pagina di ogni anno; `measures`, medie e confronti; `experiments`, gli otto esperimenti e il modo di riconoscerne i passaggi. Il disegno: `paints`, i colori dei posti; `shapes` e `scenery`, ciò che vi cresce e vi cammina; `relief` e `flat`, i due disegni. La pagina: `main` unisce le parti, `course` è il tempo delle due isole, `panels` e `trends` i pannelli, `sheets` i fogli, `words` e `history` i testi, `record` gli esperimenti compiuti |
+| `lexicon/` | la ricerca nel lessico, le cui voci sono in `tools/lexicon/` |
 | `home/` | pagina di ingresso, con lo spaccato dell’isola, e lo stile dei crediti |
 
 ## Come nasce la pagina di un capitolo

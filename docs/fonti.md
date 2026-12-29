@@ -335,6 +335,21 @@ Ogni scenario si chiude con un breve paragrafo su ciò che accadde sulla Terra. 
 | L’età del fuoco | [Global Carbon Budget 2025](https://essd.copernicus.org/articles/18/3211/2026/); Lenton e Latour, 2018 | 278 parti per milione nel 1750, 425,6 stimate per il 2025; Gaia 2.0 |
 | La sera del Sole | [Caldeira e Kasting, 1992](https://doi.org/10.1038/360721a0) | da 900 a 1.500 milioni di anni per una biosfera fondata sulle piante; per le nubi si veda il capitolo 13 |
 
+## Fonti degli esperimenti di «Insula Nova»
+
+I fatti citati nelle descrizioni e nei confronti sono quelli dei capitoli 11, 12 e 13, con le stesse fonti. Le regole dell’isola e le loro rapidità sono originali del sito, e sono state scelte perché gli otto esperimenti giungessero a termine in un tempo ragionevole. Il confronto finale indica dove il risultato si allontana dall’originale.
+
+| Esperimento | Fonte | Che cosa se ne trae |
+|---|---|---|
+| Krakatoa | le fonti del capitolo 13 | le date delle felci, della prateria, del bosco |
+| Surtsey | le fonti del capitolo 13, i rapporti dei ricercatori islandesi | la colonia del 1985, la copertura dentro e fuori, il rapporto dell’azoto |
+| San Matteo | Klein, 1968; Miller, Barry e Calvert, 2005 | i conteggi delle renne e il peso dell’inverno |
+| Juan Fernández | Townsend, 1786; Gause, 1934 | il racconto delle capre e dei cani, la provetta senza rifugio |
+| Paine | Paine, 1966 e 1969 | da quindici specie a otto, il nome di specie chiave |
+| Agrumeti | le fonti del capitolo 12 | la cocciniglia del 1868, la coccinella del 1888, il DDT |
+| Florida | Simberloff e Wilson, 1969 | i 250 giorni e l’isolotto più lontano |
+| Savana e foresta | Staver, Archibald e Levin, 2011 | l’intervallo di pioggia, il ruolo del fuoco |
+
 ## Fonti delle sezioni «Dall’isola alla Terra»
 
 | Capitolo | Fonte | Che cosa se ne trae |

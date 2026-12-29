@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: Per citare Ars Cybernetica si possono usare questi dati.
 title: Ars Cybernetica
-abstract: Percorso interattivo su cibernetica, sistemi immunitari, virus informatici e teoria di Gaia, con una fucina di esperimenti.
+abstract: Percorso interattivo su cibernetica, sistemi immunitari, virus informatici, ecologia e teoria di Gaia, con una fucina di esperimenti.
 type: software
 authors:
   - family-names: De Corato
     given-names: Marzio
-version: 1.3.1
-date-released: 2026-12-27
+version: 1.4.0
+date-released: 2026-12-29
 license: CC-BY-NC-SA-4.0
 url: https://marzione00.github.io/Ars_Cybernetica/
 repository-code: https://github.com/marzione00/Ars_Cybernetica
@@ -15,6 +15,7 @@ keywords:
   - cybernetics
   - immune system
   - computer viruses
+  - ecology
   - Gaia hypothesis
   - complex systems
   - teaching

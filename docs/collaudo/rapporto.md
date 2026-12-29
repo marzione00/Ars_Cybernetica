@@ -1,6 +1,6 @@
 # Rapporto di collaudo
 
-Versione 1.3.1, 28 dicembre 2026, su Linux: Chromium con il comando `python3 tools/check.py --style --browser`, Firefox 162 e WebKit 2.52, il motore di Safari, con `python3 tests/browser/engines.py`.
+Versione 1.4.0, 29 dicembre 2026, su Linux: Chromium con il comando `python3 tools/check.py --style --browser`, Firefox 162 e WebKit 2.52, il motore di Safari, con `python3 tests/browser/engines.py`.
 
 | Prova | Esito |
 |---|---|

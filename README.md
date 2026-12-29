@@ -1,4 +1,4 @@
-# Ars Cybernetica 1.3.1
+# Ars Cybernetica 1.4.0
 
 *Regolazione, immunità e teoria di Gaia* · *sine gubernatore*
 
@@ -6,9 +6,9 @@
 
 Percorso interattivo sui sistemi che si regolano, con una fucina per costruirli. La prima parte tratta delle macchine che correggono un errore e dell’ordine che si forma da sé, la seconda dei sistemi immunitari e dei virus informatici, la terza delle popolazioni e delle comunità di viventi, la quarta della biosfera e della teoria di Gaia, la quinta mette a confronto i regolatori incontrati. Ogni capitolo muove da un problema storico documentato, lo ritrova a Themis, un’isola vulcanica che nessuno governa, e porta sulla Terra il risultato. Il sito è in italiano e in inglese.
 
-*Ars Cybernetica is an interactive path through systems that regulate themselves: control machines, immune systems and computer viruses, the biosphere and Gaia theory. It comes with a forge in which every experiment is a program of a few lines. Text, programs and pages are available in Italian and in English. The documents of the project are in Italian.*
+*Ars Cybernetica is an interactive path through systems that regulate themselves: control machines, immune systems and computer viruses, populations and ecological communities, the biosphere and Gaia theory. It comes with a forge in which every experiment is a program of a few lines. Text, programs and pages are available in Italian and in English. The documents of the project are in Italian.*
 
-**Stato.** Versione 1.3.1: quindici capitoli, una fucina e quattro laboratori, fra i quali un gioco con una campagna di dieci scenari, in italiano e in inglese. I passi successivi sono nel [piano](docs/piano.md).
+**Stato.** Versione 1.4.0: diciotto capitoli, una fucina, un lessico e cinque laboratori, in italiano e in inglese. I passi successivi sono nel [piano](docs/piano.md).
 
 | Parte | Capitoli |
 |---|---|
@@ -25,7 +25,9 @@ Percorso interattivo sui sistemi che si regolano, con una fucina per costruirli.
 - **Ludus Vitae.** Il gioco della vita in rilievo, sulle colonne di basalto di Themis e sui quadrati di Conway, fino a un’isola con più di un milione di colonne. Si posano sassi e figure e si torna indietro nel tempo. Sessanta sfide in sei regioni conducono da una figura immobile a una memoria e alle porte logiche, e ogni soluzione si misura in sassi, tempo e spazio. Una sfida nuova arriva ogni giorno, un banco permette di comporne altre, e un duello a due colori si gioca in due o contro il calcolo. Un atlante raccoglie tutte le 8.192 regole degli esagoni, e un museo una figura per ogni periodo conosciuto.
 - **Le lampade di Kauffman.** Una rete di lampade che si osservano a vicenda. Si accendono una per una, si riscrivono le loro regole, e per le reti piccole si vede la mappa di tutti gli stati con i suoi bacini.
 - **Laboratorio planetario.** Vulcani, rocce, ghiaccio, microbi e margherite, con le equazioni della quarta parte. Si osserva per quanto tempo un pianeta resta abitabile.
+- **Insula Nova.** Un’isola in rilievo sulla quale introdurre o togliere tredici specie, dai licheni alle stelle marine. Otto esperimenti celebri dell’ecologia vi si ripetono passo per passo, da Krakatoa alla stella di Paine, con un’isola di controllo e un confronto finale con l’originale.
 - **Coabitanti.** Un gioco originale in rilievo, da una a quattro persone allo stesso schermo. Sei specie si contendono i territori di Themis, ciascuna si nutre degli scarti di un’altra, e se il clima si guasta perdono tutte. Una campagna di dieci scenari percorre la storia della vita, dal Sole debole a quello che un giorno sarà troppo forte, e una partita guidata spiega le regole.
+- **Lessico.** Settantatré nozioni di cibernetica, immunologia, ecologia e teoria di Gaia. Di ciascuna sono indicati il significato, ciò che le corrisponde negli altri campi e le sezioni che la spiegano.
 
 ## Struttura
 
