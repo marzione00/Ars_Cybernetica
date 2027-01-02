@@ -198,7 +198,7 @@ Planets begun again a hundred times. In the three cases the overall share of suc
 ```
 
 ```avanzato titolo="From the repetition of success to the quality of the mechanism"
-Let two hundred planets be followed, and let fourteen of them succeed, that is 7%. The result can be obtained in many ways. The two hundred may all be alike, each with probability 0.07. Or fourteen have an infallible mechanism, and the others none. Or thirty-five have a probability of 0.4 and the others nil, and on average fourteen succeed again. Whoever sees only the fourteen cannot distinguish the three cases.
+Let two hundred planets be followed, and let fourteen of them succeed, that is 7%. The result can be obtained in many ways. The two hundred may all be alike, each with probability 0.07. Or fourteen have an infallible mechanism, and the others none. Or thirty-five have a probability of 0.4 and the others nil, and on average there are still fourteen that succeed. Whoever sees only the fourteen cannot distinguish the three cases.
 
 Let the history of the successful ones alone begin again. In the first case 7% succeed anew, in the second all of them, in the third 40%. Repetition separates what the first outcome had confused.
 
