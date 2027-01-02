@@ -202,6 +202,8 @@ test('capitolo 8: il registro di una giornata, le anomalie, il freno, la distrib
   assert.ok(stopped(5) > 3 && stopped(5) < 4);
   assert.ok(1 / stopped(1) > 6 && 1 / stopped(1) < 7);
   assert.equal(rounded(stopped(10) / stopped(1)), 80);
+  // With a single anomaly the stops are 60 y / (20 + y), and with checks of a day they balance at forty.
+  assert.equal((60 * 40) / (20 + 40), 40);
   const brake = y => 60 / (400 + y * y) - 1 / y;
   assert.deepEqual(
     [10, 20, 30].map(y => rounded(brake(y), 3)),
@@ -215,10 +217,11 @@ test('capitolo 8: il registro di una giornata, le anomalie, il freno, la distrib
   says(
     'ne conquista 12,75',
     'a 308',
-    'provocano ottanta volte tante',
+    'provocano ottanta volte tanti arresti',
+    'finirebbe per fermarne quaranta',
     'un’intensità di 0,020',
     'occorre 0,025',
-    'se ne perdono in media due',
+    'e in media due',
   );
 });
 

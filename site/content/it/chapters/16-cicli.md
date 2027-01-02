@@ -278,7 +278,7 @@ show "sale" S;
 ```
 
 ```calcolo titolo="L’ampiezza delle oscillazioni"
-Un golfo si chiuda ogni venti milioni di anni, e tolga ogni volta al mare un quarto del sale che contiene. I fiumi ne riportano un quarto del livello medio nello stesso tempo. Se i golfi fossero puntuali il sale salirebbe ogni volta fino a uno e ridiscenderebbe a 0,75, senza altre variazioni. I golfi non sono puntuali. Un intervallo su venti dura più di sessanta milioni di anni, e in quel tempo il sale sale da 0,75 a 1,5. Tre chiusure ravvicinate lo riducono a 0,42. L’ampiezza delle oscillazioni è opera del caso, perché tutto il resto è regolare.
+Un golfo si chiuda ogni venti milioni di anni, e tolga ogni volta al mare un quarto del sale che contiene. Nello stesso tempo i fiumi ne riportano un quarto del livello di oggi. Se i golfi fossero puntuali il livello salirebbe ogni volta fino a uno e ridiscenderebbe a 0,75, senza altre variazioni. I golfi non sono puntuali. Un intervallo su venti dura più di sessanta milioni di anni, e in quel tempo il livello sale da 0,75 a 1,5. Tre chiusure ravvicinate lo riducono da uno a 0,42. L’ampiezza delle oscillazioni è opera del caso, perché tutto il resto è regolare.
 
 I fiumi portino in un tempo $T$ tutto il sale contenuto nel mare, e i golfi si chiudano a caso, in media ogni $g$. Perché il livello medio resti uguale a uno ciascuno deve toglierne la frazione $f = g/T$. Il quadrato medio $m$ del sale segue
 

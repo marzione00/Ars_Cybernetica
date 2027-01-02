@@ -228,9 +228,9 @@ The least duration of an error for the alarms to persist after its correction, w
 The figure considers an error that goes on stopping machines until it is corrected. An error of three machines a day can last four days without permanent consequences, one of twenty must be corrected in less than ten hours. Below 1.7 machines a day no duration is enough to set off the alarms.
 
 ```avanzato titolo="The need for two anomalies"
-Suppose that a single anomaly were enough for an alarm. On the island of the example every stopped machine would cause three others to be stopped every day. With checks of one day, in place of each there would be left three, and a single mistake would fill the island. With checks of six hours three quarters would be left, and any mistake would die out. The fate would be decided by the length of the check, and the size of the mistake would have no importance.
+Suppose that a single anomaly were enough for an alarm. On the island of the example every stopped machine would cause three others to be stopped every day. With checks of one day, in place of each there would be left three, and a single mistake would end by stopping forty. With checks of six hours three quarters would be left, and any mistake would die out. The fate would be decided by the length of the check, and the size of the mistake would have no importance.
 
-Now let two anomalies be required in the same place. A stopped machine by itself provokes one stop every six or seven days, because it is rare for two independent causes to meet when both are rare. Ten stopped machines, which are ten times as many, provoke eighty times as many. The size of the mistake has acquired a weight.
+Now let two anomalies be required in the same place. A stopped machine by itself provokes one stop every six or seven days, because it is rare for two independent causes to meet when both are rare. Ten stopped machines, which are ten times as many, provoke eighty times as many stops. The size of the mistake has acquired a weight.
 
 With the formulas, in the first case the stops would be $A y / (H + y)$, and near zero they would be $(A / H) \, y$. Zero would be stable for $A T < H$ and unstable for $A T > H$, and a threshold on the initial number would not exist. With two anomalies zero remains stable for every $T$.
 
@@ -322,7 +322,7 @@ The two losses and their sum. The minimum is where they are equal.
 ```
 
 ```calcolo titolo="The most suitable distribution"
-Distribute an update in a single day. If it is defective the defect reaches a quarter of the machines before being recognised, and of four hundred two are lost on average. Take ten days in place of one. The loss due to the defect is reduced to a tenth, and the one due to the waiting becomes ten times as great. Every lengthening takes away on one side and adds on the other, and the product of the two losses never changes.
+One update in fifty is defective. If it is distributed in a single day, the defect reaches a quarter of the machines before being recognised. Of four hundred a hundred are lost, once in fifty times, and two on average. Take ten days in place of one. The loss due to the defect is reduced to a tenth, and the one due to the waiting becomes ten times as great. Every lengthening takes away on one side and adds on the other, and the product of the two losses never changes.
 
 Among all the rectangles of a given area the square has the smallest perimeter. The two losses are the sides of a rectangle of fixed area, and their sum is least when they are equal.
 

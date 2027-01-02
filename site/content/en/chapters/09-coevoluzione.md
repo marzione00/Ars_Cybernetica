@@ -406,7 +406,7 @@ The gain of a change of one’s own depends on $\sqrt{K + 1} = \sqrt{6} \approx 
 
 A change of the other species takes away on average $(C / N) \, x = 0.5 \cdot 0.067 \approx 0.034$. It is half of what the species had obtained in comparison with chance, because the adversary draws half of its cards again.
 
-With three species there are two adversaries who shuffle, and between one change of one’s own and the next the loss happens twice. The height is halved, and the mean fitness goes down to about 0.534. None of the three has become less skilful. What has increased is the number of those who change the ground.
+With three species there are two adversaries who shuffle, and between one change of one’s own and the next the loss happens twice. The height is halved, and the mean fitness goes down to about 0.534. The abilities of each have remained what they were. What has increased is the number of those who change the ground.
 ```
 
 ### Exercise: The position of the damage {#posizioni_danno}

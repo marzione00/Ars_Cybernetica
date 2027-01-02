@@ -9,6 +9,7 @@ Ogni voce chiama i capitoli con il numero che avevano allora. La 0.15.0 ne ha ag
 - I centotto blocchi dei diciotto capitoli cominciano da un caso che il lettore può provare con numeri piccoli: un regolatore che corregge per tentativi, due dadi, una cisterna, una mano di ventiquattro carte. La formula giunge dopo, e dove un’analogia cessa di valere il testo lo dice. Le regole sono nella sezione «Prosa» di `docs/stile.md`.
 - Tutti i numeri e tutte le formule della 1.4.1 sono rimasti. I numeri degli esempi nuovi sono calcolati per proprio conto in due file di prove.
 - Sulle lacune comuni a quattro uffici (capitolo 7) il conto è esteso a duecento registri: sono 87, e 84 di esse differiscono da una scheda dell’isola in una sola posizione.
+- Una formula resta sulla stessa riga della parentesi e della punteggiatura che la toccano. Su un telefono largo 412 pixel cinque righe cominciavano con una virgola o con un punto.
 
 ## 1.4.1
 

@@ -253,7 +253,7 @@ test('ventimila testi casuali di Markdown danno soltanto gli elementi previsti',
       .split('|')
       .map(piece => piece || '|');
   const allowed =
-    /^(?:p|h[2-6]|strong|em|br|hr|ul|ol|li|blockquote|pre|code|table|thead|tbody|tr|t[hd]|math|m[a-z]+)$/;
+    /^(?:p|span|h[2-6]|strong|em|br|hr|ul|ol|li|blockquote|pre|code|table|thead|tbody|tr|t[hd]|math|m[a-z]+)$/;
   const random = generator(7);
   for (let i = 0; i < 20000; i++) {
     const text = Array.from({ length: 1 + random.below(20) }, () => PIECES[random.below(PIECES.length)]);
@@ -263,4 +263,17 @@ test('ventimila testi casuali di Markdown danno soltanto gli elementi previsti',
       assert.doesNotMatch(attributes, /\bon\w+=|src=|href=/, text.join(''));
     }
   }
+});
+test('una formula resta accanto alla parentesi e alla punteggiatura che la toccano', () => {
+  const inside = tex => markdownMarkup(`$${tex}$`).replace(/^<p>|<\/p>$/g, '');
+  const x = inside('x');
+  const kept = text => `<span class="unbroken">${text}</span>`;
+  for (const [source, markup] of [
+    ['vale $x$.', `vale ${kept(x + '.')}`],
+    ['il peso ($x$), poi', `il peso ${kept(`(${x}),`)} poi`],
+    ['($x$ e $x$)', `${kept('(' + x)} e ${kept(x + ')')}`],
+    ['da $x$ a', `da ${x} a`],
+    ['$x$,_y_', `${x},<em>y</em>`],
+  ])
+    assert.equal(markdownMarkup(source), `<p>${markup}</p>`);
 });

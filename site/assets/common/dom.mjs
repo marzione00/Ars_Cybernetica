@@ -30,7 +30,7 @@ export const button = (label, onclick, options = {}) =>
 // The Markdown of the exercises and of the guide: its markup is parsed as XML and only these elements are copied, without attributes.
 const ELEMENTS = new Set(
   [
-    'p h2 h3 h4 h5 h6 strong em br hr ul ol li blockquote pre code table thead tbody tr th td',
+    'p span h2 h3 h4 h5 h6 strong em br hr ul ol li blockquote pre code table thead tbody tr th td',
     'math mrow mi mn mo mtext mspace mfrac msqrt msub msup msubsup munder mover munderover mtable mtr mtd',
   ].flatMap(names => names.split(' ')),
 );
@@ -64,6 +64,7 @@ export function markup(source) {
         made.className = 'formula';
         made.tabIndex = 0; // a long formula scrolls
       }
+      if (node.localName === 'span') made.className = 'unbroken'; // a formula with its punctuation
       if (node.localName === 'math' && to.className === 'formula') made.setAttribute('display', 'block');
       copy(node, made);
       to.append(node.localName === 'table' ? el('div', { class: 'wide', tabindex: '0' }, made) : made);

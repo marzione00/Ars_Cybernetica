@@ -228,9 +228,9 @@ La durata minima di un errore perché gli allarmi si mantengano dopo la sua corr
 La figura considera un errore che continua a fermare macchine finché non viene corretto. Un errore da tre macchine al giorno può durare quattro giorni senza conseguenze permanenti, uno da venti deve essere corretto in meno di dieci ore. Al di sotto di 1,7 macchine al giorno nessuna durata è sufficiente a innescare gli allarmi.
 
 ```avanzato titolo="La necessità di due anomalie"
-Si supponga che per un allarme basti una sola anomalia. Nell’isola dell’esempio ogni macchina ferma ne farebbe fermare altre tre al giorno. Con verifiche di un giorno, al posto di ciascuna ne resterebbero tre, e un solo errore riempirebbe l’isola. Con verifiche di sei ore ne resterebbero tre quarti, e qualunque errore si spegnerebbe. Il destino sarebbe deciso dalla durata della verifica, e la grandezza dell’errore non avrebbe alcuna importanza.
+Si supponga che per un allarme basti una sola anomalia. Nell’isola dell’esempio ogni macchina ferma ne farebbe fermare altre tre al giorno. Con verifiche di un giorno, al posto di ciascuna ne resterebbero tre, e un solo errore finirebbe per fermarne quaranta. Con verifiche di sei ore ne resterebbero tre quarti, e qualunque errore si spegnerebbe. Il destino sarebbe deciso dalla durata della verifica, e la grandezza dell’errore non avrebbe alcuna importanza.
 
-Si richiedano ora due anomalie nello stesso luogo. Una macchina ferma da sola ne provoca una ogni sei o sette giorni, perché è raro che due cause indipendenti si incontrino quando entrambe sono rare. Dieci macchine ferme, che sono dieci volte tante, ne provocano ottanta volte tante. La grandezza dell’errore ha acquistato un peso.
+Si richiedano ora due anomalie nello stesso luogo. Una macchina ferma da sola provoca un arresto ogni sei o sette giorni, perché è raro che due cause indipendenti si incontrino quando entrambe sono rare. Dieci macchine ferme, che sono dieci volte tante, provocano ottanta volte tanti arresti. La grandezza dell’errore ha acquistato un peso.
 
 Con le formule, nel primo caso gli arresti sarebbero $A y / (H + y)$, e vicino allo zero varrebbero $(A / H) \, y$. Lo zero sarebbe stabile per $A T < H$ e instabile per $A T > H$, e una soglia sul numero iniziale non esisterebbe. Con due anomalie lo zero resta stabile per ogni $T$.
 
@@ -322,7 +322,7 @@ Le due perdite e la loro somma. Il minimo si trova dove sono uguali.
 ```
 
 ```calcolo titolo="La distribuzione più conveniente"
-Si distribuisca un aggiornamento in un solo giorno. Se è difettoso il difetto raggiunge un quarto delle macchine prima di essere riconosciuto, e su quattrocento se ne perdono in media due. Si impieghino dieci giorni in luogo di uno. La perdita dovuta al difetto si riduce a un decimo, e si decuplica quella dovuta all’attesa. Ogni allungamento toglie da una parte e aggiunge dall’altra, e il prodotto delle due perdite non cambia mai.
+Un aggiornamento su cinquanta è difettoso. Distribuendolo in un solo giorno, il difetto raggiunge un quarto delle macchine prima di essere riconosciuto. Su quattrocento se ne perdono cento, una volta su cinquanta, e in media due. Si impieghino dieci giorni in luogo di uno. La perdita dovuta al difetto si riduce a un decimo, e si decuplica quella dovuta all’attesa. Ogni allungamento toglie da una parte e aggiunge dall’altra, e il prodotto delle due perdite non cambia mai.
 
 Fra tutti i rettangoli di una data superficie il quadrato ha il perimetro minore. Le due perdite sono i lati di un rettangolo di superficie fissa, e la loro somma è minima quando sono uguali.
 

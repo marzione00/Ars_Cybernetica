@@ -25,13 +25,22 @@ function linkText(image, label, address) {
   if (image) return '[' + label + ']';
   return label && label !== address ? label + ' (' + address + ')' : address;
 }
+/** The bracket and the punctuation that touch a formula: a browser would leave them alone on another line. */
+const neighbours = (line, from, start, end) => [
+  start > from && line[start - 1] === '(' ? '(' : '',
+  /^[,.;:)]+(?!_)/.exec(line.slice(end))?.[0] ?? '',
+];
 function inlineMarkup(line, depth = 0) {
   if (depth > 4) return escapeHTML(line);
   let out = '';
   let last = 0;
   for (const found of line.matchAll(INLINE)) {
-    out += escapeHTML(line.slice(last, found.index)) + markOf(found, depth);
-    last = found.index + found[0].length;
+    const end = found.index + found[0].length;
+    const [before, after] = found[2] === undefined ? ['', ''] : neighbours(line, last, found.index, end);
+    const mark = markOf(found, depth);
+    out += escapeHTML(line.slice(last, found.index - before.length));
+    out += before || after ? `<span class="unbroken">${before}${mark}${after}</span>` : mark;
+    last = end + after.length;
   }
   return out + escapeHTML(line.slice(last));
 }

@@ -206,6 +206,10 @@ textarea {
   clip-path: inset(50%);
   white-space: nowrap;
 }
+/* A formula and the punctuation that touches it stay on the same line. */
+.unbroken {
+  white-space: nowrap;
+}
 .symbol {
   flex: none;
   color: #7ff0ac;

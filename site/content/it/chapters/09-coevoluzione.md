@@ -155,7 +155,7 @@ La media di $q$ vale $1/2$ qualunque siano $a$, $b$ e il punto di partenza. Chi 
 Il risultato è più forte di quanto richieda la metafora della Regina. Correre più rapidamente non procura alcun vantaggio medio, neppure a chi corre da solo a una velocità maggiore dell’altro. Fermarsi sarebbe invece dannoso. Se le isole conservassero il metodo di sinistra, con $h = 0{,}8$, tutte le schede finirebbero per essere scritte contro di esso, e ne passerebbero otto su dieci.
 
 ```avanzato titolo="Gli avversari di ieri e di domani"
-Due persone percorrono la stessa pista circolare, e la seconda segue la prima con un quarto di giro di ritardo. Chi le fotografasse insieme le troverebbe sempre distanti. Chi accostasse la fotografia della seconda a una della prima, scattata un quarto di giro avanti, le vedrebbe nello stesso punto. L’inseguitore si trova esattamente dove il suo avversario era ieri.
+Due persone percorrono la stessa pista circolare, e la seconda segue la prima con un quarto di giro di ritardo. Chi le fotografasse insieme le troverebbe sempre distanti. Chi accostasse la fotografia della seconda a una della prima, scattata un quarto di giro prima, le vedrebbe nello stesso punto. L’inseguitore si trova esattamente dove il suo avversario era ieri.
 
 Nel modello la prima è l’ufficio e la seconda chi scrive le schede. La quantità $b \ln [h (1 - h)] + a \ln [p (1 - p)]$ resta costante lungo ogni orbita, come si verifica derivandola. Le orbite sono perciò chiuse, e la loro ampiezza dipende dal punto di partenza. Vicino al centro il periodo è $4 \pi / \sqrt{a b}$, cioè 126 giorni con $a = b = 0{,}1$. A distanza maggiore è più lungo.
 
@@ -406,7 +406,7 @@ Il guadagno di un proprio cambiamento dipende da $\sqrt{K + 1} = \sqrt{6} \appro
 
 Un cambiamento dell’altra specie ne sottrae in media $(C / N) \, x = 0{,}5 \cdot 0{,}067 \approx 0{,}034$. È la metà di quanto la specie aveva ottenuto rispetto al caso, perché l’avversario estrae di nuovo metà delle sue carte.
 
-Con tre specie gli avversari che mescolano sono due, e fra un proprio cambiamento e il successivo la perdita avviene due volte. L’altezza si dimezza, e l’adattamento medio scende a circa 0,534. Nessuna delle tre è diventata meno abile. È aumentato il numero di coloro che cambiano il terreno.
+Con tre specie gli avversari che mescolano sono due, e fra un proprio cambiamento e il successivo la perdita avviene due volte. L’altezza si dimezza, e l’adattamento medio scende a circa 0,534. Le capacità di ciascuna sono rimaste quelle di prima. È aumentato il numero di coloro che cambiano il terreno.
 ```
 
 ### Esercizio: La posizione del danno {#posizioni_danno}

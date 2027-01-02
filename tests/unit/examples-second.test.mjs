@@ -234,7 +234,7 @@ test('capitolo 16: dieci gradi in più, la ruota che perde, i golfi', () => {
     'per 0,70',
     'rimarrebbero tre quarti',
     'da 0,75 a 1,5',
-    'lo riducono a 0,42',
+    'lo riducono da uno a 0,42',
   );
 });
 

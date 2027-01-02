@@ -278,7 +278,7 @@ show "salt" S;
 ```
 
 ```calcolo titolo="The size of the oscillations"
-Let a gulf close every twenty million years, and let it take each time from the sea a quarter of the salt that it contains. In the same time the rivers bring back a quarter of the mean level. If the gulfs were punctual the salt would rise each time to one and go down again to 0.75, without other variations. The gulfs are not punctual. One interval in twenty lasts more than sixty million years, and in that time the salt rises from 0.75 to 1.5. Three closures near to one another reduce it to 0.42. The size of the oscillations is the work of chance, because all the rest is regular.
+Let a gulf close every twenty million years, and let it take each time from the sea a quarter of the salt that it contains. In the same time the rivers bring back a quarter of the level of today. If the gulfs were punctual the level would rise each time to one and go down again to 0.75, without other variations. The gulfs are not punctual. One interval in twenty lasts more than sixty million years, and in that time the level rises from 0.75 to 1.5. Three closures near to one another reduce it from one to 0.42. The size of the oscillations is the work of chance, because all the rest is regular.
 
 Let the rivers bring in a time $T$ all the salt contained in the sea, and let the gulfs close at random, on average every $g$. If the mean level is to stay equal to one each must take away the fraction $f = g/T$. The mean square $m$ of the salt follows
 
