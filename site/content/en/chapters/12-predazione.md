@@ -64,6 +64,8 @@ Goats and dogs by the rules of the previous bench. Every point is a pair of numb
 The oscillations depend on the beginning, and the means do not. In a complete cycle the dogs return to the number from which they started, and this is possible only if on average the goats have been as many as are needed to maintain them. That number is fixed by the needs of the dogs. For the same reason the mean of the dogs is fixed by the growth of the goats. The conclusion goes against intuition: if the goats became more prolific the mean of the dogs would increase, and that of the goats would stay the same.
 
 ```calcolo titolo="The means of a cycle"
+In a year with 150 goats the dogs grow by about a sixth. In a year with 90 they decrease by a seventh, and return to the number that they had. Thirty goats more and thirty fewer, with respect to 120, cancel out exactly. A whole cycle is made up of many years, plentiful and lean, and brings the dogs back to the starting point: the excesses and the deficiencies, measured from 120, must therefore add up to zero. The mean of the goats is 120, and to know it there has been no need to know the form of the curve.
+
 Let $x$ be the prey and $y$ the predators, with
 
 $$x' = x (r - a y), \qquad y' = y (b x - m)$$
@@ -72,13 +74,13 @@ The second equation can be written $(\log y)' = b x - m$. Integrating over a cyc
 
 $$\frac{1}{T} \int_0^T x \, dt = \frac{m}{b}$$
 
-and, by the same argument on the first equation, the mean of $y$ is $r / a$. With the values of the bench they are 120 goats and 8 dogs.
+and, by the same argument on the first equation, the mean of $y$ is $r / a$. With the values of the bench they are 120 goats and 8 dogs. The mean of each species is written in the equation of the other.
 
 Fishing removes every year a part $f$ of both species. The growth rate of the prey becomes $r - f$, the loss of the predators $m + f$, and the means move to
 
 $$\bar{x} = \frac{m + f}{b}, \qquad \bar{y} = \frac{r - f}{a}$$
 
-With more fishing the prey are more numerous, and the predators fewer. The result, which Volterra called the law of the disturbance of the averages, holds as long as $f < r$. Beyond that point both disappear.
+With more fishing the predators need more prey to maintain themselves, and so the prey are on average more numerous. The predators are fewer. The result, which Volterra called the law of the disturbance of the averages, holds as long as $f < r$. Beyond that point both disappear.
 ```
 
 ```figura nome=sforzo
@@ -146,19 +148,23 @@ show "dogs, on average" mean(D, 80);
 With grass for four hundred goats the model passes through the register of Dione. After the arrival of the dogs it gives 321 goats, then 231, 63 and 27, and in the thirtieth year 38, as many as had been counted that afternoon. The cycle is repeated every twenty-seven years, and if it is disturbed it returns to itself. With grass for two hundred and fifty the oscillations die away, and there remain 115 goats and fewer than six dogs.
 
 ```calcolo titolo="The top of the hump"
+Let it be asked how many dogs a herd can feed without decreasing. With 50 goats the answer is 6.6 dogs, with 150 it is 7.8, with 250 it is again 6.6. Small herds grow little, large ones find little grass, and the maximum lies between.
+
+On which side of the maximum one is decides everything. Take a few goats away from a herd of 250. The one that remains can feed more dogs than before, those present are too few to contain it, and the goats return. Take them away from a herd of 100. The one that remains can feed fewer, the dogs present are too many, and the goats decrease further. The same disturbance is corrected on the right of the top and enlarged on the left.
+
 In a year a dog takes $c \, x / (x + h)$ goats, with $c = 8$ and $h = 100$. The goats do not change where
 
 $$y = \frac{r}{c} \left(1 - \frac{x}{K}\right) (x + h)$$
 
-which is a parabola with its top at $x = (K - h) / 2$. The dogs do not change when $e c x / (x + h) = m$, that is for
+which is a parabola with its top at $x = (K - h) / 2$, that is at 150 goats when $K = 400$. The dogs do not change when $e c x / (x + h) = m$, and so for
 
 $$x^* = \frac{m h}{e c - m}$$
 
-With $e = 0.14$ and $m = 0.6$ they are 115 goats, whatever the grass. The equilibrium is stable if $x^*$ is beyond the top, that is if
+With $e = 0.14$ and $m = 0.6$ they are 115 goats, whatever the grass. As the grass increases the top moves to the right, and the point of equilibrium remains where it was. It is stable if $x^*$ is beyond the top, that is if
 
 $$K < 2 x^* + h \approx 331$$
 
-Dione, with $K = 400$, is a little beyond.
+Dione, with $K = 400$, is a little beyond. The goats are on the left of the top, and the abundance of the grass is what has brought them there.
 ```
 
 ## The paradox of enrichment {#arricchimento}
@@ -252,11 +258,15 @@ The four outcomes of the competition between two species, according to the posit
 In the first and in the second case one species eliminates the other. In the third they live together, and the fourth depends on which was more numerous at the beginning. Gause’s tubes belong to the first. When the weight of an *aurelia* is reduced to 0.2 one passes to the third, and both species remain.
 
 ```calcolo titolo="The condition of coexistence"
-The two isoclines are $x + \alpha y = K_1$ and $y + \beta x = K_2$. A rare species can increase when the other is at its own limit if some food is left for it. For the first the condition is $\alpha K_2 < K_1$, for the second $\beta K_1 < K_2$. If both hold neither of the two can be eliminated, and the numbers tend to
+Take a test tube occupied by 433 *aurelia*, and let a single *caudatum* fall into it. For the latter the 433 *aurelia* count as much as 156 of its own kind, and the tube can feed 129 of them. There is no room, and the newcomer decreases. Make the opposite trial. In a tube occupied by 129 *caudatum* an *aurelia* finds already consumed what would be enough for 284 of its own kind, and the tube can feed 433 of them. There is room, and the newcomer increases. A species is safe only if it can come back when it is rare and the other is complete.
+
+The two isoclines are $x + \alpha y = K_1$ and $y + \beta x = K_2$. For the first species the condition of coming back is $\alpha K_2 < K_1$, for the second $\beta K_1 < K_2$. If both hold neither of the two can be eliminated, and the numbers tend to
 
 $$x = \frac{K_1 - \alpha K_2}{1 - \alpha \beta}, \qquad y = \frac{K_2 - \beta K_1}{1 - \alpha \beta}$$
 
-Multiplying the two conditions one finds $\alpha \beta < 1$. On average each species must harm itself more than it harms the other. With the values of Gause $\alpha K_2 = 284 < 433$, but $\beta K_1 = 156 > 129$, and *caudatum* is excluded.
+Multiplying the two conditions one finds $\alpha \beta < 1$. On average each species must harm itself more than it harms the other.
+
+The rule of the product is necessary and is not sufficient. In the test tubes of Gause the product is 0.79, and coexistence does not occur. In fact $\alpha K_2 = 284 < 433$, but $\beta K_1 = 156 > 129$, and *caudatum* is excluded. The two conditions must hold each on its own account.
 ```
 
 The result is called the principle of competitive exclusion, and states that two species limited by the same resource cannot live together stably. Gause also tried *caudatum* with a third species, *Paramecium bursaria*, and in that case both remained. The first fed on the bacteria suspended in the liquid, the second on the yeasts that settled at the bottom. The tube was the same. The food was divided in two.
@@ -332,15 +342,21 @@ With ten species almost all the communities are stable, with twenty seven out of
 A part of the answer can be seen in the bench. In May’s network half of the pairs harm or favour one another. If in every pair one species feeds on the other, what is an advantage for the first is a harm for the second, and every link contains a negative feedback. In 2012 Stefano Allesina and Si Tang obtained the corresponding threshold. When the third slider is moved from zero to one, with forty species, the stable communities go from two in a hundred to all of them. Townsend had grasped the point: between those that eat and those that are eaten there is established a kind of balance that competition does not know.
 
 ```avanzato titolo="The disc and the ellipse"
-Near the equilibrium the deviations of the $S$ species follow $u' = M u$, and the equilibrium is stable if all the eigenvalues of $M$ have a negative real part. On the diagonal of $M$ there is $-1$. Outside the diagonal an element is different from zero with probability $C$, and in that case it is drawn with zero mean and deviation $\sigma$. For large $S$ the eigenvalues fill a disc with centre $-1$ and radius $\sigma \sqrt{S C}$, and the condition of May is
+Consider two species only. Each, left to itself, corrects its own deviation, and loses every day a quantity of it equal to the deviation itself. The other gives back to it one and a half times its own. Let both be ten above the equilibrium. Each loses ten, receives fifteen, and moves farther away.
+
+Change one sign, so that the first favours the second and the second harms the first, as happens between what is eaten and what eats. From the first fifteen are now taken away instead of added. It falls below the equilibrium, the second loses its support and follows it, the first rises again. The two deviations pursue each other as they turn, and at every turn they are smaller. The links have the same strength as before. The push that moved them away has been transformed into rotation.
+
+With $S$ species the deviations follow $u' = M u$, and the equilibrium is stable if all the eigenvalues of $M$ have a negative real part. The real part measures the moving away, the imaginary part the rotation. On the diagonal of $M$ there is $-1$. Outside the diagonal an element is different from zero with probability $C$, and in that case it is drawn with zero mean and deviation $\sigma$. For large $S$ the eigenvalues fill a disc with centre $-1$ and radius $\sigma \sqrt{S C}$, and the condition of May is
 
 $$\sigma \sqrt{S C} < 1$$
 
-If the two elements of a pair have opposite signs the product $M_{ij} M_{ji}$ has a negative mean. With a normal distribution the correlation is $\rho = -2/\pi$, and the disc becomes an ellipse with half-axes $\sigma \sqrt{S C} \, (1 + \rho)$ horizontally and $\sigma \sqrt{S C} \, (1 - \rho)$ vertically. The condition is relaxed almost threefold,
+If the two elements of a pair have opposite signs the product $M_{ij} M_{ji}$ has a negative mean. With a normal distribution the correlation is $\rho = -2/\pi$, and the disc becomes an ellipse with half-axes $\sigma \sqrt{S C} \, (1 + \rho)$ horizontally and $\sigma \sqrt{S C} \, (1 - \rho)$ vertically. It has narrowed in the direction of moving away and lengthened in that of rotation, as in the case of the two species. The condition is relaxed almost threefold,
 
 $$\sigma \sqrt{S C} < \frac{1}{1 - 2/\pi} \approx 2.75$$
 
-If in all the pairs the signs are equal the correlation is positive, and the threshold falls to $1 / (1 + 2/\pi) \approx 0.61$. The calculation supposes that an equilibrium with all the species exists, and looks only at small disturbances. Allesina and Tang also found that a web with the structure of real food chains is less stable than one with the same links arranged at random.
+If in all the pairs the signs are equal the correlation is positive, and the threshold falls to $1 / (1 + 2/\pi) \approx 0.61$.
+
+The calculation supposes that an equilibrium with all the species exists, and looks only at small disturbances. Allesina and Tang also found that a web with the structure of real food chains is less stable than one with the same links arranged at random.
 ```
 
 Dione has been oscillating for eighteen years and has lost none of its species. Is it stable? In these pages *stable* means a community that after a small disturbance returns to the same equilibrium. An ecologist may also mean a community that varies little, that resists the arrival of new species, that keeps its own. According to the first definition Dione is unstable, according to the last it is not, and a good part of the controversy between Elton and May depends on this word.
@@ -405,7 +421,11 @@ The means are $\bar{x} = m / b$ and $\bar{y} = r / a$. It is enough to replace $
 ```
 
 ```risposta
-With the first insecticide the mean of the scale insects goes from $m / b$ to $(m + f) / b$, and doubles. That of the ladybirds goes from $r / a$ to $(r - f) / a$, and falls by a quarter. With the second the mean of the scale insects remains $m / b$, because nothing has happened to the ladybirds, and that of the ladybirds again falls by a quarter. Even a perfectly selective insecticide, on average, leaves the pest where it was and strikes its enemy. To gain an advantage the dose would have to exceed $r$, that is eliminate the prey, or else be applied at the right moments of the cycle. The equations ignore satiety and the limit of the pasture, and the results hold in so far as these matter little.
+The ladybirds maintain themselves when they find as many scale insects as are enough to make up for their losses. The first insecticide doubles those losses, from 0.5 to 1, and twice as many are needed: the mean of the scale insects goes from $m / b$ to $(m + f) / b$, and doubles. That of the ladybirds goes from $r / a$ to $(r - f) / a$, and falls by a quarter.
+
+With the second the mean of the scale insects remains $m / b$, because nothing has happened to the ladybirds. That of the ladybirds again falls by a quarter. Even a perfectly selective insecticide, on average, leaves the pest where it was and strikes its enemy, although it has not touched it.
+
+To gain an advantage the dose would have to exceed $r$, that is eliminate the prey, or else be applied at the right moments of the cycle. The equations ignore satiety and the limit of the pasture, and the results hold in so far as these matter little.
 ```
 
 ### Exercise: Mosses and ferns {#felci}
@@ -417,7 +437,9 @@ Check whether each species can increase when it is rare and the other has reache
 ```
 
 ```risposta
-The rare moss can increase because $0.5 \cdot 80 = 40 < 100$, the fern because $0.6 \cdot 100 = 60 < 80$. The two species coexist, with $x = (100 - 40) / (1 - 0.3) \approx 86$ mosses and $y = (80 - 60) / 0.7 \approx 29$ ferns. Together they are 114, more than the wall would hold with a single species, because each one uses in part what the other leaves. On the dark wall $0.9 \cdot 100 = 90 > 80$, and the fern cannot increase when it is rare. The moss remains, with 100 places.
+Imagine the wall entirely covered with moss, and place a fern on it. The 100 mosses count for it as much as 60 ferns, because $0.6 \cdot 100 = 60 < 80$, and twenty places are left for it. On a wall covered with ferns the moss finds $0.5 \cdot 80 = 40 < 100$ places occupied, and has sixty. Each of the two species can come back, and so they coexist, with $x = (100 - 40) / (1 - 0.3) \approx 86$ mosses and $y = (80 - 60) / 0.7 \approx 29$ ferns. Together they are 114, more than the wall would hold with a single species, because each one uses in part what the other leaves.
+
+On the dark wall $0.9 \cdot 100 = 90 > 80$, and the fern cannot increase when it is rare. The moss remains, with 100 places. The product of the two coefficients is 0.45, still much less than one, and by itself it would have made one hope for the contrary.
 ```
 
 ### Exercise: The western rocks {#rocce}

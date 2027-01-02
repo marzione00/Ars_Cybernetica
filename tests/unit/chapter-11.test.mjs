@@ -44,7 +44,7 @@ test('i conti di Galatea', () => {
   );
   assert.ok(at(goats, 20) > 390 && at(goats, 20) < 400);
   assert.equal(gain(200), 40);
-  says('Erano diventate 45, poi 154, poi 303', 'sono 40 capre l’anno', '\\approx 154');
+  says('Erano diventate 45, poi 154, poi 303', 'le 40 capre l’anno già trovate', '\\approx 154');
 });
 test('la curva di Pearl e Reed', () => {
   assert.equal(Math.round(LIMIT), 197);
@@ -75,7 +75,7 @@ test('la quota fissa, l’inverno e il margine', () => {
   const back = course('prelievo', {}, 'B');
   near(at(back, 25), 190, 1);
   near((8 / 9) * 40, 35.6, 0.05);
-  says('Il primo scende a 132', 'ventidue anni dopo', '35{,}6', 'si trovano 137 e 263 capre');
+  says('Il primo scende a 132', 'ventidue anni dopo', '35{,}6', 'si trovano appunto 137 e 263 capre');
   assert.equal(Math.round(balances()[1] / 2), 132);
 });
 test('le mosche di Nicholson', () => {

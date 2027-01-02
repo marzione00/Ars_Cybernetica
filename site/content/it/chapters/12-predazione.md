@@ -64,6 +64,8 @@ Capre e cani secondo le regole del banco precedente. Ogni punto è una coppia di
 Le oscillazioni dipendono dall’inizio, e le medie no. In un ciclo completo i cani ritornano al numero di partenza, e questo è possibile soltanto se in media le capre sono state quante ne occorrono per mantenerli. Quel numero è fissato dai bisogni dei cani. Per la stessa ragione la media dei cani è fissata dalla crescita delle capre. La conclusione contrasta con l’intuito: se le capre diventassero più prolifiche aumenterebbe la media dei cani, e quella delle capre resterebbe la stessa.
 
 ```calcolo titolo="Le medie di un ciclo"
+In un anno con 150 capre i cani crescono di un sesto circa. In un anno con 90 diminuiscono di un settimo, e ritornano al numero che avevano. Trenta capre in più e trenta in meno, rispetto a 120, si compensano con esattezza. Un ciclo intero è composto di molti anni, abbondanti e scarsi, e riconduce i cani al punto di partenza: gli eccessi e i difetti, misurati da 120, devono dunque dare somma zero. La media delle capre è 120, e per saperlo non è stato necessario conoscere la forma della curva.
+
 Siano $x$ le prede e $y$ i predatori, con
 
 $$x' = x (r - a y), \qquad y' = y (b x - m)$$
@@ -72,13 +74,13 @@ La seconda equazione si può scrivere $(\log y)' = b x - m$. Integrando su un ci
 
 $$\frac{1}{T} \int_0^T x \, dt = \frac{m}{b}$$
 
-e, con lo stesso ragionamento sulla prima, la media di $y$ è $r / a$. Con i valori del banco sono 120 capre e 8 cani.
+e, con lo stesso ragionamento sulla prima, la media di $y$ è $r / a$. Con i valori del banco sono 120 capre e 8 cani. La media di ciascuna specie è scritta nell’equazione dell’altra.
 
 La pesca sottrae ogni anno una parte $f$ di entrambe le specie. Il ritmo delle prede diventa $r - f$, la perdita dei predatori $m + f$, e le medie si spostano in
 
 $$\bar{x} = \frac{m + f}{b}, \qquad \bar{y} = \frac{r - f}{a}$$
 
-Con più pesca le prede sono più numerose, e i predatori meno. Il risultato, che Volterra chiamò legge della perturbazione delle medie, vale finché $f < r$. Oltre quel punto scompaiono entrambi.
+Con più pesca i predatori hanno bisogno di più prede per mantenersi, e quindi le prede sono in media più numerose. I predatori sono meno. Il risultato, che Volterra chiamò legge della perturbazione delle medie, vale finché $f < r$. Oltre quel punto scompaiono entrambi.
 ```
 
 ```figura nome=sforzo
@@ -146,19 +148,23 @@ show "cani, in media" mean(D, 80);
 Con erba per quattrocento capre il modello attraversa il registro di Dione. Dopo l’arrivo dei cani dà 321 capre, poi 231, 63 e 27, e nel trentesimo anno 38, quante ne erano state contate quel pomeriggio. Il ciclo si ripete ogni ventisette anni, e se lo si disturba vi ritorna. Con erba per duecentocinquanta le oscillazioni si spengono, e rimangono 115 capre e meno di sei cani.
 
 ```calcolo titolo="La cima della gobba"
+Si domandi quanti cani un branco possa nutrire senza diminuire. Con 50 capre la risposta è 6,6 cani, con 150 è 7,8, con 250 è di nuovo 6,6. I branchi piccoli crescono poco, quelli grandi trovano poca erba, e il massimo sta nel mezzo.
+
+Da quale parte del massimo ci si trovi decide di tutto. Si tolgano alcune capre a un branco di 250. Quello rimasto può nutrire più cani di prima, quelli presenti sono troppo pochi per contenerlo, e le capre ritornano. Si tolgano a un branco di 100. Quello rimasto può nutrirne meno, i cani presenti sono troppi, e le capre diminuiscono ancora. Il medesimo disturbo viene corretto a destra della cima e ingrandito a sinistra.
+
 Un cane prende in un anno $c \, x / (x + h)$ capre, con $c = 8$ e $h = 100$. Le capre non variano dove
 
 $$y = \frac{r}{c} \left(1 - \frac{x}{K}\right) (x + h)$$
 
-che è una parabola con la cima in $x = (K - h) / 2$. I cani non variano quando $e c x / (x + h) = m$, cioè per
+che è una parabola con la cima in $x = (K - h) / 2$, cioè a 150 capre quando $K = 400$. I cani non variano quando $e c x / (x + h) = m$, e quindi per
 
 $$x^* = \frac{m h}{e c - m}$$
 
-Con $e = 0{,}14$ e $m = 0{,}6$ sono 115 capre, qualunque sia l’erba. L’equilibrio è stabile se $x^*$ supera la cima, cioè se
+Con $e = 0{,}14$ e $m = 0{,}6$ sono 115 capre, qualunque sia l’erba. Aumentando l’erba la cima si sposta verso destra, e il punto di equilibrio rimane dov’era. Esso è stabile se $x^*$ supera la cima, cioè se
 
 $$K < 2 x^* + h \approx 331$$
 
-Dione, con $K = 400$, si trova poco oltre.
+Dione, con $K = 400$, si trova poco oltre. Le capre si trovano a sinistra della cima, e l’abbondanza dell’erba è ciò che ve le ha portate.
 ```
 
 ## Il paradosso dell’arricchimento {#arricchimento}
@@ -252,11 +258,15 @@ I quattro esiti della concorrenza fra due specie, secondo la posizione delle iso
 Nel primo e nel secondo caso una specie elimina l’altra. Nel terzo convivono, e il quarto dipende da chi era più numeroso all’inizio. Le provette di Gause appartengono al primo. Riducendo il peso di una *aurelia* a 0,2 si passa al terzo, e le due specie rimangono.
 
 ```calcolo titolo="La condizione della convivenza"
-Le due isocline sono $x + \alpha y = K_1$ e $y + \beta x = K_2$. Una specie rara può aumentare quando l’altra è al proprio limite se le resta del cibo. Per la prima la condizione è $\alpha K_2 < K_1$, per la seconda $\beta K_1 < K_2$. Se valgono entrambe nessuna delle due può essere eliminata, e i numeri tendono a
+Si prenda una provetta occupata da 433 *aurelia*, e vi si lasci cadere un solo *caudatum*. Per questo le 433 *aurelia* contano quanto 156 dei suoi, e la provetta può nutrirne 129. Non vi è posto, e il nuovo venuto diminuisce. Si compia la prova inversa. In una provetta occupata da 129 *caudatum* una *aurelia* trova consumato ciò che basterebbe a 284 delle sue, e la provetta può nutrirne 433. Il posto c’è, e la nuova venuta aumenta. Una specie è al sicuro soltanto se sa rientrare quando è rara e l’altra è al completo.
+
+Le due isocline sono $x + \alpha y = K_1$ e $y + \beta x = K_2$. Per la prima specie la condizione del rientro è $\alpha K_2 < K_1$, per la seconda $\beta K_1 < K_2$. Se valgono entrambe nessuna delle due può essere eliminata, e i numeri tendono a
 
 $$x = \frac{K_1 - \alpha K_2}{1 - \alpha \beta}, \qquad y = \frac{K_2 - \beta K_1}{1 - \alpha \beta}$$
 
-Moltiplicando le due condizioni si trova $\alpha \beta < 1$. In media ciascuna specie deve nuocere a sé stessa più di quanto nuoccia all’altra. Con i valori di Gause $\alpha K_2 = 284 < 433$, ma $\beta K_1 = 156 > 129$, e *caudatum* è esclusa.
+Moltiplicando le due condizioni si trova $\alpha \beta < 1$. In media ciascuna specie deve nuocere a sé stessa più di quanto nuoccia all’altra.
+
+La regola del prodotto è necessaria e non è sufficiente. Nelle provette di Gause il prodotto vale 0,79, e la convivenza non si verifica. Si ha infatti $\alpha K_2 = 284 < 433$, ma $\beta K_1 = 156 > 129$, e *caudatum* è esclusa. Le due condizioni devono valere ciascuna per proprio conto.
 ```
 
 Il risultato si chiama principio di esclusione competitiva, e afferma che due specie limitate dalla stessa risorsa non possono convivere stabilmente. Gause provò anche *caudatum* con una terza specie, *Paramecium bursaria*, e in quel caso entrambe rimasero. La prima si nutriva dei batteri sospesi nel liquido, la seconda dei lieviti che si depositavano sul fondo. La provetta era la stessa. Il cibo si divideva in due.
@@ -332,15 +342,21 @@ Con dieci specie sono stabili quasi tutte le comunità, con venti sette su dieci
 Una parte della risposta è visibile nel banco. Nella rete di May metà delle coppie si danneggiano o si favoriscono a vicenda. Se in ogni coppia una specie si nutre dell’altra, ciò che è un vantaggio per la prima è un danno per la seconda, e ogni legame contiene una retroazione negativa. Nel 2012 Stefano Allesina e Si Tang ricavarono la soglia corrispondente. Spostando il terzo cursore da zero a uno, con quaranta specie, le comunità stabili passano da due su cento a tutte. Townsend aveva colto il punto: fra chi mangia e chi è mangiato si stabilisce un genere di equilibrio che la concorrenza non conosce.
 
 ```avanzato titolo="Il disco e l’ellisse"
-Vicino all’equilibrio gli scostamenti delle $S$ specie seguono $u' = M u$, e l’equilibrio è stabile se tutti gli autovalori di $M$ hanno parte reale negativa. Sulla diagonale di $M$ sta $-1$. Fuori della diagonale un elemento è diverso da zero con probabilità $C$, e in tal caso è estratto con media nulla e deviazione $\sigma$. Per $S$ grande gli autovalori riempiono un disco di centro $-1$ e raggio $\sigma \sqrt{S C}$, e la condizione di May è
+Si considerino due specie soltanto. Ciascuna, lasciata a sé stessa, corregge il proprio scostamento, e ne perde ogni giorno una quantità pari allo scostamento medesimo. L’altra gliene restituisce una volta e mezza il proprio. Si trovino entrambe dieci sopra l’equilibrio. Ciascuna perde dieci, riceve quindici, e si allontana ancora.
+
+Si cambi un segno, in modo che la prima favorisca la seconda e la seconda danneggi la prima, come avviene fra chi è mangiato e chi mangia. Alla prima, che ne riceveva quindici, ora ne vengono tolti quindici. Scende sotto l’equilibrio, la seconda perde il proprio sostegno e la segue, la prima risale. I due scostamenti si inseguono girando, e a ogni giro sono più piccoli. I legami hanno la medesima forza dei precedenti. La spinta che allontanava si è trasformata in rotazione.
+
+Con $S$ specie gli scostamenti seguono $u' = M u$, e l’equilibrio è stabile se tutti gli autovalori di $M$ hanno parte reale negativa. La parte reale misura l’allontanamento, quella immaginaria la rotazione. Sulla diagonale di $M$ sta $-1$. Fuori della diagonale un elemento è diverso da zero con probabilità $C$, e in tal caso è estratto con media nulla e deviazione $\sigma$. Per $S$ grande gli autovalori riempiono un disco di centro $-1$ e raggio $\sigma \sqrt{S C}$, e la condizione di May è
 
 $$\sigma \sqrt{S C} < 1$$
 
-Se i due elementi di una coppia hanno segno opposto il prodotto $M_{ij} M_{ji}$ ha media negativa. Con una distribuzione normale la correlazione è $\rho = -2/\pi$, e il disco diventa un’ellisse di semiassi $\sigma \sqrt{S C} \, (1 + \rho)$ in orizzontale e $\sigma \sqrt{S C} \, (1 - \rho)$ in verticale. La condizione si attenua di quasi tre volte,
+Se i due elementi di una coppia hanno segno opposto il prodotto $M_{ij} M_{ji}$ ha media negativa. Con una distribuzione normale la correlazione è $\rho = -2/\pi$, e il disco diventa un’ellisse di semiassi $\sigma \sqrt{S C} \, (1 + \rho)$ in orizzontale e $\sigma \sqrt{S C} \, (1 - \rho)$ in verticale. Si è ristretto nella direzione dell’allontanamento e allungato in quella della rotazione, come nel caso delle due specie. La condizione si attenua di quasi tre volte,
 
 $$\sigma \sqrt{S C} < \frac{1}{1 - 2/\pi} \approx 2{,}75$$
 
-Se in tutte le coppie i segni sono uguali la correlazione è positiva, e la soglia si abbassa a $1 / (1 + 2/\pi) \approx 0{,}61$. Il calcolo suppone che un equilibrio con tutte le specie esista, e guarda soltanto ai piccoli disturbi. Allesina e Tang trovarono inoltre che una rete con la struttura delle catene alimentari reali è meno stabile di una con gli stessi legami disposti a caso.
+Se in tutte le coppie i segni sono uguali la correlazione è positiva, e la soglia si abbassa a $1 / (1 + 2/\pi) \approx 0{,}61$.
+
+Il calcolo suppone che un equilibrio con tutte le specie esista, e guarda soltanto ai piccoli disturbi. Allesina e Tang trovarono inoltre che una rete con la struttura delle catene alimentari reali è meno stabile di una con gli stessi legami disposti a caso.
 ```
 
 Dione oscilla da diciotto anni e non ha perduto nessuna delle sue specie. È stabile? In queste pagine *stabile* indica una comunità che dopo un piccolo disturbo ritorna allo stesso equilibrio. Un ecologo può intendere anche una comunità che varia poco, che resiste all’arrivo di nuove specie, che conserva le proprie. Secondo la prima definizione Dione è instabile, secondo l’ultima no, e buona parte della controversia fra Elton e May dipende da questa parola.
@@ -405,7 +421,11 @@ Le medie sono $\bar{x} = m / b$ e $\bar{y} = r / a$. Basta sostituire $m$ e $r$ 
 ```
 
 ```risposta
-Con il primo insetticida la media delle cocciniglie passa da $m / b$ a $(m + f) / b$, e raddoppia. Quella delle coccinelle passa da $r / a$ a $(r - f) / a$, e diminuisce di un quarto. Con il secondo la media delle cocciniglie resta $m / b$, perché alle coccinelle non è accaduto nulla, e quella delle coccinelle diminuisce ancora di un quarto. Anche l’insetticida perfettamente selettivo, in media, lascia il parassita dov’era e colpisce il suo nemico. Per ottenere un vantaggio la dose dovrebbe superare $r$, cioè eliminare la preda, oppure essere applicata nei momenti giusti del ciclo. Le equazioni ignorano la sazietà e il limite del pascolo, e i risultati valgono nella misura in cui questi contano poco.
+Le coccinelle si mantengono quando trovano tante cocciniglie quante ne bastano a compensare le loro perdite. Il primo insetticida raddoppia quelle perdite, da 0,5 a 1, e ne occorrono il doppio: la media delle cocciniglie passa da $m / b$ a $(m + f) / b$, e raddoppia. Quella delle coccinelle passa da $r / a$ a $(r - f) / a$, e diminuisce di un quarto.
+
+Con il secondo la media delle cocciniglie resta $m / b$, perché alle coccinelle non è accaduto nulla. Quella delle coccinelle diminuisce ancora di un quarto. Anche l’insetticida perfettamente selettivo, in media, lascia il parassita dov’era e colpisce il suo nemico, che pure non ha toccato.
+
+Per ottenere un vantaggio la dose dovrebbe superare $r$, cioè eliminare la preda, oppure essere applicata nei momenti giusti del ciclo. Le equazioni ignorano la sazietà e il limite del pascolo, e i risultati valgono nella misura in cui questi contano poco.
 ```
 
 ### Esercizio: Muschi e felci {#felci}
@@ -417,7 +437,9 @@ Si controlli se ciascuna specie può aumentare quando è rara e l’altra ha rag
 ```
 
 ```risposta
-Il muschio raro può aumentare perché $0{,}5 \cdot 80 = 40 < 100$, la felce perché $0{,}6 \cdot 100 = 60 < 80$. Le due specie convivono, con $x = (100 - 40) / (1 - 0{,}3) \approx 86$ muschi e $y = (80 - 60) / 0{,}7 \approx 29$ felci. In tutto sono 114, più di quante ne conterrebbe la parete con una sola specie, perché ciascuna usa in parte ciò che l’altra lascia. Sulla parete buia $0{,}9 \cdot 100 = 90 > 80$, e la felce non può aumentare quando è rara. Resta il muschio, con 100 posti.
+Si immagini la parete interamente coperta di muschio, e vi si ponga una felce. I 100 muschi contano per essa quanto 60 felci, perché $0{,}6 \cdot 100 = 60 < 80$, e le restano venti posti. Su una parete coperta di felci il muschio trova occupati $0{,}5 \cdot 80 = 40 < 100$ posti, e ne ha sessanta. Ciascuna delle due specie sa rientrare, e quindi convivono, con $x = (100 - 40) / (1 - 0{,}3) \approx 86$ muschi e $y = (80 - 60) / 0{,}7 \approx 29$ felci. In tutto sono 114, più di quante ne conterrebbe la parete con una sola specie, perché ciascuna usa in parte ciò che l’altra lascia.
+
+Sulla parete buia $0{,}9 \cdot 100 = 90 > 80$, e la felce non può aumentare quando è rara. Resta il muschio, con 100 posti. Il prodotto dei due coefficienti è 0,45, ancora molto minore di uno, e da solo avrebbe fatto sperare il contrario.
 ```
 
 ### Esercizio: Le rocce di ponente {#rocce}

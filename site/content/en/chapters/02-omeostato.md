@@ -66,21 +66,23 @@ Alnus then put the pipes back in their original position, and discovered a limit
 The length of the search depends on a single quantity, the probability that a combination taken at random is stable. With two tanks it can be calculated in full. The calculation shows what makes unstable a set of parts each of which, by itself, would be at rest.
 
 ```calcolo titolo="Two tanks"
-Let $x$ and $y$ be the deviations, $a$ and $b$ the two connections. The model is
+In the first tank the water is a finger higher than it should be. By itself it would return to its own level. It is connected however to a second, which feels it and rises by $b$ fingers, and the second gives back to the first $a$ times what it has received. Of the initial finger, when the circuit is completed, $ab$ fingers return. If the connections are 2 and 0.4 there return 0.8, and at every circuit the agitation is reduced. If they are 1.5 and 0.8 there return 1.2, and the agitation grows. One strong connection may be harmless, and two of medium strength may not be.
+
+With the equations one arrives at the same border. Let $x$ and $y$ be the deviations:
 
 $$x' = -x + a \, y, \qquad y' = -y + b \, x$$
 
-By looking for solutions proportional to $e^{\lambda t}$ one obtains $(\lambda + 1)^2 = a b$, and hence $\lambda = -1 \pm \sqrt{a b}$. A deviation grows only if $a b > 1$. The two connections must have the same sign, and their product must exceed one. When the signs are opposite the tanks oscillate and always return to rest.
+By looking for solutions proportional to $e^{\lambda t}$ one obtains $(\lambda + 1)^2 = a b$, and hence $\lambda = -1 \pm \sqrt{a b}$. A deviation grows only if $a b > 1$. The two connections must have the same sign, and their product must exceed one. When the signs are opposite what returns pushes the other way, and the tanks oscillate and always come to rest.
 
-Now let $a$ and $b$ be drawn at random between $-c$ and $c$, with $c > 1$. The probability that the signs are equal is one half. The probability that the product of the absolute values exceeds one is
+Now let $a$ and $b$ be drawn at random between $-c$ and $c$, with $c > 1$. The signs are equal once in two times. The probability that the product of the absolute values exceeds one is the part of a square of side $c$ that lies above the curve $b = 1/a$,
 
 $$\frac{1}{c^2} \int_{1/c}^{c} \left( c - \frac{1}{a} \right) da = \frac{c^2 - 1 - 2 \ln c}{c^2}$$
 
-The probability that the pair is stable is therefore
+and the probability that the pair is stable is
 
 $$p = 1 - \frac{c^2 - 1 - 2 \ln c}{2 c^2}$$
 
-With $c = 2$ one has $p \approx 0.80$, with $c = 3$ one has $p \approx 0.68$.
+With $c = 2$ one has $p \approx 0.80$, with $c = 3$ one has $p \approx 0.68$. In all these cases each of the two tanks, separated from the other, would be quiet. The instability cannot be attributed to one of them, because it belongs to the circuit.
 ```
 
 ```banco nome=due_vasche titolo="Two tanks and the sign of a pipe" vista=phase
@@ -113,13 +115,17 @@ The share of stable greenhouses among ten thousand built at random, according to
 ```
 
 ```calcolo titolo="The mean waiting time"
-Let $p$ be the probability that an attempt succeeds. The probability that more than $k$ are needed is $(1 - p)^k$, and the mean number of attempts is obtained by adding up,
+Throw a die until a six comes up. In six hundred throws the sixes are about a hundred, one every six throws, and six is also the mean number of throws that separate them. The die does not remember its failures: after twenty throws without result there are needed, on average, six more.
+
+In general let $p$ be the probability that an attempt succeeds. The probability that more than $k$ are needed is that of failing $k$ times in succession, $(1 - p)^k$, and the mean number of attempts is obtained by adding up,
 
 $$\sum_{k=0}^{\infty} (1 - p)^k = \frac{1}{p}$$
 
-With four tanks $p = 0.404$ and the wait is 2.5 attempts, with eight $p = 0.013$ and the wait is 77.
+For the die $p$ is a sixth. A greenhouse of four tanks is a more generous die, with $p = 0.404$ and a wait of 2.5 attempts. With eight tanks $p = 0.013$, and the wait is 77.
 
-The estimate concerns a search in which every attempt replaces all the connections. In the greenhouse only the selectors of the tanks beyond the limit jump, and an attempt may keep a part of what was already suitable, or an error that has not yet shown itself. The number of jumps observed is therefore different, while the trend as the tanks increase is the same.
+The mean is not to be taken for a deadline. Once in three times more than six throws are needed, and more than one greenhouse in three, among those with eight tanks, is still in agitation after seventy-seven attempts.
+
+The comparison with the die has a limit. Whoever throws a die begins again every time from the start, and the estimate concerns a search in which every attempt replaces all the connections. In the greenhouse only the selectors of the tanks beyond the limit jump. It is like owning many dice and throwing some of them again: an attempt may keep a part of what was already suitable, or an error that has not yet shown itself. The number of jumps observed is different, and the trend as the tanks increase is the same.
 ```
 
 ```figura nome=tentativi
@@ -137,11 +143,15 @@ Eight tanks, to be brought to rest together or in separate groups. Each bar is t
 ```
 
 ```avanzato titolo="Groups that search together"
-Let $m$ be the groups and $p$ the probability that one of them succeeds in an attempt. If they search one after the other the attempts are on average $m / p$. If they search at the same time one waits for the slowest. The probability that after $k$ attempts at least one group has not found is $1 - \left( 1 - (1 - p)^k \right)^m$, and the mean is
+Two sixes are wanted from two dice, and there are three ways to proceed. If they are thrown together, and the two sixes are required to come up in the same throw, thirty-six throws are needed on average. If the first is thrown until it succeeds, and then the second, twelve are needed. If they are thrown together, and the one that has already given its six is set aside, 8.7 are needed. The dice are the same. What changes is whether a partial success is kept.
+
+Let $m$ be the groups of tanks and $p$ the probability that one of them succeeds in an attempt. If they search one after the other the attempts are on average $m / p$. If they search at the same time one waits for the slowest. After $k$ attempts a group has found with probability $1 - (1 - p)^k$, and all of them have found with that probability raised to $m$. The mean is
 
 $$\sum_{k=0}^{\infty} \left[ 1 - \left( 1 - (1 - p)^k \right)^m \right]$$
 
-With two groups of four tanks, $p = 0.404$, one obtains 3.4. With four pairs, $p = 0.80$, one obtains 1.8. As $m$ grows this sum increases only like the logarithm of $m$. A system divided into independent parts can therefore grow almost without slowing down its own search, and one in which everything is connected to everything comes to a halt beyond a modest size.
+With $p = 1/6$ and $m = 2$ one finds the 8.7 throws again. With two groups of four tanks, $p = 0.404$, one obtains 3.4. With four pairs, $p = 0.80$, one obtains 1.8.
+
+As $m$ grows this sum increases only like the logarithm of $m$, and the reason too can be seen with the dice. Of sixty, after the first throw, about fifty are left in play, and every throw takes away another sixth. To double the dice costs what is needed to halve them, that is about four throws more. A system divided into independent parts can grow almost without slowing down its own search. One in which everything is connected to everything must obtain every six in the same throw, and comes to a halt beyond a modest size.
 ```
 
 Between complete separation and complete connection there are many degrees. In 1970 Ashby and Mark Gardner studied how the probability of being stable changes as the share of connections present grows: with few parts stability decreases little by little, while with ten they observed something like a switch, a critical share below which almost every system is stable, and above which almost none is. Two years later Robert May gave a proof of it for very large systems, and put the question to the ecologists. It was then believed that an environment with many species and many relations must be the most stable. If the relations were distributed at random, the calculation predicted the opposite.
@@ -180,7 +190,9 @@ Ashby’s game. The letters stand for temperatures. In amber the squares obtaine
 ```
 
 ```calcolo titolo="Requisite variety"
-Let $D$ be the possible disturbances, $R$ the answers and $E$ the outcomes that are produced by following a certain strategy. The strategy associates an answer with every disturbance. Since the disturbances are $D$ and the answers $R$, at least one answer is used for no fewer than $D / R$ disturbances. To those disturbances there correspond, in the same column, outcomes that are all different. It follows that
+The weather may present itself in six ways, and the shutters have two positions. The apprentice decides beforehand which position corresponds to each way, and the choice does not matter: one of the two positions will have to serve for at least three. They are the six guests of an inn that has two rooms, in one of which there are at least three. In the column of that position the temperatures are all different, and whoever seeks constancy will obtain no fewer than three.
+
+Let $D$ be the possible disturbances, $R$ the answers and $E$ the outcomes that are produced by following a certain strategy. At least one answer is used for no fewer than $D / R$ disturbances, and to those disturbances there correspond outcomes that are all different. It follows that
 
 $$E \geq \frac{D}{R}$$
 
@@ -188,7 +200,9 @@ If variety is measured by the logarithm to base two, that is in bits, the inequa
 
 $$\log_2 E \geq \log_2 D - \log_2 R$$
 
-To have a single outcome one needs $R \geq D$. The governor must have at least as many answers as there are disturbances.
+The six ways of the weather are 2.58 bits, the two positions are one, and 1.58 remain, as many as are needed to distinguish three temperatures. The governor subtracts its own variety from that of the world, and cannot subtract more. To have a single outcome one needs $R \geq D$. The governor must have at least as many answers as there are disturbances.
+
+The inequality sets a limit that skill does not pass, and is silent on how to reach it. A distracted apprentice, with six positions at his disposal, may still obtain six temperatures.
 ```
 
 Only variety can destroy variety: in this sentence Ashby summed up the result, and he called it the law of requisite variety. It holds for any regulator, whatever its origin. Skill allows the limit to be reached, and no skill allows it to be passed.
@@ -316,7 +330,11 @@ Two independent sections, tried together, succeed in the same attempt with proba
 ```
 
 ```risposta
-Five attempts are needed on average, that is fifteen hours. In thirty hours ten are made, and the probability of having failed them all is $0.8^{10} \approx 0.11$. If the two sections are treated as a single whole the probability of success is $1/25$, and one waits twenty-five attempts. One after the other they require ten. The difference increases rapidly with the number of sections, because the first quantity grows as a power and the second in proportion.
+Five attempts are needed on average, that is fifteen hours. In thirty hours ten are made, and the probability of having failed them all is $0.8^{10} \approx 0.11$. One greenhouse in nine is still in agitation after twice the mean time.
+
+The two sections, treated as a single whole, must succeed in the same attempt. The probability is $1/5 \cdot 1/5 = 1/25$, and one waits twenty-five attempts. One after the other they require five and five, that is ten. The sections and the luck are the same in the two cases. In the first, when one section succeeds and the other fails, the success is thrown away together with the failure.
+
+The difference increases rapidly with the number of sections. With three it would be 125 attempts against fifteen, because the first quantity grows as a power and the second in proportion.
 ```
 
 ### Exercise: Thirty failures and five keys {#avarie}
@@ -332,7 +350,11 @@ In bits the variety that is lacking is $\log_2 30 - \log_2 5$.
 ```
 
 ```risposta
-The results are at least $30 / 5 = 6$. To reduce them to two one needs $30 / 2 = 15$ remedies, to reduce them to one thirty are needed. In bits one has $\log_2 30 - \log_2 5 = \log_2 6 \approx 2.58$. Alnus can choose between increasing the number of his remedies and reducing that of the possible faults, for example with a simpler pump. The two ways have the same effect on the result.
+Alnus has five remedies for thirty faults, and at least one of them must serve for six. Applied to six different faults it produces six different results. The results are at least $30 / 5 = 6$, however he distributes his remedies.
+
+To reduce them to two one needs $30 / 2 = 15$ remedies, to reduce them to one thirty are needed. In bits there are missing $\log_2 30 - \log_2 5 = \log_2 6 \approx 2.58$.
+
+The inequality contains two quantities, and Alnus can act on both. He can increase the number of his remedies, or reduce that of the possible faults, for example with a simpler pump. The two ways have the same effect on the result. The second is less evident, because it improves the governor without touching it.
 ```
 
 ### Exercise: An excess of pipes {#troppi_tubi}

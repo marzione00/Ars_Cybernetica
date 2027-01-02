@@ -74,13 +74,17 @@ To each length of the trial corresponds a point. The line is the prediction of t
 The article of 2000 allows the calculation to be checked on a real case. A trial of four days followed by fourteen on duty occupies four days out of eighteen, 22% of the time; the share of immature detectors measured by Hofmeyr and Forrest was 23%, with an uncertainty of one point. On the island it is greater because the sixty cards exclude many candidates, and on average almost three of them are needed for one to pass the trial.
 
 ```calcolo titolo="The expected number of false alarms"
-Two random cards have eight equal contiguous positions with probability $P_M = 5/256$. A candidate therefore recognises on average $\lambda = 60 \, P_M \approx 1.17$ cards of the island. A card that passes in $a$ copies a day on average, with a Poisson law, does not appear at all in $T$ days with probability $e^{-a T}$. The candidate passes the trial if it meets none of them, that is, with probability
+A candidate recognises a single card of the island, and should be discarded. That card passes on average every two days, and the trial lasts four. Once in seven times, in those four days, it does not pass at all. The candidate is admitted, and the trial has judged it innocent only because it did not offer it the occasion of making a mistake. The error will show itself when it is on duty.
+
+The full count follows the same reasoning. Two random cards have eight equal contiguous positions with probability $P_M = 5/256$, and a candidate recognises on average $\lambda = 60 \, P_M \approx 1.17$ cards of the island. A card that passes in $a$ copies a day on average, with a Poisson law, does not appear at all in $T$ days with probability $e^{-a T}$, which for $a = 1/2$ and $T = 4$ is the one case in seven of the beginning. The candidate passes the trial if it meets none of them, that is, with probability
 
 $$\pi(T) = e^{-\lambda (1 - e^{-a T})}$$
 
-For $a = 1/2$ and $T = 4$ one has $\pi \approx 0.36$. A detector that has passed it still recognises, without anybody knowing, $\lambda \, e^{-a T} \approx 0.16$ cards of the island. In an office of a hundred places 5.2 go on duty every day, and 13% of them meet one of those cards before being replaced. The product is 0.69 false alarms per day. Three hundred simulations give 0.70 on average.
+One has $\pi \approx 0.36$. A detector that has passed it still recognises, without anybody knowing, $\lambda \, e^{-a T} \approx 0.16$ cards of the island.
 
-Every further day of trial reduces the unknown cards by a factor $e^{-a} \approx 0.61$. The false alarms therefore decrease exponentially, while the time taken away from duty grows only in proportion.
+Pass from the single detector to the office. In a hundred places 5.2 go on duty every day, and 13% of them meet one of those cards before being replaced. The product is 0.69 false alarms per day. Three hundred simulations give 0.70 on average.
+
+Every further day of trial reduces the unknown cards by a factor $e^{-a} \approx 0.61$, as if the candidate were shown, each day, four in ten of those that it has still to see. The false alarms decrease exponentially, while the time taken away from duty grows only in proportion.
 ```
 
 A longer trial then seems always worth while, provided that the office has places enough. Silene set it at four days. She put off the final decision until she had understood what happens to the foreign cards.
@@ -119,17 +123,27 @@ The share of cards still unknown after one, two, three arrivals. At first the tu
 ```
 
 ```avanzato titolo="The slowness of the descent"
-After the first arrival 35.5% of the cards remain unknown. If at each return the card found an entirely new office, and if all the cards were equally recognisable, after the second the square of it would remain, that is, 12.6%. What is observed is 23.8%.
+Of a hundred foreign cards let fifty be easy, and be discovered at each arrival nine times in ten. Let the other fifty be difficult, and be discovered once in two times. After the first arrival there remain unknown five of the former and twenty-five of the latter, thirty in all. Anyone who ignored the difference would conclude that every arrival leaves thirty per cent of them, and after the second would expect nine. Thirteen remain. Every arrival takes away chiefly the easy ones, and whoever examines those that are left is observing a different group from the initial one.
 
-Between one arrival and the next twenty days pass on average, and one detector in four is still in its place, since $e^{-20/14} \approx 0.24$. There is then a cause that time does not remove. A foreign card similar to many cards of the island can be recognised only by a few detectors, since almost all the suitable ones are discarded during the trial. The easy cards are discovered at the first or at the second arrival, and among those that remain the difficult ones are more and more numerous. At the limit stand the holes of chapter 5, which no admissible detector recognises.
+On the island the descent is slowed down in the same way. After the first arrival 35.5% of the cards remain unknown. If at each return the card found an entirely new office, and if all the cards were equally recognisable, after the second the square of it would remain, that is, 12.6%. What is observed is 23.8%.
+
+The causes are two. Between one arrival and the next twenty days pass on average, and one detector in four is still in its place, since $e^{-20/14} \approx 0.24$: the office that fails the second time is in part the one that failed the first. The other cause is not removed by time. A foreign card similar to many cards of the island can be recognised only by a few detectors, since almost all the suitable ones are discarded during the trial.
+
+The easy cards are discovered at the first or at the second arrival, and among those that remain the difficult ones are more and more numerous. At the limit stand the holes of chapter 5, which no admissible detector recognises.
 ```
 
 Against the holes turnover gives no protection, because they derive from the register. That of the island admits 258 of them, four for every thousand foreign cards, and admits them for all four offices. Hofmeyr and Forrest remedied this by having each computer read the connections in its own way, with the positions shuffled in a different order.
 
 ```avanzato titolo="Four offices, four ways of reading"
-Suppose that each office reads the sixteen positions in an order fixed at random, the same for the cards and for the detectors. Eight positions that are contiguous for one office are scattered for another. The register is the same, and the blocks of eight positions that are obtained from it are different, so that each office has holes of its own.
+In chapter 5 an inspector read letters by short stretches, and a false letter composed of authentic stretches deceived him. Entrust the same letter to four inspectors, each of whom, before reading, shuffles the characters in an order of his own. To deceive them all the letter must seem to be composed of authentic stretches in four different orders.
 
-When all the 65,536 strings are examined, the register of the island has 258 holes in the natural order. The cards that are holes for all four offices, in four orders chosen at random, are two. Repeating the calculation on thirty registers, the holes of one office are 253 on average, and those common to four offices are sixteen in all, one for every two registers. In the article of 2000 the diversity of the readings improves up to three times the recognition of the strings most similar to the self. In the study of 2005, on different data, the same device did not produce a measurable improvement.
+Let each office therefore read the sixteen positions in an order fixed at random, the same for the cards and for the detectors. Eight positions that are contiguous for one office are scattered for another. The register is the same, the blocks of eight positions that are obtained from it are different, and each office has holes of its own.
+
+When all the 65,536 strings are examined, the register of the island has 258 holes in the natural order. The cards that are holes for all four offices, in four orders chosen at random, are two. Repeating the calculation on thirty registers, the holes of one office are 253 on average, and those common to four offices are sixteen in all, one for every two registers.
+
+They are few, and they would be fewer still if the four offices were wholly independent. What they have in common is the register. On two hundred registers the common holes are 87, and 84 of them differ from a card of the island in a single position. Shuffling the characters hides a likeness of stretches. It cannot hide an almost perfect likeness, which remains such in any order.
+
+In the article of 2000 the diversity of the readings improves up to three times the recognition of the strings most similar to the self. In the study of 2005, on different data, the same device did not produce a measurable improvement.
 ```
 
 ## A habitual card {#abitudine}
@@ -249,13 +263,15 @@ The value of memory as the island changes more or less quickly. The lower line i
 ```
 
 ```calcolo titolo="The lifetime of a memory"
-Every day $c N_S$ new cards go into service, and each of them is recognised by a given memory with probability $P_M$. Since a single copy is enough, the memory is lost soon after the first recognition. Its mean duration is therefore
+A memory recognises five cards in 256, that is one in fifty-one. If on the island six new cards go into service every ten days, for one to arrive that the memory recognises fifty-one cards are needed on average, and therefore 85 days. The memory then gives a false alarm, is contradicted and is lost. A recollection of this kind does not wear out with use or with the years. It lasts as long as the world does not prove it wrong.
+
+With letters, every day $c N_S$ new cards go into service, and each of them is recognised by a given memory with probability $P_M$. Since a single copy is enough, the memory is lost soon after the first recognition, and its mean duration is
 
 $$L \approx \frac{1}{c \, N_S \, P_M}$$
 
 With $N_S = 60$, $P_M = 5/256$ and $c = 0.01$ the result is $L \approx 85$ days. With $c = 0.05$ it falls to 17.
 
-The reckoning can be checked without following any detector. Every memory that is lost produces a false alarm, and with $M$ memories $M / L$ more of them are expected per day. In the simulations with $c = 0.01$ the memories are 7.3 on average and the false alarms go from 0.29 to 0.37 per day. This gives $L \approx 7.3 / 0.08 \approx 90$ days.
+The reckoning can be checked without following any detector, by observing the office from outside. Every memory that is lost produces a false alarm, and with $M$ memories $M / L$ more of them are expected per day. In the simulations with $c = 0.01$ the memories are 7.3 on average and the false alarms go from 0.29 to 0.37 per day. This gives $L \approx 7.3 / 0.08 \approx 90$ days. The superfluous alarms, counted by someone who did not know which memory had given them, say how long the memories last.
 ```
 
 A rule follows. The ten cards of the example each come back every fifty days on average: a memory that lasts eighty-five days usually witnesses the return, one that lasts seventeen has usually already disappeared. Keeping a detector is useful when the threat comes back before the island has changed enough to make it dangerous. The memory of a defensive system therefore has a suitable lifetime. What fixes it is the speed at which the thing protected changes.
@@ -378,7 +394,11 @@ The share $T / (T + V)$ depends only on the ratio between $T$ and $V$.
 ```
 
 ```risposta
-In 2005 the share is $20 / 34 \approx 59\%$, against $4 / 18 \approx 22\%$ in 2000. More than half of the detectors watch over nothing. To go back to 22% the ratio between duty and trial must again be $14/4 = 3.5$, that is, $V = 70$ days. The office would have more detectors on duty, and in each place it would replace one every ninety days instead of every thirty-four. A hole would stay open almost three times as long.
+Follow a single place of the office. In 2000 four days of trial and fourteen of duty alternate in it, in 2005 twenty of trial and fourteen of duty. The share of places occupied by the trial is that of the time that each spends in it: $4 / 18 \approx 22\%$ in the first case, $20 / 34 \approx 59\%$ in the second. More than half of the detectors watch over nothing.
+
+To go back to 22% the ratio between duty and trial must again be $14/4 = 3.5$, that is, $V = 70$ days.
+
+The office would have more detectors on duty, and in each place it would replace one every ninety days instead of every thirty-four. A hole would stay open almost three times as long. The share has returned to what it was, and the office has not: a ratio preserves the proportion between two times and forgets their length.
 ```
 
 ### Exercise: A useful memory {#ricordo_utile}
@@ -394,7 +414,11 @@ Of two events without memory, the first with rate $1/R$ and the second with rate
 ```
 
 ```risposta
-One has $L = 1 / (0.005 \cdot 120 \cdot 5/256) \approx 85$ days, as in the example of the chapter, because twice as many cards change at half the rate. The memory is still present with probability $85 / 115 \approx 0.74$ in the first case and $85 / 385 \approx 0.22$ in the second. In the second case the place is occupied to no purpose almost four times out of five, and in exchange it sooner or later produces a false alarm.
+On the island $0.005 \cdot 120 = 0.6$ new cards go into service every day, as many as in the example of the chapter. The cards are twice as many and change at half the rate. One has therefore again $L = 1 / (0.005 \cdot 120 \cdot 5/256) \approx 85$ days.
+
+After every arrival two waits begin, that of the return and that of the contradiction, and the memory is of use if the return comes first. The probability is $85 / 115 \approx 0.74$ for the card that returns every thirty days and $85 / 385 \approx 0.22$ for the one that returns every three hundred.
+
+In the second case the place is occupied to no purpose almost four times out of five, and in exchange it sooner or later produces a false alarm. The value of a recollection depends on what the island will do afterwards, and the office must decide before knowing it.
 ```
 
 ### Exercise: The memory of the sixth card {#sesta_scheda}

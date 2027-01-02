@@ -66,21 +66,23 @@ Alnus rimise allora i tubi nella posizione originaria, e scoprì un limite che l
 La durata della ricerca dipende da una sola quantità, la probabilità che una combinazione presa a caso sia stabile. Con due vasche la si può calcolare per intero. Il calcolo mostra che cosa renda instabile un insieme di parti ciascuna delle quali, da sola, sarebbe tranquilla.
 
 ```calcolo titolo="Due vasche"
-Siano $x$ e $y$ gli scostamenti, $a$ e $b$ i due collegamenti. Il modello è
+Nella prima vasca l’acqua è un dito più alta di quanto dovrebbe. Da sola ritornerebbe al proprio livello. È collegata però a una seconda, che ne risente e sale di $b$ dita, e la seconda restituisce alla prima $a$ volte ciò che ha ricevuto. Del dito iniziale, compiuto il giro, ritornano $ab$ dita. Se i collegamenti sono 2 e 0,4 ne ritornano 0,8, e a ogni giro l’agitazione si riduce. Se sono 1,5 e 0,8 ne ritornano 1,2, e l’agitazione cresce. Un collegamento forte può essere innocuo, e due di media forza possono non esserlo.
+
+Con le equazioni si giunge allo stesso confine. Siano $x$ e $y$ gli scostamenti:
 
 $$x' = -x + a \, y, \qquad y' = -y + b \, x$$
 
-Cercando soluzioni proporzionali a $e^{\lambda t}$ si ottiene $(\lambda + 1)^2 = a b$, e quindi $\lambda = -1 \pm \sqrt{a b}$. Uno scostamento cresce soltanto se $a b > 1$. Occorre che i due collegamenti abbiano lo stesso segno, e che il loro prodotto superi l’unità. Quando i segni sono opposti le vasche oscillano e ritornano sempre in quiete.
+Cercando soluzioni proporzionali a $e^{\lambda t}$ si ottiene $(\lambda + 1)^2 = a b$, e quindi $\lambda = -1 \pm \sqrt{a b}$. Uno scostamento cresce soltanto se $a b > 1$. Occorre che i due collegamenti abbiano lo stesso segno, e che il loro prodotto superi l’unità. Quando i segni sono opposti ciò che ritorna spinge nel verso contrario, le vasche oscillano e si quietano sempre.
 
-Siano ora $a$ e $b$ estratti a caso fra $-c$ e $c$, con $c > 1$. La probabilità che i segni siano uguali è un mezzo. La probabilità che il prodotto dei valori assoluti superi uno è
+Siano ora $a$ e $b$ estratti a caso fra $-c$ e $c$, con $c > 1$. I segni sono uguali una volta su due. La probabilità che il prodotto dei valori assoluti superi uno è la parte di un quadrato di lato $c$ che si trova al di sopra della curva $b = 1/a$,
 
 $$\frac{1}{c^2} \int_{1/c}^{c} \left( c - \frac{1}{a} \right) da = \frac{c^2 - 1 - 2 \ln c}{c^2}$$
 
-La probabilità che la coppia sia stabile è dunque
+e la probabilità che la coppia sia stabile è
 
 $$p = 1 - \frac{c^2 - 1 - 2 \ln c}{2 c^2}$$
 
-Con $c = 2$ si ha $p \approx 0{,}80$, con $c = 3$ si ha $p \approx 0{,}68$.
+Con $c = 2$ si ha $p \approx 0{,}80$, con $c = 3$ si ha $p \approx 0{,}68$. In tutti questi casi ciascuna delle due vasche, separata dall’altra, sarebbe tranquilla. L’instabilità non si può attribuire a una di esse, perché appartiene al giro.
 ```
 
 ```banco nome=due_vasche titolo="Due vasche e il segno di un tubo" vista=phase
@@ -113,13 +115,17 @@ La quota di serre stabili fra diecimila costruite a caso, secondo il numero dell
 ```
 
 ```calcolo titolo="L’attesa media"
-Sia $p$ la probabilità che un tentativo riesca. La probabilità che ne occorrano più di $k$ è $(1 - p)^k$, e il numero medio di tentativi si ottiene sommando,
+Si lanci un dado finché non esce il sei. In seicento lanci i sei sono all’incirca cento, uno ogni sei lanci, e sei è anche il numero medio dei lanci che li separano. Il dado non ricorda gli insuccessi: dopo venti lanci andati a vuoto ne occorrono, in media, ancora sei.
+
+In generale sia $p$ la probabilità che un tentativo riesca. La probabilità che ne occorrano più di $k$ è quella di fallire $k$ volte di seguito, $(1 - p)^k$, e il numero medio di tentativi si ottiene sommando,
 
 $$\sum_{k=0}^{\infty} (1 - p)^k = \frac{1}{p}$$
 
-Con quattro vasche $p = 0{,}404$ e l’attesa è di 2,5 tentativi, con otto $p = 0{,}013$ e l’attesa è di 77.
+Per il dado $p$ è un sesto. Una serra di quattro vasche è un dado più generoso, con $p = 0{,}404$ e un’attesa di 2,5 tentativi. Con otto vasche $p = 0{,}013$, e l’attesa è di 77.
 
-La stima riguarda una ricerca nella quale ogni tentativo sostituisce tutti i collegamenti. Nella serra scattano soltanto i selettori delle vasche oltre il limite, e un tentativo può conservare una parte di ciò che era già adatto oppure un errore che non si è ancora manifestato. Il numero degli scatti osservati è dunque diverso, mentre l’andamento al crescere delle vasche è lo stesso.
+La media non va presa per una scadenza. Una volta su tre occorrono più di sei lanci, e più di una serra su tre, fra quelle di otto vasche, si agita ancora dopo settantasette tentativi.
+
+Il paragone con il dado ha un limite. Chi lancia un dado ricomincia ogni volta da capo, e la stima riguarda una ricerca nella quale ogni tentativo sostituisce tutti i collegamenti. Nella serra scattano soltanto i selettori delle vasche oltre il limite. È come possedere molti dadi e rilanciarne alcuni: un tentativo può conservare una parte di ciò che era già adatto, oppure un errore che non si è ancora manifestato. Il numero degli scatti osservati è diverso, e l’andamento al crescere delle vasche è lo stesso.
 ```
 
 ```figura nome=tentativi
@@ -137,11 +143,15 @@ Otto vasche, da portare alla quiete insieme oppure a gruppi separati. Ogni barra
 ```
 
 ```avanzato titolo="Gruppi che cercano insieme"
-Siano $m$ i gruppi e $p$ la probabilità che uno di essi riesca in un tentativo. Se cercano uno dopo l’altro i tentativi sono in media $m / p$. Se cercano nello stesso tempo l’attesa è quella del più lento. La probabilità che dopo $k$ tentativi almeno un gruppo non abbia trovato è $1 - \left( 1 - (1 - p)^k \right)^m$, e la media vale
+Si vogliono ottenere due sei con due dadi, e vi sono tre modi di procedere. Lanciandoli insieme, e pretendendo che i due sei escano nello stesso lancio, occorrono in media trentasei lanci. Lanciando il primo finché non riesce, poi il secondo, ne occorrono dodici. Lanciandoli insieme, e mettendo da parte quello che ha già dato il sei, ne occorrono 8,7. I dadi sono gli stessi. Ciò che cambia è se un successo parziale venga conservato.
+
+Siano $m$ i gruppi di vasche e $p$ la probabilità che uno di essi riesca in un tentativo. Se cercano uno dopo l’altro i tentativi sono in media $m / p$. Se cercano nello stesso tempo l’attesa è quella del più lento. Dopo $k$ tentativi un gruppo ha trovato con probabilità $1 - (1 - p)^k$, e tutti hanno trovato con quella probabilità elevata a $m$. La media vale
 
 $$\sum_{k=0}^{\infty} \left[ 1 - \left( 1 - (1 - p)^k \right)^m \right]$$
 
-Con due gruppi di quattro vasche, $p = 0{,}404$, si ottiene 3,4. Con quattro coppie, $p = 0{,}80$, si ottiene 1,8. Al crescere di $m$ questa somma aumenta soltanto come il logaritmo di $m$. Un sistema diviso in parti indipendenti può quindi crescere quasi senza rallentare la propria ricerca, e uno in cui tutto è collegato a tutto si blocca oltre una dimensione modesta.
+Con $p = 1/6$ e $m = 2$ si ritrovano gli 8,7 lanci. Con due gruppi di quattro vasche, $p = 0{,}404$, si ottiene 3,4. Con quattro coppie, $p = 0{,}80$, si ottiene 1,8.
+
+Al crescere di $m$ questa somma aumenta soltanto come il logaritmo di $m$, e anche la ragione si vede con i dadi. Di sessanta, dopo il primo lancio, ne restano in gioco una cinquantina, e ogni lancio ne toglie un altro sesto. Raddoppiare i dadi costa quanto occorre per dimezzarli, cioè circa quattro lanci in più. Un sistema diviso in parti indipendenti può crescere quasi senza rallentare la propria ricerca. Uno in cui tutto è collegato a tutto deve ottenere ogni sei nello stesso lancio, e si blocca oltre una dimensione modesta.
 ```
 
 Fra la separazione completa e il collegamento completo vi sono molti gradi. Nel 1970 Ashby e Mark Gardner studiarono come cambi la probabilità di essere stabile al crescere della quota di collegamenti presenti: con poche parti la stabilità diminuisce a poco a poco, mentre con dieci essi osservarono qualcosa di simile a un interruttore, una quota critica al di sotto della quale quasi ogni sistema è stabile, e al di sopra quasi nessuno. Due anni più tardi Robert May ne diede una dimostrazione per sistemi molto grandi, e pose la domanda agli ecologi. Si riteneva allora che un ambiente con molte specie e molte relazioni dovesse essere il più stabile. Se le relazioni fossero distribuite a caso, il calcolo prevedeva il contrario.
@@ -180,7 +190,9 @@ Il gioco di Ashby. Le lettere rappresentano temperature. In ambra le caselle ott
 ```
 
 ```calcolo titolo="La varietà necessaria"
-Siano $D$ i disturbi possibili, $R$ le risposte ed $E$ gli esiti che si producono seguendo una certa strategia. La strategia associa a ogni disturbo una risposta. Poiché i disturbi sono $D$ e le risposte $R$, almeno una risposta viene usata per non meno di $D / R$ disturbi. A quei disturbi corrispondono, nella stessa colonna, esiti tutti diversi. Ne segue
+Il tempo può presentarsi in sei modi, e le persiane hanno due posizioni. L’apprendista decide in anticipo quale posizione corrisponda a ciascun modo, e la scelta non conta: una delle due posizioni dovrà servire almeno per tre. Sono i sei ospiti di una locanda che ha due stanze, in una delle quali se ne trovano almeno tre. Nella colonna di quella posizione le temperature sono tutte diverse, e chi cerca la costanza ne otterrà non meno di tre.
+
+Siano $D$ i disturbi possibili, $R$ le risposte ed $E$ gli esiti che si producono seguendo una certa strategia. Almeno una risposta viene usata per non meno di $D / R$ disturbi, e a quei disturbi corrispondono esiti tutti diversi. Ne segue
 
 $$E \geq \frac{D}{R}$$
 
@@ -188,7 +200,9 @@ Misurando la varietà con il logaritmo in base due, cioè in bit, la disuguaglia
 
 $$\log_2 E \geq \log_2 D - \log_2 R$$
 
-Per avere un solo esito occorre $R \geq D$. Il regolatore deve disporre di almeno tante risposte quanti sono i disturbi.
+I sei modi del tempo sono 2,58 bit, le due posizioni uno, e ne rimangono 1,58, quanti ne occorrono per distinguere tre temperature. Il regolatore sottrae alla varietà del mondo la propria, e non può sottrarre di più. Per avere un solo esito occorre $R \geq D$. Il regolatore deve disporre di almeno tante risposte quanti sono i disturbi.
+
+La disuguaglianza stabilisce un limite che l’abilità non oltrepassa, e tace su come raggiungerlo. Un apprendista distratto, con sei posizioni a disposizione, può ancora ottenere sei temperature.
 ```
 
 Soltanto la varietà può distruggere la varietà: in questa frase Ashby riassunse il risultato, e lo chiamò legge della varietà necessaria. Vale per qualunque regolatore, qualunque sia la sua origine. L’abilità permette di raggiungere il limite, e nessuna abilità permette di superarlo.
@@ -316,7 +330,11 @@ Due reparti indipendenti, provati insieme, riescono nello stesso tentativo con p
 ```
 
 ```risposta
-Occorrono in media cinque tentativi, cioè quindici ore. In trenta ore se ne compiono dieci, e la probabilità di averli falliti tutti è $0{,}8^{10} \approx 0{,}11$. Trattando i due reparti come un solo insieme la probabilità di successo è $1/25$, e l’attesa è di venticinque tentativi. Uno dopo l’altro ne richiedono dieci. La differenza aumenta rapidamente con il numero dei reparti, poiché la prima quantità cresce come una potenza e la seconda in proporzione.
+Occorrono in media cinque tentativi, cioè quindici ore. In trenta ore se ne compiono dieci, e la probabilità di averli falliti tutti è $0{,}8^{10} \approx 0{,}11$. Una serra su nove è ancora agitata dopo un tempo doppio di quello medio.
+
+I due reparti, trattati come un solo insieme, devono riuscire nello stesso tentativo. La probabilità è $1/5 \cdot 1/5 = 1/25$, e l’attesa è di venticinque tentativi. Uno dopo l’altro ne richiedono cinque e cinque, cioè dieci. I reparti e la fortuna sono gli stessi nei due casi. Nel primo, quando un reparto riesce e l’altro fallisce, il successo viene gettato via insieme all’insuccesso.
+
+La differenza aumenta rapidamente con il numero dei reparti. Con tre sarebbero 125 tentativi contro quindici, poiché la prima quantità cresce come una potenza e la seconda in proporzione.
 ```
 
 ### Esercizio: Trenta avarie e cinque chiavi {#avarie}
@@ -332,7 +350,11 @@ In bit la varietà che manca è $\log_2 30 - \log_2 5$.
 ```
 
 ```risposta
-I risultati sono almeno $30 / 5 = 6$. Per ridurli a due occorrono $30 / 2 = 15$ interventi, per ridurli a uno ne occorrono trenta. In bit si ha $\log_2 30 - \log_2 5 = \log_2 6 \approx 2{,}58$. Alnus può scegliere fra aumentare il numero dei propri interventi e ridurre quello dei guasti possibili, per esempio con una pompa più semplice. Le due strade hanno lo stesso effetto sul risultato.
+Alnus ha cinque interventi per trenta guasti, e almeno uno di essi deve servire per sei. Applicato a sei guasti diversi produce sei risultati diversi. I risultati sono almeno $30 / 5 = 6$, comunque egli distribuisca le proprie chiavi.
+
+Per ridurli a due occorrono $30 / 2 = 15$ interventi, per ridurli a uno ne occorrono trenta. In bit mancano $\log_2 30 - \log_2 5 = \log_2 6 \approx 2{,}58$.
+
+La disuguaglianza contiene due grandezze, e Alnus può agire su entrambe. Può aumentare il numero dei propri interventi, oppure ridurre quello dei guasti possibili, per esempio con una pompa più semplice. Le due strade hanno lo stesso effetto sul risultato. La seconda è meno evidente, perché migliora il regolatore senza toccarlo.
 ```
 
 ### Esercizio: Un eccesso di tubi {#troppi_tubi}

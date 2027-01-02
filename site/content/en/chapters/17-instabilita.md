@@ -42,13 +42,15 @@ show "temperature after a century" T;
 With the present light there are three equilibria. At fifteen degrees lies the climate that we know, at forty below zero a frozen Earth. The third, at eight degrees below zero, is unstable, and the reader can make sure of this by starting from −7 and from −9. In both cases the temperature moves away from it, towards two different worlds. Grégoire Nicolis and Ilya Prigogine placed this equation beside the one that describes the immune response against a tumour, a few pages apart, and it was no accident. Chapter 8 used the other.
 
 ```calcolo titolo="The decisive coefficient"
+Cool by one degree an Earth that is at fifteen. It emits about 3.3 watts less for every square metre, it receives as many as before, and it warms until it has returned to where it was. Cool by one degree an Earth that is at eight below zero. It emits 2.6 less, and this would warm it. The ice, however, has spread, and the light absorbed has decreased by 6.8. It loses 4.2 more than before, and cools further. The same disturbance is cancelled at one temperature and enlarged at another, and the laws are the same.
+
 Near an equilibrium a deviation $u$ of the temperature changes with a speed proportional to itself,
 
 $$C u' = \left( \frac{Q}{4} \, b - 4 \varepsilon \sigma T^3 \right) u$$
 
-where $Q = 1361$ watts for each square metre is the light of the Sun, $b$ is the fraction of light absorbed in addition for every degree of warming and $\varepsilon \sigma T^4$ the heat emitted, with $\varepsilon = 0.61$ and the temperature in kelvins. The second term is about 3.3 watts for each degree at fifteen degrees and 2.6 at eight below zero.
+where $Q = 1361$ watts for each square metre is the light of the Sun, $b$ is the fraction of light absorbed in addition for every degree of warming and $\varepsilon \sigma T^4$ the heat emitted, with $\varepsilon = 0.61$ and the temperature in kelvins. The first term is the loop of the ice, the second that of the heat emitted. They have contrary signs, and the outcome is decided by the greater.
 
-At fifteen degrees ice is scarce and $b$ is almost nil. The bracket is negative and the deviation decreases. At eight below zero $b$ reaches its maximum, $0.4/20 = 0.02$ for each degree. The first term is $340 \cdot 0.02 = 6.8$, the bracket is positive and the deviation grows. The loop of the ice prevails over that of the heat emitted, and between the two stable equilibria there must be one that repels.
+At fifteen degrees ice is scarce and $b$ is almost nil. The bracket is negative and the deviation decreases. At eight below zero $b$ reaches its maximum, $0.4/20 = 0.02$ for each degree. The first term is $340 \cdot 0.02 = 6.8$, the bracket is positive and the deviation grows. Between the two stable equilibria there must be one that repels, as between two valleys there must be a ridge.
 ```
 
 ## The ball and the valley {#valle}
@@ -62,11 +64,17 @@ The ground on which the temperature moves, while the light of the Sun decreases.
 As long as the temperate valley exists, a disturbance can drive the ball out of it if it is large enough. When the valley has disappeared the ball sets off by itself. It is a difference that words confuse. In the first case the climate changes through a cause, and the cause is proportionate to the effect, or nearly so; in the second the last decrease of the light may be as small as one pleases. Whoever looked for the cause of the disaster in what immediately preceded it would find nothing adequate.
 
 ```avanzato titolo="The height of the ground"
+Whoever walks always downhill does not return to the point from which he set out, because that point is higher up. The observation is enough to exclude that the temperature of this chapter can oscillate, provided that one finds what has the place of the height.
+
 The speed of the temperature can be written as the slope, with its sign changed, of a function $U$,
 
 $$T' = -\frac{dU}{dT}, \qquad U(T) = -\frac{1}{C} \int \left[ \frac{Q}{4} (1 - \alpha(T)) - \varepsilon \sigma T^4 \right] dT$$
 
-Along the motion $U$ always decreases, because $\frac{dU}{dt} = -(T')^2$. Every system with a single variable possesses a function of this kind, and for that reason it cannot oscillate. To have an oscillation a second quantity is needed that moves with a different rhythm, as will be seen shortly.
+The temperature is the position along the path, $U$ the height, and the slope sets the speed. If the deviation $u$ from an equilibrium decreases according to $u' = -u/\tau$, the ground is the parabola $u^2 / 2\tau$, and the slower the return, the flatter the valley. Along the motion $U$ always decreases, because $\frac{dU}{dt} = -(T')^2$.
+
+The comparison with the ball has a limit. A real ball would arrive at the bottom with a certain speed and would climb up the other side. The temperature has no momentum, and moves like a ball immersed in honey, which stops where the ground is level.
+
+Every system with a single variable possesses a function of this kind, and for that reason it cannot oscillate. To oscillate it would have to pass through the same value once rising and once falling, whereas to every value a single speed is assigned. A second quantity is needed, which moves with a different rhythm and allows the two passages to be distinguished, as will be seen shortly.
 ```
 
 ## Out and back {#andata}
@@ -315,7 +323,11 @@ The temperature is proportional to the fourth root of the light, and $0.89^{1/4}
 ```
 
 ```risposta
-The left-hand side is 238 watts for each square metre, and one obtains $T^4 = 6.89 \cdot 10^9$, that is $T = 288$ kelvins, fifteen degrees. With eleven per cent less light the temperature is $288 \cdot 0.971 = 279.8$ kelvins, that is a little less than seven degrees. The decrease is eight degrees, against the sixty-one of the Earth with the ice. The first planet responds in proportion to the disturbance and returns when it ceases. In the second the greater part of the variation is produced by the loop of the ice, and remains even when the disturbance has ceased.
+The left-hand side is 238 watts for each square metre, and one obtains $T^4 = 6.89 \cdot 10^9$, that is $T = 288$ kelvins, fifteen degrees. It is the same temperature as that of the Earth, and by the thermometers the two planets would be indistinguishable.
+
+With eleven per cent less light the temperature is $288 \cdot 0.971 = 279.8$ kelvins, that is a little less than seven degrees. The decrease is eight degrees, against the sixty-one of the Earth with the ice.
+
+The first planet responds in proportion to the disturbance and returns when it ceases. In the second the greater part of the variation is produced by the loop of the ice, and remains even when the disturbance has ceased. The difference between the two was not in the temperature. It was in what each would have done if the temperature had changed.
 ```
 
 ### Exercise: Reading a return {#leggere}
@@ -331,7 +343,11 @@ For the first planet the ratio is 0.74, for the second 0.89.
 ```
 
 ```risposta
-From the ratio one obtains $\tau = -1/\ln 0.74 = 3.3$ years for the first and $\tau = -1/\ln 0.89 = 8.6$ years for the second. If the two planets have the same capacity to retain heat, the second lies in a flatter valley, and in the model of the chapter this happens when the light is reduced by about ten per cent. It cannot be concluded that it is about to change, since the measurements do not say whether the valley is still flattening out. Nor can it be excluded that the second planet merely has a deeper sea, which would make the return slow without any threshold. To distinguish the two cases one must see whether the time of return *changes*.
+Of its own deviation the first planet keeps 74 hundredths every year, the second 89. From each of the two ratios a time is obtained, $\tau = -1/\ln 0.74 = 3.3$ years for the first and $\tau = -1/\ln 0.89 = 8.6$ years for the second.
+
+If the two planets have the same capacity to retain heat, the second lies in a flatter valley, and in the model of the chapter this happens when the light is reduced by about ten per cent. It is therefore nearer to the threshold.
+
+It cannot be concluded that it is about to change, since the measurements do not say whether the valley is still flattening out. Nor can it be excluded that the second planet merely has a deeper sea, which would make the return slow without any threshold. A time of return, by itself, describes the planet as it is. To distinguish the two cases one must see whether that time *changes*.
 ```
 
 ### Exercise: Seven hundredths and twelve hundredths {#dodici}

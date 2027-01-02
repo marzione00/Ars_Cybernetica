@@ -33,11 +33,15 @@ La discendenza di una scheda. I tratti che non raggiungono alcuna macchina sono 
 ```
 
 ```calcolo titolo="Una probabilità su due"
-Il tempo che precede la scoperta e quello che precede il passaggio di una copia vengono supposti senza memoria. Il primo ha legge esponenziale con ritmo $\delta$, il secondo con ritmo $b$. La copia passa se il secondo è più breve del primo, cioè con probabilità
+Ogni giorno si lanciano due dadi a quattro facce. Se il primo dà uno la macchina viene scoperta, se il secondo dà uno la copia passa. I due dadi sono uguali, e nessuno dei due ha motivo di riuscire per primo: la copia precede la scoperta una volta su due. Il conto trascura i pareggi, che accadono una volta su sette. Basta però lanciare dadi con più facce a intervalli più brevi, ogni ora, poi ogni minuto, perché i pareggi diventino rari quanto si vuole.
+
+Al termine di questo passaggio i due tempi sono senza memoria, e seguono leggi esponenziali, il primo con ritmo $\delta$, il secondo con ritmo $b$. La copia passa se il secondo è più breve del primo, cioè con probabilità
 
 $$T = \int_0^\infty b \, e^{-b t} \, e^{-\delta t} \, dt = \frac{b}{b + \delta}$$
 
-Con $b = \delta = 0{,}25$ al giorno si ottiene $T = 1/2$. Quando ogni macchina ha in media $k$ collegamenti disposti a caso, il numero medio di macchine colpite da ciascuna è
+Con $b = \delta = 0{,}25$ al giorno si ottiene $T = 1/2$, come voleva la simmetria. L’integrale serve quando i due ritmi sono diversi. Se le copie passassero due volte più spesso la probabilità sarebbe due terzi.
+
+Fin qui si è seguito un solo collegamento. Quando ogni macchina ne ha in media $k$, disposti a caso, il numero medio di macchine colpite da ciascuna è
 
 $$R = k \, T$$
 
@@ -76,13 +80,17 @@ show "quota di macchine colpite" x;
 La vista «Fasi» disegna la differenza fra i due ritmi. Con $R = 2$ essa si annulla in due punti: lo zero è instabile, perché basta una macchina colpita ad allontanarsene, e il cinquanta per cento è stabile. Spostando il cursore verso uno, il secondo punto scivola verso il primo e lo raggiunge alla soglia. Al di sotto resta soltanto lo zero, divenuto stabile. Il cursore dei giorni modifica la rapidità con cui il punto viene raggiunto e lascia il punto dove si trova.
 
 ```calcolo titolo="La quota di equilibrio"
+Si considerino cento macchine, delle quali cinquanta colpite. Con $R = 2$ e una scoperta ogni quattro giorni, ciascuna delle cinquanta compie in media mezzo contatto al giorno: sono venticinque contatti, e la metà cade su macchine già colpite. Le nuove sono dodici e mezza. Nello stesso giorno ne viene scoperta una su quattro, cioè dodici e mezza. Il numero resta dov’era.
+
+Si ripeta il conto con venti macchine colpite. I contatti sono dieci, otto dei quali su macchine intatte, le scoperte cinque, e il numero cresce. Con ottanta i contatti sono quaranta, otto soltanto riescono, le scoperte sono venti, e il numero diminuisce. Da entrambe le parti si ritorna a cinquanta.
+
 Sia $x$ la quota di macchine colpite, $\beta$ il numero di contatti giornalieri capaci di trasmettere la scheda, $\delta$ il ritmo della scoperta. Il modello è
 
 $$x' = \beta \, x (1 - x) - \delta \, x = \delta \, x \, (R - 1 - R \, x), \qquad R = \frac{\beta}{\delta}$$
 
 La velocità si annulla per $x = 0$ e per $x = 1 - 1/R$. Il secondo valore è positivo soltanto se $R > 1$. Con $R = 2$ vale $1/2$, con $R = 5$ vale $4/5$.
 
-In questo modello ogni contatto avviene con una macchina scelta a caso fra tutte, e $\beta$ non diminuisce mai. In una rete con quattro collegamenti fissi una stessa coppia può scambiarsi più volte la medesima copia, e i passaggi ripetuti non producono nuove macchine colpite. Per questo il calcolo precedente contava la probabilità di un primo passaggio.
+Il modello suppone che ogni contatto avvenga con una macchina scelta a caso fra tutte, e che $\beta$ non diminuisca mai. In una rete con quattro collegamenti fissi una stessa coppia può scambiarsi più volte la medesima copia, e i passaggi ripetuti non producono nuove macchine colpite. È la ragione per la quale il calcolo precedente contava la probabilità di un primo passaggio.
 ```
 
 Una difesa imperfetta può bastare. Kephart e White misero in rilievo questa conseguenza della soglia fin dall’articolo del 1991: per far scomparire un virus non occorre scoprirlo ogni volta né impedire ogni contatto, ed è sufficiente che le due cose, prese insieme, portino $R$ al di sotto di uno. La maggior parte dei virus osservati si trovava già in quella condizione. Venivano scoperti troppo presto, o copiati troppo di rado, per potersi diffondere.
@@ -121,15 +129,19 @@ show "soglia" 1 / R;
 Con $R = 2$ il 20% delle macchine non viene mai raggiunto. Ciascuna macchina colpita entra in contatto con lo stesso numero di altre dal primo all’ultimo giorno, ma una parte crescente di esse è già stata ripulita e respinge la scheda, sicché il numero di nuove macchine colpite da ciascuna è $R$ moltiplicato per la quota ancora vulnerabile. Quando la quota scende a $1/R$ il prodotto vale uno, le macchine colpite smettono di aumentare e da allora diminuiscono. Il contagio consuma ciò di cui si alimenta. La vista «Anello» lo rappresenta come una retroazione negativa fra le due grandezze.
 
 ```calcolo titolo="La dimensione finale del contagio"
-Dividendo la seconda equazione per la prima si elimina il tempo,
+Si supponga che di cento macchine ne vengano colpite, in tutto, sessanta. Con $R = 2$ ciascuna compie in media due contatti, che sono centoventi e cadono a caso. Una macchina ne riceve in media 1,2, e non ne riceve alcuno con probabilità $e^{-1{,}2} = 0{,}30$. Le macchine risparmiate sarebbero trenta e quelle colpite settanta, contro l’ipotesi. Si supponga invece che le colpite siano ottanta. I contatti sono 160, una macchina viene risparmiata con probabilità $e^{-1{,}6} = 0{,}20$, e le colpite sono ottanta. Il numero ha superato l’esame.
 
-$$\frac{dy}{dx} = -1 + \frac{1}{R \, x}$$
-
-e integrando dall’inizio, quando $x \approx 1$ e $y \approx 0$, si ottiene $x + y - \frac{1}{R} \ln x = 1$. Alla fine $y$ è di nuovo nulla. Indicando con $z = 1 - x$ la quota colpita in tutto, resta l’equazione
+La quota $z$ colpita in tutto è quindi quella che riproduce sé stessa:
 
 $$z = 1 - e^{-R z}$$
 
-Per $R \leq 1$ la sola soluzione è zero. Per $R = 2$ se ne aggiunge una seconda, $z \approx 0{,}797$, che si trova con pochi tentativi. Partendo da 0,8 si calcola $1 - e^{-1{,}6} = 0{,}798$, e ripetendo il passaggio il valore si stabilizza alla terza cifra.
+Alla medesima equazione si giunge dal modello. Dividendo la seconda equazione per la prima si elimina il tempo,
+
+$$\frac{dy}{dx} = -1 + \frac{1}{R \, x}$$
+
+e integrando dall’inizio, quando $x \approx 1$ e $y \approx 0$, si ottiene $x + y - \frac{1}{R} \ln x = 1$. Alla fine $y$ è di nuovo nulla, e basta scrivere $z = 1 - x$.
+
+Per $R \leq 1$ la sola soluzione è zero. Per $R = 2$ se ne aggiunge una seconda, $z \approx 0{,}797$, che si trova continuando l’esame: da 0,8 si passa a $1 - e^{-1{,}6} = 0{,}798$, e ripetendo il passaggio il valore si stabilizza alla terza cifra.
 
 La massima quota colpita nello stesso momento si ha per $x = 1/R$ e vale $1 - \frac{1}{R} - \frac{\ln R}{R}$, cioè il 15% con $R = 2$.
 ```
@@ -143,11 +155,15 @@ La quota di macchine colpite in tutto al variare di $R$. I cerchi sono medie di 
 La figura mostra per quale ragione i dintorni della soglia siano il luogo in cui conviene intervenire. Portare $R$ da quattro a tre risparmia quattro macchine su cento. Portarlo da 1,5 a uno ne risparmia cinquantotto. Lo stesso sforzo rende poco contro un contagio veloce, e molto contro uno che si regge appena.
 
 ```avanzato titolo="La protezione preventiva"
-Se una quota $q$ delle macchine viene protetta prima che la scheda arrivi, scegliendola a caso, ciascuna macchina colpita ne trova vulnerabili soltanto $1 - q$, e il contagio non attecchisce quando $R (1 - q) \leq 1$, cioè per
+Con $R = 2$ una macchina colpita ne colpisce due, le due ne colpiscono quattro, le quattro otto. Si protegga una macchina su due, scegliendola a caso. Dei due contatti di ciascuna uno cade nel vuoto, e una macchina colpita ne lascia dietro di sé una sola. La successione diventa 1, 1, 1, e alla prima sfortuna si interrompe. Con $R = 3$ occorre proteggerne due su tre, con $R = 10$ nove su dieci.
+
+In generale, se la quota protetta prima che la scheda arrivi è $q$, ciascuna macchina colpita ne trova vulnerabili soltanto $1 - q$, e il contagio non attecchisce quando $R (1 - q) \leq 1$, cioè per
 
 $$q \geq 1 - \frac{1}{R}$$
 
-Con $R = 2$ basta la metà. Le altre risultano difese pur non essendo state toccate, perché la scheda non trova il modo di arrivarvi. La condizione suppone contatti distribuiti in modo uniforme. Le prossime sezioni mostrano due casi nei quali essa sbaglia, il primo in favore di chi si difende, il secondo contro.
+Con $R = 2$ basta la metà. L’altra metà risulta difesa pur non essendo stata toccata, perché la scheda non trova il modo di arrivarvi. Chi esaminasse una di queste macchine non vi troverebbe alcuna difesa. La protezione si trova nelle sue vicine, e per vederla occorre guardare la rete.
+
+La condizione suppone contatti distribuiti in modo uniforme. Le prossime sezioni mostrano due casi nei quali essa sbaglia, il primo in favore di chi si difende, il secondo contro.
 ```
 
 ## La seconda scheda {#caso}
@@ -180,7 +196,13 @@ Il primo campione è quello della seconda scheda, che colpisce 285 macchine, il 
 La media dei trenta campioni è del 48%, una quota che nessuno di essi presenta. La formula di Kermack e McKendrick prevedeva l’80%, e coincide con la media dei soli casi in cui il contagio ha attecchito. Descrive ciò che accade quando le macchine colpite sono già numerose, e tace sulla probabilità di arrivarvi.
 
 ```avanzato titolo="La probabilità che la discendenza si interrompa"
-Sia $q$ la probabilità che la discendenza di una macchina colpita si estingua. Una macchina scoperta dopo il tempo $t$ ha passato la scheda lungo ciascun collegamento con probabilità $u = 1 - e^{-b t}$, uguale per tutti i suoi collegamenti. Se il numero di questi segue una legge di Poisson di media $k$, le macchine colpite sono in media $k u$, e la discendenza si estingue con probabilità $e^{-k u (1 - q)}$. Quando $b = \delta$ la variabile $u$ è distribuita uniformemente fra zero e uno, e si ha
+Si cominci da una scheda più semplice, che in ogni macchina ne colpisce altre due con probabilità $3/4$, nessuna con probabilità $1/4$. La sua discendenza si estingue in due modi. La prima macchina non ne colpisce alcuna; oppure ne colpisce due, e si estinguono le discendenze di entrambe. Se $q$ è la probabilità cercata,
+
+$$q = \frac{1}{4} + \frac{3}{4} \, q^2$$
+
+e la soluzione minore di uno è un terzo. L’incognita compare da entrambe le parti dell’equazione, perché una discendenza è formata da discendenze dello stesso genere.
+
+Nella rete dell’isola il ragionamento è lo stesso, e cambia il numero delle macchine colpite. Una macchina scoperta dopo il tempo $t$ ha passato la scheda lungo ciascun collegamento con probabilità $u = 1 - e^{-b t}$, uguale per tutti i suoi collegamenti. Se il numero di questi segue una legge di Poisson di media $k$, le macchine colpite sono in media $k u$, e la discendenza si estingue con probabilità $e^{-k u (1 - q)}$. Quando $b = \delta$ la variabile $u$ è distribuita uniformemente fra zero e uno, e si ha
 
 $$q = \int_0^1 e^{-k u (1 - q)} \, du = \frac{1 - e^{-k (1 - q)}}{k (1 - q)}$$
 
@@ -212,11 +234,15 @@ I quattro collegamenti erano una media fra valori assai diversi. Se ne accorse C
 Reti cresciute in questo modo furono descritte nel 1999 da Albert-László Barabási e Réka Albert. Poco dopo Romualdo Pastor-Satorras e Alessandro Vespignani esaminarono le segnalazioni di 814 virus raccolte fra il 1996 e il 2000, e notarono che molti sopravvivevano per mesi pur essendo assai rari. In una rete uniforme una tale persistenza richiederebbe che ciascuno si trovasse, per una coincidenza, appena al di sopra della soglia. In una rete con pochi nodi collegatissimi la coincidenza diventa superflua, perché la soglia si abbassa, e tende a zero al crescere della rete.
 
 ```calcolo titolo="Il grado medio dei vicini"
-Una macchina con $k$ collegamenti viene raggiunta in $k$ modi diversi. Percorrendo un collegamento scelto a caso si arriva quindi più facilmente a una macchina che ne ha molti, e il numero medio di altri collegamenti che vi si trovano è
+In un villaggio di cinque persone l’oste conosce tutti, e ciascuno degli altri quattro conosce soltanto l’oste. In media un abitante ha 1,6 conoscenti. Si chieda ora a una persona di indicare un proprio conoscente, percorrendo cioè un collegamento invece di scegliere a caso: quattro volte su cinque si arriva dall’oste. I collegamenti hanno otto estremità, quattro delle quali sono sue. Chi si trova all’estremità di un collegamento ha in media 2,5 conoscenti, e togliendo quello dal quale si è giunti ne restano 1,5.
+
+Una macchina con $k$ collegamenti viene raggiunta in $k$ modi diversi, e la scheda, che viaggia lungo i collegamenti, incontra gli osti più spesso di quanto la loro rarità lascerebbe credere. Il numero medio di altri collegamenti che trova al proprio arrivo è
 
 $$\kappa = \frac{\langle k (k - 1) \rangle}{\langle k \rangle}$$
 
-dove le parentesi indicano la media su tutte le macchine. La scheda si diffonde se $T \kappa > 1$. Nella rete casuale del banco precedente $\kappa$ è circa 3,9, vicino al numero medio di collegamenti, e la soglia per $T$ si trova intorno a un quarto. Nella rete con i depositi, che ha la stessa media, $\kappa$ supera otto e la soglia scende sotto un ottavo.
+dove le parentesi indicano la media su tutte le macchine. Nel villaggio si ritrova $12/8 = 1{,}5$.
+
+La scheda si diffonde se $T \kappa > 1$. Nella rete casuale del banco precedente $\kappa$ è circa 3,9, vicino al numero medio di collegamenti, e la soglia per $T$ si trova intorno a un quarto. Nella rete con i depositi, che ha la stessa media, $\kappa$ supera otto e la soglia scende sotto un ottavo.
 
 La regola suppone che i collegamenti di una macchina conducano in direzioni indipendenti. Nella rete di vicini $\kappa$ vale 2,8, e con $T = 1/2$ si prevederebbe una diffusione ampia. I vicini di una macchina, però, sono spesso vicini fra loro, le strade si ricongiungono, e il contagio rimane più piccolo.
 ```
@@ -288,9 +314,13 @@ Con il cursore dei controlli a zero il primo campione colpisce 330 macchine. Con
 Le due misure agiscono in modo diverso. Una scoperta più rapida abbrevia la vita di ogni scheda, una per una. L’allarme fa sì che la prima scoperta valga per tutte le schede imparentate con quella trovata: più il gruppo è numeroso, più è probabile che uno dei suoi membri venga scoperto presto, e con lui gli altri.
 
 ```avanzato titolo="Il segnale immediato elimina la soglia"
-Si consideri una popolazione illimitata nella quale ogni macchina colpita ne colpisce altre al ritmo $\beta$ e viene scoperta al ritmo $\delta$, e si supponga che la prima scoperta faccia ripulire all’istante tutta la discendenza. Quando le macchine colpite sono $n$, l’evento successivo è un nuovo contagio con ritmo $n \beta$ oppure la prima scoperta con ritmo $n \delta$. Il fattore $n$ si semplifica, e la probabilità che si tratti di un contagio è sempre $\beta / (\beta + \delta)$. Il numero $N$ di macchine colpite prima della scoperta ha dunque legge geometrica,
+Un’urna contiene due palline nere e una bianca. Si estrae una pallina, la si rimette, si estrae di nuovo, finché non esce la bianca. In media occorrono tre estrazioni. Ogni nera rappresenta un nuovo contagio, la bianca la prima scoperta, dopo la quale tutte le macchine colpite vengono ripulite all’istante.
+
+Si obietterà che le macchine colpite aumentano, e con esse i contagi, mentre l’urna resta la stessa. Aumentano però nella stessa misura le occasioni di essere scoperti. In una popolazione illimitata nella quale ogni macchina colpita ne colpisce altre al ritmo $\beta$ e viene scoperta al ritmo $\delta$, quando le macchine colpite sono $n$ l’evento successivo è un contagio con ritmo $n \beta$ oppure una scoperta con ritmo $n \delta$. Il fattore $n$ si semplifica, e la probabilità che si tratti di un contagio è sempre $\beta / (\beta + \delta)$. Il numero $N$ di macchine colpite prima della scoperta ha legge geometrica,
 
 $$P(N = n) = \frac{\delta}{\beta + \delta} \left( \frac{\beta}{\beta + \delta} \right)^{n - 1}, \qquad \langle N \rangle = 1 + \frac{\beta}{\delta} = 1 + R$$
+
+L’urna dell’inizio è il caso $R = 2$, che senza il segnale avrebbe colpito quattro quinti della rete e con il segnale colpisce tre macchine.
 
 La media è finita per ogni $R$. Senza segnale il numero medio di macchine colpite è la somma $1 + R + R^2 + \dots = 1 / (1 - R)$ per $R < 1$, e diverge alla soglia. Un segnale di velocità finita si colloca fra i due casi. Nella rete del banco, con cento controlli al giorno, un incidente colpisce in media fra quattro e cinque macchine.
 ```
@@ -356,7 +386,11 @@ La condizione $6 b / (b + \delta) = 1$ dà $\delta$. Per la protezione si usa $q
 ```
 
 ```risposta
-Con $b = \delta$ si ha $T = 1/2$ e $R = 3$. Perché $R$ scenda a uno occorre $T = 1/6$, cioè $\delta = 5 b = 0{,}5$ al giorno. La scoperta dovrebbe avvenire in media dopo due giorni, un quinto del tempo iniziale. La quota da proteggere è $1 - 1/3$, due macchine su tre. Ridurre a un terzo il numero di macchine colpite da ciascuna richiede dunque una scoperta cinque volte più rapida, perché $T$ si avvicina a $b/\delta$ soltanto quando la scoperta è già molto più veloce del contagio.
+I due ritmi sono uguali, $b = \delta$, e una copia passa lungo un collegamento una volta su due. Con sei collegamenti $T = 1/2$ e $R = 3$.
+
+Si cambi la sola scoperta. Perché $R$ scenda a uno occorre $T = 1/6$, cioè una scoperta che preceda la copia cinque volte su sei, e quindi cinque volte più rapida: $\delta = 5 b = 0{,}5$ al giorno. Dovrebbe avvenire in media dopo due giorni, un quinto del tempo iniziale. Si cambi la sola protezione. La quota è $1 - 1/3$, due macchine su tre.
+
+Per ridurre a un terzo le macchine colpite da ciascuna una scoperta tre volte più rapida non è sufficiente. Darebbe $T = 1/4$ e $R = 1{,}5$. La probabilità $T$ si avvicina a $b/\delta$, e diminuisce in proporzione, soltanto quando la scoperta è già molto più veloce del contagio.
 ```
 
 ### Esercizio: La prima scoperta {#prima_scoperta}
@@ -368,7 +402,11 @@ Si ha $\beta = 3$ e $\delta = 0{,}5$. Conta soltanto quale dei due eventi avvien
 ```
 
 ```risposta
-Un nuovo contagio precede la prima scoperta con probabilità $3 / 3{,}5 = 6/7$, qualunque sia il numero di macchine già colpite. L’incidente resta limitato a una macchina se la scoperta avviene subito, con probabilità $1/7$. Il numero medio di macchine colpite è $1 + \beta / \delta = 7$. Senza segnale $R$ varrebbe 6, e il contagio attecchirebbe quasi sempre.
+Ogni macchina colpita ne colpisce tre al giorno, e viene scoperta con ritmo 0,5. Nell’urna si trovano sei palline nere per ciascuna bianca. Un nuovo contagio precede la prima scoperta con probabilità $3 / 3{,}5 = 6/7$, qualunque sia il numero di macchine già colpite.
+
+L’incidente resta limitato a una macchina se la bianca esce alla prima estrazione, con probabilità $1/7$. Il numero medio di macchine colpite è $1 + \beta / \delta = 7$.
+
+Senza segnale $R$ varrebbe 6, e il contagio attecchirebbe quasi sempre. Le macchine sono le stesse nei due casi, e nessuna è diventata più attenta. È cambiato ciò che una scoperta significa per le altre.
 ```
 
 ### Esercizio: L’immunità dopo la guarigione {#non_torna}

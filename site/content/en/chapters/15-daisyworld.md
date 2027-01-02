@@ -66,6 +66,8 @@ The last two rows contain the explanation, for whoever observes them while the s
 Two varieties that contend for the same ground live together only if they grow equally fast. Otherwise the faster takes from the other the places that become free. Their preferences are the same, and to grow equally fast means to be at the same height on the arch of the preceding figure, one on one side of the summit and one on the other. The difference in temperature between the two is fixed by their colour. The possible positions are a single pair.
 
 ```calcolo titolo="The temperature of two varieties that live together"
+Come upon the greenhouse when the white ones are at 17.5 degrees and the dark ones at 27.5, and warm it by one. The white ones draw nearer to the preferred temperature and grow better, 0.95 in place of 0.92. The dark ones move away from it, and fall to 0.88. The ground passes from the dark to the white, the light sent back increases, the greenhouse cools. The exchange goes on until the two are again where they were. No flower has measured the temperature of the greenhouse, and each has felt only its own.
+
 Let $T$ be the temperature of the greenhouse and $A$ the part of the light sent back. The two varieties are at
 
 $$T_w = T + 20 (A - 0.75), \qquad T_b = T + 20 (A - 0.25)$$
@@ -74,11 +76,13 @@ and their difference is $T_b - T_w = 10$ degrees in every case. If they grow equ
 
 $$T_w = 17.5, \qquad T_b = 27.5$$
 
-The growth is then $1 - 0.003265 \cdot 25 = 0.918$. A variety preserves its own area when births make up for deaths, that is when $0.918 \, x = 0.3$. The free ground is $x = 0.327$, about a third, whatever the light. From the first formula one finally obtains
+The growth is then $1 - 0.003265 \cdot 25 = 0.918$. A variety preserves its own area when births make up for deaths, that is when $0.918 \, x = 0.3$. The free ground is $x = 0.327$, about a third, whatever the light.
+
+It remains to be known what the temperature of the greenhouse is, and it is obtained from the first formula,
 
 $$T = 32.5 - 20 A$$
 
-If all the covered ground is dark, $A = 0.332$ and $T = 25.9$. If it is all white, $A = 0.668$ and $T = 19.1$. The balance of heat says at what light this happens, and it is 0.74 in the first case and 1.36 in the second.
+It varies only with the proportion of the colours, and this has two limits. If all the covered ground is dark, $A = 0.332$ and $T = 25.9$. If it is all white, $A = 0.668$ and $T = 19.1$. The balance of heat says at what light this happens, and it is 0.74 in the first case and 1.36 in the second. Beyond those values one of the two colours is exhausted, and there is nothing left to exchange.
 ```
 
 Between the two extreme lights, one almost double the other, the temperature is confined within seven degrees. None of these figures appears among the rules. The value of 22.5 degrees is the preference of a flower, and the greenhouse reaches it only in passing. The formula also shows the reason for the cooling. A brighter star shifts the ground towards white, $A$ increases, and $T$ decreases together with it.
@@ -243,9 +247,11 @@ Lenton and Lovelock replied in 2000 that no organism can adapt without limits. W
 ```avanzato titolo="Grey flowers, without effect"
 A third objection concerns the opportunists. To produce a pigment costs something, and a flower of the same colour as the ground might save this expense and enjoy the temperature produced by the others. Let a grey variety be added, which sends back half of the light, and let the other two be made to pay a fraction $c$ of their growth.
 
-If $c = 0$ the grey ones have the temperature of the average patch. They live together with the white ones when the two temperatures are equally far from 22.5, and since the difference is now five degrees one has $T_w = 20$ and $T_g = 25$. The temperature of the greenhouse remains confined, within a still narrower range. With the light 1.2 the calculation gives 22.9 degrees.
+Begin from $c = 0$, when the pigment is free. The grey ones have the temperature of the average patch. They live together with the white ones when the two temperatures are equally far from 22.5, and since the difference is now five degrees one has $T_w = 20$ and $T_g = 25$. The temperature of the greenhouse remains confined, within a still narrower range. With the light 1.2 the calculation gives 22.9 degrees.
 
-If $c$ is positive the white ones can live together with the grey ones only where these grow less well, that is where it is warmer. With $c = 0.1$ the greenhouse settles at 26.3 degrees, with $c = 0.2$ at 29.5. The regulation withstands the opportunists and becomes less exact, and suffers the more, the more it costs to contribute to it. The reason is once again that of the fan. The white flower receives a part of the benefit that the grey ones do not receive.
+Now let the pigment cost a tenth of the growth, $c = 0.1$. On equal terms the white ones would lose, and they can remain only where the grey ones grow less well by a tenth. This happens when they are at 23.1 degrees, almost at the preferred temperature, and the grey ones at 28.1. The greenhouse settles at 26.3. With $c = 0.2$ the two varieties are at 25.9 and at 30.9, and the greenhouse at 29.5. It is the heat itself that pays the white ones their cost, because it does more harm to those that do not defend themselves from it.
+
+The regulation withstands the opportunists and becomes less exact, and suffers the more, the more it costs to contribute to it. The reason is once again that of the fan. The white flower receives a part of the benefit that the grey ones do not receive.
 ```
 
 ## The value of an invented world {#paragone}
@@ -295,7 +301,11 @@ The temperature of the greenhouse is $T = T_w - 20(A - 0.65)$, where $A$ is calc
 ```
 
 ```risposta
-The two varieties are at 19.5 and at 25.5 degrees. The growth is $1 - 0.003265 \cdot 9 = 0.971$ and the free ground $0.3 / 0.971 = 0.309$. One again obtains $T = 32.5 - 20A$. With all the covered ground dark, $A = 0.691 \cdot 0.35 + 0.309 \cdot 0.5 = 0.396$ and $T = 24.6$. With all of it white, $A = 0.604$ and $T = 20.4$. The range is four degrees instead of seven, and the temperature is therefore more constant. The corresponding lights are 0.80 and 1.16, against 0.74 and 1.36. The regulation is more exact and gives way sooner. A regulator is judged by both things, by how close it comes to the value and by what disturbances it is able to bear.
+The two varieties are $20 \cdot 0.3 = 6$ degrees apart, and are at 19.5 and at 25.5. Since both are nearer to the preferred temperature they grow better, $1 - 0.003265 \cdot 9 = 0.971$, and leave less free ground, $0.3 / 0.971 = 0.309$.
+
+One again obtains $T = 32.5 - 20A$. With all the covered ground dark, $A = 0.691 \cdot 0.35 + 0.309 \cdot 0.5 = 0.396$ and $T = 24.6$. With all of it white, $A = 0.604$ and $T = 20.4$. The range is four degrees instead of seven, and the temperature is therefore more constant.
+
+The corresponding lights are 0.80 and 1.16, against 0.74 and 1.36. The regulation is more exact and gives way sooner. Colours more alike produce smaller differences of temperature, and also offer fewer means of opposing the star. A regulator is judged by both things, by how close it comes to the value and by what disturbances it is able to bear.
 ```
 
 ### Exercise: A single colour {#un_colore}
@@ -311,7 +321,11 @@ What changes is the sign of the first passage. Below the preferred temperature a
 ```
 
 ```risposta
-Below the preferred temperature an increase in temperature increases the covered ground, and this increases the temperature. The signs are both positive, and the loop aggravates every variation. Above the preferred temperature an increase reduces the covered ground, and this lowers the temperature. One sign is negative, and the loop corrects. Under a weak star the greenhouse may be deserted and cold, and remain so because it is too cold for anything to be born. It may also be in flower and warm, since the flowers maintain the heat that they need. Between the two states the loop that aggravates makes every intermediate condition unstable. The second state exists as long as the effect of the flowers is enough to keep the temperature on the side where the loop corrects.
+Enter the greenhouse when it is cold and there is a single flower. The flower absorbs light and warms its own patch, a seed near by manages to sprout, and the flowers that give warmth are two. Below the preferred temperature an increase in temperature increases the covered ground, and this increases the temperature. The signs are both positive, and the loop aggravates every variation.
+
+As this goes on the greenhouse passes the preferred temperature, and the loop, which is the same one, changes its nature. An increase now reduces the covered ground, and this lowers the temperature. One sign is negative, and the loop corrects.
+
+Under a weak star the greenhouse may be deserted and cold, and remain so because it is too cold for anything to be born. It may also be in flower and warm, since the flowers maintain the heat that they need. Between the two states the loop that aggravates makes every intermediate condition unstable. The second state exists as long as the effect of the flowers is enough to keep the temperature on the side where the loop corrects.
 ```
 
 ### Exercise: Turning on the fan {#accendere}

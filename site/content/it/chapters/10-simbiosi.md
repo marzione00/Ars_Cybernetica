@@ -107,7 +107,9 @@ show "guadagno di chi ospita" 0.5 - a * x - b * (1 - x);
 Con otto case ereditate su dieci i miti prevalgono, e chi ospita guadagna 0,3. Con sei su dieci prevalgono gli aggressivi, e chi ospita perde altrettanto. Il passaggio avviene intorno a sette. In nessuno dei due casi l’inquilino ha cambiato carattere. Ciascuna varietà fa sempre la stessa cosa, e la via della trasmissione decide quale delle due rimane.
 
 ```calcolo titolo="La soglia dell’alleanza"
-Un inquilino che preme con intensità $a$, compresa fra zero e uno, dà a chi lo ospita un beneficio $b$ e gli toglie $c a$. Se passa per eredità cresce insieme alla casa. Se passa per contagio il numero delle case raggiunte è proporzionale ad $a$, e la crescita al suo logaritmo. Il guadagno è
+Un inquilino può premere poco o molto sulla casa che lo ospita. Premere gli giova quando passa di casa in casa per contagio, e gli nuoce quando la casa è tutto ciò che lascerà ai propri discendenti. Si prendano dieci case, otto delle quali occupate per eredità. La pressione più conveniente per l’inquilino è 0,25, e a chi ospita rimane un vantaggio di 0,25. Se le case ereditate sono sei, la pressione più conveniente sale a 0,67, e chi ospita perde 0,17. L’inquilino ha eseguito nei due casi lo stesso calcolo.
+
+Il calcolo è questo. Un inquilino che preme con intensità $a$, compresa fra zero e uno, dà a chi lo ospita un beneficio $b$ e gli toglie $c a$. Nell’esempio $b = 0{,}5$ e $c = 1$. Se passa per eredità cresce insieme alla casa. Se passa per contagio il numero delle case raggiunte è proporzionale ad $a$, e la crescita al suo logaritmo. Detta $v$ la parte ereditata, il guadagno è
 
 $$g(a) = v \, (b - c a) + (1 - v) \ln a$$
 
@@ -119,7 +121,7 @@ purché il valore non superi uno. A chi ospita resta $b - c a^* = b - \frac{1 - 
 
 $$v > \frac{1}{1 + b}$$
 
-Con $b = 0{,}5$ la soglia è due terzi. Il costo $c$ è scomparso dalla condizione. Un inquilino più molesto a parità di pressione preme meno, e il danno complessivo rimane lo stesso.
+Con $b = 0{,}5$ la soglia è due terzi. Il costo $c$ è scomparso dalla condizione. Si raddoppi il danno che ogni unità di pressione provoca: all’inquilino conviene premere la metà, e il danno complessivo rimane quello di prima. Dove gli interessi sono divisi, la molestia di chi abita è fissata dalla via per la quale è entrato.
 ```
 
 ```figura nome=mitezza
@@ -131,9 +133,13 @@ James Bull, Ian Molineux e William Rice ne fecero la prova nel 1991, con un viru
 La soglia è parente di quella del capitolo 6, e agisce su un’altra grandezza. Là decideva se un’infezione si diffonde, qui decide che cosa diventa. I mitocondri occupano l’estremo della scala: passano da una cellula alla figlia, e in quasi tutti gli animali da una madre ai suoi figli. Per essi il contagio non esiste più. L’interesse della cellula e il loro sono quasi la stessa cosa.
 
 ```avanzato titolo="Quasi la stessa cosa"
-L’avverbio non è di cautela. Un mitocondrio che passa soltanto per via materna non ricava nulla dai maschi, e una variante che li danneggiasse senza nuocere alle femmine non incontrerebbe alcun ostacolo. In alcune piante esistono varianti di questo genere, che rendono sterile il polline, e i geni del nucleo ne portano altre che ne annullano l’effetto. La contesa del capitolo 9 prosegue dunque in casa, dopo più di un miliardo di anni di convivenza.
+L’avverbio non è di cautela. Si pensi a una madre che ha due figlie e due figli. I suoi mitocondri passano a tutti e quattro, e dai due figli non passeranno più ad alcuno. Una variante che dimezzasse la fecondità dei maschi lascerebbe alla generazione successiva tante copie quante ne lascia la variante comune. La selezione, che conta soltanto le copie, non la vede. In alcune piante esistono varianti di questo genere, che rendono sterile il polline. I geni del nucleo passano anche attraverso il polline, subiscono il danno, e ne portano altre che ne annullano l’effetto. La contesa del capitolo 9 prosegue in casa, dopo più di un miliardo di anni di convivenza.
 
-Vi è anche una contesa fra inquilini della stessa cellula. Un mitocondrio che si copia più rapidamente degli altri aumenta la propria quota, anche se produce meno. La frena il fatto che la cellula passa ai figli pochi mitocondri per volta, sicché le famiglie con molti difettosi si riconoscono e scompaiono. È la selezione fra gruppi, che richiede appunto gruppi piccoli, numerosi e capaci di lasciare discendenti. Il capitolo 14 mostrerà perché la Terra non soddisfa alcuna delle tre condizioni.
+Vi è anche una contesa fra inquilini della stessa cellula. Un mitocondrio che si copia più rapidamente degli altri aumenta la propria quota, anche se produce meno. Dentro la cellula nulla lo trattiene. Lo trattiene ciò che accade un livello più in alto, dove a essere messe a confronto sono le famiglie.
+
+Si supponga che metà degli inquilini di una cellula sia difettosa, e che alla figlia ne passino due presi a caso. Una figlia su quattro li riceve entrambi sani, una su quattro entrambi difettosi, e fra le due la selezione ha di che scegliere. Ne passino invece cento. Quasi tutte le figlie ne ricevono di difettosi fra quaranta e sessanta, si somigliano, e nessuna scompare prima delle altre. Il passaggio di pochi mitocondri per volta rende visibile nelle famiglie ciò che nella cellula era nascosto.
+
+È la selezione fra gruppi, che richiede appunto gruppi piccoli, numerosi e capaci di lasciare discendenti. Il capitolo 14 mostrerà perché la Terra non soddisfa alcuna delle tre condizioni.
 ```
 
 ## Prima delle cellule {#ipercicli}
@@ -143,7 +149,9 @@ Il cuoco Laurus non affidava mai agli apprendisti una ricetta lunga. Le ricette 
 Lo stesso problema precede la vita in comune, e forse la vita. Prima delle cellule dovettero esistere molecole capaci di farsi copiare, e la copia era imprecisa. Nel 1971 Manfred Eigen, un chimico di Gottinga che aveva ricevuto il premio Nobel per lo studio delle reazioni rapidissime, calcolò quanto possa essere lungo un messaggio che la selezione riesca a conservare. Senza l’aiuto di un enzima si arriva a un centinaio di lettere. La ricetta di un enzima che corregga gli errori ne richiede molte di più. Occorrerebbe un messaggio lungo per costruire ciò che permette di avere messaggi lunghi.
 
 ```calcolo titolo="La lunghezza di un messaggio"
-Ogni lettera viene copiata bene con probabilità $q$, e un messaggio di $L$ lettere esce senza errori con probabilità $q^L$. Le copie guaste si moltiplicano $\sigma$ volte più lentamente di quella buona. Questa si conserva se le sue copie esatte superano quelle dei concorrenti, cioè se
+Un copista sbaglia una lettera su cento. Di un messaggio di dieci lettere nove copie su dieci escono intatte, di uno di cento poco più di una su tre, di uno di duecento una su sette. Si supponga che la copia buona si moltiplichi tre volte più rapidamente di quelle guaste. Con cento lettere tre volte una su tre è ancora un poco più di uno, e il messaggio si conserva. Con duecento tre volte una su sette è meno della metà. Le copie guaste, che pure sono peggiori, prendono tutto lo spazio.
+
+Ogni lettera viene copiata bene con probabilità $q$, e un messaggio di $L$ lettere esce senza errori con probabilità $q^L$. Se le copie guaste si moltiplicano $\sigma$ volte più lentamente di quella buona, questa si conserva quando
 
 $$\sigma \, q^L > 1$$
 
@@ -151,7 +159,9 @@ Poiché $\ln q \approx -(1 - q)$ quando gli errori sono rari, la lunghezza massi
 
 $$L < \frac{\ln \sigma}{1 - q}$$
 
-Con un errore ogni cento lettere e $\sigma = 3$ si ottengono $100 \cdot 1{,}1 = 110$ lettere. Il vantaggio della copia buona conta poco, perché compare soltanto con il logaritmo. Se fosse cento volte più rapida le lettere sarebbero 460. Dimezzando gli errori la lunghezza raddoppia.
+Con un errore ogni cento lettere e $\sigma = 3$ si ottengono $100 \cdot 1{,}1 = 110$ lettere.
+
+Chi volesse conservare un messaggio più lungo avrebbe due vie. Potrebbe rendere la copia buona cento volte più rapida delle altre, e le lettere salirebbero soltanto a 460, perché il vantaggio compare con il logaritmo. Oppure potrebbe dimezzare gli errori, e la lunghezza raddoppierebbe. La precisione vale più della forza, e per ottenere la precisione occorre l’enzima la cui ricetta è troppo lunga.
 ```
 
 Con Peter Schuster, nel 1977, Eigen propose una via d’uscita simile ai foglietti di Laurus. L’informazione si divide fra più messaggi brevi, ciascuno al di sotto del limite. Lasciati a sé stessi si eliminerebbero, perché attingono alle medesime sostanze e il più rapido prende il posto degli altri; se però ogni messaggio aiuta la copia del seguente, e l’ultimo quella del primo, nessuno può restare solo. Un messaggio che si fa copiare è già un ciclo, e i due autori chiamarono *iperciclo* un anello di cicli.
@@ -214,11 +224,15 @@ I messaggi si dispongono in onde che girano intorno a un centro, dal quale disce
 Vi è una soluzione più drastica, che consiste nel chiudere i messaggi in una stanza. Una goccia nella quale prevale l’approfittatore non riesce più a dividersi, e le vicine ne prendono il posto. È il risultato della sezione precedente: quando tutti i messaggi passano insieme alla casa nuova la parte ereditata $v$ vale uno, e a ciascuno conviene ciò che conviene alla casa. La cellula è il luogo in cui questo accade. I mitocondri vi entrarono molto più tardi, e trovarono la regola già in vigore.
 
 ```avanzato titolo="Una volta per sempre"
-In un iperciclo la crescita dipende dagli incontri fra due messaggi, ed è proporzionale al quadrato della loro quantità. Siano $x$ e $y$ due anelli in concorrenza, con forze $k_1$ e $k_2$. Il rapporto fra le loro crescite relative è $k_1 x / k_2 y$, e l’anello $y$ avanza soltanto se
+Un anello occupa dieci posti, un altro ne occupa uno. Il secondo è dieci volte migliore, e tuttavia non avanza. In un iperciclo ogni messaggio ha bisogno di incontrare un compagno che lo aiuti, e quelli del primo anello trovano dieci volte più compagni. I due vantaggi si compensano. Se il secondo anello avesse mezzo posto anziché uno, verrebbe eliminato.
+
+Fra messaggi che si copiano da soli il caso sarebbe opposto. Ciascuno cresce secondo la propria rapidità, senza riguardo al numero dei suoi simili, e il migliore prevale partendo da una sola copia. Nell’iperciclo la crescita è proporzionale al quadrato della quantità. Siano $x$ e $y$ due anelli in concorrenza, con forze $k_1$ e $k_2$. Il rapporto fra le loro crescite relative è $k_1 x / k_2 y$, e l’anello $y$ avanza soltanto se
 
 $$\frac{y}{x} > \frac{k_1}{k_2}$$
 
-Un anello dieci volte migliore, che compaia quando l’altro è diffuso, comincia a prevalere soltanto se occupa già un undicesimo del posto. Una novità rara non ha alcuna possibilità. Eigen e Schuster ne ricavarono una spiegazione del fatto che tutti i viventi usino quasi lo stesso codice genetico. Se la spiegazione è giusta l’unicità del codice dice che qualcuno arrivò prima, e non dice che fosse il migliore. La Terra intera, della quale esiste una sola copia, invita alla medesima prudenza.
+Un anello dieci volte migliore, che compaia quando l’altro è diffuso, comincia a prevalere soltanto se occupa già un undicesimo del posto. Una novità rara non ha alcuna possibilità, per quanto sia buona.
+
+Eigen e Schuster ne ricavarono una spiegazione del fatto che tutti i viventi usino quasi lo stesso codice genetico. Se la spiegazione è giusta l’unicità del codice dice che qualcuno arrivò prima, e non dice che fosse il migliore. Chi osserva un solo superstite non può distinguere i due casi. La Terra intera, della quale esiste una sola copia, invita alla medesima prudenza.
 ```
 
 Un iperciclo di molecole libere non è stato ancora ottenuto in laboratorio. Qualcosa di vicino sì. Nel 2012 Nilesh Vaidya e i suoi colleghi videro frammenti di RNA disporsi in anelli di aiuto reciproco, e superare quelli che aiutavano soltanto sé stessi. Nel 2022 Ryo Mizuuchi, Taro Furubayashi e Norikazu Ichihashi lasciarono evolvere a lungo un solo RNA, che portava la ricetta del proprio copiatore. Ne uscirono cinque varietà, ospiti e parassiti, che si sostenevano in modi diversi. Il parassita, dal quale il calcolo faceva temere la rovina, era entrato nella rete.
@@ -361,7 +375,9 @@ Si divida la quantità contenuta nell’aria per quella prelevata in un anno.
 ```
 
 ```risposta
-Ogni atomo viene usato $100/0{,}1 = 1000$ volte. A ogni giro ne va perduto uno su mille, e la parte restituita è il 99,9%. Senza chi decompone l’aria resterebbe priva di carbonio in $870/100 \approx 9$ anni. Il risultato indica quanto il ciclo sia rapido, e non descrive ciò che accadrebbe. Le piante crescerebbero sempre più lentamente al diminuire dell’anidride carbonica, il mare ne cederebbe una parte, e gli incendi restituirebbero parte dei resti.
+Si seguano mille atomi prelevati dalle piante. In uno stato stazionario le rocce ne sottraggono tanti quanti i vulcani ne riversano, cioè 0,1 ogni 100, uno dei mille. Gli altri 999 ritornano nell’aria e vengono presi di nuovo. Ogni atomo viene usato in media $100/0{,}1 = 1000$ volte, e la parte restituita è il 99,9%.
+
+Senza chi decompone l’aria resterebbe priva di carbonio in $870/100 \approx 9$ anni. Il risultato indica quanto il ciclo sia rapido, e non descrive ciò che accadrebbe. La divisione suppone che nulla cambi mentre l’aria si svuota, e invece ogni cosa cambierebbe. Le piante crescerebbero sempre più lentamente al diminuire dell’anidride carbonica, il mare ne cederebbe una parte, e gli incendi restituirebbero parte dei resti.
 ```
 
 ### Esercizio: Foglietti e quaderni {#foglietti}
@@ -377,7 +393,11 @@ La lunghezza è inversamente proporzionale alla frequenza degli errori.
 ```
 
 ```risposta
-Si ha $\ln 4 / 0{,}02 = 1{,}386 / 0{,}02 \approx 69$ lettere. Una ricetta di 300 ne richiede $300/69 \approx 4{,}3$, e quindi cinque messaggi. Per conservarla in uno solo gli errori dovrebbero scendere sotto $1{,}386/300 = 0{,}0046$, circa uno ogni 216 lettere, cioè diminuire di oltre quattro volte. I cinque messaggi convivono soltanto se si aiutano ad anello, e un anello di cinque è difeso dai parassiti quando i vicini restano vicini oppure quando una parete li racchiude.
+La lunghezza massima è $\ln 4 / 0{,}02 = 1{,}386 / 0{,}02 \approx 69$ lettere. La si può controllare direttamente: di un messaggio di 69 lettere esce intatta una copia su quattro, e la copia buona, quattro volte più rapida, compensa appena la perdita. Di uno di 300 uscirebbe intatta una copia ogni quattrocento circa.
+
+La ricetta richiede $300/69 \approx 4{,}3$ messaggi, e quindi cinque. Per conservarla in uno solo gli errori dovrebbero scendere sotto $1{,}386/300 = 0{,}0046$, circa uno ogni 216 lettere, cioè diminuire di oltre quattro volte.
+
+Cinque messaggi brevi, ciascuno al sicuro dagli errori, non lo sono l’uno dall’altro. Il più rapido eliminerebbe i rimanenti. Convivono soltanto se si aiutano ad anello, e un anello di cinque è difeso dai parassiti quando i vicini restano vicini oppure quando una parete li racchiude.
 ```
 
 ### Esercizio: Un vaso che si spegne {#vaso_spento}

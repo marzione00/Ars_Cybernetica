@@ -56,17 +56,19 @@ The curve of Pearl and Reed and the censuses of the United States. The curve is 
 For forty years the forecast was excellent. For 1950 it predicted 149 million inhabitants, and 151 were counted. In 1967 the limit was passed, and in 2020 the inhabitants were 331 million. To establish a limit the curve must suppose that the resources and the way of using them remain the same; the room available depends instead on farm machinery, on fertilisers, on trade and on those who arrive from other countries, and a census of 1910 contained no trace of these. A curve can describe the past well, and contain a hypothesis that the future will belie.
 
 ```calcolo titolo="The logistic curve"
-Let $N$ be the number of the animals, $r$ the rate of growth when they are few, $K$ the room available. The equation
+On the islet there is room for 400 goats, and each of them, when grass is plentiful, adds 0.4 a year. Ten goats add almost four. Two hundred add forty. Three hundred and ninety, which are almost twice as many, again add almost four. Ten goats with all the room free and 390 with ten free places grow by the same quantity. In the first case the goats are wanting, in the second the places, and to the reckoning it does not matter which of the two is wanting.
+
+Let $N$ be the number of the animals, $r$ the rate of growth when they are few, $K$ the room available. The three cases are contained in the equation
 
 $$N' = r N \left(1 - \frac{N}{K}\right)$$
 
-has the solution
+where the first factor counts the animals and the bracket the free part of the room. The velocity is greatest when the two balance, for $N = K/2$, and is $r K / 4$. With $r = 0.4$ and $K = 400$ these are the 40 goats a year already found. The solution is
 
 $$N(t) = \frac{K}{1 + \left(\frac{K}{N_0} - 1\right) e^{-r t}}$$
 
-The velocity is greatest for $N = K/2$, where it is $r K / 4$. With $r = 0.4$ and $K = 400$ this makes 40 goats a year. Beginning from $N_0 = 10$ the first term of the denominator is 39, and after eight years one has $400 / (1 + 39 \, e^{-3.2}) \approx 154$.
+Beginning from $N_0 = 10$ the first term of the denominator is 39, the number of free places for every goat present. After eight years one has $400 / (1 + 39 \, e^{-3.2}) \approx 154$.
 
-The reader has already met the same equation. In chapter 6 the share $x$ of machines struck by a card follows $x' = \beta x (1 - x) - \delta x$, which can be written $r x (1 - x / K)$ with $r = \beta - \delta$ and $K = 1 - \delta / \beta$. A contagion and a herd of goats grow in the same way, and stop for the same reason.
+The reader has already met the same equation. In chapter 6 the share $x$ of machines struck by a card follows $x' = \beta x (1 - x) - \delta x$, which can be written $r x (1 - x / K)$ with $r = \beta - \delta$ and $K = 1 - \delta / \beta$. To the goat there corresponds the machine struck, to the free place the one still untouched. A contagion and a herd grow in the same way, and stop for the same reason.
 ```
 
 ## Circular causes {#limite}
@@ -123,15 +125,17 @@ Without hard winters both herds last, and give 36 and 40 goats a year. With a wi
 A fixed quota acts without any measure of the state. In terms of regulation it is an open chain, which always imposes the same action on the herd while the herd changes. A proportional quota closes the loop, because the measure of the herd is contained in the harvest. Laurus, who was responsible for the kitchens, objected that in this way the meat available could not be known in advance. The observation was right. A regulator moves uncertainty from one quantity to another, and somebody must take it in.
 
 ```calcolo titolo="The safety margin"
+With a quota of 35 goats a year the herd is maintained at 271. A winter kills half of it, and 135 are left. The quota that is taken corresponds to the growth of 129 goats, the herd has a few more, and slowly it rises again. Let the quota be raised to 36. The herd is maintained at 263, the winter leaves 132 of them, and the taking would require 137. The following year they have decreased further, and the same quota that for years had done no damage brings them to zero.
+
 A fixed taking $q$ is in equilibrium where $r N (1 - N/K) = q$. The two solutions are
 
 $$N_{\pm} = \frac{K}{2} \left(1 \pm \sqrt{1 - \frac{q}{q_{\max}}}\right), \qquad q_{\max} = \frac{r K}{4}$$
 
-The smaller is a threshold, the greater a stable equilibrium. With $q = 36$ and $q_{\max} = 40$ they are 137 and 263 goats. The herd withstands the sudden loss of a half if $N_{+} / 2 \geq N_{-}$, that is, if the root is at least $1/3$. It follows that
+The smaller is a threshold, the greater a stable equilibrium. With $q = 36$ and $q_{\max} = 40$ they are precisely 137 and 263 goats. The herd withstands the sudden loss of a half if $N_{+} / 2 \geq N_{-}$, that is, if the root is at least $1/3$. It follows that
 
 $$q \leq \frac{8}{9} \, q_{\max}$$
 
-and for Galatea $q \leq 35.6$. Between a safe quota and a ruinous one there is less than one goat. The closer the quota is to the maximum, the closer the two solutions are to each other, and the slighter is the disturbance that is enough to cross the threshold.
+and for Galatea $q \leq 35.6$. Between a safe quota and a ruinous one there is less than one goat. The closer the quota is to the maximum, the closer the two solutions are to each other, and the slighter is the disturbance that is enough to cross the threshold. Whoever observes the herd in the mild years sees nothing of all this, because the threshold shows itself only when it has been crossed.
 ```
 
 The Atlantic cod, off Newfoundland, was managed for years with a fixed quota. The 266,000 tonnes allowed every year between 1984 and 1988 derived from excessive estimates of the population; when the researchers noticed it they proposed halving them, and the government reduced them by little. The breeding fish, which in 1962 weighed 1.6 million tonnes in all, in 1992 weighed twenty-two thousand. The fishery was closed on 2 July of that year. The closure was to last two years, and was prolonged for decades. Chapter 17 tells the sequel.
@@ -201,13 +205,17 @@ show "goats" N;
 With three years of delay the herd reaches 589 goats and settles at the limit after a few oscillations. With five years the oscillations go on, and take the herd from 1,160 goats to 27 every twenty-two years. Neither case requires a winter, a hunter or a disease. Whoever went to count the goats in any given year would find a number very far from four hundred, and might conclude that the islet has no limit at all.
 
 ```avanzato titolo="The tolerable delay"
-Let a population grow at the rate $r$, and feel its own number with a delay $\tau$. Near the equilibrium the deviation $n$ follows
+A herd counts a hundred goats more than it should. Missing births and deaths take away forty a year, as long as to the grass there appear to be a hundred too many. If the news is one year old, when the first correction of it arrives the excess has fallen to sixty, and the action is relaxed in time. If it is five years old forty goats a year go on being taken away for five years. Two hundred have been taken away, and a hundred are missing. Two and a half years later a hundred and fifty are missing. The deviation has changed its sign and has grown.
+
+In general let a population grow at the rate $r$, and feel its own number with a delay $\tau$. Near the equilibrium the deviation $n$ follows
 
 $$n'(t) = -r \, n(t - \tau)$$
 
-Looking for solutions $e^{\lambda t}$ one obtains $\lambda = -r e^{-\lambda \tau}$. The equation has real solutions only if $r \tau \leq 1/e \approx 0.37$, and in that case the number reaches its equilibrium without going beyond it. With $\lambda = i \omega$ one finds the border between the oscillations that die out and those that last, $\omega = r$ and $\omega \tau = \pi / 2$. The delay is tolerated as long as $r \tau < 1.57$. A population that answers quickly can bear only short delays, and the condition recalls that of Maxwell.
+Looking for solutions $e^{\lambda t}$ one obtains $\lambda = -r e^{-\lambda \tau}$. The equation has real solutions only if $r \tau \leq 1/e \approx 0.37$, and in that case the number reaches its equilibrium without going beyond it. With $\lambda = i \omega$ one finds the border between the oscillations that die out and those that last, $\omega = r$ and $\omega \tau = \pi / 2$. The delay is tolerated as long as $r \tau < 1.57$.
 
-With $r = 0.4$ the two borders fall at a little less than a year and at 3.9 years. The second is found in a note to Hutchinson’s paper, which attributes the calculation to the chemist Lars Onsager. Beyond the border the oscillations grow and then settle, because the number of the animals cannot become negative.
+It is the product that counts, and neither of the two factors by itself. A population that answers quickly can bear only short delays, and the condition recalls that of Maxwell. With $r = 0.4$ the two borders fall at a little less than a year and at 3.9 years, and the five years of the example are beyond both. The second border is found in a note to Hutchinson’s paper, which attributes the calculation to the chemist Lars Onsager.
+
+The equation holds near the equilibrium, and does not know that the animals cannot be fewer than zero. In the complete model the oscillations beyond the border grow and then settle, because the herd cannot become negative.
 ```
 
 In August 1944 the United States Coast Guard took twenty-nine reindeer to St Matthew Island, in the Bering Sea, uninhabited, without wolves and covered with lichens.
@@ -324,13 +332,17 @@ The share of the islets inhabited against that of the islets lost. The circles a
 ```
 
 ```calcolo titolo="The survival threshold"
+A family of butterflies lasts on average ten years on an islet, and every year makes 0.3 attempts to found another. In the whole of its life it makes three. For the number of families to be maintained one of the three must succeed, and an attempt succeeds only if it reaches an empty islet. At equilibrium, therefore, one islet in three must be empty. Of a hundred there are 67 inhabited and 33 empty.
+
+Somebody proposes to give over to another use the thirty-three empty ones, in which no butterfly is to be seen. The inhabited ones would remain untouched. None of the attempts, however, would succeed any more, until the disappearance of one family after another had freed thirty-three islets again. There would remain 34 inhabited. By taking away what was empty one has halved what was full.
+
 Let $p$ be the share of islets that are inhabited and $w$ that of the lost ones. The empty ones that can be reached are $1 - w - p$, and
 
 $$p' = c \, p \, (1 - w - p) - e \, p$$
 
-The equilibrium is $p^* = 1 - w - e/c$. With no losses the share of empty islets is therefore $e / c$. The species lasts as long as $1 - w > e/c$, that is, as long as the islets that remain are more than those that were empty when none had yet been lost. With $c = 0.3$ and $e = 0.1$ more than a third of them is needed.
+The equilibrium is $p^* = 1 - w - e/c$. The empty ones are $e / c$, whatever the number of the lost. The species lasts as long as $1 - w > e/c$, that is, as long as the islets that remain are more than those that were empty when none had yet been lost. With $c = 0.3$ and $e = 0.1$ more than a third of them is needed.
 
-The rule can be applied without knowing $c$ and $e$, and leads to a conclusion that goes against intuition. Places that are suitable and empty seem superfluous. Their number measures the least that the species needs.
+The rule can be applied without knowing $c$ and $e$, because it is enough to count the empty islets. Places that are suitable and uninhabited seem superfluous. Their number measures the least that the species needs.
 ```
 
 An orange butterfly lives in the Åland Islands, between Sweden and Finland, and it is the case best studied. Since 1991 Ilkka Hanski and his students have visited about four thousand dry meadows: in one year the butterfly occupies from six to eight hundred of them, abandons about a hundred and reaches as many. In 1988 Russell Lande applied a similar model to the spotted owl of the western forests of the United States, and calculated that the species would die out if the old forest fell below a fifth of the territory.
@@ -389,7 +401,11 @@ After the winter two thirds of the greater equilibrium remain, and they must be 
 ```
 
 ```risposta
-The maximum is $0.48 \cdot 250 / 4 = 30$ goats a year. After the winter $\frac{2}{3} \cdot \frac{K}{2}(1 + s)$ goats are left, and the condition $\frac{2}{3}(1 + s) \geq 1 - s$ gives $s \geq 1/5$. It follows that $1 - q / 30 \geq 1/25$, that is, $q \leq 28.8$. Against a winter that kills a third of the herd a margin of 4% is enough, against one that kills half of it 11% is needed. The calculation supposes that the herd is at its equilibrium when the winter comes. Two winters in a row require a much greater margin, because the second finds a herd that has not yet recovered.
+The maximum is $0.48 \cdot 250 / 4 = 30$ goats a year. After the winter $\frac{2}{3} \cdot \frac{K}{2}(1 + s)$ goats are left, and the condition $\frac{2}{3}(1 + s) \geq 1 - s$ gives $s \geq 1/5$. It follows that $1 - q / 30 \geq 1/25$, that is, $q \leq 28.8$. The limiting case can be verified: the herd is maintained at 150, the winter leaves 100 of them, and 100 is exactly the threshold.
+
+Against a winter that kills a third of the herd a margin of 4% is enough, against one that kills half of it 11% is needed. The loss is one and a half times the preceding one, the margin almost three times.
+
+The calculation supposes that the herd is at its equilibrium when the winter comes. Two winters in a row require a much greater margin, because the second finds a herd that has not yet recovered.
 ```
 
 ### Exercise: The tolerable loss {#bastano}
@@ -401,7 +417,11 @@ The share of empty islets, when none is lost, is $e / c$.
 ```
 
 ```risposta
-There are 15 empty ones out of 60, and so $e / c = 1/4$. The species lasts as long as the share of the islets that remain is greater than $1/4$, that is, as long as more than 15 remain. At most 44 can be lost. With 30 lost one has $p^* = 1 - 1/2 - 1/4 = 1/4$, and 15 are still inhabited. The loss of half of the archipelago has reduced the inhabited islets to a third. The empty ones that could be inhabited are still 15, as they were before the loss. The model neglects chance, and with few islets the disappearance comes earlier than it predicts.
+There are 15 empty ones out of 60, and so $e / c = 1/4$. Every family makes on average four attempts, and only one must succeed. The species lasts as long as the share of the islets that remain is greater than $1/4$, that is, as long as more than 15 remain. At most 44 can be lost.
+
+With 30 lost one has $p^* = 1 - 1/2 - 1/4 = 1/4$, and 15 are still inhabited. The loss of half of the archipelago has reduced the inhabited islets to a third. The empty ones that could be inhabited are still 15, as they were before the loss, and all the damage has fallen on the others.
+
+The model deals with shares and means, and neglects chance. With few islets the disappearance comes earlier than it predicts.
 ```
 
 ### Exercise: A conditional quota {#fermarsi}

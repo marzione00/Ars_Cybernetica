@@ -15,11 +15,15 @@ Cohen’s argument. Whatever answer the verifier gives about program P, the beha
 ```
 
 ```avanzato titolo="The scope of the proof"
-Let $D$ be a procedure that receives the text of a program, always terminates, and answers “virus” when the program spreads and “harmless” when it does not. If $D$ exists, one can write a program $P$ that calls it on its own text and spreads only after the answer “harmless”. It follows that
+A soothsayer claims to know which hand will be raised by anyone who comes before him. He can be put to the test by asking him to pronounce the prediction aloud, and then raising the other hand. However skilful he may be with everybody else, with that guest he will always be wrong. The guest possesses no power. He merely listens and does the contrary.
+
+In Cohen’s argument the soothsayer is a procedure $D$ that receives the text of a program, always terminates, and answers “virus” when the program spreads and “harmless” when it does not. The guest is a program $P$, which asks $D$ for a judgement on its own text and spreads only after the answer “harmless”. It follows that
 
 $$P \text{ spreads} \iff D(P) = \text{harmless} \iff P \text{ does not spread}$$
 
-and the assumption that $D$ exists falls. The scheme is the one with which Turing had treated the halting of a machine in 1936. The result concerns a procedure that never errs and that answers for every program. Procedures that sometimes err, in one direction or the other, are left standing, and the result invites us to measure how often they do so. The whole chapter takes place within this margin.
+and the assumption that $D$ exists falls. At one point the comparison is too generous. The soothsayer could save himself by keeping silent, and write the prediction on a sheet to be opened later. A procedure is a text that anyone can run, and it has no way of keeping silent with whoever questions it.
+
+The scheme is the one with which Turing had treated the halting of a machine in 1936. The result concerns a procedure that never errs and that answers for every program. Procedures that sometimes err, in one direction or the other, are left standing, and the result invites us to measure how often they do so. The whole chapter takes place within this margin.
 ```
 
 Whoever builds a defence must therefore give up one of the guarantees he would like to have. The commonest sacrifice, in the years that followed, was to be content with the viruses already caught: of each a short characteristic stretch was kept, the signature, and that stretch was looked for in every file. In the products described by Jeffrey Kephart in 1994 the signatures were from sixteen to twenty-four bytes long, chosen so that the probability of meeting them in an innocent program was negligible. Against a known virus the method is excellent. Against a new one it requires that somebody should already have fallen victim to it, and handed over a specimen.
@@ -90,15 +94,19 @@ show "recognisers per string" hits(D, X, m);
 ```
 
 ```calcolo titolo="The number of recognisers"
-Two random strings of 32 bits have at least 27 equal positions with probability
+Two people toss a coin thirty-two times each, and compare the two rows of results. On average they agree sixteen times. That the agreement should reach at least 27 is rare: it happens to one pair in 17,700. This is the probability that two random strings of 32 bits have at least 27 equal positions,
 
 $$p = \sum_{k=27}^{32} \binom{32}{k} 2^{-32} \approx 5.65 \cdot 10^{-5}$$
 
-A repertoire of $N$ independent elements lets a string through when each of them fails, and therefore recognises it with probability
+A string now presents itself to a whole repertoire, as if the same person compared his own row with those of ten thousand others. The recognisers that it finds are on average 0.57, the number reported by Edelman. It would be a mistake to read there that the strings recognised are 57 per cent. Some find two or three of them, and contribute to the mean more than once; many find none.
+
+To count the latter it is convenient to start from the failures. A repertoire of $N$ independent elements lets a string through when each of them fails, and recognises it with probability
 
 $$Q(N) = 1 - (1 - p)^N \approx 1 - e^{-pN}$$
 
-With $N = 10,000$ we obtain $Q \approx 0.432$, and the mean number of recognisers is $pN \approx 0.57$, equal to the one reported by Edelman. With a hundred thousand elements $Q$ rises to 99.6%. The threshold of 27 demands a great deal. If it is lowered to 26, ten thousand recognisers are enough to cover 93% of the strings, at the price of a less precise recognition.
+With $N = 10,000$ we obtain $Q \approx 0.432$. With a hundred thousand elements $Q$ rises to 99.6%.
+
+The threshold of 27 demands a great deal. If it is lowered to 26, that is if a single position is given up, ten thousand recognisers are enough to cover 93% of the strings. The price is a less precise recognition, because each element of the repertoire answers to a greater number of different strings.
 ```
 
 The slider for the positions required has a much more abrupt effect than that for the recognisers. Adding elements to the repertoire leads slowly to complete coverage, while a single position fewer reaches it almost entirely. A low threshold then seems the best choice, and on the island it would have been adopted without further ado if the unknown cards had been the only ones to pass through the office. But the sixty of the register passed through it as well. An undemanding detector would have recognised those too.
@@ -143,7 +151,9 @@ show "candidates generated" tries(D);
 Opening the “Curve” view and choosing the threshold $r$, one sees that coverage reaches its maximum around eight and declines on both sides. With ten positions in a row each detector watches over too small a number of cards, and four hundred are no longer enough. With seven it watches over more of them, and yet coverage falls, although the detectors are just as many. The reason for this second fall will be made clear in the next section.
 
 ```calcolo titolo="Counting the candidates"
-Let $P_M$ be the probability that two random strings of $\ell$ bits have at least $r$ equal positions in a row. Forrest and her colleagues take up the estimate of Percus, Percus and Perelson,
+A candidate passes before the sixty cards of the register as before sixty guards in a row. Each of them stops two candidates in a hundred. It seems little, and after ten guards 82 in a hundred have still passed. After thirty-five half of them are left, and 31 arrive at the end of the row.
+
+The two per cent is found by counting the ways in which two strings of sixteen bits can have eight equal positions in a row. The common stretch begins in the first position with probability $1/256$. If it begins in one of the eight positions that follow, in the one that precedes it the strings must be different, and the probability is half, $1/512$. The sum is $1/256 + 8/512 = 5/256$. In general, for $\ell$ bits and $r$ positions in a row, it is the estimate of Percus, Percus and Perelson, taken up by Forrest and her colleagues,
 
 $$P_M \approx 2^{-r} \left( \frac{\ell - r}{2} + 1 \right)$$
 
@@ -194,9 +204,13 @@ show "share of the foreign cards" size(H) / (2^16 - s);
 With the threshold at eight positions the holes of the island’s register are 258, four in every thousand foreign cards. At six positions they become 22,729, more than a third of the total. The fall observed earlier is thus understood: a low threshold makes every card of the register exclude a great number of detectors, and with them goes the possibility of watching over the neighbouring cards.
 
 ```avanzato titolo="The third string as a hole"
-Call window $i$ of a string the block of $r$ bits that begins in position $i$. A detector $d$ recognises $x$ when there is a position $i$ in which the windows of $d$ and of $x$ coincide. Suppose that for every $i$ window $i$ of $x$ is also window $i$ of some string of the register. Then a detector that recognises $x$ recognises, in the same position, that string of the register, and has been eliminated. The string $x$ is therefore a hole.
+An inspector examines letters by reading a short stretch at a time, and compares every stretch with those of the authentic letters. Anyone who composed a false letter by cutting and pasting authentic ones, so that every stretch as long as the inspector’s gaze came from one of them, would not be discovered. With a gaze of two digits, and with 0011 and 1010 as authentic letters, the false 0010 has the stretches 00, 01 and 10. The first is taken from the one, the last from the other, the middle one belongs to both.
 
-The condition is sufficient, and in general it is not necessary. A window of $x$ may be absent from the register and still be unusable, because every detector that contains it is forced to recognise a string of self in the positions nearby. The program of the bench takes this into account. For each position it builds the set of admissible windows, removes those that cannot be extended to both ends of the string and repeats the check in the two directions, following the method of templates of D’haeseleer, Forrest and Helman.
+The gaze is the threshold $r$. Call window $i$ of a string the block of $r$ bits that begins in position $i$. A detector $d$ recognises $x$ when there is a position $i$ in which the windows of $d$ and of $x$ coincide. Suppose that for every $i$ window $i$ of $x$ is also window $i$ of some string of the register. Then a detector that recognises $x$ recognises, in the same position, that string of the register, and has been eliminated. The string $x$ is therefore a hole.
+
+The condition is sufficient, and in general it is not necessary. A window of $x$ may be absent from the register and still be unusable, because every detector that contains it is forced to recognise a string of self in the positions nearby. It would be a stretch that no authentic letter contains, and that no inspector admitted to the service can have learnt.
+
+The program of the bench takes this into account. For each position it builds the set of admissible windows, removes those that cannot be extended to both ends of the string and repeats the check in the two directions, following the method of templates of D’haeseleer, Forrest and Helman.
 ```
 
 D’haeseleer and his colleagues show that changing the matching rule does not eliminate the holes and moves them elsewhere. They infer that it is best to assign different rules to different machines, so that the holes of one are watched over by the other. The suggestion finds an echo in biology, where the molecules that present the fragments to the lymphocytes vary from one individual to another: a population is thus protected from threats that a single organism would be unable to recognise. On Themis it was decided that the second terrace would use a threshold of nine positions. The number of holes common to the two terraces was not communicated to the inhabitants.
@@ -292,7 +306,11 @@ A candidate survives with probability $(1 - 5/256)^{200}$.
 ```
 
 ```risposta
-The probability of survival is $(251/256)^{200} \approx 0.0193$. It therefore takes $400 / 0.0193 \approx 20,700$ cards, and 98% of them are burnt. Moving the slider of the register to 160 shows the number of candidates growing rapidly. Twenty repetitions with 200 cards give 21,800 on average. The gap from the formula depends on the fact that the register is the same for all the candidates, and some draws produce registers that are particularly cumbersome.
+Every thirty-five cards of the register the candidates still in play are halved, and two hundred cards halve them almost six times. The probability of survival is $(251/256)^{200} \approx 0.0193$. It takes $400 / 0.0193 \approx 20,700$ cards, and 98% of them are burnt.
+
+The register is a little more than three times that of the chapter, and the cards to be punched are sixteen times as many. Moving the slider of the register to 160 shows the number of candidates growing rapidly.
+
+Twenty repetitions with 200 cards give 21,800 on average. The gap has a cause that the formula ignores. It treats every encounter as a new draw, while the register is a single one for all the candidates, and some draws produce registers that are particularly cumbersome.
 ```
 
 ### Exercise: A hole by hand {#a_mano}
@@ -304,7 +322,11 @@ Look for a stretch of two positions in which the two strings agree.
 ```
 
 ```risposta
-The strings agree in the third and fourth positions, where both have 10. Taking the first four digits from the first and the last two from the second gives 011001. Exchanging the roles gives 101010. The windows of 011001 are 011 and 110, present in the first string, and 100 and 001, present in the second. The same check succeeds for 101010.
+Write the two strings one below the other. They agree in the third and fourth positions, where both have 10, and whoever copies one of them can pass to the other at that point without any window noticing. Taking the first four digits from the first and the last two from the second gives 011001. Exchanging the roles gives 101010.
+
+It remains to check. The windows of 011001 are 011 and 110, present in the first string, and 100 and 001, present in the second. The same check succeeds for 101010.
+
+The common stretch must be at least two digits long, one less than the threshold. With a single digit in common, at the point of passage there would be formed a window that belongs to neither of the two.
 ```
 
 ### Exercise: The impatient detectors {#impazienti}

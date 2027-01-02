@@ -117,15 +117,17 @@ show "trees" A;
 If the wind clears five thousandths of the surface every year, the flow comes to hold 11% of ferns, 18% of shrubs and 71% of trees. The slider for the beginning moves the path and leaves the arrival unchanged. Without wind only trees remain. With damage four times as frequent the three groups divide the surface into equal parts. In a mature community the species of the first years survive thanks to what damages it, as the algae of chapter 12 survived thanks to the starfish.
 
 ```calcolo titolo="An arrival that does not depend on the departure"
+Let two lava flows be observed, the first covered with ferns alone, the second with trees alone. They could not be more different. After fifty years the ferns occupy 20% of the one and 10% of the other. After a hundred years they occupy 12% and 11% of them. Whoever arrived at that time could no longer say which of the two had been a wood. Each has forgotten its own beginning, without the other having communicated anything to it.
+
 Let $F$, $B$ and $A$ be the three shares, with sum one. Since $B + A = 1 - F$, the first two equations become
 
 $$F' = d - (a + d) \, F, \qquad B' = a F - (b + d) \, B$$
 
-with $a = 0.04$ and $b = 0.02$. The equilibrium can be read directly,
+with $a = 0.04$ and $b = 0.02$. The wind adds every year the same quantity of free ground, and what is lost is proportional to what there is. Where the ferns are many more of them disappear than appear, where they are few the opposite happens. The equilibrium can be read directly,
 
 $$F^* = \frac{d}{a + d}, \qquad B^* = \frac{a \, F^*}{b + d}, \qquad A^* = 1 - F^* - B^*$$
 
-The difference between any two histories follows the same equations without the constant term, and dies away with the rates $a + d$ and $b + d$. With $d = 0.005$ the slower is $0.025$ a year, and the difference is halved every $\log 2 / 0.025 \approx 28$ years.
+Now subtract the equation of one flow from that of the other. The constant term $d$, common to both, disappears. The difference between two histories has only losses and no supply, and dies away with the rates $a + d$ and $b + d$. With $d = 0.005$ the slower is $0.025$ a year, and the difference is halved every $\log 2 / 0.025 \approx 28$ years.
 ```
 
 Anyone who saw woods with different beginnings all reach the same composition would think of a goal. Ludwig von Bertalanffy called this property *equifinality*, and in 1950 pointed to it as the trait that makes living things seem guided by a purpose. Horn’s table possesses it, and one would search the table in vain for a measure of the error, a reference value, a comparison. The regulator of chapter 1 corrects an error. A wood of this kind forgets its own beginning. The visible effect is the same, and to tell the two cases apart one must know the links.
@@ -158,11 +160,17 @@ show "new species in half a century" newcomers(N);
 Each line of the drawing is a species, and the strokes mark the years in which it is present. The curve below them rises for about thirty years and then oscillates around 22, as expected, while the lines go on lighting up and going out as if nothing had been reached. In thirty repetitions the average is 22 species, and 63% of those present at the end were absent fifty years before. On a more distant island, where arrivals are a third as frequent, there are 10 species. On a smaller one, where disappearances are twice as frequent, there are 14.
 
 ```calcolo titolo="The number and the turnover"
-On the coast there are $P$ species. Each one, if it is absent, arrives with probability $i$ a year, and if it is present disappears with probability $e$. On average the number $S$ changes every year by $i (P - S) - e S$, and stops at
+With twenty species on the island forty are missing, and every year on average 1.2 arrive and one disappears. The number increases. With thirty 0.9 arrive and 1.5 disappear, and the number decreases. Between twenty and thirty there is a value at which arrivals and disappearances are equal.
+
+On the coast let there be $P$ species. Each one, if it is absent, arrives with probability $i$ a year, and if it is present disappears with probability $e$. On average the number $S$ changes every year by $i (P - S) - e S$, and stops at
 
 $$S^* = P \, \frac{i}{i + e}$$
 
-With $P = 60$, $i = 0.03$ and $e = 0.05$ one obtains $22.5$. At equilibrium $e S^* \approx 1.1$ species disappear every year, and as many arrive. A deviation is reduced every year by the fraction $i + e$, and the return time is $1/(i + e) = 12.5$ years. The species are independent, and their number follows a binomial distribution with variance $P \, i e / (i + e)^2 \approx 14$, which corresponds to oscillations of about four species.
+With $P = 60$, $i = 0.03$ and $e = 0.05$ one obtains $22.5$. At equilibrium $e S^* \approx 1.1$ species disappear every year, and as many arrive.
+
+Now look at one of them alone, a fern or a spider. When it is on the island it stays there twenty years on average, when it is absent it spends thirty-three on average before returning. It is therefore present for three eighths of the time, and three eighths of sixty make 22.5. The fern knows no equilibrium, because it is either present or absent. The equilibrium belongs to the number, which none of the sixty species could describe.
+
+A deviation is reduced every year by the fraction $i + e$, and the return time is $1/(i + e) = 12.5$ years. The species are independent, and their number follows a binomial distribution with variance $P \, i e / (i + e)^2 \approx 14$, which corresponds to oscillations of about four species.
 ```
 
 In the lagoons of Florida there are mangrove islets small enough to be enclosed under a tent. Daniel Simberloff and Wilson counted the insects and the spiders on them, then emptied them with an insecticide and waited. After 250 days the number of species was again close to what it had been, except on the islet farthest from the coast. The species were for the most part different.
@@ -268,9 +276,11 @@ The harvest of a meadow with one, four and sixteen species. In every case each s
 ```
 
 ```calcolo titolo="The variance of a sum"
-A meadow contains $n$ species, each with the same average harvest and with deviation $\sigma$. If the years of different species are independent, the deviation of the total harvest, with respect to the average, is $\sigma / \sqrt{n}$. With four species it is halved, with sixteen it is reduced to a quarter.
+A species gives every year either 50 or 150, according to the toss of a coin. On average it gives 100, and it never gives them: every year departs from the average by a half. Beside it let a second species be sown, which follows a coin of its own. In one year out of two the coins disagree, the harvest is 200, and it coincides with the average. Neither of the two plants has become more regular, nor has any means of knowing what the other does. The regularity has appeared in the meadow.
 
-If between any two species the correlation is $\rho$ one has instead
+Let a meadow contain $n$ species, each with the same average harvest and with deviation $\sigma$. If the years of different species are independent, the deviation of the total harvest, with respect to the average, is $\sigma / \sqrt{n}$. With four species it is halved, with sixteen it is reduced to a quarter.
+
+Let the two species follow instead the same coin. Together they will give either 100 or 300, and the meadow will be as inconstant as a single species. Between these two extremes are the real cases, in which one part of the lot belongs to each and one part is common. If between any two species the correlation is $\rho$ one has
 
 $$\sigma \sqrt{\frac{1}{n} + \left(1 - \frac{1}{n}\right) \rho}$$
 
@@ -341,7 +351,11 @@ Without arrivals a fraction $1 - e$ of the species remains every year on average
 ```
 
 ```risposta
-The equilibrium is $80 \cdot 0.04 / 0.10 = 32$ species, and every year on average $0.06 \cdot 32 \approx 1.9$ of them disappear, replaced by as many. With half the arrivals the equilibrium is $80 \cdot 0.02 / 0.08 = 20$. Halving the arrivals does not halve the species, because on a less populated island the disappearances too are fewer. Without arrivals on average $32 \cdot 0.94^t$ species remain, that is 17 after ten years, and half after $\log 0.5 / \log 0.94 \approx 11$ years. The constant term has disappeared from the equation, and with it every equilibrium value different from zero.
+Every species is present for a part of the time equal to $0.04 / 0.10$, and the equilibrium is $80 \cdot 0.04 / 0.10 = 32$ species. Every year on average $0.06 \cdot 32 \approx 1.9$ of them disappear, replaced by as many.
+
+With half the arrivals the equilibrium is $80 \cdot 0.02 / 0.08 = 20$. Halving the arrivals does not halve the species, because on a less populated island the disappearances too are fewer.
+
+Without arrivals on average $32 \cdot 0.94^t$ species remain, that is 17 after ten years, and half after $\log 0.5 / \log 0.94 \approx 11$ years. No species disappears faster than before. The constant term has disappeared from the equation, and with it every equilibrium value different from zero. It was the coast that kept the island populated.
 ```
 
 ### Exercise: A meadow of sixteen species {#prato}
@@ -353,7 +367,11 @@ Use the formula of the variance of a sum, with $\rho = 0$ and then with $\rho = 
 ```
 
 ```risposta
-With independent years the deviation is $0.4 / \sqrt{16} = 0.10$, that is 10%. With the correlation it is $0.4 \sqrt{1/16 + (15/16) \cdot 0.25} \approx 0.22$. With infinite species it would not fall below $0.4 \sqrt{0.25} = 0.20$. The first species that are added reduce the variation a great deal, and beyond about fifteen the advantage is almost exhausted, because the part due to a common cause remains. A varied meadow is a good defence against an insect that attacks one species, and a modest defence against a drought.
+With independent years the deviation is $0.4 / \sqrt{16} = 0.10$, that is 10%. With the correlation it is $0.4 \sqrt{1/16 + (15/16) \cdot 0.25} \approx 0.22$. With infinite species it would not fall below $0.4 \sqrt{0.25} = 0.20$.
+
+From one species to sixteen the deviation falls from 40 to 22 hundredths, and from sixteen to infinitely many it loses two more. The first species that are added reduce the variation a great deal, and beyond about fifteen the advantage is almost exhausted, because there remains the part due to the rain, which is a single coin for all.
+
+A varied meadow is a good defence against an insect that attacks one species, and a modest defence against a drought.
 ```
 
 ### Exercise: The island consumed by the sea {#erosione}

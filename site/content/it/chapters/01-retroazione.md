@@ -62,15 +62,19 @@ Il registro segnava sedici giri, osservò Ilex, e quindici e quattro decimi sono
 Le sfere ricevono i propri ordini dall’errore. La valvola resta più aperta dell’ordinario soltanto finché le sfere restano più basse dell’ordinario, e le sfere restano più basse soltanto finché la macchina è più lenta di quanto dovrebbe; se la velocità tornasse a sedici giri risalirebbero, il vapore aggiunto verrebbe meno e la macchina rallenterebbe di nuovo. Lo scarto è ciò che tiene aperta la valvola. Un congegno di questo tipo ha bisogno di una parte dell’errore per correggere il resto.
 
 ```calcolo titolo="Il valore dello scarto residuo"
-Sia $e = 16 - v$ lo scarto, $g$ il numero di giri che si ottengono da ogni parte di vapore e $K$ la forza del regolatore. In condizioni stabili il vapore è $s = 100 + K e$, e la velocità vale
+Il vento toglie tre giri alla macchina. Ogni giro di scarto apre la valvola di 25 parti di vapore, e ogni parte di vapore vale 0,16 giri: per un giro di scarto il regolatore ne restituisce quattro. Si può cercare per tentativi il valore al quale lo scarto si arresta. Se fosse di un giro la correzione sarebbe di quattro, più di quanto il vento abbia tolto, e la macchina correrebbe oltre i sedici. Se fosse di mezzo giro la correzione sarebbe di due, e dei tre giri tolti ne mancherebbe ancora uno, il doppio di quanto si era supposto. Con 0,6 la correzione è 2,4, ne mancano 0,6, e il conto ritrova il numero dal quale era partito.
+
+Uno scarto si mantiene quando riproduce sé stesso. Per scriverlo in generale sia $e = 16 - v$ lo scarto, $g$ il numero di giri che si ottengono da ogni parte di vapore e $K$ la forza del regolatore. In condizioni stabili il vapore è $s = 100 + K e$, e la velocità vale
 
 $$v = g \, s - h$$
 
-dove $h$ sono i giri tolti dal vento. Senza vento $g \cdot 100 = 16$. Sostituendo si ottiene $16 - e = 16 + g K e - h$, e dunque
+dove $h$ sono i giri tolti dal vento. Senza vento $g \cdot 100 = 16$. Sostituendo si ottiene $16 - e = 16 + g K e - h$, cioè $e = h - g K e$, che è la frase precedente scritta con le lettere. Ne segue
 
 $$e = \frac{h}{1 + g K}$$
 
-Con $g = 0{,}16$, $K = 25$ e $h = 3$ il denominatore è 5, e lo scarto vale 0,6 giri. Il prodotto $g K$ si chiama guadagno dell’anello. Misura quanta correzione ritorna, dopo un giro completo, per ogni giro di scarto. Lo scarto si annullerebbe soltanto con un guadagno infinito.
+Con $g = 0{,}16$, $K = 25$ e $h = 3$ il denominatore è 5, e lo scarto vale 0,6 giri. Il prodotto $g K$ si chiama guadagno dell’anello, e sono i quattro giri restituiti per ogni giro di scarto.
+
+La formula non si annulla per alcun guadagno finito, e la ragione si vede con un ultimo tentativo. Uno scarto nullo lascerebbe la valvola dov’era, la correzione sarebbe nulla, e i tre giri tolti dal vento mancherebbero tutti.
 ```
 
 ```figura nome=scarto
@@ -97,15 +101,19 @@ La curva scende rapidamente all’inizio e poi quasi si adagia. Passando da 25 a
 Maxwell separò i due casi con due parole. Chiamò *moderators* i dispositivi come quello di Watt, che riducono uno scarto, e riservò *governors* a quelli che lo annullano qualunque sia il carico, entro i limiti della macchina. Secondo questa distinzione il più celebre dei regolatori non è un regolatore.
 
 ```avanzato titolo="Sensibilità e guadagno"
-Il guadagno riduce anche l’effetto di ciò che non si conosce della macchina. Si supponga che $g$ non sia noto con esattezza e che la velocità, in assenza di vento, sia
+La caldaia si è sporcata, e ogni parte di vapore rende un decimo di meno: 0,144 giri in luogo di 0,16. Senza regolatore la macchina perde un decimo della velocità e scende a 14,4 giri. Con una forza di 25 ne perde soltanto 0,35, e gira a 15,65. Nessuno ha informato le sfere che la caldaia era sporca. Esse hanno veduto la velocità diminuire, e hanno fatto ciò che avrebbero fatto con il vento.
+
+In generale si supponga che $g$ non sia noto con esattezza. In assenza di vento la velocità è
 
 $$v = \frac{g \, (100 + 16 K)}{1 + g K}$$
 
-La variazione relativa di $v$ dovuta a una variazione relativa di $g$ è
+e la sua variazione relativa, divisa per la variazione relativa di $g$, vale
 
 $$\frac{g}{v} \frac{\partial v}{\partial g} = \frac{1}{1 + g K}$$
 
-Se la caldaia perde un decimo della propria efficacia, la macchina senza regolatore perde un decimo della velocità, cioè 1,6 giri. Con $g K = 4$ ne perde circa un quinto di tanto. Lo stesso anello protegge dal vento, dal logorio e dagli errori di chi ha costruito la macchina, senza distinguerli.
+È lo stesso denominatore del calcolo precedente. Con $g K = 4$ un errore sulla caldaia si ritrova nella velocità ridotto a circa un quinto, come vi si ritrovava ridotto a un quinto il vento.
+
+La coincidenza ha una ragione. Il vento agisce sulla macchina, la sporcizia agisce su una regola che descrive la macchina, e a chi la progetta sembrano mali di natura diversa. L’anello conosce soltanto la differenza fra sedici e la velocità presente. Protegge dal vento, dal logorio e dagli errori di chi ha costruito la macchina, e non può distinguerli.
 ```
 
 ## La seconda ruota {#memoria}
@@ -119,15 +127,21 @@ In alto lo scarto, in basso la posizione della seconda ruota. La ruota si ferma 
 ```
 
 ```calcolo titolo="L’annullamento dello scarto"
+Si supponga che la macchina, con la seconda ruota inserita, si sia stabilizzata a 15,9 giri. Manca un decimo di giro. Con una rapidità di 5 la ruota avanza ogni minuto di mezza parte di vapore, che vale 0,08 giri. Dopo un minuto il vapore non è più quello di prima, e la macchina non era stabile come si era supposto. Lo stesso accade a 15,99 giri, con passi più piccoli, e a 16,01, con la ruota che gira nell’altro verso. Una sola velocità supera l’esame.
+
 Sia $w$ il vapore aggiunto dalla seconda ruota, e sia $q$ la sua rapidità. L’equazione della ruota è
 
 $$w' = q \, (16 - v)$$
 
-Se il sistema raggiunge uno stato nel quale nulla cambia più, allora $w' = 0$, e di conseguenza $v = 16$. Nel ragionamento non compaiono il vento, la forza del regolatore, la potenza della caldaia. Lo scarto si annulla qualunque sia il loro valore, purché lo stato stabile esista. La posizione finale della ruota si ricava dalla prima equazione, $16 = 0{,}16 \, (100 + w) - h$, e vale
+Se il sistema raggiunge uno stato nel quale nulla cambia più, allora $w' = 0$, e di conseguenza $v = 16$. Nel ragionamento non compaiono il vento, la forza del regolatore, la potenza della caldaia. Lo scarto si annulla qualunque sia il loro valore.
+
+Il ragionamento dice dove la macchina si ferma, se si ferma. Che si fermi è un’altra questione, e il paragrafo seguente mostrerà una ruota troppo rapida, che non lascia stabilizzare nulla.
+
+La posizione finale della ruota si ricava dalla prima equazione, $16 = 0{,}16 \, (100 + w) - h$, e vale
 
 $$w = \frac{h}{0{,}16}$$
 
-Con $h = 3$ sono 18,75 parti di vapore. La ruota contiene ormai una misura del vento, che nessuno le ha comunicato.
+Con $h = 3$ sono 18,75 parti di vapore. Chi entrasse nella sala a vento costante e leggesse la ruota potrebbe moltiplicare quel numero per 0,16 e ritrovare i tre giri. La ruota contiene ormai una misura del vento, che nessuno le ha comunicato.
 ```
 
 La dimostrazione contiene una riserva essenziale. Stabilisce dove la macchina si fermerà, se si ferma, e tace sulla possibilità che non si fermi mai. Un regolatore di questo tipo, per gli orologi e i telescopi, era stato descritto da William Siemens nel 1866, e altri ne esistevano nei laboratori; funzionavano bene in alcune condizioni, e in altre cominciavano a oscillare. Il problema di Maxwell nasceva da lì.
@@ -180,7 +194,9 @@ Con una rapidità di 5 la macchina ritorna a sedici giri in poco più di mezz’
 Senza la forza della prima ruota il limite diventa molto più basso: la seconda da sola tollera una rapidità di 4,4 appena. Le due hanno compiti diversi. La seconda annulla lo scarto e tende a far oscillare la macchina, la prima lascia sussistere uno scarto e smorza le oscillazioni.
 
 ```calcolo titolo="Il limite della rapidità"
-Si scrivano gli scostamenti dai valori finali come multipli di $e^{\lambda t}$. Le tre equazioni danno
+Un segno che si dimezza ogni dieci minuti, dopo dieci minuti è metà di sé stesso, dopo venti un quarto. Possiede una qualità che semplifica ogni conto: la rapidità con cui cambia è proporzionale al valore che ha in quel momento. Lo stesso vale per un segno che si raddoppia, e con i numeri complessi per uno che oscilla. Tutti si scrivono $e^{\lambda t}$, e calcolarne la variazione equivale a moltiplicarli per $\lambda$.
+
+Si scrivano in questa forma gli scostamenti dai valori finali. Il ritardo di cinque minuti della macchina diventa il fattore $5\lambda + 1$, quello di due minuti della valvola il fattore $2\lambda + 1$, e la seconda ruota, che accumula, il fattore $\lambda$. Le tre equazioni si riducono a una:
 
 $$(5 \lambda + 1)(2 \lambda + 1) \, \lambda + 0{,}16 K \lambda + 0{,}16 \, q = 0$$
 
@@ -188,19 +204,21 @@ cioè
 
 $$10 \lambda^3 + 7 \lambda^2 + (1 + 0{,}16 K) \, \lambda + 0{,}16 \, q = 0$$
 
-Uno scostamento si spegne se tutte le soluzioni hanno parte reale negativa. Per un’equazione di terzo grado $a \lambda^3 + b \lambda^2 + c \lambda + d = 0$ con coefficienti positivi la condizione è $b c > a d$. Si ottiene
+Uno scostamento si spegne se tutte le soluzioni hanno parte reale negativa. Per accertarlo non occorre risolvere l’equazione. Se $a \lambda^3 + b \lambda^2 + c \lambda + d = 0$ ha coefficienti positivi la condizione è $b c > a d$, e qui diventa
 
 $$7 \, (1 + 0{,}16 K) > 1{,}6 \, q$$
 
-Con $K = 25$ il limite è $q = 35 / 1{,}6 \approx 21{,}9$, con $K = 0$ è $7 / 1{,}6 \approx 4{,}4$.
+Con $K = 25$ il primo membro è 35. Per le tre rapidità provate nel banco, 5, 15 e 25, il secondo vale 8, 24 e 40. La prima macchina è lontana dal limite e ritorna subito, la seconda gli è più vicina e oscilla a lungo, la terza lo ha oltrepassato. Il limite si trova a $q = 35 / 1{,}6 \approx 21{,}9$. Con $K = 0$ il primo membro si riduce a 7, e il limite a $7 / 1{,}6 \approx 4{,}4$.
 ```
 
 ```avanzato titolo="Derivazione della condizione"
-Al confine fra le oscillazioni che si spengono e quelle che crescono una coppia di soluzioni è immaginaria, $\lambda = \pm i \omega$. Sostituendo nell’equazione $a \lambda^3 + b \lambda^2 + c \lambda + d = 0$ e separando la parte reale da quella immaginaria si trova
+Fra le oscillazioni che si spengono e quelle che crescono ve n’è una che si ripete sempre uguale. Basta cercare questa. Un’oscillazione che si ripete corrisponde a una soluzione immaginaria, $\lambda = \pm i \omega$, e sostituendola nell’equazione $a \lambda^3 + b \lambda^2 + c \lambda + d = 0$ si ottengono due condizioni, una per la parte reale e una per quella immaginaria:
 
 $$-b \, \omega^2 + d = 0, \qquad -a \, \omega^3 + c \, \omega = 0$$
 
-Dalla seconda $\omega^2 = c / a$, e la prima diventa $b c = a d$. Per $d$ piccolo le soluzioni hanno parte reale negativa, e il segno può cambiare soltanto passando per il confine. La regione stabile è quindi $b c > a d$. Il periodo delle oscillazioni al confine è $2 \pi / \omega$, che con $K = 25$ vale circa nove minuti.
+Dalla seconda $\omega^2 = c / a$, e la prima diventa $b c = a d$. È il confine. Il periodo dell’oscillazione che vi si trova è $2 \pi / \omega$: con $K = 25$ si ha $\omega^2 = 5/10$, e un periodo di circa nove minuti.
+
+Resta da sapere quale delle due parti del confine sia quella stabile, e a questo scopo è sufficiente esaminarne un punto. Se $d$ è zero l’equazione si divide in due, $\lambda = 0$ e $a \lambda^2 + b \lambda + c = 0$. Le soluzioni della seconda hanno somma $-b/a$ e prodotto $c/a$, e con coefficienti positivi la loro parte reale è negativa. Appena $d$ aumenta, la soluzione che era zero diventa circa $-d/c$, negativa anch’essa. Per $d$ piccolo tutto si spegne. Aumentando $d$ con continuità una parte reale può cambiare segno soltanto passando per lo zero, cioè per il confine, e la regione stabile è $b c > a d$.
 
 Maxwell ottenne la condizione per il terzo grado e dichiarò di non averla trovata per i gradi superiori. Edward Routh, che era stato suo compagno di studi, la trovò per qualunque grado e ne fece una dissertazione premiata a Cambridge nel 1877. Adolf Hurwitz la riscoprì nel 1895 per un ingegnere che si occupava di turbine.
 ```
@@ -323,11 +341,15 @@ show "livello di equilibrio" q ^ (1 / n);
 Con un varco largo e piano un fiume raddoppiato alza il livello del 59%, e se il varco si allarga verso l’alto lo alza del 32%. Un fiume dieci volte più ricco porta il lago a 4,6 volte il livello ordinario nel primo caso, e a 2,5 nel secondo. Il lago possiede la prima ruota. La seconda gli manca, e lo scarto rimane.
 
 ```calcolo titolo="La resistenza di un lago"
+Di quanto debba arricchirsi il fiume perché il livello salga di un decimo dipende dal varco. Se l’uscita è proporzionale al livello basta un decimo. Se è proporzionale al suo quadrato occorre il 21%, perché $1{,}1^2 = 1{,}21$. Se è proporzionale al cubo occorre il 33%. Con un varco più ripido lo stesso effetto sul lago richiede una stagione molto più piovosa.
+
 Siano $h$ il livello e $Q$ l’acqua che entra, in rapporto ai valori ordinari. L’acqua esce come $h^n$, e l’equilibrio si trova in $h^* = Q^{1/n}$. Una piccola variazione del fiume si ritrova nel livello divisa per $n$,
 
 $$\frac{\delta h}{h} = \frac{1}{n} \, \frac{\delta Q}{Q}$$
 
-L’esponente ha il posto della forza $K$ nella prima ruota. Quanto più ripida è la risposta dell’uscita, tanto meno il livello si muove.
+Nella macchina di Alnus i giri tolti dal vento si ritrovavano nella velocità divisi per $1 + gK$. L’esponente ha il posto della forza $K$: quanto più ripida è la risposta dell’uscita, tanto meno il livello si muove. Il vento corrisponde alla pioggia, la valvola al varco, lo scarto residuo al livello che resta un poco più alto.
+
+La corrispondenza cessa per le variazioni grandi. Un fiume raddoppiato, con $n = 1{,}5$, alzerebbe il livello del 67% secondo la formula e lo alza in realtà del 59%. L’uscita diventa più ripida via via che l’acqua sale, e il lago resiste meglio alle piene che alle piogge ordinarie.
 ```
 
 Un’isola può fare lo stesso con i propri abitanti. Negli anni Sessanta Robert MacArthur ed Edward Wilson videro nel numero delle sue specie il livello di un lago, nel quale le specie nuove entrano dal mare e dal quale escono quelle che scompaiono. Il capitolo 13 ne seguirà le conseguenze.
@@ -385,7 +407,11 @@ Senza regolatore lo scarto è di sei giri. Occorre $6 / (1 + G) \leq 1/2$.
 ```
 
 ```risposta
-Si ha $1 + G \geq 12$, e il guadagno deve essere almeno 11. Con $G = 22$ lo scarto è $6 / 23 \approx 0{,}26$ giri, e la macchina gira a circa 29,74. Un laminatoio che toglie dodici giri raddoppia lo scarto. Con $G = 11$ esso sale a un giro, il doppio di quanto si era ammesso, perché un regolatore di questo tipo riduce ogni disturbo nella stessa proporzione e ne lascia passare di più quando è maggiore.
+Il laminatoio toglie sei giri, e ne può mancare soltanto mezzo. Gli altri cinque e mezzo devono essere restituiti dal regolatore, il quale dispone di mezzo giro di scarto per farlo. Ne restituisce undici volte tanto: il guadagno deve essere almeno 11. La formula dice lo stesso, poiché $6 / (1 + G) \leq 1/2$ richiede $1 + G \geq 12$.
+
+Con $G = 22$ lo scarto è $6 / 23 \approx 0{,}26$ giri, e la macchina gira a circa 29,74. Il guadagno è raddoppiato e lo scarto si è quasi dimezzato. Quasi, perché al denominatore è aumentato $G$ e non è aumentata l’unità che gli sta accanto.
+
+Un laminatoio che toglie dodici giri raddoppia lo scarto. Con $G = 11$ esso sale a un giro, il doppio di quanto si era ammesso. Un regolatore di questo tipo riduce ogni disturbo nella stessa proporzione, e ne lascia passare di più quando è maggiore. Chi lo sceglie deve conoscere il disturbo più grande che la macchina incontrerà.
 ```
 
 ### Esercizio: Una macchina più pesante {#macchina_pesante}
@@ -401,7 +427,11 @@ La condizione diventa $(T + \tau)(1 + g K) > T \tau \, g \, q$.
 ```
 
 ```risposta
-Con $T = 8$, $\tau = 4$ e $g K = 4$ si ha $12 \cdot 5 > 6{,}4 \, q$, e quindi $q < 9{,}4$ circa. Con $\tau = 2$ la condizione è $10 \cdot 5 > 3{,}2 \, q$, e il limite sale a 15,6. Raddoppiando la forza della prima ruota, con $\tau = 4$, si ha $12 \cdot 9 > 6{,}4 \, q$, e il limite è 16,9. La seconda modifica consente una rapidità un poco maggiore. Ridurre il ritardo della valvola rende inoltre più brevi le oscillazioni, e conviene quando entrambe sono possibili.
+Con $T = 8$, $\tau = 4$ e $g K = 4$ si ha $12 \cdot 5 > 6{,}4 \, q$, e quindi $q < 9{,}4$ circa.
+
+La valvola più pronta cambia i due membri insieme. Con $\tau = 2$ quello di destra si dimezza, da $6{,}4 \, q$ a $3{,}2 \, q$, e la somma dei ritardi a sinistra scende da 12 a 10. La condizione è $10 \cdot 5 > 3{,}2 \, q$, e il limite sale a 15,6. La prima ruota di forza doppia agisce soltanto a sinistra, dove il fattore 5 diventa 9. Si ha $12 \cdot 9 > 6{,}4 \, q$, e il limite è 16,9.
+
+La seconda modifica consente una rapidità un poco maggiore. Il confronto misura però soltanto il limite, e una macchina si giudica anche per il modo in cui vi si avvicina. Ridurre il ritardo della valvola rende più brevi le oscillazioni, e conviene quando entrambe le modifiche sono possibili.
 ```
 
 ### Esercizio: Una ruota staccata {#ruota_staccata}

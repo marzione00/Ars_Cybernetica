@@ -44,13 +44,15 @@ show "livello di equilibrio" 0.19 * a * T;
 Si chiama tempo di permanenza il rapporto fra la quantità contenuta in una riserva e quella che vi passa in un anno. Nell’aria si trovano circa $3{,}7 \cdot 10^{19}$ moli di ossigeno, e ogni anno la respirazione e le altre ossidazioni ne consumano $8{,}4 \cdot 10^{15}$. Il quoziente è di 4.400 anni. Per una storia di miliardi di anni è un attimo. L’ossigeno che respiriamo è stato rinnovato innumerevoli volte, e la sua quantità è il risultato di un pareggio, che in linea di principio avrebbe potuto rompersi.
 
 ```calcolo titolo="La durata di una riserva"
+Una cisterna riceve ogni giorno cento secchi d’acqua, e ogni giorno perde un decimo di quelli che contiene. Quando ne contiene cinquecento ne perde cinquanta, e il livello sale. Quando ne contiene millecinquecento ne perde centocinquanta, e il livello scende. Si ferma a mille, dove entrate e perdite sono uguali. Il livello è immobile, e ciascun secchio vi rimane in media dieci giorni. Chi guardasse soltanto il livello crederebbe l’acqua sempre la stessa.
+
 Sia $M$ la quantità contenuta in una riserva, $F$ quella che entra in un anno e $k$ la frazione che esce. Si ha
 
 $$M' = F - kM$$
 
-e l’equilibrio si trova in $M^* = F/k$. Il tempo di permanenza è $\tau = M^*/F = 1/k$. Dopo che l’entrata è cessata la quantità diminuisce come $e^{-t/\tau}$, e si dimezza in un tempo $\tau \ln 2$. Per il metano $\tau = 10$ anni e il dimezzamento ne richiede 6,9.
+e l’equilibrio si trova in $M^* = F/k$. Il tempo di permanenza è $\tau = M^*/F = 1/k$. Dopo che l’entrata è cessata la quantità diminuisce come $e^{-t/\tau}$, e si dimezza in un tempo $\tau \ln 2$. Il metano è la cisterna dell’esempio con gli anni al posto dei giorni: $\tau = 10$ anni, e il dimezzamento ne richiede 6,9.
 
-L’ossigeno richiede una cautela. Il suo principale consumo è la respirazione, che si arresterebbe insieme alla fotosintesi, poiché chi respira consuma ciò che le piante hanno prodotto. Su un pianeta spento il residuo verrebbe eliminato dalle rocce e dai gas dei vulcani, che sono molto più lenti, e l’ossigeno impiegherebbe alcuni milioni di anni a scomparire.
+L’ossigeno richiede una cautela. Nella cisterna l’acqua esce anche quando non ne entra più. Il principale consumo dell’ossigeno è invece la respirazione, che si arresterebbe insieme alla fotosintesi, poiché chi respira consuma ciò che le piante hanno prodotto. Chiudere l’entrata significherebbe chiudere quasi del tutto anche l’uscita. Su un pianeta spento il residuo verrebbe eliminato dalle rocce e dai gas dei vulcani, che sono molto più lenti, e l’ossigeno impiegherebbe alcuni milioni di anni a scomparire.
 ```
 
 Per insegnare a riconoscere uno stato improbabile Lovelock si serviva di una spiaggia. Chi la trova liscia non ne impara nulla. Chi la trova increspata sa che il vento e l’acqua sono al lavoro. Chi vi trova un castello sa che è passato qualcuno, anche se non lo vede.
@@ -196,13 +198,17 @@ Pianeti ricominciati cento volte. Nei tre casi la quota complessiva di storie ri
 ```
 
 ```avanzato titolo="Dal ripetersi del successo alla qualità del meccanismo"
-Ogni pianeta $i$ ha una propria probabilità $p_i$ di rimanere abitabile, determinata dalle retroazioni che gli sono toccate. La quota di storie riuscite è la media $\bar{p}$ di queste probabilità. Un pianeta viene incontrato fra i riusciti con frequenza proporzionale a $p_i$, e la quota di chi riesce di nuovo è perciò
+Si seguano duecento pianeti, e ne riescano quattordici, il 7%. Il risultato si può ottenere in molti modi. I duecento possono essere tutti uguali, ciascuno con probabilità 0,07. Oppure quattordici hanno un meccanismo infallibile, e gli altri nessuno. Oppure trentacinque hanno una probabilità di 0,4 e gli altri nulla, e in media ne riescono ancora quattordici. Chi vede soltanto i quattordici non può distinguere i tre casi.
+
+Si ricominci la storia dei soli riusciti. Nel primo caso riesce di nuovo il 7%, nel secondo la totalità, nel terzo il 40%. La ripetizione separa ciò che il primo esito aveva confuso.
+
+In generale ogni pianeta $i$ ha una propria probabilità $p_i$ di rimanere abitabile, determinata dalle retroazioni che gli sono toccate. La quota di storie riuscite è la media $\bar{p}$ di queste probabilità. Un pianeta viene incontrato fra i riusciti con frequenza proporzionale a $p_i$, e la quota di chi riesce di nuovo è perciò
 
 $$\frac{\sum p_i^2}{\sum p_i} = \bar{p} + \frac{\sigma^2}{\bar{p}}$$
 
-dove $\sigma^2$ è la varianza delle $p_i$. Se tutte le probabilità sono uguali la varianza è nulla, e si ritrova $\bar{p}$. Se ogni $p_i$ vale zero oppure uno si ha $\sigma^2 = \bar{p} (1 - \bar{p})$, e il rapporto è uno. Con $\bar{p} = 0{,}07$ e un ripetersi del 40% si ricava $\sigma^2 = 0{,}023$, cioè un terzo circa del valore massimo $0{,}065$.
+dove $\sigma^2$ è la varianza delle $p_i$. Il secondo termine misura quanto i pianeti differiscano fra loro. Se tutte le probabilità sono uguali la varianza è nulla, e si ritrova $\bar{p}$. Se ogni $p_i$ vale zero oppure uno si ha $\sigma^2 = \bar{p} (1 - \bar{p})$, e il rapporto è uno. Con $\bar{p} = 0{,}07$ e un ripetersi del 40% si ricava $\sigma^2 = 0{,}023$, cioè un terzo circa del valore massimo $0{,}065$.
 
-Per la Terra $\bar{p}$ e $\sigma^2$ sono ignoti. Un solo pianeta, incontrato perché è riuscito, consente di dire che la sua $p$ non è nulla.
+Per la Terra $\bar{p}$ e $\sigma^2$ sono ignoti, e la sua storia non si può ricominciare. Un solo pianeta, incontrato perché è riuscito, consente di dire che la sua $p$ non è nulla.
 ```
 
 Quasi nove pianeti su cento riuscivano almeno una volta, e uno soltanto, fra centomila, riusciva tutte e cento le volte. Tyrrell ne concluse che la lunga abitabilità della Terra fu probabilmente un esito che avrebbe potuto essere diverso. Il modello non è una descrizione della Terra, le cui retroazioni non sono state estratte a sorte e si possono studiare una per una. Il capitolo 16 lo farà. La sua utilità è di avere sostituito una scelta fra due parole, fortuna e meccanismo, con una misura che ammette valori intermedi.
@@ -235,13 +241,15 @@ Un pianeta che cambia assetto. La durata di ciascuno è estratta a sorte fra uno
 Nel 2018 Tim Lenton e cinque colleghi hanno chiamato selezione sequenziale un processo di questo tipo. Quando l’attività degli organismi rende instabile l’ambiente segue uno sconvolgimento, molte specie si estinguono e ne comincia un assetto diverso. Quando lo rende stabile l’assetto dura. Un osservatore che giunga a caso troverà quasi certamente un assetto durevole.
 
 ```calcolo titolo="L’attesa di un osservatore casuale"
-La durata $L$ di un assetto sia estratta in modo che ogni potenza di dieci fra 1 e 1.000 sia ugualmente probabile. La durata mediana è allora la radice di 1.000, circa 32.
+Due assetti si susseguono. Il primo dura un anno, il secondo cento. In un registro ne occupano uno ciascuno, e chi sfogliasse il registro direbbe che metà degli assetti è breve. Chi invece arrivasse sul pianeta in un giorno qualunque troverebbe il secondo cento volte su centouno. Entrambi hanno contato correttamente, l’uno gli assetti e l’altro i giorni.
 
-Un istante preso a caso cade in un assetto con probabilità proporzionale alla sua durata. La probabilità che l’assetto incontrato duri meno di $x$ è
+Si supponga ora che la durata $L$ di un assetto sia estratta in modo che ogni potenza di dieci fra 1 e 1.000 sia ugualmente probabile. La durata mediana è allora la radice di 1.000, circa 32. Un istante preso a caso cade in un assetto con probabilità proporzionale alla sua durata. La probabilità che l’assetto incontrato duri meno di $x$ è
 
 $$\frac{x - 1}{1000 - 1}$$
 
 e la mediana diventa 500. Chi osserva incontra assetti che durano tipicamente sedici volte più di quello tipico. Nessuno di essi è stato migliorato. È cambiato il modo in cui vengono contati.
+
+Quando si conclude che un assetto sia buono perché è durato occorre dunque domandarsi prima in quale dei due modi lo si sia incontrato. Quello in cui viviamo lo abbiamo incontrato nel secondo.
 ```
 
 Il lettore riconoscerà l’omeostato. Il capitolo 2 aveva elencato ciò che occorre a una ricerca per tentativi: un limite, qualcosa che scatti quando viene superato, una sorgente di alternative e la possibilità di fallire più volte. Sulla Terra le alternative sono fornite dall’evoluzione, che non cessa di introdurre organismi con effetti nuovi. Lo scatto è l’estinzione di una parte di essi. L’ultimo requisito è il più delicato. Un fallimento deve essere abbastanza grave da cambiare l’assetto, e non tanto da spegnere ogni forma di vita. Le glaciazioni estreme sembrano avere avuto questa misura, e nulla garantiva che l’avessero.
@@ -293,7 +301,11 @@ Se la probabilità di fallire in un’occasione è $q$ si deve avere $(1 - q)^{1
 ```
 
 ```risposta
-Per cento milioni di anni si ottiene $0{,}99^{62{,}5} \approx 0{,}53$. Per tre miliardi $0{,}99^{1875} \approx 6{,}5 \cdot 10^{-9}$, cioè meno di uno su cento milioni. Perché la probabilità sia un mezzo occorre $q = 1 - 2^{-1/1875} \approx 3{,}7 \cdot 10^{-4}$, circa quattro fallimenti ogni diecimila occasioni. Un termostato che a chi lo osservasse per cento milioni di anni apparirebbe ottimo sarebbe del tutto insufficiente per l’intera storia della vita. Il calcolo suppone che le occasioni siano indipendenti e tutte uguali, e che un fallimento sia irreparabile.
+In cento milioni di anni le occasioni sono 62,5, e la probabilità di superarle tutte è $0{,}99^{62{,}5} \approx 0{,}53$. Tre miliardi di anni sono trenta periodi di quella lunghezza, e occorre superare ciascuno di essi: la probabilità è $0{,}99^{1875} \approx 6{,}5 \cdot 10^{-9}$, cioè meno di uno su cento milioni.
+
+Perché la probabilità sia un mezzo occorre $q = 1 - 2^{-1/1875} \approx 3{,}7 \cdot 10^{-4}$, circa quattro fallimenti ogni diecimila occasioni. Un termostato che a chi lo osservasse per cento milioni di anni apparirebbe ottimo sarebbe del tutto insufficiente per l’intera storia della vita. La qualità di un meccanismo si può giudicare soltanto insieme alla durata per la quale deve funzionare.
+
+Il calcolo suppone che le occasioni siano indipendenti e tutte uguali, e che un fallimento sia irreparabile.
 ```
 
 ### Esercizio: Quattro affermazioni {#quattro_affermazioni}
@@ -309,7 +321,13 @@ Una frase che contiene uno scopo richiede una prova sullo scopo, diversa da quel
 ```
 
 ```risposta
-La prima è influente. La smentirebbe una misura del vapore emesso dagli alberi che risultasse trascurabile rispetto a quello proveniente dal mare. La seconda è omeostatica, poiché descrive un anello che si oppone alla variazione. La smentirebbe un periodo caldo nel quale la rimozione fosse diminuita. La terza è teleologica. L’emissione e le nubi si possono misurare, e proverebbero soltanto l’effetto. Per lo scopo si dovrebbe mostrare che la sostanza è stata selezionata per quell’effetto, e che il vantaggio torna a chi la produce più che ai vicini che non la producono. La quarta è ottimizzante, e la smentirebbe un’epoca più calda o più fredda nella quale la vita fosse stata più abbondante e più varia.
+La prima è influente. Parla di un effetto, e di nient’altro. La smentirebbe una misura del vapore emesso dagli alberi che risultasse trascurabile rispetto a quello proveniente dal mare.
+
+La seconda è omeostatica, poiché all’effetto aggiunge un ritorno: descrive un anello che si oppone alla variazione. La smentirebbe un periodo caldo nel quale la rimozione fosse diminuita.
+
+La terza è teleologica, per la presenza delle parole «allo scopo di». L’emissione e le nubi si possono misurare, e proverebbero soltanto l’effetto. Per lo scopo si dovrebbe mostrare che la sostanza è stata selezionata per quell’effetto, e che il vantaggio torna a chi la produce più che ai vicini che non la producono.
+
+La quarta è ottimizzante, perché confronta ciò che accade con tutto ciò che potrebbe accadere. La smentirebbe un’epoca più calda o più fredda nella quale la vita fosse stata più abbondante e più varia. È la frase che afferma di più, e quella alla quale basterebbe il minor numero di osservazioni contrarie.
 ```
 
 ### Esercizio: Affidarsi alla sorte {#alla_sorte}

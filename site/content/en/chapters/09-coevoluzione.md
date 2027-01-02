@@ -47,13 +47,15 @@ The versions of the card of the third greenhouse. The positions from the fifth t
 The possible versions are four. The result seems incompatible with the ten free positions, which allow 1,024 different writings. What limits it is a single window of eight positions, the one that goes from the fifth to the twelfth: six of its positions are obligatory, and the two that remain admit four combinations. At the fifth version one of them is repeated, and the corresponding memory recognises the card. One also understands why two holes had been enough the first time. One preceded the harmful part and one followed it, and every window of eight positions contained at least one of them.
 
 ```calcolo titolo="The number of versions"
-Let $\ell$ be the number of positions, $r$ the threshold of recognition and $f_i$ the number of positions that can be changed in the window of $r$ positions that begins at the $i$-th. Two versions fail to recognise each other only if they differ in every window. In the window $i$ one can write $2^{f_i}$ different combinations, and each can be used once. The number $V$ of versions therefore satisfies
+Begin with cards of four positions, and with a memory for which two equal positions in a row are enough. The first two positions can be written in four ways. Whoever wrote a fifth version would have to repeat one of them, and the memory formed on that version would recognise it. Four is therefore the greatest number. That it can be reached is proved by writing them: 0000, 0101, 1010, 1111. Any two of them are different in every pair of positions in a row.
+
+For a longer card let $\ell$ be the number of positions, $r$ the threshold of recognition and $f_i$ the number of positions that can be changed in the window of $r$ positions that begins at the $i$-th. Two versions fail to recognise each other only if they differ in every window. In the window $i$ one can write $2^{f_i}$ different combinations, and each can be used once. The number $V$ of versions is limited by the poorest window,
 
 $$V \leq 2^{f}, \qquad f = \min_i f_i$$
 
-When every position is free one has $f = r$, and the limit is reached. It is enough to write the card by repeating a group $w$ of $r$ positions. Every window then contains the positions of $w$, rotated, and two different groups give different windows everywhere. The versions are $2^r$, that is 256 with $r = 8$.
+When every position is free one has $f = r$, and the limit is reached by the device of the four initial cards. It is enough to repeat a group $w$ of $r$ positions from one end to the other. Every window then contains the positions of $w$, rotated, and two different groups give different windows everywhere. The versions are $2^r$, that is 256 with $r = 8$.
 
-For the card of the third greenhouse the windows that begin at the positions 3, 4 and 5 contain the whole of the harmful part. One has $f = 8 - 6 = 2$, and $V \leq 4$.
+For the card of the third greenhouse the windows that begin at the positions 3, 4 and 5 contain the whole of the harmful part. One has $f = 8 - 6 = 2$, and $V \leq 4$. The harm that the card produces is also what prevents it from hiding.
 ```
 
 ```figura nome=finestre
@@ -78,11 +80,13 @@ show "possible versions" size(V);
 If the threshold is lowered to six the card has a single version, since a window can contain the harmful part and nothing else. At ten the versions become sixteen. A low threshold would therefore seem preferable, and chapter 5 has already shown its price: with six positions in a row every memory would also recognise one card of the island in eleven, and the false alarms would be continual.
 
 ```avanzato titolo="The accessibility of the versions"
-Suppose that every position is free and that $v < 2^r$ versions have already been written, chosen in any way provided that none recognises another. There is always a further one. Associate a node with every combination of $r - 1$ positions, and with every combination of $r$ an arc that leads from the node formed by the first $r - 1$ to the one formed by the last. In a card the successive windows form a path of $\ell - r + 1$ arcs, one for each window.
+An archipelago is served by one-way ferries. At every island two arrive and two depart, and every ferry has a single seat a day. Some travellers have already booked, each of them one ferry a day for the whole length of the journey. If a seat remains free on the first day, another traveller can make the whole journey. At every island, in fact, whoever arrives departs again, and the seats taken on departure are as many as those taken on arrival: where an empty seat has come in, an empty seat is waiting.
 
-In the window $i$ the arcs already travelled are $v$, all different. Two arcs of the window $i$ enter every node and two arcs of the window $i + 1$ leave it, and the versions already written use as many on the way in as on the way out. If a free arc enters a node, a free arc leaves it. A free arc of the first window can therefore be extended to the last one, and the path that is obtained is a new version.
+The travellers are the versions of the card. Suppose that every position is free and that $v < 2^r$ versions have already been written, chosen in any way provided that none recognises another. Associate a node, that is an island, with every combination of $r - 1$ positions, and with every combination of $r$ an arc that leads from the node formed by the first $r - 1$ to the one formed by the last. In a card the successive windows form a path of $\ell - r + 1$ arcs, one for each window, and every window is a day of the journey.
 
-The versions are exactly $2^r$, whatever the order in which the writer chooses them. With some obligatory positions the argument fails, because a node can have two arcs on the way in and one on the way out, and a writer who chooses badly can stop before $2^f$.
+In the window $i$ the arcs already travelled are $v$, all different. Two arcs of the window $i$ enter every node and two arcs of the window $i + 1$ leave it, and the versions already written use as many on the way in as on the way out. A free arc of the first window can be extended to the last one, and the path that is obtained is a new version. The versions are exactly $2^r$, whatever the order in which the writer chooses them.
+
+With some obligatory positions a part of the ferries is suppressed. A node can have two arcs on the way in and one on the way out, the traveller can arrive at an island from which nothing departs any more, and a writer who chooses badly can stop before $2^f$.
 ```
 
 The prediction was confirmed. The card of the third greenhouse reappeared twice more on different boats, always rewritten, and each time the office took some days to discover it. After the fourth version it did not present itself again. Silene reminded Ilex that the calculation held with a reservation. The office has ten places for memory, and four versions found room there; with a card of 256 versions the first would have been forgotten before the last were used, and whoever writes could have begun again from the start.
@@ -127,29 +131,37 @@ show "cards that pass, on average" m;
 The two shares travel along a closed orbit. With the initial values one turn lasts 140 days, and the share of the cards that pass oscillates between 40% and 60%. The mean of five turns is one half. If the speed with which the islands change method is doubled the mean does not move; the same happens if that of the writer is doubled. An island that observed only its own progress would see periods of success and periods of difficulty, and might attribute the first to merit and the second to misfortune.
 
 ```calcolo titolo="The mean that does not move"
+Whoever makes a tour in the mountains and returns to the hut has climbed as much as he has descended. This is known without knowing the path, or the pace at which he walked. For the model one need only find the quantity that has the place of the height.
+
 The model is
 
 $$h' = -a \, h (1 - h)(2 p - 1), \qquad p' = b \, p (1 - p)(2 h - 1)$$
 
-From the first equation one obtains
+and from the first equation one obtains
 
 $$\frac{d}{dt} \ln \frac{h}{1 - h} = \frac{h'}{h (1 - h)} = -a \, (2 p - 1)$$
 
-After a complete turn $h$ returns to its initial value, and the integral of the left-hand side is zero. So is that of the right-hand side, and the mean of $p$ is $1/2$. For the same reason the mean of $h$ is $1/2$.
+The height is the logarithm on the left-hand side. It rises when $p$ is less than one half, falls when it is greater, and the slope is proportional to the distance of $p$ from one half. After a complete turn $h$ returns to its initial value, the ascents have made up for the descents, and the mean of $p$ is $1/2$. For the same reason the mean of $h$ is $1/2$.
 
-A card passes with probability
+There remains the quantity that interests Ilex. A card passes with probability
 
 $$q = h p + (1 - h)(1 - p) = \frac{1}{2} + \frac{(2 h - 1)(2 p - 1)}{2}$$
 
-From the second equation $2 h - 1$ is the derivative of $\frac{1}{b} \ln \frac{p}{1 - p}$. The product $(2 h - 1)(2 p - 1)$ is therefore the derivative of a function of $p$ alone, and its integral over a turn is zero. The mean of $q$ is $1/2$ whatever $a$, $b$ and the starting point may be.
+That the means of $h$ and of $p$ are one half is not enough for a conclusion about $q$, because the mean of a product is not the product of the means. A second height is needed. From the second equation $2 h - 1$ is the derivative of $\frac{1}{b} \ln \frac{p}{1 - p}$, and the product $(2 h - 1)(2 p - 1)$ is therefore the derivative of a function of $p$ alone. Its integral over a turn is zero.
+
+The mean of $q$ is $1/2$ whatever $a$, $b$ and the starting point may be. Whoever runs faster completes the turn in less time, and finds himself at the same hut.
 ```
 
 The result is stronger than the metaphor of the Queen requires. Running faster brings no mean advantage, not even to one who alone runs faster than the other. Stopping would instead be harmful. If the islands kept the left-hand method, with $h = 0.8$, all the cards would end up being written against it, and eight out of ten would pass.
 
 ```avanzato titolo="The adversaries of yesterday and of tomorrow"
-The quantity $b \ln [h (1 - h)] + a \ln [p (1 - p)]$ stays constant along every orbit, as one verifies by differentiating it. The orbits are therefore closed and their size depends on the starting point. Near the centre the period is $4 \pi / \sqrt{a b}$, that is 126 days with $a = b = 0.1$. Farther away it is longer.
+Two people go round the same circular track, and the second follows the first a quarter of a turn behind. Anyone who photographed them together would always find them apart. Anyone who set the photograph of the second beside one of the first, taken a quarter of a turn earlier, would see them at the same point. The pursuer is exactly where his adversary was yesterday.
 
-The experiment of Heverlee can be repeated on the model, by exposing the cards of one day to the offices of another. Near the centre $h$ varies as a cosine and $p$ as the corresponding sine, a quarter of a turn behind. The cards prove more effective against the offices of a quarter of a turn before, less effective against those of a quarter of a turn after, and against their contemporaries they have a mean success of $1/2$. In the pond the greatest success was observed against contemporaries. The model does not reproduce that result. If new variants appear continually the delay of the parasite becomes shorter, and when it is small in comparison with the duration of a layer of mud the maximum moves towards the present. Sylvain Gandon and others showed in 2008 how much caution the reading of experiments of this kind requires.
+In the model the first is the office and the second the writer of the cards. The quantity $b \ln [h (1 - h)] + a \ln [p (1 - p)]$ stays constant along every orbit, as one verifies by differentiating it. The orbits are therefore closed, and their size depends on the starting point. Near the centre the period is $4 \pi / \sqrt{a b}$, that is 126 days with $a = b = 0.1$. Farther away it is longer.
+
+The experiment of Heverlee can be repeated on the model, by exposing the cards of one day to the offices of another. Near the centre $h$ varies as a cosine and $p$ as the corresponding sine, a quarter of a turn behind. The cards prove more effective against the offices of a quarter of a turn before, less effective against those of a quarter of a turn after, and against their contemporaries they have a mean success of $1/2$.
+
+In the pond the greatest success was observed against contemporaries, and the model does not reproduce that result. If new variants appear continually the delay of the parasite becomes shorter, the pursuer draws nearer, and when the distance is small in comparison with the duration of a layer of mud the maximum moves towards the present. A layer of mud is a photograph with a very long exposure. Sylvain Gandon and others showed in 2008 how much caution the reading of experiments of this kind requires.
 ```
 
 ## Landscapes that move {#paesaggi}
@@ -206,11 +218,13 @@ Every change that was kept was advantageous for whoever made it. The mean fitnes
 The better a species is adapted, the more it has to lose. A contribution that depends on the trait changed by the adversary is drawn again: before, it was worth on average as much as the fitness of the species, afterwards it is worth one half on average. This is the loss due to somebody else’s change. The calculation also requires the other quantity, the gain from a change of one’s own.
 
 ```calcolo titolo="The gain and the loss"
-Let $F$ be the mean fitness of two species of the same kind that go on running, and $x = F - 1/2$. Every contribution of the first depends on $C$ of the $N$ traits of the second. When the latter changes one of them, the contributions that are drawn again are on average $N \cdot C / N = C$. Each goes down on average from $F$ to $1/2$, and the fitness, which is the mean of $N$ contributions, decreases by
+A species holds in its hand twenty-four cards, each of which bears a number between zero and one. Its fitness is the mean of the numbers. The adversary, by changing a trait of its own, replaces twenty of them with others taken from the pack. The species, when its turn comes, draws three of them again, and keeps the new ones only if their sum is greater. If the hand is worth 0.60 on average the replacement of the twenty brings it back towards 0.50, and takes away 0.083. Its own change adds 0.024 on average, and the hand grows worse. If it is worth 0.51 the loss is 0.008, and the hand improves. Between the two values there is one at which what is gained equals what is lost.
+
+With letters let $F$ be the mean fitness of two species of the same kind that go on running, and $x = F - 1/2$. Every contribution of the first depends on $C$ of the $N$ traits of the second. When the latter changes one of them, the contributions that are drawn again are on average $N \cdot C / N = C$. Each goes down on average from $F$ to $1/2$, and the fitness decreases by
 
 $$\frac{C}{N} \, x$$
 
-A change of one’s own draws again $n = K + 1$ contributions, that of the trait changed and those of the traits that depend on it. A number drawn between zero and one has variance $1/12$, and the difference between the new sum and the old one has variance $n / 6$. If $x$ is small its mean is about zero. The change is kept when the difference is positive, and the mean of the positive values alone of a normal variable with standard deviation $\sigma$ is $\sigma \sqrt{2 / \pi}$. The gain is therefore
+A change of one’s own draws again $n = K + 1$ contributions, that of the trait changed and those of the traits that depend on it. A number drawn between zero and one has variance $1/12$, and the difference between the new sum and the old one has variance $n / 6$. If $x$ is small its mean is about zero. Only the positive differences are kept, and the mean of the positive values of a normal variable with standard deviation $\sigma$ is $\sigma \sqrt{2 / \pi}$. The gain is
 
 $$\frac{1}{N} \sqrt{\frac{2}{\pi}} \sqrt{\frac{K + 1}{6}} \approx \frac{0.33 \, \sqrt{K + 1}}{N}$$
 
@@ -218,7 +232,7 @@ The two species are alike, and to every change of the one there corresponds on a
 
 $$F \approx \frac{1}{2} + \frac{0.33 \, \sqrt{K + 1}}{C}$$
 
-With $K = 2$ and $C = 20$ one obtains 0.528, and the simulation gives 0.522. With $K = 8$ and $C = 20$ the values are 0.549 and 0.539.
+The number of the cards has disappeared, because it divides both. With $K = 2$ and $C = 20$ one obtains 0.528, and the simulation gives 0.522. With $K = 8$ and $C = 20$ the values are 0.549 and 0.539.
 ```
 
 The number of traits has disappeared from the result. The fitness that two adversaries succeed in maintaining depends on how much each weighs on the other and, more weakly, on how closely its own parts are linked. The approximate formula exaggerates a little, because it neglects the fact that a species that already stands high finds an improvement less easily. When this is taken into account one obtains the curves of the figure.
@@ -228,15 +242,21 @@ The mean fitness of two species that go on running. The lines come from the calc
 ```
 
 ```avanzato titolo="The correction, and more than two species"
+Whoever holds a mediocre hand and draws a part of it again has one chance in two of improving it. Whoever holds a good one improves it more rarely. With eleven cards to be replaced, whose mean value is 0.62, the new sum exceeds the old one once in six times. The preceding calculation attributed the same luck to both, and for this reason it exaggerated.
+
 The difference between the new sum and the old one has mean $-n x$, because the old contributions were worth $1/2 + x$ on average. Setting $\sigma = \sqrt{n / 6}$ and $\alpha = n x / \sigma = x \sqrt{6 n}$, the mean of the positive values of a normal variable with mean $-n x$ and standard deviation $\sigma$ is
 
 $$g(x) = \sigma \left( \frac{\varphi(\alpha)}{1 - \Phi(\alpha)} - \alpha \right)$$
 
-where $\varphi$ and $\Phi$ are the normal density and distribution function. If the species are $S$, all linked to one another, between two changes of the same species there are on average $S - 1$ changes of the others. The height $x$ solves
+where $\varphi$ and $\Phi$ are the normal density and distribution function.
+
+Add other players. If the species are $S$, all linked to one another, between two changes of the same species there are on average $S - 1$ changes of the others, and the hand is spoilt $S - 1$ times for every occasion of improving it. The height $x$ solves
 
 $$(S - 1) \, C \, x = g(x)$$
 
-With $K = 10$ and $C = 2$ the solution gives $F = 0.620$ for four species, 0.562 for eight and 0.532 for sixteen. The simulations give 0.62, 0.56 and 0.53. The calculation was made for these pages, and does not come from the text of Kauffman, who reports simulations alone. It supposes that the contributions of a running species are distributed almost uniformly and that the race does not stop. For $C$ small in comparison with $K$ the second hypothesis is false, and the formula ceases to hold.
+With $K = 10$ and $C = 2$ the solution gives $F = 0.620$ for four species, 0.562 for eight and 0.532 for sixteen. The simulations give 0.62, 0.56 and 0.53.
+
+The calculation was made for these pages, and does not come from the text of Kauffman, who reports simulations alone. It supposes that the contributions of a running species are distributed almost uniformly, like cards just shuffled, and that the race does not stop. For $C$ small in comparison with $K$ the second hypothesis is false, and the formula ceases to hold.
 ```
 
 Kauffman’s values, read over two hundred races for each case, exceed ours by about two hundredths. It has not been possible to establish the cause, since the text does not describe every detail of the procedure. The dependence on $K$ and on $C$ is the same.
@@ -362,7 +382,11 @@ A card has a single version when a window can be occupied entirely by the harmfu
 ```
 
 ```risposta
-With $r = 6$ the windows that begin at the sixth, seventh and eighth position contain the four obligatory positions, and have two free ones. The versions are at most $2^2 = 4$. With $r = 10$ the windows that contain the harmful part have six free positions, and the versions are at most $2^6 = 64$. With $r = 4$ one window coincides with the harmful part and there is a single version. Any two cards of twenty positions, however, have four equal positions in a row almost one time in two, and a memory with that threshold would recognise about half of the harmless cards.
+Let a window slide along the card and count the obligatory positions that it contains. With $r = 6$ the windows that begin at the sixth, seventh and eighth position contain all four of them, and have two free ones. The versions are at most $2^2 = 4$. With $r = 10$ the windows that contain the harmful part have six free positions, and the versions are at most $2^6 = 64$.
+
+With $r = 4$ one window coincides with the harmful part. No position is left there to be changed, and there is a single version. The writer of the card would have no way of hiding it.
+
+A memory so severe with the culprit would however be so with everybody. Any two cards of twenty positions have four equal positions in a row almost one time in two, and about half of the harmless cards would be recognised as harmful.
 ```
 
 ### Exercise: Two adversaries and then three {#tre_avversari}
@@ -378,7 +402,11 @@ With three species, between two changes of one there are on average two of the o
 ```
 
 ```risposta
-The height above one half is $0.33 \cdot 2.45 / 12 \approx 0.067$, and the mean fitness is about 0.567. A change of the other species takes away on average $(C / N) \, x = 0.5 \cdot 0.067 \approx 0.034$, that is half of what the species had obtained in comparison with chance. With three species the height is halved, and the mean fitness goes down to about 0.534.
+The gain of a change of one’s own depends on $\sqrt{K + 1} = \sqrt{6} \approx 2.45$, the loss at the hands of the other species on the twelve links. The height above one half is $0.33 \cdot 2.45 / 12 \approx 0.067$, and the mean fitness is about 0.567.
+
+A change of the other species takes away on average $(C / N) \, x = 0.5 \cdot 0.067 \approx 0.034$. It is half of what the species had obtained in comparison with chance, because the adversary draws half of its cards again.
+
+With three species there are two adversaries who shuffle, and between one change of one’s own and the next the loss happens twice. The height is halved, and the mean fitness goes down to about 0.534. None of the three has become less skilful. What has increased is the number of those who change the ground.
 ```
 
 ### Exercise: The position of the damage {#posizioni_danno}

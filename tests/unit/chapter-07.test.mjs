@@ -16,6 +16,8 @@ import { near } from '../support/numbers.mjs';
 const { shown, means, says } = quoted('07-artificiale.md');
 const mean = (name, params, times = 120) => means(name, params, times).map(one => one.mean);
 const P = 5 / 256;
+/** In how many places two strings of bits differ. */
+const different = (a, b) => (a ^ b).toString(2).replaceAll('0', '').length;
 
 test('i giorni di prova', () => {
   assert.equal(rounded(shown('ufficio')[1], 2), 0.71);
@@ -45,7 +47,9 @@ test('il ricambio', () => {
 });
 test('le lacune dei quattro uffici', () => {
   const counts = [];
-  for (let seed = 1; seed <= 30; seed++) {
+  // How many places separate each hole that the four offices share from the nearest card of the island.
+  const distances = [];
+  for (let seed = 1; seed <= 200; seed++) {
     const random = generator(seed);
     const own = randomStrings(60, 16, random);
     // The order in which each office reads the places; the first one reads them as they are.
@@ -59,7 +63,9 @@ test('le lacune dei quattro uffici', () => {
     });
     const seen = orders.map(read => recognisable(own.map(read), 16, 8));
     const first = holes(own, 16, 8);
-    counts.push([first.length, first.filter(item => seen.every((can, k) => !can(orders[k](item)))).length]);
+    const shared = first.filter(item => seen.every((can, k) => !can(orders[k](item))));
+    if (seed <= 30) counts.push([first.length, shared.length]);
+    distances.push(...shared.map(item => Math.min(...own.map(one => different(one, item)))));
   }
   assert.deepEqual(counts[0], [258, 2]);
   assert.equal(rounded(counts.reduce((sum, [one]) => sum + one, 0) / 30), 253);
@@ -67,7 +73,9 @@ test('le lacune dei quattro uffici', () => {
     counts.reduce((sum, [, all]) => sum + all, 0),
     16,
   );
-  says('258 lacune', 'in media 253', 'in tutto sedici');
+  assert.equal(distances.length, 87);
+  assert.equal(distances.filter(one => one === 1).length, 84);
+  says('258 lacune', 'in media 253', 'in tutto sedici', 'le lacune comuni sono 87, e 84 di esse');
 });
 test('la soglia', () => {
   const [one, three, six] = [1, 3, 6].map(k => mean('soglia', { k }, 200));

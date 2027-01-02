@@ -43,11 +43,15 @@ Ilex asked for a comparison. According to the calculations of chapter 6 a hostil
 The disproportion has a first cause that does not concern duration. A harmful card discovered early is found in few machines. A card of the island mistaken for a harmful one is found in all those that use it, and the more useful it is the more widespread it is: the twenty-four machines of the kitchens had been stopped together because they obeyed the same card. For the same reason the error of 2010 was disastrous. The component put in quarantine was present in every installation of that system.
 
 ```calcolo titolo="Immediate stop or prior check"
-Let $p$ be the probability that an alarm is well founded. Stopping at once costs $C$ when the alarm is false. Waiting for the check costs $D$ when it is well founded, because in the meantime the card spreads. It is best to stop at once if
+Of a hundred alarms thirty-seven are well founded, sixty-three are not. Whoever stops at once every card reported makes sixty-three mistakes, and each costs what that card was doing. Whoever waits for the check avoids them all, and pays for thirty-seven delays, during which a harmful card has spread. The two conducts are equivalent when a delay costs 1.7 times a mistake. Neither is prudent by nature, because each protects from one damage and exposes to the other.
+
+Let $p$ be the probability that an alarm is well founded. Stopping at once costs $C$ when the alarm is false, waiting costs $D$ when it is well founded. It is best to stop at once if
 
 $$p \, D > (1 - p) \, C \qquad \text{that is} \qquad \frac{D}{C} > \frac{1 - p}{p}$$
 
-In the office of chapter 7, on an island that replaces one card in a hundred per day, 0.213 foreign cards were discovered per day and 0.37 false alarms were given. It follows that $p = 0.213 / 0.583 \approx 0.37$, and the ratio on the right is 1.7. An immediate stop is justified when the damage of a delay exceeds by 1.7 times that of a mistake. For a card that is in a single machine the condition often holds. For one that governs twenty-four of them the cost $C$ is twenty-four times greater, and the condition fails.
+The numbers of the beginning are those of the office of chapter 7, on an island that replaces one card in a hundred per day. There 0.213 foreign cards were discovered per day and 0.37 false alarms were given. It follows that $p = 0.213 / 0.583 \approx 0.37$, and the ratio on the right is 1.7.
+
+The formula is the same for every card, and the cards are not alike. For one that is in a single machine the condition often holds. For one that governs twenty-four of them the cost $C$ is twenty-four times greater, and the condition fails. An office that applied the same rule to all would be wrong precisely with the most widespread.
 ```
 
 One alarm in three, then, was well founded. In a network of computers the proportion is usually far worse. In 1999 Stefan Axelsson made the calculation for a small installation that recorded a hundred thousand events a day, two of which belonged to an intrusion. If the system recognises every intrusion and is mistaken once in every hundred thousand harmless events, the well-founded alarms are two out of three. If it is mistaken once in a thousand they are two in a hundred, and nobody, the author observes, will pay any more attention to them.
@@ -86,11 +90,13 @@ show "machines struck at the end" x;
 With a crew for twenty machines a day and sixty machines struck at the beginning the number rises to 308 and stays there. Starting from fifty it falls to zero. The card is the same, the crew is the same, and what decides is a difference of ten machines on the day on which the thing is noticed. The threshold is at 52. The “Phases” view shows it as the empty point between the two full ones.
 
 ```calcolo titolo="The two thresholds of the crew"
-Let $x$ be the number of machines struck, $g$ the rate of growth, $N$ their total number, $p$ the greatest work of the crew, $K$ the number of machines struck that keeps half of it busy. The model is
+Keep the register of one day. With sixty machines struck the card conquers 12.75 and the crew cleans 12: the number grows. With forty the card conquers 9, the crew cleans 10, and the number decreases. Between the two, at 52, gains and losses are equal. They are equal again at 308, where the card finds few untouched machines and the crew is already working as much as it can. From one balance to the other the sign changes.
+
+To find the balances by calculation let $x$ be the number of machines struck, $g$ the rate of growth, $N$ their total number, $p$ the greatest work of the crew, $K$ the number of machines struck that keeps half of it busy. The model is
 
 $$x' = g \, x \left( 1 - \frac{x}{N} \right) - \frac{p \, x}{K + x}$$
 
-Setting $u = x / K$, $\beta = p / (g K)$ and $\theta = K / N$ and measuring time in units of $1/g$ one obtains the form of Nicolis and Prigogine,
+The parameters are four, and those that count are two. It is convenient to count the machines in units of $K$ and time in units of $1/g$. Setting $u = x / K$, $\beta = p / (g K)$ and $\theta = K / N$ one obtains the form of Nicolis and Prigogine,
 
 $$u' = u (1 - \theta u) - \frac{\beta \, u}{1 + u}$$
 
@@ -102,7 +108,7 @@ The solutions are real as long as $\beta \leq \beta_c$, where
 
 $$\beta_c = \frac{(1 + \theta)^2}{4 \theta}$$
 
-When $\theta < 1$ and $1 < \beta < \beta_c$ both are positive. The smaller is the threshold, the larger is the state in which the card is maintained. With $g = 0.25$, $K = 40$ and $N = 400$ one has $\theta = 0.1$ and $\beta_c = 3.025$. In machines per day the two conditions become $p > 10$ and $p > 30.25$.
+When $\theta < 1$ and $1 < \beta < \beta_c$ both are positive. The smaller is the threshold, the larger is the state in which the card is maintained. With $g = 0.25$, $K = 40$ and $N = 400$ one has $\theta = 0.1$ and $\beta_c = 3.025$. In machines per day the two conditions become $p > 10$ and $p > 30.25$. With a crew of twenty $\beta = 2$, the solutions are 1.30 and 7.70, and multiplying them by forty one finds again the 52 and the 308 machines of the register.
 ```
 
 The two conditions answer different questions. A crew that can clean more than ten machines a day prevents an isolated card from spreading; to free the island when the card has already spread more than thirty are needed. Curing takes three times the work that would have been enough to prevent. The ratio depends only on $\theta$, and grows when the crew is soon saturated with respect to the size of the island.
@@ -112,6 +118,8 @@ The model represented as a slope. The number of machines struck goes down toward
 ```
 
 ```avanzato titolo="The origin of the saturation"
+A man takes an hour to clean a machine. First he must find it, and when there is only one on the island four hours of search are needed: he cleans one every five hours. If the machines struck are four the search lasts an hour, and he cleans one every two hours. If they are forty the search lasts six minutes, and the rate is little short of one an hour. With four hundred almost nothing would change. Abundance shortens the search and does not shorten the repair, and beyond a certain number the man is busy from the beginning to the end of the day.
+
 Let $E$ be the men who are free and $E_1$ those who are busy, with $E + E_1 = E_t$ constant. A free man finds a struck machine at the rate $k_1 x$ and cleans it at the rate $k_2$. The number of those who are busy follows the equation
 
 $$E_1' = k_1 (E_t - E_1) \, x - k_2 E_1$$
@@ -120,7 +128,9 @@ If the search and the repair are much faster than the spread, $E_1$ adjusts at e
 
 $$E_1 = \frac{E_t \, x}{K + x}, \qquad K = \frac{k_2}{k_1}$$
 
-and the machines cleaned in a day are $k_2 E_1 = p \, x / (K + x)$, with $p = k_2 E_t$. This is the procedure with which Leonor Michaelis and Maud Menten described the action of enzymes in 1913. The approximation holds when $x$ changes slowly in comparison with the times of the crew.
+and the machines cleaned in a day are $k_2 E_1 = p \, x / (K + x)$, with $p = k_2 E_t$. In the example $K$ is four, the number of machines for which search and repair last the same time.
+
+This is the procedure with which Leonor Michaelis and Maud Menten described the action of enzymes in 1913. The enzyme has the place of the man, the substance to be transformed that of the machine struck, and the enzyme too, as long as it is transforming one molecule, cannot receive another. The approximation holds when $x$ changes slowly in comparison with the times of the crew.
 ```
 
 ## The way back {#ritorno}
@@ -190,6 +200,8 @@ show "machine-days lost" 10 * c;
 With the twenty-four machines of the kitchens the number rises to 52 in less than a week, and the machine-days lost in eleven days are 528. If the error had stopped seven of them everything would have come to an end by itself. The threshold is at 7.6. The detector responsible had been removed from service on the first morning, and the measure, however right, was by then without effect. The alarms had found their cause in themselves.
 
 ```calcolo titolo="The greatest duration of a check"
+Ten machines are stopped, and a check lasts one day. By the evening they are all released. On the same day, however, their anomalies cause twelve others to be stopped, and the number rises. If the stopped machines are five the new stops are three or four, and the number falls. Repeat the first case with checks of half a day. The ten machines still provoke stops at the rate of twelve a day, and are released at the rate of twenty. The mistake that before was maintained now dies out, and the alarms are the same.
+
 Let $y$ be the number of stopped machines, $A$ the greatest number of stops per day, $H$ the number of stopped machines that provokes half of them. The model is
 
 $$y' = \frac{A \, y^2}{H^2 + y^2} - \frac{y}{T}$$
@@ -198,7 +210,9 @@ The equilibria other than zero solve $A T y = H^2 + y^2$, and are
 
 $$y = \frac{A T \pm \sqrt{(A T)^2 - 4 H^2}}{2}$$
 
-They exist only if $A T \geq 2 H$. With $A = 60$, $H = 20$ and $T = 1$ the result is 7.6 and 52.4. Zero is always stable, because for small $y$ the quadratic term is negligible. The alarms always die out, whatever the number of stopped machines, when
+With $A = 60$, $H = 20$ and $T = 1$ the result is 7.6 and 52.4, and in fact five machines are on one side of the threshold and ten on the other. Zero is always stable, because for small $y$ the quadratic term is negligible.
+
+The equilibria exist only if $A T \geq 2 H$. When they do not exist the number of stopped machines can only fall, whatever the value from which it starts. This happens for
 
 $$T < \frac{2 H}{A} = \frac{40}{60} \text{ of a day}$$
 
@@ -214,9 +228,13 @@ The least duration of an error for the alarms to persist after its correction, w
 The figure considers an error that goes on stopping machines until it is corrected. An error of three machines a day can last four days without permanent consequences, one of twenty must be corrected in less than ten hours. Below 1.7 machines a day no duration is enough to set off the alarms.
 
 ```avanzato titolo="The need for two anomalies"
-If a single anomaly were enough for an alarm, the stops would be $A y / (H + y)$, and near zero they would be $(A / H) \, y$. Zero would then be stable for $A T < H$ and unstable for $A T > H$. In the first case every mistake would die out, in the second every mistake, even of a single machine, would lead to the state with many stopped machines. A threshold on the initial number would not exist.
+Suppose that a single anomaly were enough for an alarm. On the island of the example every stopped machine would cause three others to be stopped every day. With checks of one day, in place of each there would be left three, and a single mistake would fill the island. With checks of six hours three quarters would be left, and any mistake would die out. The fate would be decided by the length of the check, and the size of the mistake would have no importance.
 
-With two anomalies zero remains stable for every $T$. The demand for a confirmation, introduced in chapter 7 to reduce the false alarms, protects from small mistakes and creates the possibility of a state that stays lit, which only a large mistake can reach. In the model of the crew the two states arise instead from the saturation of what brings the system back towards zero. The two roads lead to the same structure.
+Now let two anomalies be required in the same place. A stopped machine by itself provokes one stop every six or seven days, because it is rare for two independent causes to meet when both are rare. Ten stopped machines, which are ten times as many, provoke eighty times as many. The size of the mistake has acquired a weight.
+
+With the formulas, in the first case the stops would be $A y / (H + y)$, and near zero they would be $(A / H) \, y$. Zero would be stable for $A T < H$ and unstable for $A T > H$, and a threshold on the initial number would not exist. With two anomalies zero remains stable for every $T$.
+
+The demand for a confirmation, introduced in chapter 7 to reduce the false alarms, protects from small mistakes and creates the possibility of a state that stays lit, which only a large mistake can reach. In the model of the crew the two states arise instead from the saturation of what brings the system back towards zero. The two roads lead to the same structure, and anyone who saw only its form could not say which had been followed.
 ```
 
 The parallel with autoimmune diseases must be kept within its limits. A damaged tissue releases molecules that usually stay hidden, which can provoke new reactions against the same tissue, and there is thus a loop similar to that of the stopped machines. The model shows that a loop of this type is enough to produce an acute outcome and a chronic one starting from the same mechanism. Whether this happens in a given disease, and with what values, only experience can establish.
@@ -257,11 +275,15 @@ Without a brake the stopped machines remain 52. With a strength of 0.02 they set
 The second slider shows the price. If a real epidemic requires forty stops a day, the office without a brake keeps 98 machines stopped, the one with the brake 35. The rule does not distinguish the necessary stops from the superfluous ones, and attenuates both. Tumours take advantage of this blindness: some attract regulatory lymphocytes in great numbers, and make use of them as a protection. The search for therapies therefore proceeds in two opposite directions, strengthening the brake in autoimmune diseases and weakening it around tumours.
 
 ```avanzato titolo="The least strength of the brake"
-In a permanent state $z = y$. Without stops that are needed and with $T = 1$ an equilibrium other than zero satisfies
+The brake must put out the alarms whatever the number of stopped machines, and every number requires a different brake. With ten machines stopped a strength of 0.020 is enough. With twenty 0.025 is needed, with thirty 0.013. Whoever set it by observing only the case of thirty machines would believe that he had provided for it, and the number, as it fell, would come to a stop halfway, where the brake is too weak. The most exacting case must be satisfied.
+
+In a permanent state the brake has had time to adjust itself, and $z = y$. Without stops that are needed and with $T = 1$ an equilibrium other than zero satisfies
 
 $$\frac{A \, y}{H^2 + y^2} = 1 + g \, y \qquad \text{that is} \qquad g = \frac{A}{H^2 + y^2} - \frac{1}{y}$$
 
-The brake removes the state that stays lit when $g$ exceeds the maximum of the right-hand side. With $A = 60$ and $H = 20$ the maximum is at $y \approx 14.7$ and is $0.029$. The delay does not appear in the result, because it concerns only how quickly the state is reached. A delay that is long in comparison with the checks nevertheless lets the number of stopped machines grow further before the brake comes in.
+The right-hand side is the list of the brakes required, one for every value of $y$. The state that stays lit vanishes when $g$ exceeds its maximum. With $A = 60$ and $H = 20$ the maximum is at $y \approx 14.7$ and is $0.029$.
+
+The delay does not appear in the result. The calculation asks whether a state can last, and to this question the speed with which it is reached is indifferent. For those who are on the island it is not: a delay that is long in comparison with the checks lets the number of stopped machines grow further before the brake comes in.
 ```
 
 ## Gradual distribution {#scaglioni}
@@ -300,6 +322,10 @@ The two losses and their sum. The minimum is where they are equal.
 ```
 
 ```calcolo titolo="The most suitable distribution"
+Distribute an update in a single day. If it is defective the defect reaches a quarter of the machines before being recognised, and of four hundred two are lost on average. Take ten days in place of one. The loss due to the defect is reduced to a tenth, and the one due to the waiting becomes ten times as great. Every lengthening takes away on one side and adds on the other, and the product of the two losses never changes.
+
+Among all the rectangles of a given area the square has the smallest perimeter. The two losses are the sides of a rectangle of fixed area, and their sum is least when they are equal.
+
 Let $W$ be the length of the distribution, $q$ the probability of a defect, $T_d$ the time needed to recognise it, $i$ the daily probability that a machine not yet updated is struck. If the distribution is uniform and $W > T_d$, the mean loss per machine is
 
 $$\ell(W) = q \, \frac{T_d}{W} + \frac{i \, W}{2}$$
@@ -308,7 +334,7 @@ The derivative is zero when the two terms are equal, that is, for
 
 $$W^* = \sqrt{\frac{2 \, q \, T_d}{i}}$$
 
-With $q = 0.02$, $T_d = 1/4$ and $i = 0.0004$ one has $W^* = \sqrt{25} = 5$ days. The reckoning assigns the same damage to a machine that breaks down and to one that is struck. If the first costs $r$ times the second, $W^*$ grows by $\sqrt{r}$.
+With $q = 0.02$, $T_d = 1/4$ and $i = 0.0004$ one has $W^* = \sqrt{25} = 5$ days. The reckoning assigns the same damage to a machine that breaks down and to one that is struck. If the first costs $r$ times the second, $W^*$ grows by $\sqrt{r}$: a breakdown four times as costly doubles the suitable length.
 ```
 
 The square root makes the choice less delicate than it seems. A threat four times as frequent halves the suitable time, and whoever mistook the duration by a factor of two would increase the loss by only a quarter. During an epidemic the situation changes. If the exposed machines are struck a hundred times as often, the time is reduced to half a day, and haste becomes reasonable. The fault of an immediate distribution lies in treating every ordinary day as an emergency.
@@ -362,7 +388,11 @@ For the second part $\beta = 2$, and one has to solve $\theta u^2 - (1 - \theta)
 ```
 
 ```risposta
-One has $\theta = 30 / 300 = 0.1$ and $g K = 6$. To prevent, more than 6 machines per day are enough; to cure, more than $3.025 \cdot 6 \approx 18.2$ are needed. The ratio is the same as on Themis, because $\theta$ is the same. With twelve machines per day $\beta = 2$ and the equation has the solutions $u = (0.9 \pm \sqrt{0.41}) / 0.2$, that is, 1.30 and 7.70. The threshold is at 39 machines, the permanent state at 231.
+The quantities of the island count through their ratios. One has $\theta = 30 / 300 = 0.1$, as on Themis, and $g K = 6$ machines per day. To prevent, more than 6 machines per day are enough; to cure, more than $3.025 \cdot 6 \approx 18.2$ are needed. The ratio between the two numbers is that of Themis, because it depends on $\theta$ alone.
+
+With twelve machines per day $\beta = 2$, and the equation has the solutions $u = (0.9 \pm \sqrt{0.41}) / 0.2$, that is, 1.30 and 7.70. They are the same that the chapter had found for a crew of twenty on an island of four hundred machines. Multiplying them by thirty the threshold is at 39 machines, the permanent state at 231.
+
+The two islands differ in size, in card and in crew. Measured in units of $K$ they are the same island.
 ```
 
 ### Exercise: The time available for a check {#durata_verifica}
@@ -378,7 +408,11 @@ With $T = 1$ the equilibria solve $y^2 - 48 y + 144 = 0$.
 ```
 
 ```risposta
-The greatest length is $2 H / A = 24 / 48$ of a day, that is, twelve hours. With checks of one day one has $y = 24 \pm \sqrt{576 - 144} = 24 \pm 20.8$. A mistake that stops four machines kindles the alarms, one that stops three of them dies out, and the permanent state counts almost 45 machines. The threshold is lower than that of Themis because twelve stopped machines, instead of twenty, are enough to provoke half of the possible alarms.
+With twelve machines stopped the alarms stop 24 a day. It is the point most favourable to the alarms, and to put them out even there the twelve machines must be released in half a day. The formula confirms it: the greatest length is $2 H / A = 24 / 48$ of a day, that is, twelve hours.
+
+With checks of one day one has $y = 24 \pm \sqrt{576 - 144} = 24 \pm 20.8$. A mistake that stops four machines kindles the alarms, one that stops three of them dies out, and the permanent state counts almost 45 machines.
+
+The threshold is lower than that of Themis, although the possible alarms are less numerous. Twelve stopped machines, instead of twenty, are enough to provoke half of them, and for a small mistake the readiness of the alarms counts for more than their number.
 ```
 
 ### Exercise: A crew without limits {#senza_limiti}

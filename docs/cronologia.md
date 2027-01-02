@@ -2,6 +2,14 @@
 
 Ogni voce chiama i capitoli con il numero che avevano allora. La 0.15.0 ne ha aggiunto uno prima delle definizioni di Gaia e la 0.16.0 uno alla fine della prima parte, e i successivi sono avanzati.
 
+## 1.4.2
+
+2 gennaio 2027. I riquadri di calcolo, quelli avanzati e le risposte degli esercizi, nelle due lingue. Programmi, figure, fonti e titoli non cambiano.
+
+- I centotto blocchi dei diciotto capitoli cominciano da un caso che il lettore può provare con numeri piccoli: un regolatore che corregge per tentativi, due dadi, una cisterna, una mano di ventiquattro carte. La formula giunge dopo, e dove un’analogia cessa di valere il testo lo dice. Le regole sono nella sezione «Prosa» di `docs/stile.md`.
+- Tutti i numeri e tutte le formule della 1.4.1 sono rimasti. I numeri degli esempi nuovi sono calcolati per proprio conto in due file di prove.
+- Sulle lacune comuni a quattro uffici (capitolo 7) il conto è esteso a duecento registri: sono 87, e 84 di esse differiscono da una scheda dell’isola in una sola posizione.
+
 ## 1.4.1
 
 29 dicembre 2026. La prosa di tutto il sito, nelle due lingue. Fatti, misure, fonti, formule, programmi, figure ed esercizi non cambiano.

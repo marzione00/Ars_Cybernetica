@@ -45,7 +45,7 @@ test('la lunghezza di un messaggio', () => {
   assert.equal(rounded(longest(50, 4), 0), 69);
   assert.equal(Math.ceil(300 / longest(50, 4)), 5);
   assert.equal(rounded(300 / Math.log(4), 0), 216);
-  says('le lettere sarebbero 460', 'circa uno ogni 216 lettere');
+  says('le lettere salirebbero soltanto a 460', 'circa uno ogni 216 lettere');
 });
 test('un anello di messaggi', () => {
   const [left, parasite] = shown('iperciclo');

@@ -62,7 +62,11 @@ Leave the first two sliders where they are and change the third. Whatever the in
 The reader has already met a residual deviation of this type, in the flyball governor of chapter 1. There a second element, a wheel that summed the deviations over time, eliminated it entirely. The Earth too possesses an element that sums, and it is the reservoir of carbon, which accumulates the difference between what enters and what leaves. The reason why a deviation remains is found in the fact that the rocks respond to two things together.
 
 ```calcolo titolo="The deviation that the thermostat leaves"
-Let $p = \ln P$ be the logarithm of the carbon dioxide compared with the reference value. The temperature is $T = 15 + F + 4.33 \, p$, since three degrees for every doubling are $3/\ln 2 = 4.33$ degrees for every unit of $p$. At equilibrium the rocks consume what the volcanoes pour in. Taking the logarithm,
+Let the Sun give ten degrees more. The rocks dissolve twice as fast, and the gas decreases. Suppose that it decreases until the temperature has returned to fifteen degrees. A tenth of it would be left in the air, and a water so little acid would dissolve half the rock of before. The volcanoes would pour in more than is withdrawn, and the gas would rise again. Fifteen degrees are therefore not an equilibrium.
+
+The equilibrium is found at 19.9 degrees, with 31% of the gas. The heat multiplies the work of the rocks by 1.43, the scarcity of the gas multiplies it by 0.70, and the product of the two is one.
+
+For the general case let $p = \ln P$ be the logarithm of the carbon dioxide compared with the reference value. The temperature is $T = 15 + F + 4.33 \, p$, since three degrees for every doubling are $3/\ln 2 = 4.33$ degrees for every unit of $p$. At equilibrium the rocks consume what the volcanoes pour in. Taking the logarithm, the two factors of the example become two addends,
 
 $$0.3 \, p + \frac{T - 15}{13.7} = \ln V$$
 
@@ -74,13 +78,15 @@ Of every degree added by the Sun a little less than half remains. If $V$ is doub
 ```
 
 ```avanzato titolo="A wheel that leaks"
-If the rocks depended on the temperature alone, the term $0.3 \, p$ would be absent and the equilibrium would give $T = 15 + 13.7 \ln V$, whatever $F$ might be. A change of the Sun would be cancelled exactly. It is the behaviour of a governor with an integral term, and the reason is the same, since the reservoir ceases to change only when the temperature has returned to the value that balances the volcanoes.
+Think of a wheel that at every turn advances by as much as the deviation is great, and whose position commands the correction. It stops only when the deviation is nil, wherever it may be. Suppose now that the wheel, by itself, loses at every turn a tenth of its own position. To hold it at fifty one must give it back five at every turn, and only a deviation of five can give them back. The wheel that leaks requires a permanent deviation, and the farther it must stay from zero, the more it requires.
 
-The direct dependence on the carbon dioxide makes the correction incomplete. When the Sun is stronger the equilibrium is reached with less gas in the air, and a less acid water dissolves less rock even at the same temperature. The reservoir behaves like an accumulator that leaks. With an exponent $n$ in the place of 0.3 the residual deviation is the fraction
+In the thermostat of the rocks the quantity of gas corresponds to the position of the wheel. If the rocks depended on the temperature alone, the term $0.3 \, p$ would be absent and the equilibrium would give $T = 15 + 13.7 \ln V$, whatever $F$ might be. A change of the Sun would be cancelled exactly. It is the wheel that does not leak. The reservoir ceases to change only when the temperature has returned to the value that balances the volcanoes.
+
+The direct dependence on the carbon dioxide is the leak. When the Sun is stronger the equilibrium is reached with less gas in the air, and a less acid water dissolves less rock even at the same temperature. The gas tends to return towards the reference value on its own account, as the wheel does towards zero. With an exponent $n$ in the place of 0.3 the residual deviation is the fraction
 
 $$\frac{n}{n + 4.33/13.7} = \frac{n}{n + 0.316}$$
 
-which is nil for $n = 0$ and is 0.487 for $n = 0.3$.
+which is nil for $n = 0$ and is 0.487 for $n = 0.3$. With $n = 1$ three quarters of the disturbance would remain.
 ```
 
 ## A fainter Sun {#sole}
@@ -272,6 +278,8 @@ show "salt" S;
 ```
 
 ```calcolo titolo="The size of the oscillations"
+Let a gulf close every twenty million years, and let it take each time from the sea a quarter of the salt that it contains. In the same time the rivers bring back a quarter of the mean level. If the gulfs were punctual the salt would rise each time to one and go down again to 0.75, without other variations. The gulfs are not punctual. One interval in twenty lasts more than sixty million years, and in that time the salt rises from 0.75 to 1.5. Three closures near to one another reduce it to 0.42. The size of the oscillations is the work of chance, because all the rest is regular.
+
 Let the rivers bring in a time $T$ all the salt contained in the sea, and let the gulfs close at random, on average every $g$. If the mean level is to stay equal to one each must take away the fraction $f = g/T$. The mean square $m$ of the salt follows
 
 $$m' = \frac{2}{T} - \frac{1}{g} \left[ 1 - (1 - f)^2 \right] m$$
@@ -280,7 +288,7 @@ and stops at $m = 1/(1 - f/2)$. The typical deviation around the mean is the roo
 
 $$\sigma = \sqrt{\frac{g}{2T - g}}$$
 
-With $T = 80$ and a gulf every twenty million years it comes to 0.38. The limit of six per cent lies 0.76 above the level of today, twice as much.
+With $T = 80$ and a gulf every twenty million years it comes to 0.38. The limit of six per cent lies 0.76 above the level of today, twice as much. Gulfs more frequent and smaller would give the same mean and lesser oscillations.
 ```
 
 Salt could have been the ideal case for Gaia, a vital quantity held within narrow margins. The examination shows a lake with a gap that seldom opens. If the gulfs are frequent the level swings little, and nobody is needed to watch over it. The reconstructions indicate that it has changed: at the beginning of the age of animals the sea was saltier than today, perhaps close to five per cent. The limit was not reached, and the distance that remained was not chosen by anybody.
@@ -330,7 +338,11 @@ The compensation requires $0.487 \cdot 10 + 7.03 \, \ln V = 0$.
 ```
 
 ```risposta
-With $V = 0.5$ one obtains $T = 15 - 7.03 \cdot 0.693 = 10.1$ degrees. With $F = 10$ the temperature is 19.9 degrees. The compensation requires $\ln V = -4.87/7.03 = -0.693$, that is $V = 0.5$. Ten degrees supplied by the Sun are equivalent to a doubling of the volcanoes. The coincidence depends on the values chosen for the three constants. The general result is that the thermostat does not distinguish the origin of a disturbance, and that two opposite disturbances can compensate each other without anything having brought them to agree.
+With $V = 0.5$ one obtains $T = 15 - 7.03 \cdot 0.693 = 10.1$ degrees. With $F = 10$ the temperature is 19.9 degrees. The two shifts are equal and contrary, 4.9 degrees less and 4.9 more.
+
+The compensation requires $\ln V = -4.87/7.03 = -0.693$, that is $V = 0.5$. Ten degrees supplied by the Sun are equivalent to a doubling of the volcanoes, and a halving cancels them. The coincidence depends on the values chosen for the three constants.
+
+The general result is that the thermostat does not distinguish the origin of a disturbance. Whoever read only the thermometer would find fifteen degrees, and would conclude that nothing has happened. Two opposite disturbances can compensate each other without anything having brought them to agree.
 ```
 
 ### Exercise: The price of nitrogen {#prezzo}
@@ -346,7 +358,11 @@ To maintain $R$ the supply must balance the destruction, and the supply is propo
 ```
 
 ```risposta
-One obtains $R = 16 (1 - c)$, that is 16, 12.8 and 9.6. The proportion is fixed by competition, and the destruction does not appear in it. A doubled destruction requires a doubled supply, and therefore twice as many microbes. The quantity of nitrogen is regulated and the composition of the plankton is what is sacrificed to regulate it, like the colour of the ground in the greenhouse of the daisies. The regulation ceases when the necessary supply would require more microbes than the sea can harbour. At that point the ordinary plankton disappears and the proportion begins to decrease.
+Imagine that nitrogen is scarce. The ordinary plankton slows down, and the microbes, which take it from the air, grow more than it does. When they die they leave nitrogen in the water, and the ordinary plankton quickens. The exchange comes to a stop when the two species grow equally fast, that is when $1 - c = R/16$. One obtains $R = 16 (1 - c)$, that is 16, 12.8 and 9.6. The more it costs to take nitrogen from the air, the scarcer it must be for doing so to be worth while.
+
+The proportion is fixed by competition, and the destruction does not appear in it. A doubled destruction requires a doubled supply, and therefore twice as many microbes. The quantity of nitrogen is regulated and the composition of the plankton is what is sacrificed to regulate it, like the colour of the ground in the greenhouse of the daisies.
+
+The regulation ceases when the necessary supply would require more microbes than the sea can harbour. At that point the ordinary plankton disappears and the proportion begins to decrease.
 ```
 
 ### Exercise: More active volcanoes {#vulcani_attivi}

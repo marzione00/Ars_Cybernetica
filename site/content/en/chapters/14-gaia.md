@@ -44,13 +44,15 @@ show "level of equilibrium" 0.19 * a * T;
 The ratio between the quantity contained in a reservoir and the quantity that passes through it in a year is called residence time. In the air there are about $3.7 \cdot 10^{19}$ moles of oxygen, and every year respiration and the other oxidations consume $8.4 \cdot 10^{15}$ of them. The quotient is 4,400 years. For a history of billions of years it is an instant. The oxygen that we breathe has been renewed countless times, and its quantity is the result of a balance, which in principle might have been broken.
 
 ```calcolo titolo="The lifetime of a reservoir"
+A cistern receives a hundred buckets of water every day, and every day loses a tenth of those that it contains. When it contains five hundred it loses fifty, and the level rises. When it contains one thousand five hundred it loses a hundred and fifty, and the level falls. It stops at a thousand, where gains and losses are equal. The level is motionless, and each bucket stays there ten days on average. Whoever looked only at the level would believe the water to be always the same.
+
 Let $M$ be the quantity contained in a reservoir, $F$ the quantity that enters in a year and $k$ the fraction that leaves. One has
 
 $$M' = F - kM$$
 
-and the equilibrium is found at $M^* = F/k$. The residence time is $\tau = M^*/F = 1/k$. After the inflow has ceased the quantity decreases as $e^{-t/\tau}$, and is halved in a time $\tau \ln 2$. For methane $\tau = 10$ years and the halving requires 6.9 of them.
+and the equilibrium is found at $M^* = F/k$. The residence time is $\tau = M^*/F = 1/k$. After the inflow has ceased the quantity decreases as $e^{-t/\tau}$, and is halved in a time $\tau \ln 2$. Methane is the cistern of the example with years in the place of days: $\tau = 10$ years, and the halving requires 6.9 of them.
 
-Oxygen calls for caution. Its main consumption is respiration, which would stop together with photosynthesis, since whoever breathes consumes what the plants have produced. On an extinguished planet the remainder would be eliminated by the rocks and by the gases of the volcanoes, which are much slower, and the oxygen would take some millions of years to disappear.
+Oxygen calls for caution. From the cistern the water goes out even when no more comes in. The main consumption of oxygen is instead respiration, which would stop together with photosynthesis, since whoever breathes consumes what the plants have produced. To close the entrance would mean closing the exit too, almost entirely. On an extinguished planet the remainder would be eliminated by the rocks and by the gases of the volcanoes, which are much slower, and the oxygen would take some millions of years to disappear.
 ```
 
 To teach how an improbable state is recognised Lovelock made use of a beach. Whoever finds it smooth learns nothing from it. Whoever finds it rippled knows that wind and water are at work. Whoever finds a castle there knows that somebody has passed, even without seeing him.
@@ -196,13 +198,17 @@ Planets begun again a hundred times. In the three cases the overall share of suc
 ```
 
 ```avanzato titolo="From the repetition of success to the quality of the mechanism"
-Every planet $i$ has a probability $p_i$ of its own of remaining habitable, determined by the feedbacks that have fallen to it. The share of successful histories is the mean $\bar{p}$ of these probabilities. A planet is met among the successful ones with a frequency proportional to $p_i$, and the share of those that succeed again is therefore
+Let two hundred planets be followed, and let fourteen of them succeed, that is 7%. The result can be obtained in many ways. The two hundred may all be alike, each with probability 0.07. Or fourteen have an infallible mechanism, and the others none. Or thirty-five have a probability of 0.4 and the others nil, and on average fourteen succeed again. Whoever sees only the fourteen cannot distinguish the three cases.
+
+Let the history of the successful ones alone begin again. In the first case 7% succeed anew, in the second all of them, in the third 40%. Repetition separates what the first outcome had confused.
+
+In general every planet $i$ has a probability $p_i$ of its own of remaining habitable, determined by the feedbacks that have fallen to it. The share of successful histories is the mean $\bar{p}$ of these probabilities. A planet is met among the successful ones with a frequency proportional to $p_i$, and the share of those that succeed again is therefore
 
 $$\frac{\sum p_i^2}{\sum p_i} = \bar{p} + \frac{\sigma^2}{\bar{p}}$$
 
-where $\sigma^2$ is the variance of the $p_i$. If all the probabilities are equal the variance is nil, and one finds $\bar{p}$ again. If every $p_i$ is either zero or one, then $\sigma^2 = \bar{p} (1 - \bar{p})$, and the ratio is one. With $\bar{p} = 0.07$ and a repetition of 40% one obtains $\sigma^2 = 0.023$, that is about a third of the greatest possible value, $0.065$.
+where $\sigma^2$ is the variance of the $p_i$. The second term measures how much the planets differ from one another. If all the probabilities are equal the variance is nil, and one finds $\bar{p}$ again. If every $p_i$ is either zero or one, then $\sigma^2 = \bar{p} (1 - \bar{p})$, and the ratio is one. With $\bar{p} = 0.07$ and a repetition of 40% one obtains $\sigma^2 = 0.023$, that is about a third of the greatest possible value, $0.065$.
 
-For the Earth $\bar{p}$ and $\sigma^2$ are unknown. A single planet, met because it has succeeded, allows us to say that its own $p$ is not nil.
+For the Earth $\bar{p}$ and $\sigma^2$ are unknown, and its history cannot begin again. A single planet, met because it has succeeded, allows us to say that its own $p$ is not nil.
 ```
 
 Almost nine planets in a hundred succeeded at least once, and only one, among a hundred thousand, succeeded all hundred times. Tyrrell concluded that the long habitability of the Earth was probably an outcome that might have been different. The model is no description of the Earth, whose feedbacks have not been drawn by lot and can be studied one by one. Chapter 16 will do so. Its usefulness lies in having replaced a choice between two words, luck and mechanism, with a measure that admits intermediate values.
@@ -235,13 +241,15 @@ A planet that changes arrangement. The duration of each is drawn by lot between 
 In 2018 Tim Lenton and five colleagues called a process of this kind sequential selection. When the activity of the organisms makes the environment unstable an upheaval follows, many species die out and a different arrangement begins. When it makes it stable the arrangement lasts. An observer who arrives at random will almost certainly find a durable arrangement.
 
 ```calcolo titolo="The expectation of a random observer"
-Let the duration $L$ of an arrangement be drawn in such a way that every power of ten between 1 and 1,000 is equally likely. The median duration is then the root of 1,000, about 32.
+Two arrangements follow each other. The first lasts one year, the second a hundred. In a register each occupies one entry, and whoever leafed through the register would say that half of the arrangements are short. Whoever arrived on the planet on any day at all would find the second a hundred times out of a hundred and one. Both have counted correctly, the one the arrangements and the other the days.
 
-An instant taken at random falls in an arrangement with a probability proportional to its duration. The probability that the arrangement met lasts less than $x$ is
+Suppose now that the duration $L$ of an arrangement is drawn in such a way that every power of ten between 1 and 1,000 is equally likely. The median duration is then the root of 1,000, about 32. An instant taken at random falls in an arrangement with a probability proportional to its duration. The probability that the arrangement met lasts less than $x$ is
 
 $$\frac{x - 1}{1000 - 1}$$
 
 and the median becomes 500. Whoever observes meets arrangements that typically last sixteen times longer than the typical one. None of them has been improved. What has changed is the way in which they are counted.
+
+When one concludes that an arrangement is good because it has lasted, one must therefore first ask in which of the two ways it has been met. The one in which we live we have met in the second.
 ```
 
 The reader will recognise the homeostat. Chapter 2 had listed what is needed by a search by trials: a limit, something that is triggered when it is passed, a source of alternatives and the possibility of failing several times. On the Earth the alternatives are supplied by evolution, which does not cease to introduce organisms with new effects. The trigger is the extinction of a part of them. The last requirement is the most delicate. A failure must be serious enough to change the arrangement, and not so serious as to put out every form of life. The extreme glaciations seem to have had this measure, and nothing guaranteed that they would have it.
@@ -293,7 +301,11 @@ If the probability of failing on one occasion is $q$, one must have $(1 - q)^{18
 ```
 
 ```risposta
-For a hundred million years one obtains $0.99^{62.5} \approx 0.53$. For three billion $0.99^{1875} \approx 6.5 \cdot 10^{-9}$, that is less than one in a hundred million. For the probability to be one half one needs $q = 1 - 2^{-1/1875} \approx 3.7 \cdot 10^{-4}$, about four failures in every ten thousand occasions. A thermostat that would appear excellent to whoever observed it for a hundred million years would be wholly insufficient for the entire history of life. The calculation supposes that the occasions are independent and all alike, and that a failure is irreparable.
+In a hundred million years the occasions are 62.5, and the probability of passing them all is $0.99^{62.5} \approx 0.53$. Three billion years are thirty periods of that length, and each of them must be passed: the probability is $0.99^{1875} \approx 6.5 \cdot 10^{-9}$, that is less than one in a hundred million.
+
+For the probability to be one half one needs $q = 1 - 2^{-1/1875} \approx 3.7 \cdot 10^{-4}$, about four failures in every ten thousand occasions. A thermostat that would appear excellent to whoever observed it for a hundred million years would be wholly insufficient for the entire history of life. The quality of a mechanism can be judged only together with the length of time for which it must work.
+
+The calculation supposes that the occasions are independent and all alike, and that a failure is irreparable.
 ```
 
 ### Exercise: Four assertions {#quattro_affermazioni}
@@ -309,7 +321,13 @@ A sentence that contains a purpose requires a proof about the purpose, different
 ```
 
 ```risposta
-The first is influential. It would be refuted by a measurement of the vapour emitted by the trees that turned out to be negligible compared with that coming from the sea. The second is homeostatic, since it describes a loop that opposes the change. It would be refuted by a warm period in which the removal had decreased. The third is teleological. The emission and the clouds can be measured, and would prove only the effect. For the purpose one would have to show that the substance has been selected for that effect, and that the advantage returns to those who produce it more than to the neighbours who do not. The fourth is optimising, and it would be refuted by a warmer or a colder age in which life had been more abundant and more varied.
+The first is influential. It speaks of an effect, and of nothing else. It would be refuted by a measurement of the vapour emitted by the trees that turned out to be negligible compared with that coming from the sea.
+
+The second is homeostatic, since to the effect it adds a return: it describes a loop that opposes the change. It would be refuted by a warm period in which the removal had decreased.
+
+The third is teleological, because of the words “for the purpose of”. The emission and the clouds can be measured, and would prove only the effect. For the purpose one would have to show that the substance has been selected for that effect, and that the advantage returns to those who produce it more than to the neighbours who do not.
+
+The fourth is optimising, because it compares what happens with everything that could happen. It would be refuted by a warmer or a colder age in which life had been more abundant and more varied. It is the sentence that asserts the most, and the one for which the smallest number of contrary observations would be enough.
 ```
 
 ### Exercise: Trusting to chance {#alla_sorte}

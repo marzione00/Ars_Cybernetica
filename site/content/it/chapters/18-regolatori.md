@@ -111,11 +111,15 @@ Nel programma si può portare a zero ciascuno dei tre cursori. Senza varietà no
 L’ultimo caso è quello del capitolo 14. Chi dura di più diventa più frequente, e quando scompare porta con sé ciò che lo rendeva durevole. Il successivo ricomincia dall’inizio. La durata seleziona, e non accumula.
 
 ```calcolo titolo="Il limite di una ricerca senza copie"
-Nella figura un rilevatore con $k$ posizioni corrette vive in media un tempo proporzionale a $2^{k/2}$. Quando i posti liberi vanno a rilevatori presi a caso, la quota di quelli con $k$ posizioni corrette è proporzionale alla frequenza con cui arrivano per la durata della loro vita,
+Si cominci da rilevatori di due sole posizioni. Di quattro che arrivano a caso uno non ne ha alcuna corretta, due ne hanno una, uno le ha entrambe, e la media è di una posizione corretta. Chi ne ha una vive 1,41 volte più a lungo di chi non ne ha, chi ne ha due vive il doppio. Nell’ufficio, dunque, i migliori si trovano più spesso di quanto arrivino, e la media di quelli presenti sale a 1,17. Poi non sale più. Ogni nuovo rilevatore è preso a caso come il primo, e di quello di cui prende il posto non sa nulla.
+
+Nella figura le posizioni sono sedici, e un rilevatore con $k$ posizioni corrette vive in media un tempo proporzionale a $2^{k/2}$. Quando i posti liberi vanno a rilevatori presi a caso, la quota di quelli con $k$ posizioni corrette è proporzionale alla frequenza con cui arrivano per la durata della loro vita,
 
 $$p_k \propto \binom{16}{k} \left( \sqrt{2} \right)^k$$
 
-È la distribuzione di sedici monete truccate, ciascuna delle quali dà testa con probabilità $\frac{\sqrt{2}}{1 + \sqrt{2}} \approx 0{,}586$. La media è $16 \cdot 0{,}586 \approx 9{,}4$, il valore al quale la linea si arresta. Prolungare l’esperimento non serve. Con le copie il soffitto non esiste, e la salita continua finché gli errori di copia lo permettono.
+È la distribuzione di sedici monete truccate, ciascuna delle quali dà testa con probabilità $\frac{\sqrt{2}}{1 + \sqrt{2}} \approx 0{,}586$. La media è $16 \cdot 0{,}586 \approx 9{,}4$, il valore al quale la linea si arresta. Il caso da solo ne avrebbe date otto, e la durata ne ha aggiunta poco più di una.
+
+Prolungare l’esperimento non serve, perché il soffitto non dipende dal tempo. Con le copie il soffitto non esiste. Chi prende il posto libero comincia da ciò che un altro aveva raggiunto, e la salita continua finché gli errori di copia lo permettono.
 ```
 
 ## Le difese e gli intrusi {#difese}
@@ -219,11 +223,15 @@ show "rotazione, in gradi al minuto" r;
 Un pilota che guardi soltanto l’angolo fa oscillare la nave sempre di più. È il regolatore del capitolo 1 con un ritardo eccessivo. Posidonia fece due domande, quanto pesasse la nave e quanto carbone le fosse rimasto. Poi diede ordini che sembravano sbagliati, facendo tirare in senso contrario quando la prua era ancora lontana dalla rotta.
 
 ```calcolo titolo="L’origine degli otto minuti"
+La prua è a venti gradi dalla rotta, e la nave le si avvicina di due gradi al minuto. Si lascino i rimorchiatori senza tiro. La nave non si ferma: per la propria inerzia continua a ruotare, sempre più lentamente, e percorre in tutto tanti gradi quanti ne farebbe in otto minuti al ritmo iniziale, cioè sedici. Si fermerà a quattro gradi dalla rotta. Posidonia non guarda i venti gradi della bussola. Guarda quei quattro, che nessuno strumento segna, e dà gli ordini come se la nave vi si trovasse già.
+
 Sia $p$ l’angolo, $r$ la rotazione e $f$ il tiro. La nave obbedisce secondo $r' = (f - r)/M$. Il pilota considera l’angolo previsto $q = p + a r$, che cambia con velocità
 
 $$q' = r + \frac{a}{M} (f - r)$$
 
-Quando $a = M$ i due termini in $r$ si cancellano, e resta $q' = f$. La grandezza che il pilota ha in mente obbedisce al tiro senza alcuna inerzia. Il peso della nave non è scomparso. È stato messo nella testa del pilota, con il valore giusto, e da quel momento non disturba più la regolazione. Se la nave è più carica di quanto egli creda i termini non si cancellano, e l’oscillazione ricompare.
+Quando $a = M$ i due termini in $r$ si cancellano, e resta $q' = f$. La grandezza che il pilota ha in mente obbedisce al tiro senza alcuna inerzia. Il peso della nave non è scomparso. È stato messo nella testa del pilota, con il valore giusto, e da quel momento non disturba più la regolazione.
+
+La nave sia più carica di quanto il pilota creda, e la sua inerzia di dodici minuti. I gradi percorsi saranno ventiquattro, e la prua, che nella mente del pilota si ferma a quattro gradi prima della rotta, la oltrepassa di quattro. I termini non si cancellano, e l’oscillazione ricompare. Il regolatore è buono quanto il modello che contiene.
 ```
 
 Ogni buon regolatore di un sistema deve essere un modello di quel sistema. Lo dimostrarono nel 1970 Roger Conant e W. Ross Ashby, l’inventore dell’omeostato, in un teorema che ha per titolo la propria conclusione. Le ipotesi sono più restrittive di quanto il titolo lasci credere, poiché la dimostrazione riguarda i regolatori che siano insieme i più efficaci e i più semplici. Il caso del pilota ne mostra il senso. Le sfere della macchina contengono il modello del loro costruttore, i linfociti quello che gli antenati hanno pagato con la vita. La biosfera non contiene alcun modello di sé stessa. Contiene, da poco tempo, esseri capaci di farne uno.
@@ -293,7 +301,11 @@ In un ciclo medio vi sono quarantanove assetti brevi e uno durevole.
 ```
 
 ```risposta
-Occorrono in media cinquanta assetti, cioè quarantanove fallimenti che occupano quarantanove milioni di anni. Il tempo trascorso in assetti durevoli è $1000/1049 \approx 95\%$. Nel secondo ciclo non cambia nulla, e la probabilità di riuscire resta una su cinquanta, poiché dell’assetto durevole non è rimasta alcuna copia. Un linfocita che riconosce un invasore lascia invece molti discendenti, che partono da ciò che egli aveva raggiunto. Il pianeta è quasi sempre in buone condizioni, e non è mai diventato più abile nel trovarle.
+Con una probabilità di uno su cinquanta occorrono in media cinquanta assetti, cioè quarantanove fallimenti che occupano quarantanove milioni di anni. I fallimenti sono quasi tutti, e il tempo che occupano è poco. Quello trascorso in assetti durevoli è $1000/1049 \approx 95\%$.
+
+Nel secondo ciclo non cambia nulla, e la probabilità di riuscire resta una su cinquanta, poiché dell’assetto durevole non è rimasta alcuna copia. Un linfocita che riconosce un invasore lascia invece molti discendenti, che partono da ciò che egli aveva raggiunto.
+
+Chi visitasse il pianeta in un istante qualunque lo troverebbe quasi certamente in buone condizioni, e potrebbe attribuirgli un’abilità. Il pianeta è quasi sempre in buone condizioni, e non è mai diventato più abile nel trovarle.
 ```
 
 ### Esercizio: Tre censimenti {#censimenti}
@@ -309,7 +321,11 @@ Se tutti corressero lo stesso rischio, i due rapporti sarebbero uguali.
 ```
 
 ```risposta
-Nella prima regione i rapporti sono $187/475 \approx 0{,}39$ e $73/187 \approx 0{,}39$. Il rischio è costante, e basta la sorte a spiegarlo. Nella seconda sono $120/248 \approx 0{,}48$ e $73/120 \approx 0{,}61$. Chi è invecchiato corre un rischio minore, segno che i pianeti erano diversi fin dall’inizio e che i meno stabili sono scomparsi. Non se ne può concludere che la vita li regoli. La differenza potrebbe dipendere dalle rocce, dalla grandezza o dalla stella. Occorrerebbe confrontare, nella stessa regione, pianeti abitati e pianeti privi di vita.
+Nella prima regione i rapporti sono $187/475 \approx 0{,}39$ e $73/187 \approx 0{,}39$. Il rischio è costante, e basta la sorte a spiegarlo. Nella seconda sono $120/248 \approx 0{,}48$ e $73/120 \approx 0{,}61$. Chi è invecchiato corre un rischio minore.
+
+Il rischio può diminuire senza che alcun pianeta sia cambiato. Se ne prendano cento fragili, dei quali a ogni miliardo di anni ne resta uno su cinque, e cento robusti, dei quali ne restano tre su cinque. Supera il primo miliardo di anni il 40%, il secondo il 50% dei rimasti, il terzo il 56%. Ogni gruppo ha mantenuto il proprio rischio, e fra i vecchi i fragili sono quasi scomparsi. I numeri della seconda regione sono dunque il segno che i pianeti erano diversi fin dall’inizio.
+
+Non se ne può concludere che la vita li regoli. La differenza potrebbe dipendere dalle rocce, dalla grandezza o dalla stella. Occorrerebbe confrontare, nella stessa regione, pianeti abitati e pianeti privi di vita.
 ```
 
 ### Esercizio: Posti liberi {#posti}

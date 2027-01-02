@@ -117,15 +117,17 @@ show "alberi" A;
 Se il vento libera ogni anno cinque millesimi della superficie, la colata giunge a ospitare l’11% di felci, il 18% di arbusti e il 71% di alberi. Il cursore dell’inizio sposta il percorso e lascia immutato l’arrivo. Senza vento rimangono soltanto alberi. Con danni quattro volte più frequenti i tre gruppi si dividono la superficie in parti uguali. In una comunità matura le specie dei primi anni sopravvivono grazie a ciò che la danneggia, come le alghe del capitolo 12 sopravvivevano grazie alla stella marina.
 
 ```calcolo titolo="Un arrivo che non dipende dalla partenza"
+Si osservino due colate, la prima coperta soltanto di felci, la seconda soltanto di alberi. Non potrebbero essere più diverse. Dopo cinquant’anni le felci occupano il 20% dell’una e il 10% dell’altra. Dopo cento anni ne occupano il 12% e l’11%. Chi arrivasse allora non saprebbe più dire quale delle due fosse stata un bosco. Ciascuna ha dimenticato il proprio inizio, senza che l’altra le abbia comunicato nulla.
+
 Siano $F$, $B$ e $A$ le tre quote, con somma uno. Poiché $B + A = 1 - F$, le prime due equazioni diventano
 
 $$F' = d - (a + d) \, F, \qquad B' = a F - (b + d) \, B$$
 
-con $a = 0{,}04$ e $b = 0{,}02$. L’equilibrio si legge direttamente,
+con $a = 0{,}04$ e $b = 0{,}02$. Il vento aggiunge ogni anno la stessa quantità di terreno libero, e ciò che si perde è proporzionale a quanto c’è. Dove le felci sono molte ne scompaiono più di quante ne compaiano, dove sono poche avviene l’inverso. L’equilibrio si legge direttamente,
 
 $$F^* = \frac{d}{a + d}, \qquad B^* = \frac{a \, F^*}{b + d}, \qquad A^* = 1 - F^* - B^*$$
 
-La differenza fra due storie qualunque segue le stesse equazioni senza il termine costante, e si estingue con i ritmi $a + d$ e $b + d$. Con $d = 0{,}005$ il più lento è $0{,}025$ all’anno, e la differenza si dimezza ogni $\log 2 / 0{,}025 \approx 28$ anni.
+Si sottragga ora l’equazione di una colata da quella dell’altra. Il termine costante $d$, comune a entrambe, scompare. La differenza fra due storie ha soltanto perdite e nessun rifornimento, e si estingue con i ritmi $a + d$ e $b + d$. Con $d = 0{,}005$ il più lento è $0{,}025$ all’anno, e la differenza si dimezza ogni $\log 2 / 0{,}025 \approx 28$ anni.
 ```
 
 Chi vedesse boschi nati da inizi diversi giungere tutti alla stessa composizione penserebbe a una meta. Ludwig von Bertalanffy chiamò *equifinalità* questa proprietà, e nel 1950 la indicò come il tratto che fa apparire i viventi guidati da uno scopo. La tabella di Horn la possiede, e in essa si cercherebbe invano una misura dello scarto, un valore di riferimento, un confronto. Il regolatore del capitolo 1 corregge un errore. Un bosco di questo genere dimentica il proprio inizio. L’effetto visibile è lo stesso, e per distinguere i due casi bisogna conoscere i legami.
@@ -158,11 +160,17 @@ show "specie nuove in mezzo secolo" newcomers(N);
 Ogni riga del disegno è una specie, e i tratti segnano gli anni in cui è presente. La curva sotto di esse sale per una trentina d’anni e poi oscilla intorno a 22, secondo la previsione, mentre le righe continuano ad accendersi e a spegnersi come se nulla fosse stato raggiunto. In trenta ripetizioni la media è di 22 specie, e il 63% di quelle presenti alla fine mancava cinquant’anni prima. Su un’isola più lontana, dove gli arrivi sono un terzo, le specie sono 10. Su una più piccola, dove le scomparse sono doppie, sono 14.
 
 ```calcolo titolo="Il numero e il ricambio"
-Sulla costa vi sono $P$ specie. Ciascuna, se manca, arriva con probabilità $i$ all’anno, e se è presente scompare con probabilità $e$. In media il numero $S$ varia ogni anno di $i (P - S) - e S$, e si ferma a
+Con venti specie sull’isola ne mancano quaranta, e ogni anno in media ne arrivano 1,2 e ne scompare una. Il numero aumenta. Con trenta ne arrivano 0,9 e ne scompaiono 1,5, e il numero diminuisce. Fra venti e trenta vi è un valore al quale arrivi e scomparse sono pari.
+
+Sulla costa vi siano $P$ specie. Ciascuna, se manca, arriva con probabilità $i$ all’anno, e se è presente scompare con probabilità $e$. In media il numero $S$ varia ogni anno di $i (P - S) - e S$, e si ferma a
 
 $$S^* = P \, \frac{i}{i + e}$$
 
-Con $P = 60$, $i = 0{,}03$ ed $e = 0{,}05$ si ottiene $22{,}5$. All’equilibrio scompaiono ogni anno $e S^* \approx 1{,}1$ specie, e altrettante arrivano. Uno scarto si riduce ogni anno della frazione $i + e$, e il tempo di ritorno è $1/(i + e) = 12{,}5$ anni. Le specie sono indipendenti, e il loro numero segue una distribuzione binomiale con varianza $P \, i e / (i + e)^2 \approx 14$, che corrisponde a oscillazioni di circa quattro specie.
+Con $P = 60$, $i = 0{,}03$ ed $e = 0{,}05$ si ottiene $22{,}5$. All’equilibrio scompaiono ogni anno $e S^* \approx 1{,}1$ specie, e altrettante arrivano.
+
+Si guardi ora una sola di esse, una felce o un ragno. Quando è sull’isola vi resta in media vent’anni, quando manca ne trascorre in media trentatré prima di ritornare. È dunque presente per tre ottavi del tempo, e tre ottavi di sessanta fanno 22,5. La felce non conosce alcun equilibrio, perché è presente oppure assente. L’equilibrio appartiene al numero, che nessuna delle sessanta specie potrebbe descrivere.
+
+Uno scarto si riduce ogni anno della frazione $i + e$, e il tempo di ritorno è $1/(i + e) = 12{,}5$ anni. Le specie sono indipendenti, e il loro numero segue una distribuzione binomiale con varianza $P \, i e / (i + e)^2 \approx 14$, che corrisponde a oscillazioni di circa quattro specie.
 ```
 
 Nelle lagune della Florida vi sono isolotti di mangrovie abbastanza piccoli da poter essere chiusi sotto un telone. Daniel Simberloff e Wilson vi contarono gli insetti e i ragni, poi li svuotarono con un insetticida e attesero. Dopo 250 giorni il numero delle specie era di nuovo vicino a quello di prima, tranne che sull’isolotto più lontano dalla costa. Le specie erano in buona parte altre.
@@ -268,9 +276,11 @@ Il raccolto di un prato con una, quattro e sedici specie. In ogni caso ciascuna 
 ```
 
 ```calcolo titolo="La varianza di una somma"
-Un prato contiene $n$ specie, ciascuna con lo stesso raccolto medio e con deviazione $\sigma$. Se le annate di specie diverse sono indipendenti, la deviazione del raccolto complessivo, in rapporto alla media, è $\sigma / \sqrt{n}$. Con quattro specie si dimezza, con sedici si riduce a un quarto.
+Una specie dà ogni anno 50 oppure 150, secondo l’esito di una moneta. In media dà 100, e non li dà mai: ogni annata se ne discosta della metà. Si semini accanto a essa una seconda specie, che segua una moneta propria. In un anno su due le monete discordano, il raccolto è 200, e coincide con la media. Nessuna delle due piante è diventata più regolare, né ha modo di sapere che cosa faccia l’altra. La regolarità è comparsa nel prato.
 
-Se fra due specie qualunque la correlazione è $\rho$ si ha invece
+Un prato contenga $n$ specie, ciascuna con lo stesso raccolto medio e con deviazione $\sigma$. Se le annate di specie diverse sono indipendenti, la deviazione del raccolto complessivo, in rapporto alla media, è $\sigma / \sqrt{n}$. Con quattro specie si dimezza, con sedici si riduce a un quarto.
+
+Le due specie seguano invece la medesima moneta. Insieme daranno 100 oppure 300, e il prato sarà incostante quanto una specie sola. Fra questi due estremi stanno i casi reali, nei quali una parte della sorte è propria di ciascuna e una parte è comune. Se fra due specie qualunque la correlazione è $\rho$ si ha
 
 $$\sigma \sqrt{\frac{1}{n} + \left(1 - \frac{1}{n}\right) \rho}$$
 
@@ -341,7 +351,11 @@ Senza arrivi ogni anno rimane in media una frazione $1 - e$ delle specie.
 ```
 
 ```risposta
-L’equilibrio è $80 \cdot 0{,}04 / 0{,}10 = 32$ specie, e ogni anno ne scompaiono in media $0{,}06 \cdot 32 \approx 1{,}9$, sostituite da altrettante. Con arrivi dimezzati l’equilibrio è $80 \cdot 0{,}02 / 0{,}08 = 20$. Dimezzare gli arrivi non dimezza le specie, perché su un’isola meno popolata anche le scomparse sono meno. Senza arrivi rimangono in media $32 \cdot 0{,}94^t$ specie, cioè 17 dopo dieci anni, e la metà dopo $\log 0{,}5 / \log 0{,}94 \approx 11$ anni. Il termine costante è scomparso dall’equazione, e con esso ogni valore di equilibrio diverso da zero.
+Ogni specie è presente per una parte del tempo pari a $0{,}04 / 0{,}10$, e l’equilibrio è $80 \cdot 0{,}04 / 0{,}10 = 32$ specie. Ogni anno ne scompaiono in media $0{,}06 \cdot 32 \approx 1{,}9$, sostituite da altrettante.
+
+Con arrivi dimezzati l’equilibrio è $80 \cdot 0{,}02 / 0{,}08 = 20$. Dimezzare gli arrivi non dimezza le specie, perché su un’isola meno popolata anche le scomparse sono meno.
+
+Senza arrivi rimangono in media $32 \cdot 0{,}94^t$ specie, cioè 17 dopo dieci anni, e la metà dopo $\log 0{,}5 / \log 0{,}94 \approx 11$ anni. Nessuna specie scompare più rapidamente di prima. Il termine costante è scomparso dall’equazione, e con esso ogni valore di equilibrio diverso da zero. A tenere popolata l’isola era la costa.
 ```
 
 ### Esercizio: Un prato di sedici specie {#prato}
@@ -353,7 +367,11 @@ Si usi la formula della varianza di una somma, con $\rho = 0$ e poi con $\rho = 
 ```
 
 ```risposta
-Con annate indipendenti la deviazione è $0{,}4 / \sqrt{16} = 0{,}10$, il 10%. Con la correlazione è $0{,}4 \sqrt{1/16 + (15/16) \cdot 0{,}25} \approx 0{,}22$. Con infinite specie non scenderebbe sotto $0{,}4 \sqrt{0{,}25} = 0{,}20$. Le prime specie aggiunte riducono molto la variazione, e oltre una quindicina il vantaggio è quasi esaurito, perché resta la parte dovuta a una causa comune. Un prato vario è una buona difesa contro un insetto che attacca una specie, e una difesa modesta contro una siccità.
+Con annate indipendenti la deviazione è $0{,}4 / \sqrt{16} = 0{,}10$, il 10%. Con la correlazione è $0{,}4 \sqrt{1/16 + (15/16) \cdot 0{,}25} \approx 0{,}22$. Con infinite specie non scenderebbe sotto $0{,}4 \sqrt{0{,}25} = 0{,}20$.
+
+Da una specie a sedici la deviazione scende da 40 a 22 centesimi, e da sedici a infinite ne perde ancora due. Le prime specie aggiunte riducono molto la variazione, e oltre una quindicina il vantaggio è quasi esaurito, perché resta la parte dovuta alla pioggia, che è una moneta sola per tutte.
+
+Un prato vario è una buona difesa contro un insetto che attacca una specie, e una difesa modesta contro una siccità.
 ```
 
 ### Esercizio: L’isola consumata dal mare {#erosione}

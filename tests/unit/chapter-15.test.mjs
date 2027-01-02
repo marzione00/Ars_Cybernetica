@@ -85,5 +85,5 @@ test('i fiori grigi', () => {
   );
   const [{ state }] = sweep([1], {}, [0.01, 0.01, 0.01]);
   assert.equal(state.length, 3);
-  says('dà 22,9 gradi', 'si assesta a 26,3 gradi', 'a 29,5');
+  says('dà 22,9 gradi', 'La serra si assesta a 26,3', 'a 29,5');
 });

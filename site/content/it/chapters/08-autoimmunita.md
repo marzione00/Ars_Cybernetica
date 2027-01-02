@@ -43,11 +43,15 @@ Ilex chiese un confronto. Secondo i calcoli del capitolo 6 una scheda ostile, co
 La sproporzione ha una prima causa che non riguarda la durata. Una scheda dannosa scoperta presto si trova in poche macchine. Una scheda dell’isola scambiata per dannosa si trova in tutte quelle che la usano, e quanto più è utile tanto più è diffusa: le ventiquattro macchine delle cucine erano state fermate insieme perché obbedivano alla medesima scheda. Per la stessa ragione l’errore del 2010 fu disastroso. Il componente messo in quarantena era presente in ogni installazione di quel sistema.
 
 ```calcolo titolo="Arresto immediato o verifica preventiva"
-Sia $p$ la probabilità che un allarme sia fondato. Fermare subito costa $C$ quando l’allarme è falso. Attendere la verifica costa $D$ quando è fondato, perché nel frattempo la scheda si propaga. Conviene fermare subito se
+Di cento allarmi trentasette sono fondati, sessantatré no. Chi ferma subito ogni scheda segnalata commette sessantatré errori, e ciascuno costa ciò che quella scheda faceva. Chi attende la verifica li evita tutti, e paga trentasette ritardi, durante i quali una scheda dannosa si è propagata. Le due condotte si equivalgono quando un ritardo costa 1,7 volte un errore. Nessuna delle due è prudente per natura, perché ciascuna protegge da un danno ed espone all’altro.
+
+Sia $p$ la probabilità che un allarme sia fondato. Fermare subito costa $C$ quando l’allarme è falso, attendere costa $D$ quando è fondato. Conviene fermare subito se
 
 $$p \, D > (1 - p) \, C \qquad \text{cioè} \qquad \frac{D}{C} > \frac{1 - p}{p}$$
 
-Nell’ufficio del capitolo 7, su un’isola che sostituisce una scheda su cento al giorno, si scoprivano 0,213 schede estranee al giorno e si davano 0,37 falsi allarmi. Ne segue $p = 0{,}213 / 0{,}583 \approx 0{,}37$, e il rapporto a destra vale 1,7. L’arresto immediato è giustificato quando il danno di un ritardo supera di 1,7 volte quello di un errore. Per una scheda che si trova in una macchina sola la condizione si verifica di frequente. Per una che ne governa ventiquattro il costo $C$ è ventiquattro volte maggiore, e la condizione cade.
+I numeri dell’inizio sono quelli dell’ufficio del capitolo 7, su un’isola che sostituisce una scheda su cento al giorno. Vi si scoprivano 0,213 schede estranee al giorno e si davano 0,37 falsi allarmi. Ne segue $p = 0{,}213 / 0{,}583 \approx 0{,}37$, e il rapporto a destra vale 1,7.
+
+La formula è la stessa per ogni scheda, e le schede non sono uguali. Per una che si trova in una macchina sola la condizione si verifica di frequente. Per una che ne governa ventiquattro il costo $C$ è ventiquattro volte maggiore, e la condizione cade. Un ufficio che applicasse a tutte la medesima regola sbaglierebbe proprio con le più diffuse.
 ```
 
 Un allarme su tre, dunque, era fondato. In una rete di calcolatori la proporzione è di solito assai peggiore. Nel 1999 Stefan Axelsson fece il conto per una piccola installazione che registrava centomila eventi al giorno, due dei quali appartenenti a un’intrusione. Se il sistema riconosce ogni intrusione e sbaglia una volta ogni centomila eventi innocui, gli allarmi fondati sono due su tre. Se sbaglia una volta su mille sono due su cento, e nessuno, osserva l’autore, vi presterà più attenzione.
@@ -86,15 +90,17 @@ show "macchine colpite alla fine" x;
 Con una squadra da venti macchine al giorno e sessanta macchine colpite all’inizio il numero sale a 308 e vi rimane. Partendo da cinquanta scende a zero. La scheda è la stessa, la squadra è la stessa, e a decidere sono dieci macchine di differenza nel giorno in cui ci si accorge dell’accaduto. La soglia si trova a 52. La vista «Fasi» la mostra come il punto vuoto fra i due pieni.
 
 ```calcolo titolo="Le due soglie della squadra"
-Sia $x$ il numero di macchine colpite, $g$ il ritmo di crescita, $N$ il loro numero totale, $p$ il lavoro massimo della squadra, $K$ il numero di macchine colpite che la tiene occupata per metà. Il modello è
+Si tenga il registro di una giornata. Con sessanta macchine colpite la scheda ne conquista 12,75 e la squadra ne ripulisce 12: il numero cresce. Con quaranta la scheda ne conquista 9, la squadra ne ripulisce 10, e il numero diminuisce. Fra i due, a 52, guadagni e perdite sono uguali. Lo sono di nuovo a 308, dove la scheda trova poche macchine intatte e la squadra lavora già quanto può. Da un pareggio all’altro il segno cambia.
+
+Per trovare i pareggi con il calcolo sia $x$ il numero di macchine colpite, $g$ il ritmo di crescita, $N$ il loro numero totale, $p$ il lavoro massimo della squadra, $K$ il numero di macchine colpite che la tiene occupata per metà. Il modello è
 
 $$x' = g \, x \left( 1 - \frac{x}{N} \right) - \frac{p \, x}{K + x}$$
 
-Ponendo $u = x / K$, $\beta = p / (g K)$ e $\theta = K / N$ e misurando il tempo in unità $1/g$ si ottiene la forma di Nicolis e Prigogine,
+I parametri sono quattro, e quelli che contano sono due. Conviene contare le macchine in unità di $K$ e il tempo in unità di $1/g$. Ponendo $u = x / K$, $\beta = p / (g K)$ e $\theta = K / N$ si ottiene la forma di Nicolis e Prigogine,
 
 $$u' = u (1 - \theta u) - \frac{\beta \, u}{1 + u}$$
 
-Lo zero è sempre un equilibrio. Vicino a esso $u' \approx (1 - \beta) u$, e dunque è stabile quando $\beta > 1$. Gli altri equilibri risolvono $(1 - \theta u)(1 + u) = \beta$, cioè
+Lo zero è sempre un equilibrio. Vicino a esso $u' \approx (1 - \beta) u$, e quindi è stabile quando $\beta > 1$. Gli altri equilibri risolvono $(1 - \theta u)(1 + u) = \beta$, cioè
 
 $$\theta u^2 - (1 - \theta) u + (\beta - 1) = 0$$
 
@@ -102,7 +108,7 @@ Le soluzioni sono reali finché $\beta \leq \beta_c$, dove
 
 $$\beta_c = \frac{(1 + \theta)^2}{4 \theta}$$
 
-Quando $\theta < 1$ e $1 < \beta < \beta_c$ sono entrambe positive. La minore è la soglia, la maggiore è lo stato in cui la scheda si mantiene. Con $g = 0{,}25$, $K = 40$ e $N = 400$ si ha $\theta = 0{,}1$ e $\beta_c = 3{,}025$. In macchine al giorno le due condizioni diventano $p > 10$ e $p > 30{,}25$.
+Quando $\theta < 1$ e $1 < \beta < \beta_c$ sono entrambe positive. La minore è la soglia, la maggiore è lo stato in cui la scheda si mantiene. Con $g = 0{,}25$, $K = 40$ e $N = 400$ si ha $\theta = 0{,}1$ e $\beta_c = 3{,}025$. In macchine al giorno le due condizioni diventano $p > 10$ e $p > 30{,}25$. Con una squadra da venti $\beta = 2$, le soluzioni sono 1,30 e 7,70, e moltiplicandole per quaranta si ritrovano le 52 e le 308 macchine del registro.
 ```
 
 Le due condizioni rispondono a domande diverse. Una squadra che può ripulire più di dieci macchine al giorno impedisce a una scheda isolata di diffondersi; per liberare l’isola quando la scheda si è già diffusa ne occorrono più di trenta. Curare richiede tre volte il lavoro che sarebbe bastato a prevenire. Il rapporto dipende soltanto da $\theta$, e cresce quando la squadra si satura presto rispetto alle dimensioni dell’isola.
@@ -112,6 +118,8 @@ Il modello rappresentato come un pendio. Il numero delle macchine colpite scende
 ```
 
 ```avanzato titolo="L’origine della saturazione"
+Un uomo impiega un’ora a ripulire una macchina. Prima deve trovarla, e quando ve n’è una sola sull’isola occorrono quattro ore di ricerca: ne ripulisce una ogni cinque ore. Se le macchine colpite sono quattro la ricerca dura un’ora, e ne ripulisce una ogni due ore. Se sono quaranta la ricerca dura sei minuti, e il ritmo è di poco inferiore a una all’ora. Con quattrocento non cambierebbe quasi nulla. L’abbondanza abbrevia la ricerca e non abbrevia la riparazione, e oltre un certo numero l’uomo è occupato dal principio alla fine della giornata.
+
 Siano $E$ gli uomini liberi e $E_1$ quelli occupati, con $E + E_1 = E_t$ costante. Un uomo libero trova una macchina colpita con ritmo $k_1 x$ e la ripulisce con ritmo $k_2$. Il numero degli occupati segue l’equazione
 
 $$E_1' = k_1 (E_t - E_1) \, x - k_2 E_1$$
@@ -120,7 +128,9 @@ Se la ricerca e la riparazione sono molto più rapide della diffusione, $E_1$ si
 
 $$E_1 = \frac{E_t \, x}{K + x}, \qquad K = \frac{k_2}{k_1}$$
 
-e le macchine ripulite in un giorno sono $k_2 E_1 = p \, x / (K + x)$, con $p = k_2 E_t$. È il procedimento con il quale Leonor Michaelis e Maud Menten descrissero nel 1913 l’azione degli enzimi. L’approssimazione vale quando $x$ cambia lentamente rispetto ai tempi della squadra.
+e le macchine ripulite in un giorno sono $k_2 E_1 = p \, x / (K + x)$, con $p = k_2 E_t$. Nell’esempio $K$ è quattro, il numero di macchine per il quale ricerca e riparazione durano lo stesso tempo.
+
+È il procedimento con il quale Leonor Michaelis e Maud Menten descrissero nel 1913 l’azione degli enzimi. L’enzima ha il posto dell’uomo, la sostanza da trasformare quello della macchina colpita, e anche l’enzima, finché trasforma una molecola, non ne può accogliere un’altra. L’approssimazione vale quando $x$ cambia lentamente rispetto ai tempi della squadra.
 ```
 
 ## La strada del ritorno {#ritorno}
@@ -190,6 +200,8 @@ show "giornate di macchina perdute" 10 * c;
 Con le ventiquattro macchine delle cucine il numero sale a 52 in meno di una settimana, e le giornate perdute in undici giorni sono 528. Se l’errore ne avesse fermate sette tutto si sarebbe concluso da sé. La soglia si trova a 7,6. Il rilevatore responsabile era stato tolto dal servizio la prima mattina, e il provvedimento, per quanto giusto, era ormai privo di effetto. Gli allarmi avevano trovato in sé stessi la propria causa.
 
 ```calcolo titolo="La durata massima di una verifica"
+Dieci macchine sono ferme, e una verifica dura un giorno. Entro sera vengono tutte liberate. Nello stesso giorno, però, le loro anomalie ne fanno fermare altre dodici, e il numero sale. Se le macchine ferme sono cinque gli arresti nuovi sono tre o quattro, e il numero scende. Si ripeta il primo caso con verifiche di mezza giornata. Le dieci macchine provocano ancora arresti al ritmo di dodici al giorno, e vengono liberate al ritmo di venti. L’errore che prima si manteneva ora si spegne, e gli allarmi sono gli stessi.
+
 Sia $y$ il numero di macchine ferme, $A$ il massimo numero di arresti al giorno, $H$ il numero di macchine ferme che ne provoca la metà. Il modello è
 
 $$y' = \frac{A \, y^2}{H^2 + y^2} - \frac{y}{T}$$
@@ -198,7 +210,9 @@ Gli equilibri diversi da zero risolvono $A T y = H^2 + y^2$, e valgono
 
 $$y = \frac{A T \pm \sqrt{(A T)^2 - 4 H^2}}{2}$$
 
-Esistono soltanto se $A T \geq 2 H$. Con $A = 60$, $H = 20$ e $T = 1$ si ottengono 7,6 e 52,4. Lo zero è sempre stabile, perché per $y$ piccolo il termine quadratico è trascurabile. Gli allarmi si spengono sempre, qualunque sia il numero di macchine ferme, quando
+Con $A = 60$, $H = 20$ e $T = 1$ si ottengono 7,6 e 52,4, e infatti cinque macchine si trovano da una parte della soglia e dieci dall’altra. Lo zero è sempre stabile, perché per $y$ piccolo il termine quadratico è trascurabile.
+
+Gli equilibri esistono soltanto se $A T \geq 2 H$. Quando non esistono il numero delle macchine ferme può soltanto scendere, da qualunque valore parta. Ciò accade per
 
 $$T < \frac{2 H}{A} = \frac{40}{60} \text{ di giorno}$$
 
@@ -214,9 +228,13 @@ La durata minima di un errore perché gli allarmi si mantengano dopo la sua corr
 La figura considera un errore che continua a fermare macchine finché non viene corretto. Un errore da tre macchine al giorno può durare quattro giorni senza conseguenze permanenti, uno da venti deve essere corretto in meno di dieci ore. Al di sotto di 1,7 macchine al giorno nessuna durata è sufficiente a innescare gli allarmi.
 
 ```avanzato titolo="La necessità di due anomalie"
-Se per un allarme bastasse una sola anomalia, gli arresti sarebbero $A y / (H + y)$, e vicino allo zero varrebbero $(A / H) \, y$. Lo zero sarebbe allora stabile per $A T < H$ e instabile per $A T > H$. Nel primo caso ogni errore si spegnerebbe, nel secondo ogni errore, anche di una macchina sola, porterebbe allo stato con molte macchine ferme. Una soglia sul numero iniziale non esisterebbe.
+Si supponga che per un allarme basti una sola anomalia. Nell’isola dell’esempio ogni macchina ferma ne farebbe fermare altre tre al giorno. Con verifiche di un giorno, al posto di ciascuna ne resterebbero tre, e un solo errore riempirebbe l’isola. Con verifiche di sei ore ne resterebbero tre quarti, e qualunque errore si spegnerebbe. Il destino sarebbe deciso dalla durata della verifica, e la grandezza dell’errore non avrebbe alcuna importanza.
 
-Con due anomalie lo zero resta stabile per ogni $T$. La richiesta di una conferma, introdotta nel capitolo 7 per ridurre i falsi allarmi, protegge dagli errori piccoli e crea la possibilità di uno stato acceso, raggiungibile soltanto con un errore grande. Nel modello della squadra i due stati nascono invece dalla saturazione di ciò che riporta verso lo zero. Le due strade conducono alla medesima struttura.
+Si richiedano ora due anomalie nello stesso luogo. Una macchina ferma da sola ne provoca una ogni sei o sette giorni, perché è raro che due cause indipendenti si incontrino quando entrambe sono rare. Dieci macchine ferme, che sono dieci volte tante, ne provocano ottanta volte tante. La grandezza dell’errore ha acquistato un peso.
+
+Con le formule, nel primo caso gli arresti sarebbero $A y / (H + y)$, e vicino allo zero varrebbero $(A / H) \, y$. Lo zero sarebbe stabile per $A T < H$ e instabile per $A T > H$, e una soglia sul numero iniziale non esisterebbe. Con due anomalie lo zero resta stabile per ogni $T$.
+
+La richiesta di una conferma, introdotta nel capitolo 7 per ridurre i falsi allarmi, protegge dagli errori piccoli e crea la possibilità di uno stato acceso, raggiungibile soltanto con un errore grande. Nel modello della squadra i due stati nascono invece dalla saturazione di ciò che riporta verso lo zero. Le due strade conducono alla medesima struttura, e chi ne vedesse soltanto la forma non saprebbe dire quale sia stata percorsa.
 ```
 
 Il parallelo con le malattie autoimmuni va mantenuto entro i suoi limiti. Un tessuto danneggiato libera molecole che di solito restano nascoste, le quali possono provocare nuove reazioni contro lo stesso tessuto, e vi è dunque un anello simile a quello delle macchine ferme. Il modello mostra che un anello di questo tipo basta a produrre un esito acuto e uno cronico partendo dallo stesso meccanismo. Se ciò accada in una data malattia, e con quali valori, lo può stabilire soltanto l’esperienza.
@@ -257,11 +275,15 @@ Senza freno le macchine ferme rimangono 52. Con un’intensità di 0,02 si stabi
 Il secondo cursore mostra il prezzo. Se una vera epidemia richiede quaranta arresti al giorno, l’ufficio senza freno mantiene ferme 98 macchine, quello con il freno 35. La regola non distingue gli arresti necessari da quelli superflui, e attenua entrambi. I tumori si avvantaggiano di questa cecità: alcuni attirano i linfociti regolatori in gran numero, e se ne servono come di una protezione. La ricerca di terapie procede perciò in due direzioni opposte, rafforzare il freno nelle malattie autoimmuni e indebolirlo intorno ai tumori.
 
 ```avanzato titolo="L’intensità minima del freno"
-In uno stato permanente $z = y$. Senza arresti necessari e con $T = 1$ un equilibrio diverso da zero soddisfa
+Il freno deve spegnere gli allarmi qualunque sia il numero delle macchine ferme, e ogni numero richiede un freno diverso. Con dieci macchine ferme è sufficiente un’intensità di 0,020. Con venti occorre 0,025, con trenta 0,013. Chi lo regolasse osservando soltanto il caso di trenta macchine crederebbe di avere provveduto, e il numero, scendendo, si arresterebbe a metà strada, dove il freno è troppo debole. Occorre soddisfare il caso più esigente.
+
+In uno stato permanente il freno ha avuto il tempo di adeguarsi, e $z = y$. Senza arresti necessari e con $T = 1$ un equilibrio diverso da zero soddisfa
 
 $$\frac{A \, y}{H^2 + y^2} = 1 + g \, y \qquad \text{cioè} \qquad g = \frac{A}{H^2 + y^2} - \frac{1}{y}$$
 
-Il freno elimina lo stato acceso quando $g$ supera il massimo del secondo membro. Con $A = 60$ e $H = 20$ il massimo si trova a $y \approx 14{,}7$ e vale $0{,}029$. Il ritardo non compare nel risultato, perché riguarda soltanto la rapidità con cui lo stato viene raggiunto. Un ritardo lungo rispetto alle verifiche lascia tuttavia crescere di più il numero delle macchine ferme prima che il freno intervenga.
+Il secondo membro è l’elenco dei freni richiesti, uno per ogni valore di $y$. Lo stato acceso scompare quando $g$ ne supera il massimo. Con $A = 60$ e $H = 20$ il massimo si trova a $y \approx 14{,}7$ e vale $0{,}029$.
+
+Il ritardo non compare nel risultato. Il calcolo domanda se uno stato possa durare, e a questa domanda la rapidità con cui lo si raggiunge è indifferente. Per chi si trova sull’isola non lo è: un ritardo lungo rispetto alle verifiche lascia crescere di più il numero delle macchine ferme prima che il freno intervenga.
 ```
 
 ## La distribuzione graduale {#scaglioni}
@@ -300,6 +322,10 @@ Le due perdite e la loro somma. Il minimo si trova dove sono uguali.
 ```
 
 ```calcolo titolo="La distribuzione più conveniente"
+Si distribuisca un aggiornamento in un solo giorno. Se è difettoso il difetto raggiunge un quarto delle macchine prima di essere riconosciuto, e su quattrocento se ne perdono in media due. Si impieghino dieci giorni in luogo di uno. La perdita dovuta al difetto si riduce a un decimo, e si decuplica quella dovuta all’attesa. Ogni allungamento toglie da una parte e aggiunge dall’altra, e il prodotto delle due perdite non cambia mai.
+
+Fra tutti i rettangoli di una data superficie il quadrato ha il perimetro minore. Le due perdite sono i lati di un rettangolo di superficie fissa, e la loro somma è minima quando sono uguali.
+
 Sia $W$ la durata della distribuzione, $q$ la probabilità di un difetto, $T_d$ il tempo necessario a riconoscerlo, $i$ la probabilità giornaliera che una macchina non aggiornata venga colpita. Se la distribuzione è uniforme e $W > T_d$, la perdita media per macchina è
 
 $$\ell(W) = q \, \frac{T_d}{W} + \frac{i \, W}{2}$$
@@ -308,7 +334,7 @@ La derivata si annulla quando i due termini sono uguali, cioè per
 
 $$W^* = \sqrt{\frac{2 \, q \, T_d}{i}}$$
 
-Con $q = 0{,}02$, $T_d = 1/4$ e $i = 0{,}0004$ si ha $W^* = \sqrt{25} = 5$ giorni. Il calcolo attribuisce lo stesso danno a una macchina guasta e a una colpita. Se la prima costa $r$ volte la seconda, $W^*$ cresce di $\sqrt{r}$.
+Con $q = 0{,}02$, $T_d = 1/4$ e $i = 0{,}0004$ si ha $W^* = \sqrt{25} = 5$ giorni. Il calcolo attribuisce lo stesso danno a una macchina guasta e a una colpita. Se la prima costa $r$ volte la seconda, $W^*$ cresce di $\sqrt{r}$: un guasto quattro volte più costoso raddoppia la durata conveniente.
 ```
 
 La radice quadrata rende la scelta meno delicata di quanto sembri. Una minaccia quattro volte più frequente dimezza il tempo conveniente, e chi sbagliasse la durata di un fattore due aumenterebbe la perdita di un quarto soltanto. Durante un’epidemia la situazione cambia. Se le macchine esposte vengono colpite cento volte più spesso, il tempo si riduce a mezza giornata, e la fretta diventa ragionevole. Il torto di una distribuzione immediata sta nel trattare come un’emergenza ciascun giorno ordinario.
@@ -362,7 +388,11 @@ Per la seconda parte $\beta = 2$, e occorre risolvere $\theta u^2 - (1 - \theta)
 ```
 
 ```risposta
-Si ha $\theta = 30 / 300 = 0{,}1$ e $g K = 6$. Per prevenire bastano più di 6 macchine al giorno, per curare ne occorrono più di $3{,}025 \cdot 6 \approx 18{,}2$. Il rapporto è lo stesso di Themis, perché $\theta$ è uguale. Con dodici macchine al giorno $\beta = 2$ e l’equazione ha le soluzioni $u = (0{,}9 \pm \sqrt{0{,}41}) / 0{,}2$, cioè 1,30 e 7,70. La soglia si trova a 39 macchine, lo stato permanente a 231.
+Le grandezze dell’isola contano per i loro rapporti. Si ha $\theta = 30 / 300 = 0{,}1$, come su Themis, e $g K = 6$ macchine al giorno. Per prevenire bastano più di 6 macchine al giorno, per curare ne occorrono più di $3{,}025 \cdot 6 \approx 18{,}2$. Il rapporto fra i due numeri è quello di Themis, perché dipende da $\theta$ soltanto.
+
+Con dodici macchine al giorno $\beta = 2$, e l’equazione ha le soluzioni $u = (0{,}9 \pm \sqrt{0{,}41}) / 0{,}2$, cioè 1,30 e 7,70. Sono le stesse che il capitolo aveva trovato per una squadra da venti su un’isola di quattrocento macchine. Moltiplicandole per trenta la soglia si trova a 39 macchine, lo stato permanente a 231.
+
+Le due isole sono diverse per dimensioni, per scheda e per squadra. Misurate in unità di $K$ sono la stessa isola.
 ```
 
 ### Esercizio: Il tempo disponibile per una verifica {#durata_verifica}
@@ -378,7 +408,11 @@ Con $T = 1$ gli equilibri risolvono $y^2 - 48 y + 144 = 0$.
 ```
 
 ```risposta
-La durata massima è $2 H / A = 24 / 48$ di giorno, cioè dodici ore. Con verifiche di un giorno si ha $y = 24 \pm \sqrt{576 - 144} = 24 \pm 20{,}8$. Un errore che ferma quattro macchine innesca gli allarmi, uno che ne ferma tre si spegne, e lo stato permanente conta quasi 45 macchine. La soglia è più bassa di quella di Themis perché bastano dodici macchine ferme, invece di venti, a provocare metà degli allarmi possibili.
+Con dodici macchine ferme gli allarmi ne fermano 24 al giorno. È il punto più favorevole agli allarmi, e per spegnerli anche lì le dodici macchine devono essere liberate in mezza giornata. La formula conferma: la durata massima è $2 H / A = 24 / 48$ di giorno, cioè dodici ore.
+
+Con verifiche di un giorno si ha $y = 24 \pm \sqrt{576 - 144} = 24 \pm 20{,}8$. Un errore che ferma quattro macchine innesca gli allarmi, uno che ne ferma tre si spegne, e lo stato permanente conta quasi 45 macchine.
+
+La soglia è più bassa di quella di Themis, sebbene gli allarmi possibili siano meno numerosi. Bastano dodici macchine ferme, invece di venti, a provocarne la metà, e per un errore piccolo la prontezza degli allarmi conta più del loro numero.
 ```
 
 ### Esercizio: Una squadra senza limiti {#senza_limiti}

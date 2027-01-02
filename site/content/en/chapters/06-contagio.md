@@ -33,11 +33,15 @@ The descendants of a card. The strokes that reach no machine are links along whi
 ```
 
 ```calcolo titolo="One chance in two"
-The time that precedes the discovery and the one that precedes the passage of a copy are taken to have no memory. The first follows an exponential law with rate $\delta$, the second with rate $b$. The copy passes if the second is shorter than the first, that is, with probability
+Every day two four-sided dice are thrown. If the first gives one the machine is found out, if the second gives one the copy passes. The two dice are alike, and neither has any reason to succeed first: the copy precedes the discovery once in two times. The count overlooks the ties, which happen once in seven times. It is enough however to throw dice with more faces at shorter intervals, every hour, then every minute, for the ties to become as rare as one wishes.
+
+At the end of this passage the two times have no memory, and follow exponential laws, the first with rate $\delta$, the second with rate $b$. The copy passes if the second is shorter than the first, that is, with probability
 
 $$T = \int_0^\infty b \, e^{-b t} \, e^{-\delta t} \, dt = \frac{b}{b + \delta}$$
 
-With $b = \delta = 0.25$ per day the result is $T = 1/2$. When each machine has on average $k$ links placed at random, the mean number of machines struck by each one is
+With $b = \delta = 0.25$ per day the result is $T = 1/2$, as the symmetry required. The integral is of use when the two rates are different. If the copies passed twice as often the probability would be two thirds.
+
+So far a single link has been followed. When each machine has on average $k$ of them, placed at random, the mean number of machines struck by each one is
 
 $$R = k \, T$$
 
@@ -76,13 +80,17 @@ show "share of machines struck" x;
 The “Phases” view draws the difference between the two rates. With $R = 2$ it vanishes at two points: zero is unstable, because one machine struck is enough to move away from it, and fifty per cent is stable. As the slider is moved towards one, the second point slides towards the first and reaches it at the threshold. Below there remains only zero, which has become stable. The slider of the days changes how rapidly the point is reached and leaves the point where it is.
 
 ```calcolo titolo="The equilibrium share"
+Consider a hundred machines, of which fifty have been struck. With $R = 2$ and a discovery every four days, each of the fifty makes on average half a contact a day: there are twenty-five contacts, and half of them fall on machines already struck. The new ones are twelve and a half. On the same day one in four is found out, that is twelve and a half. The number stays where it was.
+
+Repeat the count with twenty machines struck. The contacts are ten, eight of them with untouched machines, the discoveries five, and the number grows. With eighty the contacts are forty, only eight succeed, the discoveries are twenty, and the number decreases. From both sides one returns to fifty.
+
 Let $x$ be the share of machines struck, $\beta$ the number of contacts per day that can pass on the card, $\delta$ the rate of discovery. The model is
 
 $$x' = \beta \, x (1 - x) - \delta \, x = \delta \, x \, (R - 1 - R \, x), \qquad R = \frac{\beta}{\delta}$$
 
 The rate is zero for $x = 0$ and for $x = 1 - 1/R$. The second value is positive only if $R > 1$. With $R = 2$ it is $1/2$, with $R = 5$ it is $4/5$.
 
-In this model every contact takes place with a machine chosen at random among all of them, and $\beta$ never decreases. In a network with four fixed links the same pair can exchange the same copy several times, and the repeated passages strike no new machine. For this reason the previous calculation counted the probability of a first passage.
+The model supposes that every contact takes place with a machine chosen at random among all of them, and that $\beta$ never decreases. In a network with four fixed links the same pair can exchange the same copy several times, and the repeated passages strike no new machine. This is the reason why the previous calculation counted the probability of a first passage.
 ```
 
 An imperfect defence can be enough. Kephart and White stressed this consequence of the threshold from the article of 1991 onwards: to make a virus disappear one need not discover it every time nor prevent every contact, and it is sufficient that the two things, taken together, bring $R$ below one. The greater part of the viruses observed was already in that condition. They were discovered too soon, or copied too seldom, to be able to spread.
@@ -121,15 +129,19 @@ show "threshold" 1 / R;
 With $R = 2$, 20% of the machines are never reached. Each machine struck comes into contact with the same number of others from the first day to the last, but a growing part of them has already been cleaned and rejects the card, so that the number of new machines struck by each is $R$ multiplied by the share still vulnerable. When the share falls to $1/R$ the product is one, the machines struck stop increasing and from then on diminish. The contagion consumes what it feeds on. The “Loop” view shows it as a negative feedback between the two quantities.
 
 ```calcolo titolo="The final size of the contagion"
-Dividing the second equation by the first eliminates time,
+Suppose that of a hundred machines sixty are struck in all. With $R = 2$ each of them makes on average two contacts, which are a hundred and twenty and fall at random. A machine receives 1.2 of them on average, and receives none with probability $e^{-1.2} = 0.30$. The machines spared would be thirty and those struck seventy, against the hypothesis. Suppose instead that those struck are eighty. The contacts are 160, a machine is spared with probability $e^{-1.6} = 0.20$, and those struck are eighty. The number has passed the examination.
 
-$$\frac{dy}{dx} = -1 + \frac{1}{R \, x}$$
-
-and integrating from the beginning, when $x \approx 1$ and $y \approx 0$, gives $x + y - \frac{1}{R} \ln x = 1$. At the end $y$ is zero again. Writing $z = 1 - x$ for the share struck in all, the equation that remains is
+The share $z$ struck in all is therefore the one that reproduces itself:
 
 $$z = 1 - e^{-R z}$$
 
-For $R \leq 1$ the only solution is zero. For $R = 2$ there is a second one, $z \approx 0.797$, which can be found in a few attempts. Starting from 0.8 one computes $1 - e^{-1.6} = 0.798$, and by repeating the step the value settles at the third digit.
+The same equation is reached from the model. Dividing the second equation by the first eliminates time,
+
+$$\frac{dy}{dx} = -1 + \frac{1}{R \, x}$$
+
+and integrating from the beginning, when $x \approx 1$ and $y \approx 0$, gives $x + y - \frac{1}{R} \ln x = 1$. At the end $y$ is zero again, and it is enough to write $z = 1 - x$.
+
+For $R \leq 1$ the only solution is zero. For $R = 2$ there is a second one, $z \approx 0.797$, which is found by continuing the examination: from 0.8 one passes to $1 - e^{-1.6} = 0.798$, and by repeating the step the value settles at the third digit.
 
 The largest share struck at the same moment occurs for $x = 1/R$ and is $1 - \frac{1}{R} - \frac{\ln R}{R}$, that is, 15% with $R = 2$.
 ```
@@ -143,11 +155,15 @@ The share of machines struck in all as $R$ varies. The circles are means of simu
 The figure shows why the surroundings of the threshold are the place where it is worth intervening. To bring $R$ from four to three saves four machines in a hundred. To bring it from 1.5 to one saves fifty-eight. The same effort yields little against a fast contagion, and much against one that barely sustains itself.
 
 ```avanzato titolo="Preventive protection"
-If a share $q$ of the machines is protected before the card arrives, chosen at random, each machine that has been struck finds only $1 - q$ of them vulnerable, and the contagion does not take hold when $R (1 - q) \leq 1$, that is, for
+With $R = 2$ a machine that has been struck strikes two, the two strike four, the four eight. Protect one machine in two, chosen at random. Of the two contacts of each one falls into the void, and a machine that has been struck leaves only one behind it. The sequence becomes 1, 1, 1, and at the first misfortune it breaks off. With $R = 3$ two in three must be protected, with $R = 10$ nine in ten.
+
+In general, if the share protected before the card arrives is $q$, each machine that has been struck finds only $1 - q$ of them vulnerable, and the contagion does not take hold when $R (1 - q) \leq 1$, that is, for
 
 $$q \geq 1 - \frac{1}{R}$$
 
-With $R = 2$ half of them is enough. The others are defended although nobody has touched them, because the card finds no way of getting there. The condition assumes contacts that are spread evenly. The next sections show two cases in which it is wrong, the first in favour of the defender, the second against.
+With $R = 2$ half of them is enough. The other half is defended although nobody has touched it, because the card finds no way of getting there. Anyone who examined one of these machines would find no defence in it. The protection lies in its neighbours, and to see it one must look at the network.
+
+The condition assumes contacts that are spread evenly. The next sections show two cases in which it is wrong, the first in favour of the defender, the second against.
 ```
 
 ## The second card {#caso}
@@ -180,7 +196,13 @@ The first sample is that of the second card, which strikes 285 machines, 71% of 
 The mean of the thirty samples is 48%, a share that none of them shows. The formula of Kermack and McKendrick predicted 80%, and agrees with the mean of only those cases in which the contagion took hold. It describes what happens when the machines struck are already numerous, and is silent on the probability of getting there.
 
 ```avanzato titolo="The probability that the line of descent breaks off"
-Let $q$ be the probability that the descendants of a machine that has been struck die out. A machine found out after the time $t$ has passed the card along each link with probability $u = 1 - e^{-b t}$, which is the same for all its links. If the number of these follows a Poisson law with mean $k$, the machines struck are $k u$ on average, and the line dies out with probability $e^{-k u (1 - q)}$. When $b = \delta$ the variable $u$ is uniformly distributed between zero and one, and
+Begin with a simpler card, which in every machine strikes two others with probability $3/4$, none with probability $1/4$. Its line of descent dies out in two ways. The first machine strikes none; or it strikes two, and the lines of both die out. If $q$ is the probability sought,
+
+$$q = \frac{1}{4} + \frac{3}{4} \, q^2$$
+
+and the solution smaller than one is a third. The unknown appears on both sides of the equation, because a line of descent is made of lines of descent of the same kind.
+
+In the network of the island the reasoning is the same, and what changes is the number of the machines struck. A machine found out after the time $t$ has passed the card along each link with probability $u = 1 - e^{-b t}$, which is the same for all its links. If the number of these follows a Poisson law with mean $k$, the machines struck are $k u$ on average, and the line dies out with probability $e^{-k u (1 - q)}$. When $b = \delta$ the variable $u$ is uniformly distributed between zero and one, and
 
 $$q = \int_0^1 e^{-k u (1 - q)} \, du = \frac{1 - e^{-k (1 - q)}}{k (1 - q)}$$
 
@@ -212,11 +234,15 @@ The four links were an average between very different values. Cyperus noticed it
 Networks grown in this way were described in 1999 by Albert-László Barabási and Réka Albert. Shortly afterwards Romualdo Pastor-Satorras and Alessandro Vespignani examined the reports of 814 viruses collected between 1996 and 2000, and noted that many survived for months although they were very rare. In a uniform network such persistence would require each of them to be, by a coincidence, just above the threshold. In a network with a few nodes that have very many links the coincidence becomes superfluous, because the threshold is lowered, and tends to zero as the network grows.
 
 ```calcolo titolo="The mean degree of the neighbours"
-A machine with $k$ links is reached in $k$ different ways. Going along a link chosen at random, one therefore arrives more easily at a machine that has many, and the mean number of other links that are found there is
+In a village of five people the innkeeper knows everybody, and each of the other four knows only the innkeeper. On average an inhabitant has 1.6 acquaintances. Now ask a person to point to one of his own acquaintances, that is, go along a link instead of choosing at random: four times in five one arrives at the innkeeper. The links have eight ends, four of which are his. Whoever stands at the end of a link has on average 2.5 acquaintances, and when the one from which one has come is taken away 1.5 remain.
+
+A machine with $k$ links is reached in $k$ different ways, and the card, which travels along the links, meets the innkeepers more often than their rarity would lead one to believe. The mean number of other links that it finds on its arrival is
 
 $$\kappa = \frac{\langle k (k - 1) \rangle}{\langle k \rangle}$$
 
-where the brackets indicate the mean over all the machines. The card spreads if $T \kappa > 1$. In the random network of the previous bench $\kappa$ is about 3.9, close to the mean number of links, and the threshold for $T$ is around a quarter. In the network with the storerooms, which has the same mean, $\kappa$ exceeds eight and the threshold falls below one eighth.
+where the brackets indicate the mean over all the machines. In the village one finds $12/8 = 1.5$ again.
+
+The card spreads if $T \kappa > 1$. In the random network of the previous bench $\kappa$ is about 3.9, close to the mean number of links, and the threshold for $T$ is around a quarter. In the network with the storerooms, which has the same mean, $\kappa$ exceeds eight and the threshold falls below one eighth.
 
 The rule assumes that the links of a machine lead in independent directions. In the network of neighbours $\kappa$ is 2.8, and with $T = 1/2$ one would expect a wide spread. The neighbours of a machine, however, are often neighbours of one another, the roads join again, and the contagion remains smaller.
 ```
@@ -288,9 +314,13 @@ With the slider of the checks at zero the first sample strikes 330 machines. Wit
 The two measures act in different ways. A quicker discovery shortens the life of every card, one by one. The alarm makes the first discovery count for all the cards related to the one that was found: the larger the group, the more likely it is that one of its members will be discovered early, and with it the others.
 
 ```avanzato titolo="An immediate signal removes the threshold"
-Consider a population without limits in which every machine that has been struck strikes others at the rate $\beta$ and is found out at the rate $\delta$, and suppose that the first discovery has all the descendants cleaned at once. When the machines struck are $n$, the next event is either a new contagion, at the rate $n \beta$, or the first discovery, at the rate $n \delta$. The factor $n$ cancels out, and the probability that it is a contagion is always $\beta / (\beta + \delta)$. The number $N$ of machines struck before the discovery therefore follows a geometric law,
+An urn contains two black balls and a white one. A ball is drawn, put back, another is drawn, until the white one comes out. On average three draws are needed. Every black ball represents a new contagion, the white one the first discovery, after which all the machines struck are cleaned at once.
+
+It will be objected that the machines struck increase, and the contagions with them, while the urn stays the same. But the occasions of being found out increase in the same measure. In a population without limits in which every machine that has been struck strikes others at the rate $\beta$ and is found out at the rate $\delta$, when the machines struck are $n$ the next event is either a contagion, at the rate $n \beta$, or a discovery, at the rate $n \delta$. The factor $n$ cancels out, and the probability that it is a contagion is always $\beta / (\beta + \delta)$. The number $N$ of machines struck before the discovery follows a geometric law,
 
 $$P(N = n) = \frac{\delta}{\beta + \delta} \left( \frac{\beta}{\beta + \delta} \right)^{n - 1}, \qquad \langle N \rangle = 1 + \frac{\beta}{\delta} = 1 + R$$
+
+The urn of the beginning is the case $R = 2$, which without the signal would have struck four fifths of the network and with the signal strikes three machines.
 
 The mean is finite for every $R$. Without a signal the mean number of machines struck is the sum $1 + R + R^2 + \dots = 1 / (1 - R)$ for $R < 1$, and it diverges at the threshold. A signal with a finite speed lies between the two cases. In the network of the bench, with a hundred checks a day, an incident strikes on average between four and five machines.
 ```
@@ -356,7 +386,11 @@ The condition $6 b / (b + \delta) = 1$ gives $\delta$. For the protection use $q
 ```
 
 ```risposta
-With $b = \delta$ we have $T = 1/2$ and $R = 3$. For $R$ to fall to one, $T = 1/6$ is needed, that is, $\delta = 5 b = 0.5$ per day. The discovery should take place after two days on average, a fifth of the initial time. The share to be protected is $1 - 1/3$, two machines out of three. Reducing to a third the number of machines struck by each one thus requires a discovery five times as fast, because $T$ approaches $b/\delta$ only when the discovery is already much faster than the contagion.
+The two rates are equal, $b = \delta$, and a copy passes along a link once in two times. With six links $T = 1/2$ and $R = 3$.
+
+Change the discovery alone. For $R$ to fall to one $T = 1/6$ is needed, that is, a discovery that precedes the copy five times in six, and is therefore five times as fast: $\delta = 5 b = 0.5$ per day. It should take place after two days on average, a fifth of the initial time. Change the protection alone. The share is $1 - 1/3$, two machines out of three.
+
+To reduce to a third the machines struck by each one a discovery three times as fast is not enough. It would give $T = 1/4$ and $R = 1.5$. The probability $T$ approaches $b/\delta$, and decreases in proportion, only when the discovery is already much faster than the contagion.
 ```
 
 ### Exercise: The first discovery {#prima_scoperta}
@@ -368,7 +402,11 @@ Here $\beta = 3$ and $\delta = 0.5$. All that matters is which of the two events
 ```
 
 ```risposta
-A new contagion precedes the first discovery with probability $3 / 3.5 = 6/7$, whatever the number of machines already struck. The incident stays limited to one machine if the discovery takes place at once, with probability $1/7$. The mean number of machines struck is $1 + \beta / \delta = 7$. Without a signal $R$ would be 6, and the contagion would almost always take hold.
+Every machine that has been struck strikes three a day, and is found out at the rate 0.5. In the urn there are six black balls for each white one. A new contagion precedes the first discovery with probability $3 / 3.5 = 6/7$, whatever the number of machines already struck.
+
+The incident stays limited to one machine if the white ball comes out at the first draw, with probability $1/7$. The mean number of machines struck is $1 + \beta / \delta = 7$.
+
+Without a signal $R$ would be 6, and the contagion would almost always take hold. The machines are the same in the two cases, and none has become more attentive. What has changed is what one discovery means for the others.
 ```
 
 ### Exercise: Immunity after recovery {#non_torna}

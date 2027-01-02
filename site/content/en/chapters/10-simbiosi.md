@@ -107,7 +107,9 @@ show "gain of the host" 0.5 - a * x - b * (1 - x);
 With eight houses inherited out of ten the mild prevail, and the host gains 0.3. With six out of ten the aggressive prevail, and the host loses as much. The passage takes place around seven. In neither case has the lodger changed its character. Each variety always does the same thing, and the road of transmission decides which of the two remains.
 
 ```calcolo titolo="The threshold of alliance"
-A lodger that presses with intensity $a$, between zero and one, gives its host a benefit $b$ and takes away $c a$. If it passes by inheritance it grows together with the house. If it passes by contagion the number of houses reached is proportional to $a$, and the growth to its logarithm. The gain is
+A lodger can press little or much on the house that receives him. To press benefits him when he passes from house to house by contagion, and harms him when the house is all that he will leave to his descendants. Take ten houses, eight of which are occupied by inheritance. The most suitable pressure for the lodger is 0.25, and to the host there remains an advantage of 0.25. If the inherited houses are six, the most suitable pressure rises to 0.67, and the host loses 0.17. In the two cases the lodger has carried out the same calculation.
+
+The calculation is this. A lodger that presses with intensity $a$, between zero and one, gives its host a benefit $b$ and takes away $c a$. In the example $b = 0.5$ and $c = 1$. If it passes by inheritance it grows together with the house. If it passes by contagion the number of houses reached is proportional to $a$, and the growth to its logarithm. Calling $v$ the inherited share, the gain is
 
 $$g(a) = v \, (b - c a) + (1 - v) \ln a$$
 
@@ -119,7 +121,7 @@ as long as the value does not exceed one. To the host there remains $b - c a^* =
 
 $$v > \frac{1}{1 + b}$$
 
-With $b = 0.5$ the threshold is two thirds. The cost $c$ has disappeared from the condition. A lodger that is more troublesome at equal pressure presses less, and the total harm remains the same.
+With $b = 0.5$ the threshold is two thirds. The cost $c$ has disappeared from the condition. Let the harm that each unit of pressure provokes be doubled: it suits the lodger to press half as much, and the total harm remains what it was. Where interests are divided, the nuisance of the inhabitant is fixed by the way through which he came in.
 ```
 
 ```figura nome=mitezza
@@ -131,9 +133,13 @@ James Bull, Ian Molineux and William Rice put it to the test in 1991, with a vir
 The threshold is a relative of that of chapter 6, and acts on another quantity. There it decided whether an infection spreads, here it decides what it becomes. The mitochondria occupy the end of the scale: they pass from a cell to its daughter, and in almost all animals from a mother to her children. For them contagion no longer exists. The interest of the cell and their own are almost the same thing.
 
 ```avanzato titolo="Almost the same thing"
-The adverb is no mere caution. A mitochondrion that passes only through the mother gains nothing from males, and a variant that damaged them without harming females would meet no obstacle. In some plants there are variants of this kind, which make the pollen sterile, and the genes of the nucleus carry others that cancel their effect. The contest of chapter 9 thus goes on indoors, after more than a billion years of living together.
+The adverb is no mere caution. Think of a mother who has two daughters and two sons. Her mitochondria pass to all four, and from the two sons they will pass to nobody else. A variant that halved the fertility of males would leave to the next generation as many copies as the common variant leaves. Selection, which counts only the copies, does not see it. In some plants there are variants of this kind, which make the pollen sterile. The genes of the nucleus pass through the pollen as well, suffer the harm, and carry others that cancel their effect. The contest of chapter 9 goes on indoors, after more than a billion years of living together.
 
-There is also a contest among lodgers of the same cell. A mitochondrion that copies itself faster than the others increases its own share, even if it produces less. What restrains it is the fact that a cell passes few mitochondria at a time to its children, so that the families with many defective ones show themselves and disappear. This is selection among groups, which requires precisely groups that are small, numerous and able to leave descendants. Chapter 14 will show why the Earth satisfies none of the three conditions.
+There is also a contest among lodgers of the same cell. A mitochondrion that copies itself faster than the others increases its own share, even if it produces less. Within the cell nothing holds it back. What holds it back happens one level higher, where it is families that are compared.
+
+Suppose that half of the lodgers of a cell are defective, and that two taken at random pass to the daughter. One daughter in four receives both of them sound, one in four both defective, and between the two selection has something to choose. Now let a hundred pass. Almost all the daughters receive between forty and sixty defective ones, they resemble one another, and none disappears before the others. The passage of a few mitochondria at a time makes visible in the families what was hidden in the cell.
+
+This is selection among groups, which requires precisely groups that are small, numerous and able to leave descendants. Chapter 14 will show why the Earth satisfies none of the three conditions.
 ```
 
 ## Before the cells {#ipercicli}
@@ -143,7 +149,9 @@ The cook Laurus never entrusted a long recipe to the apprentices. The recipes pa
 The same problem precedes life in common, and perhaps life. Before the cells there must have existed molecules able to have themselves copied, and the copying was inaccurate. In 1971 Manfred Eigen, a chemist of Göttingen who had received the Nobel Prize for the study of extremely fast reactions, calculated how long a message can be if selection is to preserve it. Without the help of an enzyme one reaches about a hundred letters. The recipe of an enzyme that corrects the errors requires many more. A long message would be needed to build what allows messages to be long.
 
 ```calcolo titolo="The length of a message"
-Every letter is copied well with probability $q$, and a message of $L$ letters comes out without errors with probability $q^L$. The faulty copies multiply $\sigma$ times more slowly than the good one. The latter is preserved if its exact copies outnumber those of its competitors, that is if
+A copyist makes a mistake in one letter out of a hundred. Of a message of ten letters nine copies in ten come out intact, of one of a hundred little more than one in three, of one of two hundred one in seven. Suppose that the good copy multiplies three times as fast as the faulty ones. With a hundred letters three times one in three is still a little more than one, and the message is preserved. With two hundred three times one in seven is less than a half. The faulty copies, although they are worse, take all the room.
+
+Every letter is copied well with probability $q$, and a message of $L$ letters comes out without errors with probability $q^L$. If the faulty copies multiply $\sigma$ times more slowly than the good one, the latter is preserved when
 
 $$\sigma \, q^L > 1$$
 
@@ -151,7 +159,9 @@ Since $\ln q \approx -(1 - q)$ when errors are rare, the greatest length is
 
 $$L < \frac{\ln \sigma}{1 - q}$$
 
-With one error every hundred letters and $\sigma = 3$ one obtains $100 \cdot 1.1 = 110$ letters. The advantage of the good copy counts for little, because it appears only through the logarithm. If it were a hundred times faster the letters would be 460. When the errors are halved the length doubles.
+With one error every hundred letters and $\sigma = 3$ one obtains $100 \cdot 1.1 = 110$ letters.
+
+Whoever wished to preserve a longer message would have two ways. He could make the good copy a hundred times faster than the others, and the letters would rise only to 460, because the advantage appears through the logarithm. Or he could halve the errors, and the length would double. Precision is worth more than strength, and to obtain precision one needs the enzyme whose recipe is too long.
 ```
 
 With Peter Schuster, in 1977, Eigen proposed a way out similar to the slips of Laurus. The information is divided among several short messages, each below the limit. Left to themselves they would eliminate one another, because they draw on the same substances and the fastest takes the place of the others; if however every message helps the copying of the next, and the last that of the first, none can be left alone. A message that has itself copied is already a cycle, and the two authors called *hypercycle* a ring of cycles.
@@ -214,11 +224,15 @@ The messages arrange themselves in waves that turn around a centre, from which a
 There is a more drastic solution, which consists in shutting the messages up in a room. A droplet in which the profiteer prevails is no longer able to divide, and its neighbours take its place. This is the result of the preceding section: when all the messages pass together to the new house the inherited part $v$ is one, and what suits the house suits each of them. The cell is the place where this happens. The mitochondria entered it much later, and found the rule already in force.
 
 ```avanzato titolo="Once and for all"
-In a hypercycle growth depends on the encounters between two messages, and is proportional to the square of their quantity. Let $x$ and $y$ be two rings in competition, with strengths $k_1$ and $k_2$. The ratio between their relative growths is $k_1 x / k_2 y$, and the ring $y$ advances only if
+One ring occupies ten places, another occupies one. The second is ten times better, and yet it does not advance. In a hypercycle every message needs to meet a companion that helps it, and those of the first ring find ten times as many companions. The two advantages cancel out. If the second ring had half a place instead of one, it would be eliminated.
+
+Among messages that copy themselves alone the case would be the opposite. Each grows according to its own speed, without regard to the number of its fellows, and the best prevails starting from a single copy. In the hypercycle growth is proportional to the square of the quantity. Let $x$ and $y$ be two rings in competition, with strengths $k_1$ and $k_2$. The ratio between their relative growths is $k_1 x / k_2 y$, and the ring $y$ advances only if
 
 $$\frac{y}{x} > \frac{k_1}{k_2}$$
 
-A ring ten times better, appearing when the other is widespread, begins to prevail only if it already occupies an eleventh of the room. A rare novelty has no chance. Eigen and Schuster drew from this an explanation of the fact that all living beings use almost the same genetic code. If the explanation is right the uniqueness of the code says that somebody arrived first, and does not say that it was the best. The entire Earth, of which a single copy exists, invites the same prudence.
+A ring ten times better, appearing when the other is widespread, begins to prevail only if it already occupies an eleventh of the room. A rare novelty has no chance, however good it may be.
+
+Eigen and Schuster drew from this an explanation of the fact that all living beings use almost the same genetic code. If the explanation is right the uniqueness of the code says that somebody arrived first, and does not say that it was the best. Whoever observes a single survivor cannot distinguish the two cases. The entire Earth, of which a single copy exists, invites the same prudence.
 ```
 
 A hypercycle of free molecules has not yet been obtained in a laboratory. Something close to it has. In 2012 Nilesh Vaidya and his colleagues saw fragments of RNA arrange themselves in rings of mutual help, and outgrow those that helped only themselves. In 2022 Ryo Mizuuchi, Taro Furubayashi and Norikazu Ichihashi let a single RNA, which carried the recipe of its own copier, evolve for a long time. Out of it came five varieties, hosts and parasites, that sustained one another in different ways. The parasite, from which the calculation led one to fear ruin, had entered the network.
@@ -361,7 +375,9 @@ Divide the quantity contained in the air by the one that is taken in a year.
 ```
 
 ```risposta
-Every atom is used $100/0.1 = 1000$ times. At every round one in a thousand is lost, and the share given back is 99.9%. Without decomposers the air would be left without carbon in $870/100 \approx 9$ years. The result shows how rapid the cycle is, and does not describe what would happen. The plants would grow more and more slowly as the carbon dioxide decreased, the sea would yield a part of its own, and fires would give back part of the remains.
+Let a thousand atoms taken by the plants be followed. In a steady state the rocks withdraw as many as the volcanoes pour out, that is 0.1 in every 100, one of the thousand. The other 999 return to the air and are taken again. Every atom is used on average $100/0.1 = 1000$ times, and the share given back is 99.9%.
+
+Without decomposers the air would be left without carbon in $870/100 \approx 9$ years. The result shows how rapid the cycle is, and does not describe what would happen. The division supposes that nothing changes while the air is being emptied, whereas everything would change. The plants would grow more and more slowly as the carbon dioxide decreased, the sea would yield a part of its own, and fires would give back part of the remains.
 ```
 
 ### Exercise: Slips and notebooks {#foglietti}
@@ -377,7 +393,11 @@ The length is inversely proportional to the frequency of errors.
 ```
 
 ```risposta
-One has $\ln 4 / 0.02 = 1.386 / 0.02 \approx 69$ letters. A recipe of 300 requires $300/69 \approx 4.3$ of them, and therefore five messages. To preserve it in a single one the errors would have to fall below $1.386/300 = 0.0046$, about one every 216 letters, that is decrease more than four times. The five messages live together only if they help one another in a ring, and a ring of five is defended from parasites when neighbours remain neighbours or when a wall encloses them.
+The greatest length is $\ln 4 / 0.02 = 1.386 / 0.02 \approx 69$ letters. It can be checked directly: of a message of 69 letters one copy in four comes out intact, and the good copy, four times as fast, just makes up for the loss. Of one of 300 about one copy in four hundred would come out intact.
+
+The recipe requires $300/69 \approx 4.3$ messages, and therefore five. To preserve it in a single one the errors would have to fall below $1.386/300 = 0.0046$, about one every 216 letters, that is decrease more than four times.
+
+Five short messages, each of them safe from errors, are not safe from one another. The fastest would eliminate the rest. They live together only if they help one another in a ring, and a ring of five is defended from parasites when neighbours remain neighbours or when a wall encloses them.
 ```
 
 ### Exercise: A jar that goes out {#vaso_spento}

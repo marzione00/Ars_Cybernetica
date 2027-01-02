@@ -77,11 +77,15 @@ The proof that on the pavement no shape can stand still. Empty columns are left 
 ```
 
 ```calcolo titolo="The absence of still shapes"
-Suppose that a shape made of a finite number of stones does not change. In its highest row take the leftmost stone. The two columns above it and the one on its left are empty. Only three possible neighbours are left to it, one on the right and two below.
+Try with two stones side by side. Each has a single companion and goes away, while the two empty columns that touch both receive one: the pair has turned across. Try with three stones gathered in a triangle. Each has two companions, all three go away, and three others appear further out. Cyperus could have filled his register with failed trials, and none would have told him what happens with the stones that he had not yet laid. What is needed is a place that every shape possesses, whatever its size.
 
-To stay it needs three occupied neighbours, or five. It therefore has all three, and in particular it has a companion on its right.
+The place exists. Suppose that a shape made of a finite number of stones does not change, and in its highest row take the leftmost stone. The two columns above it and the one on its left are empty. Only three possible neighbours are left to it, one on the right and two below.
+
+To stay it needs three occupied neighbours, or five. Since it can have three at most, it has all three, and in particular it has a companion on its right.
 
 Above the two stones lies an empty column that touches both. Of its other neighbours two are in its own row and two in the row above, and those rows hold no stones. Its occupied neighbours are exactly two, and at the next wave the column receives a stone. The shape has changed, against the hypothesis.
+
+The argument has never asked how many the stones were. It has asked only that they be finite in number, because a shape without end might not have a highest row.
 ```
 
 On squares the argument fails, and a block of four squares is enough to refute it. On the pavement a shape can last only by changing. This is the first remarkable fact about these games: with a rule of two lines one can prove properties that hold for infinitely many shapes, and none of them was written in the rule.
@@ -97,7 +101,11 @@ Four shapes from Conway’s game. The first stands still, the second and third r
 Posidonia, the harbour pilot, found nothing strange in all this. Every day she took ships over water that rose and fell almost in the same place, while the wave went by. A wave, she said, is a way of moving that the water receives and hands on. In the same way the glider is a way of being arranged that the squares receive and hand on: after twenty-four generations none of those it started from belongs to it any longer, and whoever has followed it with the eye does not hesitate to call it the same.
 
 ```calcolo titolo="The greatest speed of a shape"
-The state of a square depends on those that touch it. A piece of news therefore cannot travel by more than one square per generation, and this speed, which players write as $c$, is a limit for any shape. The glider advances by one square along the diagonal every four generations, and its speed is $c/4$. The shape of ten stones advances by one column every five waves, which gives $c/5$.
+Prepare two identical boards, and in the second change a single square. In the next generation that square and the eight that touch it may differ, because all the others have looked at the same neighbours. After ten generations the differences are still enclosed in a square of 21 squares a side, and anyone watching a square further off would not know that something has happened.
+
+The state of a square depends on those that touch it, and a piece of news cannot travel by more than one square per generation. Players write this speed as $c$, the letter that physicists keep for light. In both cases it is a limit for any message, and it is the same for all. In the world of the physicists it had to be measured. Here it can be read in the rule.
+
+A shape that moves is itself a piece of news that advances, and therefore cannot exceed $c$. The glider stays well below it: it goes forward by one square along the diagonal every four generations, and its speed is $c/4$. The shape of ten stones advances by one column every five waves, which gives $c/5$.
 ```
 
 An organism too is made in this way. Almost all the molecules of a human being are replaced in the course of a life, while the arrangement goes on. In the 1970s Humberto Maturana and Francisco Varela proposed making this the definition of the living: an organism is a network of processes that produce the components of which the network itself is formed, and that separate it from the environment. In 2004 Randall Beer chose the glider to put the definition to the test on a case in which nothing stays hidden. Each square of the glider fills because the others are arranged in that way, and the overall effect is a glider.
@@ -123,11 +131,15 @@ On squares about three in a hundred stay occupied, provided that at the start a 
 One can try to predict the number with the same calculation of Derrida’s that in the previous chapter described the spreading of an error among the lamps. One supposes that the neighbours of every square are occupied at random.
 
 ```calcolo titolo="The value expected from chance"
-Let $p$ be the share of occupied squares. If the eight neighbours are independent, the probability that exactly $k$ of them are occupied is $\binom{8}{k} p^k (1-p)^{8-k}$. A square is occupied in the next generation if it was empty with three occupied neighbours, or occupied with two or three. Adding the three cases
+Fill a large board by drawing by lot two squares out of five. A square has eight neighbours, and the probability that exactly three of them are occupied is 0.279, that two are occupied is 0.209. In the next generation there are born the empty squares that have three occupied neighbours, $0.6 \cdot 0.279 = 0.167$, and there stay the occupied ones that have two or three, $0.4 \cdot 0.488 = 0.195$. The sum is 0.362. The bench, after one generation, gives the same value.
+
+With letters, let $p$ be the share of occupied squares. If the eight neighbours are independent, the probability that exactly $k$ of them are occupied is $\binom{8}{k} p^k (1-p)^{8-k}$, and adding the three cases
 
 $$p' = 28 \, p^3 (1-p)^5 (3-p)$$
 
-For $p = 0.4$ this gives 0.362, and the bench gives the same value after one generation. The share no longer changes when $28 \, p^2 (1-p)^5 (3-p) = 1$. The solutions between zero and one are 0.192, from which the smallest deviation leads away, and 0.370, towards which everything converges.
+The share no longer changes when $28 \, p^2 (1-p)^5 (3-p) = 1$. The solutions between zero and one are two, and they differ in character. From 0.192 the smallest deviation leads away: starting from 0.15 the share decreases until it vanishes, starting from 0.25 it increases. Towards the second, 0.370, everything converges.
+
+The count is exact for the first generation. For the second it supposes that the squares have been shuffled again, like the cards between one hand and the next, and on the board nobody shuffles them. Every square has left a trace in its own neighbours, and finds them again beside it.
 ```
 
 ```figura nome=incontri
@@ -164,13 +176,17 @@ On squares the share returns to its starting value, and on average three quarter
 The seat does not exist. No square knows the share, and none acts to correct it. The number is a typical property of the rule, as the quantity of still lamps was of networks with two connections, and it comes back because every region thrown into confusion burns itself out and leaves the same ash as all the others. One sign makes the difference recognisable. If the rule is changed the number changes too, and nothing opposes the change, while the engine of chapter 1 maintains its speed when the dry wind makes it meet new conditions.
 
 ```avanzato titolo="Patterns without a past"
-Many different games end in the same ash, and the past cannot be reconstructed. In 1962 Edward Moore drew an unexpected consequence from this. There are patterns that no other pattern can precede, and that are found on the board only if somebody has put them there. They were named gardens of Eden.
+An empty board stays empty. One with a single occupied square, in the next generation, is empty too. Whoever finds the empty board cannot know which of the two came before it, and many different games end in the same ash. In 1962 Edward Moore drew an unexpected consequence from this, the same that can be observed in a hall with as many chairs as there are people: if two are sitting on the same one, a chair has been left empty. The people are the states of today, the chairs those of tomorrow. There must exist patterns that no other can precede, and that are found on the board only if somebody has put them there. They were named gardens of Eden.
 
-Divide a square of side $5n$ into $n^2$ tiles of side 5. An empty tile and one with only its central square occupied produce the same next generation, whatever the rest is like. Among the $2^{25}$ states of a tile at most $2^{25} - 1$ therefore lead to distinct outcomes, and the whole square has at most $(2^{25} - 1)^{n^2}$ outcomes. The square determines, in the next generation, an inner square of side $5n - 2$, which can be in $2^{(5n-2)^2}$ states. If
+The analogy has a weak point, and the proof must repair it. A square determines, in the next generation, only a smaller square, because at the border there intervene neighbours that are not known. The chairs are fewer than the people, and that two people are on the same one no longer proves anything. One must count.
+
+Divide a square of side $5n$ into $n^2$ tiles of side 5. An empty tile and one with only its central square occupied produce the same next generation, whatever the rest is like. Of the $2^{25}$ states of a tile at most $2^{25} - 1$ lead to distinct outcomes, and the whole square has at most $(2^{25} - 1)^{n^2}$ outcomes. The inner square that results has side $5n - 2$, and can be in $2^{(5n-2)^2}$ states. If
 
 $$(2^{25} - 1)^{n^2} < 2^{(5n-2)^2}$$
 
-some of these states come from no other. The inequality holds when $n$ is at least 465,163,192. The argument proves that a pattern without a past exists and points to none in particular. The first was found by Roger Banks in 1971, and fits in a rectangle of 9 squares by 33.
+some of these states come from no other. What is lost at the border grows like the side, what is gained in the tiles grows like the surface, and the surface prevails in the end. The gain of each tile is minute, one state in thirty-three million, and the inequality holds only when $n$ is at least 465,163,192.
+
+The argument proves that a pattern without a past exists and points to none in particular. The first was found by Roger Banks in 1971, and fits in a rectangle of 9 squares by 33.
 ```
 
 ## Fifty dollars {#cannone}
@@ -260,7 +276,11 @@ After one generation the occupied squares are six, in two columns of three.
 ```
 
 ```risposta
-The two squares at the ends have only one neighbour and empty. The two in the middle have two and stay. Above and below each of the middle ones an empty square has three neighbours, and fills. The result is a rectangle of two columns and three rows. In the next generation the two squares halfway up, which have five neighbours, empty, the four corners have three and stay, and to the right and to the left of the middle row one square fills. Six squares arranged in a ring remain, a shape known as a beehive. Every occupied square has two neighbours, no empty one has three, and nothing changes any more. Three squares in a row become three in a column, then three in a row again, and never stop. One more square decides between rest and oscillation.
+Write in every square the number of its occupied neighbours. Along the row one reads 1, 2, 2, 1: the two squares at the ends empty, the two in the middle stay. Above and below each of the middle ones an empty square has three neighbours, and fills. The result is a rectangle of two columns and three rows.
+
+Count the neighbours again. The two squares halfway up have five of them and empty, the four corners have three and stay, and to the right and to the left of the middle row one square fills. Six squares arranged in a ring remain, a shape known as a beehive. Every occupied square has two neighbours, no empty one has three, and nothing changes any more.
+
+Three squares in a row become three in a column, then three in a row again, and never stop. The rule is the same, and acts on every square without knowing how many there are in all. One more square decides between rest and oscillation, and no examination of the rule would have announced it without carrying it out.
 ```
 
 ### Exercise: The first wave {#prima_onda}
@@ -276,7 +296,13 @@ There are 15 arrangements with two occupied neighbours, 20 with three, 6 with fi
 ```
 
 ```risposta
-An empty column receives a stone in 15 cases out of 64, an occupied one keeps it in 26 cases out of 64. Half the columns are empty and half occupied, and the share is $\frac{1}{2} \cdot \frac{15}{64} + \frac{1}{2} \cdot \frac{26}{64} = \frac{41}{128} \approx 0.32$. The bench of the pavement, with a share of one half at the start, gives the same value. For the second wave the neighbours would have to be still independent. Two adjacent columns, however, have neighbours in common, and after the first wave their states depend on the same stones. The calculation treats as random some arrangements that the rule has made rarer or more frequent.
+The six columns that surround one can be occupied in 64 ways, all equally probable. In 15 the stones are two, in 20 they are three, in 6 they are five. An empty column receives one in 15 cases out of 64, an occupied one keeps its own in $20 + 6 = 26$ cases out of 64. Half the columns are empty and half occupied, and the share is
+
+$$\frac{1}{2} \cdot \frac{15}{64} + \frac{1}{2} \cdot \frac{26}{64} = \frac{41}{128} \approx 0.32$$
+
+The bench of the pavement, with a share of one half at the start, gives the same value.
+
+To repeat the count with 0.32 would be to suppose that the columns have been filled at random again. Two adjacent columns, however, have neighbours in common, and after the first wave their states depend on the same stones. Some arrangements have become rarer, others more frequent, and the calculation would go on giving them all the same weight. Chance was in the hands of whoever laid the stones. After the first wave it is the rule that arranges them.
 ```
 
 ### Exercise: An overcrowded board {#affollato}

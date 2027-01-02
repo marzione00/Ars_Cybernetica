@@ -42,13 +42,15 @@ show "temperatura dopo un secolo" T;
 Con la luce attuale gli equilibri sono tre. A quindici gradi si trova il clima che conosciamo, a quaranta sotto zero una Terra ghiacciata. Il terzo, a otto gradi sotto zero, è instabile, e il lettore può accertarsene partendo da −7 e da −9. In entrambi i casi la temperatura se ne allontana, verso due mondi diversi. Grégoire Nicolis e Ilya Prigogine posero questa equazione accanto a quella che descrive la risposta immunitaria contro un tumore, a poche pagine di distanza, e non era un caso. Il capitolo 8 usava l’altra.
 
 ```calcolo titolo="Il coefficiente decisivo"
+Si raffreddi di un grado una Terra che si trova a quindici. Emette circa 3,3 watt in meno per ogni metro quadrato, ne riceve quanti prima, e si riscalda fino a ritornare dov’era. Si raffreddi di un grado una Terra che si trova a otto sotto zero. Ne emette 2,6 in meno, e questo la riscalderebbe. Il ghiaccio, però, si è esteso, e la luce assorbita è diminuita di 6,8. Ne perde 4,2 più di prima, e si raffredda ancora. Il medesimo disturbo viene cancellato a una temperatura e ingrandito a un’altra, e le leggi sono le stesse.
+
 Vicino a un equilibrio uno scarto $u$ della temperatura cambia con velocità proporzionale a sé stesso,
 
 $$C u' = \left( \frac{Q}{4} \, b - 4 \varepsilon \sigma T^3 \right) u$$
 
-dove $Q = 1361$ watt per metro quadrato è la luce del Sole, $b$ è la frazione di luce assorbita in più per ogni grado di riscaldamento e $\varepsilon \sigma T^4$ il calore emesso, con $\varepsilon = 0{,}61$ e la temperatura in kelvin. Il secondo termine vale circa 3,3 watt per grado a quindici gradi e 2,6 a otto sotto zero.
+dove $Q = 1361$ watt per metro quadrato è la luce del Sole, $b$ è la frazione di luce assorbita in più per ogni grado di riscaldamento e $\varepsilon \sigma T^4$ il calore emesso, con $\varepsilon = 0{,}61$ e la temperatura in kelvin. Il primo termine è l’anello del ghiaccio, il secondo quello del calore emesso. Hanno segni contrari, e l’esito è deciso dal maggiore.
 
-A quindici gradi il ghiaccio è scarso e $b$ è quasi nullo. La parentesi è negativa e lo scarto si riduce. A otto sotto zero $b$ raggiunge il massimo, $0{,}4/20 = 0{,}02$ per grado. Il primo termine vale $340 \cdot 0{,}02 = 6{,}8$, la parentesi è positiva e lo scarto cresce. L’anello del ghiaccio prevale su quello del calore emesso, e fra i due equilibri stabili deve esservene uno che respinge.
+A quindici gradi il ghiaccio è scarso e $b$ è quasi nullo. La parentesi è negativa e lo scarto si riduce. A otto sotto zero $b$ raggiunge il massimo, $0{,}4/20 = 0{,}02$ per grado. Il primo termine vale $340 \cdot 0{,}02 = 6{,}8$, la parentesi è positiva e lo scarto cresce. Fra i due equilibri stabili deve esservene uno che respinge, come fra due valli deve esservi un crinale.
 ```
 
 ## La sfera e la valle {#valle}
@@ -62,11 +64,17 @@ Il terreno sul quale si muove la temperatura, mentre la luce del Sole diminuisce
 Finché la valle temperata esiste, un disturbo può scacciare la sfera se è abbastanza grande. Quando la valle è scomparsa la sfera parte da sola. È una differenza che le parole confondono. Nel primo caso il clima cambia per una causa, e la causa è proporzionata all’effetto, o quasi; nel secondo l’ultima diminuzione della luce può essere piccola quanto si vuole. Chi cercasse la causa del disastro in ciò che lo ha immediatamente preceduto non troverebbe nulla di adeguato.
 
 ```avanzato titolo="L’altezza del terreno"
+Chi cammina scendendo sempre non ritorna al punto dal quale è partito, perché quel punto è più in alto. L’osservazione basta a escludere che la temperatura di questo capitolo possa oscillare, purché si trovi che cosa abbia il posto dell’altezza.
+
 La velocità della temperatura si può scrivere come la pendenza, cambiata di segno, di una funzione $U$,
 
 $$T' = -\frac{dU}{dT}, \qquad U(T) = -\frac{1}{C} \int \left[ \frac{Q}{4} (1 - \alpha(T)) - \varepsilon \sigma T^4 \right] dT$$
 
-Lungo il moto $U$ diminuisce sempre, perché $\frac{dU}{dt} = -(T')^2$. Ogni sistema con una sola variabile possiede una funzione di questo genere, e perciò non può oscillare. Per avere un’oscillazione occorre una seconda grandezza che si muova con un ritmo diverso, come si vedrà fra poco.
+La temperatura è la posizione lungo il cammino, $U$ l’altezza, la pendenza stabilisce la velocità. Se lo scarto $u$ da un equilibrio si riduce secondo $u' = -u/\tau$, il terreno è la parabola $u^2 / 2\tau$, e quanto più il ritorno è lento tanto più la valle è piana. Lungo il moto $U$ diminuisce sempre, perché $\frac{dU}{dt} = -(T')^2$.
+
+Il paragone con la sfera ha un limite. Una sfera vera arriverebbe al fondo con una certa velocità e risalirebbe dall’altra parte. La temperatura non ha slancio, e si muove come una sfera immersa nel miele, che si ferma dove il terreno è piano.
+
+Ogni sistema con una sola variabile possiede una funzione di questo genere, e perciò non può oscillare. Per oscillare dovrebbe passare dallo stesso valore una volta salendo e una volta scendendo, mentre a ogni valore è assegnata una velocità sola. Occorre una seconda grandezza, che si muova con un ritmo diverso e permetta di distinguere i due passaggi, come si vedrà fra poco.
 ```
 
 ## Andata e ritorno {#andata}
@@ -315,7 +323,11 @@ La temperatura è proporzionale alla radice quarta della luce, e $0{,}89^{1/4} =
 ```
 
 ```risposta
-Il primo membro vale 238 watt per metro quadrato, e si ottiene $T^4 = 6{,}89 \cdot 10^9$, cioè $T = 288$ kelvin, quindici gradi. Con l’undici per cento di luce in meno la temperatura è $288 \cdot 0{,}971 = 279{,}8$ kelvin, cioè poco meno di sette gradi. La diminuzione è di otto gradi, contro i sessantuno della Terra con il ghiaccio. Il primo pianeta risponde in proporzione al disturbo e ritorna quando esso cessa. Nel secondo la maggior parte della variazione è prodotta dall’anello del ghiaccio, e rimane anche quando il disturbo è cessato.
+Il primo membro vale 238 watt per metro quadrato, e si ottiene $T^4 = 6{,}89 \cdot 10^9$, cioè $T = 288$ kelvin, quindici gradi. È la stessa temperatura della Terra, e a guardare i termometri i due pianeti sarebbero indistinguibili.
+
+Con l’undici per cento di luce in meno la temperatura è $288 \cdot 0{,}971 = 279{,}8$ kelvin, cioè poco meno di sette gradi. La diminuzione è di otto gradi, contro i sessantuno della Terra con il ghiaccio.
+
+Il primo pianeta risponde in proporzione al disturbo e ritorna quando esso cessa. Nel secondo la maggior parte della variazione è prodotta dall’anello del ghiaccio, e rimane anche quando il disturbo è cessato. La differenza fra i due non stava nella temperatura. Stava in ciò che ciascuno avrebbe fatto se la temperatura fosse cambiata.
 ```
 
 ### Esercizio: Leggere un ritorno {#leggere}
@@ -331,7 +343,11 @@ Per il primo pianeta il rapporto è 0,74, per il secondo 0,89.
 ```
 
 ```risposta
-Dal rapporto si ricava $\tau = -1/\ln 0{,}74 = 3{,}3$ anni per il primo e $\tau = -1/\ln 0{,}89 = 8{,}6$ anni per il secondo. Se i due pianeti hanno la stessa capacità di trattenere il calore, il secondo si trova in una valle più piana, e nel modello del capitolo ciò accade quando la luce è ridotta di circa il dieci per cento. Non si può concludere che stia per cambiare, poiché le misure non dicono se la valle si stia ancora spianando. Non si può nemmeno escludere che il secondo pianeta abbia soltanto un mare più profondo, che renderebbe lento il ritorno senza alcuna soglia. Per distinguere i due casi occorre vedere se il tempo di ritorno *cambia*.
+Del proprio scarto il primo pianeta conserva ogni anno 74 centesimi, il secondo 89. Da ciascuno dei due rapporti si ricava un tempo, $\tau = -1/\ln 0{,}74 = 3{,}3$ anni per il primo e $\tau = -1/\ln 0{,}89 = 8{,}6$ anni per il secondo.
+
+Se i due pianeti hanno la stessa capacità di trattenere il calore, il secondo si trova in una valle più piana, e nel modello del capitolo ciò accade quando la luce è ridotta di circa il dieci per cento. È dunque più vicino alla soglia.
+
+Non si può concludere che stia per cambiare, poiché le misure non dicono se la valle si stia ancora spianando. Non si può nemmeno escludere che il secondo pianeta abbia soltanto un mare più profondo, che renderebbe lento il ritorno senza alcuna soglia. Un tempo di ritorno, da solo, descrive il pianeta com’è. Per distinguere i due casi occorre vedere se quel tempo *cambia*.
 ```
 
 ### Esercizio: Sette centesimi e dodici centesimi {#dodici}

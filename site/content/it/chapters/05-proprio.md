@@ -15,11 +15,15 @@ L’argomento di Cohen. Qualunque risposta il verificatore dia sul programma P, 
 ```
 
 ```avanzato titolo="La portata della dimostrazione"
-Si indichi con $D$ una procedura che, ricevuto il testo di un programma, termina sempre e risponde «virus» quando il programma si propaga, «innocuo» quando non lo fa. Se $D$ esiste, si può scrivere il programma $P$ che la richiama sul proprio testo e si propaga soltanto dopo la risposta «innocuo». Ne segue
+Un indovino sostiene di sapere quale mano alzerà chiunque gli si presenti. Lo si può mettere alla prova chiedendogli di pronunciare la previsione ad alta voce, e alzando poi l’altra mano. Per quanto sia abile con tutti gli altri, con quell’ospite sbaglierà sempre. L’ospite non possiede alcun potere. Si limita ad ascoltare e a fare il contrario.
+
+Nell’argomento di Cohen l’indovino è una procedura $D$ che, ricevuto il testo di un programma, termina sempre e risponde «virus» quando il programma si propaga, «innocuo» quando non lo fa. L’ospite è un programma $P$, che chiede a $D$ un giudizio sul proprio testo e si propaga soltanto dopo la risposta «innocuo». Ne segue
 
 $$P \text{ si propaga} \iff D(P) = \text{innocuo} \iff P \text{ non si propaga}$$
 
-e l’ipotesi che $D$ esista cade. Lo schema è quello con cui Turing aveva trattato l’arresto di una macchina nel 1936. Il risultato riguarda una procedura che non sbagli mai e che risponda per ogni programma. Lascia sussistere le procedure che talvolta sbagliano, in un senso o nell’altro, e invita a misurare quanto spesso ciò accada. Tutto il capitolo si svolge entro questo margine.
+e l’ipotesi che $D$ esista cade. In un punto il paragone è troppo generoso. L’indovino potrebbe salvarsi tacendo, e scrivere la previsione su un foglio da aprire più tardi. Una procedura è un testo che chiunque può eseguire, e non ha modo di tacere con chi la interroga.
+
+Lo schema è quello con cui Turing aveva trattato l’arresto di una macchina nel 1936. Il risultato riguarda una procedura che non sbagli mai e che risponda per ogni programma. Lascia sussistere le procedure che talvolta sbagliano, in un senso o nell’altro, e invita a misurare quanto spesso ciò accada. Tutto il capitolo si svolge entro questo margine.
 ```
 
 Chi costruisce una difesa deve dunque rinunciare a una delle garanzie che vorrebbe avere. La rinuncia più comune, negli anni successivi, fu di limitarsi ai virus già catturati: di ciascuno si conservava un breve tratto caratteristico, la firma, e si cercava quel tratto in ogni file. Nei prodotti descritti da Jeffrey Kephart nel 1994 le firme erano lunghe da sedici a ventiquattro byte, scelte in modo che la probabilità di incontrarle in un programma innocente fosse trascurabile. Contro un virus noto il metodo è eccellente. Contro uno nuovo richiede che qualcuno ne sia già rimasto vittima, e ne abbia consegnato un esemplare.
@@ -90,15 +94,19 @@ show "riconoscitori per stringa" hits(D, X, m);
 ```
 
 ```calcolo titolo="Il numero dei riconoscitori"
-Due stringhe casuali di 32 bit hanno almeno 27 posizioni uguali con probabilità
+Due persone lanciano una moneta trentadue volte ciascuna, e confrontano le due file di risultati. In media si trovano d’accordo sedici volte. Che l’accordo giunga almeno a 27 è raro: accade a una coppia su 17.700. È la probabilità che due stringhe casuali di 32 bit abbiano almeno 27 posizioni uguali,
 
 $$p = \sum_{k=27}^{32} \binom{32}{k} 2^{-32} \approx 5{,}65 \cdot 10^{-5}$$
 
-Un repertorio di $N$ elementi indipendenti lascia passare una stringa quando ciascuno di essi fallisce, e dunque la riconosce con probabilità
+Una stringa si presenta ora a un intero repertorio, come se la stessa persona confrontasse la propria fila con quelle di diecimila altre. I riconoscitori che trova sono in media 0,57, il numero riportato da Edelman. Sarebbe un errore leggervi che le stringhe riconosciute siano il 57 per cento. Alcune ne trovano due o tre, e contribuiscono alla media più di una volta; molte non ne trovano alcuno.
+
+Per contare le seconde conviene partire dai fallimenti. Un repertorio di $N$ elementi indipendenti lascia passare una stringa quando ciascuno di essi fallisce, e la riconosce con probabilità
 
 $$Q(N) = 1 - (1 - p)^N \approx 1 - e^{-pN}$$
 
-Con $N = 10.000$ si ottiene $Q \approx 0{,}432$, e il numero medio di riconoscitori è $pN \approx 0{,}57$, uguale a quello riportato da Edelman. Con centomila elementi $Q$ sale al 99,6%. La soglia di 27 esige molto. Portandola a 26 bastano diecimila riconoscitori per coprire il 93% delle stringhe, al prezzo di un riconoscimento meno preciso.
+Con $N = 10.000$ si ottiene $Q \approx 0{,}432$. Con centomila elementi $Q$ sale al 99,6%.
+
+La soglia di 27 esige molto. Portandola a 26, cioè rinunciando a una sola posizione, bastano diecimila riconoscitori per coprire il 93% delle stringhe. Il prezzo è un riconoscimento meno preciso, perché ciascun elemento del repertorio risponde a un numero maggiore di stringhe diverse.
 ```
 
 Il cursore delle posizioni richieste ha un effetto assai più brusco di quello dei riconoscitori. Aggiungere elementi al repertorio conduce lentamente alla copertura completa, mentre una sola posizione in meno la raggiunge quasi per intero. Una soglia bassa sembra allora la scelta migliore, e sull’isola la si sarebbe adottata senz’altro se le schede sconosciute fossero state le uniche a passare per l’ufficio. Vi passavano però anche le sessanta del registro. Un rilevatore poco esigente avrebbe riconosciuto pure quelle.
@@ -143,7 +151,9 @@ show "candidati generati" tries(D);
 Aprendo la vista «Curva» e scegliendo la soglia $r$, si osserva che la copertura raggiunge il massimo intorno a otto e diminuisce da entrambe le parti. Con dieci posizioni contigue ogni rilevatore sorveglia un numero troppo esiguo di schede, e quattrocento non bastano più. Con sette ne sorveglia di più, e tuttavia la copertura cala, benché i rilevatori siano altrettanti. La ragione di questo secondo calo sarà chiarita nella prossima sezione.
 
 ```calcolo titolo="Il conto dei candidati"
-Sia $P_M$ la probabilità che due stringhe casuali di $\ell$ bit abbiano almeno $r$ posizioni contigue uguali. Forrest e i suoi colleghi riprendono la stima di Percus, Percus e Perelson,
+Un candidato passa davanti alle sessanta schede del registro come davanti a sessanta guardie in fila. Ciascuna ferma due candidati su cento. Sembra poco, e dopo dieci guardie ne sono passati ancora 82 su cento. Dopo trentacinque ne resta la metà, e in fondo alla fila ne giungono 31.
+
+Il due per cento si ricava contando i modi in cui due stringhe di sedici bit possono avere otto posizioni contigue uguali. Il tratto comune comincia nella prima posizione con probabilità $1/256$. Se comincia in una delle otto posizioni seguenti, in quella che lo precede le stringhe devono essere diverse, e la probabilità è la metà, $1/512$. La somma è $1/256 + 8/512 = 5/256$. In generale, per $\ell$ bit e $r$ posizioni contigue, è la stima di Percus, Percus e Perelson, ripresa da Forrest e dai suoi colleghi,
 
 $$P_M \approx 2^{-r} \left( \frac{\ell - r}{2} + 1 \right)$$
 
@@ -194,9 +204,13 @@ show "quota sulle schede estranee" size(H) / (2^16 - s);
 Con la soglia di otto posizioni le lacune del registro dell’isola sono 258, quattro ogni mille schede estranee. A sei posizioni diventano 22.729, più di un terzo del totale. Si comprende così il calo osservato in precedenza: una soglia bassa fa sì che ogni scheda del registro escluda un gran numero di rilevatori, e insieme ad essi va perduta la possibilità di sorvegliare le schede vicine.
 
 ```avanzato titolo="La terza stringa come lacuna"
-Si dica finestra $i$ di una stringa il blocco di $r$ bit che comincia nella posizione $i$. Un rilevatore $d$ riconosce $x$ quando esiste una posizione $i$ nella quale le finestre di $d$ e di $x$ coincidono. Si supponga che per ogni $i$ la finestra $i$ di $x$ sia anche la finestra $i$ di qualche stringa del registro. Allora un rilevatore che riconosca $x$ riconosce, nella stessa posizione, quella stringa del registro, ed è stato eliminato. La stringa $x$ è quindi una lacuna.
+Un controllore esamina le lettere leggendone un breve tratto per volta, e confronta ogni tratto con quelli delle lettere autentiche. Chi componesse una lettera falsa ritagliando e incollando lettere autentiche, in modo che ogni tratto lungo quanto lo sguardo del controllore provenga da una di esse, non verrebbe scoperto. Con uno sguardo di due cifre, e con 0011 e 1010 come lettere autentiche, la falsa 0010 ha i tratti 00, 01 e 10. Il primo è tolto dall’una, l’ultimo dall’altra, quello centrale appartiene a entrambe.
 
-La condizione è sufficiente, e in generale non è necessaria. Una finestra di $x$ può essere assente dal registro e tuttavia inutilizzabile, perché ogni rilevatore che la contenga è costretto a riconoscere una stringa del proprio nelle posizioni vicine. Il programma del banco ne tiene conto. Costruisce per ogni posizione l’insieme delle finestre ammesse, elimina quelle che non si possono prolungare fino ai due estremi della stringa e ripete la verifica nei due sensi, secondo il metodo dei modelli di D’haeseleer, Forrest e Helman.
+Lo sguardo è la soglia $r$. Si dica finestra $i$ di una stringa il blocco di $r$ bit che comincia nella posizione $i$. Un rilevatore $d$ riconosce $x$ quando esiste una posizione $i$ nella quale le finestre di $d$ e di $x$ coincidono. Si supponga che per ogni $i$ la finestra $i$ di $x$ sia anche la finestra $i$ di qualche stringa del registro. Allora un rilevatore che riconosca $x$ riconosce, nella stessa posizione, quella stringa del registro, ed è stato eliminato. La stringa $x$ è quindi una lacuna.
+
+La condizione è sufficiente, e in generale non è necessaria. Una finestra di $x$ può essere assente dal registro e tuttavia inutilizzabile, perché ogni rilevatore che la contenga è costretto a riconoscere una stringa del proprio nelle posizioni vicine. Sarebbe un tratto che nessuna lettera autentica contiene, e che nessun controllore ammesso al servizio può avere imparato.
+
+Il programma del banco ne tiene conto. Costruisce per ogni posizione l’insieme delle finestre ammesse, elimina quelle che non si possono prolungare fino ai due estremi della stringa e ripete la verifica nei due sensi, secondo il metodo dei modelli di D’haeseleer, Forrest e Helman.
 ```
 
 D’haeseleer e i suoi colleghi mostrano che cambiare la regola di confronto non elimina le lacune e le sposta altrove. Ne deducono che conviene assegnare regole diverse a macchine diverse, sicché le lacune dell’una siano sorvegliate dall’altra. Il suggerimento trova un riscontro nella biologia, dove le molecole che presentano i frammenti ai linfociti variano da un individuo all’altro: una popolazione risulta così protetta da minacce che un singolo organismo non saprebbe riconoscere. Su Themis si decise che la seconda terrazza avrebbe adoperato una soglia di nove posizioni. Il numero delle lacune comuni alle due terrazze non fu comunicato agli abitanti.
@@ -292,7 +306,11 @@ Un candidato sopravvive con probabilità $(1 - 5/256)^{200}$.
 ```
 
 ```risposta
-La probabilità di sopravvivenza è $(251/256)^{200} \approx 0{,}0193$. Occorrono dunque $400 / 0{,}0193 \approx 20.700$ schede, e ne viene bruciato il 98%. Portando a 160 il cursore del registro si vede il numero dei candidati crescere rapidamente. Venti ripetizioni con 200 schede danno in media 21.800. Lo scarto dalla formula dipende dal fatto che il registro è unico per tutti i candidati, e alcune estrazioni producono registri particolarmente ingombranti.
+Ogni trentacinque schede del registro i candidati ancora in gioco si dimezzano, e duecento schede li dimezzano quasi sei volte. La probabilità di sopravvivenza è $(251/256)^{200} \approx 0{,}0193$. Occorrono $400 / 0{,}0193 \approx 20.700$ schede, e ne viene bruciato il 98%.
+
+Il registro è poco più di tre volte quello del capitolo, e le schede da perforare sono sedici volte tante. Portando a 160 il cursore del registro si vede il numero dei candidati crescere rapidamente.
+
+Venti ripetizioni con 200 schede danno in media 21.800. Lo scarto ha una causa che la formula ignora. Essa tratta ogni incontro come un’estrazione nuova, mentre il registro è uno solo per tutti i candidati, e alcune estrazioni producono registri particolarmente ingombranti.
 ```
 
 ### Esercizio: Una lacuna a mano {#a_mano}
@@ -304,7 +322,11 @@ Si cerchi un tratto di due posizioni nel quale le due stringhe coincidono.
 ```
 
 ```risposta
-Le stringhe coincidono nella terza e nella quarta posizione, dove entrambe portano 10. Prendendo le prime quattro cifre dalla prima e le ultime due dalla seconda si ottiene 011001. Scambiando i ruoli si ottiene 101010. Le finestre di 011001 sono 011 e 110, presenti nella prima stringa, e 100 e 001, presenti nella seconda. Lo stesso controllo riesce per 101010.
+Si scrivano le due stringhe l’una sotto l’altra. Coincidono nella terza e nella quarta posizione, dove entrambe portano 10, e chi ne copia una può passare all’altra in quel punto senza che alcuna finestra se ne accorga. Prendendo le prime quattro cifre dalla prima e le ultime due dalla seconda si ottiene 011001. Scambiando i ruoli si ottiene 101010.
+
+Resta da controllare. Le finestre di 011001 sono 011 e 110, presenti nella prima stringa, e 100 e 001, presenti nella seconda. Lo stesso controllo riesce per 101010.
+
+Il tratto comune deve essere lungo almeno due cifre, una meno della soglia. Con una sola cifra in comune, nel punto del passaggio si formerebbe una finestra che non appartiene ad alcuna delle due.
 ```
 
 ### Esercizio: I rilevatori impazienti {#impazienti}

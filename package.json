@@ -1,6 +1,6 @@
 {
   "name": "ars-cybernetica",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "private": true,
   "description": "Percorso interattivo su cibernetica, immunità e teoria di Gaia, con una fucina di esperimenti. Il sito non dipende da questi pacchetti: servono soltanto a chi modifica il codice.",
   "type": "module",

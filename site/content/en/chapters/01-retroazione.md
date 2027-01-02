@@ -62,15 +62,19 @@ The logbook recorded sixteen turns, Ilex observed, and fifteen point four is ano
 The balls take their orders from the error. The valve stays more open than usual only as long as the balls stay lower than usual, and the balls stay lower only as long as the engine is slower than it should be; if the speed came back to sixteen turns they would rise again, the added steam would fail and the engine would slow down once more. The deviation is what keeps the valve open. A contrivance of this type needs a part of the error in order to correct the rest.
 
 ```calcolo titolo="The size of the residual deviation"
-Let $e = 16 - v$ be the deviation, $g$ the number of turns obtained from each part of steam and $K$ the strength of the governor. In steady conditions the steam is $s = 100 + K e$, and the speed is
+The wind takes three turns from the engine. Every turn of deviation opens the valve by 25 parts of steam, and every part of steam is worth 0.16 turns: for one turn of deviation the governor gives back four. The value at which the deviation comes to rest can be looked for by trials. If it were one turn the correction would be four, more than the wind has taken, and the engine would run beyond sixteen. If it were half a turn the correction would be two, and of the three turns taken one would still be missing, twice what had been supposed. With 0.6 the correction is 2.4, there are 0.6 missing, and the count finds again the number from which it had started.
+
+A deviation is maintained when it reproduces itself. To write this in general let $e = 16 - v$ be the deviation, $g$ the number of turns obtained from each part of steam and $K$ the strength of the governor. In steady conditions the steam is $s = 100 + K e$, and the speed is
 
 $$v = g \, s - h$$
 
-where $h$ is the number of turns taken by the wind. Without wind $g \cdot 100 = 16$. By substitution one obtains $16 - e = 16 + g K e - h$, and therefore
+where $h$ is the number of turns taken by the wind. Without wind $g \cdot 100 = 16$. By substitution one obtains $16 - e = 16 + g K e - h$, that is $e = h - g K e$, which is the preceding sentence written with letters. It follows that
 
 $$e = \frac{h}{1 + g K}$$
 
-With $g = 0.16$, $K = 25$ and $h = 3$ the denominator is 5, and the deviation is 0.6 turns. The product $g K$ is called the gain of the loop. It measures how much correction comes back, after a complete circuit, for each turn of deviation. The deviation would vanish only with an infinite gain.
+With $g = 0.16$, $K = 25$ and $h = 3$ the denominator is 5, and the deviation is 0.6 turns. The product $g K$ is called the gain of the loop, and it is the four turns given back for every turn of deviation.
+
+The formula does not vanish for any finite gain, and the reason is seen with a last trial. A deviation of zero would leave the valve where it was, the correction would be zero, and the three turns taken by the wind would all be missing.
 ```
 
 ```figura nome=scarto
@@ -97,15 +101,19 @@ The curve falls rapidly at first and then almost levels out. From 25 to 50 the d
 Maxwell separated the two cases with two words. He called *moderators* the devices like that of Watt, which reduce a deviation, and kept *governors* for those that cancel it whatever the load, within the limits of the engine. According to this distinction the most famous of governors is not a governor.
 
 ```avanzato titolo="Sensitivity and gain"
-The gain also reduces the effect of what is not known about the engine. Suppose that $g$ is not known exactly and that the speed, in the absence of wind, is
+The boiler has become dirty, and every part of steam yields a tenth less: 0.144 turns in place of 0.16. Without a governor the engine loses a tenth of its speed and falls to 14.4 turns. With a strength of 25 it loses only 0.35, and turns at 15.65. Nobody has informed the balls that the boiler was dirty. They have seen the speed decrease, and have done what they would have done with the wind.
+
+In general suppose that $g$ is not known exactly. In the absence of wind the speed is
 
 $$v = \frac{g \, (100 + 16 K)}{1 + g K}$$
 
-The relative variation of $v$ due to a relative variation of $g$ is
+and its relative variation, divided by the relative variation of $g$, is
 
 $$\frac{g}{v} \frac{\partial v}{\partial g} = \frac{1}{1 + g K}$$
 
-If the boiler loses a tenth of its effectiveness, the engine without a governor loses a tenth of its speed, that is 1.6 turns. With $g K = 4$ it loses about a fifth of that. The same loop protects from the wind, from wear and from the mistakes of whoever built the engine, without telling them apart.
+It is the same denominator as in the preceding calculation. With $g K = 4$ an error about the boiler is found again in the speed reduced to about a fifth, as the wind was found there reduced to a fifth.
+
+The coincidence has a reason. The wind acts on the engine, the dirt acts on a rule that describes the engine, and to whoever designs it they seem evils of a different nature. The loop knows only the difference between sixteen and the present speed. It protects from the wind, from wear and from the mistakes of whoever built the engine, and it cannot tell them apart.
 ```
 
 ## The second wheel {#memoria}
@@ -119,15 +127,21 @@ Above, the deviation; below, the position of the second wheel. The wheel stops w
 ```
 
 ```calcolo titolo="The cancelling of the deviation"
+Suppose that the engine, with the second wheel engaged, has settled at 15.9 turns. A tenth of a turn is missing. With a speed of 5 the wheel advances every minute by half a part of steam, which is worth 0.08 turns. After a minute the steam is no longer what it was, and the engine was not as steady as had been supposed. The same happens at 15.99 turns, with smaller steps, and at 16.01, with the wheel turning the other way. Only one speed passes the examination.
+
 Let $w$ be the steam added by the second wheel, and $q$ its speed. The equation of the wheel is
 
 $$w' = q \, (16 - v)$$
 
-If the system reaches a state in which nothing changes any more, then $w' = 0$, and consequently $v = 16$. Neither the wind, nor the strength of the governor, nor the power of the boiler appears in the argument. The deviation vanishes whatever their value, provided that the steady state exists. The final position of the wheel follows from the first equation, $16 = 0.16 \, (100 + w) - h$, and is
+If the system reaches a state in which nothing changes any more, then $w' = 0$, and consequently $v = 16$. Neither the wind, nor the strength of the governor, nor the power of the boiler appears in the argument. The deviation vanishes whatever their value.
+
+The argument says where the engine comes to rest, if it comes to rest. That it does so is another question, and the next section will show a wheel that is too fast, and lets nothing settle.
+
+The final position of the wheel follows from the first equation, $16 = 0.16 \, (100 + w) - h$, and is
 
 $$w = \frac{h}{0.16}$$
 
-With $h = 3$ it is 18.75 parts of steam. The wheel now contains a measure of the wind, which nobody has communicated to it.
+With $h = 3$ it is 18.75 parts of steam. Anyone who entered the room with a constant wind and read the wheel could multiply that number by 0.16 and find the three turns again. The wheel now contains a measure of the wind, which nobody has communicated to it.
 ```
 
 The proof contains an essential reservation. It establishes where the engine will stop, if it stops, and is silent about the possibility that it may never do so. A governor of this type, for clocks and telescopes, had been described by William Siemens in 1866, and there were others in the laboratories; they worked well in some conditions, and in others began to oscillate. Maxwell’s problem arose from there.
@@ -180,7 +194,9 @@ With a speed of 5 the engine returns to sixteen turns in little more than half a
 Without the strength of the first wheel the limit becomes much lower: the second by itself tolerates a speed of barely 4.4. The two have different tasks. The second cancels the deviation and tends to make the engine oscillate, the first lets a deviation remain and damps the oscillations.
 
 ```calcolo titolo="The limit of the speed"
-Write the departures from the final values as multiples of $e^{\lambda t}$. The three equations give
+A signal that is halved every ten minutes is half of itself after ten minutes, a quarter after twenty. It possesses a quality that simplifies every calculation: the rate at which it changes is proportional to the value that it has at that moment. The same holds for a signal that is doubled, and with complex numbers for one that oscillates. They are all written $e^{\lambda t}$, and to calculate their variation is to multiply them by $\lambda$.
+
+Write the departures from the final values in this form. The five-minute delay of the engine becomes the factor $5\lambda + 1$, the two-minute delay of the valve the factor $2\lambda + 1$, and the second wheel, which accumulates, the factor $\lambda$. The three equations are reduced to one:
 
 $$(5 \lambda + 1)(2 \lambda + 1) \, \lambda + 0.16 K \lambda + 0.16 \, q = 0$$
 
@@ -188,19 +204,21 @@ that is
 
 $$10 \lambda^3 + 7 \lambda^2 + (1 + 0.16 K) \, \lambda + 0.16 \, q = 0$$
 
-A departure dies away if all the solutions have a negative real part. For an equation of the third degree $a \lambda^3 + b \lambda^2 + c \lambda + d = 0$ with positive coefficients the condition is $b c > a d$. One obtains
+A departure dies away if all the solutions have a negative real part. To ascertain this there is no need to solve the equation. If $a \lambda^3 + b \lambda^2 + c \lambda + d = 0$ has positive coefficients the condition is $b c > a d$, and here it becomes
 
 $$7 \, (1 + 0.16 K) > 1.6 \, q$$
 
-With $K = 25$ the limit is $q = 35 / 1.6 \approx 21.9$, with $K = 0$ it is $7 / 1.6 \approx 4.4$.
+With $K = 25$ the first member is 35. For the three speeds tried on the bench, 5, 15 and 25, the second is 8, 24 and 40. The first engine is far from the limit and returns at once, the second is nearer to it and oscillates for a long time, the third has gone beyond it. The limit lies at $q = 35 / 1.6 \approx 21.9$. With $K = 0$ the first member is reduced to 7, and the limit to $7 / 1.6 \approx 4.4$.
 ```
 
 ```avanzato titolo="Derivation of the condition"
-On the border between the oscillations that die away and those that grow a pair of solutions is imaginary, $\lambda = \pm i \omega$. By substituting in the equation $a \lambda^3 + b \lambda^2 + c \lambda + d = 0$ and separating the real part from the imaginary one finds
+Between the oscillations that die away and those that grow there is one that repeats itself always alike. It is enough to look for this one. An oscillation that repeats itself corresponds to an imaginary solution, $\lambda = \pm i \omega$, and by substituting it in the equation $a \lambda^3 + b \lambda^2 + c \lambda + d = 0$ two conditions are obtained, one for the real part and one for the imaginary:
 
 $$-b \, \omega^2 + d = 0, \qquad -a \, \omega^3 + c \, \omega = 0$$
 
-From the second $\omega^2 = c / a$, and the first becomes $b c = a d$. For small $d$ the solutions have a negative real part, and the sign can change only by passing through the border. The stable region is therefore $b c > a d$. The period of the oscillations on the border is $2 \pi / \omega$, which with $K = 25$ is about nine minutes.
+From the second $\omega^2 = c / a$, and the first becomes $b c = a d$. This is the border. The period of the oscillation that lies on it is $2 \pi / \omega$: with $K = 25$ one has $\omega^2 = 5/10$, and a period of about nine minutes.
+
+It remains to be known which of the two sides of the border is the stable one, and for this purpose it is enough to examine one point. If $d$ is zero the equation is divided in two, $\lambda = 0$ and $a \lambda^2 + b \lambda + c = 0$. The solutions of the second have sum $-b/a$ and product $c/a$, and with positive coefficients their real part is negative. As soon as $d$ increases, the solution that was zero becomes about $-d/c$, which is negative too. For small $d$ everything dies away. When $d$ is increased continuously a real part can change sign only by passing through zero, that is through the border, and the stable region is $b c > a d$.
 
 Maxwell obtained the condition for the third degree and declared that he had not found it for the higher ones. Edward Routh, who had been his fellow student, found it for any degree and made of it a dissertation that won a prize in Cambridge in 1877. Adolf Hurwitz rediscovered it in 1895 for an engineer who worked on turbines.
 ```
@@ -323,11 +341,15 @@ show "level of equilibrium" q ^ (1 / n);
 With a broad flat gap a doubled river raises the level by 59%, and if the gap widens upwards it raises it by 32%. A river ten times as rich takes the lake to 4.6 times the ordinary level in the first case, and to 2.5 in the second. The lake has the first wheel. It lacks the second, and the deviation remains.
 
 ```calcolo titolo="The resistance of a lake"
+By how much the river must grow for the level to rise by a tenth depends on the gap. If the outflow is proportional to the level a tenth is enough. If it is proportional to its square 21% is needed, because $1.1^2 = 1.21$. If it is proportional to the cube 33% is needed. With a steeper gap the same effect on the lake requires a much rainier season.
+
 Let $h$ be the level and $Q$ the water that enters, in proportion to the ordinary values. The water leaves as $h^n$, and the equilibrium is at $h^* = Q^{1/n}$. A small change in the river is found again in the level divided by $n$,
 
 $$\frac{\delta h}{h} = \frac{1}{n} \, \frac{\delta Q}{Q}$$
 
-The exponent takes the place of the strength $K$ in the first wheel. The steeper the response of the outflow, the less the level moves.
+In the engine of Alnus the turns taken by the wind were found again in the speed divided by $1 + gK$. The exponent takes the place of the strength $K$: the steeper the response of the outflow, the less the level moves. The wind corresponds to the rain, the valve to the gap, the residual deviation to the level that stays a little higher.
+
+The correspondence ceases for large changes. A river that is doubled, with $n = 1.5$, would raise the level by 67% according to the formula, and in fact raises it by 59%. The outflow becomes steeper as the water rises, and the lake withstands floods better than ordinary rains.
 ```
 
 An island can do the same with its inhabitants. In the 1960s Robert MacArthur and Edward Wilson saw in the number of its species the level of a lake, which new species enter from the sea and which those that disappear leave. Chapter 13 will follow the consequences.
@@ -385,7 +407,11 @@ Without a governor the deviation is six revolutions. One needs $6 / (1 + G) \leq
 ```
 
 ```risposta
-One has $1 + G \geq 12$, and the gain must be at least 11. With $G = 22$ the deviation is $6 / 23 \approx 0.26$ revolutions, and the engine turns at about 29.74. A mill that takes away twelve revolutions doubles the deviation. With $G = 11$ it rises to one revolution, twice what had been allowed, because a governor of this type reduces every disturbance in the same proportion and lets more of it through when it is greater.
+The mill takes away six revolutions, and only half of one may be missing. The other five and a half must be given back by the governor, which has half a revolution of deviation with which to do it. It gives back eleven times as much: the gain must be at least 11. The formula says the same, since $6 / (1 + G) \leq 1/2$ requires $1 + G \geq 12$.
+
+With $G = 22$ the deviation is $6 / 23 \approx 0.26$ revolutions, and the engine turns at about 29.74. The gain has been doubled and the deviation has been almost halved. Almost, because in the denominator $G$ has increased and the unit that stands beside it has not.
+
+A mill that takes away twelve revolutions doubles the deviation. With $G = 11$ it rises to one revolution, twice what had been allowed. A governor of this type reduces every disturbance in the same proportion, and lets more of it through when it is greater. Whoever chooses it must know the greatest disturbance that the engine will meet.
 ```
 
 ### Exercise: A heavier engine {#macchina_pesante}
@@ -401,7 +427,11 @@ The condition becomes $(T + \tau)(1 + g K) > T \tau \, g \, q$.
 ```
 
 ```risposta
-With $T = 8$, $\tau = 4$ and $g K = 4$ one has $12 \cdot 5 > 6.4 \, q$, and hence $q < 9.4$ approximately. With $\tau = 2$ the condition is $10 \cdot 5 > 3.2 \, q$, and the limit rises to 15.6. Doubling the strength of the first wheel, with $\tau = 4$, one has $12 \cdot 9 > 6.4 \, q$, and the limit is 16.9. The second modification allows a slightly greater speed. Reducing the delay of the valve also makes the oscillations shorter, and is worth while when both are possible.
+With $T = 8$, $\tau = 4$ and $g K = 4$ one has $12 \cdot 5 > 6.4 \, q$, and hence $q < 9.4$ approximately.
+
+The readier valve changes both members together. With $\tau = 2$ the one on the right is halved, from $6.4 \, q$ to $3.2 \, q$, and the sum of the delays on the left falls from 12 to 10. The condition is $10 \cdot 5 > 3.2 \, q$, and the limit rises to 15.6. The first wheel of double strength acts only on the left, where the factor 5 becomes 9. One has $12 \cdot 9 > 6.4 \, q$, and the limit is 16.9.
+
+The second modification allows a slightly greater speed. The comparison however measures only the limit, and an engine is also judged by the way in which it approaches it. Reducing the delay of the valve makes the oscillations shorter, and is worth while when both modifications are possible.
 ```
 
 ### Exercise: A detached wheel {#ruota_staccata}

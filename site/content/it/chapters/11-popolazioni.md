@@ -56,17 +56,19 @@ La curva di Pearl e Reed e i censimenti degli Stati Uniti. La curva è quella de
 Per quarant’anni la previsione fu eccellente. Nel 1950 prevedeva 149 milioni di abitanti, e se ne contarono 151. Nel 1967 il limite venne oltrepassato, e nel 2020 gli abitanti erano 331 milioni. Per stabilire un limite la curva deve supporre che le risorse e il modo di impiegarle restino gli stessi; il posto disponibile dipende invece dalle macchine agricole, dai concimi, dai commerci e da chi arriva da altri paesi, e un censimento del 1910 non ne conteneva traccia. Una curva può descrivere bene il passato, e contenere un’ipotesi che il futuro smentirà.
 
 ```calcolo titolo="La curva logistica"
-Sia $N$ il numero degli animali, $r$ il ritmo della crescita quando sono pochi, $K$ il posto disponibile. L’equazione
+Sull’isolotto c’è posto per 400 capre, e ciascuna, quando l’erba abbonda, ne aggiunge 0,4 all’anno. Dieci capre ne aggiungono quasi quattro. Duecento ne aggiungono quaranta. Trecentonovanta, che sono quasi il doppio, ne aggiungono di nuovo quasi quattro. Dieci capre con tutto il posto libero e 390 con dieci posti liberi crescono della stessa quantità. Nel primo caso mancano le capre, nel secondo i posti, e al conto non importa quale delle due cose manchi.
+
+Sia $N$ il numero degli animali, $r$ il ritmo della crescita quando sono pochi, $K$ il posto disponibile. I tre casi sono contenuti nell’equazione
 
 $$N' = r N \left(1 - \frac{N}{K}\right)$$
 
-ha la soluzione
+dove il primo fattore conta gli animali e la parentesi la parte libera del posto. La velocità è massima quando i due si equilibrano, per $N = K/2$, e vale $r K / 4$. Con $r = 0{,}4$ e $K = 400$ sono le 40 capre l’anno già trovate. La soluzione è
 
 $$N(t) = \frac{K}{1 + \left(\frac{K}{N_0} - 1\right) e^{-r t}}$$
 
-La velocità è massima per $N = K/2$, dove vale $r K / 4$. Con $r = 0{,}4$ e $K = 400$ sono 40 capre l’anno. Partendo da $N_0 = 10$ il primo termine del denominatore è 39, e dopo otto anni si ha $400 / (1 + 39 \, e^{-3{,}2}) \approx 154$.
+Partendo da $N_0 = 10$ il primo termine del denominatore è 39, il numero dei posti liberi per ogni capra presente. Dopo otto anni si ha $400 / (1 + 39 \, e^{-3{,}2}) \approx 154$.
 
-Il lettore ha già incontrato la stessa equazione. Nel capitolo 6 la quota $x$ di macchine colpite da una scheda segue $x' = \beta x (1 - x) - \delta x$, che si può scrivere $r x (1 - x / K)$ con $r = \beta - \delta$ e $K = 1 - \delta / \beta$. Un contagio e un branco di capre crescono allo stesso modo, e si fermano per la stessa ragione.
+Il lettore ha già incontrato la stessa equazione. Nel capitolo 6 la quota $x$ di macchine colpite da una scheda segue $x' = \beta x (1 - x) - \delta x$, che si può scrivere $r x (1 - x / K)$ con $r = \beta - \delta$ e $K = 1 - \delta / \beta$. Alla capra corrisponde la macchina colpita, al posto libero quella ancora intatta. Un contagio e un branco crescono allo stesso modo, e si fermano per la stessa ragione.
 ```
 
 ## Cause circolari {#limite}
@@ -123,15 +125,17 @@ Senza inverni duri i due branchi durano entrambi, e danno 36 e 40 capre l’anno
 Una quota fissa agisce senza alcuna misura dello stato. In termini di regolazione è una catena aperta, che impone al branco sempre la stessa azione mentre il branco cambia. Una quota proporzionale chiude l’anello, perché la misura del branco è contenuta nel prelievo. Laurus, responsabile delle cucine, obiettò che in tal modo la carne disponibile non si sarebbe potuta conoscere in anticipo. L’osservazione era giusta. Un regolatore sposta l’incertezza da una grandezza a un’altra, e qualcuno deve accoglierla.
 
 ```calcolo titolo="Il margine di sicurezza"
+Con una quota di 35 capre l’anno il branco si mantiene a 271. Un inverno ne uccide la metà, e ne restano 135. La quota che si preleva corrisponde alla crescita di 129 capre, il branco ne ha alcune in più, e lentamente risale. Si alzi la quota a 36. Il branco si mantiene a 263, l’inverno ne lascia 132, e il prelievo ne richiederebbe 137. L’anno seguente sono diminuite ancora, e la stessa quota che per anni non aveva recato danno le porta a zero.
+
 Un prelievo fisso $q$ è in equilibrio dove $r N (1 - N/K) = q$. Le due soluzioni sono
 
 $$N_{\pm} = \frac{K}{2} \left(1 \pm \sqrt{1 - \frac{q}{q_{\max}}}\right), \qquad q_{\max} = \frac{r K}{4}$$
 
-La minore è una soglia, la maggiore un equilibrio stabile. Con $q = 36$ e $q_{\max} = 40$ si trovano 137 e 263 capre. Il branco resiste a una perdita improvvisa della metà se $N_{+} / 2 \geq N_{-}$, cioè se la radice vale almeno $1/3$. Ne segue
+La minore è una soglia, la maggiore un equilibrio stabile. Con $q = 36$ e $q_{\max} = 40$ si trovano appunto 137 e 263 capre. Il branco resiste alla perdita improvvisa della metà se $N_{+} / 2 \geq N_{-}$, cioè se la radice vale almeno $1/3$. Ne segue
 
 $$q \leq \frac{8}{9} \, q_{\max}$$
 
-e per Galatea $q \leq 35{,}6$. Fra una quota sicura e una rovinosa passa meno di una capra. Quanto più la quota si avvicina al massimo, tanto più le due soluzioni si avvicinano, e tanto più lieve è il disturbo che basta a oltrepassare la soglia.
+e per Galatea $q \leq 35{,}6$. Fra una quota sicura e una rovinosa passa meno di una capra. Quanto più la quota si avvicina al massimo, tanto più le due soluzioni si avvicinano, e tanto più lieve è il disturbo che basta a oltrepassare la soglia. Chi osserva il branco negli anni miti non vede nulla di tutto questo, perché la soglia si manifesta soltanto quando è stata varcata.
 ```
 
 Il merluzzo dell’Atlantico, davanti a Terranova, è stato amministrato per anni con una quota fissa. Le 266.000 tonnellate consentite ogni anno fra il 1984 e il 1988 derivavano da stime eccessive della popolazione; quando i ricercatori se ne accorsero proposero di dimezzarle, e il governo le ridusse di poco. I riproduttori, che nel 1962 pesavano nell’insieme 1,6 milioni di tonnellate, nel 1992 ne pesavano ventiduemila. La pesca venne chiusa il 2 luglio di quell’anno. La chiusura doveva durare due anni, e si prolungò per decenni. Il capitolo 17 ne racconta il seguito.
@@ -201,13 +205,17 @@ show "capre" N;
 Con tre anni di ritardo il branco arriva a 589 capre e raggiunge il limite dopo qualche oscillazione. Con cinque anni le oscillazioni continuano, e portano il branco da 1.160 capre a 27 ogni ventidue anni. Nessuno dei due casi richiede un inverno, un cacciatore o una malattia. Chi andasse a contare le capre in un anno qualunque troverebbe un numero lontanissimo da quattrocento, e potrebbe concludere che l’isolotto non ha alcun limite.
 
 ```avanzato titolo="Il ritardo tollerabile"
-Una popolazione cresca al ritmo $r$, e risenta del proprio numero con un ritardo $\tau$. Vicino all’equilibrio lo scarto $n$ segue
+Un branco conta cento capre più del dovuto. Le nascite mancate e le morti ne tolgono quaranta all’anno, finché all’erba risultano cento di troppo. Se la notizia è vecchia di un anno, quando arriva il primo aggiornamento l’eccesso è sceso a sessanta, e la correzione si attenua per tempo. Se è vecchia di cinque anni si continuano a togliere quaranta capre all’anno per cinque anni. Ne sono state tolte duecento, e ne mancano cento. Due anni e mezzo più tardi ne mancano centocinquanta. Lo scarto ha cambiato segno ed è cresciuto.
+
+In generale una popolazione cresca al ritmo $r$, e risenta del proprio numero con un ritardo $\tau$. Vicino all’equilibrio lo scarto $n$ segue
 
 $$n'(t) = -r \, n(t - \tau)$$
 
-Cercando soluzioni $e^{\lambda t}$ si ottiene $\lambda = -r e^{-\lambda \tau}$. L’equazione ha soluzioni reali soltanto se $r \tau \leq 1/e \approx 0{,}37$, e in tal caso il numero raggiunge l’equilibrio senza oltrepassarlo. Con $\lambda = i \omega$ si trova il confine fra le oscillazioni che si spengono e quelle che durano, $\omega = r$ e $\omega \tau = \pi / 2$. Il ritardo è tollerato finché $r \tau < 1{,}57$. Una popolazione che risponda rapidamente sopporta soltanto ritardi brevi, e la condizione ricorda quella di Maxwell.
+Cercando soluzioni $e^{\lambda t}$ si ottiene $\lambda = -r e^{-\lambda \tau}$. L’equazione ha soluzioni reali soltanto se $r \tau \leq 1/e \approx 0{,}37$, e in tal caso il numero raggiunge l’equilibrio senza oltrepassarlo. Con $\lambda = i \omega$ si trova il confine fra le oscillazioni che si spengono e quelle che durano, $\omega = r$ e $\omega \tau = \pi / 2$. Il ritardo è tollerato finché $r \tau < 1{,}57$.
 
-Con $r = 0{,}4$ i due confini cadono a poco meno di un anno e a 3,9 anni. Il secondo si trova in una nota della relazione di Hutchinson, che attribuisce il calcolo al chimico Lars Onsager. Oltre il confine le oscillazioni crescono e poi si assestano, perché il numero degli animali non può diventare negativo.
+Conta il prodotto, e nessuno dei due fattori da solo. Una popolazione che risponda rapidamente sopporta soltanto ritardi brevi, e la condizione ricorda quella di Maxwell. Con $r = 0{,}4$ i due confini cadono a poco meno di un anno e a 3,9 anni, e i cinque anni dell’esempio sono oltre entrambi. Il secondo confine si trova in una nota della relazione di Hutchinson, che attribuisce il calcolo al chimico Lars Onsager.
+
+L’equazione vale vicino all’equilibrio, e non sa che gli animali non possono essere meno di zero. Nel modello completo le oscillazioni oltre il confine crescono e poi si assestano, perché il branco non può diventare negativo.
 ```
 
 Nell’agosto del 1944 la guardia costiera degli Stati Uniti portò ventinove renne sull’isola di San Matteo, nel mare di Bering, disabitata, priva di lupi e coperta di licheni.
@@ -324,13 +332,17 @@ La quota di isolotti abitati secondo quella degli isolotti perduti. I cerchi son
 ```
 
 ```calcolo titolo="La soglia di sopravvivenza"
+Una famiglia di farfalle dura in media dieci anni su un isolotto, e ogni anno compie 0,3 tentativi di fondarne un’altra. In tutta la propria vita ne compie tre. Perché il numero delle famiglie si mantenga uno dei tre deve riuscire, e un tentativo riesce soltanto se giunge su un isolotto vuoto. Dunque, all’equilibrio, un isolotto su tre deve essere vuoto. Di cento se ne contano 67 abitati e 33 vuoti.
+
+Qualcuno propone di destinare ad altro i trentatré vuoti, nei quali non si vede alcuna farfalla. Gli abitati resterebbero intatti. Nessuno dei tentativi, però, riuscirebbe più, finché la scomparsa di una famiglia dopo l’altra non avesse liberato di nuovo trentatré isolotti. Ne rimarrebbero abitati 34. Togliendo ciò che era vuoto si è dimezzato ciò che era pieno.
+
 Sia $p$ la quota di isolotti abitati e $w$ quella dei perduti. I vuoti che si possono raggiungere sono $1 - w - p$, e
 
 $$p' = c \, p \, (1 - w - p) - e \, p$$
 
-L’equilibrio è $p^* = 1 - w - e/c$. Senza perdite la quota di isolotti vuoti è dunque $e / c$. La specie dura finché $1 - w > e/c$, cioè finché gli isolotti rimasti sono più di quanti erano vuoti quando nessuno era ancora stato perduto. Con $c = 0{,}3$ ed $e = 0{,}1$ ne occorre più di un terzo.
+L’equilibrio è $p^* = 1 - w - e/c$. I vuoti sono $e / c$, qualunque sia il numero dei perduti. La specie dura finché $1 - w > e/c$, cioè finché gli isolotti rimasti sono più di quanti erano vuoti quando nessuno era ancora stato perduto. Con $c = 0{,}3$ ed $e = 0{,}1$ ne occorre più di un terzo.
 
-La regola si può applicare senza conoscere $c$ ed $e$, e porta a una conclusione che contrasta con l’intuito. I posti adatti e vuoti sembrano superflui. Il loro numero misura il minimo necessario alla specie.
+La regola si può applicare senza conoscere $c$ ed $e$, perché basta contare gli isolotti vuoti. I posti adatti e disabitati sembrano superflui. Il loro numero misura il minimo necessario alla specie.
 ```
 
 Una farfalla arancione vive nelle isole Åland, fra la Svezia e la Finlandia, ed è il caso studiato meglio. Ilkka Hanski e i suoi allievi hanno visitato dal 1991 circa quattromila prati asciutti: in un anno la farfalla ne occupa da seicento a ottocento, ne abbandona un centinaio e ne raggiunge altrettanti. Nel 1988 Russell Lande applicò un modello simile alla civetta maculata delle foreste occidentali degli Stati Uniti, e calcolò che la specie si sarebbe estinta se la foresta antica fosse scesa sotto un quinto del territorio.
@@ -389,7 +401,11 @@ Dopo l’inverno rimangono i due terzi dell’equilibrio maggiore, e devono esse
 ```
 
 ```risposta
-Il massimo è $0{,}48 \cdot 250 / 4 = 30$ capre l’anno. Dopo l’inverno restano $\frac{2}{3} \cdot \frac{K}{2}(1 + s)$ capre, e la condizione $\frac{2}{3}(1 + s) \geq 1 - s$ dà $s \geq 1/5$. Ne segue $1 - q / 30 \geq 1/25$, cioè $q \leq 28{,}8$. Contro un inverno che uccide un terzo del branco basta un margine del 4%, contro uno che ne uccide la metà ne occorre uno dell’11%. Il calcolo suppone che il branco si trovi all’equilibrio quando l’inverno arriva. Due inverni consecutivi richiedono un margine molto maggiore, perché il secondo trova un branco che non si è ancora ripreso.
+Il massimo è $0{,}48 \cdot 250 / 4 = 30$ capre l’anno. Dopo l’inverno restano $\frac{2}{3} \cdot \frac{K}{2}(1 + s)$ capre, e la condizione $\frac{2}{3}(1 + s) \geq 1 - s$ dà $s \geq 1/5$. Ne segue $1 - q / 30 \geq 1/25$, cioè $q \leq 28{,}8$. Si può verificare il caso limite: il branco si mantiene a 150, l’inverno ne lascia 100, e 100 è esattamente la soglia.
+
+Contro un inverno che uccide un terzo del branco basta un margine del 4%, contro uno che ne uccide la metà ne occorre uno dell’11%. La perdita è una volta e mezza la precedente, il margine quasi il triplo.
+
+Il calcolo suppone che il branco si trovi all’equilibrio quando l’inverno arriva. Due inverni consecutivi richiedono un margine molto maggiore, perché il secondo trova un branco che non si è ancora ripreso.
 ```
 
 ### Esercizio: La perdita tollerabile {#bastano}
@@ -401,7 +417,11 @@ La quota di isolotti vuoti, quando nessuno è perduto, vale $e / c$.
 ```
 
 ```risposta
-I vuoti sono 15 su 60, e quindi $e / c = 1/4$. La specie dura finché la quota degli isolotti rimasti supera $1/4$, cioè finché ne restano più di 15. Se ne possono perdere al massimo 44. Con 30 perduti si ha $p^* = 1 - 1/2 - 1/4 = 1/4$, e ne rimangono abitati 15. La perdita di metà dell’arcipelago ha ridotto a un terzo gli isolotti abitati. I vuoti che si potrebbero abitare sono ancora 15, come prima della perdita. Il modello trascura il caso, e con pochi isolotti la scomparsa arriva prima di quanto esso preveda.
+I vuoti sono 15 su 60, e quindi $e / c = 1/4$. Ogni famiglia compie in media quattro tentativi, e uno soltanto deve riuscire. La specie dura finché la quota degli isolotti rimasti supera $1/4$, cioè finché ne restano più di 15. Se ne possono perdere al massimo 44.
+
+Con 30 perduti si ha $p^* = 1 - 1/2 - 1/4 = 1/4$, e ne rimangono abitati 15. La perdita di metà dell’arcipelago ha ridotto a un terzo gli isolotti abitati. I vuoti che si potrebbero abitare sono ancora 15, come prima della perdita, e tutto il danno è ricaduto sugli altri.
+
+Il modello tratta quote e medie, e trascura il caso. Con pochi isolotti la scomparsa arriva prima di quanto esso preveda.
 ```
 
 ### Esercizio: Una quota condizionata {#fermarsi}

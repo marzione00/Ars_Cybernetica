@@ -66,6 +66,8 @@ Le ultime due righe contengono la spiegazione, per chi le osservi mentre il curs
 Due varietà che si contendono lo stesso suolo convivono soltanto se crescono con la stessa rapidità. Altrimenti la più rapida toglie all’altra i posti che si liberano. Le preferenze sono uguali, e crescere con la stessa rapidità significa trovarsi alla stessa altezza sull’arco della figura precedente, una da una parte della cima e una dall’altra. La differenza di temperatura fra le due è fissata dal colore. Le posizioni possibili sono una sola coppia.
 
 ```calcolo titolo="La temperatura di due varietà che convivono"
+Si sorprenda la serra con le bianche a 17,5 gradi e le scure a 27,5, e la si riscaldi di uno. Le bianche si avvicinano alla temperatura preferita e crescono meglio, 0,95 in luogo di 0,92. Le scure se ne allontanano, e scendono a 0,88. Il suolo passa dalle scure alle bianche, la luce rimandata aumenta, la serra si raffredda. Lo scambio continua finché le due non si ritrovano dove erano. Nessun fiore ha misurato la temperatura della serra, e ciascuno ha risentito soltanto della propria.
+
 Sia $T$ la temperatura della serra e $A$ la parte di luce rimandata. Le due varietà si trovano a
 
 $$T_w = T + 20 (A - 0{,}75), \qquad T_b = T + 20 (A - 0{,}25)$$
@@ -74,11 +76,13 @@ e la loro differenza è $T_b - T_w = 10$ gradi in ogni caso. Se crescono con la 
 
 $$T_w = 17{,}5, \qquad T_b = 27{,}5$$
 
-La crescita vale allora $1 - 0{,}003265 \cdot 25 = 0{,}918$. Una varietà conserva la propria area quando le nascite compensano le morti, cioè quando $0{,}918 \, x = 0{,}3$. Il suolo libero è $x = 0{,}327$, un terzo circa, qualunque sia la luce. Dalla prima formula si ricava infine
+La crescita vale allora $1 - 0{,}003265 \cdot 25 = 0{,}918$. Una varietà conserva la propria area quando le nascite compensano le morti, cioè quando $0{,}918 \, x = 0{,}3$. Il suolo libero è $x = 0{,}327$, un terzo circa, qualunque sia la luce.
+
+Resta da sapere quale sia la temperatura della serra, e la si ricava dalla prima formula,
 
 $$T = 32{,}5 - 20 A$$
 
-Se tutto il suolo coperto è scuro si ha $A = 0{,}332$ e $T = 25{,}9$. Se è tutto bianco $A = 0{,}668$ e $T = 19{,}1$. Il bilancio del calore dice a quale luce ciò accada, ed è 0,74 nel primo caso e 1,36 nel secondo.
+Varia soltanto con la proporzione dei colori, e questa ha due limiti. Se tutto il suolo coperto è scuro si ha $A = 0{,}332$ e $T = 25{,}9$. Se è tutto bianco $A = 0{,}668$ e $T = 19{,}1$. Il bilancio del calore dice a quale luce ciò accada, ed è 0,74 nel primo caso e 1,36 nel secondo. Oltre quei valori uno dei due colori è esaurito, e non vi è più nulla da scambiare.
 ```
 
 Fra le due luci estreme, una quasi doppia dell’altra, la temperatura è confinata in sette gradi. Nessuna di queste cifre compare fra le regole. Il valore di 22,5 gradi è la preferenza di un fiore, e la serra non lo raggiunge che di passaggio. La formula mostra anche la ragione del raffreddamento. Una stella più luminosa sposta il suolo verso il bianco, $A$ aumenta, e $T$ diminuisce insieme ad esso.
@@ -243,9 +247,11 @@ Lenton e Lovelock risposero nel 2000 che nessun organismo può adattarsi senza l
 ```avanzato titolo="Fiori grigi, privi di effetto"
 Una terza obiezione riguarda gli opportunisti. Produrre un pigmento costa qualcosa, e un fiore dello stesso colore del suolo potrebbe risparmiarlo e godere della temperatura prodotta dagli altri. Si aggiunga una varietà grigia, che rimanda metà della luce, e si faccia pagare alle altre due una frazione $c$ della loro crescita.
 
-Se $c = 0$ i grigi hanno la temperatura della macchia media. Convivono con le bianche quando le due temperature sono ugualmente lontane da 22,5, e poiché la differenza è adesso di cinque gradi si ha $T_w = 20$ e $T_g = 25$. La temperatura della serra resta confinata, in un intervallo ancora più stretto. Con la luce 1,2 il calcolo dà 22,9 gradi.
+Si cominci da $c = 0$, quando il pigmento è gratuito. I grigi hanno la temperatura della macchia media. Convivono con le bianche quando le due temperature sono ugualmente lontane da 22,5, e poiché la differenza è adesso di cinque gradi si ha $T_w = 20$ e $T_g = 25$. La temperatura della serra resta confinata, in un intervallo ancora più stretto. Con la luce 1,2 il calcolo dà 22,9 gradi.
 
-Se $c$ è positivo le bianche possono convivere con i grigi soltanto dove questi crescono peggio, cioè dove fa più caldo. Con $c = 0{,}1$ la serra si assesta a 26,3 gradi, con $c = 0{,}2$ a 29,5. La regolazione resiste agli opportunisti e diventa meno esatta, e ne risente tanto più quanto più costa contribuirvi. La ragione è ancora quella del ventilatore. Il fiore bianco riceve una parte del beneficio che i grigi non ricevono.
+Il pigmento costi ora un decimo della crescita, $c = 0{,}1$. Alla pari le bianche perderebbero, e possono restare soltanto dove i grigi crescono peggio di un decimo. Ciò accade quando esse si trovano a 23,1 gradi, quasi alla temperatura preferita, e i grigi a 28,1. La serra si assesta a 26,3. Con $c = 0{,}2$ le due varietà si trovano a 25,9 e a 30,9, e la serra a 29,5. È il calore stesso a pagare alle bianche il loro costo, perché nuoce di più a chi non se ne difende.
+
+La regolazione resiste agli opportunisti e diventa meno esatta, e ne risente tanto più quanto più costa contribuirvi. La ragione è ancora quella del ventilatore. Il fiore bianco riceve una parte del beneficio che i grigi non ricevono.
 ```
 
 ## Il valore di un mondo inventato {#paragone}
@@ -295,7 +301,11 @@ La temperatura della serra è $T = T_w - 20(A - 0{,}65)$, dove $A$ si calcola co
 ```
 
 ```risposta
-Le due varietà si trovano a 19,5 e a 25,5 gradi. La crescita vale $1 - 0{,}003265 \cdot 9 = 0{,}971$ e il suolo libero $0{,}3 / 0{,}971 = 0{,}309$. Si ottiene ancora $T = 32{,}5 - 20A$. Con tutto il suolo coperto scuro $A = 0{,}691 \cdot 0{,}35 + 0{,}309 \cdot 0{,}5 = 0{,}396$ e $T = 24{,}6$. Con tutto il suolo bianco $A = 0{,}604$ e $T = 20{,}4$. L’intervallo è di quattro gradi invece di sette, e la temperatura è dunque più costante. Le luci corrispondenti sono 0,80 e 1,16, contro 0,74 e 1,36. La regolazione è più esatta e cede prima. Un regolatore si giudica da entrambe le cose, da quanto si avvicina al valore e da quali disturbi sa sopportare.
+Le due varietà distano $20 \cdot 0{,}3 = 6$ gradi, e si trovano a 19,5 e a 25,5. Essendo entrambe più vicine alla temperatura preferita crescono meglio, $1 - 0{,}003265 \cdot 9 = 0{,}971$, e lasciano meno suolo libero, $0{,}3 / 0{,}971 = 0{,}309$.
+
+Si ottiene ancora $T = 32{,}5 - 20A$. Con tutto il suolo coperto scuro $A = 0{,}691 \cdot 0{,}35 + 0{,}309 \cdot 0{,}5 = 0{,}396$ e $T = 24{,}6$. Con tutto il suolo bianco $A = 0{,}604$ e $T = 20{,}4$. L’intervallo è di quattro gradi invece di sette, e la temperatura è dunque più costante.
+
+Le luci corrispondenti sono 0,80 e 1,16, contro 0,74 e 1,36. La regolazione è più esatta e cede prima. Colori più simili producono differenze minori di temperatura, e offrono anche meno mezzi per contrastare la stella. Un regolatore si giudica da entrambe le cose, da quanto si avvicina al valore e da quali disturbi sa sopportare.
 ```
 
 ### Esercizio: Un solo colore {#un_colore}
@@ -311,7 +321,11 @@ Cambia il segno del primo passaggio. Sotto la temperatura preferita un aumento f
 ```
 
 ```risposta
-Sotto la temperatura preferita un aumento della temperatura aumenta il suolo coperto, e questo aumenta la temperatura. I segni sono entrambi positivi, e l’anello aggrava ogni variazione. Sopra la temperatura preferita un aumento riduce il suolo coperto, e ciò abbassa la temperatura. Un segno è negativo, e l’anello corregge. Sotto una stella debole la serra può essere deserta e fredda, e restare tale perché fa troppo freddo per nascere. Può anche essere fiorita e calda, poiché i fiori mantengono il calore di cui hanno bisogno. Fra i due stati l’anello che aggrava rende instabile ogni condizione intermedia. Il secondo stato esiste finché l’effetto dei fiori basta a tenere la temperatura dalla parte in cui l’anello corregge.
+Si entri nella serra quando fa freddo e vi è un solo fiore. Il fiore assorbe luce e riscalda la propria macchia, un seme vicino riesce a germogliare, e i fiori che riscaldano sono due. Sotto la temperatura preferita un aumento della temperatura aumenta il suolo coperto, e questo aumenta la temperatura. I segni sono entrambi positivi, e l’anello aggrava ogni variazione.
+
+Continuando la serra oltrepassa la temperatura preferita, e l’anello, che è il medesimo, cambia natura. Un aumento riduce ora il suolo coperto, e ciò abbassa la temperatura. Un segno è negativo, e l’anello corregge.
+
+Sotto una stella debole la serra può essere deserta e fredda, e restare tale perché fa troppo freddo per nascere. Può anche essere fiorita e calda, poiché i fiori mantengono il calore di cui hanno bisogno. Fra i due stati l’anello che aggrava rende instabile ogni condizione intermedia. Il secondo stato esiste finché l’effetto dei fiori basta a tenere la temperatura dalla parte in cui l’anello corregge.
 ```
 
 ### Esercizio: Accendere il ventilatore {#accendere}

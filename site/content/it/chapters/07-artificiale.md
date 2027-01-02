@@ -74,13 +74,17 @@ Ogni durata della prova corrisponde a un punto. La linea è la previsione del ca
 L’articolo del 2000 permette di controllare il conto su un caso reale. Una prova di quattro giorni seguita da quattordici di servizio occupa quattro giorni su diciotto, il 22% del tempo; la quota di rilevatori immaturi misurata da Hofmeyr e Forrest fu del 23%, con un’incertezza di un punto. Sull’isola è maggiore perché le sessanta schede escludono molti candidati, e ne occorrono in media quasi tre perché uno superi la prova.
 
 ```calcolo titolo="Il numero atteso di falsi allarmi"
-Due schede casuali hanno otto posizioni contigue uguali con probabilità $P_M = 5/256$. Un candidato riconosce quindi in media $\lambda = 60 \, P_M \approx 1{,}17$ schede dell’isola. Una scheda che passa in $a$ copie al giorno in media, con legge di Poisson, non si presenta affatto in $T$ giorni con probabilità $e^{-a T}$. Il candidato supera la prova se non ne incontra alcuna, cioè con probabilità
+Un candidato riconosce una sola scheda dell’isola, e dovrebbe essere scartato. Quella scheda passa in media ogni due giorni, e la prova ne dura quattro. Una volta su sette, in quei quattro giorni, non passa affatto. Il candidato viene ammesso, e la prova lo ha giudicato innocente soltanto perché non gli ha offerto l’occasione di sbagliare. L’errore si manifesterà quando sarà in servizio.
+
+Il conto completo segue lo stesso ragionamento. Due schede casuali hanno otto posizioni contigue uguali con probabilità $P_M = 5/256$, e un candidato riconosce in media $\lambda = 60 \, P_M \approx 1{,}17$ schede dell’isola. Una scheda che passa in $a$ copie al giorno in media, con legge di Poisson, non si presenta affatto in $T$ giorni con probabilità $e^{-a T}$, che per $a = 1/2$ e $T = 4$ è il caso su sette dell’inizio. Il candidato supera la prova se non ne incontra alcuna, cioè con probabilità
 
 $$\pi(T) = e^{-\lambda (1 - e^{-a T})}$$
 
-Per $a = 1/2$ e $T = 4$ si ha $\pi \approx 0{,}36$. Un rilevatore che l’ha superata riconosce ancora, senza che nessuno lo sappia, $\lambda \, e^{-a T} \approx 0{,}16$ schede dell’isola. In un ufficio di cento posti ne entrano in servizio 5,2 al giorno, e il 13% di essi incontra una di quelle schede prima di essere sostituito. Il prodotto è 0,69 falsi allarmi al giorno. Trecento simulazioni danno in media 0,70.
+Si ha $\pi \approx 0{,}36$. Un rilevatore che l’ha superata riconosce ancora, senza che nessuno lo sappia, $\lambda \, e^{-a T} \approx 0{,}16$ schede dell’isola.
 
-Ogni giorno di prova in più riduce le schede sconosciute di un fattore $e^{-a} \approx 0{,}61$. I falsi allarmi diminuiscono quindi in modo esponenziale, mentre il tempo sottratto al servizio cresce soltanto in proporzione.
+Si passi dal singolo rilevatore all’ufficio. In cento posti ne entrano in servizio 5,2 al giorno, e il 13% di essi incontra una di quelle schede prima di essere sostituito. Il prodotto è 0,69 falsi allarmi al giorno. Trecento simulazioni danno in media 0,70.
+
+Ogni giorno di prova in più riduce le schede sconosciute di un fattore $e^{-a} \approx 0{,}61$, come se ne mostrasse al candidato, ogni giorno, quattro su dieci di quelle che gli restano da vedere. I falsi allarmi diminuiscono in modo esponenziale, mentre il tempo sottratto al servizio cresce soltanto in proporzione.
 ```
 
 Una prova più lunga sembra allora sempre conveniente, purché l’ufficio abbia posti a sufficienza. Silene la fissò in quattro giorni. Rimandò la decisione definitiva a quando avesse capito che cosa accade alle schede estranee.
@@ -119,17 +123,27 @@ La quota di schede ancora sconosciute dopo uno, due, tre arrivi. All’inizio il
 ```
 
 ```avanzato titolo="La lentezza della discesa"
-Dopo il primo arrivo resta sconosciuto il 35,5% delle schede. Se a ogni ritorno la scheda trovasse un ufficio del tutto nuovo, e se tutte le schede fossero ugualmente riconoscibili, dopo il secondo ne resterebbe il quadrato, cioè il 12,6%. Se ne osserva il 23,8%.
+Di cento schede estranee cinquanta siano facili, e vengano scoperte a ogni arrivo nove volte su dieci. Le altre cinquanta siano difficili, e vengano scoperte una volta su due. Dopo il primo arrivo ne restano sconosciute cinque delle prime e venticinque delle seconde, trenta in tutto. Chi ignorasse la differenza concluderebbe che ogni arrivo ne lascia il trenta per cento, e dopo il secondo se ne aspetterebbe nove. Ne restano tredici. Ogni arrivo toglie soprattutto le facili, e chi esamina le rimaste sta osservando un gruppo diverso da quello iniziale.
 
-Fra un arrivo e il successivo trascorrono in media venti giorni, e un rilevatore su quattro è ancora al proprio posto, poiché $e^{-20/14} \approx 0{,}24$. Vi è poi una causa che il tempo non elimina. Una scheda estranea simile a molte schede dell’isola può essere riconosciuta soltanto da pochi rilevatori, giacché quasi tutti quelli adatti vengono scartati durante la prova. Le schede facili vengono scoperte al primo o al secondo arrivo, e fra quelle rimaste le difficili sono sempre più numerose. Al limite si trovano le lacune del capitolo 5, che nessun rilevatore ammesso riconosce.
+Sull’isola la discesa è rallentata nello stesso modo. Dopo il primo arrivo resta sconosciuto il 35,5% delle schede. Se a ogni ritorno la scheda trovasse un ufficio del tutto nuovo, e se tutte le schede fossero ugualmente riconoscibili, dopo il secondo ne resterebbe il quadrato, cioè il 12,6%. Se ne osserva il 23,8%.
+
+Le cause sono due. Fra un arrivo e il successivo trascorrono in media venti giorni, e un rilevatore su quattro è ancora al proprio posto, poiché $e^{-20/14} \approx 0{,}24$: l’ufficio che fallisce la seconda volta è in parte quello che ha fallito la prima. L’altra causa non viene eliminata dal tempo. Una scheda estranea simile a molte schede dell’isola può essere riconosciuta soltanto da pochi rilevatori, giacché quasi tutti quelli adatti vengono scartati durante la prova.
+
+Le schede facili vengono scoperte al primo o al secondo arrivo, e fra quelle rimaste le difficili sono sempre più numerose. Al limite si trovano le lacune del capitolo 5, che nessun rilevatore ammesso riconosce.
 ```
 
 Dalle lacune il ricambio non protegge, perché esse derivano dal registro. Quella dell’isola ne ammette 258, quattro ogni mille schede estranee, e le ammette per tutti e quattro gli uffici. Hofmeyr e Forrest vi posero rimedio facendo leggere a ogni calcolatore le connessioni a modo proprio, con le posizioni rimescolate secondo un ordine diverso.
 
 ```avanzato titolo="Quattro uffici, quattro modi di leggere"
-Si supponga che ogni ufficio legga le sedici posizioni in un ordine fissato a caso, uguale per le schede e per i rilevatori. Otto posizioni contigue per un ufficio sono sparse per un altro. Il registro è lo stesso, e i blocchi di otto posizioni che se ne ricavano sono differenti, sicché ogni ufficio ha lacune proprie.
+Nel capitolo 5 un controllore leggeva le lettere a brevi tratti, e una lettera falsa composta di tratti autentici lo ingannava. Si affidi la stessa lettera a quattro controllori, ciascuno dei quali, prima di leggere, rimescola i caratteri secondo un ordine proprio. Per ingannarli tutti la lettera deve sembrare composta di tratti autentici in quattro ordini diversi.
 
-Esaminando tutte le 65.536 stringhe, il registro dell’isola ha 258 lacune nell’ordine naturale. Le schede che sono lacune per tutti e quattro gli uffici, in quattro ordini scelti a caso, sono due. Ripetendo il calcolo su trenta registri le lacune di un ufficio sono in media 253, e quelle comuni a quattro uffici sono in tutto sedici, una ogni due registri. Nell’articolo del 2000 la diversità delle letture migliora fino a tre volte il riconoscimento delle stringhe più simili al proprio. Nello studio del 2005, su dati diversi, lo stesso accorgimento non produsse un miglioramento misurabile.
+Ogni ufficio legga dunque le sedici posizioni in un ordine fissato a caso, uguale per le schede e per i rilevatori. Otto posizioni contigue per un ufficio sono sparse per un altro. Il registro è lo stesso, i blocchi di otto posizioni che se ne ricavano sono differenti, e ogni ufficio ha lacune proprie.
+
+Esaminando tutte le 65.536 stringhe, il registro dell’isola ha 258 lacune nell’ordine naturale. Le schede che sono lacune per tutti e quattro gli uffici, in quattro ordini scelti a caso, sono due. Ripetendo il calcolo su trenta registri le lacune di un ufficio sono in media 253, e quelle comuni a quattro uffici sono in tutto sedici, una ogni due registri.
+
+Sono poche, e sarebbero ancora meno se i quattro uffici fossero del tutto indipendenti. Ciò che hanno in comune è il registro. Su duecento registri le lacune comuni sono 87, e 84 di esse differiscono da una scheda dell’isola in una posizione soltanto. Rimescolare i caratteri nasconde una somiglianza di tratti. Non può nascondere una somiglianza quasi perfetta, che resta tale in qualunque ordine.
+
+Nell’articolo del 2000 la diversità delle letture migliora fino a tre volte il riconoscimento delle stringhe più simili al proprio. Nello studio del 2005, su dati diversi, lo stesso accorgimento non produsse un miglioramento misurabile.
 ```
 
 ## Una scheda abituale {#abitudine}
@@ -249,13 +263,15 @@ Il valore della memoria al variare della rapidità con cui l’isola cambia. La 
 ```
 
 ```calcolo titolo="La durata di un ricordo"
-Ogni giorno entrano in servizio $c N_S$ schede nuove, e ciascuna viene riconosciuta da una data memoria con probabilità $P_M$. Poiché una sola copia è sufficiente, la memoria va perduta poco dopo il primo riconoscimento. La sua durata media è quindi
+Una memoria riconosce cinque schede su 256, cioè una su cinquantuno. Se sull’isola entrano in servizio sei schede nuove ogni dieci giorni, perché ne arrivi una che la memoria riconosce occorrono in media cinquantuno schede, e quindi 85 giorni. La memoria dà allora un falso allarme, viene smentita e va perduta. Un ricordo di questo genere non si consuma con l’uso né con gli anni. Dura finché il mondo non gli dà torto.
+
+Con le lettere, ogni giorno entrano in servizio $c N_S$ schede nuove, e ciascuna viene riconosciuta da una data memoria con probabilità $P_M$. Poiché una sola copia è sufficiente, la memoria va perduta poco dopo il primo riconoscimento, e la sua durata media è
 
 $$L \approx \frac{1}{c \, N_S \, P_M}$$
 
 Con $N_S = 60$, $P_M = 5/256$ e $c = 0{,}01$ risulta $L \approx 85$ giorni. Con $c = 0{,}05$ si scende a 17.
 
-Il conto si può controllare senza seguire alcun rilevatore. Ogni memoria perduta produce un falso allarme, e con $M$ memorie se ne attendono in più $M / L$ al giorno. Nelle simulazioni con $c = 0{,}01$ le memorie sono in media 7,3 e i falsi allarmi passano da 0,29 a 0,37 al giorno. Si ottiene $L \approx 7{,}3 / 0{,}08 \approx 90$ giorni.
+Il conto si può controllare senza seguire alcun rilevatore, osservando l’ufficio dall’esterno. Ogni memoria perduta produce un falso allarme, e con $M$ memorie se ne attendono in più $M / L$ al giorno. Nelle simulazioni con $c = 0{,}01$ le memorie sono in media 7,3 e i falsi allarmi passano da 0,29 a 0,37 al giorno. Si ottiene $L \approx 7{,}3 / 0{,}08 \approx 90$ giorni. Gli allarmi di troppo, contati da chi non sapeva quale memoria li avesse dati, dicono quanto a lungo le memorie durano.
 ```
 
 Ne discende una regola. Le dieci schede dell’esempio ritornano ciascuna ogni cinquanta giorni in media: un ricordo che dura ottantacinque giorni assiste di solito al ritorno, uno che ne dura diciassette di solito è già scomparso. Conservare un rilevatore è utile quando la minaccia ritorna prima che l’isola sia cambiata abbastanza da renderlo pericoloso. La memoria di un sistema difensivo ha dunque una durata conveniente. A fissarla è la velocità con cui cambia ciò che viene protetto.
@@ -378,7 +394,11 @@ La quota $T / (T + V)$ dipende soltanto dal rapporto fra $T$ e $V$.
 ```
 
 ```risposta
-Nel 2005 la quota è $20 / 34 \approx 59\%$, contro $4 / 18 \approx 22\%$ del 2000. Più di metà dei rilevatori non sorveglia nulla. Per tornare al 22% il rapporto fra servizio e prova deve essere di nuovo $14/4 = 3{,}5$, cioè $V = 70$ giorni. L’ufficio avrebbe più rilevatori in servizio, e ne sostituirebbe uno ogni novanta giorni per posto invece che ogni trentaquattro. Una lacuna resterebbe aperta quasi tre volte più a lungo.
+Si segua un solo posto dell’ufficio. Nel 2000 vi si alternano quattro giorni di prova e quattordici di servizio, nel 2005 venti di prova e quattordici di servizio. La quota di posti occupati dalla prova è quella del tempo che ciascuno vi trascorre: $4 / 18 \approx 22\%$ nel primo caso, $20 / 34 \approx 59\%$ nel secondo. Più di metà dei rilevatori non sorveglia nulla.
+
+Per tornare al 22% il rapporto fra servizio e prova deve essere di nuovo $14/4 = 3{,}5$, cioè $V = 70$ giorni.
+
+L’ufficio avrebbe più rilevatori in servizio, e in ogni posto ne sostituirebbe uno ogni novanta giorni invece che ogni trentaquattro. Una lacuna resterebbe aperta quasi tre volte più a lungo. La quota è ritornata quella di prima, e l’ufficio non è ritornato quello di prima: un rapporto conserva la proporzione fra due tempi e dimentica la loro durata.
 ```
 
 ### Esercizio: Un ricordo utile {#ricordo_utile}
@@ -394,7 +414,11 @@ Fra due eventi senza memoria, il primo con ritmo $1/R$ e il secondo con ritmo $1
 ```
 
 ```risposta
-Si ha $L = 1 / (0{,}005 \cdot 120 \cdot 5/256) \approx 85$ giorni, come nell’esempio del capitolo, perché il doppio delle schede cambia con metà del ritmo. La memoria è ancora presente con probabilità $85 / 115 \approx 0{,}74$ nel primo caso e $85 / 385 \approx 0{,}22$ nel secondo. Nel secondo caso il posto resta occupato inutilmente quasi quattro volte su cinque, e in cambio produce prima o poi un falso allarme.
+Sull’isola entrano in servizio $0{,}005 \cdot 120 = 0{,}6$ schede nuove al giorno, quante nell’esempio del capitolo. Le schede sono il doppio e cambiano con metà del ritmo. Si ha perciò di nuovo $L = 1 / (0{,}005 \cdot 120 \cdot 5/256) \approx 85$ giorni.
+
+Dopo ogni arrivo cominciano due attese, quella del ritorno e quella della smentita, e la memoria serve se il ritorno giunge per primo. La probabilità è $85 / 115 \approx 0{,}74$ per la scheda che torna ogni trenta giorni e $85 / 385 \approx 0{,}22$ per quella che torna ogni trecento.
+
+Nel secondo caso il posto resta occupato inutilmente quasi quattro volte su cinque, e in cambio produce prima o poi un falso allarme. Il valore di un ricordo dipende da ciò che l’isola farà dopo, e l’ufficio deve decidere prima di saperlo.
 ```
 
 ### Esercizio: La memoria della sesta scheda {#sesta_scheda}

@@ -77,11 +77,15 @@ La dimostrazione che sul selciato nessuna figura può restare immobile. Le colon
 ```
 
 ```calcolo titolo="L’assenza di figure immobili"
-Si supponga che una figura di un numero finito di sassi non cambi. Nella sua riga più alta si consideri il sasso più a sinistra. Le due colonne sopra di esso e quella alla sua sinistra sono vuote. Gli restano tre soli vicini possibili, uno a destra e due in basso.
+Si provi con due sassi vicini. Ciascuno ha un solo compagno e se ne va, mentre le due colonne vuote che li toccano entrambi ne ricevono uno: la coppia si è disposta di traverso. Si provi con tre sassi raccolti in un triangolo. Ciascuno ha due compagni, se ne vanno tutti e tre, e altri tre compaiono più all’esterno. Cyperus avrebbe potuto riempire il proprio registro di prove fallite, e nessuna gli avrebbe detto che cosa accada con i sassi che non aveva ancora posato. Occorre un luogo che ogni figura possieda, qualunque ne sia la grandezza.
 
-Per restare gli occorrono tre vicini occupati, oppure cinque. Li ha dunque tutti e tre, e in particolare ha un compagno alla sua destra.
+Il luogo esiste. Si supponga che una figura di un numero finito di sassi non cambi, e nella sua riga più alta si consideri il sasso più a sinistra. Le due colonne sopra di esso e quella alla sua sinistra sono vuote. Gli restano tre soli vicini possibili, uno a destra e due in basso.
+
+Per restare gli occorrono tre vicini occupati, oppure cinque. Poiché ne può avere al più tre, li ha tutti e tre, e in particolare ha un compagno alla sua destra.
 
 Sopra i due sassi si trova una colonna vuota che li tocca entrambi. Dei suoi altri vicini due stanno sulla sua stessa riga e due su quella superiore, e queste righe non contengono sassi. I vicini occupati sono esattamente due, e all’onda seguente la colonna riceve un sasso. La figura è cambiata, contro l’ipotesi.
+
+Il ragionamento non ha mai chiesto quanti fossero i sassi. Ha chiesto soltanto che fossero in numero finito, perché una figura senza fine potrebbe non avere una riga più alta.
 ```
 
 Sui quadrati l’argomento fallisce, e un blocco di quattro caselle basta a smentirlo. Sul selciato una figura può durare soltanto cambiando. È il primo fatto notevole di questi giochi: con una regola di due righe si possono dimostrare proprietà che valgono per infinite figure, e nessuna di esse era scritta nella regola.
@@ -97,7 +101,11 @@ Quattro figure del gioco di Conway. La prima è ferma, la seconda e la terza si 
 Posidonia, la pilota del porto, non trovò nulla di strano in tutto questo. Conduceva ogni giorno navi su un’acqua che saliva e scendeva quasi nello stesso luogo, mentre l’onda passava. Un’onda, disse, è un modo di muoversi che l’acqua riceve e consegna. Allo stesso modo l’aliante è un modo di disporsi che le caselle ricevono e consegnano: dopo ventiquattro generazioni nessuna di quelle di partenza ne fa più parte, e chi lo ha seguito con gli occhi non esita a chiamarlo lo stesso.
 
 ```calcolo titolo="La velocità massima di una figura"
-Lo stato di una casella dipende da quelle che la toccano. Una novità non può dunque avanzare di più di una casella per generazione, e questa velocità, che i giocatori indicano con $c$, è un limite per qualunque figura. L’aliante avanza di una casella in diagonale ogni quattro generazioni, e la sua velocità è $c/4$. La figura di dieci sassi avanza di una colonna ogni cinque onde, e si ha $c/5$.
+Si preparino due reticoli identici, e si cambi nel secondo una sola casella. Alla generazione seguente possono differire quella casella e le otto che la toccano, perché tutte le altre hanno guardato gli stessi vicini. Dopo dieci generazioni le differenze sono ancora chiuse in un quadrato di 21 caselle per lato, e chi osservasse una casella più lontana non saprebbe che qualcosa è accaduto.
+
+Lo stato di una casella dipende da quelle che la toccano, e una novità non può avanzare di più di una casella per generazione. I giocatori indicano questa velocità con $c$, la lettera che i fisici riservano alla luce. In entrambi i casi è un limite per qualunque messaggio, ed è lo stesso per tutti. Nel mondo dei fisici è stato necessario misurarlo. Qui lo si legge nella regola.
+
+Una figura che si sposta è anch’essa una novità che avanza, e quindi non può superare $c$. L’aliante ne resta molto al di sotto: progredisce di una casella in diagonale ogni quattro generazioni, e la sua velocità è $c/4$. La figura di dieci sassi avanza di una colonna ogni cinque onde, e si ha $c/5$.
 ```
 
 Anche un organismo è fatto in questo modo. Quasi tutte le molecole di un uomo vengono sostituite nel corso della sua vita, mentre la disposizione prosegue. Humberto Maturana e Francisco Varela proposero negli anni Settanta di farne la definizione del vivente: un organismo è una rete di processi che producono i componenti dai quali la rete stessa è formata, e che la separano dall’ambiente. Nel 2004 Randall Beer scelse l’aliante per mettere alla prova la definizione su un caso nel quale nulla resta nascosto. Ogni casella dell’aliante si riempie perché le altre sono disposte in quel modo, e l’effetto complessivo è un aliante.
@@ -123,11 +131,15 @@ Sui quadrati restano occupate circa tre caselle su cento, purché all’inizio l
 Si può tentare di prevedere il numero con lo stesso calcolo di Derrida che nel capitolo precedente descriveva la diffusione di un errore fra le lampade. Si suppone che i vicini di ogni casella siano occupati a caso.
 
 ```calcolo titolo="Il valore atteso dal caso"
-Sia $p$ la quota delle caselle occupate. Se le otto vicine sono indipendenti, la probabilità che ne siano occupate esattamente $k$ è $\binom{8}{k} p^k (1-p)^{8-k}$. Una casella è occupata alla generazione seguente se era vuota con tre vicini occupati, oppure occupata con due o con tre. Sommando i tre casi
+Si riempia un grande reticolo estraendo a sorte due caselle su cinque. Una casella ha otto vicine, e la probabilità che ne siano occupate esattamente tre è 0,279, che ne siano occupate due è 0,209. Alla generazione seguente nascono le vuote che hanno tre vicine occupate, $0{,}6 \cdot 0{,}279 = 0{,}167$, e restano le occupate che ne hanno due o tre, $0{,}4 \cdot 0{,}488 = 0{,}195$. La somma è 0,362. Il banco, dopo una generazione, dà lo stesso valore.
+
+Con le lettere, sia $p$ la quota delle caselle occupate. Se le otto vicine sono indipendenti, la probabilità che ne siano occupate esattamente $k$ è $\binom{8}{k} p^k (1-p)^{8-k}$, e sommando i tre casi
 
 $$p' = 28 \, p^3 (1-p)^5 (3-p)$$
 
-Per $p = 0{,}4$ si ottiene 0,362, e il banco dà lo stesso valore dopo una generazione. La quota non cambia più quando $28 \, p^2 (1-p)^5 (3-p) = 1$. Le soluzioni comprese fra zero e uno sono 0,192, dalla quale il minimo scarto allontana, e 0,370, verso la quale tutto converge.
+La quota non cambia più quando $28 \, p^2 (1-p)^5 (3-p) = 1$. Le soluzioni comprese fra zero e uno sono due, e hanno un carattere diverso. Da 0,192 il minimo scarto allontana: partendo da 0,15 la quota diminuisce fino a scomparire, partendo da 0,25 aumenta. Verso la seconda, 0,370, tutto converge.
+
+Il conto è esatto per la prima generazione. Per la seconda suppone che le caselle siano state mescolate di nuovo, come le carte fra una mano e l’altra, e sul reticolo nessuno le mescola. Ogni casella ha lasciato una traccia nelle proprie vicine, e le ritrova accanto a sé.
 ```
 
 ```figura nome=incontri
@@ -164,13 +176,17 @@ Sui quadrati la quota ritorna al valore di partenza, e in media tre quarti delle
 La sede non esiste. Nessuna casella conosce la quota, e nessuna agisce per correggerla. Il numero è una proprietà tipica della regola, come la quantità delle lampade ferme lo era delle reti con due collegamenti, e ritorna perché ogni zona sconvolta si consuma producendo le stesse ceneri di tutte le altre. Un segno permette di riconoscere la differenza. Se si cambia la regola cambia anche il numero, e nulla si oppone al cambiamento, mentre la macchina del capitolo 1 mantiene la velocità quando il vento secco le fa trovare condizioni nuove.
 
 ```avanzato titolo="Figure senza passato"
-Molte partite diverse finiscono nelle stesse ceneri, e il passato non si può ricostruire. Nel 1962 Edward Moore ne trasse una conseguenza inattesa. Esistono figure che nessun’altra può precedere, e che si trovano sul reticolo soltanto se qualcuno ve le ha poste. Furono chiamate giardini dell’Eden.
+Un reticolo vuoto resta vuoto. Uno con una sola casella occupata, alla generazione seguente, è vuoto anch’esso. Chi trova il reticolo vuoto non può sapere quale dei due lo abbia preceduto, e molte partite diverse finiscono nelle stesse ceneri. Nel 1962 Edward Moore ne trasse una conseguenza inattesa, la stessa che si osserva in una sala con tante sedie quante sono le persone: se due siedono sulla medesima, una sedia è rimasta vuota. Le persone sono gli stati di oggi, le sedie quelli di domani. Devono esistere figure che nessun’altra può precedere, e che si trovano sul reticolo soltanto se qualcuno ve le ha poste. Furono chiamate giardini dell’Eden.
 
-Si divida un quadrato di lato $5n$ in $n^2$ riquadri di lato 5. Un riquadro vuoto e uno con la sola casella centrale occupata producono la stessa generazione seguente, comunque sia fatto il resto. Fra i $2^{25}$ stati di un riquadro ve ne sono dunque al più $2^{25} - 1$ che portano a esiti distinti, e il quadrato intero ha al più $(2^{25} - 1)^{n^2}$ esiti. Il quadrato determina alla generazione seguente un quadrato interno di lato $5n - 2$, che può trovarsi in $2^{(5n-2)^2}$ stati. Se
+L’analogia ha un punto debole, e la dimostrazione deve ripararlo. Un quadrato determina alla generazione seguente soltanto un quadrato più piccolo, perché sul bordo intervengono vicini che non si conoscono. Le sedie sono meno delle persone, e che due persone si trovino sulla stessa non prova più nulla. Occorre contare.
+
+Si divida un quadrato di lato $5n$ in $n^2$ riquadri di lato 5. Un riquadro vuoto e uno con la sola casella centrale occupata producono la stessa generazione seguente, comunque sia fatto il resto. Dei $2^{25}$ stati di un riquadro al più $2^{25} - 1$ portano a esiti distinti, e il quadrato intero ha al più $(2^{25} - 1)^{n^2}$ esiti. Il quadrato interno che ne risulta ha lato $5n - 2$, e può trovarsi in $2^{(5n-2)^2}$ stati. Se
 
 $$(2^{25} - 1)^{n^2} < 2^{(5n-2)^2}$$
 
-alcuni di questi stati non provengono da alcun altro. La disuguaglianza vale quando $n$ è almeno 465.163.192. Il ragionamento dimostra che una figura senza passato esiste e non ne indica nessuna. La prima fu trovata da Roger Banks nel 1971, e sta in un rettangolo di 9 caselle per 33.
+alcuni di questi stati non provengono da alcun altro. Ciò che si perde sul bordo cresce come il lato, ciò che si guadagna nei riquadri cresce come la superficie, e la superficie finisce per prevalere. Il guadagno di ogni riquadro è minimo, uno stato su trentatré milioni, e la disuguaglianza vale soltanto quando $n$ è almeno 465.163.192.
+
+Il ragionamento dimostra che una figura senza passato esiste e non ne indica nessuna. La prima fu trovata da Roger Banks nel 1971, e sta in un rettangolo di 9 caselle per 33.
 ```
 
 ## Cinquanta dollari {#cannone}
@@ -260,7 +276,11 @@ Dopo una generazione le caselle occupate sono sei, disposte in due colonne di tr
 ```
 
 ```risposta
-Le due caselle estreme hanno un solo vicino e si svuotano. Le due centrali ne hanno due e restano. Sopra e sotto ciascuna delle centrali una casella vuota ha tre vicini, e si riempie. Si ottiene un rettangolo di due colonne e tre righe. Alla generazione seguente le due caselle di mezzo, che hanno cinque vicini, si svuotano, i quattro angoli ne hanno tre e restano, e a destra e a sinistra della riga centrale si riempie una casella. Rimangono sei caselle disposte ad anello, una figura detta alveare. Ogni casella occupata ha due vicini, nessuna vuota ne ha tre, e nulla cambia più. Tre caselle in fila diventano tre in colonna, poi di nuovo tre in fila, e non si fermano mai. Una casella in più decide fra la quiete e l’oscillazione.
+Si scriva in ogni casella il numero dei vicini occupati. Lungo la fila si legge 1, 2, 2, 1: le due caselle estreme si svuotano, le due centrali restano. Sopra e sotto ciascuna delle centrali una casella vuota ha tre vicini, e si riempie. Si ottiene un rettangolo di due colonne e tre righe.
+
+Si contino di nuovo i vicini. Le due caselle di mezzo ne hanno cinque e si svuotano, i quattro angoli ne hanno tre e restano, e a destra e a sinistra della riga centrale si riempie una casella. Rimangono sei caselle disposte ad anello, una figura detta alveare. Ogni casella occupata ha due vicini, nessuna vuota ne ha tre, e nulla cambia più.
+
+Tre caselle in fila diventano tre in colonna, poi di nuovo tre in fila, e non si fermano mai. La regola è la stessa, e agisce su ogni casella senza sapere quante siano in tutto. Una casella in più decide fra la quiete e l’oscillazione, e nessun esame della regola lo avrebbe annunciato senza eseguirla.
 ```
 
 ### Esercizio: La prima onda {#prima_onda}
@@ -276,7 +296,13 @@ Le disposizioni con due vicini occupati sono 15, quelle con tre 20, quelle con c
 ```
 
 ```risposta
-Una colonna vuota riceve un sasso in 15 casi su 64, una occupata lo conserva in 26 casi su 64. Metà delle colonne è vuota e metà occupata, e la quota è $\frac{1}{2} \cdot \frac{15}{64} + \frac{1}{2} \cdot \frac{26}{64} = \frac{41}{128} \approx 0{,}32$. Il banco del selciato, con la quota iniziale di un mezzo, dà lo stesso valore. Per la seconda onda occorrerebbe che i vicini fossero ancora indipendenti. Due colonne adiacenti hanno però dei vicini in comune, e dopo la prima onda il loro stato dipende dagli stessi sassi. Il calcolo conta come casuali disposizioni che la regola ha reso più rare oppure più frequenti.
+Le sei colonne che ne circondano una possono essere occupate in 64 modi, tutti ugualmente probabili. In 15 i sassi sono due, in 20 sono tre, in 6 sono cinque. Una colonna vuota ne riceve uno in 15 casi su 64, una occupata conserva il proprio in $20 + 6 = 26$ casi su 64. Metà delle colonne è vuota e metà occupata, e la quota è
+
+$$\frac{1}{2} \cdot \frac{15}{64} + \frac{1}{2} \cdot \frac{26}{64} = \frac{41}{128} \approx 0{,}32$$
+
+Il banco del selciato, con la quota iniziale di un mezzo, dà lo stesso valore.
+
+Ripetendo il conto con 0,32 si supporrebbe che le colonne siano state riempite di nuovo a caso. Due colonne adiacenti hanno però dei vicini in comune, e dopo la prima onda il loro stato dipende dagli stessi sassi. Alcune disposizioni sono diventate più rare, altre più frequenti, e il calcolo continuerebbe ad attribuire a tutte lo stesso peso. Il caso era nelle mani di chi ha posato i sassi. Dopo la prima onda è la regola a disporli.
 ```
 
 ### Esercizio: Un reticolo troppo affollato {#affollato}

@@ -47,13 +47,15 @@ Le versioni della scheda della terza serra. Le posizioni dalla quinta alla decim
 Le versioni possibili sono quattro. Il risultato sembra incompatibile con le dieci posizioni libere, che consentono 1.024 scritture diverse. A limitarlo è una sola finestra di otto posizioni, quella che va dalla quinta alla dodicesima: sei delle sue posizioni sono obbligate, e le due rimanenti ammettono quattro combinazioni. Alla quinta versione una di esse si ripete, e la memoria corrispondente riconosce la scheda. Si comprende anche perché due fori fossero bastati la prima volta. Uno precedeva la parte dannosa e uno la seguiva, e ogni finestra di otto posizioni ne conteneva almeno uno.
 
 ```calcolo titolo="Il numero delle versioni"
-Sia $\ell$ il numero delle posizioni, $r$ la soglia di riconoscimento e $f_i$ il numero delle posizioni che si possono cambiare nella finestra di $r$ posizioni che comincia dalla $i$. Due versioni non si riconoscono a vicenda soltanto se differiscono in ogni finestra. Nella finestra $i$ si possono scrivere $2^{f_i}$ combinazioni diverse, e ciascuna può essere usata una volta. Il numero $V$ delle versioni soddisfa perciò
+Si cominci da schede di quattro posizioni, e da una memoria alla quale bastino due posizioni contigue uguali. Le prime due posizioni si possono scrivere in quattro modi. Chi scrivesse una quinta versione dovrebbe ripeterne uno, e la memoria formata su quella versione la riconoscerebbe. Quattro è dunque il massimo. Che si possa raggiungere si dimostra scrivendole: 0000, 0101, 1010, 1111. Due qualunque di esse sono diverse in ogni coppia di posizioni contigue.
+
+Per una scheda più lunga sia $\ell$ il numero delle posizioni, $r$ la soglia di riconoscimento e $f_i$ il numero delle posizioni che si possono cambiare nella finestra di $r$ posizioni che comincia dalla $i$. Due versioni non si riconoscono a vicenda soltanto se differiscono in ogni finestra. Nella finestra $i$ si possono scrivere $2^{f_i}$ combinazioni diverse, e ciascuna può essere usata una volta. Il numero $V$ delle versioni è limitato dalla finestra più povera,
 
 $$V \leq 2^{f}, \qquad f = \min_i f_i$$
 
-Quando ogni posizione è libera si ha $f = r$, e il limite viene raggiunto. Basta scrivere la scheda ripetendo un gruppo $w$ di $r$ posizioni. Ogni finestra contiene allora le posizioni di $w$, ruotate, e due gruppi diversi danno finestre diverse ovunque. Le versioni sono $2^r$, cioè 256 con $r = 8$.
+Quando ogni posizione è libera si ha $f = r$, e il limite viene raggiunto con l’accorgimento delle quattro schede iniziali. Basta ripetere un gruppo $w$ di $r$ posizioni da un capo all’altro. Ogni finestra contiene allora le posizioni di $w$, ruotate, e due gruppi diversi danno finestre diverse ovunque. Le versioni sono $2^r$, cioè 256 con $r = 8$.
 
-Per la scheda della terza serra le finestre che cominciano dalle posizioni 3, 4 e 5 contengono tutta la parte dannosa. Si ha $f = 8 - 6 = 2$, e $V \leq 4$.
+Per la scheda della terza serra le finestre che cominciano dalle posizioni 3, 4 e 5 contengono tutta la parte dannosa. Si ha $f = 8 - 6 = 2$, e $V \leq 4$. Il danno che la scheda produce è anche ciò che le impedisce di nascondersi.
 ```
 
 ```figura nome=finestre
@@ -78,11 +80,13 @@ show "versioni possibili" size(V);
 Abbassando la soglia a sei la scheda ha una sola versione, poiché una finestra può contenere la parte dannosa e nient’altro. A dieci le versioni diventano sedici. Una soglia bassa sembrerebbe quindi preferibile, e il capitolo 5 ne ha già mostrato il prezzo: con sei posizioni contigue ogni memoria riconoscerebbe anche una scheda dell’isola su undici, e i falsi allarmi sarebbero continui.
 
 ```avanzato titolo="L’accessibilità delle versioni"
-Si supponga che ogni posizione sia libera e che siano già state scritte $v < 2^r$ versioni, scelte comunque purché nessuna riconosca un’altra. Ne esiste sempre una ulteriore. Si associ a ogni combinazione di $r - 1$ posizioni un nodo e a ogni combinazione di $r$ un arco, che conduce dal nodo formato dalle prime $r - 1$ a quello formato dalle ultime. In una scheda le finestre successive formano un cammino di $\ell - r + 1$ archi, uno per ciascuna finestra.
+Un arcipelago è servito da traghetti a senso unico. In ogni isola due approdano e due ne ripartono, e ogni traghetto ha un solo posto al giorno. Alcuni viaggiatori hanno già prenotato, ciascuno un traghetto al giorno per tutta la durata del viaggio. Se resta un posto libero il primo giorno, un altro viaggiatore può compiere il viaggio intero. In ogni isola, infatti, chi arriva riparte, e i posti occupati in partenza sono tanti quanti quelli occupati in arrivo: dove è giunto un posto vuoto, un posto vuoto attende.
 
-Nella finestra $i$ gli archi già percorsi sono $v$, tutti diversi. In ogni nodo entrano due archi della finestra $i$ ed escono due archi della finestra $i + 1$, e le versioni già scritte ne usano altrettanti in entrata e in uscita. Se un arco libero entra in un nodo, un arco libero ne esce. Un arco libero della prima finestra si può quindi prolungare fino all’ultima, e il cammino ottenuto è una nuova versione.
+I viaggiatori sono le versioni della scheda. Si supponga che ogni posizione sia libera e che siano già state scritte $v < 2^r$ versioni, scelte comunque purché nessuna riconosca un’altra. Si associ a ogni combinazione di $r - 1$ posizioni un nodo, cioè un’isola, e a ogni combinazione di $r$ un arco, che conduce dal nodo formato dalle prime $r - 1$ a quello formato dalle ultime. In una scheda le finestre successive formano un cammino di $\ell - r + 1$ archi, uno per ciascuna finestra, e ogni finestra è un giorno di viaggio.
 
-Le versioni sono esattamente $2^r$, qualunque sia l’ordine in cui chi scrive le sceglie. Con alcune posizioni obbligate l’argomento cade, perché un nodo può avere due archi in entrata e uno in uscita, e chi sceglie male può fermarsi prima di $2^f$.
+Nella finestra $i$ gli archi già percorsi sono $v$, tutti diversi. In ogni nodo entrano due archi della finestra $i$ ed escono due archi della finestra $i + 1$, e le versioni già scritte ne usano altrettanti in entrata e in uscita. Un arco libero della prima finestra si può prolungare fino all’ultima, e il cammino ottenuto è una nuova versione. Le versioni sono esattamente $2^r$, qualunque sia l’ordine in cui chi scrive le sceglie.
+
+Con alcune posizioni obbligate una parte dei traghetti è soppressa. Un nodo può avere due archi in entrata e uno in uscita, il viaggiatore può giungere in un’isola dalla quale non riparte più nulla, e chi sceglie male può fermarsi prima di $2^f$.
 ```
 
 La previsione fu confermata. La scheda della terza serra ricomparve altre due volte su battelli diversi, sempre riscritta, e ogni volta l’ufficio impiegò alcuni giorni a scoprirla. Dopo la quarta versione non si ripresentò. Silene ricordò a Ilex che il calcolo valeva con una riserva. L’ufficio dispone di dieci posti per la memoria, e quattro versioni vi trovavano posto; con una scheda da 256 versioni le prime sarebbero state dimenticate prima che le ultime venissero usate, e chi scrive avrebbe potuto ricominciare dall’inizio.
@@ -127,29 +131,37 @@ show "schede che passano, in media" m;
 Le due quote percorrono un’orbita chiusa. Con i valori iniziali un giro dura 140 giorni, e la quota delle schede che passano oscilla fra il 40% e il 60%. La media di cinque giri è la metà. Raddoppiando la rapidità con cui le isole cambiano metodo la media non si sposta; lo stesso accade raddoppiando quella di chi scrive. Un’isola che osservasse soltanto i propri progressi vedrebbe periodi di successo e periodi di difficoltà, e potrebbe attribuire i primi al merito e i secondi alla sfortuna.
 
 ```calcolo titolo="La media che non si sposta"
+Chi compie un giro in montagna e ritorna alla capanna è salito tanto quanto è disceso. Lo si sa senza conoscere il sentiero, né il passo con cui ha camminato. Per il modello occorre soltanto trovare la quantità che ha il posto dell’altezza.
+
 Il modello è
 
 $$h' = -a \, h (1 - h)(2 p - 1), \qquad p' = b \, p (1 - p)(2 h - 1)$$
 
-Dalla prima equazione si ottiene
+e dalla prima equazione si ottiene
 
 $$\frac{d}{dt} \ln \frac{h}{1 - h} = \frac{h'}{h (1 - h)} = -a \, (2 p - 1)$$
 
-Dopo un giro completo $h$ ritorna al valore iniziale, e l’integrale del primo membro è zero. Lo è dunque anche quello del secondo, e la media di $p$ vale $1/2$. Per la stessa ragione la media di $h$ vale $1/2$.
+L’altezza è il logaritmo a primo membro. Sale quando $p$ è minore di un mezzo, scende quando è maggiore, e la pendenza è proporzionale alla distanza di $p$ da un mezzo. Dopo un giro completo $h$ ritorna al valore iniziale, le salite hanno compensato le discese, e la media di $p$ vale $1/2$. Per la stessa ragione la media di $h$ vale $1/2$.
 
-Una scheda passa con probabilità
+Resta la quantità che interessa a Ilex. Una scheda passa con probabilità
 
 $$q = h p + (1 - h)(1 - p) = \frac{1}{2} + \frac{(2 h - 1)(2 p - 1)}{2}$$
 
-Dalla seconda equazione $2 h - 1$ è la derivata di $\frac{1}{b} \ln \frac{p}{1 - p}$. Il prodotto $(2 h - 1)(2 p - 1)$ è quindi la derivata di una funzione della sola $p$, e il suo integrale su un giro è zero. La media di $q$ vale $1/2$ qualunque siano $a$, $b$ e il punto di partenza.
+Che le medie di $h$ e di $p$ siano un mezzo non basta per concludere su $q$, perché la media di un prodotto non è il prodotto delle medie. Serve una seconda altezza. Dalla seconda equazione $2 h - 1$ è la derivata di $\frac{1}{b} \ln \frac{p}{1 - p}$, e il prodotto $(2 h - 1)(2 p - 1)$ è quindi la derivata di una funzione della sola $p$. Il suo integrale su un giro è zero.
+
+La media di $q$ vale $1/2$ qualunque siano $a$, $b$ e il punto di partenza. Chi corre più rapidamente compie il giro in meno tempo, e si ritrova alla stessa capanna.
 ```
 
 Il risultato è più forte di quanto richieda la metafora della Regina. Correre più rapidamente non procura alcun vantaggio medio, neppure a chi corre da solo a una velocità maggiore dell’altro. Fermarsi sarebbe invece dannoso. Se le isole conservassero il metodo di sinistra, con $h = 0{,}8$, tutte le schede finirebbero per essere scritte contro di esso, e ne passerebbero otto su dieci.
 
 ```avanzato titolo="Gli avversari di ieri e di domani"
-La quantità $b \ln [h (1 - h)] + a \ln [p (1 - p)]$ resta costante lungo ogni orbita, come si verifica derivandola. Le orbite sono perciò chiuse e la loro ampiezza dipende dal punto di partenza. Vicino al centro il periodo è $4 \pi / \sqrt{a b}$, cioè 126 giorni con $a = b = 0{,}1$. A distanza maggiore è più lungo.
+Due persone percorrono la stessa pista circolare, e la seconda segue la prima con un quarto di giro di ritardo. Chi le fotografasse insieme le troverebbe sempre distanti. Chi accostasse la fotografia della seconda a una della prima, scattata un quarto di giro avanti, le vedrebbe nello stesso punto. L’inseguitore si trova esattamente dove il suo avversario era ieri.
 
-Si può ripetere sul modello l’esperimento di Heverlee, esponendo le schede di un giorno agli uffici di un altro. Vicino al centro $h$ varia come un coseno e $p$ come il seno corrispondente, con un quarto di giro di ritardo. Le schede risultano più efficaci contro gli uffici di un quarto di giro prima, meno efficaci contro quelli di un quarto di giro dopo, e contro i contemporanei hanno un successo medio di $1/2$. Nello stagno il successo maggiore si osservava contro i contemporanei. Il modello non riproduce dunque quel risultato. Se nuove varianti compaiono di continuo il ritardo del parassita si accorcia, e quando diventa piccolo rispetto alla durata di uno strato di fango il massimo si sposta verso il presente. Sylvain Gandon e altri hanno mostrato nel 2008 quanta cautela richieda la lettura di esperimenti di questo tipo.
+Nel modello la prima è l’ufficio e la seconda chi scrive le schede. La quantità $b \ln [h (1 - h)] + a \ln [p (1 - p)]$ resta costante lungo ogni orbita, come si verifica derivandola. Le orbite sono perciò chiuse, e la loro ampiezza dipende dal punto di partenza. Vicino al centro il periodo è $4 \pi / \sqrt{a b}$, cioè 126 giorni con $a = b = 0{,}1$. A distanza maggiore è più lungo.
+
+Si può ripetere sul modello l’esperimento di Heverlee, esponendo le schede di un giorno agli uffici di un altro. Vicino al centro $h$ varia come un coseno e $p$ come il seno corrispondente, con un quarto di giro di ritardo. Le schede risultano più efficaci contro gli uffici di un quarto di giro prima, meno efficaci contro quelli di un quarto di giro dopo, e contro i contemporanei hanno un successo medio di $1/2$.
+
+Nello stagno il successo maggiore si osservava contro i contemporanei, e il modello non riproduce quel risultato. Se nuove varianti compaiono di continuo il ritardo del parassita si accorcia, l’inseguitore si avvicina, e quando la distanza diventa piccola rispetto alla durata di uno strato di fango il massimo si sposta verso il presente. Uno strato di fango è una fotografia con un tempo di posa molto lungo. Sylvain Gandon e altri hanno mostrato nel 2008 quanta cautela richieda la lettura di esperimenti di questo tipo.
 ```
 
 ## Paesaggi che si muovono {#paesaggi}
@@ -206,11 +218,13 @@ Ogni cambiamento conservato era vantaggioso per chi lo ha compiuto. L’adattame
 Quanto più una specie è adattata, tanto più ha da perdere. Un contributo che dipende dal carattere cambiato dall’avversario viene estratto di nuovo: prima valeva in media quanto l’adattamento della specie, dopo vale in media un mezzo. Questa è la perdita dovuta a un cambiamento altrui. Il conto richiede anche l’altra quantità, il guadagno di un cambiamento proprio.
 
 ```calcolo titolo="Il guadagno e la perdita"
-Sia $F$ l’adattamento medio di due specie dello stesso genere che continuano a correre, e $x = F - 1/2$. Ogni contributo della prima dipende da $C$ degli $N$ caratteri della seconda. Quando quest’ultima ne cambia uno, i contributi che vengono estratti di nuovo sono in media $N \cdot C / N = C$. Ciascuno scende in media da $F$ a $1/2$, e l’adattamento, che è la media di $N$ contributi, diminuisce di
+Una specie tiene in mano ventiquattro carte, ciascuna delle quali porta un numero fra zero e uno. Il suo adattamento è la media dei numeri. L’avversario, cambiando un proprio carattere, gliene sostituisce venti con altre prese dal mazzo. La specie, quando tocca a lei, ne estrae di nuovo tre, e conserva le nuove soltanto se la loro somma è maggiore. Se la mano vale in media 0,60 la sostituzione delle venti la riporta verso 0,50, e toglie 0,083. Il proprio cambiamento aggiunge in media 0,024, e la mano peggiora. Se vale 0,51 la perdita è di 0,008, e la mano migliora. Fra i due valori ve n’è uno al quale ciò che si guadagna è pari a ciò che si perde.
+
+Con le lettere sia $F$ l’adattamento medio di due specie dello stesso genere che continuano a correre, e $x = F - 1/2$. Ogni contributo della prima dipende da $C$ degli $N$ caratteri della seconda. Quando quest’ultima ne cambia uno, i contributi che vengono estratti di nuovo sono in media $N \cdot C / N = C$. Ciascuno scende in media da $F$ a $1/2$, e l’adattamento diminuisce di
 
 $$\frac{C}{N} \, x$$
 
-Un proprio cambiamento estrae di nuovo $n = K + 1$ contributi, quello del carattere cambiato e quelli dei caratteri che ne dipendono. Un numero estratto fra zero e uno ha varianza $1/12$, e la differenza fra la nuova somma e la vecchia ha varianza $n / 6$. Se $x$ è piccolo la sua media è circa zero. Il cambiamento viene conservato quando la differenza è positiva, e la media dei soli valori positivi di una variabile normale con scarto $\sigma$ è $\sigma \sqrt{2 / \pi}$. Il guadagno è dunque
+Un proprio cambiamento estrae di nuovo $n = K + 1$ contributi, quello del carattere cambiato e quelli dei caratteri che ne dipendono. Un numero estratto fra zero e uno ha varianza $1/12$, e la differenza fra la nuova somma e la vecchia ha varianza $n / 6$. Se $x$ è piccolo la sua media è circa zero. Si conservano soltanto le differenze positive, e la media dei valori positivi di una variabile normale con scarto $\sigma$ è $\sigma \sqrt{2 / \pi}$. Il guadagno è
 
 $$\frac{1}{N} \sqrt{\frac{2}{\pi}} \sqrt{\frac{K + 1}{6}} \approx \frac{0{,}33 \, \sqrt{K + 1}}{N}$$
 
@@ -218,7 +232,7 @@ Le due specie sono uguali, e a ogni cambiamento dell’una ne corrisponde in med
 
 $$F \approx \frac{1}{2} + \frac{0{,}33 \, \sqrt{K + 1}}{C}$$
 
-Con $K = 2$ e $C = 20$ si ottiene 0,528, e la simulazione dà 0,522. Con $K = 8$ e $C = 20$ i valori sono 0,549 e 0,539.
+Il numero delle carte è scomparso, perché divide entrambi. Con $K = 2$ e $C = 20$ si ottiene 0,528, e la simulazione dà 0,522. Con $K = 8$ e $C = 20$ i valori sono 0,549 e 0,539.
 ```
 
 Il numero dei caratteri è scomparso dal risultato. L’adattamento che due avversari riescono a mantenere dipende da quanto ciascuno pesa sull’altro e, più debolmente, da quanto le sue parti sono legate fra loro. La formula approssimata esagera un poco, perché trascura il fatto che una specie già alta trova meno facilmente un miglioramento. Tenendone conto si ottengono le curve della figura.
@@ -228,15 +242,21 @@ L’adattamento medio di due specie che continuano a correre. Le linee provengon
 ```
 
 ```avanzato titolo="La correzione, e più di due specie"
+Chi tiene una mano mediocre e ne estrae di nuovo una parte ha una probabilità su due di migliorarla. Chi ne tiene una buona migliora più raramente. Con undici carte da sostituire, il cui valore medio è 0,62, la somma nuova supera la vecchia una volta su sei. Il calcolo precedente attribuiva a entrambi la stessa fortuna, e per questo esagerava.
+
 La differenza fra la nuova somma e la vecchia ha media $-n x$, perché i vecchi contributi valevano in media $1/2 + x$. Posto $\sigma = \sqrt{n / 6}$ e $\alpha = n x / \sigma = x \sqrt{6 n}$, la media dei valori positivi di una variabile normale con media $-n x$ e scarto $\sigma$ è
 
 $$g(x) = \sigma \left( \frac{\varphi(\alpha)}{1 - \Phi(\alpha)} - \alpha \right)$$
 
-dove $\varphi$ e $\Phi$ sono la densità e la funzione di ripartizione normali. Se le specie sono $S$, tutte legate fra loro, fra due cambiamenti di una stessa specie ne avvengono in media $S - 1$ delle altre. L’altezza $x$ risolve
+dove $\varphi$ e $\Phi$ sono la densità e la funzione di ripartizione normali.
+
+Si aggiungano altri giocatori. Se le specie sono $S$, tutte legate fra loro, fra due cambiamenti di una stessa specie ne avvengono in media $S - 1$ delle altre, e la mano viene rovinata $S - 1$ volte per ogni occasione di migliorarla. L’altezza $x$ risolve
 
 $$(S - 1) \, C \, x = g(x)$$
 
-Con $K = 10$ e $C = 2$ la soluzione dà $F = 0{,}620$ per quattro specie, 0,562 per otto e 0,532 per sedici. Le simulazioni danno 0,62, 0,56 e 0,53. Il calcolo è stato svolto per queste pagine, e non proviene dal testo di Kauffman, il quale riporta le sole simulazioni. Esso suppone che i contributi di una specie in corsa siano distribuiti quasi uniformemente e che la corsa non si arresti. Per $C$ piccolo rispetto a $K$ la seconda ipotesi è falsa, e la formula cessa di valere.
+Con $K = 10$ e $C = 2$ la soluzione dà $F = 0{,}620$ per quattro specie, 0,562 per otto e 0,532 per sedici. Le simulazioni danno 0,62, 0,56 e 0,53.
+
+Il calcolo è stato svolto per queste pagine, e non proviene dal testo di Kauffman, il quale riporta le sole simulazioni. Esso suppone che i contributi di una specie in corsa siano distribuiti quasi uniformemente, come carte appena mescolate, e che la corsa non si arresti. Per $C$ piccolo rispetto a $K$ la seconda ipotesi è falsa, e la formula cessa di valere.
 ```
 
 I valori di Kauffman, letti in duecento corse per ogni caso, superano i nostri di circa due centesimi. Non è stato possibile stabilirne la causa, poiché il testo non descrive ogni particolare del procedimento. La dipendenza da $K$ e da $C$ è la stessa.
@@ -362,7 +382,11 @@ Una scheda ha una sola versione quando una finestra può essere interamente occu
 ```
 
 ```risposta
-Con $r = 6$ le finestre che cominciano dalla sesta, dalla settima e dall’ottava posizione contengono le quattro posizioni obbligate, e ne hanno due libere. Le versioni sono al massimo $2^2 = 4$. Con $r = 10$ le finestre che contengono la parte dannosa hanno sei posizioni libere, e le versioni sono al massimo $2^6 = 64$. Con $r = 4$ una finestra coincide con la parte dannosa e la versione è una sola. Due schede qualunque di venti posizioni hanno però quattro posizioni contigue uguali quasi una volta su due, e una memoria con quella soglia riconoscerebbe circa metà delle schede innocue.
+Si faccia scorrere una finestra lungo la scheda e si contino le posizioni obbligate che contiene. Con $r = 6$ le finestre che cominciano dalla sesta, dalla settima e dall’ottava posizione le contengono tutte e quattro, e ne hanno due libere. Le versioni sono al massimo $2^2 = 4$. Con $r = 10$ le finestre che contengono la parte dannosa hanno sei posizioni libere, e le versioni sono al massimo $2^6 = 64$.
+
+Con $r = 4$ una finestra coincide con la parte dannosa. Non vi resta alcuna posizione da cambiare, e la versione è una sola. Chi scrive la scheda non avrebbe modo di nasconderla.
+
+Una memoria così severa con il colpevole lo sarebbe però con tutti. Due schede qualunque di venti posizioni hanno quattro posizioni contigue uguali quasi una volta su due, e circa metà delle schede innocue verrebbe riconosciuta come dannosa.
 ```
 
 ### Esercizio: Due avversari e poi tre {#tre_avversari}
@@ -378,7 +402,11 @@ Con tre specie, fra due cambiamenti di una ne avvengono in media due delle altre
 ```
 
 ```risposta
-L’altezza sopra un mezzo è $0{,}33 \cdot 2{,}45 / 12 \approx 0{,}067$, e l’adattamento medio vale circa 0,567. Un cambiamento dell’altra specie ne sottrae in media $(C / N) \, x = 0{,}5 \cdot 0{,}067 \approx 0{,}034$, cioè la metà di quanto la specie aveva ottenuto rispetto al caso. Con tre specie l’altezza si dimezza, e l’adattamento medio scende a circa 0,534.
+Il guadagno di un proprio cambiamento dipende da $\sqrt{K + 1} = \sqrt{6} \approx 2{,}45$, la perdita per mano dell’altra specie dai dodici legami. L’altezza sopra un mezzo è $0{,}33 \cdot 2{,}45 / 12 \approx 0{,}067$, e l’adattamento medio vale circa 0,567.
+
+Un cambiamento dell’altra specie ne sottrae in media $(C / N) \, x = 0{,}5 \cdot 0{,}067 \approx 0{,}034$. È la metà di quanto la specie aveva ottenuto rispetto al caso, perché l’avversario estrae di nuovo metà delle sue carte.
+
+Con tre specie gli avversari che mescolano sono due, e fra un proprio cambiamento e il successivo la perdita avviene due volte. L’altezza si dimezza, e l’adattamento medio scende a circa 0,534. Nessuna delle tre è diventata meno abile. È aumentato il numero di coloro che cambiano il terreno.
 ```
 
 ### Esercizio: La posizione del danno {#posizioni_danno}

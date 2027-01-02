@@ -18,13 +18,13 @@ Il modello è la prosa di Roberto Calasso: *Le nozze di Cadmo e Armonia* per il 
 - **L’osservazione generale** è breve, giunge dopo i fatti e non li spiega di nuovo. Riepiloghi e bilanci finali sono esclusi.
 - **La precisione prevale sulla maniera** nei programmi, nelle tabelle, nelle didascalie, negli enunciati e nei suggerimenti degli esercizi, che restano concisi ed espliciti.
 
-I blocchi `calcolo` e `avanzato` e le risposte degli esercizi hanno un altro modello, *Gödel, Escher, Bach* di Douglas R. Hofstadter, con le stesse cautele: il procedimento si adotta, le frasi e le immagini no. Il [capitolo 3](../site/content/it/chapters/03-ordine.md) è il primo scritto in questo modo.
+I blocchi `calcolo` e `avanzato` e le risposte degli esercizi hanno un altro modello, *Gödel, Escher, Bach* di Douglas R. Hofstadter, con le stesse cautele: il procedimento si adotta, le frasi e le immagini no. Il [capitolo 3](../site/content/it/chapters/03-ordine.md) fu il primo scritto in questo modo, che dalla 1.4.2 vale per tutti.
 
 - **Il caso prima della formula.** Si comincia da un esempio che il lettore possa provare con le mani o con numeri piccoli: otto foglietti, due lampade, trecento sguardi. La formula giunge quando il caso l’ha resa necessaria.
 - **Una regola alla volta.** Ogni passaggio ha il proprio esempio, compreso quello che non funziona.
 - **L’analogia dichiarata.** Si dice che cosa corrisponde a che cosa, e in quale punto la corrispondenza cessa.
 - **I livelli distinti.** Si segnala il passaggio da un elemento alla moltitudine, e da ciò che accade nel sistema a ciò che si dice del sistema.
-- **La misura.** La mediana è compresa fra 15 e 20 parole. Un blocco non supera le quattrocento. I numeri degli esempi nuovi sono calcolati e provati come gli altri.
+- **La misura.** La mediana è di regola compresa fra 13 e 20 parole. Un blocco non supera le quattrocento. I numeri degli esempi che aprono i blocchi sono calcolati di nuovo, uno per uno, in `tests/unit/examples-first.test.mjs` e `tests/unit/examples-second.test.mjs`.
 
 A queste si aggiungono le regole che valgono in ogni testo del sito.
 

@@ -111,11 +111,15 @@ In the program each of the three sliders can be brought to zero. Without variety
 The last case is that of chapter 14. What lasts longer becomes more frequent, and when it disappears it takes with it what made it lasting. The next one begins again from the start. Duration selects, and does not accumulate.
 
 ```calcolo titolo="The limit of a search without copies"
-In the figure a detector with $k$ correct positions lives on average for a time proportional to $2^{k/2}$. When the vacant places go to detectors taken at random, the share of those with $k$ correct positions is proportional to the frequency with which they arrive multiplied by the length of their life,
+Begin from detectors of two positions only. Of four that arrive at random one has none correct, two have one, one has both, and the average is one correct position. Whoever has one lives 1.41 times as long as whoever has none, whoever has two lives twice as long. In the office, therefore, the best are found more often than they arrive, and the average of those present rises to 1.17. Then it rises no more. Every new detector is taken at random like the first, and knows nothing of the one whose place it takes.
+
+In the figure the positions are sixteen, and a detector with $k$ correct positions lives on average for a time proportional to $2^{k/2}$. When the vacant places go to detectors taken at random, the share of those with $k$ correct positions is proportional to the frequency with which they arrive multiplied by the length of their life,
 
 $$p_k \propto \binom{16}{k} \left( \sqrt{2} \right)^k$$
 
-It is the distribution of sixteen loaded coins, each of which gives heads with probability $\frac{\sqrt{2}}{1 + \sqrt{2}} \approx 0.586$. The average is $16 \cdot 0.586 \approx 9.4$, the value at which the line stops. Prolonging the experiment is of no use. With copies the ceiling does not exist, and the climb continues as long as the errors of copying allow it.
+It is the distribution of sixteen loaded coins, each of which gives heads with probability $\frac{\sqrt{2}}{1 + \sqrt{2}} \approx 0.586$. The average is $16 \cdot 0.586 \approx 9.4$, the value at which the line stops. Chance alone would have given eight of them, and duration has added little more than one.
+
+Prolonging the experiment is of no use, because the ceiling does not depend on time. With copies the ceiling does not exist. Whoever takes the vacant place begins from what another had reached, and the climb continues as long as the errors of copying allow it.
 ```
 
 ## The defences and the intruders {#difese}
@@ -219,11 +223,15 @@ show "turning, in degrees a minute" r;
 A pilot who looks only at the angle makes the ship oscillate more and more. He is the regulator of chapter 1 with an excessive delay. Posidonia asked two questions, how much the ship weighed and how much coal was left to her. Then she gave orders that seemed wrong, making the tugs pull the opposite way while the bow was still far from the route.
 
 ```calcolo titolo="The origin of the eight minutes"
+The bow is twenty degrees from the course, and the ship is approaching it by two degrees a minute. Let the tugs cease to pull. The ship does not stop: by its own inertia it goes on turning, more and more slowly, and covers in all as many degrees as it would in eight minutes at the initial rate, that is sixteen. It will stop at four degrees from the course. Posidonia does not look at the twenty degrees of the compass. She looks at those four, which no instrument shows, and gives her orders as if the ship were already there.
+
 Let $p$ be the angle, $r$ the turning and $f$ the pull. The ship obeys according to $r' = (f - r)/M$. The pilot considers the foreseen angle $q = p + a r$, which changes with speed
 
 $$q' = r + \frac{a}{M} (f - r)$$
 
-When $a = M$ the two terms in $r$ cancel out, and $q' = f$ remains. The quantity that the pilot has in mind obeys the pull without any inertia. The weight of the ship has not disappeared. It has been placed in the head of the pilot, with the right value, and from that moment it no longer disturbs the regulation. If the ship is more laden than he believes the terms do not cancel out, and the oscillation reappears.
+When $a = M$ the two terms in $r$ cancel out, and $q' = f$ remains. The quantity that the pilot has in mind obeys the pull without any inertia. The weight of the ship has not disappeared. It has been placed in the head of the pilot, with the right value, and from that moment it no longer disturbs the regulation.
+
+Let the ship be more laden than the pilot believes, and its inertia twelve minutes. The degrees covered will be twenty-four, and the bow, which in the mind of the pilot stops four degrees before the course, goes beyond it by four. The terms do not cancel out, and the oscillation reappears. The regulator is as good as the model that it contains.
 ```
 
 Every good regulator of a system must be a model of that system. It was proved in 1970 by Roger Conant and W. Ross Ashby, the inventor of the homeostat, in a theorem whose title is its own conclusion. The hypotheses are more restrictive than the title suggests, since the proof concerns regulators that are at once the most effective and the simplest. The case of the pilot shows its meaning. The balls of the machine contain the model of their builder, the lymphocytes the one that their ancestors paid for with their lives. The biosphere contains no model of itself. It contains, for a short time now, beings able to make one.
@@ -293,7 +301,11 @@ In an average cycle there are forty-nine short arrangements and one lasting one.
 ```
 
 ```risposta
-Fifty arrangements are needed on average, that is, forty-nine failures that occupy forty-nine million years. The time spent in lasting arrangements is $1000/1049 \approx 95\%$. In the second cycle nothing changes, and the probability of success is still one in fifty, since no copy of the lasting arrangement has remained. A lymphocyte that recognises an invader leaves instead many descendants, which start from what it had reached. The planet is almost always in good condition, and has never become more skilful at finding it.
+With a probability of one in fifty, fifty arrangements are needed on average, that is, forty-nine failures that occupy forty-nine million years. The failures are almost all of them, and the time that they occupy is little. The time spent in lasting arrangements is $1000/1049 \approx 95\%$.
+
+In the second cycle nothing changes, and the probability of success is still one in fifty, since no copy of the lasting arrangement has remained. A lymphocyte that recognises an invader leaves instead many descendants, which start from what it had reached.
+
+Whoever visited the planet at any instant would almost certainly find it in good condition, and might attribute an ability to it. The planet is almost always in good condition, and has never become more skilful at finding it.
 ```
 
 ### Exercise: Three censuses {#censimenti}
@@ -309,7 +321,11 @@ If all ran the same risk, the two ratios would be equal.
 ```
 
 ```risposta
-In the first region the ratios are $187/475 \approx 0.39$ and $73/187 \approx 0.39$. The risk is constant, and luck is enough to explain it. In the second they are $120/248 \approx 0.48$ and $73/120 \approx 0.61$. Those that have grown old run a smaller risk, a sign that the planets were different from the outset and that the less stable ones have disappeared. One cannot conclude from it that life regulates them. The difference might depend on the rocks, on the size or on the star. One would have to compare, in the same region, inhabited planets and planets without life.
+In the first region the ratios are $187/475 \approx 0.39$ and $73/187 \approx 0.39$. The risk is constant, and luck is enough to explain it. In the second they are $120/248 \approx 0.48$ and $73/120 \approx 0.61$. Those that have grown old run a smaller risk.
+
+The risk can decrease without any planet having changed. Take a hundred fragile ones, of which one in five remains at every billion years, and a hundred robust ones, of which three in five remain. The first billion years are passed by 40%, the second by 50% of those that are left, the third by 56%. Each group has kept its own risk, and among the old the fragile have almost disappeared. The numbers of the second region are therefore the sign that the planets were different from the outset.
+
+One cannot conclude from it that life regulates them. The difference might depend on the rocks, on the size or on the star. One would have to compare, in the same region, inhabited planets and planets without life.
 ```
 
 ### Exercise: Vacant places {#posti}

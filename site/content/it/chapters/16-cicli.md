@@ -62,7 +62,11 @@ Si lascino i primi due cursori al loro posto e si cambi il terzo. Qualunque sia 
 Il lettore ha già incontrato uno scarto residuo di questo tipo, nel regolatore a sfere del capitolo 1. Là un secondo elemento, una ruota che sommava gli scarti nel tempo, lo eliminava per intero. Anche la Terra possiede un elemento che somma, ed è la riserva di carbonio, la quale accumula la differenza fra ciò che entra e ciò che esce. La ragione per cui uno scarto rimane si trova nel fatto che le rocce rispondono a due cose insieme.
 
 ```calcolo titolo="Lo scarto che il termostato lascia"
-Sia $p = \ln P$ il logaritmo dell’anidride carbonica in rapporto al valore di riferimento. La temperatura è $T = 15 + F + 4{,}33 \, p$, poiché tre gradi per ogni raddoppio sono $3/\ln 2 = 4{,}33$ gradi per ogni unità di $p$. All’equilibrio le rocce consumano quanto i vulcani versano. Prendendo il logaritmo,
+Il Sole scaldi di dieci gradi in più. Le rocce si sciolgono due volte più rapidamente, e il gas diminuisce. Si supponga che diminuisca finché la temperatura sia ritornata a quindici gradi. Nell’aria ne resterebbe un decimo, e un’acqua così poco acida scioglierebbe la metà della roccia di prima. I vulcani verserebbero più di quanto viene sottratto, e il gas risalirebbe. Quindici gradi non sono dunque un equilibrio.
+
+L’equilibrio si trova a 19,9 gradi, con il 31% del gas. Il calore moltiplica per 1,43 il lavoro delle rocce, la scarsità del gas lo moltiplica per 0,70, e il prodotto dei due è uno.
+
+Per il caso generale sia $p = \ln P$ il logaritmo dell’anidride carbonica in rapporto al valore di riferimento. La temperatura è $T = 15 + F + 4{,}33 \, p$, poiché tre gradi per ogni raddoppio sono $3/\ln 2 = 4{,}33$ gradi per ogni unità di $p$. All’equilibrio le rocce consumano quanto i vulcani versano. Prendendo il logaritmo, i due fattori dell’esempio diventano due addendi,
 
 $$0{,}3 \, p + \frac{T - 15}{13{,}7} = \ln V$$
 
@@ -74,13 +78,15 @@ Di ogni grado aggiunto dal Sole rimane poco meno della metà. Raddoppiando $V$ l
 ```
 
 ```avanzato titolo="Una ruota che perde"
-Se le rocce dipendessero soltanto dalla temperatura, il termine $0{,}3 \, p$ sarebbe assente e l’equilibrio darebbe $T = 15 + 13{,}7 \ln V$, qualunque fosse $F$. Un cambiamento del Sole verrebbe annullato con esattezza. È il comportamento di un regolatore con un termine integrale, e la ragione è la stessa, poiché la riserva cessa di cambiare soltanto quando la temperatura è ritornata al valore che pareggia i vulcani.
+Si pensi a una ruota che a ogni giro avanzi di quanto è grande lo scarto, e la cui posizione comandi la correzione. Si ferma soltanto quando lo scarto è nullo, ovunque si trovi. Si supponga ora che la ruota, da sola, perda a ogni giro un decimo della propria posizione. Per trattenerla a cinquanta occorre restituirle cinque a ogni giro, e a restituirglieli può essere soltanto uno scarto di cinque. La ruota che perde richiede uno scarto permanente, e quanto più deve stare lontana da zero, tanto più ne richiede.
 
-La dipendenza diretta dall’anidride carbonica rende la correzione incompleta. Quando il Sole è più forte l’equilibrio si raggiunge con meno gas nell’aria, e un’acqua meno acida scioglie meno roccia anche a parità di temperatura. La riserva si comporta come un accumulatore che perde. Con un esponente $n$ al posto di 0,3 lo scarto residuo è la frazione
+Nel termostato delle rocce alla posizione della ruota corrisponde la quantità di gas. Se le rocce dipendessero soltanto dalla temperatura, il termine $0{,}3 \, p$ sarebbe assente e l’equilibrio darebbe $T = 15 + 13{,}7 \ln V$, qualunque fosse $F$. Un cambiamento del Sole verrebbe annullato con esattezza. È la ruota che non perde. La riserva cessa di cambiare soltanto quando la temperatura è ritornata al valore che pareggia i vulcani.
+
+La dipendenza diretta dall’anidride carbonica è la perdita. Quando il Sole è più forte l’equilibrio si raggiunge con meno gas nell’aria, e un’acqua meno acida scioglie meno roccia anche a parità di temperatura. Il gas tende a ritornare verso il valore di riferimento per proprio conto, come la ruota verso lo zero. Con un esponente $n$ al posto di 0,3 lo scarto residuo è la frazione
 
 $$\frac{n}{n + 4{,}33/13{,}7} = \frac{n}{n + 0{,}316}$$
 
-che è nulla per $n = 0$ e vale 0,487 per $n = 0{,}3$.
+che è nulla per $n = 0$ e vale 0,487 per $n = 0{,}3$. Con $n = 1$ del disturbo rimarrebbero tre quarti.
 ```
 
 ## Un Sole più debole {#sole}
@@ -272,6 +278,8 @@ show "sale" S;
 ```
 
 ```calcolo titolo="L’ampiezza delle oscillazioni"
+Un golfo si chiuda ogni venti milioni di anni, e tolga ogni volta al mare un quarto del sale che contiene. I fiumi ne riportano un quarto del livello medio nello stesso tempo. Se i golfi fossero puntuali il sale salirebbe ogni volta fino a uno e ridiscenderebbe a 0,75, senza altre variazioni. I golfi non sono puntuali. Un intervallo su venti dura più di sessanta milioni di anni, e in quel tempo il sale sale da 0,75 a 1,5. Tre chiusure ravvicinate lo riducono a 0,42. L’ampiezza delle oscillazioni è opera del caso, perché tutto il resto è regolare.
+
 I fiumi portino in un tempo $T$ tutto il sale contenuto nel mare, e i golfi si chiudano a caso, in media ogni $g$. Perché il livello medio resti uguale a uno ciascuno deve toglierne la frazione $f = g/T$. Il quadrato medio $m$ del sale segue
 
 $$m' = \frac{2}{T} - \frac{1}{g} \left[ 1 - (1 - f)^2 \right] m$$
@@ -280,7 +288,7 @@ e si ferma in $m = 1/(1 - f/2)$. Lo scarto tipico intorno alla media è la radic
 
 $$\sigma = \sqrt{\frac{g}{2T - g}}$$
 
-Con $T = 80$ e un golfo ogni venti milioni di anni risulta 0,38. Il limite del sei per cento si trova a 0,76 sopra il livello di oggi, due volte tanto.
+Con $T = 80$ e un golfo ogni venti milioni di anni risulta 0,38. Il limite del sei per cento si trova a 0,76 sopra il livello di oggi, due volte tanto. Golfi più frequenti e più piccoli darebbero la stessa media e oscillazioni minori.
 ```
 
 Il sale avrebbe potuto essere il caso ideale per Gaia, una grandezza vitale trattenuta entro margini stretti. L’esame mostra un lago con un varco che si apre di rado. Se i golfi sono frequenti il livello oscilla poco, e non occorre che qualcuno lo sorvegli. Le ricostruzioni indicano che è cambiato: all’inizio dell’era degli animali il mare era più salato di oggi, forse vicino al cinque per cento. Il limite non è stato raggiunto, e la distanza che ne rimase non è stata scelta da nessuno.
@@ -330,7 +338,11 @@ La compensazione richiede $0{,}487 \cdot 10 + 7{,}03 \, \ln V = 0$.
 ```
 
 ```risposta
-Con $V = 0{,}5$ si ottiene $T = 15 - 7{,}03 \cdot 0{,}693 = 10{,}1$ gradi. Con $F = 10$ la temperatura è 19,9 gradi. La compensazione richiede $\ln V = -4{,}87/7{,}03 = -0{,}693$, cioè $V = 0{,}5$. Dieci gradi forniti dal Sole equivalgono a un raddoppio dei vulcani. La coincidenza dipende dai valori scelti per le tre costanti. Il risultato generale è che il termostato non distingue l’origine di un disturbo, e che due disturbi opposti si possono compensare senza che nulla li abbia messi d’accordo.
+Con $V = 0{,}5$ si ottiene $T = 15 - 7{,}03 \cdot 0{,}693 = 10{,}1$ gradi. Con $F = 10$ la temperatura è 19,9 gradi. I due spostamenti sono uguali e contrari, 4,9 gradi in meno e 4,9 in più.
+
+La compensazione richiede $\ln V = -4{,}87/7{,}03 = -0{,}693$, cioè $V = 0{,}5$. Dieci gradi forniti dal Sole equivalgono a un raddoppio dei vulcani, e li annulla un dimezzamento. La coincidenza dipende dai valori scelti per le tre costanti.
+
+Il risultato generale è che il termostato non distingue l’origine di un disturbo. Chi leggesse soltanto il termometro troverebbe quindici gradi, e concluderebbe che nulla è accaduto. Due disturbi opposti si possono compensare senza che nulla li abbia messi d’accordo.
 ```
 
 ### Esercizio: Il prezzo dell’azoto {#prezzo}
@@ -346,7 +358,11 @@ Per mantenere $R$ la provvista deve pareggiare la distruzione, e la provvista è
 ```
 
 ```risposta
-Si ottiene $R = 16 (1 - c)$, cioè 16, 12,8 e 9,6. La proporzione è fissata dalla concorrenza, e la distruzione non vi compare. Una distruzione doppia richiede una provvista doppia, e quindi il doppio dei microbi. La quantità di azoto è regolata e la composizione del plancton è ciò che viene sacrificato per regolarla, come il colore del suolo nella serra delle margherite. La regolazione cessa quando la provvista necessaria richiederebbe più microbi di quanti il mare ne possa ospitare. A quel punto il plancton ordinario scompare e la proporzione comincia a diminuire.
+Si immagini che l’azoto scarseggi. Il plancton ordinario rallenta, e i microbi, che lo prendono dall’aria, crescono più di esso. Morendo lasciano azoto nell’acqua, e il plancton ordinario accelera. Lo scambio si arresta quando le due specie crescono con la stessa rapidità, cioè quando $1 - c = R/16$. Si ottiene $R = 16 (1 - c)$, cioè 16, 12,8 e 9,6. Quanto più costa prendere l’azoto dall’aria, tanto più deve scarseggiare perché convenga farlo.
+
+La proporzione è fissata dalla concorrenza, e la distruzione non vi compare. Una distruzione doppia richiede una provvista doppia, e quindi il doppio dei microbi. La quantità di azoto è regolata e la composizione del plancton è ciò che viene sacrificato per regolarla, come il colore del suolo nella serra delle margherite.
+
+La regolazione cessa quando la provvista necessaria richiederebbe più microbi di quanti il mare ne possa ospitare. A quel punto il plancton ordinario scompare e la proporzione comincia a diminuire.
 ```
 
 ### Esercizio: Vulcani più attivi {#vulcani_attivi}
