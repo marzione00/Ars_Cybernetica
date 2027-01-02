@@ -1,11 +1,11 @@
 # Rapporto di collaudo
 
-Versione 1.4.1, 29 dicembre 2026, su Linux: Chromium con il comando `python3 tools/check.py --style --browser`, Firefox 162 e WebKit 2.52, il motore di Safari, con `python3 tests/browser/engines.py`.
+Versione 1.4.2, 2 gennaio 2027, su Linux: Chromium con il comando `python3 tools/check.py --style --browser`, Firefox 162 e WebKit 2.52, il motore di Safari, con `python3 tests/browser/engines.py`.
 
 | Prova | Esito |
 |---|---|
 | Forma e regole del codice (Prettier, ESLint, Ruff) | superata |
-| Prove unitarie | 362 superate, fra le quali 12.000 programmi e 20.000 testi composti a caso, e 4.000 partite di «Coabitanti» senza lettore; le leggi, i sigilli e l’equilibrio delle dieci età; le sessanta sfide di «Ludus Vitae» risolte con le misure migliori; gli otto esperimenti di «Insula Nova» ripetuti su tre isole ciascuno; le settantatré voci del lessico con i loro rimandi |
+| Prove unitarie | 381 superate, fra le quali i numeri degli esempi che aprono i riquadri di calcolo, ricavati di nuovo uno per uno; 12.000 programmi e 20.000 testi composti a caso, e 4.000 partite di «Coabitanti» senza lettore; le leggi, i sigilli e l’equilibrio delle dieci età; le sessanta sfide di «Ludus Vitae» risolte con le misure migliori; gli otto esperimenti di «Insula Nova» ripetuti su tre isole ciascuno; le settantatré voci del lessico con i loro rimandi |
 | Impronte SHA-256 di 596 file, SRI di 5.042 risorse e moduli | coerenti |
 | `reading` | ingresso con l’isola che si accende, menu dei capitoli e dei laboratori, 88 banchi, livelli di lettura, la ricerca nel lessico, fucina, esercizi, telefono a 360 e 390 pixel, stampa in PDF, lettura senza JavaScript |
 | `figures` | 195 figure e 587 momenti in ciascuna lingua, dentro la propria cornice, più le diciotto copertine |
@@ -40,5 +40,5 @@ Le regole di «Insula Nova» sono state cercate con simulazioni ripetute. Gli ot
 - Gli articoli di Eigen e Schuster del 1977, di Maynard Smith del 1979 e di Boerlijst e Hogeweg del 1991, citati attraverso le esposizioni di altri autori.
 - *Winning Ways*, il libro di von Neumann curato da Burks, l’articolo di Moore del 1962 e *Autopoiesis and Cognition*, citati attraverso le esposizioni di altri autori.
 - Gli articoli di Barrangou, Bradde, Buss e Jackson, Coale, Foley, Gurney, Ling, McCann, Neff, Overpeck, Vitousek, Whittaker, e le opere di Clements, Gleason e Tansley, citati attraverso i tre manuali, i riassunti o le esposizioni di altri autori.
-- La versione inglese, riscritta insieme all’italiana nella 1.4.1, non è stata riletta da un madrelingua.
+- La versione inglese, riscritta insieme all’italiana nella 1.4.1 e nella 1.4.2, non è stata riletta da un madrelingua.
 - La versione pubblicata su GitHub Pages: si controlla che le pagine rispondano, mentre le prove nel browser si eseguono sulla copia locale.
